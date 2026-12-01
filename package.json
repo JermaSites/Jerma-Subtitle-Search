@@ -19,7 +19,7 @@
 		"preview": "vite preview"
 	},
 	"dependencies": {
-		"lite-youtube-embed": "^0.3.4",
+		"lite-youtube-embed": "^0.4.0",
 		"mithril": "^2.3.8"
 	},
 	"devDependencies": {
