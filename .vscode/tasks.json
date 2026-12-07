@@ -4,7 +4,7 @@
         {
             "label": "client dev",
             "type": "shell",
-            "command": "bun run dev",
+            "command": "vp run dev",
             "isBackground": true,
             "presentation": {
                 "echo": true,

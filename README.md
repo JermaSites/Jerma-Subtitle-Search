@@ -51,13 +51,13 @@ Wildcard characters (*) can be used in searches to match zero or more of any cha
 #### Running Locally
 
 ```bash
-# feel free to substitute bun with node & npm/yarn/whatever
+# requires Vite+ https://viteplus.dev/guide/global-cli
 git clone https://github.com/JermaSites/Jerma-Subtitle-Search.git
 cd Jerma-Subtitle-Search
 curl -o src/assets/Subtitles.json https://subtitlefiles.jerma.io/file/jerma-subtitles/Subtitles.json
-bun install
-bun src/scripts/index-subtitles.js
-bun run dev
+vp install
+vp run index:subtitles
+vp dev
 ```
 
 #### Contributing

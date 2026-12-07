@@ -3,9 +3,6 @@
 	"private": true,
 	"version": "1.985.126",
 	"type": "module",
-	"engines": {
-		"npm": ">=10"
-	},
 	"author": {
 		"name": "Bergbok",
 		"url": "https://github.com/Bergbok"
@@ -14,20 +11,37 @@
 	"repository": "github.com:JermaSites/Jerma-Subtitle-Search",
 	"bugs": "https://github.com/JermaSites/Jerma-Subtitle-Search/issues",
 	"scripts": {
-		"dev": "vite",
-		"build": "vite build",
-		"preview": "vite preview"
+		"dev": "vp dev",
+		"build": "vp build",
+		"preview": "vp preview",
+		"prepare": "vp config",
+		"fmt": "vp fmt",
+		"fmt:check": "vp fmt --check",
+		"lint": "vp lint",
+		"lint:fix": "vp lint --fix",
+		"index:subtitles": "node src/scripts/index-subtitles.js"
 	},
 	"dependencies": {
 		"lite-youtube-embed": "^0.4.0",
 		"mithril": "^2.3.8"
 	},
 	"devDependencies": {
+		"@bergbok/oxfmt-config": "^1.0.0",
 		"@types/mithril": "^2.2.9",
 		"@types/youtube": "^0.3.0",
+		"eslint-plugin-perfectionist": "^5.14.0",
 		"jerma-subtitle-search-types": "^1.0.2",
+		"minisearch": "^7.2.0",
 		"sass": "^1.108.2",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.0"
+		"vite": "catalog:",
+		"vite-plus": "catalog:"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "^12.0.0",
+			"onFail": "download"
+		}
 	}
 }

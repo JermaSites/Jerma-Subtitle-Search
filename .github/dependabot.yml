@@ -5,7 +5,7 @@ updates:
       interval: monthly
       time: '09:00'
       timezone: 'Africa/Johannesburg'
-  - package-ecosystem: bun
+  - package-ecosystem: npm
     directory: /
     schedule:
       interval: monthly
