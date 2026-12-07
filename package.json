@@ -1,25 +1,25 @@
 {
 	"name": "jerma-subtitle-search",
-	"private": true,
 	"version": "1.985.126",
-	"type": "module",
+	"private": true,
+	"homepage": "https://search.jerma.io",
+	"bugs": "https://github.com/JermaSites/Jerma-Subtitle-Search/issues",
 	"author": {
 		"name": "Bergbok",
 		"url": "https://github.com/Bergbok"
 	},
-	"homepage": "https://search.jerma.io",
 	"repository": "github.com:JermaSites/Jerma-Subtitle-Search",
-	"bugs": "https://github.com/JermaSites/Jerma-Subtitle-Search/issues",
+	"type": "module",
 	"scripts": {
-		"dev": "vp dev",
 		"build": "vp build",
-		"preview": "vp preview",
-		"prepare": "vp config",
+		"dev": "vp dev",
 		"fmt": "vp fmt",
 		"fmt:check": "vp fmt --check",
+		"index:subtitles": "node src/scripts/index-subtitles.js",
 		"lint": "vp lint",
 		"lint:fix": "vp lint --fix",
-		"index:subtitles": "node src/scripts/index-subtitles.js"
+		"prepare": "vp config",
+		"preview": "vp preview"
 	},
 	"dependencies": {
 		"lite-youtube-embed": "^0.4.0",

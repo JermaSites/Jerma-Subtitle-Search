@@ -16,83 +16,83 @@ concurrency:
 
 jobs:
   update-subtitles:
-      runs-on: ubuntu-latest
-      permissions:
-        contents: write
-      if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
-      steps:
-        - name: Checkout
-          uses: actions/checkout@v7.0.1
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
 
-        - name: Install uv
-          uses: astral-sh/setup-uv@v10.4.0
-          with:
-            version: latest
-            python-version: 3.13
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.0
+        with:
+          version: latest
+          python-version: 3.13
 
-        - name: Install Python packages
-          run: |
-            uv venv
-            source .venv/bin/activate
-            uv pip install b2[full]
-            deactivate
+      - name: Install Python packages
+        run: |
+          uv venv
+          source .venv/bin/activate
+          uv pip install b2[full]
+          deactivate
 
-            cd src/scripts/get_subtitles
-            uv venv
-            source .venv/bin/activate
-            uv pip install python-dateutil
+          cd src/scripts/get_subtitles
+          uv venv
+          source .venv/bin/activate
+          uv pip install python-dateutil
 
-        - name: Authenticate B2 CLI
-          run: |
-            source .venv/bin/activate
-            b2 account authorize "${{ secrets.B2_APP_KEY_ID }}" "${{ secrets.B2_APP_KEY }}" &> /dev/null
+      - name: Authenticate B2 CLI
+        run: |
+          source .venv/bin/activate
+          b2 account authorize "${{ secrets.B2_APP_KEY_ID }}" "${{ secrets.B2_APP_KEY }}" &> /dev/null
 
-        - name: Download Subtitles.json
-          run: |
-            source .venv/bin/activate
-            b2 file download b2://jerma-subtitles/Subtitles.json src/assets/Subtitles.json
+      - name: Download Subtitles.json
+        run: |
+          source .venv/bin/activate
+          b2 file download b2://jerma-subtitles/Subtitles.json src/assets/Subtitles.json
 
-        - name: Run write_subtitles_json.py
-          run: |
-            cd src/scripts/get_subtitles
-            source .venv/bin/activate
-            python write_subtitles_json.py
+      - name: Run write_subtitles_json.py
+        run: |
+          cd src/scripts/get_subtitles
+          source .venv/bin/activate
+          python write_subtitles_json.py
 
-        - name: Run update_stats.py
-          run: |
-            cd src/scripts
-            python update_stats.py
-            git add ../../README.md
+      - name: Run update_stats.py
+        run: |
+          cd src/scripts
+          python update_stats.py
+          git add ../../README.md
 
-        - name: Commit
-          uses: qoomon/actions--create-commit@v1.2.5
-          with:
-            message: 'docs: update statistics'
-          continue-on-error: true
+      - name: Commit
+        uses: qoomon/actions--create-commit@v1.2.5
+        with:
+          message: 'docs: update statistics'
+        continue-on-error: true
 
-        - name: Setup Vite+
-          uses: voidzero-dev/setup-vp@v1.22.0
-          with:
-            cache: true
+      - name: Setup Vite+
+        uses: voidzero-dev/setup-vp@v1.22.0
+        with:
+          cache: true
 
-        - name: Update subtitle index
-          run: |
-            vp run index:subtitles
-            source .venv/bin/activate
-            b2 file upload jerma-subtitles public/assets/SubtitleIndex.json.gzip SubtitleIndex.json.gzip &> /dev/null
+      - name: Update subtitle index
+        run: |
+          vp run index:subtitles
+          source .venv/bin/activate
+          b2 file upload jerma-subtitles public/assets/SubtitleIndex.json.gzip SubtitleIndex.json.gzip &> /dev/null
 
-        - name: Bump package.json patch version
-          id: bump_version
-          run: |
-            vp pm version patch --no-git-tag-version
-            VERSION=$(node -p "require('./package.json').version")
-            echo "VERSION=${VERSION}" >> $GITHUB_OUTPUT
-            git add package.json
+      - name: Bump package.json patch version
+        id: bump_version
+        run: |
+          vp pm version patch --no-git-tag-version
+          VERSION=$(node -p "require('./package.json').version")
+          echo "VERSION=${VERSION}" >> $GITHUB_OUTPUT
+          git add package.json
 
-        - name: Commit
-          uses: qoomon/actions--create-commit@v1.2.5
-          with:
-            message: 'chore: bump version to ${{ steps.bump_version.outputs.VERSION }}'
+      - name: Commit
+        uses: qoomon/actions--create-commit@v1.2.5
+        with:
+          message: 'chore: bump version to ${{ steps.bump_version.outputs.VERSION }}'
 
-        - name: Push
-          run: git push
+      - name: Push
+        run: git push

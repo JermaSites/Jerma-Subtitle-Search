@@ -36,7 +36,11 @@
 			}
 
 			&::before {
-				background-image: conic-gradient(from calc(var(--angle) + 180deg), transparent 90%, var(--loading-spinner-color));
+				background-image: conic-gradient(
+					from calc(var(--angle) + 180deg),
+					transparent 90%,
+					var(--loading-spinner-color)
+				);
 			}
 		}
 

@@ -112,7 +112,13 @@
 					}
 
 					hr {
-						background-image: linear-gradient(to right, transparent 0%, var(--match-seperator-color) 5%,  var(--match-seperator-color) 95%,  transparent 100%);
+						background-image: linear-gradient(
+							to right,
+							transparent 0%,
+							var(--match-seperator-color) 5%,
+							var(--match-seperator-color) 95%,
+							transparent 100%
+						);
 						border: none;
 						height: 0.125rem;
 						opacity: 0.25;

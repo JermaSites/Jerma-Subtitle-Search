@@ -15,7 +15,17 @@ const subtitleIndex = new MiniSearch({
 	fields: ['subtitles'],
 	idField: 'id',
 	searchOptions: { fields: ['subtitles'] },
-	storeFields: ['id', 'title', 'duration', 'thumbnail', 'upload_date', 'stream_title', 'stream_date', 'subtitle_filename', 'subtitles'],
+	storeFields: [
+		'id',
+		'title',
+		'duration',
+		'thumbnail',
+		'upload_date',
+		'stream_title',
+		'stream_date',
+		'subtitle_filename',
+		'subtitles'
+	],
 	tokenize: (string, _fieldName) => {
 		string = string.replace(timestampRegex, ' ');
 		string = string.replace(charsToRemove, '');

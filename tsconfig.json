@@ -28,10 +28,10 @@
 		"lib": ["ESNext", "DOM"],
 		"moduleDetection": "force",
 		"target": "ESNext",
-		"useDefineForClassFields": true,
+		"useDefineForClassFields": true
 
 		// Completeness
 		// "skipLibCheck": true,
 	},
-	"include": ["src"],
+	"include": ["src"]
 }

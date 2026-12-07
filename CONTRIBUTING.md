@@ -46,7 +46,7 @@ If you find something that is or could be consistently transcribed wrongly, it c
     - Twitch Emotes (BabyRage, pepeD, jermaCheesed etc.)
 - Words that get spelled wrong/inconsistently
     - Made up words (Jerma, Ster, Yoinky Sploinky, Phlogistinator etc.)
-    - Words spelled differently across the world that are pronounced the same should use American spelling (see [this Wikipedia article](https://en.wikipedia.org/wiki/Wikipedia:List_of_spelling_variants) for examples - *spelt* and *spelled* are pronounced differently, so they aren't valid)
+    - Words spelled differently across the world that are pronounced the same should use American spelling (see [this Wikipedia article](https://en.wikipedia.org/wiki/Wikipedia:List_of_spelling_variants) for examples - _spelt_ and _spelled_ are pronounced differently, so they aren't valid)
 
 ### Examples of invalid replacements
 
@@ -54,7 +54,7 @@ While these technically fall into the categories mentioned [here](#examples-of-v
 
 - auto -> [Otto](https://www.youtube.com/watch?v=aXSdCYQOuW0)
 - boulder -> [Boulder](https://en.wikipedia.org/wiki/Boulder,_Colorado)
-- grace -> [Grace](https://en.wikipedia.org/wiki/Grace_(given_name))
+- grace -> [Grace](<https://en.wikipedia.org/wiki/Grace_(given_name)>)
 - reading -> [Reading](https://en.wikipedia.org/wiki/Reading,_Berkshire)
 - steam -> [Steam](https://store.steampowered.com)
 
@@ -62,7 +62,7 @@ While these technically fall into the categories mentioned [here](#examples-of-v
 
 If you find something that needs editing while using the site you can use the edit buttons that appear when hovering a line to edit it on GitHub.
 
-When creating new lines timestamps don't have to be *super* accurate - just make sure it's within ~2 seconds, preferably too early than too late.
+When creating new lines timestamps don't have to be _super_ accurate - just make sure it's within ~2 seconds, preferably too early than too late.
 
 If you want to make a lot of edits, have a look at [detect_hallucinations.py](/src/scripts/detect_hallucinations.py) to aid in finding lines that need editing.
 
@@ -72,7 +72,7 @@ If you want to make a lot of edits, have a look at [detect_hallucinations.py](/s
 
 [Examples](https://github.com/JermaSites/Jerma-Subtitle-Search/commit/d630649d50f6549a12c1ddb5fa5b3fcbac2f2526)
 
-Sometimes run-on sentences are created that span potentially hundreds of characters.   
+Sometimes run-on sentences are created that span potentially hundreds of characters.  
 These are often unpunctuated & uncapitilized.  
 They [look pretty ugly when rendered on the site](https://i.imgur.com/qiDOOSj.png) and should be shortened.
 
@@ -84,7 +84,7 @@ Caused by: fast talking/repetition of the same word, people talking over each ot
 
 [Examples](https://github.com/JermaSites/Jerma-Subtitle-Search/commit/a9478146b8106f4df8b06d9216784222710160a3)
 
-These can prevent transcription of succeeding words for a few moments. 
+These can prevent transcription of succeeding words for a few moments.
 
 Caused by: dragging out a word, saying the same character in quick succession
 
@@ -96,7 +96,7 @@ Caused by: repeating the same phrase multiple times
 
 #### Incorrect timestamps
 
-Timestamp accuracy tends to dip around previously mentioned types.  
+Timestamp accuracy tends to dip around previously mentioned types.
 
 #### Incorrect spelling
 
