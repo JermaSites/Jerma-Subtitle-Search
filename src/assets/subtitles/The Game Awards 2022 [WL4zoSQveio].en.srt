@@ -1,0 +1,8783 @@
+1
+00:00:00,910 --> 00:00:04,881
+I'm here! I'm here! I'm here! I'm here! I'm here! I'm here! I'm here! I'm here!
+
+2
+00:00:07,910 --> 00:00:08,698
+Ah it's loud.
+
+3
+00:00:09,910 --> 00:00:12,136
+Ah! I'm here!
+
+4
+00:00:16,910 --> 00:00:19,353
+What'd I miss? What'd I miss? What'd I miss? What'd I miss? What'd I miss?
+
+5
+00:00:32,520 --> 00:00:33,559
+Hey, welcome to the Game Awards.
+
+6
+00:00:33,640 --> 00:00:34,169
+I'm watching it.
+
+7
+00:00:34,880 --> 00:00:35,240
+I think.
+
+8
+00:00:35,240 --> 00:00:36,135
+Is it live?
+
+9
+00:00:36,420 --> 00:00:37,279
+Okay, you guys can see, right?
+
+10
+00:00:37,320 --> 00:00:37,790
+Can you see?
+
+11
+00:00:37,790 --> 00:00:37,930
+Wait.
+
+12
+00:00:37,930 --> 00:00:38,567
+No, we're good.
+
+13
+00:00:38,670 --> 00:00:39,170
+Alright.
+
+14
+00:00:40,070 --> 00:00:40,730
+New poll start.
+
+15
+00:00:40,730 --> 00:00:41,850
+How do I get rid of this?
+
+16
+00:00:41,870 --> 00:00:43,370
+Alright.
+
+17
+00:00:43,390 --> 00:00:44,010
+Who do you think?
+
+18
+00:00:44,010 --> 00:00:44,806
+Let me see.
+
+19
+00:00:44,990 --> 00:00:45,651
+What are the nominees?
+
+20
+00:01:01,640 --> 00:01:02,799
+I didn't play any of these games.
+
+21
+00:01:02,840 --> 00:01:04,013
+Alright.
+
+22
+00:01:04,620 --> 00:01:07,404
+Is that game good?
+
+23
+00:01:32,110 --> 00:01:33,001
+Yeah, I just threw a shirt.
+
+24
+00:01:33,750 --> 00:01:34,250
+I'm here.
+
+25
+00:01:39,640 --> 00:01:40,338
+Did it just start?
+
+26
+00:01:40,400 --> 00:01:42,037
+I thought it was starting like half an hour ago.
+
+27
+00:01:42,300 --> 00:01:43,461
+40 minutes ago.
+
+28
+00:01:52,630 --> 00:01:53,833
+This is going to dry so weirdly.
+
+29
+00:01:57,100 --> 00:01:58,212
+Hold on a minute.
+
+30
+00:01:58,980 --> 00:01:59,260
+Okay.
+
+31
+00:01:59,260 --> 00:02:01,374
+Now I see why I couldn't get more than a plus one.
+
+32
+00:02:02,360 --> 00:02:02,860
+Alright.
+
+33
+00:02:05,790 --> 00:02:05,890
+Cool.
+
+34
+00:02:05,890 --> 00:02:06,749
+Cool, cool, cool.
+
+35
+00:02:06,790 --> 00:02:06,970
+Let's go.
+
+36
+00:02:06,970 --> 00:02:08,594
+Thank you to the Game Awards.
+
+37
+00:02:11,160 --> 00:02:13,883
+First of all, I have to thank my mama.
+
+38
+00:02:21,510 --> 00:02:31,067
+Whose belief that I would amount to something good would never waver, even though it looked like I'd never amount to anything good.
+
+39
+00:02:32,570 --> 00:02:43,605
+My brother, who's my hero, at 40, changed his life, went to medical school, and is now Dr. Judge.
+
+40
+00:02:54,110 --> 00:02:54,611
+My children.
+
+41
+00:03:01,960 --> 00:03:04,291
+Who I have been muted forever.
+
+42
+00:03:06,080 --> 00:03:06,604
+Proud of.
+
+43
+00:03:08,420 --> 00:03:13,367
+Forever thankful of and still the best role I've ever had is being your dad.
+
+44
+00:03:15,610 --> 00:03:16,431
+He's phenomenal.
+
+45
+00:03:22,360 --> 00:03:23,342
+Sony Santa Monica.
+
+46
+00:03:30,600 --> 00:03:41,709
+Miss Yumi Yang, it is an honor and a pleasure to work for you and with you.
+
+47
+00:03:42,430 --> 00:03:51,083
+You are a unicorn because you actually proved that for the first time ever, the trickle-down theory actually worked.
+
+48
+00:03:55,550 --> 00:03:57,593
+Cory Barlog, thank you, brother.
+
+49
+00:04:03,700 --> 00:04:12,094
+Thank you for believing in me and thank you for having me read for the role.
+
+50
+00:04:15,360 --> 00:04:18,060
+I was the last actor in California to read a role.
+
+51
+00:04:18,060 --> 00:04:18,766
+Stop touching your hair.
+
+52
+00:04:20,360 --> 00:04:24,156
+And Corey said to me he didn't think I would do it.
+
+53
+00:04:25,160 --> 00:04:30,368
+And if I had known it was a video game back then, I might not have.
+
+54
+00:04:31,350 --> 00:04:32,837
+Boy, how things have changed.
+
+55
+00:04:35,570 --> 00:04:50,069
+Matt, Rich, Dory, Bruno, Erica, Bees, everyone who made that volume so special and so sacred.
+
+56
+00:04:57,010 --> 00:04:57,510
+Everyone.
+
+57
+00:04:59,820 --> 00:05:21,220
+at every level be a designer be it whatever it was who worked camps flipped under extraordinary conditions to get this game out there we go why it's a great it's a great game it's a great game I'm an Elden Ring fan
+
+58
+00:05:30,720 --> 00:05:31,379
+Are you so greasy?
+
+59
+00:05:31,420 --> 00:05:32,069
+I haven't played it?
+
+60
+00:05:32,940 --> 00:05:34,490
+I didn't play?
+
+61
+00:05:35,920 --> 00:05:38,368
+Alright, I played the first three hours of the first one.
+
+62
+00:05:38,970 --> 00:05:40,870
+Wait, Multiverse is one best fighter?
+
+63
+00:05:40,910 --> 00:05:41,447
+Of course it did.
+
+64
+00:05:41,530 --> 00:05:42,051
+Are you serious?
+
+65
+00:06:00,420 --> 00:06:02,144
+Eric Williams is a motherfucking beast.
+
+66
+00:06:08,820 --> 00:06:09,320
+Okay.
+
+67
+00:06:09,940 --> 00:06:11,494
+Why do I look so smelly and slimy today?
+
+68
+00:06:12,120 --> 00:06:12,620
+You're new.
+
+69
+00:06:13,270 --> 00:06:13,770
+You're new.
+
+70
+00:06:14,410 --> 00:06:15,121
+You have to be new.
+
+71
+00:06:15,710 --> 00:06:22,665
+On kind of an artistic level, a level of that side of me.
+
+72
+00:06:25,290 --> 00:06:29,890
+Eric Williams and I... He's always this slimy.
+
+73
+00:06:29,910 --> 00:06:31,769
+...are from such the same place.
+
+74
+00:06:31,890 --> 00:06:33,059
+Two different parts of the country.
+
+75
+00:06:34,370 --> 00:06:36,978
+Two different... How are the game awards so far?
+
+76
+00:06:37,500 --> 00:06:38,146
+I just turned it on.
+
+77
+00:06:39,680 --> 00:06:44,738
+But two from a very similar emotional place.
+
+78
+00:06:45,260 --> 00:06:46,292
+Make the face came bigger?
+
+79
+00:06:47,040 --> 00:06:48,767
+And... Not right now.
+
+80
+00:06:49,630 --> 00:06:50,933
+I'll never forget...
+
+81
+00:06:53,600 --> 00:07:00,050
+I guess I can't say what it was, but it was something that moved me so deeply.
+
+82
+00:07:00,050 --> 00:07:00,578
+Is it too small?
+
+83
+00:07:01,310 --> 00:07:06,905
+And there's a time frame that cinematics have to fit into.
+
+84
+00:07:08,970 --> 00:07:09,873
+Hopefully not speeches.
+
+85
+00:07:14,550 --> 00:07:15,050
+Is it quiet?
+
+86
+00:07:16,090 --> 00:07:16,590
+Reel it in.
+
+87
+00:07:17,050 --> 00:07:17,550
+Oh, shit.
+
+88
+00:07:17,550 --> 00:07:18,760
+What did I do?
+
+89
+00:07:18,760 --> 00:07:19,792
+And Eric came over to me.
+
+90
+00:07:20,440 --> 00:07:21,833
+I just muted it for myself.
+
+91
+00:07:22,640 --> 00:07:23,140
+How did I do that?
+
+92
+00:07:23,990 --> 00:07:27,195
+And he just hugged me and just held me as I was sobbing.
+
+93
+00:07:36,030 --> 00:07:38,623
+And then he said words I will never forget.
+
+94
+00:07:40,010 --> 00:07:41,775
+Okay, big guy, now give us one we can use.
+
+95
+00:07:46,470 --> 00:07:51,198
+To this amazing, wonderful,
+
+96
+00:07:52,320 --> 00:08:15,219
+group of actors um who brought as much or more than I did every single day why am I late I'm not I I just got here we were in there and we'll talk about something I don't want to this is a speech speech this group of actors who share their
+
+97
+00:08:19,410 --> 00:08:20,732
+Those awards are huge, by the way.
+
+98
+00:08:48,480 --> 00:08:49,765
+I wasn't lying, I voted for you.
+
+99
+00:08:53,200 --> 00:08:54,907
+Your work was astounding.
+
+100
+00:08:55,790 --> 00:08:57,062
+You're the future of this.
+
+101
+00:08:57,970 --> 00:09:02,565
+Just never forget the two things I hopefully gave you.
+
+102
+00:09:03,950 --> 00:09:04,450
+Hire me.
+
+103
+00:09:06,580 --> 00:09:07,502
+Don't be a douchebag.
+
+104
+00:09:15,100 --> 00:09:26,495
+To every single person in this room, no matter what game it was you touched, you are heroes because you got so many people in the world through a very difficult, dark time that's still not over.
+
+105
+00:09:29,840 --> 00:09:40,716
+Games and the gaming community mean so much to this world, so much in the course of dreams and escapism and just being better.
+
+106
+00:09:43,260 --> 00:09:45,484
+The music is adding to the speech.
+
+107
+00:09:49,430 --> 00:09:50,671
+That guy's awesome.
+
+108
+00:09:59,140 --> 00:09:59,640
+Alright.
+
+109
+00:10:00,110 --> 00:10:03,066
+Ladies and gentlemen, welcome to my coverage of the Game Awards.
+
+110
+00:10:03,850 --> 00:10:04,250
+I'm here.
+
+111
+00:10:04,250 --> 00:10:05,609
+I was a little late.
+
+112
+00:10:05,690 --> 00:10:07,250
+We're going to give our opinions of what we see here.
+
+113
+00:10:07,250 --> 00:10:07,350
+Okay.
+
+114
+00:10:07,350 --> 00:10:08,832
+You can't even nominate these anymore.
+
+115
+00:10:28,800 --> 00:10:32,298
+I'm very excited to share the global announcement of their next project.
+
+116
+00:10:32,700 --> 00:10:33,200
+Here we go.
+
+117
+00:10:33,460 --> 00:10:34,678
+You can't nominate this stuff anymore.
+
+118
+00:10:34,800 --> 00:10:38,545
+I love that there's this dead zone where you guys can't nominate anything right now.
+
+119
+00:10:42,770 --> 00:10:43,449
+Not for these awards.
+
+120
+00:10:43,470 --> 00:10:44,866
+I'm talking about for my awards.
+
+121
+00:10:45,210 --> 00:10:47,804
+I'm talking about for the end of the year awards.
+
+122
+00:10:48,910 --> 00:10:49,548
+Alright, quiet.
+
+123
+00:10:49,610 --> 00:11:02,107
+It's a cutscene.
+
+124
+00:11:07,910 --> 00:11:08,642
+Oh, this is going to be good.
+
+125
+00:11:09,150 --> 00:11:09,731
+This is going to be good.
+
+126
+00:11:34,180 --> 00:11:34,680
+Good.
+
+127
+00:11:36,940 --> 00:11:37,547
+This is gonna be good.
+
+128
+00:11:38,640 --> 00:11:39,321
+This is gonna be good!
+
+129
+00:12:06,260 --> 00:12:07,589
+Did he even play Hades?
+
+130
+00:12:07,710 --> 00:12:08,210
+Yeah!
+
+131
+00:12:08,210 --> 00:12:11,790
+It was like my game of the year when it came out, wasn't it?
+
+132
+00:12:11,850 --> 00:12:12,546
+I don't know.
+
+133
+00:12:12,710 --> 00:12:13,210
+Was it?
+
+134
+00:12:13,470 --> 00:12:15,429
+I'm sorry.
+
+135
+00:12:15,510 --> 00:12:16,069
+Was it?
+
+136
+00:12:16,110 --> 00:12:17,408
+It was, wasn't it?
+
+137
+00:12:17,550 --> 00:12:18,251
+I don't remember.
+
+138
+00:12:35,970 --> 00:12:37,297
+Cannot be stopped.
+
+139
+00:12:39,690 --> 00:12:40,479
+Wait for me, father.
+
+140
+00:12:41,370 --> 00:12:41,830
+I'll be this.
+
+141
+00:12:41,830 --> 00:12:42,490
+80s too.
+
+142
+00:12:42,490 --> 00:12:45,909
+Oh, that's going to be cool.
+
+143
+00:12:46,150 --> 00:12:46,650
+Come on.
+
+144
+00:12:48,520 --> 00:12:52,680
+Can they do a crazy thing where it's like, and by the way, this is out today.
+
+145
+00:12:52,740 --> 00:12:54,732
+Oh, well.
+
+146
+00:12:56,040 --> 00:12:57,579
+And trust me, we are just getting started.
+
+147
+00:12:57,680 --> 00:13:04,517
+Hades 2 is the next game and first ever sequel now in development at Supergiant Games like the original, which was revealed here at TGA in 2018.
+
+148
+00:13:05,500 --> 00:13:07,276
+Hades 2 is going to be developed in early access.
+
+149
+00:13:07,700 --> 00:13:10,860
+So your feedback can help shape the game and news on early access is coming in 2023.
+
+150
+00:13:10,900 --> 00:13:11,400
+Next.
+
+151
+00:13:13,920 --> 00:13:15,059
+I'm so excited about this one.
+
+152
+00:13:15,100 --> 00:13:26,770
+We're taking a journey to an exciting new world with a world premiere from a studio led by someone with a legacy of building incredible narrative-driven games and creating genre-defining experiences.
+
+153
+00:13:27,310 --> 00:13:32,156
+It's moments like this that get me excited about the future of our medium.
+
+154
+00:13:44,460 --> 00:13:47,305
+My ship is dying.
+
+155
+00:13:49,730 --> 00:13:55,174
+And my only way out of here is with one of them.
+
+156
+00:14:02,280 --> 00:14:08,198
+I was sailing to that distant shore.
+
+157
+00:14:08,720 --> 00:14:11,799
+Leave her, Johnny, leave her.
+
+158
+00:14:11,940 --> 00:14:14,365
+As the blue flowers
+
+159
+00:14:22,200 --> 00:14:22,700
+What is it?
+
+160
+00:14:23,920 --> 00:14:26,758
+Watch out!
+
+161
+00:14:27,020 --> 00:14:27,781
+Judas.
+
+162
+00:14:56,560 --> 00:14:57,124
+Fix what?
+
+163
+00:14:58,010 --> 00:14:59,512
+You broke.
+
+164
+00:15:04,240 --> 00:15:06,746
+I don't know why I was reading that like there was a comma there.
+
+165
+00:15:08,310 --> 00:15:09,045
+Like fix what?
+
+166
+00:15:09,290 --> 00:15:09,834
+You broke.
+
+167
+00:15:10,620 --> 00:15:11,700
+A few surprises tonight.
+
+168
+00:15:11,700 --> 00:15:18,990
+That was a first look at Judas coming from Ghost Story Games, led by Ken Levine, who has created immersive gaming worlds like Rapture and Columbia.
+
+169
+00:15:19,050 --> 00:15:26,289
+A few months ago, I visited the studio in Boston and played multiple hours of this game, and let me tell you, everything you saw there is in-engine.
+
+170
+00:15:26,650 --> 00:15:31,490
+Ghost Story Games is also exploring different approaches to narrative that you will learn about in the future.
+
+171
+00:15:31,550 --> 00:15:34,150
+Let me just say, I can't wait for them to tell you more.
+
+172
+00:15:34,190 --> 00:15:35,194
+Didn't that look fantastic?
+
+173
+00:15:36,520 --> 00:15:37,020
+Exciting stuff.
+
+174
+00:15:38,490 --> 00:15:51,145
+alright well let's go to another brand is that another world premiere for the fans here at the game awards come on come on I need the Elden Ring DLC I need it I need it
+
+175
+00:16:07,700 --> 00:16:08,342
+Is this the Bayonetta 3?
+
+176
+00:16:11,550 --> 00:16:13,179
+I don't even know what Bayonetta they're on, guys.
+
+177
+00:16:13,300 --> 00:16:13,901
+I have to be honest.
+
+178
+00:16:22,180 --> 00:16:25,533
+You know, I'm of the opinion that we have to stop numbering franchises now.
+
+179
+00:16:27,160 --> 00:16:28,089
+Yeah, Bayonetta Origins.
+
+180
+00:16:29,160 --> 00:16:30,819
+Colon, explain the thing.
+
+181
+00:16:30,880 --> 00:16:32,110
+Wait, what is this?
+
+182
+00:16:32,170 --> 00:16:34,593
+Is this supposed to be Bayonetta, like, younger?
+
+183
+00:16:51,330 --> 00:16:55,883
+Did I manage to summon a demon that is now possessed by Cheshire?
+
+184
+00:16:58,570 --> 00:16:58,670
+Whoa!
+
+185
+00:16:58,670 --> 00:16:59,171
+Gotcha!
+
+186
+00:17:05,100 --> 00:17:06,353
+My dearest Cereza.
+
+187
+00:17:07,100 --> 00:17:07,600
+Mummy?
+
+188
+00:17:07,780 --> 00:17:12,372
+Don't worry, I'll send you home.
+
+189
+00:17:15,260 --> 00:17:16,214
+The Colonel Demon?
+
+190
+00:17:16,600 --> 00:17:17,713
+Avalon Forest.
+
+191
+00:17:18,380 --> 00:17:18,942
+The White.
+
+192
+00:17:23,960 --> 00:17:25,975
+Before she became Bayonetta... She was... Who was she?
+
+193
+00:17:26,640 --> 00:17:26,900
+Bayonetta.
+
+194
+00:17:26,900 --> 00:17:29,203
+Oh, she still was Bayonetta.
+
+195
+00:17:51,410 --> 00:17:54,080
+It's not like... Barbara or something?
+
+196
+00:17:54,100 --> 00:17:54,600
+I don't know.
+
+197
+00:17:54,700 --> 00:17:55,200
+Bayonetta.
+
+198
+00:17:55,600 --> 00:17:57,394
+Oh, I thought it was like before she was Bayonetta.
+
+199
+00:17:58,120 --> 00:17:59,322
+She was this... I don't know.
+
+200
+00:18:03,330 --> 00:18:03,908
+That's coming out soon.
+
+201
+00:18:03,970 --> 00:18:08,214
+Okay.
+
+202
+00:18:14,260 --> 00:18:21,789
+That's right, falling on the heels of Bayonetta 3, it won't be long until you get to play this brand new action adventure game in the Bayonetta series on March the 17th.
+
+203
+00:18:22,670 --> 00:18:30,009
+Alright, there are lots more new game announcements and awards to come, but tonight you also have a shot at some cool free stuff just for watching the Game Awards.
+
+204
+00:18:30,430 --> 00:18:33,080
+On Steam, Valve is giving away a Steam Deck every
+
+205
+00:18:33,160 --> 00:18:34,199
+minute to a viewer of the show.
+
+206
+00:18:34,280 --> 00:18:35,331
+Wait, every minute?
+
+207
+00:18:36,120 --> 00:18:36,838
+Not every hour?
+
+208
+00:18:36,900 --> 00:18:38,918
+I probably should start talking a little quicker.
+
+209
+00:18:39,120 --> 00:18:40,238
+Every minute.
+
+210
+00:18:40,360 --> 00:18:41,127
+That's crazy.
+
+211
+00:18:42,620 --> 00:18:44,516
+But seriously, Steam Deck is incredible.
+
+212
+00:18:44,940 --> 00:18:46,980
+They're giving Steam Deck away every minute.
+
+213
+00:18:47,020 --> 00:18:48,889
+We also have Twitch viewer rewards.
+
+214
+00:18:48,990 --> 00:18:51,710
+Watch 60 minutes of the show tonight on our Twitch channel.
+
+215
+00:18:51,730 --> 00:18:52,890
+Every single second.
+
+216
+00:18:52,890 --> 00:18:55,029
+Limited edition Geoff Keighley Among Us mask.
+
+217
+00:18:55,110 --> 00:18:55,780
+Yes, it's back.
+
+218
+00:18:56,490 --> 00:19:02,900
+And awesome Kate Diaz from Gears of War costume in Fall Guys and a full free game Rogue Legacy on the Epic Games
+
+219
+00:19:03,000 --> 00:19:04,298
+I'm never going to play Fall Guys ever again.
+
+220
+00:19:04,420 --> 00:19:05,217
+I told you guys this already.
+
+221
+00:19:05,360 --> 00:19:06,030
+Well, he was already here.
+
+222
+00:19:06,700 --> 00:19:08,549
+They're describing that he was already here.
+
+223
+00:19:10,700 --> 00:19:11,200
+Wait.
+
+224
+00:19:11,740 --> 00:19:13,302
+Animal from the Muppets is here?
+
+225
+00:19:26,850 --> 00:19:28,450
+That was kind of a weird thing to go out on.
+
+226
+00:19:28,490 --> 00:19:28,980
+He was there?
+
+227
+00:19:28,980 --> 00:19:29,300
+Yeah, he's here.
+
+228
+00:19:29,300 --> 00:19:29,480
+Oh, okay.
+
+229
+00:19:29,480 --> 00:19:29,960
+You missed it.
+
+230
+00:19:29,960 --> 00:19:30,460
+Oh, alright.
+
+231
+00:19:47,210 --> 00:19:48,537
+It was kind of interesting.
+
+232
+00:19:50,950 --> 00:19:57,179
+If you didn't know that Animal was here, it's sort of like, oh, yeah, so we've got new game announcements.
+
+233
+00:19:57,720 --> 00:20:00,456
+We've got some cool drops for you to get on Twitch.
+
+234
+00:20:01,080 --> 00:20:04,080
+Oh, and by the way, Animal from the Muppets is going to bite somebody in the audience.
+
+235
+00:20:04,100 --> 00:20:05,485
+It's like, wait, what happened?
+
+236
+00:20:06,830 --> 00:20:07,330
+When was he here?
+
+237
+00:20:09,770 --> 00:20:13,869
+The Elden Ring DLC.
+
+238
+00:20:14,090 --> 00:20:15,055
+I might shit my pants.
+
+239
+00:20:18,050 --> 00:20:19,567
+But it might not get announced, right?
+
+240
+00:20:19,810 --> 00:20:20,310
+We don't know that.
+
+241
+00:20:20,350 --> 00:20:21,206
+We don't even know what's going to happen.
+
+242
+00:20:21,390 --> 00:20:22,505
+What if it's not Elden Ring DLC?
+
+243
+00:20:22,910 --> 00:20:32,240
+But I'll shit my pants on camera if it happens.
+
+244
+00:20:32,600 --> 00:20:37,259
+Can you imagine somebody standing up like, oh, Elden Ring got announced DLC.
+
+245
+00:20:37,420 --> 00:20:38,231
+Are you serious?
+
+246
+00:20:38,860 --> 00:20:39,376
+Alright.
+
+247
+00:20:39,500 --> 00:20:42,564
+I stand up and just like, why would I want to do that?
+
+248
+00:20:47,050 --> 00:20:48,075
+What's this?
+
+249
+00:20:50,950 --> 00:20:56,580
+Oh, is this the, uh, the... protocol?
+
+250
+00:21:02,110 --> 00:21:03,599
+Ballista protocol?
+
+251
+00:21:05,490 --> 00:21:08,324
+I wanted to play this, but I heard it was kind of rough.
+
+252
+00:21:09,590 --> 00:21:10,276
+I heard it was pretty rough.
+
+253
+00:21:12,010 --> 00:21:13,132
+At least technically speaking.
+
+254
+00:21:17,760 --> 00:21:18,509
+San Francisco.
+
+255
+00:21:19,360 --> 00:21:22,838
+The city by the bay is under siege by forces not of this world.
+
+256
+00:21:23,160 --> 00:21:23,660
+Please do it.
+
+257
+00:21:23,680 --> 00:21:24,610
+They fixed it.
+
+258
+00:21:25,480 --> 00:21:25,980
+Okay.
+
+259
+00:21:26,180 --> 00:21:27,091
+Fearless recruits.
+
+260
+00:21:27,860 --> 00:21:28,220
+What's this?
+
+261
+00:21:28,220 --> 00:21:29,935
+Guts to look evil in the eye.
+
+262
+00:21:30,580 --> 00:21:31,516
+This Ghostbusters thing?
+
+263
+00:21:31,720 --> 00:21:32,220
+What is this?
+
+264
+00:21:33,560 --> 00:21:34,357
+Who we gonna call?
+
+265
+00:21:34,500 --> 00:21:35,000
+What is this?
+
+266
+00:21:35,840 --> 00:21:36,320
+You.
+
+267
+00:21:36,320 --> 00:21:36,896
+Here we go.
+
+268
+00:21:37,060 --> 00:21:37,736
+PKE meters out.
+
+269
+00:21:37,920 --> 00:21:38,839
+I got a few hits.
+
+270
+00:21:38,880 --> 00:21:39,557
+What is this?
+
+271
+00:21:39,680 --> 00:21:40,440
+Hold her on me.
+
+272
+00:21:40,440 --> 00:21:41,081
+Blast it.
+
+273
+00:21:59,660 --> 00:22:00,160
+What?
+
+274
+00:22:00,220 --> 00:22:01,099
+Wait, where is that?
+
+275
+00:22:01,140 --> 00:22:01,847
+Where is that guy?
+
+276
+00:22:03,300 --> 00:22:04,835
+Doesn't look like he's outside of the house.
+
+277
+00:22:05,340 --> 00:22:11,390
+One of those guys looked like they were outside the house in front of their front door.
+
+278
+00:22:11,470 --> 00:22:11,970
+OK.
+
+279
+00:22:19,520 --> 00:22:20,438
+You can play the quest.
+
+280
+00:22:20,560 --> 00:22:21,125
+It's on Quest.
+
+281
+00:22:22,820 --> 00:22:23,719
+Is it on Quest?
+
+282
+00:22:23,760 --> 00:22:24,684
+I don't know what any of that means.
+
+283
+00:22:26,310 --> 00:22:27,629
+Am I allowed to show this?
+
+284
+00:22:27,690 --> 00:22:28,631
+No, I'm not IEUing this.
+
+285
+00:22:50,070 --> 00:22:50,818
+I won't IE you this.
+
+286
+00:22:51,850 --> 00:22:52,611
+I think it's fine, right?
+
+287
+00:22:59,440 --> 00:23:01,319
+It's video, it's video game music in a video game, right?
+
+288
+00:23:01,380 --> 00:23:03,988
+It's fine.
+
+289
+00:23:04,550 --> 00:23:05,689
+I apologize for the window sound.
+
+290
+00:23:05,750 --> 00:23:07,790
+It's so annoying and I'm such an annoying motherfucker.
+
+291
+00:23:07,830 --> 00:23:11,789
+It's gonna happen.
+
+292
+00:23:11,970 --> 00:23:12,935
+Three, two, one.
+
+293
+00:23:13,960 --> 00:23:14,460
+Sorry.
+
+294
+00:23:17,330 --> 00:23:31,989
+That seeks always its own kind The world that hardens as the harsher winter holds A parent forced to eat its young before it grows Every burden grown unheard
+
+295
+00:23:47,380 --> 00:23:48,361
+I'll try to match it to the music.
+
+296
+00:24:13,260 --> 00:24:20,186
+What's that device?
+
+297
+00:24:23,950 --> 00:24:24,673
+What is that thing?
+
+298
+00:24:28,410 --> 00:24:28,910
+Whoa.
+
+299
+00:24:37,520 --> 00:24:38,228
+Hurdy Gurdy?
+
+300
+00:24:39,300 --> 00:24:41,945
+That looks like a musical instrument I made up in my dream.
+
+301
+00:24:44,630 --> 00:24:46,869
+That thing's crazy.
+
+302
+00:24:46,930 --> 00:24:48,158
+This is good.
+
+303
+00:24:50,110 --> 00:24:51,392
+This wind?
+
+304
+00:25:18,560 --> 00:25:22,046
+Did this win?
+
+305
+00:25:30,500 --> 00:25:33,217
+There's a person over here and a person over here sitting next to me.
+
+306
+00:25:33,760 --> 00:25:34,619
+They're enjoying the music.
+
+307
+00:25:34,680 --> 00:25:35,180
+Hey.
+
+308
+00:25:35,480 --> 00:25:35,980
+Hey.
+
+309
+00:25:36,520 --> 00:25:37,659
+Did this win?
+
+310
+00:25:37,700 --> 00:25:38,622
+I don't know.
+
+311
+00:25:41,530 --> 00:25:42,030
+Hey.
+
+312
+00:25:42,410 --> 00:25:42,850
+Hey, dude.
+
+313
+00:25:42,850 --> 00:25:43,367
+Hey, did this win?
+
+314
+00:25:43,470 --> 00:25:46,939
+Fuck up.
+
+315
+00:25:50,890 --> 00:25:52,632
+It's good.
+
+316
+00:26:06,500 --> 00:26:07,189
+That was really good.
+
+317
+00:26:08,080 --> 00:26:09,334
+That was like a come on.
+
+318
+00:26:09,900 --> 00:26:10,656
+Yeah, that's what you get.
+
+319
+00:26:10,860 --> 00:26:13,100
+That was actually very, very good.
+
+320
+00:26:13,100 --> 00:26:14,282
+That was fantastic.
+
+321
+00:26:20,410 --> 00:26:20,910
+Hey.
+
+322
+00:26:21,810 --> 00:26:22,310
+Hey, John.
+
+323
+00:26:23,150 --> 00:26:24,226
+Did you go up to the snacks thing?
+
+324
+00:26:24,470 --> 00:26:26,509
+Can I have one of the popcorn you got?
+
+325
+00:26:26,570 --> 00:26:27,390
+I don't feel like going up.
+
+326
+00:26:27,410 --> 00:26:28,390
+Can I have some of the Milk Ducks?
+
+327
+00:26:28,390 --> 00:26:28,890
+Come on.
+
+328
+00:26:40,900 --> 00:26:41,180
+55 million.
+
+329
+00:26:41,180 --> 00:26:42,980
+I feel like... I don't want to be moderating that Discord.
+
+330
+00:26:42,980 --> 00:26:44,220
+Let me just be honest with you.
+
+331
+00:26:44,240 --> 00:26:45,699
+Yeah, if you're... Oh, yeah, go discuss it.
+
+332
+00:26:45,740 --> 00:26:47,062
+I bet you that Discord is probably...
+
+333
+00:27:10,700 --> 00:27:12,911
+They're probably doing lots of moderation there.
+
+334
+00:27:14,600 --> 00:27:20,087
+I don't want to alarm anyone, but someone in this room is a murderer.
+
+335
+00:27:32,460 --> 00:27:32,940
+Just kidding.
+
+336
+00:27:32,940 --> 00:27:33,900
+We're just joking around.
+
+337
+00:27:33,920 --> 00:27:38,240
+But also, statistically speaking, someone in this theater probably is a murderer.
+
+338
+00:27:38,320 --> 00:27:38,839
+I'm sorry.
+
+339
+00:27:38,880 --> 00:27:40,125
+Let's not think about that.
+
+340
+00:27:41,430 --> 00:27:46,689
+Anyway, I don't want to spoil our film, but I can tell you that there is a very popular video game featured in it.
+
+341
+00:27:46,910 --> 00:27:53,083
+And now, to give you some more clues, please welcome writer-director Rian Johnson and the star of Glass Onion, Daniel Craig.
+
+342
+00:27:56,250 --> 00:27:57,904
+Thank you, Jessica Hedgewick.
+
+343
+00:27:58,590 --> 00:28:00,097
+And hello, Game Awards.
+
+344
+00:28:00,780 --> 00:28:03,395
+We are so excited for you to see our new film.
+
+345
+00:28:04,160 --> 00:28:10,548
+We have a special scene in it for fans of a certain game, so we wanted to bring a little something to that game.
+
+346
+00:28:12,230 --> 00:28:12,730
+That's you.
+
+347
+00:28:12,950 --> 00:28:13,549
+That's Benoit Blanc.
+
+348
+00:28:13,570 --> 00:28:14,180
+Look at him.
+
+349
+00:28:14,180 --> 00:28:14,680
+Look at him.
+
+350
+00:28:14,680 --> 00:28:15,337
+He's adorable.
+
+351
+00:28:15,440 --> 00:28:16,637
+It's a nice skull.
+
+352
+00:28:16,840 --> 00:28:17,659
+I like the cravats.
+
+353
+00:28:17,700 --> 00:28:18,559
+It's very, very nice.
+
+354
+00:28:18,600 --> 00:28:19,100
+Yeah.
+
+355
+00:28:19,300 --> 00:28:21,698
+And now, here are the nominees.
+
+356
+00:28:22,040 --> 00:28:23,495
+This is so meme-y, isn't it?
+
+357
+00:28:23,940 --> 00:28:25,278
+Best debut indie.
+
+358
+00:28:25,420 --> 00:28:26,239
+Somebody's a murderer.
+
+359
+00:28:26,300 --> 00:28:27,144
+Like, ding, ding.
+
+360
+00:28:28,230 --> 00:28:28,767
+Oh, I got to play this.
+
+361
+00:28:28,870 --> 00:28:30,776
+I'm finding it hard to believe we're in heaven.
+
+362
+00:28:35,190 --> 00:28:35,729
+I got to play that one.
+
+363
+00:28:35,770 --> 00:28:36,591
+That one's supposed to be good, right?
+
+364
+00:28:47,800 --> 00:28:48,300
+Yeah!
+
+365
+00:28:48,480 --> 00:28:48,700
+Yep.
+
+366
+00:28:48,700 --> 00:28:49,140
+That one.
+
+367
+00:28:49,140 --> 00:28:49,580
+That one.
+
+368
+00:28:49,580 --> 00:28:50,000
+That one.
+
+369
+00:28:50,000 --> 00:28:50,440
+That one.
+
+370
+00:28:50,440 --> 00:28:50,940
+That one.
+
+371
+00:28:52,820 --> 00:28:53,320
+That one.
+
+372
+00:28:54,520 --> 00:28:55,020
+That one.
+
+373
+00:28:55,360 --> 00:28:59,180
+And the Game Award for Best Debut Indie goes to... He created a whole new genre.
+
+374
+00:28:59,220 --> 00:28:59,460
+Come on.
+
+375
+00:28:59,460 --> 00:28:59,960
+Stray.
+
+376
+00:29:01,550 --> 00:29:02,506
+Created an entire new genre.
+
+377
+00:29:02,710 --> 00:29:04,088
+And it was a whole new genre that was created.
+
+378
+00:29:04,230 --> 00:29:04,730
+That's it.
+
+379
+00:29:07,670 --> 00:29:08,520
+He made a whole new genre.
+
+380
+00:29:09,450 --> 00:29:11,516
+Alright.
+
+381
+00:29:16,110 --> 00:29:17,336
+Alright.
+
+382
+00:29:18,100 --> 00:29:19,820
+Stray is apparently a very good game, okay?
+
+383
+00:29:19,820 --> 00:29:21,040
+I've heard very good things about it.
+
+384
+00:29:21,060 --> 00:29:25,178
+I'm a little upset right now.
+
+385
+00:29:25,560 --> 00:29:25,900
+Sorry.
+
+386
+00:29:25,900 --> 00:29:27,935
+It's supposed to be a great game.
+
+387
+00:29:28,680 --> 00:29:29,237
+Thank you so much.
+
+388
+00:29:29,340 --> 00:29:30,816
+It's an incredible honor.
+
+389
+00:29:31,180 --> 00:29:36,093
+On behalf of the whole team in Montpellier that is probably watching right now, hi, guys.
+
+390
+00:29:38,460 --> 00:29:41,718
+I want to thank everyone that was involved in making this game.
+
+391
+00:29:42,160 --> 00:29:43,853
+It's really a work of love and passion.
+
+392
+00:29:44,700 --> 00:29:49,509
+And all the talented members of our team put everything they have to make this game real.
+
+393
+00:29:50,230 --> 00:29:54,169
+Thanks to everyone who has helped us along the way, our friends, families, partners.
+
+394
+00:29:54,330 --> 00:29:56,368
+I've heard nothing but amazing things about Stray.
+
+395
+00:29:56,570 --> 00:29:57,294
+I can't lie to you.
+
+396
+00:29:59,850 --> 00:30:02,219
+Anapurna Interactive, you guys are amazing.
+
+397
+00:30:02,480 --> 00:30:03,349
+You make dreams happen.
+
+398
+00:30:04,480 --> 00:30:05,154
+Thank you so much.
+
+399
+00:30:05,460 --> 00:30:07,197
+You've been with us the whole way through.
+
+400
+00:30:07,460 --> 00:30:09,373
+The Vampire Survivor soundtrack.
+
+401
+00:30:10,300 --> 00:30:11,719
+It's like 10 out of 10.
+
+402
+00:30:11,760 --> 00:30:13,177
+It was three bucks.
+
+403
+00:30:13,440 --> 00:30:14,139
+It was three dollars.
+
+404
+00:30:14,160 --> 00:30:14,760
+Thank you.
+
+405
+00:30:14,760 --> 00:30:14,960
+Merci.
+
+406
+00:30:14,960 --> 00:30:16,101
+Merci beaucoup.
+
+407
+00:30:23,830 --> 00:30:24,330
+Alright, no.
+
+408
+00:30:25,190 --> 00:30:25,699
+Congratulations.
+
+409
+00:30:26,330 --> 00:30:28,770
+Why am I acting like I'm on the team for Vampire Survivor?
+
+410
+00:30:28,790 --> 00:30:29,664
+Yeah, congratulations.
+
+411
+00:30:30,070 --> 00:30:30,890
+Yeah, but you know, our product.
+
+412
+00:30:30,890 --> 00:30:32,429
+Is Vampire Survivor nominated for anything else?
+
+413
+00:30:32,510 --> 00:30:34,212
+Because it should win, so I think it deserves it.
+
+414
+00:30:49,580 --> 00:30:50,080
+Oh, hold on.
+
+415
+00:30:50,080 --> 00:30:50,632
+What's this?
+
+416
+00:30:51,000 --> 00:30:51,500
+Wow.
+
+417
+00:31:19,660 --> 00:31:20,441
+You can do that?
+
+418
+00:31:27,770 --> 00:31:28,433
+There are tanks.
+
+419
+00:31:31,750 --> 00:31:32,471
+Gravity weapon.
+
+420
+00:31:38,480 --> 00:31:38,980
+Green.
+
+421
+00:31:51,620 --> 00:31:52,663
+I ran out of stuff to say.
+
+422
+00:31:57,920 --> 00:32:00,546
+I'm gonna get a lot of shit for this, and that's alright, but I'm just telling you how I feel.
+
+423
+00:32:02,470 --> 00:32:03,229
+I said this last year.
+
+424
+00:32:03,270 --> 00:32:04,537
+I said it the year before that.
+
+425
+00:32:06,830 --> 00:32:12,478
+I don't like bright, gloomy, neon green, purple, and pink colors.
+
+426
+00:32:13,880 --> 00:32:30,699
+know what I'm talking about it's like a certain like game engine brightness on a bright green neon lights you don't know you know you understand I'm talking about oh actually
+
+427
+00:32:41,980 --> 00:32:42,672
+Flash is clear.
+
+428
+00:32:43,100 --> 00:32:44,265
+Keep your eyes on him, people.
+
+429
+00:32:48,260 --> 00:32:49,467
+Somebody find the back entrance.
+
+430
+00:32:50,030 --> 00:32:52,449
+Best dirty movie I ever saw!
+
+431
+00:32:52,630 --> 00:32:53,333
+Oh, crap!
+
+432
+00:32:56,770 --> 00:32:58,124
+This door will not hold.
+
+433
+00:32:58,670 --> 00:32:59,737
+We must barricade it.
+
+434
+00:33:01,950 --> 00:33:03,913
+You stay here, pal.
+
+435
+00:33:13,250 --> 00:33:13,750
+See this?
+
+436
+00:33:14,770 --> 00:33:18,248
+I spent a lot of time dreaming up how I was gonna kill you with it.
+
+437
+00:33:18,630 --> 00:33:20,522
+Is that the Flash or is that a guy in a Flash costume?
+
+438
+00:33:21,830 --> 00:33:22,639
+You're mine now.
+
+439
+00:33:23,710 --> 00:33:26,053
+And you're in for a world of- Ah, shit!
+
+440
+00:33:43,970 --> 00:33:46,709
+No, the Flash is at least A tier.
+
+441
+00:33:46,870 --> 00:33:47,999
+Hey, guys.
+
+442
+00:33:49,450 --> 00:33:52,600
+We were just having a little... You hear that?
+
+443
+00:33:55,530 --> 00:33:56,372
+Please, help me.
+
+444
+00:33:59,960 --> 00:34:00,763
+Hey, Bruce.
+
+445
+00:34:04,620 --> 00:34:08,069
+Still using shadows to scare the crap out of us criminals, huh?
+
+446
+00:34:12,460 --> 00:34:13,177
+Don't sweat it.
+
+447
+00:34:13,320 --> 00:34:14,929
+Batman doesn't kill people.
+
+448
+00:34:16,920 --> 00:34:17,420
+What?
+
+449
+00:34:20,640 --> 00:34:22,250
+Are you okay?
+
+450
+00:34:23,820 --> 00:34:26,963
+Wait, why is Batman so evil?
+
+451
+00:34:34,150 --> 00:34:34,630
+Huh?
+
+452
+00:34:34,630 --> 00:34:35,761
+I am vengeance.
+
+453
+00:34:36,690 --> 00:34:37,478
+I am the night.
+
+454
+00:34:38,790 --> 00:34:39,833
+I am Batman.
+
+455
+00:34:45,570 --> 00:34:46,163
+Oh, that's right.
+
+456
+00:34:46,490 --> 00:34:51,390
+Yeah.
+
+457
+00:34:51,470 --> 00:34:53,255
+Absolute, absolute fucking legend.
+
+458
+00:34:54,840 --> 00:35:05,090
+After 30 years as the iconic voice of Batman in the Arkham video games, Batman the animated series, and countless other DC projects, actor Kevin Conroy sadly passed away last month at the age of 66.
+
+459
+00:35:05,130 --> 00:35:05,630
+He was
+
+460
+00:35:06,440 --> 00:35:08,097
+Such an iconic voice.
+
+461
+00:35:08,380 --> 00:35:12,480
+He was so amazing in the Arkham games, and I know we're all going to miss him dearly.
+
+462
+00:35:12,580 --> 00:35:13,140
+He was Batman.
+
+463
+00:35:13,140 --> 00:35:24,750
+Tonight, we can share that he will return to Rocksteady's Arkhamverse one final time to play Batman in Suicide Squad, Kill the Justice League, when the game releases on May 26th of next year.
+
+464
+00:35:24,830 --> 00:35:25,330
+That's cool.
+
+465
+00:35:26,410 --> 00:35:30,165
+We're going to miss you, Kevin.
+
+466
+00:35:31,410 --> 00:35:37,810
+Now, as we think about the next phase of our industry, it's important to recognize those who represent the bright, bold, and inclusive future of gaming.
+
+467
+00:35:37,830 --> 00:35:41,520
+That's why we have our Game Awards Future Class presented by Old Spice.
+
+468
+00:35:41,540 --> 00:35:46,320
+And tonight, over 75 members of the class from the past two years are here in the audience.
+
+469
+00:35:46,380 --> 00:35:47,004
+Hello, guys.
+
+470
+00:35:49,180 --> 00:35:54,009
+And this week, we inducted the 2022 class of 50 new members.
+
+471
+00:35:54,310 --> 00:35:56,227
+You can read about them at tgafutureclass.com.
+
+472
+00:35:56,610 --> 00:36:04,077
+And right now, meet one of this year's new members, a chemist turned game dev at Intersloth, who also happens to be a street dancer.
+
+473
+00:36:07,180 --> 00:36:07,974
+I'm Mick Meunier.
+
+474
+00:36:08,300 --> 00:36:13,748
+I'm the lead backend programmer on Among Us, and I'm a street dancer named Dr. Robotnik.
+
+475
+00:36:14,990 --> 00:36:26,279
+I was looking at the movement of NPCs in video games and realized that we as animation dancers have the unique ability to show the body control, the robotics.
+
+476
+00:36:26,920 --> 00:36:27,444
+We have...
+
+477
+00:36:29,880 --> 00:36:33,779
+Ability to bend time and reality among us among us is just still lighting.
+
+478
+00:36:33,960 --> 00:36:41,069
+I think there's a lot of potential I don't think a lot of people thought that among us was gonna be still sticking around this I Didn't
+
+479
+00:36:59,570 --> 00:37:00,298
+Where's your facecam?
+
+480
+00:37:00,500 --> 00:37:01,490
+It's right here.
+
+481
+00:37:02,420 --> 00:37:06,089
+Anytime there's a full video on the screen, I put it off.
+
+482
+00:37:10,360 --> 00:37:13,344
+Anytime there's a full video, I usually go and take the facecam off.
+
+483
+00:37:25,680 --> 00:37:42,879
+Xbox game pass whatever the Xbox game pass I can't even say the word it's sick game pass is sick from the studio who spent two years recreating their own game recreate studio presents
+
+484
+00:37:50,220 --> 00:37:51,596
+Oh my god, this is so cute.
+
+485
+00:37:51,980 --> 00:37:53,228
+Can you teach me how to play this game?
+
+486
+00:37:53,450 --> 00:37:55,154
+Wow.
+
+487
+00:37:57,920 --> 00:38:01,679
+Prepare your friends for a cute and relaxing Animal Crossing-like experience.
+
+488
+00:38:01,980 --> 00:38:02,860
+Animal Crossing-like?
+
+489
+00:38:02,860 --> 00:38:05,579
+That doesn't happen in Animal Crossing.
+
+490
+00:38:05,680 --> 00:38:06,180
+What the heck?
+
+491
+00:38:06,660 --> 00:38:07,513
+What's going on?
+
+492
+00:38:07,980 --> 00:38:11,405
+They don't hurt each other in that game?
+
+493
+00:38:22,120 --> 00:38:24,595
+A regular duck that looks like absolutely no one.
+
+494
+00:38:25,320 --> 00:38:27,876
+All of these animals have very fancy outfits.
+
+495
+00:38:28,520 --> 00:38:29,987
+An actual royal corgi.
+
+496
+00:38:30,710 --> 00:38:32,285
+An actual orange cat.
+
+497
+00:38:32,810 --> 00:38:34,304
+An actual Canada goose.
+
+498
+00:38:35,010 --> 00:38:38,305
+An actual... This is Sparta!
+
+499
+00:38:39,330 --> 00:38:40,765
+Let's interview the game producer.
+
+500
+00:38:41,250 --> 00:38:43,898
+What inspired you to make so many outfits for these cute animals?
+
+501
+00:38:44,480 --> 00:38:44,980
+Like crap.
+
+502
+00:38:46,480 --> 00:38:48,286
+Oh, I meant to say morning-
+
+503
+00:38:49,650 --> 00:38:53,085
+Join the epic battle taking place in some of the most epic places.
+
+504
+00:38:54,110 --> 00:38:55,700
+Don't try these in the human world.
+
+505
+00:38:57,150 --> 00:38:59,043
+A submarine destroying the world.
+
+506
+00:39:00,150 --> 00:39:01,636
+A freezing cold fighter jet.
+
+507
+00:39:02,640 --> 00:39:05,275
+A station where Keanu Reeves caught a dude wearing a suit.
+
+508
+00:39:06,220 --> 00:39:07,271
+A f***ing black hole.
+
+509
+00:39:08,160 --> 00:39:08,660
+Football.
+
+510
+00:39:09,780 --> 00:39:10,423
+Trebuchet.
+
+511
+00:39:11,930 --> 00:39:13,300
+Exploding basketball.
+
+512
+00:39:14,570 --> 00:39:22,839
+While the game offers various modes to encourage different styles of gameplay, but we all know that the only thing that's truly interesting is to watch your friends lose their shit.
+
+513
+00:39:23,840 --> 00:39:24,577
+Oh, I forgot.
+
+514
+00:39:24,720 --> 00:39:26,291
+There are lots of weapons.
+
+515
+00:39:27,460 --> 00:39:28,430
+Very realistic.
+
+516
+00:39:29,340 --> 00:39:31,867
+John Wick really needs to learn how to use this.
+
+517
+00:39:33,070 --> 00:39:35,165
+And the final and biggest feature of the game.
+
+518
+00:39:35,790 --> 00:39:36,769
+Butt scratching.
+
+519
+00:39:36,830 --> 00:39:37,330
+Party.
+
+520
+00:39:37,850 --> 00:39:38,642
+Party Animals.
+
+521
+00:39:39,190 --> 00:39:40,108
+Play with your friends.
+
+522
+00:39:40,190 --> 00:39:40,690
+Steam and Xbox.
+
+523
+00:39:40,690 --> 00:39:41,190
+Coming 2023.
+
+524
+00:39:44,060 --> 00:39:45,534
+What the fuck is a tier 3 swear?
+
+525
+00:39:46,200 --> 00:39:46,440
+Is it?
+
+526
+00:39:46,440 --> 00:39:55,080
+Stop swearing.
+
+527
+00:39:55,280 --> 00:39:56,082
+I'm not.
+
+528
+00:39:58,630 --> 00:40:03,268
+If I swear in the next 10 minutes, I will... Nothing.
+
+529
+00:40:03,830 --> 00:40:06,305
+It'll just be kind of humorous for a few moments.
+
+530
+00:40:07,150 --> 00:40:07,650
+Okay.
+
+531
+00:40:08,130 --> 00:40:08,630
+10 minutes.
+
+532
+00:40:14,010 --> 00:40:16,608
+And I'm talking even tier one swears.
+
+533
+00:40:16,950 --> 00:40:18,357
+Like, damn it.
+
+534
+00:40:19,000 --> 00:40:19,500
+Okay.
+
+535
+00:40:19,800 --> 00:40:20,220
+That's right.
+
+536
+00:40:20,220 --> 00:40:21,696
+The Last of Us is officially starting now.
+
+537
+00:40:22,120 --> 00:40:22,580
+10 minutes.
+
+538
+00:40:22,580 --> 00:40:27,560
+March 3rd and later in the show, the cast of The Last of Us show from HBO will be with us to present an award.
+
+539
+00:40:27,680 --> 00:40:33,069
+But now to present best adaptation, please welcome the host of TGA opening act, Sydney Goodman.
+
+540
+00:40:39,840 --> 00:40:40,406
+What was this award?
+
+541
+00:40:41,680 --> 00:40:42,188
+I didn't hear it.
+
+542
+00:40:42,920 --> 00:40:44,100
+I mean, I heard it, but I didn't process it.
+
+543
+00:40:44,100 --> 00:40:50,029
+What was it?
+
+544
+00:40:50,730 --> 00:40:51,390
+It's adaptation.
+
+545
+00:40:51,390 --> 00:40:51,490
+Okay.
+
+546
+00:40:51,490 --> 00:40:51,970
+Adaptation.
+
+547
+00:40:51,970 --> 00:40:52,210
+Oh, okay.
+
+548
+00:40:52,210 --> 00:40:52,710
+Okay.
+
+549
+00:41:07,110 --> 00:41:07,755
+Alright, what do you got?
+
+550
+00:41:09,950 --> 00:41:10,547
+I don't want to vote.
+
+551
+00:41:10,650 --> 00:41:12,110
+Okay.
+
+552
+00:41:12,130 --> 00:41:12,420
+Okay.
+
+553
+00:41:12,420 --> 00:41:13,602
+I didn't see that one.
+
+554
+00:41:36,680 --> 00:41:37,808
+I mean, it's going to have to be.
+
+555
+00:41:39,340 --> 00:41:40,317
+Oh, the misery.
+
+556
+00:41:40,520 --> 00:41:43,434
+And the game award for best adaptation goes to... It's probably going to be Oh, the Misery.
+
+557
+00:41:44,540 --> 00:41:45,798
+Arcane League of Legends.
+
+558
+00:41:45,940 --> 00:41:46,440
+Play it.
+
+559
+00:41:47,380 --> 00:41:47,880
+Yes!
+
+560
+00:41:49,540 --> 00:41:51,470
+Every single person is my enemy.
+
+561
+00:41:53,580 --> 00:41:54,630
+Oh, the treachery.
+
+562
+00:41:55,720 --> 00:41:58,535
+Every single person wants to be my enemy.
+
+563
+00:41:59,360 --> 00:42:00,146
+My enemy.
+
+564
+00:42:01,860 --> 00:42:02,360
+Wow.
+
+565
+00:42:03,240 --> 00:42:07,970
+I mean, it's an incredible honor to, you know, be awarded by the video game community.
+
+566
+00:42:08,130 --> 00:42:11,489
+You know, we're all, we're gamers at heart who built this.
+
+567
+00:42:11,710 --> 00:42:15,166
+And it's been a long, long journey getting here.
+
+568
+00:42:16,010 --> 00:42:19,507
+Definitely like to thank... Guys, I've seen the first two episodes, okay?
+
+569
+00:42:20,110 --> 00:42:21,626
+You see in every frame of the show.
+
+570
+00:42:21,990 --> 00:42:22,629
+I got to finish it.
+
+571
+00:42:22,670 --> 00:42:25,162
+Netflix has been a wonderful partner, of course.
+
+572
+00:42:26,730 --> 00:42:30,536
+Of course, Riot for believing in us, to Mark, Sean, and Brandon.
+
+573
+00:42:33,200 --> 00:42:39,100
+It's just been an incredible ride, and I can't thank you enough.
+
+574
+00:42:39,180 --> 00:42:40,410
+So once again, thank you.
+
+575
+00:42:41,640 --> 00:42:42,140
+Maybe three?
+
+576
+00:42:43,480 --> 00:42:43,980
+I don't remember.
+
+577
+00:42:44,200 --> 00:42:45,391
+I saw the first two or three episodes.
+
+578
+00:42:46,440 --> 00:42:46,800
+I liked it.
+
+579
+00:42:46,800 --> 00:42:47,772
+I thought it was good.
+
+580
+00:42:48,480 --> 00:42:49,559
+Didn't sit down and watch it again.
+
+581
+00:42:49,600 --> 00:42:50,100
+Oh my goodness.
+
+582
+00:43:03,380 --> 00:43:31,049
+a new look at cyberpunk's phantom too many expansion and the first gameplay raw gameplay footage of tekken 8 there's lots more game awards to come and that means lots more Steam Decks to give away but now it's time for the world premiere of a long-awaited game Final Fantasy 16 Final Fantasy 17 Final Fantasy 18 what at what point are they gonna get to Final Fantasy like 50. Final Fantasy colon retirement
+
+583
+00:43:33,850 --> 00:43:43,843
+Alright, I'll shut up.
+
+584
+00:43:50,160 --> 00:43:51,800
+What is this long awaited?
+
+585
+00:43:51,840 --> 00:43:58,747
+The order is gone.
+
+586
+00:44:01,190 --> 00:44:02,179
+I was betrayed.
+
+587
+00:44:03,350 --> 00:44:05,898
+By the one I trusted Star Wars.
+
+588
+00:44:09,690 --> 00:44:11,589
+I will not be imprisoned again.
+
+589
+00:44:11,670 --> 00:44:14,469
+It's cool, but I didn't.
+
+590
+00:44:14,610 --> 00:44:17,230
+Didn't the first one come out like a year and a half ago, like two years ago?
+
+591
+00:44:17,250 --> 00:44:19,409
+I think that's that long.
+
+592
+00:44:19,470 --> 00:44:20,749
+There's not really long awaited.
+
+593
+00:44:20,790 --> 00:44:22,021
+It's pretty.
+
+594
+00:44:23,010 --> 00:44:25,293
+He is a pretty normal amount of time to wait for a sequel.
+
+595
+00:44:41,070 --> 00:44:55,810
+remind our friend here why his god are supposed to be dead you can do two after all we've done the empire has only grown stronger
+
+596
+00:45:13,110 --> 00:45:15,500
+What the fuck was that?
+
+597
+00:45:17,710 --> 00:45:18,880
+What was that?
+
+598
+00:45:19,970 --> 00:45:22,133
+That just took me out Hope survives
+
+599
+00:45:49,110 --> 00:45:49,905
+I tried to time it.
+
+600
+00:45:50,190 --> 00:45:50,991
+I tried to get it right.
+
+601
+00:45:56,100 --> 00:45:58,168
+Wait, what the hell?
+
+602
+00:46:01,100 --> 00:46:01,744
+Is that Jeff?
+
+603
+00:46:04,740 --> 00:46:05,753
+Jeff, put that thing down.
+
+604
+00:46:06,320 --> 00:46:08,318
+Oh, no, it's not.
+
+605
+00:46:08,540 --> 00:46:09,040
+Okay.
+
+606
+00:46:14,650 --> 00:46:17,244
+It's an incredible honor to wield this lightsaber again.
+
+607
+00:46:18,450 --> 00:46:26,890
+And I think I can speak for everybody at Respawn, EA, and Lucasfilm when I say how incredibly excited we are to show our work on Jedi Survivor.
+
+608
+00:46:27,030 --> 00:46:27,666
+Good if I'm up there.
+
+609
+00:46:27,810 --> 00:46:29,349
+I had the chance to play the game recently.
+
+610
+00:46:29,390 --> 00:46:30,601
+Just spin around with it, you know?
+
+611
+00:46:31,590 --> 00:46:32,868
+Swing, swing, swing, dash.
+
+612
+00:46:33,010 --> 00:46:34,550
+Put the hand out like this, you know what I mean?
+
+613
+00:46:34,550 --> 00:46:35,084
+Put the hand out.
+
+614
+00:46:35,330 --> 00:46:36,863
+Oh, I would be going.
+
+615
+00:46:37,670 --> 00:46:38,593
+I'd be swinging it around.
+
+616
+00:46:40,800 --> 00:46:45,649
+And I've just got to say that I am so incredibly lucky to be a part of this incredible project.
+
+617
+00:46:46,330 --> 00:46:48,126
+And it's really something extraordinary.
+
+618
+00:46:48,550 --> 00:46:52,578
+So we'll see you all in a galaxy far, far away, March 17th.
+
+619
+00:46:53,580 --> 00:46:56,124
+And until then, may the force be with you.
+
+620
+00:46:59,650 --> 00:47:01,408
+Oh, you got to be like above your head.
+
+621
+00:47:01,650 --> 00:47:04,248
+Even if you don't know how to do it, they'll put sound effects in.
+
+622
+00:47:04,490 --> 00:47:04,990
+Ooh, come on.
+
+623
+00:47:05,150 --> 00:47:06,352
+What is it?
+
+624
+00:47:38,270 --> 00:47:38,793
+Oh, okay.
+
+625
+00:47:41,470 --> 00:47:41,970
+Alright.
+
+626
+00:47:43,740 --> 00:47:44,421
+This game is awesome.
+
+627
+00:48:03,090 --> 00:48:03,979
+I wonder if it's a similar game.
+
+628
+00:48:04,990 --> 00:48:05,553
+Looks like it could be.
+
+629
+00:48:09,050 --> 00:48:09,550
+Looks like it.
+
+630
+00:48:23,620 --> 00:48:24,601
+What is going on here?
+
+631
+00:48:46,170 --> 00:48:48,453
+By the way, this is just level 1-1.
+
+632
+00:48:54,580 --> 00:48:55,341
+Good luck, gamers.
+
+633
+00:49:06,690 --> 00:49:07,393
+Earth Blade.
+
+634
+00:49:09,300 --> 00:49:09,800
+Alright.
+
+635
+00:49:09,960 --> 00:49:10,360
+Alright.
+
+636
+00:49:10,360 --> 00:49:11,309
+That seems like a pretty good.
+
+637
+00:49:12,380 --> 00:49:13,020
+Celeste was awesome.
+
+638
+00:49:13,020 --> 00:49:14,942
+That was like probably one of the better games that came out that year.
+
+639
+00:49:20,730 --> 00:49:21,396
+I have a dream.
+
+640
+00:49:23,010 --> 00:49:24,078
+It starts in the desert.
+
+641
+00:49:25,610 --> 00:49:27,075
+You cling to life.
+
+642
+00:49:28,400 --> 00:49:29,148
+You find others.
+
+643
+00:49:30,300 --> 00:49:30,800
+Friends.
+
+644
+00:49:31,160 --> 00:49:31,260
+2024.
+
+645
+00:49:31,180 --> 00:49:33,336
+That's a while.
+
+646
+00:49:33,820 --> 00:49:36,364
+Dry, dirty streets of civilization.
+
+647
+00:49:40,090 --> 00:49:44,523
+In the ancient halls of the testing stations, you find answers.
+
+648
+00:49:46,910 --> 00:49:50,182
+You seek the secrets of the ever shifting sands.
+
+649
+00:49:52,570 --> 00:49:53,070
+Spice.
+
+650
+00:49:53,240 --> 00:49:53,740
+Oh.
+
+651
+00:49:54,240 --> 00:49:58,005
+Was it open world?
+
+652
+00:50:12,960 --> 00:50:16,334
+You do all of these things in my dreams, sleeper.
+
+653
+00:50:17,880 --> 00:50:22,648
+I am terrified of what happens when you awaken.
+
+654
+00:50:23,590 --> 00:50:24,050
+What is this?
+
+655
+00:50:24,050 --> 00:50:25,203
+Is this Dune?
+
+656
+00:50:25,850 --> 00:50:26,809
+I've never seen Dune.
+
+657
+00:50:26,850 --> 00:50:27,629
+I've never seen the original.
+
+658
+00:50:27,690 --> 00:50:30,205
+Guys, I don't take in any media.
+
+659
+00:50:31,150 --> 00:50:34,535
+I just watch the same Fullmetal Alchemist intro a thousand times and then go to bed.
+
+660
+00:50:37,740 --> 00:50:39,013
+I don't... Should I be excited about that?
+
+661
+00:50:39,700 --> 00:50:40,226
+It seems pretty cool.
+
+662
+00:50:41,480 --> 00:50:41,980
+People love it.
+
+663
+00:50:42,460 --> 00:50:45,338
+That was your first in-engine look at Dune Awakening.
+
+664
+00:50:45,700 --> 00:50:50,819
+Tonight, all the major gaming platforms are offering special discounts and offers on TGA nominees.
+
+665
+00:50:51,100 --> 00:50:58,250
+You can check out the Game Awards sale across Steam, Xbox, PlayStation, Epic Store, and special offers on nominees on the Nintendo eShop.
+
+666
+00:50:58,330 --> 00:50:59,168
+And that's not all.
+
+667
+00:50:59,270 --> 00:51:06,689
+In celebration of TGA, you can also play free demos of many upcoming games across Steam, Xbox, and for the first time, PlayStation.
+
+668
+00:51:07,130 --> 00:51:11,679
+And right now, we're excited to share news about a playable demo going live tonight on PlayStation.
+
+669
+00:51:12,220 --> 00:51:13,472
+Whoa, I don't have that.
+
+670
+00:51:14,380 --> 00:51:15,379
+I don't give a shit.
+
+671
+00:51:15,440 --> 00:51:16,580
+Look how cool this is.
+
+672
+00:51:16,580 --> 00:51:17,179
+Whatever, I don't care.
+
+673
+00:51:17,200 --> 00:51:17,700
+This is fun.
+
+674
+00:51:47,510 --> 00:51:49,550
+This is magical powers and cool stuff like that.
+
+675
+00:51:49,590 --> 00:51:53,776
+This looks cool.
+
+676
+00:52:08,150 --> 00:52:09,372
+End this once and for all.
+
+677
+00:52:18,990 --> 00:52:19,490
+Cool.
+
+678
+00:52:20,790 --> 00:52:22,729
+It's available right now on the PlayStation Store.
+
+679
+00:52:22,790 --> 00:52:25,602
+If you have a PlayStation.
+
+680
+00:52:27,310 --> 00:52:27,855
+It's on Xbox.
+
+681
+00:52:29,510 --> 00:52:30,773
+Let's come on Xbox today.
+
+682
+00:52:34,020 --> 00:52:34,813
+We already saw this, nevermind.
+
+683
+00:52:35,240 --> 00:52:35,981
+We saw this card.
+
+684
+00:52:47,050 --> 00:52:48,298
+Your favorite controller?
+
+685
+00:52:50,350 --> 00:52:52,087
+My favorite controller is the Super Nintendo.
+
+686
+00:52:52,450 --> 00:52:53,733
+I don't know what you mean by that.
+
+687
+00:53:01,230 --> 00:53:03,586
+Our indie partners bring a whole world of fun.
+
+688
+00:53:04,170 --> 00:53:06,746
+They spend new life into familiar faces.
+
+689
+00:53:07,490 --> 00:53:09,009
+Keep players on their toes.
+
+690
+00:53:09,070 --> 00:53:11,827
+Put dance battles front and center.
+
+691
+00:53:12,350 --> 00:53:16,699
+Challenge us to aim higher and create secrets destined to be discovered.
+
+692
+00:53:17,280 --> 00:53:19,517
+All from the eyes of a captive audience.
+
+693
+00:53:19,940 --> 00:53:21,239
+So here's a big thanks.
+
+694
+00:53:21,320 --> 00:53:24,472
+We can't wait to see where the fun takes you next.
+
+695
+00:53:26,600 --> 00:53:30,617
+Yes, you are consuming probably 200 to 300 advertisements over the course of these two or three hours.
+
+696
+00:53:31,440 --> 00:53:32,259
+The whole thing is an ad.
+
+697
+00:53:32,300 --> 00:53:33,623
+I thought that said Pornhub.
+
+698
+00:53:37,530 --> 00:53:38,289
+It's like, oh, the Pornhub app.
+
+699
+00:53:38,310 --> 00:53:38,730
+Oh, it's so simple.
+
+700
+00:53:38,730 --> 00:53:39,050
+It's so easy.
+
+701
+00:53:39,050 --> 00:53:39,930
+I was like, why is this Pornhub?
+
+702
+00:53:39,930 --> 00:53:40,491
+The Pornhub app.
+
+703
+00:54:13,900 --> 00:54:14,220
+What's this?
+
+704
+00:54:14,220 --> 00:54:17,319
+I played this game on my iPad.
+
+705
+00:54:17,400 --> 00:54:18,694
+Or I want to say two or three hours.
+
+706
+00:54:19,280 --> 00:54:20,040
+I was so overwhelmed.
+
+707
+00:54:20,040 --> 00:54:25,469
+I remember sitting there lying down on my back.
+
+708
+00:54:25,790 --> 00:54:26,250
+Like this.
+
+709
+00:54:26,250 --> 00:54:27,151
+Just being like...
+
+710
+00:54:41,930 --> 00:54:42,788
+many things to do.
+
+711
+00:54:42,910 --> 00:54:43,622
+I don't know.
+
+712
+00:54:44,110 --> 00:54:45,630
+There's too many pop-ups.
+
+713
+00:54:45,650 --> 00:54:46,843
+There's too many things happening.
+
+714
+00:54:47,430 --> 00:54:50,045
+I have 40 sub-menus.
+
+715
+00:54:51,010 --> 00:54:51,713
+What do I do?
+
+716
+00:54:53,040 --> 00:54:53,644
+This looks so fun.
+
+717
+00:54:55,780 --> 00:54:56,738
+There's so many things to do.
+
+718
+00:54:56,820 --> 00:54:57,457
+I just got overwhelmed.
+
+719
+00:54:57,560 --> 00:54:58,097
+I was like, I can't.
+
+720
+00:54:58,180 --> 00:54:59,747
+It's just too much for me to even look at.
+
+721
+00:55:02,900 --> 00:55:03,400
+It was fun.
+
+722
+00:55:03,480 --> 00:55:06,929
+I remember just walking around and doing electricity moves and stuff.
+
+723
+00:55:07,250 --> 00:55:08,630
+It was like, oh, this is kind of fun.
+
+724
+00:55:08,630 --> 00:55:09,491
+I was so overwhelmed.
+
+725
+00:55:18,700 --> 00:55:20,787
+Vampire Survivors is on iOS now?
+
+726
+00:55:21,890 --> 00:55:22,390
+Pretty sick.
+
+727
+00:55:33,180 --> 00:55:35,256
+That was literally the Marvel snap music.
+
+728
+00:55:35,760 --> 00:55:37,098
+And don't ask me why I know that.
+
+729
+00:55:37,280 --> 00:55:38,960
+That was the Marvel snap music.
+
+730
+00:55:39,000 --> 00:55:39,460
+I played it.
+
+731
+00:55:39,460 --> 00:55:39,600
+Okay.
+
+732
+00:55:39,600 --> 00:55:40,100
+Get ready.
+
+733
+00:55:40,240 --> 00:55:41,602
+You don't say get ready if it's not something huge.
+
+734
+00:56:13,250 --> 00:56:15,473
+Is it Death Stranding?
+
+735
+00:56:42,610 --> 00:56:52,643
+It's a Strand-type game.
+
+736
+00:57:13,490 --> 00:57:28,170
+Why do I feel like Kojima would make a game that's just like a 500 million piece puzzle and he just releases it.
+
+737
+00:57:36,660 --> 00:57:38,824
+It's on like PS5 store for free.
+
+738
+00:57:42,390 --> 00:57:44,011
+And everyone just has to do it at the same time.
+
+739
+00:57:56,820 --> 00:57:59,964
+And when it's completed, it unlocks the trailer for this game.
+
+740
+00:58:05,570 --> 00:58:07,571
+And it might take 40 years for us to finish it.
+
+741
+00:58:20,260 --> 00:58:20,760
+Don't worry.
+
+742
+00:58:21,000 --> 00:58:22,905
+It's okay.
+
+743
+00:58:24,930 --> 00:58:25,430
+Dark Souls 2.
+
+744
+00:58:26,030 --> 00:58:28,069
+No one should have to suffer such loss.
+
+745
+00:58:28,210 --> 00:58:28,754
+The worst one.
+
+746
+00:58:30,990 --> 00:58:33,028
+You know, I meant it when I said I understand.
+
+747
+00:58:33,270 --> 00:58:34,988
+Sorry, I just like pissed people off for no reason.
+
+748
+00:58:35,230 --> 00:58:38,094
+What is that?
+
+749
+00:59:04,260 --> 00:59:05,846
+No, this is not a SCORN-type game.
+
+750
+00:59:06,710 --> 00:59:07,597
+Although, kinda.
+
+751
+00:59:09,110 --> 00:59:09,610
+Kinda.
+
+752
+00:59:15,390 --> 00:59:18,177
+It's time for you to hit the road and start a new journey.
+
+753
+00:59:23,510 --> 00:59:26,377
+It wasn't the UCA that made the final decision.
+
+754
+00:59:27,660 --> 00:59:31,269
+It was APAC, a private corporation.
+
+755
+00:59:35,600 --> 00:59:37,903
+What is going on?
+
+756
+01:00:02,400 --> 01:00:10,450
+Everyone, please join me in welcoming back to the Game Awards a true legend, Mr. Hideo Kojima!
+
+757
+01:00:10,490 --> 01:00:12,503
+He just comes out with a t-shirt gun.
+
+758
+01:00:13,650 --> 01:00:20,679
+People are like just clambering to try to get it.
+
+759
+01:00:29,450 --> 01:00:30,441
+Aki, great to see you.
+
+760
+01:00:31,250 --> 01:00:34,167
+Well, Mr. Kojima, it's been three years you're on this stage with us.
+
+761
+01:00:34,710 --> 01:00:39,147
+In 2019, where you won Best Game Direction, DS2 has been announced.
+
+762
+01:00:39,870 --> 01:00:40,648
+What can you tell us?
+
+763
+01:00:40,730 --> 01:00:41,990
+How is it going to be different than DS1?
+
+764
+01:00:42,010 --> 01:00:47,559
+Well, I can't tell you the details yet, but there are a lot of surprising tricks in the game.
+
+765
+01:00:48,060 --> 01:00:51,673
+There are hidden hints in the trailer, so you can discuss them with everyone.
+
+766
+01:00:53,620 --> 01:01:01,709
+I can't really be specific right now, but you've just seen the trailer, and I've put a lot of things inside, so I want you guys to talk about it and find details in it.
+
+767
+01:01:03,090 --> 01:01:03,590
+Good luck.
+
+768
+01:01:03,750 --> 01:01:04,250
+Alright.
+
+769
+01:01:05,110 --> 01:01:07,329
+Well, I know we have some of the tasks for the game.
+
+770
+01:01:07,390 --> 01:01:10,168
+This is a 600 million piece puzzle on a QR code in there.
+
+771
+01:01:10,410 --> 01:01:10,910
+Go find it.
+
+772
+01:01:12,140 --> 01:01:13,218
+Troy is here as well.
+
+773
+01:01:13,320 --> 01:01:14,137
+We heard him there.
+
+774
+01:01:14,300 --> 01:01:14,805
+Hello, Troy.
+
+775
+01:01:16,160 --> 01:01:19,639
+We're so excited about this collaboration you have with an amazing cast.
+
+776
+01:01:19,900 --> 01:01:21,375
+I wanted to ask you the story of this game.
+
+777
+01:01:21,900 --> 01:01:25,120
+How has the pandemic and what we've been through, how has that impacted your storytelling?
+
+778
+01:01:25,120 --> 01:01:27,282
+That's the cube from Peter Molyneux, yeah.
+
+779
+01:01:37,690 --> 01:01:46,659
+Well, I had the story written before the pandemic, but after experiencing the pandemic, I just rewrote the whole thing, the story from scratch.
+
+780
+01:01:47,280 --> 01:01:51,346
+I also didn't want to predict any more future, so I rewrote it.
+
+781
+01:02:00,140 --> 01:02:02,619
+Alright, Mr. Kojima, it's always such a pleasure having you here.
+
+782
+01:02:02,760 --> 01:02:05,400
+I wanted to ask, generally, what's next for you as a creator?
+
+783
+01:02:05,400 --> 01:02:08,080
+I know we have our fun podcast we do, what else have you got planned?
+
+784
+01:02:08,080 --> 01:02:12,120
+We are currently working on the DS2, but there is one more game we are working on right now.
+
+785
+01:02:12,120 --> 01:02:16,670
+We are experimenting with the game, and we are working on the video as well, so please look forward to it.
+
+786
+01:02:21,480 --> 01:02:30,470
+Well, yes, I'm doing the DS2 right now, and also one other title that's completely new, I'm kind of experimenting at the moment, and also other visual projects I'm still working on.
+
+787
+01:02:30,790 --> 01:02:32,624
+So I'll hope to reveal it soon.
+
+788
+01:02:33,490 --> 01:02:34,517
+Translating?
+
+789
+01:02:36,250 --> 01:02:36,984
+It's such a skill.
+
+790
+01:02:37,290 --> 01:02:40,204
+I'm thinking about this right now.
+
+791
+01:02:41,510 --> 01:02:43,543
+If you told me in English...
+
+792
+01:02:44,650 --> 01:02:46,769
+four or five full sentences and said, say it again.
+
+793
+01:02:46,870 --> 01:02:48,300
+I'd go, hey, what the fuck did you even say?
+
+794
+01:02:48,300 --> 01:02:48,939
+I'd be like, you, I can't.
+
+795
+01:02:48,960 --> 01:02:49,400
+It's hard to do.
+
+796
+01:02:49,400 --> 01:02:49,860
+I'll try it.
+
+797
+01:02:49,860 --> 01:02:50,280
+Okay, I'll try it.
+
+798
+01:02:50,280 --> 01:02:50,480
+From now.
+
+799
+01:02:50,480 --> 01:02:50,660
+Ready?
+
+800
+01:02:50,660 --> 01:02:51,160
+Right now.
+
+801
+01:03:12,850 --> 01:03:17,700
+There's something here is a new pair of shoes.
+
+802
+01:03:17,860 --> 01:03:18,360
+What did he say?
+
+803
+01:03:18,600 --> 01:03:21,539
+Here is a new thing to present.
+
+804
+01:03:21,760 --> 01:03:22,160
+I don't know.
+
+805
+01:03:22,160 --> 01:03:22,520
+I don't remember.
+
+806
+01:03:22,520 --> 01:03:23,819
+Good one.
+
+807
+01:03:23,900 --> 01:03:25,282
+I'll try it after.
+
+808
+01:03:44,420 --> 01:04:08,720
+you don't get it do you all you are is angry all of avium is crumbling apart you don't win in ever war you help us win this I'll know you're ready but didn't they just say you can't win you don't win here if you help us win what did I miss that
+
+809
+01:04:27,400 --> 01:04:27,959
+Okay, I'm going to try.
+
+810
+01:04:27,980 --> 01:04:30,060
+I'm going to try to say what... Okay.
+
+811
+01:04:30,100 --> 01:04:31,480
+When Jeff is back on stage, I will try to do it.
+
+812
+01:04:31,480 --> 01:04:31,980
+I will try.
+
+813
+01:04:42,100 --> 01:04:47,978
+As an actor, I'm drawn towards stories, but I think that's true of all of us, especially those who pick up a controller.
+
+814
+01:04:48,620 --> 01:04:52,529
+Narrative in games is a slippery thing because there's no single way to tell a story.
+
+815
+01:04:53,130 --> 01:04:56,286
+The beginning, middle and end may not even happen in that order.
+
+816
+01:04:57,050 --> 01:04:59,386
+And for each of us, there may be different outcomes altogether.
+
+817
+01:05:00,050 --> 01:05:05,328
+But to be truly invested in a game story is to step away and feel as if you've lived another life.
+
+818
+01:05:06,050 --> 01:05:08,155
+These are the nominees for Best Narrative.
+
+819
+01:05:10,340 --> 01:05:11,351
+Our best narrative.
+
+820
+01:05:12,100 --> 01:05:13,520
+This game was fucking crazy.
+
+821
+01:05:13,540 --> 01:05:15,936
+I forgot to talk to you guys about this.
+
+822
+01:05:16,540 --> 01:05:19,284
+It should be that one.
+
+823
+01:05:39,860 --> 01:05:40,618
+That game was insane.
+
+824
+01:05:40,680 --> 01:05:41,460
+It's that one.
+
+825
+01:05:41,460 --> 01:05:47,255
+And the game award for best narrative goes to... God of War Ragnarok.
+
+826
+01:05:49,100 --> 01:05:52,016
+Immortality was actually a crazy experience.
+
+827
+01:05:52,700 --> 01:05:53,912
+I forgot to tell you about it.
+
+828
+01:05:54,660 --> 01:06:01,090
+It actually was a really terrifying, strange, weird, wild experience.
+
+829
+01:06:01,150 --> 01:06:02,328
+I forgot to tell you about it.
+
+830
+01:06:02,450 --> 01:06:02,950
+Whatever.
+
+831
+01:06:03,010 --> 01:06:03,510
+I lost.
+
+832
+01:06:13,610 --> 01:06:14,309
+Why didn't you stream it?
+
+833
+01:06:14,330 --> 01:06:18,138
+I don't know, because I... I felt like just sitting on the couch.
+
+834
+01:06:19,380 --> 01:06:20,499
+Put a camera on your couch then!
+
+835
+01:06:20,560 --> 01:06:24,973
+There are so many people, a lot of them over there, who should be on this stage with me right now.
+
+836
+01:06:27,420 --> 01:06:29,400
+So much goes into the telling of a story.
+
+837
+01:06:29,400 --> 01:06:30,633
+I just screamed at you, I'm sorry, by the way.
+
+838
+01:06:31,240 --> 01:06:42,816
+From writers, animators, cine artists, level and technical designers, artists, QA programmers, audio, music...
+
+839
+01:06:45,660 --> 01:06:47,579
+It's not just what's on the page.
+
+840
+01:06:47,720 --> 01:06:53,056
+Obviously, our incredible cast, they elevate everything that we do put on the page.
+
+841
+01:06:54,320 --> 01:06:56,592
+I'm honored to accept this on their behalf.
+
+842
+01:06:58,000 --> 01:07:03,368
+I want to thank PlayStation, Scott, Herman,
+
+843
+01:07:04,590 --> 01:07:13,970
+I want to thank, oh God, our SMS IT and facilities, the heavy lifting they had to do when we all had to shift to work from home.
+
+844
+01:07:14,030 --> 01:07:15,010
+That's incredible.
+
+845
+01:07:15,030 --> 01:07:15,950
+What's on the floor behind you?
+
+846
+01:07:15,950 --> 01:07:17,069
+They're still supporting us now.
+
+847
+01:07:17,130 --> 01:07:19,117
+It's one of Otto's toys.
+
+848
+01:07:22,450 --> 01:07:24,410
+I'm grateful to be here.
+
+849
+01:07:24,450 --> 01:07:25,686
+I'm grateful for your support.
+
+850
+01:07:25,950 --> 01:07:30,117
+All the nominees in this category, you all have my undying respect.
+
+851
+01:07:31,940 --> 01:07:38,593
+I also want to thank, obviously, Yumi, Corey, and our captain, Eric Williams.
+
+852
+01:07:42,300 --> 01:07:50,269
+Rich and I, after Gloria stepped aside for this one, Rich and I couldn't have asked for a more supportive and incredible creative partner.
+
+853
+01:07:51,050 --> 01:07:53,938
+And we're grateful for you every single day.
+
+854
+01:07:54,860 --> 01:07:55,954
+Oh, I'm sorry.
+
+855
+01:07:56,400 --> 01:08:03,728
+I also want to thank our families who went from having to see us in the morning and at night to having to see us all day every day.
+
+856
+01:08:05,870 --> 01:08:06,650
+Why did you throw it?
+
+857
+01:08:06,650 --> 01:08:08,361
+That's a burden I wouldn't wish for on anyone.
+
+858
+01:08:09,790 --> 01:08:13,408
+My wife, Suzanne, my son, James, thank you very much.
+
+859
+01:08:13,770 --> 01:08:16,270
+I love you, and I'll see you later.
+
+860
+01:08:16,270 --> 01:08:18,987
+Immortality actually is cracked out.
+
+861
+01:08:19,510 --> 01:08:20,137
+It's cracked out.
+
+862
+01:08:20,460 --> 01:08:23,239
+If you have an opportunity to play it, don't look up anything.
+
+863
+01:08:23,380 --> 01:08:23,951
+Don't do anything.
+
+864
+01:08:24,440 --> 01:08:24,978
+Don't do anything.
+
+865
+01:08:25,040 --> 01:08:25,540
+Just play it.
+
+866
+01:08:25,960 --> 01:08:26,757
+And just enjoy it.
+
+867
+01:08:26,920 --> 01:08:30,179
+Don't fucking type it into Reddit to see like, oh, what do other people say about this?
+
+868
+01:08:30,320 --> 01:08:30,820
+Don't do it.
+
+869
+01:08:32,620 --> 01:08:33,503
+Just play it.
+
+870
+01:08:35,270 --> 01:08:36,808
+I know you're gonna look it up.
+
+871
+01:08:36,950 --> 01:08:40,567
+You're gonna go, why did Jerma say immortality was a good game?
+
+872
+01:08:41,170 --> 01:08:42,039
+Don't look, don't say that.
+
+873
+01:08:43,010 --> 01:08:43,510
+Just play it.
+
+874
+01:08:48,830 --> 01:08:49,330
+Jin.
+
+875
+01:09:02,750 --> 01:09:07,236
+I used to love Tekken.
+
+876
+01:09:18,920 --> 01:09:25,447
+I remember back in the day I used to just mash every button and it was fun.
+
+877
+01:09:27,950 --> 01:09:33,219
+You would accidentally chain three or four moves together and your friend would go, dude, that was pretty good.
+
+878
+01:09:33,820 --> 01:09:34,830
+You're like, yeah, I know.
+
+879
+01:09:35,800 --> 01:09:36,391
+I know.
+
+880
+01:09:36,920 --> 01:09:37,420
+I play.
+
+881
+01:09:39,700 --> 01:09:43,997
+A lot of old Tekken was just each person was hitting as many button inputs as possible.
+
+882
+01:09:44,660 --> 01:09:46,267
+And whoever pressed it more times won.
+
+883
+01:09:49,320 --> 01:09:52,107
+That's at least what I remember when I was like, I don't know, like 14, 15.
+
+884
+01:09:53,590 --> 01:09:54,572
+I don't know when it came out.
+
+885
+01:09:57,540 --> 01:09:58,547
+Are you always this talkative?
+
+886
+01:10:00,400 --> 01:10:01,380
+It's hard to shut me up.
+
+887
+01:10:01,380 --> 01:10:02,095
+I never shut the fuck up.
+
+888
+01:10:02,340 --> 01:10:02,700
+I'm sorry.
+
+889
+01:10:02,700 --> 01:10:03,200
+Yeah, yup.
+
+890
+01:10:20,890 --> 01:10:23,799
+Here are the nominees for Best VR AR Game.
+
+891
+01:10:24,220 --> 01:10:30,240
+After The Fall, Among Us VR, Bone Lab, Moss Book 2, and Red Matter 2.
+
+892
+01:10:30,240 --> 01:10:31,077
+Alright, it's Nod.
+
+893
+01:10:31,220 --> 01:10:34,070
+And the game award goes to Moss Book 2.
+
+894
+01:10:34,130 --> 01:10:35,325
+Congratulations.
+
+895
+01:10:35,770 --> 01:10:36,270
+Is that good?
+
+896
+01:10:37,190 --> 01:10:48,639
+Next, the nominees for Best Sim Strategy Game, Dune Spice Wars, Mario and Rabbids Sparks of Hope, Total War Warhammer 3, Two Point Campus, and Victoria 3.
+
+897
+01:10:49,680 --> 01:10:53,877
+And the Game Award this year goes to Mario and Rabbids Sparks of Hope.
+
+898
+01:10:54,480 --> 01:10:55,308
+Congratulations.
+
+899
+01:10:56,620 --> 01:11:04,417
+Here are the nominees for Best Community Support presented by Discord, Apex Legends, Destiny 2, Final Fantasy XIV,
+
+900
+01:11:05,660 --> 01:11:06,839
+No Man's Sky.
+
+901
+01:11:06,880 --> 01:11:07,480
+What a story.
+
+902
+01:11:07,480 --> 01:11:09,142
+How many things did you say?
+
+903
+01:11:32,710 --> 01:11:38,139
+It's a roguelike RPG crafting survival horror game.
+
+904
+01:11:38,500 --> 01:11:38,880
+What was it?
+
+905
+01:11:38,880 --> 01:11:40,062
+Are there any genres they didn't say?
+
+906
+01:12:06,990 --> 01:12:07,560
+First person.
+
+907
+01:12:08,170 --> 01:12:09,129
+Well, that looked first person.
+
+908
+01:12:09,170 --> 01:12:11,815
+The magical network of portals has collapsed.
+
+909
+01:12:14,780 --> 01:12:19,415
+Your people are cast asunder beyond the frontiers of your reality.
+
+910
+01:12:21,100 --> 01:12:29,388
+Realms alive with monstrous beasts, eldritch creatures, and dangers of which you cannot conceive.
+
+911
+01:12:32,150 --> 01:12:36,205
+You must gather your wits, craft whatsoever you require.
+
+912
+01:12:37,470 --> 01:12:39,077
+and build a life in the realms.
+
+913
+01:12:41,990 --> 01:12:49,380
+Uncover the secrets of Realm Cards and venture deeper into the unknown.
+
+914
+01:13:01,770 --> 01:13:02,270
+What?
+
+915
+01:13:04,070 --> 01:13:05,865
+I'm actually very interested now.
+
+916
+01:13:06,410 --> 01:13:09,653
+Your path forward is winding and full of terrors.
+
+917
+01:13:17,800 --> 01:13:18,608
+Save yourself.
+
+918
+01:13:19,940 --> 01:13:21,089
+Survive the realms.
+
+919
+01:13:22,560 --> 01:13:24,746
+And rebuild all that has been lost.
+
+920
+01:13:29,560 --> 01:13:31,915
+I don't know what the hell this is, but it looked cool.
+
+921
+01:13:32,740 --> 01:13:33,683
+We'll see when it comes out.
+
+922
+01:13:38,480 --> 01:13:41,969
+Tonight in celebration of the Game Awards, Verizon has a special offer.
+
+923
+01:13:42,270 --> 01:13:44,630
+Buy an Xbox Series S from Verizon.
+
+924
+01:13:44,650 --> 01:13:46,006
+You'll get a free controller.
+
+925
+01:13:46,310 --> 01:13:54,567
+Scan the QR code below to pick up an Xbox Series S and follow Average Jonas on Instagram at average underscore Jonas for more fun details.
+
+926
+01:13:56,230 --> 01:13:56,730
+Wait, what?
+
+927
+01:13:58,510 --> 01:13:59,010
+Free shit?
+
+928
+01:14:05,310 --> 01:14:30,190
+What we find ourselves now at the beginning free controller before leaving our place of comfort before being tried and tested We can feel it this game pass yeah Pure anticipation game pass is pretty good waiting to be shattered And everything unknown
+
+929
+01:14:33,410 --> 01:14:35,156
+I know you're gonna bad chest me, that's fine.
+
+930
+01:14:36,120 --> 01:14:36,540
+It's good.
+
+931
+01:14:36,540 --> 01:14:40,312
+I have been nothing but happy with game passing.
+
+932
+01:14:42,760 --> 01:14:44,371
+They put some good shit on there.
+
+933
+01:14:45,620 --> 01:14:46,120
+Stuff.
+
+934
+01:14:46,150 --> 01:14:47,000
+And here's another thing.
+
+935
+01:14:47,910 --> 01:14:48,410
+Excuse me.
+
+936
+01:14:49,710 --> 01:14:50,981
+Being able to play with the cloud.
+
+937
+01:14:52,070 --> 01:14:52,981
+Sometimes, I'm telling you.
+
+938
+01:14:53,750 --> 01:14:55,587
+I will just open up a game on the cloud.
+
+939
+01:14:55,930 --> 01:14:56,984
+And I've never heard of it before.
+
+940
+01:14:57,390 --> 01:14:58,749
+I might close it in fucking 10 minutes.
+
+941
+01:14:58,810 --> 01:15:00,500
+I might close it in 5 minutes.
+
+942
+01:15:00,560 --> 01:15:02,075
+Oh, this wasn't for me.
+
+943
+01:15:02,540 --> 01:15:03,874
+But cool that I could play it though and try it.
+
+944
+01:15:04,500 --> 01:15:05,000
+Move on.
+
+945
+01:15:06,060 --> 01:15:07,493
+Sometimes I play a game for 10-12 hours.
+
+946
+01:15:08,320 --> 01:15:08,820
+Play the whole thing.
+
+947
+01:15:08,840 --> 01:15:09,747
+Through the cloud.
+
+948
+01:15:11,300 --> 01:15:12,182
+Don't even have to install it.
+
+949
+01:15:16,790 --> 01:15:18,274
+with everything in front of us.
+
+950
+01:15:20,320 --> 01:15:22,511
+Infinite new worlds to explore.
+
+951
+01:15:24,460 --> 01:15:24,960
+It's good.
+
+952
+01:15:26,200 --> 01:15:28,578
+I'm not gonna, you know, make anything up here.
+
+953
+01:15:28,800 --> 01:15:29,300
+It's good.
+
+954
+01:15:30,910 --> 01:15:33,725
+And I'm telling you Xbox, Xbox shit the bed.
+
+955
+01:15:34,570 --> 01:15:35,237
+Last generation.
+
+956
+01:15:36,530 --> 01:15:38,487
+They actually shit the bed like it was horrible.
+
+957
+01:15:38,830 --> 01:15:40,300
+The Xbox One I thought was terrible.
+
+958
+01:15:41,830 --> 01:15:43,204
+They're doing good things now.
+
+959
+01:15:43,810 --> 01:15:48,770
+Once I get a couple of days under my belt of not vaping, I'm just going to feel better mentally.
+
+960
+01:15:48,830 --> 01:15:50,059
+Today definitely was hard.
+
+961
+01:15:50,240 --> 01:15:54,680
+I started vaping nicotine again because of the stressful events.
+
+962
+01:15:54,760 --> 01:15:56,540
+I thought it was helping, but then I clicked.
+
+963
+01:15:56,540 --> 01:15:57,580
+I'm talking about video games.
+
+964
+01:15:57,580 --> 01:15:58,937
+It just made me feel way worse.
+
+965
+01:15:59,180 --> 01:16:01,920
+I'm talking about gaming and peripherals and hardware.
+
+966
+01:16:01,960 --> 01:16:06,409
+What I'm currently thinking about quitting vaping nicotine is don't be afraid to talk to someone.
+
+967
+01:16:06,650 --> 01:16:11,628
+And if you don't have a support system, this is quitting can be there for you so you don't feel alone.
+
+968
+01:16:12,330 --> 01:16:13,679
+I've got the Samsung 990 Pro series.
+
+969
+01:16:15,210 --> 01:16:15,941
+Shall we get started then?
+
+970
+01:16:16,570 --> 01:16:17,148
+What are those?
+
+971
+01:16:17,210 --> 01:16:18,744
+This speed exceeds all expectations.
+
+972
+01:16:19,370 --> 01:16:20,588
+Reading speeds are 40% quicker than before.
+
+973
+01:16:20,710 --> 01:16:21,210
+What are they?
+
+974
+01:16:21,410 --> 01:16:22,534
+And writing speeds are 55% faster.
+
+975
+01:16:24,460 --> 01:16:25,679
+Through the in-house control... Car drive?
+
+976
+01:16:25,760 --> 01:16:27,579
+The per watt performance has improved up to 50%.
+
+977
+01:16:27,720 --> 01:16:30,037
+The 990 Pro's... What is it?
+
+978
+01:16:30,440 --> 01:16:31,076
+The flash drive?
+
+979
+01:16:31,220 --> 01:16:32,254
+Playing computer games?
+
+980
+01:16:32,680 --> 01:16:33,301
+Obviously the best.
+
+981
+01:16:42,790 --> 01:16:43,820
+They're not vapes.
+
+982
+01:16:44,950 --> 01:16:46,205
+They're not vape pens.
+
+983
+01:16:46,670 --> 01:16:56,340
+From tonight until the end of December, you can get an exclusive chance for 10% off of the Samsung 990 Pro SSD at Samsung.com slash US to enhance your gaming experience.
+
+984
+01:16:56,620 --> 01:16:58,972
+The code is 990PROTGA22.
+
+985
+01:17:00,420 --> 01:17:03,359
+Alright, our next presenters are absolute legends.
+
+986
+01:17:03,520 --> 01:17:08,429
+They attended the very first Game Awards where we honored them with our first Industry Icon Award.
+
+987
+01:17:08,890 --> 01:17:10,489
+They founded Sierra Online.
+
+988
+01:17:10,550 --> 01:17:13,750
+They brought us Half-Life, King's Quest, and hundreds of other titles.
+
+989
+01:17:13,830 --> 01:17:16,989
+And this show, my career in gaming would not exist without them.
+
+990
+01:17:17,090 --> 01:17:22,799
+Their latest game, their back-making games, which we're excited about, is called Colossal Cave, and it launches January 19th.
+
+991
+01:17:23,780 --> 01:17:29,479
+Everyone, please join me in welcoming to the Game Awards Ken and Roberta Williams.
+
+992
+01:17:29,640 --> 01:17:30,519
+Those were tiny.
+
+993
+01:17:30,580 --> 01:17:30,820
+Wow.
+
+994
+01:17:30,820 --> 01:17:39,909
+They're actually kind of cool.
+
+995
+01:17:40,710 --> 01:17:41,949
+They're M.2 SSDs.
+
+996
+01:17:42,010 --> 01:17:43,689
+Yeah, I have a regular SSD.
+
+997
+01:17:43,750 --> 01:17:44,648
+It's not huge, but it's big.
+
+998
+01:17:44,730 --> 01:17:54,886
+When we first started making games many, many years ago, we knew the potential was there to achieve almost anything, even to change the world.
+
+999
+01:17:57,350 --> 01:18:09,599
+We're honored to be back here to present the award for Games for Impact, which recognizes games that change the way people think and feel about the world.
+
+1000
+01:18:10,520 --> 01:18:11,924
+Here are the nominees.
+
+1001
+01:18:14,170 --> 01:18:15,287
+Games for Impact.
+
+1002
+01:18:15,470 --> 01:18:21,880
+I swear it won't happen again.
+
+1003
+01:18:22,160 --> 01:18:23,894
+I just want to know that we can make it through this.
+
+1004
+01:18:24,620 --> 01:18:26,449
+Every cycle, you take your chances.
+
+1005
+01:18:26,770 --> 01:18:27,673
+Wake up, sleeper.
+
+1006
+01:18:33,330 --> 01:18:35,612
+It's hard not to drift into the past.
+
+1007
+01:18:43,540 --> 01:18:51,090
+And the Game Award for Games for Impact goes to... As Dusk Falls.
+
+1008
+01:18:58,680 --> 01:19:00,033
+I think this is on Game Pass.
+
+1009
+01:19:00,720 --> 01:19:06,510
+And I remember, I remember getting it, I remember opening it, and I remember being, I was really high, and I like, I just, I don't know.
+
+1010
+01:19:06,690 --> 01:19:10,798
+It was like a choose your path kind of game, like choose your own adventure type stuff.
+
+1011
+01:19:11,960 --> 01:19:13,203
+And I was like, I don't think I'm ready for this.
+
+1012
+01:19:21,880 --> 01:19:22,391
+But I was high.
+
+1013
+01:19:22,840 --> 01:19:25,779
+I don't... Sometimes I take a little bit of... You know what?
+
+1014
+01:19:25,900 --> 01:19:27,888
+We don't have to... Thank you so much.
+
+1015
+01:19:28,350 --> 01:19:28,850
+Alright, Mom.
+
+1016
+01:19:29,490 --> 01:19:30,008
+Alright, Dad.
+
+1017
+01:19:30,070 --> 01:19:30,570
+But...
+
+1018
+01:19:31,650 --> 01:19:45,759
+Forgot everything so let's improvise The game We made together with this amazing team Was like eight years in the making we really hoped this is important
+
+1019
+01:19:46,960 --> 01:19:57,220
+No an experience that was unique Narrative that was intense Grounded and also communal because as dust falls his multiplayer.
+
+1020
+01:19:57,400 --> 01:20:08,169
+I'll explain after I don't want to ruin the speech and approachable And so the story of us the spoils that presents, you know floats characters
+
+1021
+01:20:09,310 --> 01:20:24,368
+Normal people that struggle with their real life issues and are thrown in super intense pressure cooker situations and We hope that players would feel empathy for them and in the process would
+
+1022
+01:20:26,210 --> 01:20:30,198
+learn a little bit about their values, like reflect on what's important for them.
+
+1023
+01:20:30,940 --> 01:20:33,291
+And so super thrilled to be here tonight.
+
+1024
+01:20:35,180 --> 01:20:39,958
+It means that hopefully the game resonated with some of you.
+
+1025
+01:20:40,600 --> 01:20:42,259
+Very happy, so thankful.
+
+1026
+01:20:42,320 --> 01:20:50,078
+I want to especially thank our team, which is an amazing team at Intel, and it's the best team I've ever worked with.
+
+1027
+01:20:51,040 --> 01:20:54,476
+Microsoft for their amazing support and partnership.
+
+1028
+01:20:55,380 --> 01:20:59,956
+And my family, Clement, Joanna, and Axel, I love you, Infinity, forever.
+
+1029
+01:21:01,200 --> 01:21:01,745
+Merci beaucoup.
+
+1030
+01:21:03,380 --> 01:21:04,043
+I'll play it.
+
+1031
+01:21:05,850 --> 01:21:06,350
+That was nice.
+
+1032
+01:21:09,450 --> 01:21:09,950
+But anyways.
+
+1033
+01:21:09,950 --> 01:21:10,965
+Congratulations to Interior Knight.
+
+1034
+01:21:11,330 --> 01:21:13,349
+Baldur's Gate 3 is the next big RPG.
+
+1035
+01:21:13,450 --> 01:21:14,710
+I've got to have an opportunity to tell you this.
+
+1036
+01:21:14,730 --> 01:21:22,239
+The creators of Dfinity, Original Sin, and now the team at Larian is ready to share just when you're going to be able to join the party.
+
+1037
+01:21:22,720 --> 01:21:23,779
+Jake DM'd me.
+
+1038
+01:21:23,820 --> 01:21:25,100
+You guys know Jake, right?
+
+1039
+01:21:25,120 --> 01:21:25,580
+Community Jake.
+
+1040
+01:21:25,580 --> 01:21:26,284
+You've seen him before.
+
+1041
+01:21:27,410 --> 01:21:32,245
+Said, dude, you literally have that SSD in your fucking computer right now.
+
+1042
+01:21:33,730 --> 01:21:37,763
+We must all cure ourselves of the entire cult of the absolute.
+
+1043
+01:21:39,750 --> 01:21:41,056
+We have to raise people like you.
+
+1044
+01:21:41,840 --> 01:21:43,911
+People with parasites in their brains.
+
+1045
+01:21:45,560 --> 01:21:47,103
+All the way here from Baldur's Gate.
+
+1046
+01:21:50,270 --> 01:21:52,634
+You may just be the godsend we've been praying for.
+
+1047
+01:21:55,980 --> 01:21:56,889
+You're the same as me.
+
+1048
+01:21:57,920 --> 01:21:59,818
+You have a mind flayer tadpole in your brain.
+
+1049
+01:21:59,980 --> 01:22:00,480
+What is that?
+
+1050
+01:22:00,620 --> 01:22:01,211
+What is this thing?
+
+1051
+01:22:01,680 --> 01:22:02,569
+Is it a vape pen?
+
+1052
+01:22:03,620 --> 01:22:04,975
+Is it a flash drive?
+
+1053
+01:22:05,460 --> 01:22:05,960
+I own it.
+
+1054
+01:22:06,320 --> 01:22:07,598
+It's in the room right now.
+
+1055
+01:22:07,740 --> 01:22:08,316
+It's in the room.
+
+1056
+01:22:08,440 --> 01:22:08,940
+Alright.
+
+1057
+01:22:13,160 --> 01:22:13,660
+Who am I?
+
+1058
+01:22:14,490 --> 01:22:17,367
+Your only chance of survival.
+
+1059
+01:22:17,830 --> 01:22:20,046
+You want to play the hero so badly?
+
+1060
+01:22:20,650 --> 01:22:21,150
+Fine.
+
+1061
+01:22:21,210 --> 01:22:24,626
+Let's make this interesting.
+
+1062
+01:22:25,430 --> 01:22:37,586
+We fight, we die, and we just hope that when our time comes, there is someone else to take our place.
+
+1063
+01:22:46,400 --> 01:22:47,179
+Alder's Gate 3.
+
+1064
+01:22:47,200 --> 01:22:47,580
+Okay.
+
+1065
+01:22:47,580 --> 01:22:48,080
+What?
+
+1066
+01:23:17,660 --> 01:23:18,160
+Cool.
+
+1067
+01:23:33,930 --> 01:23:34,290
+Cool.
+
+1068
+01:23:34,290 --> 01:23:35,047
+Looks amazing.
+
+1069
+01:23:35,170 --> 01:23:38,890
+I'm here with Joe Madd, legendary comic artist and CEO of Airship Syndicate.
+
+1070
+01:23:38,910 --> 01:23:39,410
+Is it top-down?
+
+1071
+01:23:39,670 --> 01:23:41,986
+Joe, tonight you have a new title to announce, right?
+
+1072
+01:23:42,490 --> 01:23:42,990
+We do.
+
+1073
+01:23:43,150 --> 01:23:47,189
+A few months ago, we announced that we were partnered with Digital Extreme.
+
+1074
+01:23:47,430 --> 01:23:49,119
+Yes, because those games were awesome.
+
+1075
+01:23:49,320 --> 01:23:51,295
+Just a huge success over the last 10 years.
+
+1076
+01:23:51,920 --> 01:24:01,839
+And now we're going to leverage their expertise on our new game, which is a character-based online action RPG set in a brand new fantasy world.
+
+1077
+01:24:02,160 --> 01:24:03,134
+And we're super excited.
+
+1078
+01:24:03,560 --> 01:24:04,680
+I think there's a little bit more.
+
+1079
+01:24:04,700 --> 01:24:06,209
+You've got another partner to talk about, too.
+
+1080
+01:24:06,310 --> 01:24:06,810
+We do.
+
+1081
+01:24:06,890 --> 01:24:12,388
+Another partner has come on board to support us and help us reach even more players around the world.
+
+1082
+01:24:13,030 --> 01:24:15,908
+And you'll be able to play it a lot sooner than you might think.
+
+1083
+01:24:16,190 --> 01:24:16,866
+Okay.
+
+1084
+01:24:17,030 --> 01:24:19,590
+Well, let's take a look at the official announcement, the world premiere.
+
+1085
+01:24:19,610 --> 01:24:20,110
+Here we go.
+
+1086
+01:24:20,110 --> 01:24:20,832
+Thanks.
+
+1087
+01:24:29,270 --> 01:24:29,770
+The Gloom.
+
+1088
+01:24:31,560 --> 01:24:33,249
+Its arrival brought chaos.
+
+1089
+01:24:35,160 --> 01:24:37,225
+But we found a way to control it.
+
+1090
+01:24:43,140 --> 01:24:44,542
+We choose the path.
+
+1091
+01:24:49,690 --> 01:24:51,118
+We face the danger.
+
+1092
+01:24:53,290 --> 01:24:55,308
+We control the chaos.
+
+1093
+01:24:55,590 --> 01:24:56,178
+Is Baldur's Gate 3?
+
+1094
+01:24:57,110 --> 01:24:57,978
+No, no, this is a different game.
+
+1095
+01:24:58,220 --> 01:24:59,376
+I'm sorry.
+
+1096
+01:24:59,700 --> 01:25:00,222
+I was looking at you.
+
+1097
+01:25:06,280 --> 01:25:08,471
+We've all walked many paths.
+
+1098
+01:25:10,360 --> 01:25:12,112
+Sharpened many blades.
+
+1099
+01:25:13,200 --> 01:25:14,063
+Played a few tricks.
+
+1100
+01:25:16,110 --> 01:25:17,515
+Crushed a few skulls.
+
+1101
+01:25:21,290 --> 01:25:23,583
+But now, we fight as one.
+
+1102
+01:25:24,790 --> 01:25:26,793
+We are Wayfinders.
+
+1103
+01:25:40,560 --> 01:25:43,204
+Loot loot.
+
+1104
+01:25:56,530 --> 01:25:57,231
+Okay.
+
+1105
+01:26:04,440 --> 01:26:26,718
+what was the name of that uh what's the name of the game with the people floating around with the umbrellas I want to remember that I need to remember that one what's it called okay nightingale alright I gotta remember that one finally we're free
+
+1106
+01:26:32,710 --> 01:26:35,405
+We were just growing weary of each other's conversation.
+
+1107
+01:26:36,310 --> 01:26:37,318
+Lend me your strength!
+
+1108
+01:26:38,990 --> 01:26:40,227
+Don't hold this against me!
+
+1109
+01:26:40,470 --> 01:26:47,164
+I'd fight you forward to welcome you together.
+
+1110
+01:26:49,890 --> 01:26:50,665
+Let's do this!
+
+1111
+01:26:50,950 --> 01:26:58,283
+I'm on a mission!
+
+1112
+01:27:01,830 --> 01:27:02,650
+I wasn't doing that to be funny.
+
+1113
+01:27:02,670 --> 01:27:03,438
+I think it just was a little low.
+
+1114
+01:27:04,710 --> 01:27:10,430
+Joining me now are Jenova Chen from That Game Company, creators of Journey in Sky, and singer-songwriter Aurora.
+
+1115
+01:27:10,550 --> 01:27:11,649
+Welcome to the Game Awards.
+
+1116
+01:27:11,730 --> 01:27:18,479
+And Aurora, right after the show tonight, you are going to be performing a virtual and free concert in Sky, is that right?
+
+1117
+01:27:19,300 --> 01:27:20,456
+Yes, and I'm so excited.
+
+1118
+01:27:20,760 --> 01:27:22,255
+I'm sorry about my voice, it's so fucked up.
+
+1119
+01:27:22,720 --> 01:27:24,714
+There's going to be a concert in the Sky?
+
+1120
+01:27:25,640 --> 01:27:26,140
+I mean, yes.
+
+1121
+01:27:27,180 --> 01:27:28,976
+It'll be perfect in the virtual concert, though, right?
+
+1122
+01:27:29,380 --> 01:27:30,830
+But tonight it will be very good, of course.
+
+1123
+01:27:32,200 --> 01:27:35,900
+So tell us, this is an amazing collaboration working with Genova and the team.
+
+1124
+01:27:35,900 --> 01:27:36,570
+Why did you want to do this?
+
+1125
+01:27:37,200 --> 01:27:46,330
+I'm so excited about it, mostly because all of the people that are working on Sky, Children of Light and Genova, is just the best kind of people.
+
+1126
+01:27:46,410 --> 01:27:54,770
+And it feels like this project is so full of love and light and understandment of the outsiders in the world.
+
+1127
+01:27:54,830 --> 01:27:55,902
+I thought I just did something wrong.
+
+1128
+01:27:56,570 --> 01:28:00,770
+The top right was a picture in picture of this video, and I thought I broke something.
+
+1129
+01:28:00,790 --> 01:28:04,210
+Yeah, I got to experience it last week, and it really is very moving.
+
+1130
+01:28:04,210 --> 01:28:06,109
+I think it's kind of the future where virtual concerts should go.
+
+1131
+01:28:06,210 --> 01:28:09,446
+Jenova, you've always built games about connecting people, you know, relationships.
+
+1132
+01:28:10,330 --> 01:28:13,590
+I wouldn't peg you as someone that would go into the virtual concert space, but this is very special.
+
+1133
+01:28:13,670 --> 01:28:14,676
+Tell us, why did you want to do this?
+
+1134
+01:28:15,240 --> 01:28:20,609
+Yeah, I mean, historically, we always want to push the boundary of how a game can make you feel.
+
+1135
+01:28:21,310 --> 01:28:23,907
+And with our game Journey, we connect two people.
+
+1136
+01:28:24,410 --> 01:28:31,839
+But with Sky and now the upcoming concert, we want to try to see connect thousands of people together emotionally.
+
+1137
+01:28:32,360 --> 01:28:34,539
+And this is just something that I've never experienced.
+
+1138
+01:28:34,620 --> 01:28:41,329
+And to be honest, I just played it with 4,000 people this week, and I don't know what to say.
+
+1139
+01:28:41,710 --> 01:28:46,549
+So maybe we can just look at a trailer, and hopefully that will help to explain.
+
+1140
+01:28:46,890 --> 01:28:47,270
+Amazing.
+
+1141
+01:28:47,270 --> 01:28:47,787
+Let's check it out.
+
+1142
+01:28:47,890 --> 01:28:48,390
+Thanks, guys.
+
+1143
+01:28:50,030 --> 01:28:50,960
+Sky is a pretty game.
+
+1144
+01:28:50,980 --> 01:28:53,276
+From a full flower journey to Sky.
+
+1145
+01:28:53,920 --> 01:28:54,060
+What?
+
+1146
+01:28:54,060 --> 01:28:58,528
+That game company continues to push the boundary of video games' emotional potential.
+
+1147
+01:28:59,670 --> 01:29:06,319
+Can video game create a genuine human connection and bring players across the world closer, like a concert?
+
+1148
+01:29:07,300 --> 01:29:13,638
+In a real-life concert, you feel the collective energy of thousands of beautiful souls around you.
+
+1149
+01:29:14,320 --> 01:29:17,531
+You connect with the artist and their message at a personal level.
+
+1150
+01:29:20,200 --> 01:29:22,294
+We haven't felt this in any video games.
+
+1151
+01:29:23,160 --> 01:29:28,217
+And after 18 months of experimentation and development, we feel it now.
+
+1152
+01:29:29,060 --> 01:29:35,289
+We made this concert completely free so you can experience this amazing journey with your friends and loved ones.
+
+1153
+01:29:35,910 --> 01:29:40,988
+You can download on any of these platforms and take less than a minute from boot to concert.
+
+1154
+01:29:41,690 --> 01:29:46,998
+Join us for this groundbreaking moment shared by millions of players worldwide.
+
+1155
+01:29:48,620 --> 01:29:53,960
+Wasn't Journey the game where you randomly got match make and had to like take care of each other and stuff?
+
+1156
+01:29:53,960 --> 01:29:54,460
+It was incredible.
+
+1157
+01:29:54,460 --> 01:29:55,340
+It was like a crazy experience.
+
+1158
+01:29:55,340 --> 01:29:55,480
+Yeah.
+
+1159
+01:29:55,480 --> 01:29:55,800
+I played that.
+
+1160
+01:29:55,800 --> 01:29:56,300
+At PUBG?
+
+1161
+01:30:29,060 --> 01:30:30,122
+Google, what the fuck are you doing?
+
+1162
+01:30:34,590 --> 01:30:35,090
+Scary.
+
+1163
+01:30:45,440 --> 01:30:46,459
+Look, there's cars in that one.
+
+1164
+01:30:46,540 --> 01:30:48,943
+Yeah, there were cars in that one.
+
+1165
+01:31:12,310 --> 01:31:14,549
+Good afternoon, babies!
+
+1166
+01:31:14,690 --> 01:31:16,880
+We're here for another live.
+
+1167
+01:31:16,940 --> 01:31:19,080
+It all happened the opposite of what I expected.
+
+1168
+01:31:19,120 --> 01:31:20,224
+People welcomed me.
+
+1169
+01:31:22,070 --> 01:31:24,073
+Facebook Gaming.
+
+1170
+01:31:54,070 --> 01:31:54,570
+What's going on?
+
+1171
+01:31:56,470 --> 01:31:57,031
+What is this?
+
+1172
+01:32:02,780 --> 01:32:03,405
+Jeff comes out.
+
+1173
+01:32:05,160 --> 01:32:05,995
+Like, this is not a bit.
+
+1174
+01:32:06,240 --> 01:32:08,239
+Jeff has a fucking Necronomicon in his hand.
+
+1175
+01:32:08,320 --> 01:32:11,132
+He's like... Everyone's like, what's going on?
+
+1176
+01:32:13,140 --> 01:32:13,640
+What's happening?
+
+1177
+01:32:22,120 --> 01:32:23,056
+Did that say Diab?
+
+1178
+01:32:23,260 --> 01:32:24,260
+What did it say?
+
+1179
+01:32:24,280 --> 01:32:25,960
+I couldn't read it.
+
+1180
+01:32:25,960 --> 01:32:27,016
+What did it say?
+
+1181
+01:32:27,260 --> 01:32:28,313
+YOLO!
+
+1182
+01:32:28,860 --> 01:32:29,581
+What did it say?
+
+1183
+01:32:49,870 --> 01:33:03,045
+I don't need a introduction I've been gone cause I've been on this road too long you know I get too caught up in a moment muppet is gonna be in this act you don't know that
+
+1184
+01:33:09,060 --> 01:33:10,739
+Why did they bleep the squares before?
+
+1185
+01:33:10,820 --> 01:33:15,626
+The more that you have, the more that they take.
+
+1186
+01:33:35,860 --> 01:33:37,673
+Is this a new trailer for Diablo 4?
+
+1187
+01:33:38,660 --> 01:33:39,275
+Alright, alright.
+
+1188
+01:33:39,460 --> 01:33:40,359
+Everybody settle down.
+
+1189
+01:33:40,400 --> 01:33:42,722
+This is make or break it for me here.
+
+1190
+01:33:51,290 --> 01:33:51,790
+Ow.
+
+1191
+01:33:52,250 --> 01:33:53,152
+Ow.
+
+1192
+01:34:03,070 --> 01:34:04,353
+No, it's not going to be a card game.
+
+1193
+01:34:06,920 --> 01:34:07,421
+Exusia.
+
+1194
+01:34:58,450 --> 01:35:02,916
+May we fight true in his holy name.
+
+1195
+01:35:35,460 --> 01:35:36,842
+That's really efficient, actually.
+
+1196
+01:35:41,230 --> 01:35:41,730
+Whoa.
+
+1197
+01:35:45,330 --> 01:35:46,311
+That's a good tactic.
+
+1198
+01:36:15,330 --> 01:36:17,032
+Okay.
+
+1199
+01:36:32,070 --> 01:36:37,610
+Wow, Diablo 4 and Halsey are just getting started on their collaboration leading up to the launch.
+
+1200
+01:36:37,750 --> 01:36:41,310
+More from Diablo and Halsey next year, but wasn't that incredible?
+
+1201
+01:36:41,390 --> 01:36:42,385
+Thank you so much, Halsey.
+
+1202
+01:36:42,690 --> 01:36:43,848
+I want to see a skill tree.
+
+1203
+01:36:43,950 --> 01:36:45,009
+Okay, no, that's not funny.
+
+1204
+01:36:45,070 --> 01:36:45,570
+I'm done.
+
+1205
+01:36:46,170 --> 01:36:50,688
+In the category of best sports racing game, the nominees are F1 22, FIFA 23, NBA 2K 23.
+
+1206
+01:36:51,090 --> 01:36:53,638
+I actually want to see the skill tree though.
+
+1207
+01:36:54,300 --> 01:36:56,828
+I want to see that full skill tree.
+
+1208
+01:37:00,480 --> 01:37:01,379
+Gran Turismo 7.
+
+1209
+01:37:01,420 --> 01:37:03,092
+Congratulations.
+
+1210
+01:37:04,180 --> 01:37:06,876
+Here are your nominees for Best Multiplayer Game.
+
+1211
+01:37:07,460 --> 01:37:16,997
+Call of Duty Modern Warfare 2, MultiVersus, Overwatch 2, Splatoon 3, and TMNT Shredder's Revenge.
+
+1212
+01:37:18,680 --> 01:37:21,770
+And the Game Award goes to Splatoon 3.
+
+1213
+01:37:21,870 --> 01:37:22,350
+Alright.
+
+1214
+01:37:22,350 --> 01:37:22,850
+Okay.
+
+1215
+01:37:22,990 --> 01:37:23,490
+Alright.
+
+1216
+01:37:23,550 --> 01:37:24,510
+Okay.
+
+1217
+01:37:24,510 --> 01:37:24,930
+Alright.
+
+1218
+01:37:24,930 --> 01:37:25,485
+That's good.
+
+1219
+01:37:25,690 --> 01:37:28,024
+Now the nominees for Best Audio Design.
+
+1220
+01:37:28,910 --> 01:37:29,979
+COD Modern Warfare 2.
+
+1221
+01:37:31,230 --> 01:37:31,875
+Elden Ring.
+
+1222
+01:37:32,520 --> 01:37:33,799
+God of War Ragnarok.
+
+1223
+01:37:33,860 --> 01:37:35,353
+Elden Ring was so good.
+
+1224
+01:37:36,120 --> 01:37:36,620
+Sound effects.
+
+1225
+01:37:36,620 --> 01:37:37,771
+Horizon Forbidden West.
+
+1226
+01:37:38,740 --> 01:37:43,237
+And this Game Award goes to God of War Ragnarok.
+
+1227
+01:37:44,180 --> 01:37:44,680
+Yeah, alright.
+
+1228
+01:37:44,700 --> 01:37:45,180
+It's good.
+
+1229
+01:37:45,180 --> 01:37:46,640
+Oh, shit.
+
+1230
+01:37:46,660 --> 01:37:47,260
+Oh, shit!
+
+1231
+01:37:47,260 --> 01:37:47,660
+Oh, wow.
+
+1232
+01:37:47,660 --> 01:37:48,160
+Good shit.
+
+1233
+01:37:48,540 --> 01:37:49,201
+Deserved.
+
+1234
+01:38:12,870 --> 01:38:25,319
+Final Fantasy 16, Hogwarts Legacy, Resident Evil 4, Starfield, and The Legend of Zelda Tears of the Kingdom.
+
+1235
+01:38:27,480 --> 01:38:33,640
+Maybe a fan favorite, but the game award goes to The Legend of Zelda Tears of the Kingdom.
+
+1236
+01:38:33,720 --> 01:38:34,970
+That's not the one that I said.
+
+1237
+01:38:36,140 --> 01:38:41,565
+Congratulations to all our winners so far, and now it's time for another world premiere.
+
+1238
+01:38:46,070 --> 01:38:47,047
+Congrats to Ludwig, man.
+
+1239
+01:38:47,250 --> 01:38:47,791
+That's awesome.
+
+1240
+01:38:56,680 --> 01:38:57,180
+What's this?
+
+1241
+01:39:26,960 --> 01:39:27,460
+Is this DLC?
+
+1242
+01:39:27,540 --> 01:39:30,704
+Come on, we gotta hear it.
+
+1243
+01:39:49,410 --> 01:39:53,161
+The fallen leaves tell a story.
+
+1244
+01:39:56,550 --> 01:40:02,010
+Burning Shores will see Aloy pursue a sinister threat in the untamed wilds of Los Angeles.
+
+1245
+01:40:02,070 --> 01:40:04,886
+And yes, even the Hollywood sign isn't spared.
+
+1246
+01:40:05,590 --> 01:40:11,256
+And now please welcome the cast of The Last of Us show coming to HBO on January 15th.
+
+1247
+01:40:14,860 --> 01:40:15,720
+Like the whole cast?
+
+1248
+01:40:15,740 --> 01:40:20,546
+Is it the entire cast?
+
+1249
+01:40:32,730 --> 01:40:45,719
+Just real quick, I know that I told you guys this backstage, but just in front of everybody else, I want to let you know we've seen the show and we just love you as Joel and Ellie.
+
+1250
+01:40:46,420 --> 01:40:46,927
+Thank you.
+
+1251
+01:40:47,960 --> 01:40:48,460
+Thank you.
+
+1252
+01:40:49,140 --> 01:40:49,712
+Big fans.
+
+1253
+01:40:50,120 --> 01:40:50,620
+Big fans.
+
+1254
+01:40:51,200 --> 01:40:57,227
+So you know we are big fans of you two as well as Joel and Ellie.
+
+1255
+01:40:59,910 --> 01:41:00,525
+Oh, this is cool.
+
+1256
+01:41:00,710 --> 01:41:01,324
+Alright.
+
+1257
+01:41:01,590 --> 01:41:03,224
+This is cool.
+
+1258
+01:41:03,850 --> 01:41:05,589
+I thought they were all in the show.
+
+1259
+01:41:05,690 --> 01:41:06,484
+Wait, are they all in the show?
+
+1260
+01:41:06,830 --> 01:41:07,330
+Let's do it.
+
+1261
+01:41:09,350 --> 01:41:09,850
+Okay.
+
+1262
+01:41:11,620 --> 01:41:15,236
+We're here to present the award for best action game.
+
+1263
+01:41:16,180 --> 01:41:21,700
+Many games have action, and these are the ones that truly kick ass.
+
+1264
+01:41:21,800 --> 01:41:22,481
+This kicks ass.
+
+1265
+01:41:26,570 --> 01:41:28,418
+Here are the nominees.
+
+1266
+01:41:28,960 --> 01:41:30,399
+We got it.
+
+1267
+01:41:30,440 --> 01:41:30,940
+We nailed it.
+
+1268
+01:41:31,780 --> 01:41:32,240
+We nailed it.
+
+1269
+01:41:32,240 --> 01:41:45,978
+I haven't played it, but people tell me it was good.
+
+1270
+01:41:54,230 --> 01:41:54,969
+This was actually fun.
+
+1271
+01:41:55,010 --> 01:41:55,618
+This was very good.
+
+1272
+01:41:56,490 --> 01:41:57,616
+Highly recommend it if you haven't played it.
+
+1273
+01:42:00,490 --> 01:42:01,488
+It was a very good time.
+
+1274
+01:42:01,590 --> 01:42:06,180
+And the winner goes to... I've ruined it.
+
+1275
+01:42:06,220 --> 01:42:07,682
+Bayonetta 3!
+
+1276
+01:42:35,610 --> 01:42:36,620
+Alright, this is pretty awesome.
+
+1277
+01:42:37,730 --> 01:42:49,780
+On behalf of the development teams at Platinum Games and Nintendo that worked tirelessly on bringing Bayonetta to life for the third time, thank you so very much.
+
+1278
+01:42:50,400 --> 01:42:56,590
+It's about noon back in Japan tomorrow, and I'm sure they're watching right now, so this is for you folks.
+
+1279
+01:42:56,670 --> 01:42:57,416
+Congratulations.
+
+1280
+01:42:58,970 --> 01:42:59,693
+Oh, shit, I'm sorry.
+
+1281
+01:43:03,210 --> 01:43:09,789
+I think you all know this, but no one does action games and over-the-top action games like Platinum Games.
+
+1282
+01:43:10,210 --> 01:43:16,544
+And as you saw, they're already hard at work on their next project, so they asked me to say a few words on their behalf.
+
+1283
+01:43:19,110 --> 01:43:25,039
+With our long history of creating action games, it's a huge honor to be awarded Beck's Action Game for Bayonetta 3.
+
+1284
+01:43:26,020 --> 01:43:29,977
+We're also delighted to have been able to reveal a brand new title for the Game Awards today.
+
+1285
+01:43:30,720 --> 01:43:35,689
+We'd like to thank everyone who helped us bring the game to life, and of course, the fans of the series.
+
+1286
+01:43:36,530 --> 01:43:46,148
+With the characters just as important to the many players as gameplay, we hope you'll keep your eyes peeled for Cereza's next stories.
+
+1287
+01:43:47,150 --> 01:43:49,247
+From everyone at Platinum Games, thank you very much.
+
+1288
+01:43:49,610 --> 01:43:49,990
+Thank you.
+
+1289
+01:43:49,990 --> 01:43:52,617
+He was up there for probably 25 seconds.
+
+1290
+01:43:57,970 --> 01:44:00,189
+Congratulations to PG and Nintendo.
+
+1291
+01:44:00,270 --> 01:44:03,028
+And next, we have a trio of exciting new game announcements.
+
+1292
+01:44:03,350 --> 01:44:05,915
+First, let's head to Japan for a special announcement.
+
+1293
+01:44:14,250 --> 01:44:21,378
+In the beginning, players imagined a journey of heroism on a planet that has been in crisis for more than 1,000 years due to the spread of technology and chaos.
+
+1294
+01:44:23,500 --> 01:44:24,425
+Beyond time and space,
+
+1295
+01:44:27,340 --> 01:44:33,280
+Hello, I'm the executive producer of Bandai Namco Online Blue Protocol.
+
+1296
+01:44:33,300 --> 01:44:39,869
+I'm very happy to be able to participate in The Game Hours and introduce you to the games I've been working on with Amazon Games.
+
+1297
+01:44:49,070 --> 01:44:49,650
+I'm interested.
+
+1298
+01:44:49,650 --> 01:44:50,150
+Okay.
+
+1299
+01:44:50,190 --> 01:44:50,690
+Let's go.
+
+1300
+01:45:27,180 --> 01:45:32,344
+Do you remember what our world was before?
+
+1301
+01:45:39,210 --> 01:45:40,755
+Before the sundering.
+
+1302
+01:45:42,360 --> 01:45:42,924
+That looks pretty good.
+
+1303
+01:45:45,300 --> 01:45:46,222
+Before the war.
+
+1304
+01:45:50,370 --> 01:45:51,533
+Before the darkness.
+
+1305
+01:45:59,310 --> 01:45:59,971
+Constant conflict.
+
+1306
+01:46:26,630 --> 01:46:29,474
+There is no rest, only fireballs.
+
+1307
+01:46:52,250 --> 01:46:54,274
+Your future needs you.
+
+1308
+01:47:03,070 --> 01:47:03,611
+Looks kind of good.
+
+1309
+01:47:11,170 --> 01:47:11,670
+It's alright.
+
+1310
+01:47:12,090 --> 01:47:13,512
+I don't know what the game is.
+
+1311
+01:47:40,510 --> 01:47:41,643
+Can we see more of this game?
+
+1312
+01:47:42,190 --> 01:47:42,690
+What is this?
+
+1313
+01:47:59,560 --> 01:48:00,554
+Is it Remnant?
+
+1314
+01:48:01,000 --> 01:48:02,000
+I played a little bit of Remnant.
+
+1315
+01:48:02,000 --> 01:48:02,500
+It was pretty good.
+
+1316
+01:48:14,050 --> 01:48:14,550
+Alright.
+
+1317
+01:48:16,410 --> 01:48:17,191
+That's probably gonna be pretty fun.
+
+1318
+01:48:23,240 --> 01:48:23,950
+This ain't working.
+
+1319
+01:48:24,700 --> 01:48:25,965
+We should melt it down for ammo.
+
+1320
+01:48:29,980 --> 01:48:30,871
+And we're live.
+
+1321
+01:48:31,580 --> 01:48:32,719
+Sequencing at 17%.
+
+1322
+01:48:32,760 --> 01:48:33,622
+Loading memory core now.
+
+1323
+01:48:40,060 --> 01:48:48,091
+only the names will change and every day it seems we're wasting away
+
+1324
+01:49:05,720 --> 01:49:07,467
+I want to make a game called Constant Conflict.
+
+1325
+01:49:08,090 --> 01:49:11,689
+And even in the safe hub world, there's people just running around attacking each other.
+
+1326
+01:49:11,950 --> 01:49:14,872
+And like fireballs going off and like cars crashing into stuff.
+
+1327
+01:49:25,400 --> 01:49:26,403
+Transformers?
+
+1328
+01:49:33,100 --> 01:49:35,660
+Like, I want in cutscenes for you to be able to die.
+
+1329
+01:49:35,700 --> 01:49:36,200
+No, not QTEs.
+
+1330
+01:49:36,580 --> 01:49:42,369
+Like, you are having a conversation with another major narrative character, and there's just crazy shit happening behind you.
+
+1331
+01:49:42,990 --> 01:49:44,548
+And so it might just run into you.
+
+1332
+01:49:44,770 --> 01:49:45,471
+It's possible.
+
+1333
+01:50:08,210 --> 01:50:08,710
+Now we're going.
+
+1334
+01:50:19,100 --> 01:50:25,526
+Is the audio screwed up?
+
+1335
+01:50:29,630 --> 01:50:30,130
+We good?
+
+1336
+01:50:43,290 --> 01:50:44,123
+Oh, that was for a game.
+
+1337
+01:50:44,550 --> 01:50:45,345
+What did you think it was?
+
+1338
+01:50:45,610 --> 01:50:47,493
+I thought it was a movie or a TV show or something.
+
+1339
+01:51:16,380 --> 01:51:21,392
+The strength of your resolve is the only thing that will grant you another day.
+
+1340
+01:51:24,680 --> 01:51:25,345
+Another breath.
+
+1341
+01:51:27,520 --> 01:51:28,437
+The Game Awards?
+
+1342
+01:51:28,620 --> 01:51:30,777
+They talked about movies and TV shows.
+
+1343
+01:51:31,220 --> 01:51:34,160
+They had the whole cast of The Last of Us TV show come out.
+
+1344
+01:51:34,220 --> 01:51:36,591
+What do you mean?
+
+1345
+01:51:38,540 --> 01:51:41,583
+And soon, it will take your mind.
+
+1346
+01:51:47,970 --> 01:51:50,301
+I have found no meaning to this story.
+
+1347
+01:51:52,110 --> 01:52:01,478
+But when the end comes for you, do not yield.
+
+1348
+01:52:03,160 --> 01:52:03,921
+Emon.
+
+1349
+01:52:18,870 --> 01:52:25,190
+promising, but I'd like to see something that wasn't a full-motion video cutscene.
+
+1350
+01:52:25,190 --> 01:52:26,549
+It looked alright.
+
+1351
+01:52:26,590 --> 01:52:27,629
+I mean, I'm into it.
+
+1352
+01:52:27,690 --> 01:52:28,190
+VR, yeah.
+
+1353
+01:52:28,770 --> 01:52:31,734
+Yeah, that looks so fun, but what they don't show you...
+
+1354
+01:52:47,590 --> 01:52:56,150
+is the outside blue chaperone appearing every two seconds, the hands jiggling all over the place, and you walking into walls.
+
+1355
+01:52:56,290 --> 01:52:59,614
+And they also didn't show the character going like this every five seconds.
+
+1356
+01:53:13,390 --> 01:53:15,613
+Please welcome Keegan-Michael Key.
+
+1357
+01:53:21,020 --> 01:53:21,800
+Oh, Mario time.
+
+1358
+01:53:21,800 --> 01:53:24,700
+Pause, pause.
+
+1359
+01:53:24,700 --> 01:53:25,200
+What's happening?
+
+1360
+01:53:25,260 --> 01:53:27,658
+What happened?
+
+1361
+01:53:27,920 --> 01:53:33,248
+It is so great that we can all be here and having such a good time and celebrating tonight, right?
+
+1362
+01:53:34,290 --> 01:53:34,790
+Yes.
+
+1363
+01:53:35,890 --> 01:53:39,618
+Okay, now, alright, there is something that I would like to address.
+
+1364
+01:53:40,340 --> 01:53:47,328
+And if you guessed that it is, well, something about Toad's head,
+
+1365
+01:53:49,210 --> 01:53:49,796
+you would be right.
+
+1366
+01:53:51,110 --> 01:53:56,409
+Because I see a lot of people online saying that it's a hat, and you know what?
+
+1367
+01:53:56,830 --> 01:53:58,941
+It's not a hat, it's a cap.
+
+1368
+01:54:00,790 --> 01:54:12,638
+You see, because the cap is that top part of the mushroom that houses the spores and everything, and also, a cap... is another word for hat.
+
+1369
+01:54:14,880 --> 01:54:18,447
+I see how that, okay, I just right now saw how that could be confusing.
+
+1370
+01:54:20,150 --> 01:54:20,650
+Wow.
+
+1371
+01:54:21,690 --> 01:54:31,339
+Whether you call it a cap or a hat or a capat, I'm good with all of it because it's just part of Toad's awesomeness.
+
+1372
+01:54:32,100 --> 01:54:40,900
+So now please enjoy this clip of a few of our cracked and hatted friends in a sneak preview of their super awesome journey.
+
+1373
+01:54:40,940 --> 01:54:44,396
+The comedic timing is fucking unbelievable, by the way, so excuse you.
+
+1374
+01:54:45,300 --> 01:54:46,667
+That's a legend on stage.
+
+1375
+01:54:47,210 --> 01:54:47,729
+Excuse you.
+
+1376
+01:54:47,770 --> 01:54:52,747
+Excuse me, everybody.
+
+1377
+01:54:53,730 --> 01:54:54,283
+Coming through.
+
+1378
+01:54:54,590 --> 01:54:56,044
+Got a Big Adventure happening right now.
+
+1379
+01:54:56,630 --> 01:54:57,578
+There you go.
+
+1380
+01:54:59,010 --> 01:54:59,510
+Excuse me.
+
+1381
+01:55:00,370 --> 01:55:01,628
+Excuse me, everybody.
+
+1382
+01:55:01,770 --> 01:55:02,566
+Coming through.
+
+1383
+01:55:02,790 --> 01:55:05,827
+This guy's brother is going to die imminently.
+
+1384
+01:55:06,270 --> 01:55:07,268
+Out of the way, please.
+
+1385
+01:55:07,390 --> 01:55:08,128
+Just trying to clear a path.
+
+1386
+01:55:08,210 --> 01:55:08,743
+That's all I'm doing.
+
+1387
+01:55:09,030 --> 01:55:09,762
+He's going to be fine.
+
+1388
+01:55:10,210 --> 01:55:11,513
+Nice to see you, bud.
+
+1389
+01:55:15,240 --> 01:55:16,181
+We go
+
+1390
+01:55:44,200 --> 01:55:46,097
+Okay, so these bricks are just floating here?
+
+1391
+01:55:46,380 --> 01:55:49,030
+Just pop in this pipe and we're on our way.
+
+1392
+01:55:49,150 --> 01:55:50,688
+It's the only way to fly, man.
+
+1393
+01:55:50,850 --> 01:55:51,814
+Oh, wow.
+
+1394
+01:55:55,370 --> 01:55:56,091
+Love these pipes.
+
+1395
+01:56:09,200 --> 01:56:09,700
+Here we are.
+
+1396
+01:56:09,980 --> 01:56:10,533
+Palace doors.
+
+1397
+01:56:10,820 --> 01:56:11,761
+Big, big boom.
+
+1398
+01:56:23,870 --> 01:56:25,919
+That looks absolutely so amazing.
+
+1399
+01:56:26,080 --> 01:56:26,773
+Game time!
+
+1400
+01:56:27,140 --> 01:56:27,797
+Let's play!
+
+1401
+01:56:27,900 --> 01:56:28,400
+Let's play!
+
+1402
+01:56:28,520 --> 01:56:29,092
+Let's play!
+
+1403
+01:56:29,460 --> 01:56:30,053
+He's in the movie!
+
+1404
+01:56:30,360 --> 01:56:30,860
+Yes!
+
+1405
+01:56:30,980 --> 01:56:32,539
+I like the energy, as you can see.
+
+1406
+01:56:32,660 --> 01:56:36,040
+I'm now joined by Animal from the upcoming Muppets Mayhem.
+
+1407
+01:56:36,100 --> 01:56:36,600
+Say hi, Animal.
+
+1408
+01:56:36,620 --> 01:56:38,133
+They're recasting Chris Pratt.
+
+1409
+01:56:38,920 --> 01:56:39,420
+It's Animal.
+
+1410
+01:56:39,500 --> 01:56:41,150
+Hi, Animal.
+
+1411
+01:56:42,920 --> 01:56:43,454
+Playtime!
+
+1412
+01:56:43,660 --> 01:56:44,160
+Playtime!
+
+1413
+01:56:44,160 --> 01:56:44,620
+Playtime!
+
+1414
+01:56:44,620 --> 01:56:45,239
+Playtime!
+
+1415
+01:56:45,280 --> 01:56:46,219
+We are at the Game Awards.
+
+1416
+01:56:46,260 --> 01:56:47,599
+I love this enthusiasm, Animal.
+
+1417
+01:56:47,640 --> 01:56:49,640
+So I have to ask, what do you want to play?
+
+1418
+01:56:49,660 --> 01:56:50,710
+Do you have a certain game or?
+
+1419
+01:56:51,840 --> 01:56:52,543
+Tonnist.
+
+1420
+01:56:54,070 --> 01:56:54,709
+Elden Ring?
+
+1421
+01:56:54,750 --> 01:56:56,468
+Is that what you're trying to say?
+
+1422
+01:56:56,710 --> 01:56:59,116
+I didn't imagine you being a Soulsborne player.
+
+1423
+01:57:00,580 --> 01:57:03,143
+Do you have a favorite boss in Elden Ring?
+
+1424
+01:57:09,270 --> 01:57:12,975
+You're still thinking about her.
+
+1425
+01:57:16,080 --> 01:57:17,652
+She's pretty tough in the game.
+
+1426
+01:57:18,800 --> 01:57:24,029
+Now that I know you're such a big game fan, have you ever thought about appearing in your own game or having an animal game?
+
+1427
+01:57:24,350 --> 01:57:25,065
+Oh, yeah, yeah!
+
+1428
+01:57:25,290 --> 01:57:26,044
+Kojima!
+
+1429
+01:57:26,390 --> 01:57:27,117
+Kojima!
+
+1430
+01:57:28,550 --> 01:57:29,366
+Where Kojima?
+
+1431
+01:57:29,570 --> 01:57:30,070
+I don't know.
+
+1432
+01:57:30,150 --> 01:57:31,349
+Y'all, everyone's laughing.
+
+1433
+01:57:31,430 --> 01:57:32,722
+He's in Death Stranding 2.
+
+1434
+01:57:33,570 --> 01:57:34,462
+He's in Death Stranding 2.
+
+1435
+01:57:35,070 --> 01:57:36,083
+I'm telling you.
+
+1436
+01:57:36,650 --> 01:57:38,898
+Yeah, I guess you could.
+
+1437
+01:57:39,440 --> 01:57:42,039
+We'll talk to Hideo at the after party, see what we can make happen.
+
+1438
+01:57:42,140 --> 01:57:44,198
+There's no way Animal's not in Death Stranding 2.
+
+1439
+01:57:44,440 --> 01:57:46,358
+You had to make your own game.
+
+1440
+01:57:46,540 --> 01:57:47,306
+What would you call it?
+
+1441
+01:57:48,920 --> 01:57:52,137
+Uh... Animal Crossing!
+
+1442
+01:57:52,620 --> 01:57:53,144
+Ha ha!
+
+1443
+01:57:55,260 --> 01:57:56,379
+I think that one's taken.
+
+1444
+01:57:56,420 --> 01:57:58,320
+The Nintendo lawyers might have some issues with that.
+
+1445
+01:57:58,360 --> 01:58:00,920
+But anyways, Animal, it's great to have you here at the Game Awards.
+
+1446
+01:58:00,920 --> 01:58:01,459
+He just doesn't miss.
+
+1447
+01:58:01,480 --> 01:58:03,020
+Should we maybe give out an award now?
+
+1448
+01:58:03,020 --> 01:58:03,808
+What do you think about that?
+
+1449
+01:58:04,070 --> 01:58:04,570
+Oh, yeah.
+
+1450
+01:58:04,630 --> 01:58:05,225
+Music!
+
+1451
+01:58:05,430 --> 01:58:05,942
+Music!
+
+1452
+01:58:06,290 --> 01:58:06,903
+Music!
+
+1453
+01:58:07,250 --> 01:58:08,609
+Okay, Animal has spoken.
+
+1454
+01:58:08,710 --> 01:58:11,748
+Let's check out the nominees for Best Score and Music.
+
+1455
+01:58:12,170 --> 01:58:13,076
+Roll it!
+
+1456
+01:58:15,170 --> 01:58:16,649
+Best Score and Music.
+
+1457
+01:58:16,730 --> 01:58:17,230
+He doesn't miss.
+
+1458
+01:58:24,960 --> 01:58:27,064
+Yes, yes, yes, yes, yes, yes, yes.
+
+1459
+01:58:35,640 --> 01:58:37,199
+That's up there too, though.
+
+1460
+01:58:37,240 --> 01:58:40,224
+Who wins?
+
+1461
+01:58:45,690 --> 01:58:47,385
+Open, open, open!
+
+1462
+01:58:47,970 --> 01:58:49,904
+Okay, Animal, okay.
+
+1463
+01:58:50,690 --> 01:58:53,483
+And the game award for best score and music goes to...
+
+1464
+01:58:54,930 --> 01:58:56,371
+God of War, Ragnarok.
+
+1465
+01:59:05,700 --> 01:59:08,588
+God of War, congratulations!
+
+1466
+01:59:09,350 --> 01:59:10,755
+Congratulations!
+
+1467
+01:59:12,280 --> 01:59:13,096
+Wow, Animal.
+
+1468
+01:59:13,280 --> 01:59:14,192
+Whoa, buddy.
+
+1469
+01:59:14,740 --> 01:59:15,898
+My favorite drummer.
+
+1470
+01:59:16,000 --> 01:59:18,095
+I don't believe it.
+
+1471
+01:59:18,840 --> 01:59:20,089
+I literally don't believe it.
+
+1472
+01:59:21,580 --> 01:59:23,593
+Thank you so much, everybody.
+
+1473
+01:59:24,640 --> 01:59:28,117
+But I really gotta give a shout out to everybody at Santa Monica Studio.
+
+1474
+01:59:28,820 --> 01:59:29,320
+Corey.
+
+1475
+01:59:30,270 --> 01:59:36,947
+When you told me this story eight years ago, I was moved to tears then, and it's been a part of my life ever since.
+
+1476
+01:59:38,150 --> 01:59:42,107
+And Eric Williams, you really brought this out of me, man.
+
+1477
+01:59:42,730 --> 01:59:43,562
+Thank you so much.
+
+1478
+01:59:44,170 --> 01:59:59,019
+All the musicians, Ivor and Hozier, who is up here tonight, all the ethnic fiddle players and Hardinger fiddle and nickel harp, all these wonderful musicians from around the world also lent their beautiful performances.
+
+1479
+02:00:00,200 --> 02:00:08,770
+I just also want to say I've learned the power of simplicity, and Kratos is a man of few words, and I wanted to write him just a few notes.
+
+1480
+02:00:09,110 --> 02:00:09,790
+You knew it was going to be close.
+
+1481
+02:00:09,790 --> 02:00:19,050
+And I got to write... And if I only wrote that, I feel like the story would sort of be there.
+
+1482
+02:00:19,230 --> 02:00:20,839
+So I got to write a lot more.
+
+1483
+02:00:20,980 --> 02:00:22,259
+Thank you so much, everybody.
+
+1484
+02:00:22,320 --> 02:00:23,253
+This means the world to me.
+
+1485
+02:00:23,780 --> 02:00:24,382
+Thank you so much.
+
+1486
+02:00:29,020 --> 02:00:33,157
+Alright, I don't know why in my brain I thought he wrote this music.
+
+1487
+02:00:33,800 --> 02:00:34,300
+Did he?
+
+1488
+02:00:34,540 --> 02:00:34,880
+Wait.
+
+1489
+02:00:34,880 --> 02:00:35,840
+I'm confused.
+
+1490
+02:00:35,840 --> 02:00:36,040
+No.
+
+1491
+02:00:36,040 --> 02:00:36,640
+I'm losing my mind.
+
+1492
+02:00:36,640 --> 02:00:37,100
+What happened?
+
+1493
+02:00:37,100 --> 02:00:37,680
+I was reading chat.
+
+1494
+02:00:37,680 --> 02:00:38,641
+That was my own fault.
+
+1495
+02:00:55,270 --> 02:00:56,090
+You knew it was going to be tight.
+
+1496
+02:00:56,110 --> 02:00:59,038
+If a God of War game comes out, you know it's going to be close.
+
+1497
+02:00:59,840 --> 02:01:00,340
+Right?
+
+1498
+02:01:00,400 --> 02:01:01,282
+Every one of these categories.
+
+1499
+02:01:08,740 --> 02:01:10,628
+So, you're a banisher, eh?
+
+1500
+02:01:13,680 --> 02:01:15,552
+You want ghosts, right?
+
+1501
+02:01:16,740 --> 02:01:19,242
+You must have seen some strange things.
+
+1502
+02:01:31,290 --> 02:01:32,259
+We had our share.
+
+1503
+02:01:33,370 --> 02:01:33,870
+Yes.
+
+1504
+02:01:34,550 --> 02:01:36,175
+But I've never seen a ghost myself.
+
+1505
+02:01:37,760 --> 02:01:38,528
+But they are real.
+
+1506
+02:01:39,660 --> 02:01:40,160
+Right?
+
+1507
+02:01:48,710 --> 02:01:49,210
+So what?
+
+1508
+02:01:49,770 --> 02:01:50,749
+You track and kill him?
+
+1509
+02:01:50,810 --> 02:01:52,152
+Is that it?
+
+1510
+02:02:01,690 --> 02:02:02,331
+We banished them.
+
+1511
+02:02:16,550 --> 02:02:19,734
+I shall wish you a good hunt, then.
+
+1512
+02:02:25,420 --> 02:02:28,786
+It takes a brave man to walk these wilds alone.
+
+1513
+02:02:36,280 --> 02:02:41,426
+Okay.
+
+1514
+02:02:44,230 --> 02:02:44,814
+Alright.
+
+1515
+02:02:47,150 --> 02:02:47,650
+What do you got?
+
+1516
+02:02:47,730 --> 02:02:48,230
+Show us.
+
+1517
+02:02:53,940 --> 02:02:54,440
+Oh, no.
+
+1518
+02:02:55,540 --> 02:02:57,458
+Oh, that was... Alright.
+
+1519
+02:02:57,660 --> 02:02:58,160
+Okay.
+
+1520
+02:03:03,720 --> 02:03:05,125
+I want to see what the gameplay looks like.
+
+1521
+02:03:06,830 --> 02:03:10,141
+Against the horrors that dwell in the darkness.
+
+1522
+02:03:12,650 --> 02:03:14,088
+While we draw breath.
+
+1523
+02:03:14,290 --> 02:03:14,833
+Space Marine 2?
+
+1524
+02:03:17,770 --> 02:03:20,494
+While we stand, we fight.
+
+1525
+02:03:35,980 --> 02:03:36,480
+We
+
+1526
+02:03:37,520 --> 02:03:54,019
+are the angels of death we are the blade drawn against the endless night nothing will survive our wrath yeah wool hammer 40k is really starting to uh back into focus here
+
+1527
+02:04:32,420 --> 02:04:32,941
+Minecraft 2?
+
+1528
+02:05:23,110 --> 02:05:23,610
+PvP?
+
+1529
+02:05:38,670 --> 02:05:42,933
+No, I think it's a sort of a try again, try again, one more, one more, one more game.
+
+1530
+02:05:52,420 --> 02:05:52,920
+What?
+
+1531
+02:06:04,140 --> 02:06:04,640
+Okay.
+
+1532
+02:06:05,720 --> 02:06:08,720
+So you build a base and then say, kind of like... That was a look at Meet Your Makers.
+
+1533
+02:06:08,760 --> 02:06:09,899
+Sign up for the upcoming beta.
+
+1534
+02:06:09,940 --> 02:06:11,118
+The game launches April 4th, 2023.
+
+1535
+02:06:11,240 --> 02:06:12,275
+That could be kind of fun.
+
+1536
+02:06:12,580 --> 02:06:21,290
+All week, Twitch is celebrating What Games Week, recognizing all the games from gaming history that never got their proper due, like EA's Overblood, which was the most played game this week.
+
+1537
+02:06:21,330 --> 02:06:21,830
+It's a game from 1997.
+
+1538
+02:06:22,990 --> 02:06:25,448
+Which game saw the biggest increase in viewership over the week?
+
+1539
+02:06:25,770 --> 02:06:28,788
+According to a Twitch Twitter poll, the winner was Katamari.
+
+1540
+02:06:29,090 --> 02:06:31,308
+Alright, we've got much more game awards ahead.
+
+1541
+02:06:31,610 --> 02:06:32,430
+That's a great one.
+
+1542
+02:06:32,430 --> 02:06:33,569
+I hope he comes out with a lightsaber.
+
+1543
+02:06:33,650 --> 02:06:35,189
+Can he just take the lightsaber?
+
+1544
+02:06:35,270 --> 02:06:38,499
+I know it's like licensed, but can he just come out with a lightsaber?
+
+1545
+02:06:38,740 --> 02:06:39,040
+Please.
+
+1546
+02:06:39,040 --> 02:06:40,399
+It would be so cool.
+
+1547
+02:06:40,460 --> 02:06:41,099
+Just let him do it.
+
+1548
+02:06:41,140 --> 02:06:42,399
+Let him come out with the saber.
+
+1549
+02:06:42,440 --> 02:06:43,541
+Here's to you, Splatoon 3 community.
+
+1550
+02:07:02,960 --> 02:07:28,160
+big run is imminent team up with friends and fend off the salmon invasion this weekend what the hell was that that was jarring I feel like everything I thought my computer just turned off you wretched scum do you have any idea what blood bowl is moving
+
+1551
+02:07:33,250 --> 02:07:33,898
+Dodging.
+
+1552
+02:07:34,890 --> 02:07:35,594
+Passing.
+
+1553
+02:07:36,640 --> 02:07:38,176
+Protecting the ball carrier.
+
+1554
+02:07:38,580 --> 02:07:41,600
+And crushing the hell out of your opponent.
+
+1555
+02:07:41,660 --> 02:07:43,931
+You know, I actually heard really good things about the original here.
+
+1556
+02:07:45,640 --> 02:07:47,270
+But that's not an excuse.
+
+1557
+02:07:48,980 --> 02:07:51,217
+Blood Bowl is a demanding sport.
+
+1558
+02:07:51,560 --> 02:07:53,756
+Your opponents want your heads.
+
+1559
+02:07:54,340 --> 02:07:57,660
+And even their fans will murder you if they have the chance.
+
+1560
+02:07:57,740 --> 02:07:59,338
+Wait, people can come out from the stands?
+
+1561
+02:07:59,520 --> 02:08:00,776
+Pull yourselves together.
+
+1562
+02:08:01,140 --> 02:08:03,468
+Get out there and win me the game.
+
+1563
+02:08:04,070 --> 02:08:04,570
+That's funny.
+
+1564
+02:08:04,590 --> 02:08:08,235
+Blood Bowl three.
+
+1565
+02:08:11,760 --> 02:08:14,696
+We are at war and she's in danger.
+
+1566
+02:08:15,520 --> 02:08:17,224
+You will find her and bring her to me.
+
+1567
+02:08:19,510 --> 02:08:22,469
+The hunt's after her and we have to defend her at all costs.
+
+1568
+02:08:22,570 --> 02:08:23,499
+Witcher?
+
+1569
+02:08:24,710 --> 02:08:26,755
+Who are you?
+
+1570
+02:08:33,790 --> 02:08:35,855
+A legend cannot be killed, can it?
+
+1571
+02:08:37,960 --> 02:08:38,607
+Wait, The Witcher 3?
+
+1572
+02:08:39,800 --> 02:08:42,199
+Oh, they're doing a next-gen update.
+
+1573
+02:08:42,380 --> 02:08:42,880
+Okay.
+
+1574
+02:08:53,410 --> 02:08:54,551
+Motorcycles being added to...
+
+1575
+02:09:04,880 --> 02:09:06,665
+That was intentional for a second.
+
+1576
+02:09:08,210 --> 02:09:09,673
+I thought they would freeze frame it.
+
+1577
+02:09:19,010 --> 02:09:19,390
+What the?
+
+1578
+02:09:19,390 --> 02:09:21,872
+It's brash.
+
+1579
+02:09:33,320 --> 02:09:34,295
+Careful with the fur.
+
+1580
+02:09:34,600 --> 02:09:35,519
+I'm a little sensitive.
+
+1581
+02:09:35,580 --> 02:09:36,040
+Thank you.
+
+1582
+02:09:36,040 --> 02:09:37,073
+The remake was good.
+
+1583
+02:09:37,600 --> 02:09:39,630
+Oh, no.
+
+1584
+02:09:41,720 --> 02:09:42,673
+Is it my computer?
+
+1585
+02:09:43,220 --> 02:09:44,188
+Building, let's go!
+
+1586
+02:09:45,500 --> 02:09:46,580
+I think my screen is fucked up.
+
+1587
+02:09:46,580 --> 02:09:47,800
+Get ready for an epic reveal in three, two, one.
+
+1588
+02:09:47,800 --> 02:09:48,140
+No, it's 7.30.
+
+1589
+02:09:48,140 --> 02:09:48,380
+Zero.
+
+1590
+02:09:48,380 --> 02:09:48,560
+It's 7.30.
+
+1591
+02:09:48,560 --> 02:09:48,780
+Oh, no.
+
+1592
+02:09:48,780 --> 02:09:49,250
+Negative two.
+
+1593
+02:09:49,250 --> 02:09:51,473
+Guys, where's my crew?
+
+1594
+02:10:05,370 --> 02:10:07,489
+No, we're getting interneted out.
+
+1595
+02:10:07,590 --> 02:10:08,484
+What happened?
+
+1596
+02:10:08,870 --> 02:10:16,708
+We were supposed to meet up here and steal all the wumpa fruit from the Game Awards, which I'm now realizing was a fruitless plan.
+
+1597
+02:10:17,730 --> 02:10:18,809
+Oh, excuse me.
+
+1598
+02:10:18,890 --> 02:10:19,761
+Are you guys on mute?
+
+1599
+02:10:20,530 --> 02:10:21,346
+Oh, I get it.
+
+1600
+02:10:21,550 --> 02:10:21,990
+We're on 160p.
+
+1601
+02:10:21,990 --> 02:10:23,407
+The old silent treatment.
+
+1602
+02:10:23,690 --> 02:10:25,169
+That's fine.
+
+1603
+02:10:25,210 --> 02:10:26,329
+I think we're okay.
+
+1604
+02:10:26,370 --> 02:10:29,326
+More wumpa for me, wherever it is.
+
+1605
+02:10:30,030 --> 02:10:30,530
+Whatever.
+
+1606
+02:10:31,230 --> 02:10:33,353
+Roll the trailer, Grandma!
+
+1607
+02:11:04,750 --> 02:11:06,286
+Damn it, we almost made it the whole time too.
+
+1608
+02:11:06,630 --> 02:11:14,830
+We almost made it.
+
+1609
+02:11:14,990 --> 02:11:15,490
+Shit.
+
+1610
+02:11:15,690 --> 02:11:17,560
+No, we almost made it too.
+
+1611
+02:11:19,490 --> 02:11:19,990
+God damn it.
+
+1612
+02:11:20,030 --> 02:11:28,181
+I'm a real king.
+
+1613
+02:11:35,580 --> 02:11:37,079
+Come on, it's almost over.
+
+1614
+02:11:37,180 --> 02:11:41,910
+Now please welcome two outstanding- Here are Fuzli and Valkyrae.
+
+1615
+02:11:46,240 --> 02:11:53,709
+While gaming continues to rapidly evolve every year, if there's one category that seems to advance the fastest and furthest, it's innovation and accessibility.
+
+1616
+02:11:54,230 --> 02:12:04,049
+Each year, designers impress and inspire us by discovering new and thoughtful ways to enable an even larger audience to play their games through determined consideration for those who are often marginalized.
+
+1617
+02:12:04,550 --> 02:12:07,522
+Here are the Game Awards nominees for innovation and accessibility.
+
+1618
+02:12:09,510 --> 02:12:11,070
+Innovation in accessibility.
+
+1619
+02:12:11,090 --> 02:12:13,860
+It's a single player and multiplayer experience.
+
+1620
+02:12:13,940 --> 02:12:16,835
+We wanted to draw in people who weren't necessarily gamers.
+
+1621
+02:12:17,840 --> 02:12:19,287
+I might be able to get up there if you help me.
+
+1622
+02:12:21,860 --> 02:12:26,469
+When you are unsure of the way forward, open this book for guidance.
+
+1623
+02:12:26,850 --> 02:12:31,277
+That suite of features enables gameplay by players who are blind and have low vision.
+
+1624
+02:12:38,950 --> 02:12:47,217
+And the Game Award for Innovation and Accessibility goes to... God of War Ragnarok!
+
+1625
+02:12:50,900 --> 02:12:52,663
+God of War with the sweeps here.
+
+1626
+02:12:57,230 --> 02:12:59,400
+This is when Lord of the Rings came out.
+
+1627
+02:13:01,770 --> 02:13:03,810
+They won almost every single category.
+
+1628
+02:13:03,830 --> 02:13:08,018
+Back when Lord of the Rings but Return of the King won like 15 out of 20 categories.
+
+1629
+02:13:08,880 --> 02:13:16,789
+We are absolutely humbled and grateful to everyone who's helped us in this journey along the way because playing games is what's important for the players.
+
+1630
+02:13:17,470 --> 02:13:21,678
+It's you all, you who play the games that are really the ones that deserve this award.
+
+1631
+02:13:22,900 --> 02:13:26,699
+Everyone who was on the team at SMS, we are truly honored to be with you.
+
+1632
+02:13:26,840 --> 02:13:29,277
+Thank you so much, Eric and Yumi, for supporting us.
+
+1633
+02:13:29,760 --> 02:13:33,797
+John and Jason for being there while we were trying to make these accessibility features happen.
+
+1634
+02:13:34,460 --> 02:13:38,809
+Katie, Sam, and Zach, my closest cohorts when we were trying to make these features.
+
+1635
+02:13:39,550 --> 02:13:43,807
+And all of our team in the QA and accessibility research teams,
+
+1636
+02:13:44,490 --> 02:13:46,664
+the UIUX team, and everyone who made it possible.
+
+1637
+02:13:47,510 --> 02:13:52,088
+I can't thank you enough, and I think that the players themselves are the ones that are going to benefit the most.
+
+1638
+02:13:52,590 --> 02:13:56,419
+This is a race that no matter who wins, the player is the real winner.
+
+1639
+02:13:56,840 --> 02:13:59,577
+So let's go out there and make all games have no limits.
+
+1640
+02:14:00,120 --> 02:14:00,620
+Thank you.
+
+1641
+02:14:11,740 --> 02:14:12,240
+Welcome here.
+
+1642
+02:14:14,880 --> 02:14:15,850
+Oh wait, that's not Elden Ring.
+
+1643
+02:14:16,840 --> 02:14:18,247
+That's not Elden Ring, I'm sorry.
+
+1644
+02:14:20,820 --> 02:14:24,960
+Holy Aquarius, giver of life and light.
+
+1645
+02:14:25,020 --> 02:14:30,467
+In your divine radiance, we trust.
+
+1646
+02:14:32,850 --> 02:14:33,768
+What a child.
+
+1647
+02:14:33,850 --> 02:14:34,350
+Oh no, stop please.
+
+1648
+02:14:34,410 --> 02:14:35,681
+What a child.
+
+1649
+02:14:36,730 --> 02:14:37,291
+Eternal.
+
+1650
+02:14:45,580 --> 02:14:50,888
+Well, sorry, Elden Ring is for adults, so sorry.
+
+1651
+02:14:52,450 --> 02:14:54,270
+That argument just fell through, didn't it?
+
+1652
+02:14:54,290 --> 02:14:55,966
+May we vanquish the darkness.
+
+1653
+02:14:56,390 --> 02:14:57,732
+In light, we walk.
+
+1654
+02:15:30,480 --> 02:15:31,759
+Wait.
+
+1655
+02:15:31,840 --> 02:15:33,122
+Wasn't...
+
+1656
+02:15:50,780 --> 02:15:52,088
+Lords of the Fallen, wasn't it already a game?
+
+1657
+02:15:54,060 --> 02:15:54,864
+Stop lagging!
+
+1658
+02:15:56,030 --> 02:15:56,827
+I'm so mad.
+
+1659
+02:15:56,950 --> 02:15:57,788
+Stop lagging!
+
+1660
+02:15:57,890 --> 02:15:58,449
+Stop lagging!
+
+1661
+02:15:58,490 --> 02:15:59,028
+Stop lagging!
+
+1662
+02:15:59,090 --> 02:15:59,601
+Stop lagging!
+
+1663
+02:16:00,010 --> 02:16:00,510
+Stop it!
+
+1664
+02:16:00,710 --> 02:16:01,311
+Stop lagging!
+
+1665
+02:16:09,580 --> 02:16:11,996
+My stream's gonna crash at Game of the Year, isn't it?
+
+1666
+02:16:12,600 --> 02:16:17,268
+We are here to set a slightly different tone for the trailer you're about to watch.
+
+1667
+02:16:18,350 --> 02:16:23,538
+You see this trailer here, well, it's a little different than the rest of these trailers you're seeing tonight.
+
+1668
+02:16:24,520 --> 02:16:26,374
+This one's a little bit dangerous.
+
+1669
+02:16:27,260 --> 02:16:34,076
+So the boss wanted to come out here, make sure you don't hurt yourself sometime during the next 60 seconds.
+
+1670
+02:16:35,760 --> 02:16:38,128
+Wow, what a crowd.
+
+1671
+02:16:41,680 --> 02:16:43,748
+My God, what a night, wow.
+
+1672
+02:16:46,680 --> 02:16:50,795
+Listen, I've had some wild times.
+
+1673
+02:16:52,100 --> 02:16:54,269
+I've been involved in some crazy things in my life.
+
+1674
+02:16:56,940 --> 02:16:58,883
+I even made a picture with Mr. Al Pacino.
+
+1675
+02:17:03,710 --> 02:17:04,527
+Donnie Brasco.
+
+1676
+02:17:04,650 --> 02:17:07,334
+If you haven't seen it, you should look it up, goddammit.
+
+1677
+02:17:11,300 --> 02:17:17,736
+Anyway, I have to say, being the crime boss of Rock K. City, that's a lot of fun.
+
+1678
+02:17:19,520 --> 02:17:21,799
+And we've got an amazing cast with us.
+
+1679
+02:17:21,860 --> 02:17:24,065
+These two handsome guys with me.
+
+1680
+02:17:26,050 --> 02:17:34,587
+And anyway, enjoy the debut trailer for Crime Boss Rock K. City coming March 28th, 2023.
+
+1681
+02:17:36,350 --> 02:17:38,136
+The name of the game is Crime Boss?
+
+1682
+02:17:39,440 --> 02:17:40,735
+Actually, alright, we need to see this.
+
+1683
+02:17:41,220 --> 02:17:41,720
+Crime boss.
+
+1684
+02:17:41,780 --> 02:17:42,960
+Alright, let's watch it.
+
+1685
+02:17:42,980 --> 02:17:44,322
+Oh, shit.
+
+1686
+02:18:29,850 --> 02:18:31,049
+They're lip syncing.
+
+1687
+02:18:31,110 --> 02:18:34,784
+Why is Chuck Norris?
+
+1688
+02:18:36,330 --> 02:18:37,483
+What is this game?
+
+1689
+02:18:38,130 --> 02:18:39,271
+What is this game?
+
+1690
+02:18:48,580 --> 02:18:49,040
+What was that?
+
+1691
+02:18:49,040 --> 02:18:50,038
+I want to play it.
+
+1692
+02:18:50,160 --> 02:18:50,660
+Elden Ring.
+
+1693
+02:18:50,670 --> 02:18:51,886
+I don't care how my computer is.
+
+1694
+02:18:52,210 --> 02:18:52,969
+I don't care about my lag.
+
+1695
+02:18:53,010 --> 02:18:54,249
+I don't care how my internet sucks.
+
+1696
+02:18:54,290 --> 02:18:54,869
+It's Elden Ring.
+
+1697
+02:18:54,910 --> 02:18:55,090
+Say it.
+
+1698
+02:18:55,090 --> 02:18:55,590
+Yes!
+
+1699
+02:19:14,130 --> 02:19:17,030
+I don't want you to see my fucking armpits, so that's why I did it weirdly.
+
+1700
+02:19:17,030 --> 02:19:20,795
+Yeah, by the way, crazily enough, 70,000 people have been banned from the Discord in the last hour.
+
+1701
+02:19:39,960 --> 02:19:42,928
+Here are the nominees for Best Independent Game.
+
+1702
+02:19:43,550 --> 02:19:49,428
+Cult of the Lamb, Neon White, Sifu, Stray, Tunic.
+
+1703
+02:19:50,270 --> 02:19:51,982
+And the Game Award goes to Stray.
+
+1704
+02:19:53,090 --> 02:19:53,965
+Congratulations.
+
+1705
+02:19:54,250 --> 02:19:56,328
+Where's Vampire Survivor?
+
+1706
+02:19:56,570 --> 02:19:59,438
+Here are the nominees for Best Action Adventure Game.
+
+1707
+02:19:59,980 --> 02:20:06,478
+A Plague Tale Requiem, God of War Ragnarok, Horizon Forbidden West, Stray, and Tunic.
+
+1708
+02:20:07,080 --> 02:20:08,512
+And the Game Award goes to...
+
+1709
+02:20:09,560 --> 02:20:10,867
+God of War Ragnarok.
+
+1710
+02:20:13,300 --> 02:20:15,957
+Here are the nominees for Best Ongoing Game.
+
+1711
+02:20:16,420 --> 02:20:22,678
+Apex Legends, Destiny 2, Final Fantasy XIV, Fortnite, and Genshin Impact.
+
+1712
+02:20:23,300 --> 02:20:28,250
+And the Game Award goes to Final Fantasy XIV for the second time tonight.
+
+1713
+02:20:28,310 --> 02:20:36,501
+Let's do a Fire Survivor.
+
+1714
+02:20:42,570 --> 02:20:43,289
+Why am I watching this?
+
+1715
+02:20:43,310 --> 02:20:45,436
+I'm just getting mad that somebody said that.
+
+1716
+02:20:47,040 --> 02:20:48,512
+Hey, listen.
+
+1717
+02:20:49,440 --> 02:20:52,331
+You don't need somebody to tell you what game you like to play.
+
+1718
+02:20:54,740 --> 02:20:56,312
+You don't need somebody to tell you that.
+
+1719
+02:20:57,300 --> 02:21:00,750
+If you like a certain game and it's your game of the year, that's for you to decide.
+
+1720
+02:21:00,830 --> 02:21:03,285
+You don't have to let somebody tell you that it's the game of the year.
+
+1721
+02:21:04,090 --> 02:21:04,799
+You decide that.
+
+1722
+02:21:05,630 --> 02:21:06,262
+You decide that.
+
+1723
+02:21:06,710 --> 02:21:08,036
+We'll lose comms if we keep going.
+
+1724
+02:21:09,120 --> 02:21:24,120
+see what it leads if it's God of War it's gone to war if it's held in ring it's held in ring you can decide fine okay yeah what the hell is this place
+
+1725
+02:21:33,990 --> 02:21:35,788
+The chat inflows regardless of who wins.
+
+1726
+02:21:36,010 --> 02:21:36,630
+Chat like conflict.
+
+1727
+02:21:36,630 --> 02:21:37,309
+Are we still lagging?
+
+1728
+02:21:37,350 --> 02:21:37,630
+Probably.
+
+1729
+02:21:37,630 --> 02:21:38,691
+Hopefully it's not too bad.
+
+1730
+02:22:09,830 --> 02:22:11,205
+Hey, take a look at that.
+
+1731
+02:22:11,650 --> 02:22:13,068
+The Samsung SSD.
+
+1732
+02:22:13,190 --> 02:22:16,110
+I don't even know what number it was.
+
+1733
+02:22:16,150 --> 02:22:16,650
+I have it.
+
+1734
+02:22:28,220 --> 02:22:28,440
+The 990.
+
+1735
+02:22:28,440 --> 02:22:29,900
+I thought that was an X. I was going to click the top left.
+
+1736
+02:22:29,900 --> 02:22:31,062
+I thought that was an X. The top left of this.
+
+1737
+02:23:05,510 --> 02:23:06,846
+Marvel Snap was actually pretty fun.
+
+1738
+02:23:07,210 --> 02:23:07,958
+It's quick.
+
+1739
+02:23:09,150 --> 02:23:13,390
+I feel like I can just play like an absolute asshole, like just a moron, and I can still have fun.
+
+1740
+02:23:13,470 --> 02:23:14,165
+It was fun.
+
+1741
+02:23:14,390 --> 02:23:15,250
+I don't play it anymore.
+
+1742
+02:23:15,270 --> 02:23:21,230
+I played it a little bit when, you know... I don't... That was fun.
+
+1743
+02:23:21,290 --> 02:23:22,271
+Marvel Snap was fun.
+
+1744
+02:23:29,880 --> 02:23:31,877
+Hello, hello, hello, hello.
+
+1745
+02:23:32,240 --> 02:23:33,737
+We have 900 people in here right now.
+
+1746
+02:23:33,980 --> 02:23:34,875
+How are you feeling?
+
+1747
+02:23:35,160 --> 02:23:35,838
+What's up, Kenzie?
+
+1748
+02:23:35,920 --> 02:23:36,500
+I see you out here.
+
+1749
+02:23:36,500 --> 02:23:37,234
+What up, what up, what up?
+
+1750
+02:23:37,560 --> 02:23:40,759
+My name is Michael Reynolds and I am the Fierce Diva.
+
+1751
+02:23:40,900 --> 02:23:41,470
+Where you been?
+
+1752
+02:23:42,000 --> 02:23:48,408
+So to me, what it means is just being very authentically myself and apologetically me.
+
+1753
+02:23:49,790 --> 02:23:52,308
+Mental health is very important to me for several reasons.
+
+1754
+02:23:52,630 --> 02:23:54,167
+Constantly thought that I was lesser than my peers.
+
+1755
+02:23:54,490 --> 02:23:55,806
+I just could never focus.
+
+1756
+02:23:56,110 --> 02:24:00,840
+But going through that mental health journey with my therapist, who I adore, we learned that I had ADD.
+
+1757
+02:24:00,940 --> 02:24:05,940
+It gave me a whole new perspective on my life and gave me a lot of answers that I didn't even know.
+
+1758
+02:24:05,940 --> 02:24:06,467
+God of War wins.
+
+1759
+02:24:07,360 --> 02:24:10,538
+I'm telling you, I think God of War is going to win Game of the Year.
+
+1760
+02:24:10,960 --> 02:24:11,717
+It hurts, honey.
+
+1761
+02:24:11,840 --> 02:24:12,120
+It hurts.
+
+1762
+02:24:12,120 --> 02:24:12,620
+I'm telling you.
+
+1763
+02:24:13,380 --> 02:24:18,689
+I knew that I wanted to help usher that experience for folks that really needed it.
+
+1764
+02:24:19,370 --> 02:24:22,429
+Thank you for the love per usual, the mess per usual.
+
+1765
+02:24:22,650 --> 02:24:24,690
+If I am inspiring other people to be authentic.
+
+1766
+02:24:24,690 --> 02:24:27,168
+I will give all of my energy to Elden Ring.
+
+1767
+02:24:27,410 --> 02:24:28,022
+And I don't know.
+
+1768
+02:24:28,470 --> 02:24:30,255
+Then I definitely feel good about that.
+
+1769
+02:24:36,010 --> 02:24:39,047
+He drops by every December, just like Santa.
+
+1770
+02:24:39,490 --> 02:24:40,732
+Give it up for Reggie.
+
+1771
+02:24:53,330 --> 02:24:53,830
+Hey!
+
+1772
+02:24:57,670 --> 02:25:02,649
+So this year, I'm here to present the Best Game Direction category.
+
+1773
+02:25:02,830 --> 02:25:03,586
+Reggie's awesome.
+
+1774
+02:25:03,770 --> 02:25:08,998
+And it's a particularly exciting award, especially in our industry.
+
+1775
+02:25:10,200 --> 02:25:17,217
+Games are constantly pushing the boundaries of creativity, innovation, and artistry.
+
+1776
+02:25:18,420 --> 02:25:26,348
+And to be nominated, you need to have created an experience that is incredibly special to the players.
+
+1777
+02:25:27,970 --> 02:25:33,286
+To the teams represented behind these titles, you have my utmost respect.
+
+1778
+02:25:34,490 --> 02:25:38,117
+Here are the nominees for the best game direction.
+
+1779
+02:25:39,640 --> 02:25:47,969
+The tarnished will soon return.
+
+1780
+02:25:48,850 --> 02:26:03,586
+is not the only way the land is dying I'm running out of time scene 5b take one he saw 20 000 girls he picked you I'm just saying and the game award for best game direction goes to
+
+1781
+02:26:20,750 --> 02:26:21,230
+Elden Ring.
+
+1782
+02:26:21,230 --> 02:26:36,210
+You know, sometimes things that you like win.
+
+1783
+02:26:38,540 --> 02:26:44,947
+If you liked the other category, the other nominees, then of course, you know, games are, you know, if you like the game, you like the game.
+
+1784
+02:26:48,170 --> 02:26:48,670
+Yes!
+
+1785
+02:26:52,630 --> 02:26:56,893
+It's a great pleasure receiving such a wonderful award.
+
+1786
+02:27:07,220 --> 02:27:09,443
+As a director, I'm very honored about that.
+
+1787
+02:27:26,890 --> 02:27:31,146
+Erdenling is our, you know, the biggest game that we have ever worked on.
+
+1788
+02:27:32,290 --> 02:27:39,307
+So we have worked with several co-delectors, including Mr. Tanimura and Mr. Ishizaki.
+
+1789
+02:27:40,590 --> 02:27:48,088
+Without their support, it would be almost impossible to, you know, finish working on this project.
+
+1790
+02:27:49,050 --> 02:27:53,904
+So we really want to share this great joy of receiving this award with them.
+
+1791
+02:27:56,210 --> 02:27:56,710
+It was great.
+
+1792
+02:27:56,830 --> 02:27:59,655
+It was just... Thank you.
+
+1793
+02:28:02,760 --> 02:28:05,249
+So once again, thank you so much for your support.
+
+1794
+02:28:08,360 --> 02:28:09,357
+The world was huge.
+
+1795
+02:28:09,520 --> 02:28:11,058
+There was so much cool shit to do.
+
+1796
+02:28:11,240 --> 02:28:16,400
+It seemed like every single piece of that world with somebody hand made it out of clay.
+
+1797
+02:28:16,460 --> 02:28:18,359
+You know what I mean?
+
+1798
+02:28:18,420 --> 02:28:23,525
+How many times are you willing to get burned before you stop trusting someone?
+
+1799
+02:28:28,310 --> 02:28:33,924
+How many times you got to take a bullet for these motherfuckers in the name of empty promises?
+
+1800
+02:28:36,070 --> 02:28:43,419
+Politicians, military runners, intelligence operatives, all the rotten fish in one fucking barrel, this dog town.
+
+1801
+02:28:44,500 --> 02:28:45,953
+Tell me you've got a plan.
+
+1802
+02:28:46,780 --> 02:28:47,326
+Not a plan.
+
+1803
+02:28:48,540 --> 02:28:49,000
+A man.
+
+1804
+02:28:49,000 --> 02:28:53,575
+If there's anyone we can trust now, it's him.
+
+1805
+02:28:55,180 --> 02:28:56,850
+Solomon Reed, FIA.
+
+1806
+02:28:58,640 --> 02:29:00,184
+So, what do we do now?
+
+1807
+02:29:02,110 --> 02:29:02,610
+Dogtown.
+
+1808
+02:29:03,070 --> 02:29:04,430
+Burn it to the ground is what we'll do.
+
+1809
+02:29:04,450 --> 02:29:06,078
+It's a simple choice.
+
+1810
+02:29:08,730 --> 02:29:09,391
+Them or us.
+
+1811
+02:29:13,920 --> 02:29:14,972
+Peace comes at a price.
+
+1812
+02:29:15,680 --> 02:29:16,642
+Someone's always gotta pay.
+
+1813
+02:29:25,100 --> 02:29:25,600
+Cyberpunk 2077.
+
+1814
+02:29:25,600 --> 02:29:26,258
+Game Awards.
+
+1815
+02:29:26,320 --> 02:29:26,740
+What's up?
+
+1816
+02:29:26,740 --> 02:29:27,809
+It's Idris Elba here.
+
+1817
+02:29:27,930 --> 02:29:35,266
+I just want to let you know how excited I am to play NUSA Agent Solomon Reed in Cyberpunk 2077 Phantom Liberty.
+
+1818
+02:29:37,070 --> 02:29:41,688
+Can't wait for you guys to meet Reed when Phantom Liberty releases in 2023.
+
+1819
+02:29:42,150 --> 02:29:43,913
+See you in Night City.
+
+1820
+02:29:47,440 --> 02:29:48,392
+Is this game playable yet?
+
+1821
+02:29:49,020 --> 02:29:49,520
+Should I play it?
+
+1822
+02:29:50,330 --> 02:29:50,857
+Thanks Idris.
+
+1823
+02:29:51,750 --> 02:29:56,188
+Tonight we are thrilled to share with you another global game announcement.
+
+1824
+02:29:56,590 --> 02:30:05,500
+This comes from one of the most decorated developers in the world, who consistently pushes this medium forward for each of its releases.
+
+1825
+02:30:05,920 --> 02:30:18,933
+This studio has been nominated multiple times for Game of the Year here at this very show, and I am beyond grateful that they have chosen the Game Awards as the place for this global announcement.
+
+1826
+02:30:28,000 --> 02:30:32,466
+Everybody shut up.
+
+1827
+02:31:28,580 --> 02:31:29,432
+The fallen leaves.
+
+1828
+02:31:30,000 --> 02:31:30,500
+Hell.
+
+1829
+02:31:31,960 --> 02:31:32,725
+It's not that.
+
+1830
+02:31:35,180 --> 02:31:36,686
+Sorry, for those of you that were waiting.
+
+1831
+02:31:40,100 --> 02:31:41,563
+Wait, let the last cinders burn.
+
+1832
+02:31:44,310 --> 02:31:44,810
+It might be.
+
+1833
+02:31:47,650 --> 02:31:48,192
+No, it isn't.
+
+1834
+02:31:53,150 --> 02:31:53,951
+It's Armored Core.
+
+1835
+02:32:50,430 --> 02:32:51,476
+A lot of people have been waiting for that.
+
+1836
+02:32:53,930 --> 02:32:54,430
+I'll take that.
+
+1837
+02:32:54,670 --> 02:32:56,486
+I'll take it over Elden Ring DLC, but it's not over yet.
+
+1838
+02:32:56,970 --> 02:32:57,470
+We don't know.
+
+1839
+02:33:00,240 --> 02:33:01,844
+People have been waiting a very long time for this.
+
+1840
+02:33:09,100 --> 02:33:16,469
+When we come back, it's time to crown the 2022 Game of the Year right here on the Game Awards.
+
+1841
+02:33:17,050 --> 02:33:17,550
+It's not ready.
+
+1842
+02:33:17,790 --> 02:33:18,230
+It's not ready.
+
+1843
+02:33:18,230 --> 02:33:19,389
+It's alright.
+
+1844
+02:33:19,450 --> 02:33:19,950
+It's not ready.
+
+1845
+02:33:20,310 --> 02:33:20,810
+Whoa.
+
+1846
+02:33:23,330 --> 02:33:23,830
+This is new.
+
+1847
+02:33:25,850 --> 02:33:28,762
+This place is the Mushroom Kingdom.
+
+1848
+02:33:30,610 --> 02:33:32,449
+Your brother has landed in the Dark Lands.
+
+1849
+02:33:32,590 --> 02:33:34,519
+They're under Bowser's control.
+
+1850
+02:33:34,820 --> 02:33:38,499
+A mustachioed human has arrived in the Mushroom Kingdom.
+
+1851
+02:33:38,600 --> 02:33:39,699
+Do you know him?
+
+1852
+02:33:39,760 --> 02:33:44,838
+Do you think I know every human being with a mustache wearing an identical outfit with the letter of his first name on it?
+
+1853
+02:33:45,480 --> 02:33:46,181
+Because I don't.
+
+1854
+02:34:03,330 --> 02:34:04,985
+I mean, Elden Ring's a big game.
+
+1855
+02:34:05,530 --> 02:34:06,133
+It's a huge game.
+
+1856
+02:34:09,510 --> 02:34:12,389
+It's probably gonna take a little bit longer.
+
+1857
+02:34:12,470 --> 02:34:14,006
+Right?
+
+1858
+02:34:14,450 --> 02:34:15,519
+There's a lot to do.
+
+1859
+02:34:15,700 --> 02:34:19,597
+There's a lot of potential story pieces they have to get correct.
+
+1860
+02:34:20,420 --> 02:34:20,938
+This is Cope.
+
+1861
+02:34:21,000 --> 02:34:21,460
+That's fine.
+
+1862
+02:34:21,460 --> 02:34:21,960
+It is.
+
+1863
+02:34:22,480 --> 02:34:22,980
+That's fine.
+
+1864
+02:34:23,320 --> 02:34:23,848
+It is Cope.
+
+1865
+02:34:24,660 --> 02:34:25,619
+It's gonna win Game of the Year.
+
+1866
+02:34:25,680 --> 02:34:26,180
+Bro.
+
+1867
+02:34:29,280 --> 02:34:29,780
+That's fine.
+
+1868
+02:34:30,140 --> 02:34:30,640
+It is Cope.
+
+1869
+02:34:30,880 --> 02:34:31,100
+It is.
+
+1870
+02:34:31,100 --> 02:34:31,836
+I'm coping right now.
+
+1871
+02:34:32,000 --> 02:34:32,962
+But it's gonna win Game of the Year.
+
+1872
+02:34:37,370 --> 02:34:39,387
+And then I'm going to give you my games of the year.
+
+1873
+02:34:39,790 --> 02:34:40,916
+I'm going to give you what I think.
+
+1874
+02:34:43,870 --> 02:34:53,247
+By the way, while I have you here, the voting for my awards, the end of the year award show, is going to be December 17th.
+
+1875
+02:34:55,050 --> 02:34:55,961
+I got an announcement of my own.
+
+1876
+02:34:56,670 --> 02:34:59,323
+December 17th is going to be the Christmas holiday show.
+
+1877
+02:35:00,650 --> 02:35:01,964
+Featuring the end of the year awards.
+
+1878
+02:35:02,570 --> 02:35:06,049
+Also, tonight, you are going to be able to vote.
+
+1879
+02:35:06,230 --> 02:35:08,370
+And yes, it is about a week and a half.
+
+1880
+02:35:08,410 --> 02:35:11,323
+It's like 10 days for this show.
+
+1881
+02:35:12,750 --> 02:35:14,687
+So if you want to vote, the poll will be up.
+
+1882
+02:35:15,070 --> 02:35:15,802
+Check my Twitter.
+
+1883
+02:35:16,270 --> 02:35:17,165
+Check the Discord.
+
+1884
+02:35:17,470 --> 02:35:18,082
+I will put it up.
+
+1885
+02:35:18,510 --> 02:35:20,968
+You'll be able to vote on all your favorite moments of the year.
+
+1886
+02:35:21,210 --> 02:35:22,584
+Or your least favorite moments of the year.
+
+1887
+02:35:23,210 --> 02:35:23,710
+Like we do.
+
+1888
+02:35:25,140 --> 02:35:25,620
+Be there tonight.
+
+1889
+02:35:25,620 --> 02:35:27,643
+Keep an eye on the Twitter.
+
+1890
+02:35:32,570 --> 02:35:36,575
+Oh, and I, uh... I might see you this weekend, too.
+
+1891
+02:35:40,320 --> 02:35:41,279
+I might see you this weekend, too.
+
+1892
+02:35:41,320 --> 02:35:43,053
+I don't know.
+
+1893
+02:35:43,960 --> 02:35:45,222
+Who knows what I could be doing this week?
+
+1894
+02:35:54,900 --> 02:35:55,603
+Delay Daniel.
+
+1895
+02:35:59,480 --> 02:36:02,245
+My computer keeps lagging, and I don't like it, and it makes me angry.
+
+1896
+02:36:05,170 --> 02:36:05,650
+Volume up?
+
+1897
+02:36:05,650 --> 02:36:05,890
+Yeah.
+
+1898
+02:36:05,890 --> 02:36:06,742
+Sorry, I just had to turn that down.
+
+1899
+02:36:07,310 --> 02:36:08,703
+By the way, here it comes.
+
+1900
+02:36:09,530 --> 02:36:11,616
+We're about to get a window sound.
+
+1901
+02:36:12,760 --> 02:36:14,002
+I will blink when it happens so you know.
+
+1902
+02:36:37,440 --> 02:36:38,484
+You can mute the window sound?
+
+1903
+02:36:39,770 --> 02:36:42,328
+Yeah, but it's like three clicks that I don't want to do.
+
+1904
+02:36:42,650 --> 02:36:43,755
+I know that's so dumb to hear.
+
+1905
+02:36:45,000 --> 02:37:09,099
+That was a look at Wild Hearts coming from Koei Tecmo and EA Originals next year, and now we welcome one of the busiest men in gaming, known fondly by his fans as Yoshi P, both the producer and director of the successful online role-playing game Final Fantasy XIV, winner of two Game Awards tonight, and producer of the highly anticipated new entry in the acclaimed Final Fantasy franchise, Final Fantasy XVI,
+
+1906
+02:37:09,900 --> 02:37:15,627
+Please join me in welcoming for the first time to TGA, Mr. Naoki Yoshida.
+
+1907
+02:37:18,330 --> 02:37:19,082
+What's happening here?
+
+1908
+02:37:19,630 --> 02:37:20,343
+What's happening here?
+
+1909
+02:37:20,710 --> 02:37:21,150
+What's this?
+
+1910
+02:37:21,150 --> 02:37:27,820
+Final Fantasy.
+
+1911
+02:37:27,820 --> 02:37:28,601
+Thank you, Jeff.
+
+1912
+02:37:38,900 --> 02:37:51,209
+On behalf of the Final Fantasy 16 team, I'm honored to be here to present you with tonight's final world premiere.
+
+1913
+02:37:52,890 --> 02:37:57,765
+To all our fans, thank you for keeping faith in us.
+
+1914
+02:37:59,310 --> 02:38:03,937
+I hope you enjoy our latest trailer, Revenge.
+
+1915
+02:38:12,950 --> 02:38:14,388
+Take Joshua and get to safety.
+
+1916
+02:38:14,590 --> 02:38:15,660
+I'm not going without you.
+
+1917
+02:38:16,630 --> 02:38:19,156
+I'm going to hold the enemy here while you make your escape.
+
+1918
+02:38:25,550 --> 02:38:26,117
+Your Highness!
+
+1919
+02:38:27,270 --> 02:38:27,770
+Run!
+
+1920
+02:38:31,630 --> 02:38:32,130
+No!
+
+1921
+02:38:32,490 --> 02:38:32,990
+Go!
+
+1922
+02:38:33,170 --> 02:38:35,213
+Joshua!
+
+1923
+02:38:52,160 --> 02:38:53,822
+Revenge is a weapon.
+
+1924
+02:39:02,470 --> 02:39:07,637
+I sometimes wonder if I am controlling it or if it's controlling me.
+
+1925
+02:39:29,230 --> 02:39:30,196
+Bad audio, Barry.
+
+1926
+02:39:32,570 --> 02:39:33,070
+Wait.
+
+1927
+02:39:42,270 --> 02:39:44,299
+No matter how bitter the truth that awaits me.
+
+1928
+02:39:44,580 --> 02:39:44,840
+I got it.
+
+1929
+02:39:44,840 --> 02:39:45,340
+I got it.
+
+1930
+02:39:46,160 --> 02:39:46,942
+I will press on.
+
+1931
+02:39:54,460 --> 02:39:55,125
+Good boy.
+
+1932
+02:39:57,000 --> 02:39:57,500
+What do we do?
+
+1933
+02:39:57,820 --> 02:39:58,341
+The usual.
+
+1934
+02:40:04,030 --> 02:40:05,892
+Very cool.
+
+1935
+02:40:34,140 --> 02:40:35,282
+Final Fantasy 16.
+
+1936
+02:40:39,190 --> 02:40:41,344
+Wait, it's a PlayStation 5 exclusive?
+
+1937
+02:40:42,330 --> 02:40:43,469
+Oh, the other ones were, weren't they?
+
+1938
+02:40:43,510 --> 02:40:44,869
+Here we go.
+
+1939
+02:40:44,910 --> 02:40:46,380
+Don't, my internet, please don't crash.
+
+1940
+02:40:46,380 --> 02:40:48,103
+This is important.
+
+1941
+02:40:59,400 --> 02:41:01,860
+Yeah, really nice being on stage again, actually.
+
+1942
+02:41:01,880 --> 02:41:02,550
+It feels really good.
+
+1943
+02:41:03,200 --> 02:41:05,760
+I know a lot of people are nervous, but don't be.
+
+1944
+02:41:05,820 --> 02:41:07,738
+I'm going to be super cool and short.
+
+1945
+02:41:07,980 --> 02:41:10,597
+So, let's see now.
+
+1946
+02:41:11,060 --> 02:41:14,680
+Yeah, I remember recently, last year, winning Game of the Year.
+
+1947
+02:41:14,680 --> 02:41:15,992
+It's a fantastic feeling.
+
+1948
+02:41:16,800 --> 02:41:22,808
+Obviously, as a nominee, you should be very happy and very proud, but trust me, you do want to win because it's a great feeling.
+
+1949
+02:41:24,550 --> 02:41:27,740
+But, however, you do actually win something at the Game Awards.
+
+1950
+02:41:27,740 --> 02:41:37,539
+They're super cool, because, you know, this beautiful orchestra, when they play the music from your game, I mean, I was sitting over there, and trust me, the hair on my body was all over the place.
+
+1951
+02:41:38,140 --> 02:41:38,640
+No.
+
+1952
+02:41:39,460 --> 02:41:40,212
+Goosebump, I mean.
+
+1953
+02:41:40,680 --> 02:41:41,638
+It's really awesome.
+
+1954
+02:41:41,740 --> 02:41:48,392
+So, please, give a big applause to the beautiful orchestra, and conducted by Lon Babb.
+
+1955
+02:41:52,900 --> 02:41:54,052
+Oh, we're gonna get, alright, this is huge.
+
+1956
+02:41:54,820 --> 02:41:56,142
+This is huge.
+
+1957
+02:42:45,190 --> 02:42:45,690
+Wow, look!
+
+1958
+02:42:45,830 --> 02:42:46,511
+Hey, look!
+
+1959
+02:42:56,620 --> 02:42:57,181
+Holy shit!
+
+1960
+02:43:03,930 --> 02:43:06,492
+Come on, Internet, you just have to get through the next five minutes!
+
+1961
+02:43:16,700 --> 02:43:17,342
+Oh shit!
+
+1962
+02:43:24,080 --> 02:43:24,580
+Please!
+
+1963
+02:43:26,560 --> 02:43:29,502
+Please, I just want my internet to work!
+
+1964
+02:43:38,770 --> 02:43:42,999
+I'm telling you right now, if this doesn't work out, I'm gonna be fucking furious.
+
+1965
+02:43:48,670 --> 02:43:50,553
+Come on.
+
+1966
+02:44:13,090 --> 02:44:14,073
+The earthquake is happening.
+
+1967
+02:44:19,290 --> 02:44:19,790
+Come on, man.
+
+1968
+02:44:31,960 --> 02:44:32,961
+He's losing his mind.
+
+1969
+02:44:40,970 --> 02:44:44,114
+What did I say?
+
+1970
+02:45:15,750 --> 02:45:17,973
+Who wins the game of the year?
+
+1971
+02:45:38,170 --> 02:45:39,257
+Goosebump, I told you.
+
+1972
+02:45:41,150 --> 02:45:41,650
+Alright.
+
+1973
+02:45:42,570 --> 02:45:46,836
+Game of the Year winner is... Eldery!
+
+1974
+02:45:49,160 --> 02:45:50,795
+They won!
+
+1975
+02:45:51,320 --> 02:45:51,950
+They did it!
+
+1976
+02:45:52,580 --> 02:45:53,126
+They did it!
+
+1977
+02:45:54,300 --> 02:45:55,229
+They did it!
+
+1978
+02:45:56,280 --> 02:45:56,780
+They won!
+
+1979
+02:45:57,310 --> 02:45:57,810
+Yes!
+
+1980
+02:46:22,490 --> 02:46:34,326
+dude somebody somebody said you are so unfunny I'm so sorry that you hate me I'm sorry thank you so much
+
+1981
+02:46:41,050 --> 02:46:44,414
+People are strangling each other in that Discord.
+
+1982
+02:47:03,580 --> 02:47:19,969
+I would like to share this great appreciation with our entire Erdending team members, everybody at FromSoftware, our partner, Banda and Amco, all collaborators, and last but not least, Mr. George R. Martin, who created the great Mythos for this game.
+
+1983
+02:47:21,990 --> 02:47:24,696
+Now, all jokes aside, it was actually probably
+
+1984
+02:47:26,260 --> 02:47:28,329
+I mean, I don't think an experience will come out for a while.
+
+1985
+02:47:28,570 --> 02:47:29,784
+I can match that.
+
+1986
+02:47:30,250 --> 02:47:30,650
+It'll be a while.
+
+1987
+02:47:30,650 --> 02:47:32,893
+A lot of good things did come out this year though.
+
+1988
+02:47:48,580 --> 02:47:54,397
+We have faced so many difficulties while developing this game, so as a director, I'm really relieved.
+
+1989
+02:47:55,420 --> 02:48:08,756
+And this might not be the light thing to say on the occasion of receiving the Goaty Award, but I have made up my mind to create even more interesting games than this one.
+
+1990
+02:48:16,710 --> 02:48:22,678
+As for Elden Ring, we still have several more things we want to do, so getting this Goldie Award really, really encourages us.
+
+1991
+02:48:41,120 --> 02:48:43,066
+You can't vote for that.
+
+1992
+02:48:44,470 --> 02:48:47,966
+You can't vote for the shitting my pants when Elden Ring wins.
+
+1993
+02:48:48,810 --> 02:48:49,649
+The poll is closed.
+
+1994
+02:48:49,690 --> 02:48:50,590
+Thank you very much.
+
+1995
+02:48:50,590 --> 02:48:56,250
+Thanks to all of you, we, or I, have been able to make the games we want to make with all our might.
+
+1996
+02:48:56,250 --> 02:48:57,679
+Thank you very much.
+
+1997
+02:48:57,900 --> 02:49:02,296
+I'm very happy to be able to contribute to game production in this age.
+
+1998
+02:49:03,500 --> 02:49:04,322
+Thank you very much.
+
+1999
+02:49:11,140 --> 02:49:21,640
+And finally, we would like to express our utmost gratitude to all the fans who played, who enjoyed, and who supported these titles.
+
+2000
+02:49:21,680 --> 02:49:22,468
+It was that bad?
+
+2001
+02:49:23,720 --> 02:49:27,608
+And we create the games we want to create and do our best because of you.
+
+2002
+02:49:28,830 --> 02:49:29,768
+Thank you so much.
+
+2003
+02:49:29,850 --> 02:49:36,550
+Thank you.
+
+2004
+02:49:36,550 --> 02:49:37,278
+Hey, Martin.
+
+2005
+02:49:38,310 --> 02:49:39,327
+That was actually deserved.
+
+2006
+02:49:39,490 --> 02:49:48,270
+I want to thank everybody and say that I think I want to nominate this award to my reformed Orthodox Rabbi Bill Clinton.
+
+2007
+02:49:48,330 --> 02:49:48,971
+Thank you, everybody.
+
+2008
+02:49:55,260 --> 02:49:55,760
+What was...
+
+2009
+02:49:57,290 --> 02:49:57,790
+Alright.
+
+2010
+02:49:57,810 --> 02:49:58,300
+What's happening?
+
+2011
+02:49:58,300 --> 02:50:01,138
+Well, the Betful evening, congratulations.
+
+2012
+02:50:01,420 --> 02:50:07,879
+This has been such a special night, and I can't believe that next year, 2023, marks the 10th annual Game Awards.
+
+2013
+02:50:08,280 --> 02:50:15,099
+So we are lucky to do this every year, and we want to thank all the industry for their support, and of course, all of you around the world, viewers of the show.
+
+2014
+02:50:15,440 --> 02:50:18,169
+Tonight, I do have one last special announcement from us.
+
+2015
+02:50:18,490 --> 02:50:31,067
+To celebrate our 10th year, The Game Awards is thrilled to be partnering with the LA Phil for a very special evening of video game music performed live at the world famous Hollywood Bowl next year on June 25th, 2023.
+
+2016
+02:50:33,250 --> 02:50:37,780
+We'll be celebrating the past decade of video game music and looking ahead to its future.
+
+2017
+02:50:37,960 --> 02:50:42,638
+You'll be hearing much more about this historic collaboration early next year.
+
+2018
+02:50:43,140 --> 02:50:44,499
+Until then, thank you so much.
+
+2019
+02:50:44,560 --> 02:50:48,087
+Have a safe and happy holiday season, and we'll see you in 2023.
+
+2020
+02:50:49,430 --> 02:50:50,124
+Good night, everybody.
+
+2021
+02:50:50,390 --> 02:50:50,890
+Very cool.
+
+2022
+02:50:52,250 --> 02:50:53,924
+I need to examine something really quickly, though.
+
+2023
+02:50:54,670 --> 02:51:00,697
+My internet's a piece of shit right now, but I need to see just how bad this was if I allow it into the awards, which I'm not going to.
+
+2024
+02:51:02,840 --> 02:51:04,701
+I'm not going to, but I need to see how bad it was.
+
+2025
+02:51:15,630 --> 02:51:39,866
+have to allow no I can't I can't do that alright there's some pretty cool stuff this year first of all Vampire Survivors I think is probably top three in game of the year I think wait what did I even say you're a man of your word what did I say goosebump I told you wait let me I gotta put it on stream
+
+2026
+02:51:51,140 --> 02:51:51,765
+Let's examine this.
+
+2027
+02:51:53,500 --> 02:51:54,002
+Goosebumps.
+
+2028
+02:51:57,980 --> 02:51:58,080
+Okay.
+
+2029
+02:51:58,080 --> 02:51:58,983
+I'm gonna go away for a second.
+
+2030
+02:52:01,170 --> 02:52:02,039
+That was scary.
+
+2031
+02:52:03,130 --> 02:52:04,720
+That was scary.
+
+2032
+02:52:06,450 --> 02:52:08,187
+You can see I'm getting ready to press the button.
+
+2033
+02:52:08,510 --> 02:52:13,148
+This is... This motherfucker right here is about to press the fart button.
+
+2034
+02:52:13,750 --> 02:52:15,246
+Those are... I'm pressing the fart button.
+
+2035
+02:52:15,570 --> 02:52:16,070
+Eyes.
+
+2036
+02:52:18,220 --> 02:52:18,799
+Goosebumps.
+
+2037
+02:52:18,820 --> 02:52:19,320
+I told you.
+
+2038
+02:52:21,210 --> 02:52:26,877
+Alright, game of the year, winner is... Eldery!
+
+2039
+02:52:29,200 --> 02:52:30,825
+They won!
+
+2040
+02:52:36,240 --> 02:52:42,138
+The fact that it was that one, I couldn't even hear it.
+
+2041
+02:52:42,740 --> 02:52:43,692
+Everything was so loud.
+
+2042
+02:52:44,320 --> 02:52:46,595
+I just clicked on the first one.
+
+2043
+02:52:47,440 --> 02:52:48,500
+Fart sound effect.
+
+2044
+02:52:48,520 --> 02:52:49,109
+I'm sorry.
+
+2045
+02:52:49,820 --> 02:52:50,379
+I'm really sorry.
+
+2046
+02:52:50,420 --> 02:52:51,076
+That was naughty.
+
+2047
+02:52:51,260 --> 02:52:51,766
+They won!
+
+2048
+02:52:52,980 --> 02:52:55,631
+They did it!
+
+2049
+02:52:57,760 --> 02:52:59,187
+They did it!
+
+2050
+02:52:59,870 --> 02:53:00,290
+I'm sorry.
+
+2051
+02:53:00,290 --> 02:53:02,073
+I can't put it in the awards.
+
+2052
+02:53:12,350 --> 02:53:13,919
+Why would somebody do that?
+
+2053
+02:53:15,690 --> 02:53:18,718
+Imagine you're watching this with a bunch of friends.
+
+2054
+02:53:19,440 --> 02:53:22,595
+You're in... It's like five or six of you on the couch.
+
+2055
+02:53:23,580 --> 02:53:28,976
+And one of your friends is just like, Dude, oh man, if Elden Ring wins, I'll shit my pants.
+
+2056
+02:53:30,260 --> 02:53:30,852
+That's so funny.
+
+2057
+02:53:31,280 --> 02:53:32,626
+You're such a goofy guy.
+
+2058
+02:53:33,670 --> 02:53:35,121
+What a character that guy is.
+
+2059
+02:53:36,350 --> 02:53:39,461
+And then the announcement of Elden Ring happens, and this motherfucker does this.
+
+2060
+02:53:41,770 --> 02:53:50,498
+I'm out of here.
+
+2061
+02:53:52,160 --> 02:53:52,841
+I'm leaving.
+
+2062
+02:54:00,230 --> 02:54:04,929
+Well, that was the game awards, but I do have to tell you who I think should have won, right?
+
+2063
+02:54:05,230 --> 02:54:05,780
+You're a coward.
+
+2064
+02:54:06,330 --> 02:54:07,116
+It's fecal funny.
+
+2065
+02:54:07,740 --> 02:54:08,240
+I...
+
+2066
+02:54:13,720 --> 02:54:18,647
+It's so childish and it's not, it's so, it's such a basic joke to make too.
+
+2067
+02:54:21,090 --> 02:54:21,590
+Anyways.
+
+2068
+02:54:21,810 --> 02:54:27,049
+Oh, so, oh, I think that, um, Vampire Survivors was a good game this year.
+
+2069
+02:54:27,370 --> 02:54:29,268
+I also think that Elden Ring was better.
+
+2070
+02:54:29,430 --> 02:54:30,036
+One or two, I think.
+
+2071
+02:54:31,350 --> 02:54:31,630
+Yeah.
+
+2072
+02:54:31,630 --> 02:54:32,509
+How do I, what do I even do?
+
+2073
+02:54:32,570 --> 02:54:33,373
+How do I go from here?
+
+2074
+02:54:35,340 --> 02:54:35,840
+Elden Ring.
+
+2075
+02:54:38,120 --> 02:54:38,722
+Vampire Survivors.
+
+2076
+02:54:44,280 --> 02:54:44,780
+What else did I say?
+
+2077
+02:54:52,900 --> 02:54:53,400
+It was three.
+
+2078
+02:54:59,710 --> 02:55:00,655
+Scoring didn't win anything.
+
+2079
+02:55:03,190 --> 02:55:04,597
+Yeah, I know my internet's a mess right now.
+
+2080
+02:55:07,290 --> 02:55:08,047
+But thanks for watching that.
+
+2081
+02:55:08,190 --> 02:55:09,269
+Sorry I was late.
+
+2082
+02:55:09,330 --> 02:55:10,248
+I've been doing a lot of shit.
+
+2083
+02:55:10,350 --> 02:55:11,210
+There's a lot of stuff going on.
+
+2084
+02:55:11,230 --> 02:55:12,374
+I will see you
+
+2085
+02:55:13,780 --> 02:55:16,417
+This weekend, maybe just follow my Twitter.
+
+2086
+02:55:16,920 --> 02:55:18,032
+I would follow the Twitter if you don't.
+
+2087
+02:55:18,760 --> 02:55:20,587
+Grotto Beasts is so close.
+
+2088
+02:55:21,270 --> 02:55:22,823
+Christmas show is coming here.
+
+2089
+02:55:23,750 --> 02:55:24,481
+17th of December.
+
+2090
+02:55:25,070 --> 02:55:25,670
+It's going to be great.
+
+2091
+02:55:25,670 --> 02:55:26,449
+There's a lot going on.
+
+2092
+02:55:26,490 --> 02:55:29,187
+Been working a lot.
+
+2093
+02:55:29,610 --> 02:55:31,243
+Been trying to get some of this stuff ready.
+
+2094
+02:55:32,090 --> 02:55:55,309
+poll for the award show will be live tonight so if you want to vote on that there's a lot I will say that um it's always funny to go through the nominees and uh because like and huge shout out to the mods too the mods did so much this there was so many submissions and then obviously me going through them too did you know have to narrow them down
+
+2095
+02:55:55,950 --> 02:56:05,957
+But it's always funny to do these because when you have something like best impression and worst impression, the best impression category had, you know, 10 to 15 nominees.
+
+2096
+02:56:09,640 --> 02:56:15,478
+The worst impression category had like 110 after, you know, the first few passes.
+
+2097
+02:56:16,120 --> 02:56:20,627
+So trying to... Worst Noise, I think, had like 70 nominees.
+
+2098
+02:56:22,490 --> 02:56:23,905
+Even after going through it a few times.
+
+2099
+02:56:24,330 --> 02:56:24,830
+But
+
+2100
+02:56:25,350 --> 02:56:28,967
+It's in a place where it looks pretty good.
+
+2101
+02:56:29,690 --> 02:56:30,314
+So you'll see it.
+
+2102
+02:56:31,440 --> 02:56:32,139
+Take your time on it.
+
+2103
+02:56:32,160 --> 02:56:36,560
+You've got eight or nine days, ten days, which just doesn't sound like a lot of time because it's not.
+
+2104
+02:56:36,600 --> 02:56:39,213
+I'll see you soon.
+
+2105
+02:56:40,680 --> 02:56:41,217
+Thanks for watching.
+
+2106
+02:56:41,300 --> 02:56:41,740
+I'm going to go.
+
+2107
+02:56:41,740 --> 02:56:43,009
+My internet sucks.
+
+2108
+02:56:43,210 --> 02:56:47,809
+I was thinking about changing over to like Frog Detective, but it's a mess right now.
+
+2109
+02:56:48,090 --> 02:56:49,003
+Past 7.30, 8 o'clock.
+
+2110
+02:56:49,530 --> 02:56:50,571
+That's why I've been streaming earlier.
+
+2111
+02:56:57,980 --> 02:57:02,514
+But yeah, I will see you next time you will see me will be this weekend.
+
+2112
+02:57:04,600 --> 02:57:05,100
+I'll see you.
+
+2113
+02:57:05,640 --> 02:57:06,140
+You'll see.
+
+2114
+02:57:08,140 --> 02:57:08,760
+I'm sure you'll see it.
+
+2115
+02:57:08,760 --> 02:57:09,529
+It'll probably get announced soon.
+
+2116
+02:57:10,460 --> 02:57:12,177
+Maybe I'll announce it on Twitter.
+
+2117
+02:57:12,440 --> 02:57:12,940
+Follow the Twitter.
+
+2118
+02:57:13,260 --> 02:57:21,408
+If you don't, follow my Twitter for, you know, just when I go live tweets and sponsor ads.
+
+2119
+02:57:23,730 --> 02:57:24,761
+Sometimes I read my drafts.
+
+2120
+02:57:25,670 --> 02:57:26,170
+So that's good.
+
+2121
+02:57:29,380 --> 02:57:29,880
+Alright.
+
+2122
+02:57:31,780 --> 02:57:32,280
+So let's raid.
+
+2123
+02:57:33,040 --> 02:57:33,560
+Let's raid somebody.
+
+2124
+02:57:33,560 --> 02:57:33,960
+Who are we raiding?
+
+2125
+02:57:33,960 --> 02:57:35,165
+Let me see who's alive.
+
+2126
+02:57:36,570 --> 02:57:37,210
+Thanks for watching, though.
+
+2127
+02:57:37,210 --> 02:57:37,935
+It's always fun to do this.
+
+2128
+02:57:40,010 --> 02:57:40,930
+A lot of great games this year.
+
+2129
+02:57:40,950 --> 02:57:41,787
+I got to play God of War.
+
+2130
+02:57:41,910 --> 02:57:42,410
+I have to.
+
+2131
+02:57:43,010 --> 02:57:48,520
+I feel like God of War is one of those games where you got to play it to get it, right?
+
+2132
+02:57:48,560 --> 02:57:52,320
+It's like, oh man, it's God of War one, like seven categories.
+
+2133
+02:57:52,360 --> 02:57:53,059
+Like what the fuck?
+
+2134
+02:57:53,100 --> 02:57:53,980
+But I've never played it.
+
+2135
+02:57:54,000 --> 02:57:57,034
+I'm sure I probably would feel pretty strongly about it if I played it.
+
+2136
+02:57:58,240 --> 02:57:59,289
+I've played the first one a little bit.
+
+2137
+02:57:59,370 --> 02:58:00,000
+It's amazing.
+
+2138
+02:58:00,610 --> 02:58:02,830
+The first two or three hours of that game is what I've experienced.
+
+2139
+02:58:02,850 --> 02:58:03,689
+Maybe a little bit more.
+
+2140
+02:58:03,730 --> 02:58:04,230
+It was awesome.
+
+2141
+02:58:04,950 --> 02:58:06,250
+I don't know.
+
+2142
+02:58:06,250 --> 02:58:08,060
+I don't know.
+
+2143
+02:58:08,060 --> 02:58:08,688
+Alright, where we going?
+
+2144
+02:58:09,540 --> 02:58:10,040
+Who's live?
+
+2145
+02:58:10,100 --> 02:58:10,440
+Let's see.
+
+2146
+02:58:10,440 --> 02:58:14,659
+I'm gonna pick somebody here.
+
+2147
+02:58:14,780 --> 02:58:16,082
+Who is currently live?
+
+2148
+02:58:33,890 --> 02:58:34,689
+Oh, Dwarf Fortress!
+
+2149
+02:58:34,750 --> 02:58:35,250
+Is that game good?
+
+2150
+02:58:42,150 --> 02:58:42,789
+I've seen people playing it.
+
+2151
+02:58:42,810 --> 02:58:51,170
+Etalyx is playing it right now.
+
+2152
+02:58:51,230 --> 02:58:58,057
+Should I just dump you guys on Etalyx?
+
+2153
+02:59:00,540 --> 02:59:01,000
+Yeah, let's go.
+
+2154
+02:59:01,000 --> 02:59:03,032
+It's been a while since you were rated Etalyx.
+
+2155
+02:59:04,380 --> 02:59:05,529
+Go say hi to Etalyx.
+
+2156
+02:59:05,630 --> 02:59:06,393
+He's playing Dwarf Fortress.
+
+2157
+02:59:10,910 --> 02:59:11,330
+Be good.
+
+2158
+02:59:11,330 --> 02:59:11,830
+Be nice.
+
+2159
+02:59:15,850 --> 02:59:16,350
+Be good.
+
+2160
+02:59:16,510 --> 02:59:17,010
+Be nice.
+
+2161
+02:59:20,050 --> 02:59:21,088
+But yeah, I'll see you guys this weekend.
+
+2162
+02:59:21,230 --> 02:59:21,730
+See you later.
+
+2163
+02:59:24,520 --> 02:59:26,970
+Go say hi to Etalyx Dwarf Fortress.
+
+2164
+02:59:29,260 --> 02:59:29,760
+I'll see you guys soon.
+
+2165
+02:59:30,580 --> 02:59:31,020
+Take care.
+
+2166
+02:59:31,020 --> 02:59:31,520
+See you later.
+
+2167
+02:59:31,560 --> 02:59:32,060
+Goodbye.
+
+2168
+02:59:32,260 --> 02:59:32,930
+Sorry for that.
+
+2169
+02:59:33,580 --> 02:59:35,500
+It's not worst joke of the year.
+
+2170
+02:59:35,540 --> 02:59:39,680
+This is in the zone where you can't nominate things.
+
+2171
+02:59:39,680 --> 02:59:40,180
+I'm sorry.
+
+2172
+02:59:43,100 --> 02:59:43,480
+Good night, guys.
+
+2173
+02:59:43,480 --> 02:59:44,650
+See you later.
+
+2174
+02:59:44,650 --> 02:59:45,509
+I'll see you this weekend.
+
+2175
+02:59:45,570 --> 02:59:58,160
+Oh my god, that's a lot of subs.
+
+2176
+02:59:58,200 --> 02:59:58,825
+Holy shit.
+
+2177
+03:00:00,520 --> 03:00:01,979
+That's actually a ton of subs.
+
+2178
+03:00:02,020 --> 03:00:03,084
+How many subs came in today?
+
+2179
+03:00:07,800 --> 03:00:08,337
+Well, thanks guys.
+
+2180
+03:00:08,420 --> 03:00:15,310
+Appreciate it.
+
+2181
+03:00:15,310 --> 03:00:18,265
+The next time I will be live on my channel, that's actually a good point.
+
+2182
+03:00:19,210 --> 03:00:28,906
+The next time I'll be live on my channel will be probably the, I want to say, maybe Tuesday the 13th?
+
+2183
+03:00:31,030 --> 03:00:31,552
+Wednesday the 14th?
+
+2184
+03:00:35,210 --> 03:00:36,679
+We'll do a couple of things.
+
+2185
+03:00:38,370 --> 03:00:40,427
+And I will tell you this, I want to make sure this is clear too.
+
+2186
+03:00:40,810 --> 03:00:47,847
+Once some of these shows are done, especially the Christmas one, there's a lot happening with the Christmas, a lot going into it.
+
+2187
+03:00:48,930 --> 03:00:52,128
+So once the Christmas show is done, we're going to get back to normal here.
+
+2188
+03:00:52,490 --> 03:00:56,861
+We'll do some, I'll make sure to, it's been kind of erratic the last couple months, I'm aware of that.
+
+2189
+03:01:00,290 --> 03:01:01,635
+Oh fu- Shit!
+
+2190
+03:01:03,120 --> 03:01:03,620
+Nevermind!
+
+2191
+03:01:04,340 --> 03:01:05,506
+Everybody's gone!
+
+2192
+03:01:08,280 --> 03:01:09,513
+Well, see you later!
+
+2193
+03:01:10,240 --> 03:01:10,993
+See you later!
+
+2194
+03:01:11,420 --> 03:01:12,218
+Bye, everybody!
+
+2195
+03:01:12,320 --> 03:01:14,104
+Whoops!
+
+2196
+03:01:16,430 --> 03:01:17,031
+Goodnight, everybody!

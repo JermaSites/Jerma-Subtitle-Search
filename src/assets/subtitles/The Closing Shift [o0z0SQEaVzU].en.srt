@@ -1,0 +1,6591 @@
+1
+00:00:02,780 --> 00:00:03,260
+Hello, everybody.
+
+2
+00:00:03,260 --> 00:00:04,560
+I don't want to scare you.
+
+3
+00:00:04,580 --> 00:00:07,489
+That's why I'm talking really lightly.
+
+4
+00:00:10,860 --> 00:00:11,360
+Okay.
+
+5
+00:00:14,860 --> 00:00:15,959
+So we're changing the game here.
+
+6
+00:00:16,020 --> 00:00:17,062
+Let me just change this.
+
+7
+00:00:20,890 --> 00:00:22,279
+So this is the closing shift.
+
+8
+00:00:24,150 --> 00:00:24,929
+This is requested.
+
+9
+00:00:24,950 --> 00:00:30,110
+A game where you run a coffee shop, but it's very scary or something.
+
+10
+00:00:30,130 --> 00:00:30,630
+I don't know.
+
+11
+00:00:31,250 --> 00:00:32,371
+Haunted coffee shop?
+
+12
+00:00:42,760 --> 00:00:43,803
+Closing shift.
+
+13
+00:00:49,780 --> 00:00:51,639
+Alright, is there an audio warning with this game?
+
+14
+00:00:51,720 --> 00:00:54,708
+Is this a game that's gonna scream and blow everybody's eardrums out?
+
+15
+00:00:55,590 --> 00:00:55,870
+Or what?
+
+16
+00:00:55,870 --> 00:01:01,830
+Do I have to be careful of this?
+
+17
+00:01:01,890 --> 00:01:05,039
+That's not it?
+
+18
+00:01:05,260 --> 00:01:05,760
+Okay.
+
+19
+00:01:09,070 --> 00:01:10,390
+Alright, let me put this over here.
+
+20
+00:01:10,410 --> 00:01:13,293
+Make sure you guys can see what's going on.
+
+21
+00:01:18,960 --> 00:01:19,701
+Let's run the lights off.
+
+22
+00:01:29,700 --> 00:01:30,200
+Okay.
+
+23
+00:01:32,290 --> 00:01:33,175
+This is closing shift.
+
+24
+00:01:35,710 --> 00:01:36,252
+Should I make the...
+
+25
+00:01:38,100 --> 00:01:38,600
+Lights off.
+
+26
+00:01:39,140 --> 00:01:40,076
+I'm going to dim this one.
+
+27
+00:01:40,300 --> 00:01:42,780
+Should I dim the ring light thing?
+
+28
+00:01:42,800 --> 00:01:43,840
+Or what?
+
+29
+00:01:43,840 --> 00:01:51,134
+Is this good?
+
+30
+00:01:53,920 --> 00:01:55,191
+Turn off the VHS effect.
+
+31
+00:01:56,180 --> 00:01:56,761
+I don't have settings.
+
+32
+00:02:07,710 --> 00:02:08,210
+Okay.
+
+33
+00:02:09,080 --> 00:02:09,787
+Let me just move this.
+
+34
+00:02:11,180 --> 00:02:11,784
+Alright, let's go, guys.
+
+35
+00:02:13,880 --> 00:02:14,380
+New game.
+
+36
+00:02:23,630 --> 00:02:24,130
+Oh, no.
+
+37
+00:02:24,710 --> 00:02:25,397
+I'll be late for work.
+
+38
+00:02:26,590 --> 00:02:29,062
+I should be on my... I should be on my car by now.
+
+39
+00:02:30,570 --> 00:02:33,315
+BASD, tab, shift to run, crouch, inventory, okay.
+
+40
+00:02:35,700 --> 00:02:37,302
+Well, that's... The sensitivity is so high.
+
+41
+00:02:42,110 --> 00:02:42,955
+Alright, graphics.
+
+42
+00:02:45,610 --> 00:02:46,488
+Resolution, yeah.
+
+43
+00:02:46,610 --> 00:02:47,250
+Texture quality, 12.5%.
+
+44
+00:02:47,250 --> 00:02:47,869
+Why would it be 12?
+
+45
+00:02:47,890 --> 00:02:51,080
+That seems really low.
+
+46
+00:02:51,140 --> 00:02:52,021
+Shouldn't it be 100?
+
+47
+00:03:08,400 --> 00:03:09,044
+Somebody said milk?
+
+48
+00:03:09,870 --> 00:03:10,923
+Like milk percent?
+
+49
+00:03:11,510 --> 00:03:12,583
+It's for the effects.
+
+50
+00:03:13,150 --> 00:03:13,290
+Oh.
+
+51
+00:03:13,290 --> 00:03:14,649
+Okay.
+
+52
+00:03:14,690 --> 00:03:15,190
+Harden.
+
+53
+00:03:15,670 --> 00:03:16,728
+SSR overkill.
+
+54
+00:03:16,870 --> 00:03:17,878
+VHS filter off.
+
+55
+00:03:19,350 --> 00:03:19,850
+Yeah.
+
+56
+00:03:20,710 --> 00:03:21,697
+I'll puke if that's on.
+
+57
+00:03:23,430 --> 00:03:23,948
+Controls.
+
+58
+00:03:24,010 --> 00:03:24,370
+Yeah.
+
+59
+00:03:24,370 --> 00:03:24,870
+General.
+
+60
+00:03:24,870 --> 00:03:25,671
+Make sure this is good.
+
+61
+00:03:30,580 --> 00:03:31,040
+Even lower?
+
+62
+00:03:31,040 --> 00:03:31,540
+Okay.
+
+63
+00:03:39,850 --> 00:03:40,350
+Okay.
+
+64
+00:03:42,750 --> 00:03:43,569
+Refresh, it's changed.
+
+65
+00:03:43,630 --> 00:03:44,438
+Okay, let's do it.
+
+66
+00:03:45,710 --> 00:03:47,658
+Do you drink skim milk, 1%, 2% raw, or whole milk, 2%?
+
+67
+00:03:50,790 --> 00:03:55,779
+Anything else is just, it's just, I mean, 1% is fine, but 1% and 2% are both, like, why would you drink anything else?
+
+68
+00:03:56,460 --> 00:03:58,354
+Whole milk is good if you, okay, no.
+
+69
+00:03:59,180 --> 00:04:05,556
+You know what, I had whole milk recently, and it really tasted like, I don't know, it tasted like fucking meat.
+
+70
+00:04:06,980 --> 00:04:07,300
+It was weird.
+
+71
+00:04:07,300 --> 00:04:08,357
+It tasted like beef.
+
+72
+00:04:08,520 --> 00:04:09,020
+Like meat.
+
+73
+00:04:09,300 --> 00:04:09,800
+I didn't like it.
+
+74
+00:04:10,140 --> 00:04:11,040
+I haven't had it in a long time.
+
+75
+00:04:11,060 --> 00:04:13,743
+Alright, I'm gonna be late for work so I can hurry up.
+
+76
+00:04:18,730 --> 00:04:19,321
+Leave apartment.
+
+77
+00:04:19,830 --> 00:04:20,330
+Wait.
+
+78
+00:04:20,730 --> 00:04:21,409
+Do I need to take anything?
+
+79
+00:04:21,430 --> 00:04:31,009
+I think I'm good.
+
+80
+00:04:31,330 --> 00:04:31,830
+Let's go.
+
+81
+00:04:37,300 --> 00:04:39,659
+Will you know the difference if 1% and 2% were side by side?
+
+82
+00:04:39,740 --> 00:04:40,248
+Probably not, no.
+
+83
+00:04:41,040 --> 00:04:42,440
+But I can tell you the difference between skim and 1%.
+
+84
+00:04:42,460 --> 00:04:44,207
+I can tell you the difference between 2% and skim.
+
+85
+00:04:45,010 --> 00:04:45,569
+1% and whole.
+
+86
+00:04:45,590 --> 00:04:51,335
+Do I have to go to work?
+
+87
+00:04:57,660 --> 00:04:59,243
+I think I need the sensitivity drop even more.
+
+88
+00:05:02,790 --> 00:05:10,959
+Has anyone ever had their mouse sensitivity further than here on every single PC video game that has ever released?
+
+89
+00:05:11,920 --> 00:05:12,420
+Ever.
+
+90
+00:05:13,060 --> 00:05:13,984
+That has ever released.
+
+91
+00:05:17,760 --> 00:05:18,260
+I don't think so.
+
+92
+00:05:20,780 --> 00:05:21,280
+That's better.
+
+93
+00:05:24,680 --> 00:05:26,467
+Mine is always so, so high.
+
+94
+00:05:27,270 --> 00:05:27,770
+Really?
+
+95
+00:05:29,190 --> 00:05:30,817
+Is my DPI just all fucked up or something?
+
+96
+00:05:33,610 --> 00:05:34,110
+What the fuck was that?
+
+97
+00:05:34,910 --> 00:05:39,410
+Was that a flashlight or anything?
+
+98
+00:05:39,430 --> 00:05:46,288
+I thought that was a gun.
+
+99
+00:05:46,870 --> 00:05:47,593
+Someone's phone.
+
+100
+00:05:51,230 --> 00:05:51,731
+What do I do with this?
+
+101
+00:05:58,020 --> 00:05:58,581
+Someone's phone.
+
+102
+00:06:04,630 --> 00:06:05,130
+Use it?
+
+103
+00:06:05,330 --> 00:06:05,810
+How do I use it?
+
+104
+00:06:05,810 --> 00:06:06,310
+Enter?
+
+105
+00:06:07,050 --> 00:06:07,550
+E?
+
+106
+00:06:09,770 --> 00:06:12,357
+Need to go through... No need to go through here right now.
+
+107
+00:06:17,350 --> 00:06:29,700
+E. Doesn't do anything?
+
+108
+00:06:29,720 --> 00:06:30,942
+Alright, how do I get out of here?
+
+109
+00:06:44,140 --> 00:06:44,640
+What did I just do?
+
+110
+00:06:50,980 --> 00:06:52,266
+This is so dark, I can't see anything.
+
+111
+00:06:53,310 --> 00:06:53,850
+I missed it?
+
+112
+00:06:53,850 --> 00:06:54,507
+Go to the car.
+
+113
+00:06:54,630 --> 00:06:54,730
+Wait.
+
+114
+00:06:54,730 --> 00:06:55,230
+Oh.
+
+115
+00:06:55,770 --> 00:07:04,030
+Oh, okay.
+
+116
+00:07:04,050 --> 00:07:10,200
+Alright, get in the car.
+
+117
+00:07:16,790 --> 00:07:17,334
+How do I get in the car?
+
+118
+00:07:19,390 --> 00:07:19,890
+E?
+
+119
+00:07:21,530 --> 00:07:22,030
+Lights off.
+
+120
+00:07:22,030 --> 00:07:22,718
+The lights are off!
+
+121
+00:07:23,690 --> 00:07:24,433
+That's the wrong car?
+
+122
+00:07:29,530 --> 00:07:30,151
+Doesn't seem like it.
+
+123
+00:07:38,130 --> 00:07:38,630
+Hold on.
+
+124
+00:07:39,950 --> 00:07:40,903
+Run, interact.
+
+125
+00:07:41,410 --> 00:07:42,133
+Yeah, I'm clicking.
+
+126
+00:07:43,820 --> 00:07:44,764
+Clicking, click, click.
+
+127
+00:07:48,240 --> 00:07:48,996
+That's the right car, yeah.
+
+128
+00:07:49,200 --> 00:07:49,700
+Click.
+
+129
+00:07:51,120 --> 00:07:51,620
+Button?
+
+130
+00:07:58,460 --> 00:07:59,488
+Am I supposed to be able to open this?
+
+131
+00:08:00,920 --> 00:08:01,979
+I didn't get the car key.
+
+132
+00:08:02,060 --> 00:08:03,041
+Oh, come on.
+
+133
+00:08:12,630 --> 00:08:13,473
+I can't see anything.
+
+134
+00:08:17,750 --> 00:08:18,797
+I need the keys to the car.
+
+135
+00:08:20,710 --> 00:08:21,210
+Okay.
+
+136
+00:08:23,210 --> 00:08:24,149
+How far up was my apartment?
+
+137
+00:08:24,210 --> 00:08:24,732
+Was it all the way up?
+
+138
+00:08:29,150 --> 00:08:33,040
+This one here, right?
+
+139
+00:08:33,120 --> 00:08:34,700
+Dude, I don't know what apartment is mine.
+
+140
+00:08:34,740 --> 00:08:38,753
+Which apartment is mine?
+
+141
+00:08:40,860 --> 00:08:41,461
+Wasn't it up here?
+
+142
+00:08:45,030 --> 00:08:48,623
+He's going to... I don't know what apartment mine is.
+
+143
+00:08:50,690 --> 00:08:51,997
+Is it up another thing?
+
+144
+00:08:54,370 --> 00:08:54,929
+Down a floor?
+
+145
+00:08:54,950 --> 00:08:59,048
+I might need to put the phone down.
+
+146
+00:08:59,570 --> 00:09:00,632
+How do you put the phone down?
+
+147
+00:09:05,560 --> 00:09:06,175
+Items in hand.
+
+148
+00:09:06,360 --> 00:09:09,772
+Alright, tab, left, right, scroll, space.
+
+149
+00:09:12,180 --> 00:09:12,881
+Go back to the car.
+
+150
+00:09:18,090 --> 00:09:18,590
+What?
+
+151
+00:09:20,570 --> 00:09:21,368
+People just walking by me?
+
+152
+00:09:21,450 --> 00:09:21,790
+Alright.
+
+153
+00:09:21,790 --> 00:09:31,970
+I'm... Somebody... What does it say?
+
+154
+00:09:31,990 --> 00:09:32,731
+Look for a person.
+
+155
+00:09:41,140 --> 00:09:41,898
+I can't go that way.
+
+156
+00:09:41,960 --> 00:09:44,859
+Find the owner.
+
+157
+00:09:45,040 --> 00:09:46,019
+Give the phone to the guy.
+
+158
+00:09:46,080 --> 00:09:46,879
+What guy?
+
+159
+00:09:46,920 --> 00:09:47,420
+Okay.
+
+160
+00:09:57,080 --> 00:09:58,033
+I couldn't see this guy.
+
+161
+00:09:58,540 --> 00:09:59,219
+This guy didn't exist.
+
+162
+00:09:59,260 --> 00:10:02,772
+Alright, is it as dark for you as it is for me?
+
+163
+00:10:05,260 --> 00:10:05,760
+Excuse me.
+
+164
+00:10:07,820 --> 00:10:08,280
+Excuse me.
+
+165
+00:10:08,280 --> 00:10:12,957
+Hey, um, are you looking for something?
+
+166
+00:10:13,740 --> 00:10:14,445
+Well, I found this.
+
+167
+00:10:16,320 --> 00:10:16,820
+Gimme it.
+
+168
+00:10:19,920 --> 00:10:20,420
+You're welcome.
+
+169
+00:10:27,530 --> 00:10:35,960
+I just want to test something.
+
+170
+00:10:35,960 --> 00:10:36,460
+Ooh.
+
+171
+00:10:37,420 --> 00:10:38,310
+That's kind of creepy.
+
+172
+00:10:39,160 --> 00:10:40,199
+I kind of hate it, but I like it.
+
+173
+00:10:40,240 --> 00:10:45,740
+This is my car.
+
+174
+00:10:45,800 --> 00:10:46,339
+Okay, go to work.
+
+175
+00:10:46,380 --> 00:10:55,949
+Okay.
+
+176
+00:10:57,570 --> 00:10:58,070
+My car.
+
+177
+00:11:03,280 --> 00:11:06,170
+I actually don't mind this because it's not shaky and jittery.
+
+178
+00:11:09,160 --> 00:11:10,447
+This is actually not bad looking.
+
+179
+00:11:12,620 --> 00:11:13,155
+Open and close.
+
+180
+00:11:13,320 --> 00:11:14,159
+Okay, so it's time for work.
+
+181
+00:11:14,220 --> 00:11:21,368
+Okay.
+
+182
+00:11:23,370 --> 00:11:24,232
+It's like an employee door.
+
+183
+00:11:32,950 --> 00:11:33,497
+No reflection.
+
+184
+00:11:34,490 --> 00:11:34,990
+Interesting.
+
+185
+00:11:41,610 --> 00:11:42,452
+God damn it!
+
+186
+00:11:45,140 --> 00:11:45,640
+Hold on.
+
+187
+00:11:48,140 --> 00:11:49,339
+Point, like, four.
+
+188
+00:11:49,400 --> 00:11:55,929
+Okay, put away my stuff and talk to Senpai02.
+
+189
+00:12:03,900 --> 00:12:04,400
+Back room here?
+
+190
+00:12:08,850 --> 00:12:09,414
+Sorry I'm late.
+
+191
+00:12:11,710 --> 00:12:12,767
+Kunahashi-senpai.
+
+192
+00:12:12,970 --> 00:12:14,958
+Be careful next time, I'm going to tell the manager.
+
+193
+00:12:15,440 --> 00:12:16,281
+Turn up the game volume.
+
+194
+00:12:21,270 --> 00:12:21,938
+I'm very sorry.
+
+195
+00:12:23,010 --> 00:12:23,572
+I'll be careful.
+
+196
+00:12:25,320 --> 00:12:26,350
+Being careful is not enough.
+
+197
+00:12:27,460 --> 00:12:28,368
+Tell me you won't be late.
+
+198
+00:12:29,640 --> 00:12:30,268
+Do you understand?
+
+199
+00:12:31,220 --> 00:12:31,520
+Yes, sir.
+
+200
+00:12:31,520 --> 00:12:32,328
+I will not be late again.
+
+201
+00:12:33,480 --> 00:12:35,550
+You also messed up some orders, don't you?
+
+202
+00:12:37,560 --> 00:12:40,947
+If you have any trouble with the order, there are some tutorial videos for you, so look through it.
+
+203
+00:12:42,230 --> 00:12:42,776
+Okay, I'll take a look.
+
+204
+00:12:44,030 --> 00:12:44,858
+Oh, and one more thing.
+
+205
+00:12:46,130 --> 00:12:47,884
+You never know what's going to happen in Imaginopolis.
+
+206
+00:12:48,590 --> 00:12:50,561
+If you ever need any help, just click me.
+
+207
+00:12:52,230 --> 00:12:53,673
+Make sure to leave your phone in the locker.
+
+208
+00:12:56,460 --> 00:12:58,110
+You better not be texting anyone during work.
+
+209
+00:12:59,780 --> 00:13:00,280
+Yes, sir.
+
+210
+00:13:03,940 --> 00:13:04,693
+That was so weird.
+
+211
+00:13:05,060 --> 00:13:07,054
+It's like somebody magnetized him through the door.
+
+212
+00:13:07,900 --> 00:13:08,780
+Okay, put my stuff away.
+
+213
+00:13:08,800 --> 00:13:12,760
+Okay, phone.
+
+214
+00:13:12,800 --> 00:13:14,378
+Is that it?
+
+215
+00:13:14,540 --> 00:13:15,040
+My car key.
+
+216
+00:13:16,700 --> 00:13:17,203
+Recipes.
+
+217
+00:13:18,470 --> 00:13:18,970
+Ooh!
+
+218
+00:13:20,130 --> 00:13:20,702
+Okay, hot.
+
+219
+00:13:21,110 --> 00:13:22,189
+Drip coffee is just coffee.
+
+220
+00:13:22,270 --> 00:13:22,770
+A latte.
+
+221
+00:13:22,890 --> 00:13:23,562
+I know all this.
+
+222
+00:13:24,030 --> 00:13:24,836
+I already know all this.
+
+223
+00:13:26,670 --> 00:13:27,582
+Latte, coffee, and milk.
+
+224
+00:13:28,230 --> 00:13:29,041
+Green tea latte.
+
+225
+00:13:29,670 --> 00:13:31,206
+Vanilla syrup, steamed milk, matcha powder.
+
+226
+00:13:31,550 --> 00:13:32,775
+I'm drinking one of those right now.
+
+227
+00:13:33,960 --> 00:13:37,632
+Well, not a latte, but... Alright, easy.
+
+228
+00:13:40,140 --> 00:13:40,839
+Caramel macchiato.
+
+229
+00:13:40,880 --> 00:13:41,489
+I don't even look.
+
+230
+00:13:42,180 --> 00:13:48,986
+That is drip coffee, water, and whatever flavor the customer asked for.
+
+231
+00:13:52,670 --> 00:13:53,583
+No, sorry, that's an Americano.
+
+232
+00:13:54,050 --> 00:13:54,550
+Whoops.
+
+233
+00:13:54,850 --> 00:13:55,170
+Who cares?
+
+234
+00:13:55,170 --> 00:13:55,670
+It's my first day.
+
+235
+00:13:55,690 --> 00:13:58,528
+Americano is, uh, water and espresso.
+
+236
+00:13:58,810 --> 00:14:00,144
+I fucking got it completely wrong.
+
+237
+00:14:00,670 --> 00:14:01,170
+Oops.
+
+238
+00:14:06,970 --> 00:14:07,601
+Alright, so cool.
+
+239
+00:14:08,130 --> 00:14:10,485
+Chocolate chip... Chilipuccino.
+
+240
+00:14:11,370 --> 00:14:13,154
+Blended ice, coffee, milk, chocolate sauce.
+
+241
+00:14:16,280 --> 00:14:16,780
+Alright.
+
+242
+00:14:17,100 --> 00:14:17,600
+Well, whatever.
+
+243
+00:14:17,660 --> 00:14:18,405
+I think I know what I'm doing.
+
+244
+00:14:20,680 --> 00:14:21,343
+Tutorial video?
+
+245
+00:14:25,460 --> 00:14:26,563
+Oh, we're already starting.
+
+246
+00:14:29,210 --> 00:14:29,710
+Can I help you?
+
+247
+00:14:30,770 --> 00:14:32,888
+Did you say chill as coffee?
+
+248
+00:14:33,070 --> 00:14:35,145
+I've never been to one of these fancy places before.
+
+249
+00:14:35,810 --> 00:14:36,429
+I feel uneasy.
+
+250
+00:14:36,450 --> 00:14:37,861
+There's something strange about this place.
+
+251
+00:14:38,950 --> 00:14:40,661
+My daughter seems to be a fan of this place.
+
+252
+00:14:41,950 --> 00:14:42,709
+And now I'm here.
+
+253
+00:14:42,770 --> 00:14:45,360
+However, I'll leave the drinks to you.
+
+254
+00:14:45,440 --> 00:14:47,854
+Oh, and I'd like to get two of them.
+
+255
+00:14:48,960 --> 00:14:50,471
+Would you want a latte and a coffee?
+
+256
+00:14:51,660 --> 00:14:52,498
+Oh, that'd be just fine.
+
+257
+00:14:52,580 --> 00:14:53,643
+It's really uncomfortable here.
+
+258
+00:14:56,510 --> 00:14:58,639
+However, can you charge such a price for something like this?
+
+259
+00:15:01,070 --> 00:15:02,196
+You want a latte and a coffee?
+
+260
+00:15:05,050 --> 00:15:05,550
+Order sticker.
+
+261
+00:15:05,590 --> 00:15:06,672
+Okay.
+
+262
+00:15:10,640 --> 00:15:11,140
+Coffee.
+
+263
+00:15:15,820 --> 00:15:16,320
+Coffee?
+
+264
+00:15:17,700 --> 00:15:18,200
+Got that.
+
+265
+00:15:19,200 --> 00:15:19,916
+Here's your coffee, sir.
+
+266
+00:15:20,100 --> 00:15:20,767
+Thank you so much.
+
+267
+00:15:21,960 --> 00:15:24,665
+And also you wanted a latte, which is...
+
+268
+00:15:26,890 --> 00:15:27,608
+Coffee and steamed milk.
+
+269
+00:15:27,670 --> 00:15:28,170
+You got it.
+
+270
+00:15:28,450 --> 00:15:32,101
+Okay, coffee and steamed milk.
+
+271
+00:15:35,110 --> 00:15:36,017
+Ah, bulgers.
+
+272
+00:15:37,810 --> 00:15:38,576
+Where's the steamed milk?
+
+273
+00:15:40,390 --> 00:15:43,034
+Isn't this right here?
+
+274
+00:15:46,480 --> 00:15:46,982
+How do I turn this on?
+
+275
+00:15:51,480 --> 00:15:52,367
+Just one moment, sir.
+
+276
+00:15:54,040 --> 00:15:54,602
+How do I turn that on?
+
+277
+00:16:00,180 --> 00:16:01,036
+No, I don't want ice in there.
+
+278
+00:16:01,280 --> 00:16:02,021
+How do I turn the milk on?
+
+279
+00:16:07,590 --> 00:16:08,090
+I need milk?
+
+280
+00:16:10,090 --> 00:16:10,912
+Oh shit, okay.
+
+281
+00:16:19,490 --> 00:16:19,850
+That's it, right?
+
+282
+00:16:19,850 --> 00:16:21,316
+There you go.
+
+283
+00:16:24,710 --> 00:16:25,210
+What happened?
+
+284
+00:16:26,490 --> 00:16:26,990
+Huh?
+
+285
+00:16:39,520 --> 00:16:40,020
+What?
+
+286
+00:16:44,180 --> 00:16:50,700
+Um... Okay, there's my steamed milk.
+
+287
+00:16:50,840 --> 00:16:51,740
+There's my coffee.
+
+288
+00:16:51,760 --> 00:16:55,720
+How do I put the coffee... How do I put the steamed milk in the coffee?
+
+289
+00:16:55,760 --> 00:16:59,870
+Just click it?
+
+290
+00:16:59,930 --> 00:17:00,473
+Will that work?
+
+291
+00:17:04,250 --> 00:17:05,038
+I need the lid.
+
+292
+00:17:06,230 --> 00:17:07,515
+But is that a latte right now?
+
+293
+00:17:10,990 --> 00:17:11,859
+I'm so confused.
+
+294
+00:17:12,970 --> 00:17:14,970
+So that is a latte.
+
+295
+00:17:15,010 --> 00:17:15,869
+I just need a lid.
+
+296
+00:17:15,910 --> 00:17:18,435
+Where are the lids?
+
+297
+00:17:20,780 --> 00:17:21,581
+Okay.
+
+298
+00:17:42,250 --> 00:17:42,909
+Will you pick it up?
+
+299
+00:17:42,950 --> 00:17:45,798
+I need to label it?
+
+300
+00:17:49,870 --> 00:17:56,244
+Where's the labeler?
+
+301
+00:17:59,110 --> 00:17:59,849
+Cold cup lids?
+
+302
+00:17:59,890 --> 00:18:00,751
+I don't- there's a label.
+
+303
+00:18:08,080 --> 00:18:09,608
+Sticker, it's in your inventory already.
+
+304
+00:18:11,920 --> 00:18:12,601
+What about this thing?
+
+305
+00:18:17,310 --> 00:18:19,238
+Okay, so I'm going to pick that up if I touch that.
+
+306
+00:18:21,870 --> 00:18:23,289
+Watch the tutorial on the computer.
+
+307
+00:18:23,330 --> 00:18:28,357
+Alright, we'll just sit there for a minute because I don't... Um, okay.
+
+308
+00:18:36,770 --> 00:18:37,873
+I can't click the computer.
+
+309
+00:18:45,310 --> 00:18:46,532
+Oh, how do I watch the tutorial?
+
+310
+00:18:50,580 --> 00:18:51,980
+He's getting a zero star review.
+
+311
+00:18:52,000 --> 00:18:53,245
+It's behind the computer.
+
+312
+00:18:57,380 --> 00:18:57,880
+What?
+
+313
+00:18:58,400 --> 00:18:59,945
+There's nothing behind the computer.
+
+314
+00:19:01,590 --> 00:19:02,406
+Just one minute, sir.
+
+315
+00:19:02,630 --> 00:19:03,969
+I'm still working on this.
+
+316
+00:19:04,010 --> 00:19:08,013
+Is it in here?
+
+317
+00:19:18,420 --> 00:19:20,026
+cleaning product in the guy's fucking drink.
+
+318
+00:19:23,480 --> 00:19:24,092
+Order sticker.
+
+319
+00:19:24,520 --> 00:19:25,020
+Latte.
+
+320
+00:19:26,840 --> 00:19:28,168
+That's not a- that's not the latte.
+
+321
+00:19:28,490 --> 00:19:28,990
+Alright.
+
+322
+00:19:29,030 --> 00:19:30,096
+Can I throw shit in the trash?
+
+323
+00:19:32,770 --> 00:19:33,934
+That's- I don't even know what that is.
+
+324
+00:19:39,310 --> 00:19:44,783
+How do I- Is there a trash- Alright, clicking anything just picks it up.
+
+325
+00:19:47,630 --> 00:19:48,130
+Okay.
+
+326
+00:19:48,550 --> 00:19:49,667
+How do I throw this shit in the trash?
+
+327
+00:19:49,890 --> 00:19:50,766
+Like, just throw it all away.
+
+328
+00:19:51,010 --> 00:19:51,510
+All of it.
+
+329
+00:19:53,850 --> 00:19:54,350
+Besides that.
+
+330
+00:19:54,450 --> 00:19:55,337
+Throw the whole thing in the trash.
+
+331
+00:19:55,680 --> 00:19:56,180
+Okay.
+
+332
+00:19:57,580 --> 00:19:58,080
+Coffee.
+
+333
+00:19:59,160 --> 00:19:59,669
+Coffee cup.
+
+334
+00:20:00,260 --> 00:20:00,782
+Hot coffee.
+
+335
+00:20:04,500 --> 00:20:05,000
+Milk.
+
+336
+00:20:05,930 --> 00:20:06,430
+There's milk.
+
+337
+00:20:06,990 --> 00:20:07,671
+Steam the milk.
+
+338
+00:20:13,100 --> 00:20:13,600
+Great.
+
+339
+00:20:14,520 --> 00:20:16,406
+Put milk in there.
+
+340
+00:20:17,510 --> 00:20:18,010
+Label.
+
+341
+00:20:22,330 --> 00:20:22,830
+Cover.
+
+342
+00:20:23,390 --> 00:20:23,890
+Label.
+
+343
+00:20:25,070 --> 00:20:25,570
+Bro.
+
+344
+00:20:26,630 --> 00:20:27,920
+What the fuck is going on here?
+
+345
+00:20:29,090 --> 00:20:29,590
+It's just gone.
+
+346
+00:20:31,320 --> 00:20:31,820
+He left.
+
+347
+00:20:33,420 --> 00:20:34,361
+What the fuck?
+
+348
+00:20:51,760 --> 00:20:52,547
+Watch the tapes?
+
+349
+00:20:54,000 --> 00:20:54,500
+What?
+
+350
+00:20:54,860 --> 00:20:55,383
+Tapes?
+
+351
+00:20:58,880 --> 00:21:00,389
+Oh my fucking god.
+
+352
+00:21:02,180 --> 00:21:02,680
+Okay.
+
+353
+00:21:10,030 --> 00:21:10,490
+What is that?
+
+354
+00:21:10,490 --> 00:21:18,405
+Okay, that's how you... Get this out.
+
+355
+00:21:20,830 --> 00:21:21,651
+Hot drink tutorial.
+
+356
+00:21:27,960 --> 00:21:28,280
+Yeah.
+
+357
+00:21:28,280 --> 00:21:28,560
+Okay.
+
+358
+00:21:28,560 --> 00:21:29,060
+Get the ticket.
+
+359
+00:21:29,260 --> 00:21:30,007
+You have two tickets.
+
+360
+00:21:31,540 --> 00:21:32,040
+Go.
+
+361
+00:21:32,680 --> 00:21:33,816
+I just was like, I'm out of here.
+
+362
+00:21:34,120 --> 00:21:35,211
+You obviously don't know what you're doing.
+
+363
+00:21:36,120 --> 00:21:36,620
+Yup.
+
+364
+00:21:36,620 --> 00:21:37,120
+That's what I did.
+
+365
+00:21:37,860 --> 00:21:38,360
+Steam the milk.
+
+366
+00:21:38,400 --> 00:21:38,900
+That's what I did.
+
+367
+00:21:38,900 --> 00:21:41,614
+That's exactly what I just did.
+
+368
+00:21:42,780 --> 00:21:43,280
+Take the cup.
+
+369
+00:21:43,320 --> 00:21:43,979
+Put it over there.
+
+370
+00:21:44,000 --> 00:21:45,178
+Steam milk inside of it.
+
+371
+00:21:45,300 --> 00:21:46,026
+What did I do wrong?
+
+372
+00:21:47,620 --> 00:21:48,152
+Put the cup.
+
+373
+00:21:48,540 --> 00:21:49,040
+Do it.
+
+374
+00:21:49,120 --> 00:21:49,620
+Put it down.
+
+375
+00:21:49,960 --> 00:21:50,524
+Put a lid on it.
+
+376
+00:21:52,920 --> 00:21:54,819
+And then put the coffee label on that.
+
+377
+00:21:54,900 --> 00:21:58,500
+Okay, it just disappeared.
+
+378
+00:21:58,540 --> 00:22:02,800
+I did the whole thing right.
+
+379
+00:22:02,820 --> 00:22:10,300
+Let me make sure I get this right.
+
+380
+00:22:10,340 --> 00:22:16,520
+Yeah, you do cold coffee.
+
+381
+00:22:16,580 --> 00:22:18,674
+Or do you do hot coffee?
+
+382
+00:22:19,640 --> 00:22:21,923
+Ice, blend up the ice, put the board in there.
+
+383
+00:22:27,430 --> 00:22:31,803
+It's the shit disappearing from your hand, or disappearing and going in your inventory that's, like, freaking me out.
+
+384
+00:22:34,410 --> 00:22:39,090
+Do the, whatever you want for those flavors, put the bullshit in here, like the cinnamon twigs or whatever the hell it is.
+
+385
+00:22:39,130 --> 00:22:41,809
+Alright, I get it.
+
+386
+00:22:41,950 --> 00:22:42,910
+Where's the fucking next customer?
+
+387
+00:22:42,910 --> 00:22:47,544
+Can I help you?
+
+388
+00:22:49,630 --> 00:22:51,969
+Here in the news, I hear stalker cases are on the rise.
+
+389
+00:22:52,050 --> 00:22:53,089
+It's scary.
+
+390
+00:22:53,150 --> 00:22:54,820
+A woman like me, you see, I have to be careful.
+
+391
+00:22:54,820 --> 00:22:58,860
+All the guys are always staring at me, so... Be careful, too.
+
+392
+00:22:58,920 --> 00:23:02,633
+Well, you don't have to worry as much as I do, but you should watch out either way.
+
+393
+00:23:04,460 --> 00:23:06,959
+Dark mocha chip chilepachino, please.
+
+394
+00:23:07,080 --> 00:23:08,100
+Dark mocha chip chilepachino.
+
+395
+00:23:08,120 --> 00:23:08,400
+You got it.
+
+396
+00:23:08,400 --> 00:23:16,939
+Okay, dark... Blended ice, coffee, milk, chocolate.
+
+397
+00:23:17,400 --> 00:23:19,140
+Blended ice, coffee, milk, chocolate.
+
+398
+00:23:19,160 --> 00:23:19,882
+Okay.
+
+399
+00:23:24,960 --> 00:23:25,662
+There's no ice in there.
+
+400
+00:23:31,100 --> 00:23:31,600
+Ice.
+
+401
+00:23:31,920 --> 00:23:32,420
+Cold cup.
+
+402
+00:23:38,430 --> 00:23:38,930
+Cold cup.
+
+403
+00:23:40,170 --> 00:23:40,670
+Uh, coffee.
+
+404
+00:23:41,750 --> 00:23:47,420
+Get that down.
+
+405
+00:23:47,460 --> 00:23:48,044
+Put it with ice.
+
+406
+00:23:50,320 --> 00:23:50,820
+Very nice.
+
+407
+00:23:50,820 --> 00:23:51,320
+Okay.
+
+408
+00:23:51,660 --> 00:23:52,160
+Then we need...
+
+409
+00:23:59,240 --> 00:24:01,528
+Coffee, milk, chocolate sauce, and cocoa powder.
+
+410
+00:24:02,010 --> 00:24:03,314
+Okay, milk.
+
+411
+00:24:08,290 --> 00:24:09,661
+Chocolate, dark chocolate, right?
+
+412
+00:24:10,710 --> 00:24:13,874
+Where's dark chocolate?
+
+413
+00:24:19,280 --> 00:24:20,583
+It's dark chocolate, where's dark chocolate?
+
+414
+00:24:28,260 --> 00:24:29,436
+I don't see a dark chocolate syrup.
+
+415
+00:24:29,700 --> 00:24:30,347
+I see chocolate.
+
+416
+00:24:31,580 --> 00:24:32,799
+I'm making the wrong one.
+
+417
+00:24:32,860 --> 00:24:34,106
+Is this regular chocolate?
+
+418
+00:24:36,980 --> 00:24:37,480
+Did it go in?
+
+419
+00:24:37,490 --> 00:24:40,479
+It never said dark?
+
+420
+00:24:44,290 --> 00:24:44,750
+Cocoa powder.
+
+421
+00:24:44,750 --> 00:24:51,377
+Alright, here you go.
+
+422
+00:24:54,860 --> 00:24:56,617
+There you are.
+
+423
+00:24:56,940 --> 00:24:57,440
+Thank you.
+
+424
+00:25:03,930 --> 00:25:04,888
+Oh my fucking god.
+
+425
+00:25:04,970 --> 00:25:06,324
+Do I really need the ticket on there?
+
+426
+00:25:06,970 --> 00:25:07,653
+Oh, come on!
+
+427
+00:25:11,590 --> 00:25:11,950
+Enjoy.
+
+428
+00:25:11,950 --> 00:25:25,148
+The powder makes it dark.
+
+429
+00:25:29,340 --> 00:25:30,101
+There's too many orders.
+
+430
+00:25:35,370 --> 00:25:36,948
+Alright, four regular coffees.
+
+431
+00:25:37,170 --> 00:25:38,601
+A matcha cake, please.
+
+432
+00:25:39,850 --> 00:25:40,601
+Stop pushing me.
+
+433
+00:25:41,230 --> 00:25:42,297
+Salted caramel mocha.
+
+434
+00:25:44,390 --> 00:25:46,287
+Then I'll have a matcha... Oh my god.
+
+435
+00:25:46,630 --> 00:25:48,584
+You always can't finish your drink, so let's share, man.
+
+436
+00:25:49,510 --> 00:25:50,178
+Sure, let's do that.
+
+437
+00:25:51,110 --> 00:25:51,941
+One pumpkin cake.
+
+438
+00:25:52,670 --> 00:25:53,969
+I think I'll have something to eat, too.
+
+439
+00:25:54,050 --> 00:25:54,940
+You can order first.
+
+440
+00:25:55,870 --> 00:25:57,036
+I'll have, um, hot cocoa.
+
+441
+00:25:57,980 --> 00:25:58,860
+Hot cocoa, are you serious?
+
+442
+00:25:58,880 --> 00:26:00,552
+I don't have any money right now.
+
+443
+00:26:01,600 --> 00:26:02,499
+You should have said that first.
+
+444
+00:26:02,560 --> 00:26:03,360
+Come on, I'll buy you one.
+
+445
+00:26:03,360 --> 00:26:04,286
+What do you want to drink?
+
+446
+00:26:04,970 --> 00:26:06,610
+Yes, but just say it.
+
+447
+00:26:06,650 --> 00:26:07,217
+He's got money.
+
+448
+00:26:08,190 --> 00:26:09,785
+No, it's not like that, but really, anything is fine.
+
+449
+00:26:10,310 --> 00:26:11,614
+Uh, really, I want a white mocha.
+
+450
+00:26:16,310 --> 00:26:17,043
+Okay, any food?
+
+451
+00:26:17,430 --> 00:26:18,249
+No, just the drink.
+
+452
+00:26:18,290 --> 00:26:20,425
+Come on, let's order some food.
+
+453
+00:26:21,170 --> 00:26:22,964
+But, uh, okay, uh, American waffles.
+
+454
+00:26:23,690 --> 00:26:24,190
+Waffles.
+
+455
+00:26:24,730 --> 00:26:25,677
+Uh, thanks, both of you.
+
+456
+00:26:27,510 --> 00:26:28,501
+Hey, where are you looking at?
+
+457
+00:26:29,330 --> 00:26:30,239
+Did you hear that noise?
+
+458
+00:26:31,290 --> 00:26:31,790
+What noise?
+
+459
+00:26:33,170 --> 00:26:33,730
+I didn't hear it either.
+
+460
+00:26:33,730 --> 00:26:35,495
+Oh, it's probably nothing.
+
+461
+00:26:37,600 --> 00:26:38,760
+It must be your imagination.
+
+462
+00:26:38,760 --> 00:26:40,431
+Okay, so, um, guys.
+
+463
+00:26:41,860 --> 00:26:45,231
+I got a- a- a- what do you want?
+
+464
+00:26:47,740 --> 00:26:48,240
+I made up my mind.
+
+465
+00:26:48,260 --> 00:26:48,952
+An apple pie.
+
+466
+00:26:49,460 --> 00:26:50,003
+Apple pie?
+
+467
+00:26:53,400 --> 00:26:53,900
+Um...
+
+468
+00:26:58,600 --> 00:26:59,070
+Apple pie.
+
+469
+00:26:59,070 --> 00:27:00,744
+I'm just gonna give you an apple pie and just tell you to leave.
+
+470
+00:27:01,530 --> 00:27:04,461
+Apple pie, waffles, a white mocha.
+
+471
+00:27:06,950 --> 00:27:07,571
+Apple pie.
+
+472
+00:27:11,280 --> 00:27:11,780
+Wait.
+
+473
+00:27:13,920 --> 00:27:14,751
+Matcha cake?
+
+474
+00:27:15,420 --> 00:27:15,920
+Pumpkin?
+
+475
+00:27:15,920 --> 00:27:16,420
+No.
+
+476
+00:27:29,060 --> 00:27:29,799
+I think it's this one.
+
+477
+00:27:29,840 --> 00:27:32,725
+Because I don't remember the pumpkin cake.
+
+478
+00:27:35,630 --> 00:27:36,748
+Was there a pumpkin cake?
+
+479
+00:27:36,850 --> 00:27:39,681
+I remember the American waffle.
+
+480
+00:27:42,170 --> 00:27:42,955
+I think, no, it is this one.
+
+481
+00:27:45,150 --> 00:27:46,385
+Wow, can't believe you remembered all that.
+
+482
+00:27:46,830 --> 00:27:47,371
+We'll be waiting.
+
+483
+00:27:54,060 --> 00:27:55,043
+Oh my god.
+
+484
+00:27:57,550 --> 00:27:58,763
+Okay, pumpkin cake.
+
+485
+00:27:59,370 --> 00:28:01,899
+Pumpkin cake, American waffle, apple pie.
+
+486
+00:28:05,030 --> 00:28:05,832
+Pumpkin cake.
+
+487
+00:28:12,470 --> 00:28:13,234
+What the fuck is this?
+
+488
+00:28:14,560 --> 00:28:15,203
+American waffle.
+
+489
+00:28:18,920 --> 00:28:19,438
+Pumpkin cake.
+
+490
+00:28:19,500 --> 00:28:24,856
+American waffle.
+
+491
+00:28:26,180 --> 00:28:26,861
+Pumpkin cake.
+
+492
+00:28:33,490 --> 00:28:34,056
+How do I put this down?
+
+493
+00:28:35,530 --> 00:28:37,960
+I need a label for each individual food item?
+
+494
+00:28:38,020 --> 00:28:45,720
+American waffle.
+
+495
+00:28:45,780 --> 00:28:46,321
+Pumpkin cake.
+
+496
+00:28:54,150 --> 00:28:54,835
+Uh, what else was it?
+
+497
+00:28:56,670 --> 00:29:00,055
+A... Matcha chiffon cake.
+
+498
+00:29:12,810 --> 00:29:13,310
+Okay, got it.
+
+499
+00:29:19,530 --> 00:29:22,205
+Uh... Okay, now what do you want?
+
+500
+00:29:23,170 --> 00:29:23,877
+A white mocha?
+
+501
+00:29:25,250 --> 00:29:26,272
+Salted caramel mocha.
+
+502
+00:29:30,540 --> 00:29:31,783
+Coffee, steamed milk, white chocolate.
+
+503
+00:29:39,240 --> 00:29:39,740
+Steamed milk.
+
+504
+00:29:40,180 --> 00:29:41,205
+Milk, milk, milk, milk, milk, milk, milk.
+
+505
+00:29:44,580 --> 00:29:45,383
+I'm not soy milk.
+
+506
+00:29:50,020 --> 00:29:50,520
+White chocolate.
+
+507
+00:29:50,580 --> 00:29:51,080
+Okay.
+
+508
+00:29:51,280 --> 00:29:51,780
+Bingo.
+
+509
+00:29:52,370 --> 00:29:53,148
+White chocolate.
+
+510
+00:29:53,230 --> 00:29:53,730
+Where is it?
+
+511
+00:29:57,150 --> 00:29:58,398
+Move this fucking out of the way, please.
+
+512
+00:30:00,150 --> 00:30:00,947
+White chocolate sauce.
+
+513
+00:30:01,110 --> 00:30:01,610
+Lid.
+
+514
+00:30:05,130 --> 00:30:06,776
+This is the white mocha.
+
+515
+00:30:07,820 --> 00:30:08,320
+Take it.
+
+516
+00:30:08,720 --> 00:30:14,460
+The next one is the salted caramel mocha.
+
+517
+00:30:14,520 --> 00:30:23,149
+Coffee, steamed milk, caramel syrup, hazelnut syrup, cho- caramel, hazelnut, chocolate.
+
+518
+00:30:23,850 --> 00:30:26,632
+Caramel, hazelnut, chocolate, caramel, hazelnut, chocolate, caramel, hazelnut, chocolate.
+
+519
+00:30:38,100 --> 00:30:41,857
+Caramel, hazelnut, chocolate.
+
+520
+00:30:42,480 --> 00:30:43,255
+Whoa!
+
+521
+00:30:43,520 --> 00:30:44,390
+Throw it away, fuck you!
+
+522
+00:30:45,340 --> 00:30:45,840
+Don't move.
+
+523
+00:30:50,520 --> 00:30:51,020
+Fuck!
+
+524
+00:30:51,270 --> 00:30:51,770
+I'm so mad.
+
+525
+00:30:55,630 --> 00:30:57,269
+Who puts almond syrup on the right?
+
+526
+00:30:57,350 --> 00:30:58,186
+Where's chocolate?
+
+527
+00:30:58,390 --> 00:30:59,472
+Oh my god, whatever.
+
+528
+00:31:10,710 --> 00:31:11,294
+Chocolate.
+
+529
+00:31:12,320 --> 00:31:12,871
+Hazelnut.
+
+530
+00:31:13,360 --> 00:31:13,860
+Caramel.
+
+531
+00:31:17,140 --> 00:31:17,640
+There.
+
+532
+00:31:18,940 --> 00:31:19,440
+Take it.
+
+533
+00:31:23,380 --> 00:31:25,009
+And then somebody wants an apple pie?
+
+534
+00:31:27,060 --> 00:31:28,285
+Matcha Chilipuchino.
+
+535
+00:31:29,610 --> 00:31:31,285
+Matcha- Matcha Chilupu- What is it?
+
+536
+00:31:31,870 --> 00:31:33,018
+Matcha Chilupuchino.
+
+537
+00:31:34,810 --> 00:31:35,310
+Ice milk.
+
+538
+00:31:36,350 --> 00:31:37,005
+Matcha whipped cream.
+
+539
+00:31:37,210 --> 00:31:38,087
+Ice milk, matcha whipped cream.
+
+540
+00:31:38,230 --> 00:31:39,054
+Ice milk, matcha whipped cream.
+
+541
+00:31:41,930 --> 00:31:42,957
+Ice, milk, matcha, whipped cream.
+
+542
+00:31:43,480 --> 00:31:45,543
+Ice, milk, matcha, whipped cream.
+
+543
+00:32:01,070 --> 00:32:07,982
+Ice, milk, matcha, matcha, whipped cream.
+
+544
+00:32:12,150 --> 00:32:26,149
+Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz Whiz
+
+545
+00:32:47,830 --> 00:32:49,022
+What is in my inventory?
+
+546
+00:32:49,790 --> 00:32:52,569
+I have a fucking full Resident Evil inventory right now.
+
+547
+00:32:52,710 --> 00:32:53,519
+What is going on here?
+
+548
+00:32:54,590 --> 00:32:55,090
+Thank you.
+
+549
+00:33:04,940 --> 00:33:06,242
+I have so much shit in my inventory.
+
+550
+00:33:32,960 --> 00:33:33,461
+Here's my order.
+
+551
+00:33:40,610 --> 00:33:41,110
+Um, what?
+
+552
+00:33:43,090 --> 00:33:43,490
+Latte.
+
+553
+00:33:43,490 --> 00:33:44,182
+You got it.
+
+554
+00:33:44,650 --> 00:33:45,918
+Latte is just milk and... Is it?
+
+555
+00:33:46,200 --> 00:33:46,580
+Right?
+
+556
+00:33:46,580 --> 00:33:47,357
+It's just milk and coffee.
+
+557
+00:33:47,480 --> 00:33:48,472
+Coffee, steam, milk.
+
+558
+00:33:49,160 --> 00:33:49,921
+Sometimes I could be wrong.
+
+559
+00:34:04,360 --> 00:34:04,860
+There you go.
+
+560
+00:34:04,980 --> 00:34:05,480
+Fast.
+
+561
+00:34:06,280 --> 00:34:07,229
+Fast as fuck.
+
+562
+00:34:07,310 --> 00:34:08,053
+Hey.
+
+563
+00:34:12,690 --> 00:34:13,690
+I'm a private investigator.
+
+564
+00:34:13,710 --> 00:34:16,150
+Did you spot anything suspicious around the area?
+
+565
+00:34:16,150 --> 00:34:19,550
+There have been numerous reports of people getting harassed.
+
+566
+00:34:19,610 --> 00:34:21,830
+I was wondering if you've seen anything in the store.
+
+567
+00:34:21,870 --> 00:34:24,820
+I don't know if something ever happens.
+
+568
+00:34:24,860 --> 00:34:28,396
+Try closing the store early if you don't want to get in trouble.
+
+569
+00:34:29,380 --> 00:34:30,360
+I don't want to get in trouble.
+
+570
+00:34:30,380 --> 00:34:34,451
+How many don't want to get in trouble?
+
+571
+00:34:38,000 --> 00:34:46,010
+Has anybody pressed the right-most fast-forward button on Sims?
+
+572
+00:34:46,070 --> 00:34:46,570
+What was that?
+
+573
+00:34:47,390 --> 00:34:47,949
+Sweep the floor.
+
+574
+00:34:47,970 --> 00:34:50,840
+This is gonna be like a fucking monster.
+
+575
+00:34:53,850 --> 00:34:54,391
+Goddammit.
+
+576
+00:35:03,060 --> 00:35:03,721
+How do I sweep the floor?
+
+577
+00:35:12,880 --> 00:35:13,360
+Okay.
+
+578
+00:35:13,360 --> 00:35:14,059
+How do I sweep the floor?
+
+579
+00:35:14,100 --> 00:35:20,629
+Okay.
+
+580
+00:35:31,710 --> 00:35:32,811
+There's gonna be like somebody in here.
+
+581
+00:36:06,350 --> 00:36:08,655
+I'm gonna have to like hide from a murderer or something, right?
+
+582
+00:36:16,270 --> 00:36:19,935
+Right now, I'm gripping this fucking broom like a baseball bat.
+
+583
+00:36:23,000 --> 00:36:26,885
+Like the actual broom part, I'm like holding that like a lightsaber.
+
+584
+00:36:30,650 --> 00:36:31,611
+What the fuck, dude?
+
+585
+00:36:42,640 --> 00:36:43,200
+What's going on?
+
+586
+00:36:43,200 --> 00:36:43,782
+How do I get out of here?
+
+587
+00:36:49,900 --> 00:36:50,620
+How do I get out of here?
+
+588
+00:36:50,620 --> 00:36:52,090
+Oh.
+
+589
+00:36:52,090 --> 00:36:55,680
+Am I closed?
+
+590
+00:36:59,410 --> 00:37:00,693
+It's just open.
+
+591
+00:37:04,220 --> 00:37:05,301
+Do I have to lock the door?
+
+592
+00:37:13,410 --> 00:37:14,369
+Oh, I don't need my keys.
+
+593
+00:37:14,410 --> 00:37:27,590
+Dude, I can't see anything.
+
+594
+00:37:27,670 --> 00:37:30,713
+Ah, fuck you.
+
+595
+00:37:38,300 --> 00:37:38,800
+What is that?
+
+596
+00:37:45,580 --> 00:37:46,303
+Put this shit back.
+
+597
+00:37:51,260 --> 00:37:51,962
+Pick up the car key.
+
+598
+00:37:54,090 --> 00:37:54,590
+Hello?
+
+599
+00:37:57,690 --> 00:37:58,791
+Why can't I pick the car key up?
+
+600
+00:38:27,140 --> 00:38:28,300
+Dude, get the fuck out of here.
+
+601
+00:38:28,320 --> 00:38:37,933
+How do I get rid of this?
+
+602
+00:38:45,630 --> 00:38:46,234
+Spilt milk?
+
+603
+00:38:48,690 --> 00:38:49,437
+Why can't I put this down?
+
+604
+00:38:50,770 --> 00:38:51,314
+Trash item.
+
+605
+00:38:53,370 --> 00:38:54,112
+Spilt milk.
+
+606
+00:38:57,160 --> 00:38:58,396
+A whole milk weapon.
+
+607
+00:38:58,700 --> 00:38:59,379
+How do I get rid of this?
+
+608
+00:38:59,420 --> 00:39:08,899
+Are there more?
+
+609
+00:39:09,160 --> 00:39:09,660
+Oh.
+
+610
+00:39:23,360 --> 00:39:24,341
+Yeah, I fucking hate this game.
+
+611
+00:39:37,270 --> 00:39:37,868
+Anything else?
+
+612
+00:39:37,950 --> 00:39:38,871
+I can't throw these away.
+
+613
+00:39:50,270 --> 00:39:51,205
+Put it in the fridge?
+
+614
+00:39:51,530 --> 00:39:52,643
+Why would I put fridge?
+
+615
+00:39:53,290 --> 00:39:54,137
+This was on the ground.
+
+616
+00:39:55,730 --> 00:40:03,420
+Who would put it back on the fridge?
+
+617
+00:40:03,580 --> 00:40:10,830
+What was that?
+
+618
+00:40:26,740 --> 00:40:27,240
+What?
+
+619
+00:40:41,950 --> 00:40:42,969
+Is this Freddy Fazbear's?
+
+620
+00:40:43,030 --> 00:40:46,070
+It's not.
+
+621
+00:40:46,130 --> 00:40:48,127
+Okay.
+
+622
+00:40:48,430 --> 00:41:01,270
+Can I like watch TV or something?
+
+623
+00:41:01,310 --> 00:41:09,180
+Do I have my car keys?
+
+624
+00:42:03,200 --> 00:42:04,106
+Okay, another day.
+
+625
+00:42:06,400 --> 00:42:07,701
+Put my stuff away and talk to senpai.
+
+626
+00:42:16,790 --> 00:42:17,290
+Hey.
+
+627
+00:42:19,530 --> 00:42:20,249
+Hey, seriously?
+
+628
+00:42:20,270 --> 00:42:21,789
+You're late again.
+
+629
+00:42:21,890 --> 00:42:22,639
+Did you oversleep?
+
+630
+00:42:23,570 --> 00:42:24,178
+I'm so sorry.
+
+631
+00:42:25,130 --> 00:42:26,975
+No, not I'm so sorry.
+
+632
+00:42:28,500 --> 00:42:29,891
+I want you to not be late.
+
+633
+00:42:30,940 --> 00:42:32,152
+This is the second time.
+
+634
+00:42:32,880 --> 00:42:33,380
+I'm sorry.
+
+635
+00:42:34,260 --> 00:42:36,240
+A little more enthusiasm would help, don't you think?
+
+636
+00:42:36,280 --> 00:42:40,190
+Why don't you ask your mama to wake you up?
+
+637
+00:42:40,250 --> 00:42:43,310
+This guy's a dick.
+
+638
+00:42:43,350 --> 00:42:48,059
+What a dick.
+
+639
+00:42:53,490 --> 00:42:55,355
+Where does this guy keep going, by the way?
+
+640
+00:42:56,980 --> 00:42:57,962
+Does he just leave?
+
+641
+00:43:08,980 --> 00:43:09,859
+I didn't talk to him twice?
+
+642
+00:43:09,900 --> 00:43:10,619
+How?
+
+643
+00:43:10,660 --> 00:43:13,208
+Alright, close this shit.
+
+644
+00:43:17,140 --> 00:43:17,640
+I didn't do that.
+
+645
+00:43:22,340 --> 00:43:23,284
+Alright, put away my stuff.
+
+646
+00:43:27,460 --> 00:43:28,559
+Start the day, let's go.
+
+647
+00:43:28,620 --> 00:43:30,159
+Alright, I got my coffee there.
+
+648
+00:43:30,220 --> 00:43:31,662
+Alright, let's go.
+
+649
+00:43:45,420 --> 00:43:46,408
+How much shit are you ordering?
+
+650
+00:43:47,860 --> 00:43:54,970
+Coffee, scone, toffee, apple pie, waffle, apple pie, scone, toffee.
+
+651
+00:43:55,030 --> 00:43:56,715
+Okay.
+
+652
+00:44:02,270 --> 00:44:04,495
+Okay.
+
+653
+00:44:06,560 --> 00:44:07,951
+Is that just somebody, like, crouching?
+
+654
+00:44:09,080 --> 00:44:10,204
+Okay, what was it?
+
+655
+00:44:12,170 --> 00:44:14,277
+Apple pie, scone, toffee, waffle.
+
+656
+00:44:18,250 --> 00:44:18,750
+Oops.
+
+657
+00:44:30,210 --> 00:44:31,659
+American... Okay, no, I do need that.
+
+658
+00:44:33,310 --> 00:44:35,914
+This is the apple pie.
+
+659
+00:44:39,280 --> 00:45:00,720
+go here's your waffle you need a coffee too that's fine here you go making it really easy thank you very much appreciate that thank you and you wanted a uh American scone caramel toffee do we even have those oh okay
+
+660
+00:45:10,300 --> 00:45:10,800
+Thank you.
+
+661
+00:45:12,580 --> 00:45:13,165
+Scones are good.
+
+662
+00:45:13,790 --> 00:45:13,910
+Ah.
+
+663
+00:45:13,910 --> 00:45:15,566
+Hey, girl.
+
+664
+00:45:15,950 --> 00:45:16,635
+Thank you very much.
+
+665
+00:45:18,870 --> 00:45:19,559
+You look impressed.
+
+666
+00:45:20,350 --> 00:45:24,309
+No need to... Nihongo Jozumi.
+
+667
+00:45:24,430 --> 00:45:25,776
+I've been living here for more than 15 years.
+
+668
+00:45:26,740 --> 00:45:28,398
+Hey, girl.
+
+669
+00:45:28,580 --> 00:45:29,851
+Something's not right about this place.
+
+670
+00:45:30,960 --> 00:45:32,734
+I didn't think that because I'm not around town.
+
+671
+00:45:33,500 --> 00:45:34,487
+Something about this store.
+
+672
+00:45:36,320 --> 00:45:37,362
+Because of that guy over there.
+
+673
+00:45:45,240 --> 00:45:45,420
+Huh?
+
+674
+00:45:45,420 --> 00:45:47,393
+I guess it was just my imagination.
+
+675
+00:45:48,440 --> 00:45:49,565
+Are you haunted by any chance?
+
+676
+00:45:50,550 --> 00:45:51,169
+Well, maybe I am.
+
+677
+00:45:51,210 --> 00:45:52,020
+Haha.
+
+678
+00:45:52,770 --> 00:45:54,380
+Either way, I'm running late, so I'm going to have to go.
+
+679
+00:45:54,440 --> 00:45:55,381
+So long.
+
+680
+00:46:29,840 --> 00:46:30,340
+Okay, good.
+
+681
+00:46:30,600 --> 00:46:32,664
+What do you want?
+
+682
+00:46:36,270 --> 00:46:38,607
+Vanilla, you know, plus milk?
+
+683
+00:46:39,050 --> 00:46:39,752
+Plus milk.
+
+684
+00:46:45,390 --> 00:46:48,535
+You come into a coffee shop and you order a glass of milk.
+
+685
+00:46:52,180 --> 00:46:52,680
+What?
+
+686
+00:46:54,400 --> 00:46:54,900
+What do you want?
+
+687
+00:46:54,900 --> 00:46:57,248
+How do I make that...
+
+688
+00:47:01,140 --> 00:47:04,843
+Ice, milk... Okay, ice, milk, vanilla, vanilla.
+
+689
+00:47:14,590 --> 00:47:15,631
+Ice, milk, vanilla, vanilla.
+
+690
+00:47:25,100 --> 00:47:29,946
+Vanilla... Vanilla.
+
+691
+00:47:33,050 --> 00:47:33,330
+Got it.
+
+692
+00:47:33,330 --> 00:47:34,117
+Okay.
+
+693
+00:47:35,550 --> 00:47:36,972
+Then you just want, like, fuckin' milk?
+
+694
+00:47:41,620 --> 00:47:42,335
+What is milk?
+
+695
+00:47:42,580 --> 00:47:44,771
+You want just- You just want, like, a carton of milk.
+
+696
+00:47:46,740 --> 00:47:48,404
+I don't think- I can't sell these to you.
+
+697
+00:47:54,580 --> 00:47:55,930
+I can't just sell you a carton of milk.
+
+698
+00:47:57,380 --> 00:47:58,859
+Like, alright, I guess I'm going to.
+
+699
+00:47:58,940 --> 00:47:59,442
+Here, milk.
+
+700
+00:48:01,690 --> 00:48:03,352
+Um, you want two milks?
+
+701
+00:48:12,440 --> 00:48:12,820
+Okay.
+
+702
+00:48:12,820 --> 00:48:16,000
+Here you go.
+
+703
+00:48:16,060 --> 00:48:19,563
+What the fuck?
+
+704
+00:48:26,190 --> 00:48:30,036
+Yeah, I have two full glasses of milk at the coffee shop.
+
+705
+00:48:38,790 --> 00:48:39,413
+Holy shit.
+
+706
+00:48:42,890 --> 00:48:43,970
+Dear Q, can I have your number?
+
+707
+00:48:43,990 --> 00:48:45,730
+Would you like to order anything?
+
+708
+00:48:45,770 --> 00:48:48,080
+Mmm, your heart.
+
+709
+00:48:48,140 --> 00:48:49,872
+Oh, please.
+
+710
+00:48:51,020 --> 00:48:52,692
+I think I'll go with your recommendation.
+
+711
+00:48:53,820 --> 00:48:54,320
+What's your name?
+
+712
+00:48:54,340 --> 00:48:54,914
+Tell me your name.
+
+713
+00:48:55,180 --> 00:48:59,047
+Uh, our recommendation would be the limited time only double chocolate Chile pacino.
+
+714
+00:49:00,510 --> 00:49:00,770
+I see.
+
+715
+00:49:00,770 --> 00:49:01,494
+What's your phone number?
+
+716
+00:49:04,370 --> 00:49:05,508
+I'm that good looking, aren't I?
+
+717
+00:49:05,630 --> 00:49:06,710
+I lose words myself.
+
+718
+00:49:06,730 --> 00:49:08,024
+I'm quite popular around here.
+
+719
+00:49:08,570 --> 00:49:09,291
+That was your chance.
+
+720
+00:49:18,250 --> 00:49:20,262
+This guy is a clown.
+
+721
+00:49:21,710 --> 00:49:23,086
+Uh, hey, what do you want?
+
+722
+00:49:23,410 --> 00:49:24,652
+You want a fucking coffee or what?
+
+723
+00:49:29,420 --> 00:49:29,920
+Here.
+
+724
+00:49:30,180 --> 00:49:30,904
+Order a fucking coffee.
+
+725
+00:49:33,460 --> 00:49:34,179
+What's with the attitude?
+
+726
+00:49:34,200 --> 00:49:34,952
+There's no attitude.
+
+727
+00:49:35,420 --> 00:49:36,732
+I'm fucking... I'm, like, working.
+
+728
+00:49:37,520 --> 00:49:38,158
+You'll regret this.
+
+729
+00:49:38,220 --> 00:49:38,660
+I'm going home.
+
+730
+00:49:38,660 --> 00:49:41,271
+I'm literally, like... Whatever.
+
+731
+00:49:43,240 --> 00:49:44,370
+Do you want a drink or not?
+
+732
+00:49:44,410 --> 00:49:46,040
+Oh my god.
+
+733
+00:49:47,650 --> 00:49:48,869
+You know, I'll tell you.
+
+734
+00:49:48,930 --> 00:50:03,028
+I think I mentioned this before, but, like, working at, like, food retail like this, you must have to put up with such horse shit every fucking goddamn day.
+
+735
+00:50:07,270 --> 00:50:07,997
+Here comes the rant.
+
+736
+00:50:09,450 --> 00:50:10,230
+What the fuck?
+
+737
+00:50:10,230 --> 00:50:12,065
+I thought that was a giant, like, centipede.
+
+738
+00:50:12,610 --> 00:50:13,729
+I thought that was a monster.
+
+739
+00:50:13,810 --> 00:50:15,491
+I thought this was a giant centipede monster or something.
+
+740
+00:50:26,540 --> 00:50:27,302
+Take out the trash.
+
+741
+00:50:30,370 --> 00:50:30,870
+Alright.
+
+742
+00:50:30,990 --> 00:50:31,490
+Okay.
+
+743
+00:50:31,650 --> 00:50:32,320
+Like, fuck off.
+
+744
+00:50:33,050 --> 00:50:33,550
+What the...
+
+745
+00:51:32,570 --> 00:51:33,331
+Fucking wanker.
+
+746
+00:52:08,850 --> 00:52:09,550
+Bus tables?
+
+747
+00:52:09,550 --> 00:52:22,007
+Did that work?
+
+748
+00:52:28,830 --> 00:52:29,330
+What is that?
+
+749
+00:52:37,140 --> 00:52:38,853
+I, uh, with a toilet cleaner?
+
+750
+00:52:39,800 --> 00:52:40,301
+Oh fuck.
+
+751
+00:52:46,650 --> 00:52:49,130
+I did- I thought it was just like a bucket of cleaning solution.
+
+752
+00:52:49,170 --> 00:52:49,670
+I don't know.
+
+753
+00:52:55,530 --> 00:52:56,030
+What is this?
+
+754
+00:52:56,090 --> 00:53:00,275
+How do I bust the tables?
+
+755
+00:53:04,200 --> 00:53:05,538
+Millionaire streamer doesn't know.
+
+756
+00:53:05,700 --> 00:53:06,659
+I don't know where the material.
+
+757
+00:53:06,700 --> 00:53:07,519
+I don't know where the cleaner is.
+
+758
+00:53:07,560 --> 00:53:10,488
+Oh, okay.
+
+759
+00:53:11,150 --> 00:53:11,410
+Alright.
+
+760
+00:53:11,410 --> 00:53:11,910
+It's right there.
+
+761
+00:53:11,930 --> 00:53:12,430
+Alright.
+
+762
+00:53:13,070 --> 00:53:13,711
+I didn't know what it was.
+
+763
+00:53:35,200 --> 00:53:36,319
+Jesus fucking Christ.
+
+764
+00:53:36,400 --> 00:53:49,738
+Is there more tables to bust?
+
+765
+00:53:59,290 --> 00:54:00,833
+And put the, put this, I want to, there we go.
+
+766
+00:54:04,160 --> 00:54:05,450
+Is that where the milk guy was sitting?
+
+767
+00:54:06,860 --> 00:54:07,821
+That is where the milk guy was sitting.
+
+768
+00:54:44,000 --> 00:54:44,501
+A neighbor?
+
+769
+00:55:09,460 --> 00:55:12,624
+What the flying fuck are you doing, lady?
+
+770
+00:55:35,830 --> 00:55:37,580
+Jesus, young ones these days.
+
+771
+00:55:37,640 --> 00:55:39,307
+Holy shit.
+
+772
+00:55:42,440 --> 00:55:44,295
+I was like, I'm like, okay.
+
+773
+00:55:44,860 --> 00:55:46,224
+I'm fucking swinging.
+
+774
+00:55:51,060 --> 00:55:54,290
+I'm like, I'm fucking, I'm ready to start smashing ahead.
+
+775
+00:55:54,330 --> 00:55:55,235
+You know what I mean?
+
+776
+00:55:58,250 --> 00:55:58,990
+Like, yo.
+
+777
+00:55:58,990 --> 00:55:59,490
+Yo.
+
+778
+00:56:03,780 --> 00:56:05,719
+Everybody's got a circle, right?
+
+779
+00:56:05,820 --> 00:56:09,133
+That's like five, like six, ten feet around you.
+
+780
+00:56:10,980 --> 00:56:13,230
+Nobody enters that circle going 100 miles per hour.
+
+781
+00:56:15,320 --> 00:56:15,800
+What's up?
+
+782
+00:56:15,800 --> 00:56:16,341
+What's going on here?
+
+783
+00:56:35,720 --> 00:56:36,781
+Oh, your neck!
+
+784
+00:56:43,090 --> 00:56:43,590
+God.
+
+785
+00:56:47,730 --> 00:56:49,127
+That was a YouTuber reaction?
+
+786
+00:56:49,350 --> 00:56:56,780
+I mean, that was a... That is a I'm ready to punch someone in the face reaction.
+
+787
+00:58:01,360 --> 00:58:01,860
+What's up?
+
+788
+00:58:03,410 --> 00:58:05,268
+Today's your first closing shift.
+
+789
+00:58:05,450 --> 00:58:06,770
+Oh God, that's the title.
+
+790
+00:58:06,790 --> 00:58:10,710
+I have a question.
+
+791
+00:58:10,810 --> 00:58:12,515
+Do you get strange customers around at night?
+
+792
+00:58:14,260 --> 00:58:14,997
+Well, sometimes we do.
+
+793
+00:58:15,140 --> 00:58:16,179
+Just brush it off when they come.
+
+794
+00:58:16,260 --> 00:58:16,939
+Focus on your work.
+
+795
+00:58:16,980 --> 00:58:17,541
+There's plenty to do.
+
+796
+00:58:21,210 --> 00:58:22,970
+Like, you gotta be fucking kidding me.
+
+797
+00:58:22,970 --> 00:58:25,377
+Actually, I'm afraid I might be... Yeah, being stalked.
+
+798
+00:58:26,340 --> 00:58:29,039
+Haha, you want me to believe someone is interested in the likes of you?
+
+799
+00:58:29,120 --> 00:58:29,649
+What the fuck?
+
+800
+00:58:30,320 --> 00:58:32,290
+I guess I'll come flying to help you if anything ever happens.
+
+801
+00:58:34,400 --> 00:58:42,968
+Dude, you... Okay.
+
+802
+00:58:44,670 --> 00:58:45,170
+Alright.
+
+803
+00:58:49,960 --> 00:58:51,891
+Pickin' up the fuckin' VHS player.
+
+804
+00:58:53,600 --> 00:58:54,275
+Like, rip!
+
+805
+00:58:54,520 --> 00:58:55,020
+Off the wall.
+
+806
+00:58:55,790 --> 00:58:56,891
+Sit that shit right fuckin' here.
+
+807
+00:59:15,960 --> 00:59:16,719
+Can you use the phone?
+
+808
+00:59:16,760 --> 00:59:19,563
+Is there a phone?
+
+809
+00:59:27,490 --> 00:59:28,096
+Is there a telephone?
+
+810
+00:59:29,370 --> 00:59:30,209
+Oh, I have a phone, don't I?
+
+811
+00:59:30,270 --> 00:59:34,030
+Can I use it?
+
+812
+00:59:34,070 --> 00:59:34,891
+How do I use it?
+
+813
+00:59:56,090 --> 00:59:58,145
+Go to the bathroom, can you order a macchiato for me?
+
+814
+00:59:58,890 --> 00:59:59,070
+Okay.
+
+815
+00:59:59,070 --> 01:00:03,820
+I'll have a cinnamon roll, churros, and a cup of coffee, please, and add whipped cream to it.
+
+816
+01:00:03,880 --> 01:00:05,884
+Alright, cinnamon roll, churro, coffee, whipped cream.
+
+817
+01:00:13,740 --> 01:00:14,240
+Huh?
+
+818
+01:00:15,020 --> 01:00:15,753
+Paying separately.
+
+819
+01:00:16,120 --> 01:00:19,187
+Together is fine, and I'll have a matcha Chile pacino.
+
+820
+01:00:24,740 --> 01:00:25,240
+be fine.
+
+821
+01:00:25,660 --> 01:00:27,087
+Now, what did Mari want again?
+
+822
+01:00:29,580 --> 01:00:30,115
+Macchiato.
+
+823
+01:00:30,280 --> 01:00:31,292
+Oh my god, I have to remember this.
+
+824
+01:00:32,000 --> 01:00:33,089
+You mean Chilipuccino.
+
+825
+01:00:34,560 --> 01:00:35,356
+She's gonna catch a cold.
+
+826
+01:00:35,540 --> 01:00:36,182
+No, she won't.
+
+827
+01:00:39,710 --> 01:00:42,103
+You know, I would be fine, but Mari won't be.
+
+828
+01:00:43,350 --> 01:00:44,702
+You didn't hear what I said earlier, right?
+
+829
+01:00:45,670 --> 01:00:46,170
+Hear what?
+
+830
+01:00:46,950 --> 01:00:48,402
+Caramel macchiato hot, please.
+
+831
+01:00:49,390 --> 01:00:50,354
+Hot caramel macchiato, got it.
+
+832
+01:00:51,920 --> 01:00:53,319
+Um, okay.
+
+833
+01:00:53,380 --> 01:00:55,180
+Well, I'm just gonna, whatever you put on here, I'm just gonna do it.
+
+834
+01:00:55,180 --> 01:00:55,680
+Alright.
+
+835
+01:00:57,700 --> 01:00:58,200
+Matcha.
+
+836
+01:00:59,800 --> 01:01:00,839
+Do the food first.
+
+837
+01:01:00,900 --> 01:01:01,400
+It's easy.
+
+838
+01:01:03,700 --> 01:01:04,619
+Strawberry and cream roll.
+
+839
+01:01:04,660 --> 01:01:05,358
+Strawberry churro.
+
+840
+01:01:05,420 --> 01:01:07,464
+Okay.
+
+841
+01:01:16,120 --> 01:01:17,360
+Wait, what did I just put in there?
+
+842
+01:01:17,380 --> 01:01:20,530
+Did I put that in?
+
+843
+01:01:20,630 --> 01:01:21,130
+Is that correct?
+
+844
+01:01:22,350 --> 01:01:22,850
+Fuck, that's wrong.
+
+845
+01:01:23,010 --> 01:01:23,510
+Oops.
+
+846
+01:01:24,050 --> 01:01:25,561
+Uh, I don't... Oops.
+
+847
+01:01:26,710 --> 01:01:32,415
+Strawberry... Strawberry churro.
+
+848
+01:01:37,780 --> 01:01:38,819
+I forgot immediately.
+
+849
+01:01:38,860 --> 01:01:43,594
+Okay, strawberry and cream something something.
+
+850
+01:01:45,720 --> 01:01:46,200
+That's it, right?
+
+851
+01:01:46,200 --> 01:01:46,700
+Strawberry and cream.
+
+852
+01:01:46,700 --> 01:01:47,701
+Yep.
+
+853
+01:01:54,230 --> 01:01:56,883
+Now you want coffee whipped cream.
+
+854
+01:01:58,370 --> 01:01:58,870
+Macchiato.
+
+855
+01:01:58,870 --> 01:01:59,632
+Coffee whipped cream is easy.
+
+856
+01:02:07,830 --> 01:02:08,912
+Coffee whipped cream right here.
+
+857
+01:02:13,000 --> 01:02:14,339
+Hot coffee with a whipped cream.
+
+858
+01:02:14,440 --> 01:02:19,880
+I feel like that just kind of would disappear after a second, wouldn't it?
+
+859
+01:02:19,900 --> 01:02:20,400
+Matcha.
+
+860
+01:02:21,620 --> 01:02:22,343
+Chilipuchino.
+
+861
+01:02:26,460 --> 01:02:27,293
+This is cold.
+
+862
+01:02:27,740 --> 01:02:28,399
+Are these both cold?
+
+863
+01:02:28,420 --> 01:02:30,997
+Yeah.
+
+864
+01:02:31,480 --> 01:02:33,146
+Okay, so this is blended ice, blended ice.
+
+865
+01:02:34,450 --> 01:02:37,508
+Blended ice twice, milk, coffee.
+
+866
+01:02:37,890 --> 01:02:38,711
+Milk, milk, coffee.
+
+867
+01:02:44,140 --> 01:02:44,640
+There's nothing...
+
+868
+01:02:56,990 --> 01:02:57,833
+Wait, one of them's hot?
+
+869
+01:02:59,580 --> 01:03:01,305
+Caramel macchiato, matcha, Chile pacino.
+
+870
+01:03:06,680 --> 01:03:07,278
+Oh, it is hot.
+
+871
+01:03:07,340 --> 01:03:07,840
+Okay.
+
+872
+01:03:08,500 --> 01:03:09,566
+So I'll do the colon first.
+
+873
+01:03:11,820 --> 01:03:12,383
+Caramel macchiato.
+
+874
+01:03:13,510 --> 01:03:17,348
+Caramel matcha Chile pacino.
+
+875
+01:03:17,810 --> 01:03:19,513
+Alright, milk, matcha, whipped cream.
+
+876
+01:03:29,510 --> 01:03:30,010
+Milk.
+
+877
+01:03:32,210 --> 01:03:32,781
+Matcha.
+
+878
+01:03:33,270 --> 01:03:33,872
+Whipped cream.
+
+879
+01:03:40,510 --> 01:03:41,088
+Put a lid on it.
+
+880
+01:03:41,150 --> 01:03:42,315
+There you go.
+
+881
+01:03:45,590 --> 01:03:46,090
+There you are.
+
+882
+01:03:46,850 --> 01:03:57,004
+And then you wanted... Caramel macchiato is... Coffee, steamed milk, caramel, caramel sauce, caramel sauce, caramel syrup.
+
+883
+01:04:06,630 --> 01:04:07,855
+Caramel sauce, caramel syrup.
+
+884
+01:04:11,590 --> 01:04:12,090
+Caramel sauce.
+
+885
+01:04:12,840 --> 01:04:13,340
+There you go.
+
+886
+01:04:13,400 --> 01:04:13,900
+Alright.
+
+887
+01:04:19,140 --> 01:04:21,237
+Now I gotta... Is he scared yet?
+
+888
+01:04:21,680 --> 01:04:22,243
+It's fucking weird.
+
+889
+01:04:25,840 --> 01:04:26,761
+Thanks, I'll pay you back now.
+
+890
+01:04:36,430 --> 01:04:36,930
+Hey.
+
+891
+01:04:41,250 --> 01:04:42,789
+Wasn't that the guy on the bus that was creepy?
+
+892
+01:04:42,850 --> 01:04:46,753
+I think we got off at a different place.
+
+893
+01:04:54,560 --> 01:04:55,060
+Who are you?
+
+894
+01:04:55,800 --> 01:04:56,479
+Latte, please.
+
+895
+01:04:56,500 --> 01:04:57,740
+A latte.
+
+896
+01:04:57,760 --> 01:04:58,440
+That'll be 370 yen.
+
+897
+01:04:58,440 --> 01:04:58,800
+Let's see.
+
+898
+01:04:58,800 --> 01:04:59,060
+4, 5, 6, 7... Okay.
+
+899
+01:04:59,060 --> 01:05:00,162
+1, 2...
+
+900
+01:05:08,460 --> 01:05:10,362
+Well, I guess better luck next time.
+
+901
+01:05:16,570 --> 01:05:17,414
+I'll pay the rest.
+
+902
+01:05:21,210 --> 01:05:22,468
+But be a good Samaritan.
+
+903
+01:05:22,590 --> 01:05:24,054
+That's what my father always told me.
+
+904
+01:05:25,900 --> 01:05:27,712
+It's cold today, so drink something warm, yeah?
+
+905
+01:05:28,920 --> 01:05:31,045
+For someone like me, don't mention it.
+
+906
+01:05:32,830 --> 01:05:33,609
+Oh, thank the Lord.
+
+907
+01:05:33,670 --> 01:05:36,210
+Oh, by the way, have you seen any ghosts lately?
+
+908
+01:05:36,250 --> 01:05:37,429
+No?
+
+909
+01:05:37,510 --> 01:05:39,415
+I see, you'll be fine then.
+
+910
+01:05:45,490 --> 01:05:46,069
+What was that about?
+
+911
+01:05:46,090 --> 01:05:49,858
+I don't know.
+
+912
+01:05:50,800 --> 01:05:52,319
+Must be the stress of poverty.
+
+913
+01:05:52,360 --> 01:05:53,799
+Poor guy.
+
+914
+01:05:53,880 --> 01:05:55,657
+Haha, get it?
+
+915
+01:05:56,020 --> 01:05:56,520
+I'm sorry.
+
+916
+01:05:57,380 --> 01:05:58,401
+I'll have a vanilla latte.
+
+917
+01:06:06,510 --> 01:06:12,278
+What the fuck did these guys... Vanilla latte and a latte.
+
+918
+01:06:26,750 --> 01:06:27,869
+Wait, why did I come in here?
+
+919
+01:06:27,930 --> 01:06:32,310
+Okay, vanilla latte... No, no, because I don't know.
+
+920
+01:06:32,390 --> 01:06:32,975
+What is the...
+
+921
+01:06:34,650 --> 01:06:35,944
+Okay, vanilla latte.
+
+922
+01:06:36,530 --> 01:06:37,629
+Is it iced?
+
+923
+01:06:37,670 --> 01:06:40,818
+Coffee, steamed milk.
+
+924
+01:06:41,400 --> 01:06:42,761
+Okay, two coffee, two steamed milk.
+
+925
+01:06:54,410 --> 01:06:54,910
+Uh, milk.
+
+926
+01:07:02,830 --> 01:07:04,093
+The milk, uh-huh.
+
+927
+01:07:07,480 --> 01:07:08,676
+And then vanilla syrup, right?
+
+928
+01:07:08,960 --> 01:07:09,220
+Right?
+
+929
+01:07:09,220 --> 01:07:15,487
+Did that go in?
+
+930
+01:07:18,010 --> 01:07:18,511
+Did that go in?
+
+931
+01:07:26,250 --> 01:07:26,750
+Vanilla syrup.
+
+932
+01:07:40,060 --> 01:07:41,001
+Fuck, I think... Oh, this is vanilla.
+
+933
+01:07:50,870 --> 01:07:51,526
+What the fuck?
+
+934
+01:07:51,710 --> 01:07:52,317
+What's happened?
+
+935
+01:07:52,560 --> 01:07:53,701
+Oops, sorry, I'll fix it.
+
+936
+01:08:04,310 --> 01:08:04,810
+Hold on.
+
+937
+01:08:13,490 --> 01:08:13,990
+There you go.
+
+938
+01:08:32,510 --> 01:08:33,051
+Close the fridge.
+
+939
+01:08:55,030 --> 01:08:55,750
+Close this fucking door.
+
+940
+01:09:09,820 --> 01:09:17,336
+Is the other door locked?
+
+941
+01:09:19,100 --> 01:09:19,600
+Bus.
+
+942
+01:09:21,180 --> 01:09:21,680
+I'm bussing.
+
+943
+01:09:22,640 --> 01:09:23,524
+I'm bussing, I'm bussing.
+
+944
+01:09:27,120 --> 01:09:27,744
+I'm busting.
+
+945
+01:09:30,260 --> 01:09:30,760
+-2, okay.
+
+946
+01:09:38,660 --> 01:09:40,768
+Um, there are the... Where are the tables to bust?
+
+947
+01:09:44,100 --> 01:09:44,600
+Oh, right here.
+
+948
+01:09:45,120 --> 01:09:46,526
+Did somebody clean up after themselves?
+
+949
+01:09:49,960 --> 01:09:51,315
+Do we have a trash out here, or no?
+
+950
+01:09:51,760 --> 01:09:52,796
+If there's no trash, alright.
+
+951
+01:09:53,080 --> 01:09:54,563
+But, is there a trash here somewhere?
+
+952
+01:10:02,980 --> 01:10:03,564
+What the fuck is going on?
+
+953
+01:10:06,000 --> 01:10:07,339
+Lights are gonna turn off any second!
+
+954
+01:10:07,420 --> 01:10:08,828
+One, two, three, get to the breaker quick!
+
+955
+01:10:10,760 --> 01:10:11,260
+Where's the breaker?
+
+956
+01:10:11,340 --> 01:10:11,840
+It's right here.
+
+957
+01:10:24,990 --> 01:10:25,490
+What's going on?
+
+958
+01:10:28,050 --> 01:10:28,611
+What is happening?
+
+959
+01:10:42,930 --> 01:10:43,831
+What is going on right now?
+
+960
+01:11:09,390 --> 01:11:10,333
+Lock the fucking door.
+
+961
+01:11:13,100 --> 01:11:14,043
+What is making that sound?
+
+962
+01:11:18,920 --> 01:11:19,420
+Ice machine?
+
+963
+01:11:19,460 --> 01:11:20,119
+Shut up!
+
+964
+01:11:20,140 --> 01:11:29,020
+Is it the blender?
+
+965
+01:11:29,100 --> 01:11:40,135
+I don't know what's making that sound.
+
+966
+01:11:48,880 --> 01:11:49,701
+It's the ice machine!
+
+967
+01:12:00,470 --> 01:12:01,892
+Oh, get the fuck out of here, man.
+
+968
+01:12:46,260 --> 01:12:46,760
+Where is this?
+
+969
+01:12:46,800 --> 01:12:47,300
+Where is he?
+
+970
+01:12:51,960 --> 01:12:52,818
+Can I call anyone?
+
+971
+01:12:52,900 --> 01:12:53,350
+I don't think.
+
+972
+01:12:53,350 --> 01:12:54,393
+I can't use the phone.
+
+973
+01:13:00,990 --> 01:13:01,712
+The drive-thru?
+
+974
+01:13:04,840 --> 01:13:05,941
+Where's the drive-thru window?
+
+975
+01:13:26,810 --> 01:13:27,310
+Kill him.
+
+976
+01:13:27,570 --> 01:13:36,428
+I... Lock the front door, please.
+
+977
+01:13:37,270 --> 01:13:38,045
+I... Whoa!
+
+978
+01:13:38,330 --> 01:13:38,830
+Don't!
+
+979
+01:13:39,090 --> 01:13:40,129
+How do I lock the front door?
+
+980
+01:13:40,170 --> 01:13:42,009
+Do I have to go out there?
+
+981
+01:13:42,070 --> 01:13:44,329
+I have to go out there?
+
+982
+01:13:44,430 --> 01:13:45,429
+Do I have to go out there?
+
+983
+01:13:45,470 --> 01:13:50,665
+Flip the sign.
+
+984
+01:13:52,310 --> 01:13:52,810
+I can't.
+
+985
+01:14:08,240 --> 01:14:08,903
+Close this fucking door.
+
+986
+01:14:10,750 --> 01:14:12,283
+I'm going out there with a fucking weapon.
+
+987
+01:14:13,110 --> 01:14:14,910
+I wish I could pick up a fucking weapon or something.
+
+988
+01:14:14,930 --> 01:14:15,410
+I think I can.
+
+989
+01:14:15,410 --> 01:14:16,193
+Give me the broom.
+
+990
+01:14:20,410 --> 01:14:21,008
+Give me a fucking broom.
+
+991
+01:14:21,090 --> 01:14:21,645
+Give me something heavy.
+
+992
+01:14:21,830 --> 01:14:22,531
+With a heavy end.
+
+993
+01:14:48,210 --> 01:14:48,710
+Alright.
+
+994
+01:14:52,010 --> 01:14:52,731
+What is that?
+
+995
+01:15:11,910 --> 01:15:12,410
+What is that?
+
+996
+01:15:31,180 --> 01:15:33,573
+I'm telling you right now, you're getting a fucking plant in the head.
+
+997
+01:15:34,860 --> 01:15:36,634
+I'm taking this TV out of the fucking wall.
+
+998
+01:15:37,460 --> 01:15:41,340
+And I'm overhead throwing it as hard as I fucking can into your head.
+
+999
+01:15:41,380 --> 01:15:43,562
+Understand?
+
+1000
+01:15:55,130 --> 01:15:56,357
+She picked up my phone.
+
+1001
+01:15:58,870 --> 01:15:59,650
+Oh, fucking Christ.
+
+1002
+01:15:59,650 --> 01:16:00,150
+Christ.
+
+1003
+01:16:02,400 --> 01:16:03,202
+Oh, Christ.
+
+1004
+01:16:06,750 --> 01:16:07,370
+It's the dude.
+
+1005
+01:16:07,370 --> 01:16:08,171
+It's the phone.
+
+1006
+01:16:14,640 --> 01:16:15,843
+You gotta be fucking shitting me.
+
+1007
+01:16:24,000 --> 01:16:24,700
+I'm telling you.
+
+1008
+01:16:24,700 --> 01:16:25,279
+I'm telling you.
+
+1009
+01:16:25,320 --> 01:16:26,042
+The guy gets a TV.
+
+1010
+01:16:28,430 --> 01:16:31,090
+Talking like Tom and Jerry style cartoon fucking style, you know what I mean?
+
+1011
+01:16:31,150 --> 01:16:32,810
+Like it's going over my head and I'm running and throwing it.
+
+1012
+01:16:32,830 --> 01:16:42,263
+I don't want to open this door!
+
+1013
+01:16:54,950 --> 01:16:55,723
+Where's my phone?
+
+1014
+01:16:56,130 --> 01:16:56,671
+Don't I have a phone?
+
+1015
+01:17:04,210 --> 01:17:04,806
+Don't I have a phone?
+
+1016
+01:17:04,970 --> 01:17:05,470
+Where's my phone?
+
+1017
+01:17:17,490 --> 01:17:18,331
+Where's my phone?
+
+1018
+01:17:35,460 --> 01:17:35,960
+Bro.
+
+1019
+01:17:36,500 --> 01:17:37,867
+Yeah, you gotta be fucking kidding me.
+
+1020
+01:17:40,300 --> 01:17:43,740
+If there's another lady with, like, a baby carriage down here.
+
+1021
+01:17:43,780 --> 01:17:51,070
+Oh, fuck.
+
+1022
+01:18:06,090 --> 01:18:07,694
+Go, go, get the fuck out of here.
+
+1023
+01:18:13,690 --> 01:18:14,473
+Oh, come on.
+
+1024
+01:18:16,200 --> 01:18:17,257
+The car won't start.
+
+1025
+01:18:17,460 --> 01:18:18,521
+I have to take the bus.
+
+1026
+01:18:50,260 --> 01:18:53,258
+Motherfucker, don't jump scare incoming.
+
+1027
+01:18:53,660 --> 01:18:54,080
+Probably.
+
+1028
+01:18:54,080 --> 01:18:54,581
+I don't know.
+
+1029
+01:18:59,890 --> 01:19:00,446
+Bus stop?
+
+1030
+01:19:00,570 --> 01:19:01,725
+Wait for the fucking bus.
+
+1031
+01:19:02,110 --> 01:19:02,610
+I don't...
+
+1032
+01:19:13,320 --> 01:19:16,745
+Mmm.
+
+1033
+01:19:44,960 --> 01:19:45,522
+Can't turn around.
+
+1034
+01:19:48,410 --> 01:19:48,590
+What?
+
+1035
+01:19:48,590 --> 01:19:49,205
+What are you looking at?
+
+1036
+01:19:49,430 --> 01:19:55,839
+What do you want?
+
+1037
+01:21:05,360 --> 01:21:05,860
+One sec.
+
+1038
+01:21:05,980 --> 01:21:06,480
+Can I pause it?
+
+1039
+01:21:06,580 --> 01:21:08,557
+Yeah.
+
+1040
+01:21:08,940 --> 01:21:10,777
+I think Otto needs to go out.
+
+1041
+01:21:11,160 --> 01:21:11,500
+I can hear him.
+
+1042
+01:21:11,500 --> 01:21:13,528
+I'll be right back.
+
+1043
+01:21:13,970 --> 01:21:15,165
+This will be probably the last BRB of the night.
+
+1044
+01:21:15,610 --> 01:21:18,510
+I'll be right back.
+
+1045
+01:21:18,510 --> 01:21:19,042
+I can hear Otto.
+
+1046
+01:21:19,430 --> 01:21:24,520
+He just went... That won't be long.
+
+1047
+01:21:24,560 --> 01:21:24,720
+One sec.
+
+1048
+01:21:24,720 --> 01:21:25,220
+One sec.
+
+1049
+01:24:53,080 --> 01:24:53,621
+Alright, I'm back.
+
+1050
+01:25:00,580 --> 01:25:01,279
+Yeah, he was just bored.
+
+1051
+01:25:01,320 --> 01:25:07,570
+He was just bored.
+
+1052
+01:25:07,630 --> 01:25:13,324
+Give me a good look.
+
+1053
+01:25:15,510 --> 01:25:16,010
+I need a haircut.
+
+1054
+01:25:19,150 --> 01:25:19,650
+Show auto?
+
+1055
+01:25:19,850 --> 01:25:20,928
+No, he was just bored.
+
+1056
+01:25:21,070 --> 01:25:22,592
+He was just running around.
+
+1057
+01:25:33,950 --> 01:25:34,450
+Put my stuff away.
+
+1058
+01:25:37,490 --> 01:25:38,162
+Your hair looks good.
+
+1059
+01:25:38,650 --> 01:25:39,792
+Eh, I could use a trim.
+
+1060
+01:25:45,020 --> 01:25:45,520
+Alright.
+
+1061
+01:25:45,720 --> 01:25:49,069
+So that... I think I was in front of the apartment.
+
+1062
+01:25:52,980 --> 01:26:02,092
+Where's, uh... Where's the, um... The other worker?
+
+1063
+01:26:15,120 --> 01:26:16,164
+Where's the other, where's the other worker?
+
+1064
+01:26:20,800 --> 01:26:22,332
+Ah!
+
+1065
+01:26:23,360 --> 01:26:23,780
+Yay!
+
+1066
+01:26:23,780 --> 01:26:28,436
+Oh fu- You scared the shit out of me.
+
+1067
+01:26:29,760 --> 01:26:31,252
+Leave me alone when I'm in the restroom.
+
+1068
+01:26:32,260 --> 01:26:32,968
+God damn it.
+
+1069
+01:26:33,940 --> 01:26:34,504
+Get to work.
+
+1070
+01:26:36,640 --> 01:26:37,302
+Dude, I-
+
+1071
+01:26:44,860 --> 01:26:48,250
+I... Oh, my God.
+
+1072
+01:26:48,310 --> 01:26:50,449
+What did you just order at the drive-thru, dude?
+
+1073
+01:26:50,550 --> 01:26:58,650
+You don't order, like, one or two... Alright, I'll make you an entire, like, steak dinner and, like, eight drinks.
+
+1074
+01:26:58,670 --> 01:26:59,491
+I'll be right back.
+
+1075
+01:27:08,400 --> 01:27:09,784
+Okay, you want two American...
+
+1076
+01:27:12,210 --> 01:27:13,985
+We want two caramel macchiatos.
+
+1077
+01:27:14,590 --> 01:27:16,036
+Two scones.
+
+1078
+01:27:19,330 --> 01:27:19,830
+What are they?
+
+1079
+01:27:19,930 --> 01:27:20,627
+American scone.
+
+1080
+01:27:20,730 --> 01:27:21,490
+American scone.
+
+1081
+01:27:21,490 --> 01:27:21,992
+American scone.
+
+1082
+01:27:26,750 --> 01:27:27,150
+Done.
+
+1083
+01:27:27,150 --> 01:27:27,650
+Here's one.
+
+1084
+01:27:29,170 --> 01:27:31,292
+There's one.
+
+1085
+01:27:37,760 --> 01:27:37,980
+Two.
+
+1086
+01:27:37,980 --> 01:27:38,487
+And then you want two.
+
+1087
+01:27:39,340 --> 01:27:40,482
+How do I make caramel macchiato?
+
+1088
+01:27:44,050 --> 01:27:44,550
+It's hot.
+
+1089
+01:27:44,670 --> 01:27:46,257
+Coffee, steamed milk, caramel syrup.
+
+1090
+01:27:49,310 --> 01:27:51,692
+Coffee, steamed milk, syrup, and sauce.
+
+1091
+01:28:00,140 --> 01:28:00,640
+Steamed milk.
+
+1092
+01:28:00,680 --> 01:28:01,180
+Let's go.
+
+1093
+01:28:01,200 --> 01:28:01,640
+Let's go.
+
+1094
+01:28:01,640 --> 01:28:02,080
+Let's go.
+
+1095
+01:28:02,080 --> 01:28:03,121
+Let's go.
+
+1096
+01:28:11,430 --> 01:28:12,975
+Caramel syrup, caramel sauce.
+
+1097
+01:28:14,500 --> 01:28:15,000
+There's one.
+
+1098
+01:28:15,000 --> 01:28:17,440
+You need a fucking lid.
+
+1099
+01:28:17,500 --> 01:28:19,900
+I don't want you to have to carry the... Hey!
+
+1100
+01:28:19,940 --> 01:28:20,100
+What?
+
+1101
+01:28:20,100 --> 01:28:20,760
+What are you talking about?
+
+1102
+01:28:20,760 --> 01:28:21,281
+It was wrong?
+
+1103
+01:28:27,960 --> 01:28:28,280
+What is that?
+
+1104
+01:28:28,280 --> 01:28:28,780
+How is that wrong?
+
+1105
+01:28:30,830 --> 01:28:31,110
+Wait.
+
+1106
+01:28:31,110 --> 01:28:31,610
+Hold on.
+
+1107
+01:28:33,450 --> 01:28:35,170
+Coffee, steamed milk, syrup, sauce.
+
+1108
+01:28:35,210 --> 01:28:39,670
+I don't understand.
+
+1109
+01:28:39,770 --> 01:28:40,383
+It's iced.
+
+1110
+01:28:40,750 --> 01:28:41,190
+No, it's not.
+
+1111
+01:28:41,190 --> 01:28:41,690
+It's hot.
+
+1112
+01:28:42,370 --> 01:28:44,075
+Coffee, steamed milk, caramel syrup, caramel sauce.
+
+1113
+01:28:48,610 --> 01:28:49,110
+Coffee.
+
+1114
+01:28:50,150 --> 01:28:50,853
+Steamed milk.
+
+1115
+01:28:54,430 --> 01:28:54,989
+Caramel syrup.
+
+1116
+01:28:55,030 --> 01:28:55,672
+Caramel sauce.
+
+1117
+01:29:00,190 --> 01:29:01,107
+Caramel sauce.
+
+1118
+01:29:01,250 --> 01:29:02,179
+Caramel syrup.
+
+1119
+01:29:03,310 --> 01:29:03,810
+What's wrong?
+
+1120
+01:29:05,130 --> 01:29:06,314
+That was actually correct.
+
+1121
+01:29:10,590 --> 01:29:11,336
+You want the other one too?
+
+1122
+01:29:11,820 --> 01:29:13,439
+Yeah, of course you do.
+
+1123
+01:29:13,540 --> 01:29:14,125
+You ordered it.
+
+1124
+01:29:15,960 --> 01:29:19,677
+Oh, the one guy ordering the Thanksgiving dinner at the drive-thru.
+
+1125
+01:29:20,300 --> 01:29:34,230
+Just... Hurry, hurry, hurry.
+
+1126
+01:29:34,270 --> 01:29:35,229
+Come on, come on, come on, come on, come on.
+
+1127
+01:29:35,270 --> 01:29:45,964
+He's gonna be pissed.
+
+1128
+01:29:54,280 --> 01:29:54,858
+What's happening?
+
+1129
+01:29:54,920 --> 01:29:58,148
+It's the milk!
+
+1130
+01:29:58,730 --> 01:30:00,026
+It's steamed milk, man!
+
+1131
+01:30:00,330 --> 01:30:01,216
+It's steamed milk!
+
+1132
+01:30:03,370 --> 01:30:03,870
+Milk?
+
+1133
+01:30:04,730 --> 01:30:05,492
+Steamed milk?
+
+1134
+01:30:11,490 --> 01:30:12,171
+What's happening?
+
+1135
+01:30:20,880 --> 01:30:21,539
+How was that wrong?
+
+1136
+01:30:21,580 --> 01:30:28,970
+I have so many of these in my... I have so many of these in my elbow voice ever since I turned like 33.
+
+1137
+01:30:45,420 --> 01:30:45,920
+What do you want?
+
+1138
+01:30:47,000 --> 01:30:47,500
+Hi.
+
+1139
+01:30:47,920 --> 01:30:48,420
+How are you?
+
+1140
+01:30:49,160 --> 01:30:51,720
+Green tea latte and one of those waffles, too.
+
+1141
+01:30:51,760 --> 01:30:55,127
+Did I even buy anything?
+
+1142
+01:31:01,820 --> 01:31:05,893
+Green tea latte and one of those... Oh, and one green tea latte and a waffle.
+
+1143
+01:31:07,860 --> 01:31:08,320
+Yes.
+
+1144
+01:31:08,320 --> 01:31:10,100
+The green tea latte and waffle here are delicious.
+
+1145
+01:31:10,140 --> 01:31:11,059
+I always go for these, too.
+
+1146
+01:31:11,120 --> 01:31:12,607
+Cool.
+
+1147
+01:31:13,190 --> 01:31:14,168
+Thank you for serving them.
+
+1148
+01:31:14,290 --> 01:31:15,097
+My son likes them, too.
+
+1149
+01:31:16,730 --> 01:31:17,230
+Okay.
+
+1150
+01:31:45,670 --> 01:31:47,072
+Alright, green tea latte waffle.
+
+1151
+01:31:53,060 --> 01:31:55,526
+Where's it right here?
+
+1152
+01:32:01,720 --> 01:32:07,820
+And a green tea latte is... Vanilla syrup, steamed milk, matcha powder.
+
+1153
+01:32:07,860 --> 01:32:10,114
+Not even coffee?
+
+1154
+01:32:11,120 --> 01:32:13,285
+Really?
+
+1155
+01:32:19,120 --> 01:32:19,620
+Wait.
+
+1156
+01:32:19,830 --> 01:32:23,517
+Oh, I had steam... Blenders in my fucking inventory.
+
+1157
+01:32:30,250 --> 01:32:30,950
+And then matcha powder.
+
+1158
+01:32:30,950 --> 01:32:31,070
+Okay.
+
+1159
+01:32:31,070 --> 01:32:39,220
+There you go.
+
+1160
+01:32:39,320 --> 01:32:39,899
+Thanks for the bracelet.
+
+1161
+01:32:39,940 --> 01:32:42,600
+Appreciate it.
+
+1162
+01:32:42,600 --> 01:32:43,121
+Thank you.
+
+1163
+01:32:50,230 --> 01:32:50,791
+Is this a tip jar?
+
+1164
+01:32:55,640 --> 01:32:56,140
+Use the phone?
+
+1165
+01:32:56,200 --> 01:32:57,799
+I haven't been able to use the phone the whole game.
+
+1166
+01:32:57,880 --> 01:33:00,609
+I can't pick it up.
+
+1167
+01:33:03,760 --> 01:33:09,360
+The whole time I've been playing, I haven't been able to use the phone.
+
+1168
+01:33:09,360 --> 01:33:12,084
+So, I don't know.
+
+1169
+01:33:27,240 --> 01:33:27,360
+Hi.
+
+1170
+01:33:27,360 --> 01:33:30,760
+I mean, do you want me to introduce you to my office?
+
+1171
+01:33:30,760 --> 01:33:31,260
+Give me your number.
+
+1172
+01:33:31,380 --> 01:33:32,040
+I'm not sure about that.
+
+1173
+01:33:32,040 --> 01:33:32,260
+I see.
+
+1174
+01:33:32,260 --> 01:33:34,060
+I don't care if you regret it.
+
+1175
+01:33:34,060 --> 01:33:35,482
+I'll have a salted caramel mocha, please.
+
+1176
+01:33:57,760 --> 01:33:59,359
+trying to serve coffee at work.
+
+1177
+01:33:59,440 --> 01:34:00,588
+You know what I mean?
+
+1178
+01:34:02,360 --> 01:34:03,308
+Alright, what do you want?
+
+1179
+01:34:04,860 --> 01:34:05,859
+Salted caramel mocha.
+
+1180
+01:34:05,920 --> 01:34:11,189
+Coffee steamed milk.
+
+1181
+01:34:11,770 --> 01:34:13,329
+Caramel hazelnut chocolate sauce.
+
+1182
+01:34:13,390 --> 01:34:14,464
+Caramel hazelnut chocolate.
+
+1183
+01:34:14,910 --> 01:34:17,346
+Caramel hazelnut chocolate.
+
+1184
+01:34:17,890 --> 01:34:18,880
+Caramel hazelnut chocolate.
+
+1185
+01:34:19,930 --> 01:34:23,014
+Caramel hazelnut chocolate.
+
+1186
+01:34:27,140 --> 01:34:41,679
+hazelnut chocolate caramel hazelnut chocolate sauce there it is there you are drink thank you so much see you later see you later
+
+1187
+01:34:55,540 --> 01:34:56,396
+I need to serve the customers.
+
+1188
+01:34:56,580 --> 01:34:58,330
+I already served everybody.
+
+1189
+01:35:00,080 --> 01:35:00,782
+Who's left to serve?
+
+1190
+01:35:04,610 --> 01:35:05,288
+Who's left to serve?
+
+1191
+01:35:05,350 --> 01:35:17,466
+I don't... I don't like how fast this shit moves.
+
+1192
+01:35:23,750 --> 01:35:26,782
+A shirt, excuse me, shirt.
+
+1193
+01:35:28,730 --> 01:35:29,230
+Okay.
+
+1194
+01:35:30,090 --> 01:35:30,530
+Yeah.
+
+1195
+01:35:30,530 --> 01:35:33,007
+Alright, yep, alright.
+
+1196
+01:35:33,390 --> 01:35:34,543
+Yeah, I didn't put enough of this.
+
+1197
+01:35:35,190 --> 01:35:36,314
+Okay, that's great.
+
+1198
+01:35:38,000 --> 01:35:38,500
+Uh-huh.
+
+1199
+01:35:40,360 --> 01:35:41,411
+Cool, very good.
+
+1200
+01:35:42,200 --> 01:35:49,053
+It's so hot today, I'll have a caramel Chile pacino.
+
+1201
+01:35:52,420 --> 01:35:54,499
+Could you please put on some clothes and not make a scene?
+
+1202
+01:35:54,560 --> 01:35:58,860
+Okay, come on.
+
+1203
+01:35:58,940 --> 01:35:59,944
+I won't be here for long.
+
+1204
+01:36:04,340 --> 01:36:04,978
+No, it would not.
+
+1205
+01:36:05,060 --> 01:36:06,434
+So legally, that's out of the question.
+
+1206
+01:36:07,060 --> 01:36:09,259
+Wouldn't it be a disaster if a customer catches a cold?
+
+1207
+01:36:09,320 --> 01:36:12,849
+I'm... I'm trying to... I won't be here for long.
+
+1208
+01:36:13,050 --> 01:36:14,042
+No, it would not.
+
+1209
+01:36:14,650 --> 01:36:16,242
+So legally, that's out of the question.
+
+1210
+01:36:17,370 --> 01:36:20,339
+Wouldn't it be a disaster if a customer catches a cold?
+
+1211
+01:36:24,070 --> 01:36:25,378
+Um, I guess this one?
+
+1212
+01:36:27,350 --> 01:36:27,630
+What?
+
+1213
+01:36:27,630 --> 01:36:28,538
+What are you worried about me?
+
+1214
+01:36:28,700 --> 01:36:29,684
+Thanks, but it's hot today.
+
+1215
+01:36:33,420 --> 01:36:35,139
+It would be nice if you would consider other customers.
+
+1216
+01:36:35,200 --> 01:36:35,899
+It's cold outside.
+
+1217
+01:36:35,920 --> 01:36:37,463
+It's one degree Celsius right now.
+
+1218
+01:36:41,750 --> 01:36:44,241
+This guy's on drugs.
+
+1219
+01:36:46,490 --> 01:36:47,275
+It's freezing out.
+
+1220
+01:36:49,670 --> 01:36:50,170
+What?
+
+1221
+01:36:50,310 --> 01:36:51,456
+It's in a single digit?
+
+1222
+01:36:54,470 --> 01:37:01,960
+Yeah, it's... Where's this music coming from?
+
+1223
+01:37:02,020 --> 01:37:08,427
+Okay, um, I'm just probably gonna say it'll get colder and colder.
+
+1224
+01:37:10,950 --> 01:37:12,698
+Now I only have clothes at home!
+
+1225
+01:37:15,410 --> 01:37:15,910
+Look.
+
+1226
+01:37:16,890 --> 01:37:18,326
+Come back tomorrow when you're dressed.
+
+1227
+01:37:18,730 --> 01:37:19,651
+How does that sound?
+
+1228
+01:37:41,720 --> 01:37:42,717
+God damn it, I hate this.
+
+1229
+01:37:42,900 --> 01:37:43,632
+I hate this, like, this.
+
+1230
+01:37:44,100 --> 01:37:45,876
+Like, clean the toilet.
+
+1231
+01:37:46,280 --> 01:37:46,780
+Alright.
+
+1232
+01:37:47,740 --> 01:37:48,240
+Alright.
+
+1233
+01:37:50,480 --> 01:37:53,544
+Oh, this is gonna... Where's my stuff?
+
+1234
+01:38:13,750 --> 01:38:17,218
+What if this never gets scary and you just have to do this for 300 nights in a row?
+
+1235
+01:38:18,160 --> 01:38:21,892
+Um... Why did that happen?
+
+1236
+01:38:24,560 --> 01:38:26,369
+I mean, it's already been fucking scary.
+
+1237
+01:38:26,650 --> 01:38:27,637
+It's already been fucking weird.
+
+1238
+01:38:29,530 --> 01:38:30,291
+How much trash is there?
+
+1239
+01:38:47,760 --> 01:38:48,581
+Is there a second toilet?
+
+1240
+01:39:03,620 --> 01:39:04,281
+Is it two toilets?
+
+1241
+01:39:28,230 --> 01:39:28,730
+Oh.
+
+1242
+01:39:37,860 --> 01:39:39,620
+Alright, get me the fuck out of here.
+
+1243
+01:39:39,640 --> 01:39:58,510
+Wait, wait, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh
+
+1244
+01:39:58,510 --> 01:39:59,128
+Um, hello?
+
+1245
+01:39:59,210 --> 01:40:00,514
+I need to serve the customers.
+
+1246
+01:40:06,370 --> 01:40:06,850
+Give me a knife.
+
+1247
+01:40:06,850 --> 01:40:07,260
+Give me a knife.
+
+1248
+01:40:07,260 --> 01:40:07,919
+Give me a knife.
+
+1249
+01:40:07,960 --> 01:40:08,460
+Give me a gun.
+
+1250
+01:40:09,100 --> 01:40:09,676
+Give me something.
+
+1251
+01:40:09,820 --> 01:40:10,849
+I'm getting out the fucking drive-thru.
+
+1252
+01:40:12,140 --> 01:40:12,620
+What do I do?
+
+1253
+01:40:12,620 --> 01:40:13,120
+What do I do?
+
+1254
+01:40:13,140 --> 01:40:13,600
+What do I do?
+
+1255
+01:40:13,600 --> 01:40:14,100
+What do I do?
+
+1256
+01:40:14,120 --> 01:40:14,620
+What do I do?
+
+1257
+01:40:16,790 --> 01:40:17,290
+I can't leave.
+
+1258
+01:40:17,310 --> 01:40:18,091
+I can't open this.
+
+1259
+01:40:28,100 --> 01:40:28,655
+Oh shit!
+
+1260
+01:40:28,840 --> 01:40:29,715
+I need two lattes.
+
+1261
+01:40:30,020 --> 01:40:31,818
+Two latte, latte, latte, latte, latte, latte.
+
+1262
+01:40:32,020 --> 01:40:32,641
+Oh, I already started!
+
+1263
+01:40:44,940 --> 01:40:46,248
+Why did it do that?
+
+1264
+01:40:48,020 --> 01:40:51,545
+Okay, one, two, hurry, hurry, hurry, go, go, go, go, go, go, go!
+
+1265
+01:41:01,220 --> 01:41:02,519
+Why is it doing that shit, man?
+
+1266
+01:41:02,580 --> 01:41:15,057
+Alright, that's it.
+
+1267
+01:41:18,870 --> 01:41:19,110
+That's it.
+
+1268
+01:41:19,110 --> 01:41:19,610
+That's it.
+
+1269
+01:41:20,350 --> 01:41:21,889
+What the fuck is happening right now?
+
+1270
+01:41:21,970 --> 01:41:22,932
+Huh?
+
+1271
+01:41:28,180 --> 01:41:28,660
+What's happening?
+
+1272
+01:41:28,660 --> 01:41:29,160
+What's going on?
+
+1273
+01:41:30,340 --> 01:41:31,140
+I have five seconds.
+
+1274
+01:41:31,160 --> 01:41:35,080
+I don't get it.
+
+1275
+01:41:35,080 --> 01:41:37,562
+What happened?
+
+1276
+01:41:46,490 --> 01:41:46,990
+Oh, run!
+
+1277
+01:41:50,990 --> 01:41:51,490
+Excuse me.
+
+1278
+01:41:51,670 --> 01:41:53,251
+What the fuck are you talking about, dude?
+
+1279
+01:42:03,540 --> 01:42:04,233
+I can't fucking leave.
+
+1280
+01:42:04,580 --> 01:42:05,080
+I'm stuck here.
+
+1281
+01:42:29,120 --> 01:42:29,622
+What's going on?
+
+1282
+01:42:31,870 --> 01:42:32,968
+What's actually going on?
+
+1283
+01:42:33,070 --> 01:42:33,611
+I can't do anything.
+
+1284
+01:42:48,880 --> 01:42:49,622
+Where's my bracelet?
+
+1285
+01:42:55,760 --> 01:42:56,922
+Didn't I have a magic bracelet?
+
+1286
+01:43:08,080 --> 01:43:09,162
+I didn't throw it away?
+
+1287
+01:43:17,640 --> 01:43:18,142
+Clean up?
+
+1288
+01:43:19,990 --> 01:43:28,090
+Dude, I... I think I'm stuck in here.
+
+1289
+01:43:28,130 --> 01:43:35,095
+I think I got softlocked.
+
+1290
+01:43:41,580 --> 01:43:42,949
+I think you threw it away on accident.
+
+1291
+01:43:43,030 --> 01:43:43,530
+No way.
+
+1292
+01:44:26,320 --> 01:44:40,859
+That would have been scarier if I had actually, uh... I had to walk down the middle aisle.
+
+1293
+01:44:51,290 --> 01:44:52,022
+Why are there demons?
+
+1294
+01:44:52,490 --> 01:44:53,468
+What were the demons?
+
+1295
+01:44:53,550 --> 01:45:03,083
+Why are there demons?
+
+1296
+01:45:31,160 --> 01:45:32,381
+Holy shit.
+
+1297
+01:45:46,030 --> 01:45:46,530
+Okay.
+
+1298
+01:45:56,900 --> 01:45:57,400
+No more.
+
+1299
+01:45:57,560 --> 01:45:59,111
+This jump scare is right here.
+
+1300
+01:46:00,340 --> 01:46:00,840
+Don't do it.
+
+1301
+01:46:02,560 --> 01:46:03,123
+What is that sound?
+
+1302
+01:46:05,820 --> 01:46:06,120
+What is that?
+
+1303
+01:46:06,120 --> 01:46:06,620
+Okay.
+
+1304
+01:46:06,860 --> 01:46:10,020
+I hear shit going on right now and I'm just going to go.
+
+1305
+01:46:10,060 --> 01:46:11,441
+What do you mean I don't need to go through here?
+
+1306
+01:46:19,490 --> 01:46:24,988
+Pop the trunk.
+
+1307
+01:46:25,470 --> 01:46:26,531
+Get the fucking tire iron.
+
+1308
+01:46:46,110 --> 01:46:47,272
+I don't even have any stuff anymore.
+
+1309
+01:47:02,310 --> 01:47:03,129
+My suspicions were true.
+
+1310
+01:47:03,190 --> 01:47:04,820
+I'm glad you contacted me.
+
+1311
+01:47:04,880 --> 01:47:07,736
+Calling the police won't help.
+
+1312
+01:47:08,520 --> 01:47:11,251
+All they'll do is brush things off to lessen the... Wait, when did I do that?
+
+1313
+01:47:13,420 --> 01:47:14,291
+Why you have people like me?
+
+1314
+01:47:15,020 --> 01:47:16,649
+I'll take a look around and see if I can find anything.
+
+1315
+01:47:18,500 --> 01:47:19,000
+They call?
+
+1316
+01:47:24,450 --> 01:47:24,950
+Oh, okay.
+
+1317
+01:47:38,220 --> 01:47:38,720
+Hey.
+
+1318
+01:47:39,610 --> 01:47:42,850
+Salted Caramel Mocha here is so delicious, I think you'll love it, Senpai.
+
+1319
+01:47:42,930 --> 01:47:44,789
+Okay, I guess I'll try it then.
+
+1320
+01:47:44,930 --> 01:47:46,156
+One Salted Caramel Mocha.
+
+1321
+01:47:47,040 --> 01:47:50,092
+I'll have a Dark Mocha Chip Chilipuchino.
+
+1322
+01:47:52,160 --> 01:47:52,987
+You're not getting that?
+
+1323
+01:47:54,620 --> 01:47:55,890
+Yeah, I want to try something different today.
+
+1324
+01:47:57,080 --> 01:47:57,920
+I already had one today.
+
+1325
+01:47:57,940 --> 01:48:01,388
+I see, but a Chula Pacino is on a day like this, you're so young.
+
+1326
+01:48:02,530 --> 01:48:03,624
+Because it's so delicious.
+
+1327
+01:48:04,130 --> 01:48:05,348
+How would you like to pay your bill?
+
+1328
+01:48:05,490 --> 01:48:08,069
+Oh, is today the day of the photo shoot or something?
+
+1329
+01:48:08,170 --> 01:48:10,515
+Is the store going to be featured in a newspaper or something?
+
+1330
+01:48:12,800 --> 01:48:13,398
+No, I don't think so.
+
+1331
+01:48:13,460 --> 01:48:13,960
+Why?
+
+1332
+01:48:14,900 --> 01:48:16,392
+I saw someone outside taking pictures.
+
+1333
+01:48:17,320 --> 01:48:19,059
+Taking pictures of the store.
+
+1334
+01:48:19,120 --> 01:48:21,466
+The store in you most likely.
+
+1335
+01:48:22,790 --> 01:48:23,368
+I did my makeup.
+
+1336
+01:48:23,430 --> 01:48:25,120
+What are you talking about?
+
+1337
+01:48:25,160 --> 01:48:25,520
+I'm sorry.
+
+1338
+01:48:25,520 --> 01:48:26,157
+We'll pay together.
+
+1339
+01:48:26,260 --> 01:48:26,987
+The drinks are on me.
+
+1340
+01:48:28,320 --> 01:48:28,780
+What are you sure?
+
+1341
+01:48:28,780 --> 01:48:29,579
+Thank you so much, senpai.
+
+1342
+01:48:29,620 --> 01:48:30,939
+I'm in a good mood lately.
+
+1343
+01:48:31,020 --> 01:48:36,417
+My son used to be a shut-in, and this is a better... He's in a better mood now that he's going to school.
+
+1344
+01:48:37,220 --> 01:48:38,469
+Your son's in middle school, right?
+
+1345
+01:48:40,120 --> 01:48:42,286
+Dad, I just hope he wasn't bullied at school.
+
+1346
+01:48:43,730 --> 01:48:45,522
+I didn't have any good memory when I was his age.
+
+1347
+01:48:46,810 --> 01:48:47,310
+Okay.
+
+1348
+01:48:47,650 --> 01:48:51,116
+What do you guys... What do you want?
+
+1349
+01:48:53,060 --> 01:48:54,624
+Why do I have all these latte tickets?
+
+1350
+01:48:56,990 --> 01:48:57,748
+I can't throw these away.
+
+1351
+01:48:57,830 --> 01:49:02,354
+Okay, chocolate chip, chocolate chip chilepechino.
+
+1352
+01:49:07,960 --> 01:49:10,583
+Ice, coffee milk, sauce powder.
+
+1353
+01:49:26,620 --> 01:49:27,120
+and whatever.
+
+1354
+01:49:34,670 --> 01:49:36,370
+Okay.
+
+1355
+01:49:36,390 --> 01:49:36,890
+Ice.
+
+1356
+01:49:38,890 --> 01:49:39,390
+Coffee.
+
+1357
+01:49:41,830 --> 01:49:42,330
+Milk.
+
+1358
+01:49:47,800 --> 01:49:48,300
+Powder.
+
+1359
+01:49:50,960 --> 01:49:52,353
+And syrup, right?
+
+1360
+01:49:53,180 --> 01:49:53,802
+Chocolate syrup.
+
+1361
+01:49:56,050 --> 01:49:57,171
+Okay, here you go.
+
+1362
+01:50:05,720 --> 01:50:07,883
+And the other one was a salted caramel mocha.
+
+1363
+01:50:13,870 --> 01:50:14,370
+Hot.
+
+1364
+01:50:15,110 --> 01:50:18,293
+Coffee milk caramel hazelnut chocolate.
+
+1365
+01:50:26,600 --> 01:50:29,575
+Coffee, milk, caramel, hazelnut, chocolate.
+
+1366
+01:50:30,640 --> 01:50:42,780
+There you go.
+
+1367
+01:50:42,920 --> 01:50:54,489
+Remember, there are seven secret recipes you need to find.
+
+1368
+01:50:56,370 --> 01:50:57,092
+I feel like that's a lie.
+
+1369
+01:51:00,760 --> 01:51:02,562
+Where's the detective guy?
+
+1370
+01:51:17,160 --> 01:51:18,122
+Oh, it's the jump scare lady.
+
+1371
+01:51:28,760 --> 01:51:29,418
+How is this haunted?
+
+1372
+01:51:29,480 --> 01:51:34,038
+I mean, I just was being chased by, like, demons.
+
+1373
+01:51:34,660 --> 01:51:35,020
+I don't know.
+
+1374
+01:51:35,020 --> 01:51:36,340
+There's, like, a fucking weirdo.
+
+1375
+01:51:36,340 --> 01:51:40,179
+What do you want?
+
+1376
+01:51:40,460 --> 01:51:41,304
+Salted caramel mocha.
+
+1377
+01:51:44,520 --> 01:51:49,739
+Salted caramel mocha is... Coffee, milk, caramel, hazelnut syrup.
+
+1378
+01:51:49,880 --> 01:51:54,040
+Hazelnut... Caramel hazelnut chocolate.
+
+1379
+01:51:54,060 --> 01:51:57,012
+Is that cold or hot?
+
+1380
+01:51:58,880 --> 01:51:59,380
+I just made it.
+
+1381
+01:51:59,460 --> 01:51:59,960
+Whatever.
+
+1382
+01:52:07,220 --> 01:52:07,905
+What is that noise?
+
+1383
+01:52:08,670 --> 01:52:09,171
+Not soy.
+
+1384
+01:52:17,050 --> 01:52:17,550
+Caramel.
+
+1385
+01:52:17,890 --> 01:52:18,390
+Hazelnut.
+
+1386
+01:52:18,710 --> 01:52:19,210
+Chocolate.
+
+1387
+01:52:20,970 --> 01:52:21,450
+What is that?
+
+1388
+01:52:21,450 --> 01:52:24,394
+What's going on?
+
+1389
+01:52:28,540 --> 01:52:29,040
+You okay?
+
+1390
+01:53:15,890 --> 01:53:16,390
+Hmm.
+
+1391
+01:53:17,450 --> 01:53:17,953
+That's strange.
+
+1392
+01:53:20,330 --> 01:53:20,830
+Oh.
+
+1393
+01:53:21,020 --> 01:53:21,440
+I'm sorry.
+
+1394
+01:53:21,440 --> 01:53:23,005
+Give me the usual.
+
+1395
+01:53:27,820 --> 01:53:28,963
+I don't know which one of these is...
+
+1396
+01:53:32,010 --> 01:53:32,510
+Get away.
+
+1397
+01:53:33,230 --> 01:53:33,891
+I have so much... Okay.
+
+1398
+01:53:42,500 --> 01:53:43,468
+Salted Caramel Mocha.
+
+1399
+01:53:44,920 --> 01:53:46,936
+Sweet Red Beans and Butter Bread.
+
+1400
+01:53:47,500 --> 01:53:48,964
+Sweet Red Beans and Butter Bread.
+
+1401
+01:53:54,500 --> 01:53:56,330
+What's Sweet Red Bean Butter Bread?
+
+1402
+01:53:56,390 --> 01:53:57,955
+We don't even serve that here.
+
+1403
+01:54:02,470 --> 01:54:04,961
+What the hell is a sweet red bean and butter bread?
+
+1404
+01:54:07,050 --> 01:54:07,668
+British food?
+
+1405
+01:54:07,730 --> 01:54:10,382
+Yeah, it sounds like a fucking Harry Potter item.
+
+1406
+01:54:12,290 --> 01:54:13,728
+Sweet red bean butter bread.
+
+1407
+01:54:13,850 --> 01:54:16,816
+What it... I don't... Oh, we do own that.
+
+1408
+01:54:24,030 --> 01:54:29,708
+Uh, you wanted a... Salty caramel mocha.
+
+1409
+01:54:30,290 --> 01:54:31,249
+I know how to do that.
+
+1410
+01:54:31,290 --> 01:54:32,351
+I did that like five times already.
+
+1411
+01:54:48,060 --> 01:54:49,266
+Salted caramel mocha.
+
+1412
+01:54:52,100 --> 01:54:55,275
+It's caramel, hazelnut, chocolate.
+
+1413
+01:54:56,460 --> 01:54:56,960
+Yes.
+
+1414
+01:54:58,100 --> 01:54:58,440
+Yes.
+
+1415
+01:54:58,440 --> 01:55:05,460
+There you go.
+
+1416
+01:55:05,460 --> 01:55:08,840
+And you also want a caramel macchiato, which I believe that's cold.
+
+1417
+01:55:08,880 --> 01:55:10,799
+It is.
+
+1418
+01:55:10,940 --> 01:55:11,440
+No, it's not.
+
+1419
+01:55:13,860 --> 01:55:16,377
+Coffee, milk, caramel, caramel.
+
+1420
+01:55:16,820 --> 01:55:21,280
+Coffee, milk, caramel, caramel.
+
+1421
+01:55:21,300 --> 01:55:21,841
+There you go.
+
+1422
+01:55:42,470 --> 01:55:43,444
+What happened to my beads?
+
+1423
+01:55:43,870 --> 01:55:44,548
+Seriously, where'd they go?
+
+1424
+01:55:44,630 --> 01:55:48,116
+Are you repairing the store's antenna at this hour?
+
+1425
+01:55:50,560 --> 01:55:51,060
+No, ma'am.
+
+1426
+01:55:52,380 --> 01:55:52,620
+Why?
+
+1427
+01:55:52,620 --> 01:55:54,368
+I saw someone on the roof.
+
+1428
+01:55:57,020 --> 01:55:58,149
+There shouldn't be anyone on the roof.
+
+1429
+01:55:58,210 --> 01:56:00,550
+Maybe the investigator.
+
+1430
+01:56:00,590 --> 01:56:01,389
+Maybe I should check it out.
+
+1431
+01:56:01,430 --> 01:56:03,706
+Could have been my imagination.
+
+1432
+01:56:04,330 --> 01:56:05,269
+Anyway, the drink, please.
+
+1433
+01:56:05,310 --> 01:56:09,476
+The investigator up on the roof?
+
+1434
+01:56:12,740 --> 01:56:15,138
+The investigator's gonna be, like, dead or something, right?
+
+1435
+01:56:15,460 --> 01:56:16,935
+It's gonna be... I don't know.
+
+1436
+01:56:17,460 --> 01:56:18,221
+It's something horrible.
+
+1437
+01:56:37,510 --> 01:56:46,362
+Where should I put it?
+
+1438
+01:56:57,730 --> 01:56:58,391
+Where should I put the ladder?
+
+1439
+01:57:19,980 --> 01:57:24,546
+I'm telling you, go up here with a fucking tire iron.
+
+1440
+01:57:27,630 --> 01:57:30,710
+Climb the ladder and then pull the ladder up and fucking use it.
+
+1441
+01:57:30,730 --> 01:57:32,819
+You know what I mean?
+
+1442
+01:57:32,940 --> 01:57:44,816
+Like, I don't want to go up there without something.
+
+1443
+01:57:57,770 --> 01:58:04,557
+Can I go over here?
+
+1444
+01:58:07,540 --> 01:58:08,118
+Is there any reason?
+
+1445
+01:58:08,200 --> 01:58:08,827
+Can I, like, jump?
+
+1446
+01:58:10,100 --> 01:58:10,799
+Why can't I climb this?
+
+1447
+01:58:10,840 --> 01:58:14,860
+Can't.
+
+1448
+01:58:14,900 --> 01:58:21,827
+Alright, so what... I don't want to go in there.
+
+1449
+01:58:25,370 --> 01:58:26,071
+I don't want to go in there.
+
+1450
+01:58:34,180 --> 01:58:34,680
+Okay.
+
+1451
+01:58:34,680 --> 01:58:36,112
+It's like, pick this up.
+
+1452
+01:58:37,000 --> 01:58:38,746
+These things are like probably fucking 25 pounds each.
+
+1453
+01:58:40,150 --> 01:58:40,879
+Yell down there.
+
+1454
+01:58:41,750 --> 01:58:42,250
+Detective!
+
+1455
+01:58:42,730 --> 01:58:43,934
+Detective, are you down there?
+
+1456
+01:58:49,230 --> 01:58:49,730
+Detective!
+
+1457
+01:58:49,770 --> 01:58:51,641
+Okay.
+
+1458
+01:58:53,150 --> 01:58:54,292
+Drop that fucking thing down.
+
+1459
+01:59:04,970 --> 01:59:05,891
+Oh, God damn it.
+
+1460
+01:59:19,400 --> 01:59:19,580
+What?
+
+1461
+01:59:19,580 --> 01:59:24,069
+I have to close this door fast.
+
+1462
+01:59:29,220 --> 01:59:29,838
+Unlock the door?
+
+1463
+01:59:29,920 --> 01:59:31,419
+Unlock the door?
+
+1464
+01:59:31,520 --> 01:59:32,020
+What?
+
+1465
+01:59:34,380 --> 01:59:35,141
+Gotta close the door fast.
+
+1466
+01:59:41,850 --> 01:59:42,350
+Gun.
+
+1467
+01:59:42,550 --> 01:59:44,839
+No.
+
+1468
+01:59:47,390 --> 01:59:47,994
+What the fuck?
+
+1469
+01:59:50,510 --> 01:59:51,969
+What am I- Why am I taking all this?
+
+1470
+01:59:52,030 --> 01:59:56,530
+I don't understand.
+
+1471
+01:59:56,530 --> 01:59:57,675
+Why am I picking up all the food?
+
+1472
+02:00:01,310 --> 02:00:01,810
+Get the money.
+
+1473
+02:00:01,870 --> 02:00:02,370
+What do I do?
+
+1474
+02:00:02,450 --> 02:00:02,950
+What's going on?
+
+1475
+02:00:04,510 --> 02:00:06,746
+Why did I pick up every item in the fucking thing?
+
+1476
+02:00:07,310 --> 02:00:08,111
+Throw it all away?
+
+1477
+02:00:41,750 --> 02:00:41,990
+What else?
+
+1478
+02:00:41,990 --> 02:00:42,230
+What else?
+
+1479
+02:00:42,230 --> 02:00:42,470
+What else?
+
+1480
+02:00:42,470 --> 02:00:42,730
+What else?
+
+1481
+02:00:42,730 --> 02:00:43,230
+What else is going on?
+
+1482
+02:00:44,270 --> 02:00:44,710
+Sandwich?
+
+1483
+02:00:44,710 --> 02:00:45,321
+Count product.
+
+1484
+02:00:45,810 --> 02:00:46,509
+1, 2... What?
+
+1485
+02:00:46,530 --> 02:00:48,089
+I don't get it.
+
+1486
+02:00:48,170 --> 02:00:48,818
+Count product?
+
+1487
+02:00:49,810 --> 02:00:50,190
+Count product.
+
+1488
+02:00:50,190 --> 02:00:52,012
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16... Start over.
+
+1489
+02:00:51,030 --> 02:00:51,470
+Start over.
+
+1490
+02:00:51,470 --> 02:00:51,730
+2, 4, 6, 8, 10.
+
+1491
+02:00:51,730 --> 02:00:52,050
+2, 4, 6, 8, 10, 11.
+
+1492
+02:00:52,050 --> 02:00:52,210
+21.
+
+1493
+02:00:52,070 --> 02:00:52,430
+21, 21, 21.
+
+1494
+02:00:52,190 --> 02:00:52,590
+I got 21 here.
+
+1495
+02:00:52,590 --> 02:00:53,470
+21, 21, 21, 21, 21, 21.
+
+1496
+02:00:53,470 --> 02:00:53,970
+What do I do now?
+
+1497
+02:00:53,970 --> 02:00:54,470
+21. 21.
+
+1498
+02:01:09,560 --> 02:01:10,220
+21, 21, 21, 21, 21, 21, 21.
+
+1499
+02:01:10,220 --> 02:01:10,720
+What do I do?
+
+1500
+02:01:11,080 --> 02:01:11,160
+21?
+
+1501
+02:01:11,160 --> 02:01:11,400
+Gun?
+
+1502
+02:01:11,400 --> 02:01:12,536
+Oh, I thought that said police scanner.
+
+1503
+02:01:12,780 --> 02:01:15,259
+Okay, now what?
+
+1504
+02:01:15,340 --> 02:01:15,840
+What's left?
+
+1505
+02:01:22,240 --> 02:01:22,500
+What's left?
+
+1506
+02:01:22,500 --> 02:01:23,000
+What's left?
+
+1507
+02:01:39,570 --> 02:01:39,950
+Get money!
+
+1508
+02:01:39,950 --> 02:01:43,774
+Did I get it?
+
+1509
+02:01:50,280 --> 02:01:50,740
+Count the money?
+
+1510
+02:01:50,740 --> 02:01:51,240
+Shit.
+
+1511
+02:02:01,450 --> 02:02:01,950
+Goodbye.
+
+1512
+02:02:02,110 --> 02:02:02,675
+Okay.
+
+1513
+02:02:04,290 --> 02:02:04,790
+Fuck you!
+
+1514
+02:02:09,740 --> 02:02:10,619
+Fuck you, motherfucker.
+
+1515
+02:02:10,660 --> 02:02:11,958
+Fuck you.
+
+1516
+02:02:12,140 --> 02:02:12,855
+Pick up something heavy.
+
+1517
+02:02:13,080 --> 02:02:14,715
+Something that can fucking hit somebody in the face.
+
+1518
+02:02:15,280 --> 02:02:15,909
+Like a printer.
+
+1519
+02:02:16,740 --> 02:02:18,805
+Or... Where's my stuff?
+
+1520
+02:02:21,310 --> 02:02:21,510
+Room.
+
+1521
+02:02:21,510 --> 02:02:25,387
+I don't know.
+
+1522
+02:02:25,950 --> 02:02:26,450
+Is this locked?
+
+1523
+02:02:29,590 --> 02:02:29,930
+Oh, shit.
+
+1524
+02:02:29,930 --> 02:02:30,430
+He's gone.
+
+1525
+02:02:31,530 --> 02:02:32,188
+He was at the drive-thru.
+
+1526
+02:02:32,270 --> 02:02:32,898
+He was at the drive-thru.
+
+1527
+02:02:33,910 --> 02:02:34,531
+He was at the drive-thru.
+
+1528
+02:02:42,670 --> 02:02:43,130
+Where do I go?
+
+1529
+02:02:43,130 --> 02:02:43,630
+Where do I go?
+
+1530
+02:02:44,730 --> 02:02:46,537
+Are these photographs of me?
+
+1531
+02:02:47,420 --> 02:02:47,920
+Screwdriver.
+
+1532
+02:02:47,980 --> 02:02:48,724
+I'm stabbing him.
+
+1533
+02:02:51,580 --> 02:02:52,080
+Screwdriver.
+
+1534
+02:02:52,080 --> 02:02:52,769
+This is fucking perfect.
+
+1535
+02:02:53,640 --> 02:02:54,120
+What do I do?
+
+1536
+02:02:54,120 --> 02:02:54,460
+What do I do?
+
+1537
+02:02:54,460 --> 02:02:54,820
+What do I do?
+
+1538
+02:02:54,820 --> 02:02:55,200
+What do I do?
+
+1539
+02:02:55,200 --> 02:02:55,540
+What do I do?
+
+1540
+02:02:55,540 --> 02:02:55,900
+Screwdriver.
+
+1541
+02:02:55,900 --> 02:02:57,000
+What do I do with the screwdriver?
+
+1542
+02:02:57,020 --> 02:02:58,910
+What do I do with the screwdriver?
+
+1543
+02:02:58,970 --> 02:03:01,865
+What did you open that door for, you idiot?
+
+1544
+02:03:02,730 --> 02:03:03,829
+Why would I open the back door?
+
+1545
+02:03:03,870 --> 02:03:04,950
+What do I do with the screwdriver?
+
+1546
+02:03:04,970 --> 02:03:08,677
+What do I do with the screwdriver?
+
+1547
+02:03:15,970 --> 02:03:16,470
+Where's the vent?
+
+1548
+02:03:17,710 --> 02:03:17,930
+Vent?
+
+1549
+02:03:17,930 --> 02:03:19,524
+Where's the vent?
+
+1550
+02:03:20,130 --> 02:03:21,006
+Where's the actual, where's the vent?
+
+1551
+02:03:21,230 --> 02:03:21,730
+Where is it?
+
+1552
+02:03:23,730 --> 02:03:24,230
+I can't do that.
+
+1553
+02:03:24,590 --> 02:03:25,090
+I can't do that.
+
+1554
+02:03:25,340 --> 02:03:25,840
+I can't do it.
+
+1555
+02:03:26,380 --> 02:03:27,660
+I can't, I can't, I can't do that.
+
+1556
+02:03:27,680 --> 02:03:28,020
+I can't do it.
+
+1557
+02:03:28,020 --> 02:03:28,380
+I can't do it.
+
+1558
+02:03:28,380 --> 02:03:28,740
+I can't do it.
+
+1559
+02:03:28,740 --> 02:03:29,100
+I can't do it.
+
+1560
+02:03:29,100 --> 02:03:29,440
+I can't do it.
+
+1561
+02:03:29,440 --> 02:03:29,951
+I don't know what to do.
+
+1562
+02:03:30,360 --> 02:03:30,860
+I can't do it.
+
+1563
+02:03:31,180 --> 02:03:31,859
+I can't do it.
+
+1564
+02:03:31,880 --> 02:03:32,539
+Guys, I can't do it.
+
+1565
+02:03:32,560 --> 02:03:36,363
+Should I run to the car?
+
+1566
+02:03:44,690 --> 02:03:45,190
+Run to the car?
+
+1567
+02:03:47,540 --> 02:03:48,040
+Ladder.
+
+1568
+02:03:48,780 --> 02:03:49,680
+Oh my god.
+
+1569
+02:03:49,700 --> 02:03:53,420
+Oh my god, oh my god, oh my god, oh my god, oh my god, oh my god, oh my god.
+
+1570
+02:03:53,440 --> 02:03:54,145
+Where's the fucking ladder?
+
+1571
+02:03:56,080 --> 02:03:58,824
+How do I... Look at all this shit I have.
+
+1572
+02:04:12,150 --> 02:04:13,285
+Alright, shut this fucking thing.
+
+1573
+02:04:13,650 --> 02:04:14,672
+Shut this fucking thing!
+
+1574
+02:04:19,560 --> 02:04:20,221
+How do I close this?
+
+1575
+02:04:26,810 --> 02:04:27,310
+Rick?
+
+1576
+02:04:28,450 --> 02:04:28,950
+Okay, do it!
+
+1577
+02:04:28,990 --> 02:04:29,642
+Drop it on his head!
+
+1578
+02:04:30,090 --> 02:04:30,691
+Drop it on his head!
+
+1579
+02:04:37,660 --> 02:04:38,375
+He killed the detective.
+
+1580
+02:04:38,640 --> 02:04:38,960
+Alright.
+
+1581
+02:04:38,960 --> 02:04:39,340
+Where is he?
+
+1582
+02:04:39,340 --> 02:04:39,915
+Drop it on his head.
+
+1583
+02:04:40,120 --> 02:04:40,560
+Crush him.
+
+1584
+02:04:40,560 --> 02:04:41,241
+Crush him with the brick.
+
+1585
+02:04:53,160 --> 02:04:53,660
+I got him.
+
+1586
+02:04:57,610 --> 02:04:58,110
+Yes.
+
+1587
+02:05:02,850 --> 02:05:03,350
+I got him.
+
+1588
+02:05:12,880 --> 02:05:13,380
+I told you.
+
+1589
+02:05:13,500 --> 02:05:14,564
+Fucking TV.
+
+1590
+02:05:16,290 --> 02:05:16,790
+Something heavy.
+
+1591
+02:05:16,930 --> 02:05:17,772
+Big crush.
+
+1592
+02:05:25,530 --> 02:05:27,040
+I ran to the police to tell the police everything that happened.
+
+1593
+02:05:28,670 --> 02:05:29,909
+The police took me back to the scene.
+
+1594
+02:05:29,950 --> 02:05:31,588
+That man was no longer there.
+
+1595
+02:05:31,810 --> 02:05:32,529
+There was no one there.
+
+1596
+02:05:32,570 --> 02:05:36,155
+They investigated the scene.
+
+1597
+02:05:39,780 --> 02:05:40,422
+I heard after that.
+
+1598
+02:05:45,120 --> 02:05:45,620
+Wait a minute.
+
+1599
+02:05:45,620 --> 02:05:49,715
+It's not... This is not over.
+
+1600
+02:05:51,200 --> 02:05:52,979
+I want to rest peacefully at home.
+
+1601
+02:05:53,040 --> 02:05:58,267
+Dude.
+
+1602
+02:06:23,670 --> 02:06:24,909
+Cable's acting weird again.
+
+1603
+02:06:24,950 --> 02:06:26,537
+I should call the owner.
+
+1604
+02:06:29,770 --> 02:06:30,479
+Come on, man.
+
+1605
+02:06:31,370 --> 02:06:33,375
+I even... I bricked the guy.
+
+1606
+02:06:35,460 --> 02:06:36,367
+I bricked him.
+
+1607
+02:06:38,240 --> 02:06:38,962
+Where's my phone?
+
+1608
+02:06:45,220 --> 02:06:46,617
+Dude, I bricked the guy, too.
+
+1609
+02:06:46,880 --> 02:06:47,380
+Really?
+
+1610
+02:07:31,630 --> 02:07:32,231
+What the fuck?
+
+1611
+02:07:55,390 --> 02:07:56,507
+Yeah, I have stereo sound.
+
+1612
+02:07:56,690 --> 02:07:59,454
+I know it's out here, but I don't wanna do- I don't wanna go out here.
+
+1613
+02:08:03,920 --> 02:08:04,420
+Where is it?
+
+1614
+02:08:15,430 --> 02:08:16,071
+Give me the brick.
+
+1615
+02:09:25,620 --> 02:09:33,320
+Alright motherfucker you didn't think I still had a fucking broom Honest to fucking god where is the what it where's the phone?
+
+1616
+02:09:33,360 --> 02:09:42,032
+Oh?
+
+1617
+02:10:30,470 --> 02:10:33,490
+Dude, I dropped a cinder block on his head!
+
+1618
+02:10:33,530 --> 02:10:35,392
+On his head!
+
+1619
+02:11:14,540 --> 02:11:15,100
+God damn it.
+
+1620
+02:11:27,510 --> 02:11:28,010
+Fuck.
+
+1621
+02:11:28,210 --> 02:11:35,581
+You need to play a little Vampire Survivors to relax.
+
+1622
+02:11:41,970 --> 02:11:44,161
+They survived a cinder block, dropped ten feet.
+
+1623
+02:11:46,090 --> 02:11:49,466
+Dude, your head would cave in.
+
+1624
+02:11:50,230 --> 02:11:51,233
+Your head would go like this.
+
+1625
+02:11:53,420 --> 02:11:54,254
+You would have a dent.
+
+1626
+02:11:54,620 --> 02:11:56,081
+It would crush your brain.
+
+1627
+02:12:04,650 --> 02:12:05,150
+From...
+
+1628
+02:12:10,870 --> 02:12:11,934
+That was fucking creepy.
+
+1629
+02:12:16,810 --> 02:12:18,296
+Remember, that's cartoon logic.
+
+1630
+02:12:21,890 --> 02:12:22,390
+Is it though?
+
+1631
+02:12:22,530 --> 02:12:23,809
+I mean, I don't know, man.
+
+1632
+02:12:23,850 --> 02:12:30,518
+If somebody dropped a cinder block from like 10 feet in the air on your head, I don't think you're gonna make it.
+
+1633
+02:12:32,600 --> 02:12:34,002
+I don't think you're gonna make it.
+
+1634
+02:13:00,390 --> 02:13:14,869
+how's your review I was actually talking to Holly about this and like PlayStation 1 PlayStation 2 kind of aesthetic makes everything just feel awful
+
+1635
+02:13:16,510 --> 02:13:17,010
+It just does.
+
+1636
+02:13:18,730 --> 02:13:28,210
+This kind of new trend of the last, like, what, three, four years or so of kind of de-making these experiences, everything just feels like a dream.
+
+1637
+02:13:28,270 --> 02:13:33,776
+PlayStation 1 graphics is what people look like in a dream.
+
+1638
+02:13:37,680 --> 02:13:38,180
+Like this.
+
+1639
+02:13:39,120 --> 02:13:40,707
+That's what a human looks like to me in a dream.
+
+1640
+02:13:43,860 --> 02:13:45,442
+I think that's what makes it that much more unsettling.
+
+1641
+02:13:58,820 --> 02:14:01,065
+And I think I would like to see a lot more companies.
+
+1642
+02:14:03,110 --> 02:14:08,610
+Instead of going with the, look at how awesome the graphics are and how huge the budget is.
+
+1643
+02:14:08,710 --> 02:14:14,203
+And look, there's all this crazy stuff, all these crazy like sun god rays and beams that come through the window.
+
+1644
+02:14:16,990 --> 02:14:20,236
+These experiences are just kind of way more unsettling.
+
+1645
+02:14:22,800 --> 02:14:25,646
+It's way more weird and just kind of off-putting and awful.
+
+1646
+02:14:32,680 --> 02:14:33,703
+He has one brain.
+
+1647
+02:14:35,610 --> 02:14:37,010
+You do not have dreams in 1080p.
+
+1648
+02:14:37,030 --> 02:14:38,198
+I'm sorry, you just don't.

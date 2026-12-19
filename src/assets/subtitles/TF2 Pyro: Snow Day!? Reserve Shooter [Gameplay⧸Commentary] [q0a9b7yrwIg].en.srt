@@ -1,0 +1,307 @@
+1
+00:00:08,650 --> 00:00:09,925
+Hey, what is going on everybody?
+
+2
+00:00:10,330 --> 00:00:13,686
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,430 --> 00:00:23,859
+And tonight, I'm going to be playing as the Pyro with the default flamethrower, the Reserve Shooter of all things, and the extinguisher.
+
+4
+00:00:24,520 --> 00:00:36,590
+And tonight I'm going to do just a casual commentary, sitting back, relaxing, going to talk about a couple things that happened on the screen, and most importantly, we're going to talk about the super snowstorm that's on its way here tomorrow afternoon.
+
+5
+00:00:37,170 --> 00:00:39,907
+If you're from the northeast of the United States, you probably already know this.
+
+6
+00:00:40,350 --> 00:00:41,900
+We're going to get hammered tomorrow with snow.
+
+7
+00:00:41,980 --> 00:00:44,408
+We're probably going to get like two feet of snow in Boston.
+
+8
+00:00:45,110 --> 00:00:47,569
+So I assume my front door is not going to be able to open.
+
+9
+00:00:47,690 --> 00:00:50,146
+It's going to be completely blocked from the outside with snow.
+
+10
+00:00:50,810 --> 00:00:51,728
+And, you know, whatever.
+
+11
+00:00:51,810 --> 00:00:55,739
+I might actually do a stream during this whole thing, like a snowed-in stream.
+
+12
+00:00:56,300 --> 00:00:57,579
+We'll see if that happens or not.
+
+13
+00:00:57,640 --> 00:00:58,140
+I don't know.
+
+14
+00:00:58,380 --> 00:00:59,355
+I might lose power, too.
+
+15
+00:00:59,660 --> 00:01:05,040
+So if you don't see a video here in the next couple days, it's because my house is under snow and we can't get out.
+
+16
+00:01:05,120 --> 00:01:05,924
+And please send help!
+
+17
+00:01:07,170 --> 00:01:24,240
+It actually kind of reminds me, back when I was younger, I know a lot of you guys are pretty young, some of you guys are even under the age of 16, 15 years old, so you'll be able to relate to this when I talk about this, but snow days, back when I was a younger kid, snow days were like the best thing on planet Earth.
+
+18
+00:01:24,380 --> 00:01:27,797
+I would pray to all the gods that existed to get a snow day.
+
+19
+00:01:28,300 --> 00:01:36,619
+I remember me, my brother, and my sister just huddling around the TV at our local news station, waiting to see our school's name pop up and have it say closed.
+
+20
+00:01:37,000 --> 00:01:43,549
+Because by God, if it said two hour delay or one hour delay, a vase would go across the room and smash into the wall.
+
+21
+00:01:44,130 --> 00:01:49,248
+That's the worst possible outcome of having snow come down, because you still have to go to school.
+
+22
+00:01:49,690 --> 00:01:50,403
+It's just a tease.
+
+23
+00:01:50,750 --> 00:01:54,987
+It's almost like the board of directors at the school was like, you know, how can we like screw with these kids?
+
+24
+00:01:55,870 --> 00:01:56,370
+I know.
+
+25
+00:01:56,530 --> 00:01:58,694
+How about a two-hour delay?
+
+26
+00:02:02,040 --> 00:02:05,689
+That's what I picture when I think of the board of directors of a school system.
+
+27
+00:02:05,990 --> 00:02:07,709
+But the point still stands.
+
+28
+00:02:07,770 --> 00:02:08,620
+It's a tease.
+
+29
+00:02:09,390 --> 00:02:11,927
+Maybe you get, like, what, an extra, like, 45 minutes of sleep?
+
+30
+00:02:12,450 --> 00:02:12,950
+Oh, cool.
+
+31
+00:02:13,010 --> 00:02:14,769
+You still gotta get up and go, like, to math class.
+
+32
+00:02:14,850 --> 00:02:15,350
+It sucks.
+
+33
+00:02:15,510 --> 00:02:19,949
+And the town next over, the town next over maybe doesn't even have school, so it's even worse.
+
+34
+00:02:20,230 --> 00:02:21,686
+That's happened to me so many times.
+
+35
+00:02:22,050 --> 00:02:26,107
+When I see my list, my school come up with a one-hour delay, and the next town over...
+
+36
+00:02:26,810 --> 00:02:28,849
+They don't have school, and they can do whatever they want.
+
+37
+00:02:28,910 --> 00:02:33,638
+They can throw snowballs at old man Whitla's house, have him come out and yell at him, everybody laughs and runs away.
+
+38
+00:02:34,840 --> 00:02:38,056
+I don't get to experience that on that day, and it sucks, because I want to do that too.
+
+39
+00:02:38,900 --> 00:02:41,677
+But that's going to wrap up talking about the snowstorm coming in.
+
+40
+00:02:42,160 --> 00:02:48,489
+Again, I might try to livestream tomorrow night or tomorrow evening, and maybe I can get a webcam to show outside how much snow is actually on the ground.
+
+41
+00:02:49,010 --> 00:02:50,444
+I don't know, maybe I'll do something like that.
+
+42
+00:02:51,090 --> 00:02:52,409
+The stream might not even turn on.
+
+43
+00:02:52,490 --> 00:02:56,528
+I'm not going to guarantee I'm going to do this tomorrow, because like I said, I might be out of power.
+
+44
+00:02:57,030 --> 00:02:59,538
+But anyways, we're going to move on now, talk about some stuff in the gameplay.
+
+45
+00:03:00,280 --> 00:03:06,759
+Most notably the fact that I'm using the Reserve Shooter for the first time in a long time, and I've been having way more luck with this thing.
+
+46
+00:03:07,240 --> 00:03:09,649
+I can't seem to use the flare gun like I used to anymore.
+
+47
+00:03:09,950 --> 00:03:11,887
+Trying to time those crits, trying to time those hits.
+
+48
+00:03:12,270 --> 00:03:18,440
+It's way easier to just blow somebody in the air and get that guaranteed shot, hit scan shot, right on their body.
+
+49
+00:03:18,540 --> 00:03:21,295
+I've been able to do that a lot more frequently than I used to.
+
+50
+00:03:22,120 --> 00:03:33,330
+Also, for the new subscribers that have never seen me use a Reserve Shooter before, the reason why I'm not using the Degreaser with this thing is I feel like the 15% that you get with the Reserve Shooter is enough.
+
+51
+00:03:33,590 --> 00:03:37,188
+I feel like it's just about enough to land at least one good shot on somebody.
+
+52
+00:03:37,610 --> 00:03:44,708
+And with the Degreaser equipped, it's such an instant switch that it really screws up my head, and I cannot get the plants that I want to plant...
+
+53
+00:03:45,330 --> 00:03:47,459
+And I just shoot around wildly, it seems.
+
+54
+00:03:47,620 --> 00:03:50,839
+I miss every single shot, because I'm too focused on the switch.
+
+55
+00:03:50,960 --> 00:03:53,037
+The switch happens, and I'm almost not ready for it.
+
+56
+00:03:53,400 --> 00:03:55,597
+It's almost like I'm sitting there, like, okay, time to switch the gun.
+
+57
+00:03:56,000 --> 00:03:57,656
+And the animation, like, doesn't even happen.
+
+58
+00:03:58,080 --> 00:04:01,410
+When you have the Degreaser and the Reserve Shooter, there's, like, no animation.
+
+59
+00:04:01,510 --> 00:04:04,728
+It almost looks like the game glitches out, because it switches so damn fast.
+
+60
+00:04:05,070 --> 00:04:07,087
+But that's the reason why I don't use the Degreaser with this thing.
+
+61
+00:04:07,450 --> 00:04:10,077
+I always have the default on with the Reserve Shooter.
+
+62
+00:04:11,340 --> 00:04:21,810
+One tip I will give you with the Reserve Shooter, and I've actually gone against this tip multiple times in this gameplay already, but it's when you blow somebody in the air, try not to shoot them more than once or twice.
+
+63
+00:04:22,310 --> 00:04:25,488
+Because you only have three rounds or three shots in this thing.
+
+64
+00:04:25,910 --> 00:04:27,887
+So you have to reload it very, very frequently.
+
+65
+00:04:28,230 --> 00:04:31,270
+And if you miss one or two times, you're screwed.
+
+66
+00:04:31,310 --> 00:04:33,026
+You do not have any more bullets in your secondary.
+
+67
+00:04:33,410 --> 00:04:38,199
+All you can really do is light them on fire or hope you can load more shots in before they kill you.
+
+68
+00:04:38,620 --> 00:04:40,595
+So make sure when you blow somebody in the air again,
+
+69
+00:04:41,180 --> 00:04:45,938
+try to land just one shot before they come down again, because you can blow them in the air again.
+
+70
+00:04:46,360 --> 00:04:48,909
+Once they land, blow them in the air again, shoot the second shot.
+
+71
+00:04:49,290 --> 00:04:51,424
+That's pretty much how you should be using this weapon.
+
+72
+00:04:52,310 --> 00:04:54,249
+But that is going to wrap up the video, guys.
+
+73
+00:04:54,370 --> 00:04:55,689
+Thank you all so much for watching.
+
+74
+00:04:55,790 --> 00:04:56,643
+I really do appreciate it.
+
+75
+00:04:57,110 --> 00:04:58,288
+And I'll see you guys all next time.
+
+76
+00:04:58,450 --> 00:05:03,279
+Again, maybe look for a live stream tomorrow afternoon, weather permitting, I guess.
+
+77
+00:05:04,100 --> 00:05:07,464
+So I'll see you guys all next time, and of course, take care, everybody.

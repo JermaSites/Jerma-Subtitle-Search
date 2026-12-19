@@ -1,0 +1,6447 @@
+1
+00:00:14,760 --> 00:00:15,260
+Hello.
+
+2
+00:00:20,260 --> 00:00:21,906
+Dropping a lot of frames right now.
+
+3
+00:00:25,540 --> 00:00:27,599
+This might be tricky here.
+
+4
+00:00:27,700 --> 00:00:28,200
+Let's see.
+
+5
+00:00:29,440 --> 00:00:30,564
+Give me one second, guys.
+
+6
+00:00:34,660 --> 00:00:35,723
+Why am I dropping so many frames?
+
+7
+00:00:41,120 --> 00:00:41,658
+I don't understand.
+
+8
+00:00:41,720 --> 00:00:43,845
+My CPU usage is fine.
+
+9
+00:00:45,710 --> 00:00:49,187
+My... Is my upload seriously fucking up again?
+
+10
+00:00:49,730 --> 00:00:50,273
+Don't even tell me.
+
+11
+00:00:53,430 --> 00:00:55,699
+Like, why am I getting, like, all these awful dropped-ass frames?
+
+12
+00:00:58,310 --> 00:00:59,368
+10% of my frames are getting dropped.
+
+13
+00:00:59,490 --> 00:00:59,730
+What?
+
+14
+00:00:59,730 --> 00:00:59,930
+How?
+
+15
+00:00:59,930 --> 00:01:02,460
+What the hell is even going on here?
+
+16
+00:01:04,850 --> 00:01:08,255
+Well, um... Don't ask me how.
+
+17
+00:01:11,860 --> 00:01:12,401
+Snake stream?
+
+18
+00:01:15,550 --> 00:01:17,268
+Yeah, something's going on with my upload right now.
+
+19
+00:01:17,410 --> 00:01:18,767
+I thought the problem was my mic.
+
+20
+00:01:19,010 --> 00:01:19,510
+No.
+
+21
+00:01:20,230 --> 00:01:22,494
+Comcast is striking again, boys and girls.
+
+22
+00:01:25,320 --> 00:01:26,579
+Comcast strikes again.
+
+23
+00:01:26,640 --> 00:01:28,084
+Hmm.
+
+24
+00:01:33,420 --> 00:01:34,282
+Well, this is bullshit.
+
+25
+00:01:38,950 --> 00:01:43,910
+Already, like... It's just going... It's all over the place.
+
+26
+00:01:44,010 --> 00:01:44,653
+I can see it over here.
+
+27
+00:01:47,730 --> 00:01:48,230
+Hold on.
+
+28
+00:01:49,750 --> 00:01:50,250
+Yeah.
+
+29
+00:01:53,680 --> 00:01:54,140
+Let me see.
+
+30
+00:01:54,140 --> 00:01:55,098
+Let's do a test here.
+
+31
+00:01:55,200 --> 00:01:59,820
+I wonder, can you guys even see the game?
+
+32
+00:01:59,860 --> 00:02:00,947
+I'm just going to put the game on.
+
+33
+00:02:02,960 --> 00:02:06,037
+Well, we were going to play this, but we might not be able to play this.
+
+34
+00:02:06,620 --> 00:02:07,120
+No?
+
+35
+00:02:07,240 --> 00:02:08,238
+Are we dead?
+
+36
+00:02:08,340 --> 00:02:08,840
+Is it back?
+
+37
+00:02:10,190 --> 00:02:10,913
+My upload is dead.
+
+38
+00:02:14,650 --> 00:02:17,075
+Well, hey, welcome to the stream.
+
+39
+00:02:19,900 --> 00:02:20,985
+Give me a fucking break.
+
+40
+00:02:24,220 --> 00:02:26,438
+I thought it was like a... I thought my fucking mic was screwed up.
+
+41
+00:02:26,640 --> 00:02:27,140
+No.
+
+42
+00:02:27,600 --> 00:02:29,398
+Anyways, thanks SticksRenegade for the 10 bucks.
+
+43
+00:02:29,580 --> 00:02:31,268
+I'm not sure how long we're going to be here for.
+
+44
+00:02:33,820 --> 00:02:35,619
+Jeremy, you know why some of the audio cut out last week?
+
+45
+00:02:35,700 --> 00:02:38,008
+Most of your donation callouts were cut off on Tuesday.
+
+46
+00:02:38,730 --> 00:02:39,230
+They were?
+
+47
+00:02:41,250 --> 00:02:41,750
+Were they?
+
+48
+00:02:41,870 --> 00:02:42,918
+I thought I said most of them.
+
+49
+00:02:44,530 --> 00:02:46,795
+Or as many of them as I could, but thank you for the 10 bucks, dude.
+
+50
+00:02:52,990 --> 00:02:53,798
+I'm dropping 20% of everything.
+
+51
+00:02:55,130 --> 00:02:56,249
+Let's just do something real quick here.
+
+52
+00:02:56,290 --> 00:02:57,539
+Can you guys see this moving around?
+
+53
+00:02:59,190 --> 00:02:59,761
+How bad is this?
+
+54
+00:03:00,210 --> 00:03:01,314
+Is this really jittery and terrible?
+
+55
+00:03:06,290 --> 00:03:06,790
+Ugh.
+
+56
+00:03:07,770 --> 00:03:08,270
+Fuck.
+
+57
+00:03:08,930 --> 00:03:09,430
+Come on.
+
+58
+00:03:13,150 --> 00:03:13,676
+Come on.
+
+59
+00:03:15,030 --> 00:03:15,789
+This is not cool.
+
+60
+00:03:15,830 --> 00:03:16,915
+All I can do here is just sit here and talk.
+
+61
+00:03:20,230 --> 00:03:20,897
+Maybe that's what we'll do.
+
+62
+00:03:22,030 --> 00:03:23,766
+Oh, somebody just gave a hundred bucks.
+
+63
+00:03:24,230 --> 00:03:26,076
+I don't even know if I'm going to be able to stream tonight.
+
+64
+00:03:27,460 --> 00:03:27,800
+Hold on.
+
+65
+00:03:27,800 --> 00:03:28,598
+Somebody... Oh, God.
+
+66
+00:03:28,680 --> 00:03:29,180
+Where did it go?
+
+67
+00:03:30,380 --> 00:03:31,228
+I just, like, freaked out.
+
+68
+00:03:32,440 --> 00:03:33,250
+Rampaging scrub.
+
+69
+00:03:34,140 --> 00:03:34,640
+Oh, God.
+
+70
+00:03:34,640 --> 00:03:35,140
+Hold on.
+
+71
+00:03:36,440 --> 00:03:36,940
+Stay right there.
+
+72
+00:03:36,960 --> 00:03:39,168
+I'm going to, like, play the... I'll get it to happen.
+
+73
+00:03:39,770 --> 00:03:40,922
+I don't know why that just, like, turned off.
+
+74
+00:03:41,670 --> 00:03:41,830
+Hold on.
+
+75
+00:03:41,830 --> 00:03:43,250
+One second.
+
+76
+00:03:43,250 --> 00:03:43,750
+Hold on.
+
+77
+00:03:52,280 --> 00:03:52,780
+Wait, wait, wait.
+
+78
+00:03:53,280 --> 00:03:53,780
+I'll get it back.
+
+79
+00:03:53,920 --> 00:03:54,420
+I'll get it back.
+
+80
+00:03:56,220 --> 00:03:56,844
+I will get it back.
+
+81
+00:03:59,740 --> 00:04:00,302
+Alright, here it comes.
+
+82
+00:04:02,910 --> 00:04:03,410
+See?
+
+83
+00:04:03,570 --> 00:04:04,085
+Oh my god.
+
+84
+00:04:04,270 --> 00:04:05,748
+I just gave myself a hundred bucks too.
+
+85
+00:04:05,870 --> 00:04:08,350
+There you go.
+
+86
+00:04:08,370 --> 00:04:09,397
+There's your beer conga line.
+
+87
+00:04:11,310 --> 00:04:12,679
+There's your beer conga line.
+
+88
+00:04:14,310 --> 00:04:14,958
+Rampaging scrub.
+
+89
+00:04:15,100 --> 00:04:16,070
+He just wanted to see it.
+
+90
+00:04:17,000 --> 00:04:19,370
+There you go.
+
+91
+00:04:19,370 --> 00:04:22,140
+This is supposed to be Rampaging Scrub's name, by the way, not mine.
+
+92
+00:04:24,830 --> 00:04:26,988
+But unfortunately, we might have to... I don't know.
+
+93
+00:04:27,290 --> 00:04:27,690
+Wait, wait, wait.
+
+94
+00:04:27,690 --> 00:04:28,239
+It seems like it's okay.
+
+95
+00:04:28,870 --> 00:04:29,486
+Is it stable?
+
+96
+00:04:29,650 --> 00:04:30,334
+Are we stable yet?
+
+97
+00:04:32,790 --> 00:04:37,906
+Ugh, it is just... God damn it.
+
+98
+00:04:39,230 --> 00:04:40,101
+This shit ain't cool, man.
+
+99
+00:04:40,830 --> 00:04:42,502
+Right when you think the world is going well.
+
+100
+00:04:43,730 --> 00:04:45,356
+But thank you so much, Rampaging Scrub.
+
+101
+00:04:46,300 --> 00:04:46,973
+That's a hundred bucks.
+
+102
+00:04:47,340 --> 00:04:48,559
+I hope I can fucking stream.
+
+103
+00:04:48,600 --> 00:04:49,979
+We're going to try to ride this out for a little bit.
+
+104
+00:04:50,040 --> 00:04:51,527
+We're just going to sit here and hang out.
+
+105
+00:04:54,540 --> 00:04:55,569
+Because now it's unstable again.
+
+106
+00:04:56,800 --> 00:04:58,354
+But thank you, Never Trust Purple for the $10.
+
+107
+00:04:59,080 --> 00:05:00,309
+Yes, I've been waiting for you to play this.
+
+108
+00:05:00,490 --> 00:05:02,540
+And I want to play this so bad on stream.
+
+109
+00:05:04,690 --> 00:05:07,399
+But we're all over the place on upload right now.
+
+110
+00:05:10,890 --> 00:05:13,409
+I'm gonna sit here and fucking ride it out.
+
+111
+00:05:13,550 --> 00:05:15,736
+Let's just like, hold on, let me make sure my pants are zipped up.
+
+112
+00:05:20,610 --> 00:05:21,733
+Because we're at like 2,000 up.
+
+113
+00:05:24,240 --> 00:05:27,359
+We're like 1,500k up right now, and that's not cool.
+
+114
+00:05:27,460 --> 00:05:28,479
+I'm just, wait, wait, wait.
+
+115
+00:05:28,560 --> 00:05:36,200
+Dude, whoever's like on my street fucking like torrenting the SpongeBob movie, stop.
+
+116
+00:05:36,200 --> 00:05:36,700
+Stop.
+
+117
+00:05:40,180 --> 00:05:45,518
+Oh my god, no, guys, guys, I had to... I might not even be able to do a legit stream tonight.
+
+118
+00:05:46,060 --> 00:05:47,863
+And I'm getting like fucking hundreds of dollars.
+
+119
+00:05:51,290 --> 00:05:52,723
+Oh, you guys are fucking too much for me.
+
+120
+00:05:53,470 --> 00:05:55,082
+RainbowDream12, thank you for the hundred dollars.
+
+121
+00:05:56,150 --> 00:05:59,896
+They don't have a message, it just says cheer... Just cheer one thousand, ten thousand.
+
+122
+00:06:02,680 --> 00:06:03,511
+Thank you so much, dude.
+
+123
+00:06:04,240 --> 00:06:08,412
+That's... I feel bad, I might... The stream might just turn off.
+
+124
+00:06:11,340 --> 00:06:12,002
+But thank you.
+
+125
+00:06:14,610 --> 00:06:17,549
+The thing is, though, it seems to be getting better and then getting worse.
+
+126
+00:06:17,770 --> 00:06:19,107
+So I don't know what to do.
+
+127
+00:06:19,310 --> 00:06:21,381
+I can just turn on the webcam and just hang out for a little bit.
+
+128
+00:06:23,210 --> 00:06:23,710
+Hold on.
+
+129
+00:06:25,110 --> 00:06:26,065
+I look like shit today.
+
+130
+00:06:26,370 --> 00:06:27,549
+And that might kill the stream, though.
+
+131
+00:06:27,590 --> 00:06:28,459
+That's the thing I'm concerned about.
+
+132
+00:06:29,590 --> 00:06:30,673
+That actually might kill the stream.
+
+133
+00:06:33,580 --> 00:06:35,080
+God damn it.
+
+134
+00:06:35,100 --> 00:06:36,698
+Well, I'm not going to tweet out the stream or anything.
+
+135
+00:06:36,900 --> 00:06:38,087
+We'll just see if we can ride this out.
+
+136
+00:06:40,500 --> 00:06:41,819
+And let me just... Where's my webcam?
+
+137
+00:06:41,900 --> 00:06:42,983
+My webcam's not even plugged in.
+
+138
+00:06:45,370 --> 00:06:46,094
+ComStream 2.
+
+139
+00:06:48,650 --> 00:06:51,089
+Me turning on the webcam might actually kill the stream.
+
+140
+00:06:51,230 --> 00:06:53,460
+Because it might not be able to handle it.
+
+141
+00:06:53,480 --> 00:06:56,358
+It can handle a blank-ass screen like this, but can it handle movement?
+
+142
+00:06:56,640 --> 00:06:57,140
+Who knows?
+
+143
+00:06:59,040 --> 00:07:00,329
+ComStream, ComStream.
+
+144
+00:07:02,020 --> 00:07:04,692
+But I wasn't prepared to do an IRL stream.
+
+145
+00:07:06,440 --> 00:07:08,458
+I wanted to do this funny, this funny game.
+
+146
+00:07:08,720 --> 00:07:09,220
+Hold on.
+
+147
+00:07:09,240 --> 00:07:11,329
+You're gonna hear, by the way, you're gonna hear a Windows do-dun.
+
+148
+00:07:13,680 --> 00:07:14,180
+Here it comes.
+
+149
+00:07:18,060 --> 00:07:18,877
+And that was really loud.
+
+150
+00:07:19,020 --> 00:07:19,624
+I'm so sorry.
+
+151
+00:07:22,420 --> 00:07:23,266
+I got a clean room though now.
+
+152
+00:07:25,360 --> 00:07:26,244
+Maybe the snake will show up.
+
+153
+00:07:29,820 --> 00:07:30,657
+My hair looks like shit.
+
+154
+00:07:30,800 --> 00:07:31,685
+I didn't get a haircut.
+
+155
+00:07:34,240 --> 00:07:35,168
+This is not even like correct.
+
+156
+00:07:35,350 --> 00:07:35,913
+Snake stream.
+
+157
+00:07:39,370 --> 00:07:41,708
+Now, you tell me, like, you tell me how, like, screwed up this is.
+
+158
+00:07:41,950 --> 00:07:42,876
+And I can't even... Hold on.
+
+159
+00:07:45,130 --> 00:07:46,156
+Video capture device.
+
+160
+00:07:48,490 --> 00:07:49,707
+I gotta, like, turn that off.
+
+161
+00:07:49,930 --> 00:07:50,430
+Okay.
+
+162
+00:07:52,610 --> 00:07:54,908
+Hey, thank you, ChromeFox4 for the 10 bucks.
+
+163
+00:07:55,130 --> 00:07:57,324
+And thank you, StixRenegade for the 10 bucks as well.
+
+164
+00:07:58,230 --> 00:07:58,730
+Yeah.
+
+165
+00:08:00,440 --> 00:08:01,246
+Oh, well.
+
+166
+00:08:02,940 --> 00:08:03,636
+Let's see what I look like.
+
+167
+00:08:03,820 --> 00:08:05,294
+My pants are zipped up, I hope.
+
+168
+00:08:05,980 --> 00:08:06,782
+I at least, like, hope that.
+
+169
+00:08:14,240 --> 00:08:14,740
+Hi!
+
+170
+00:08:16,670 --> 00:08:18,708
+I don't have my, like, typical webcam set up here.
+
+171
+00:08:18,930 --> 00:08:21,149
+This is gonna be, like, you guys can't even, like, see my face right now.
+
+172
+00:08:21,250 --> 00:08:22,077
+Can you even see my face?
+
+173
+00:08:23,670 --> 00:08:24,213
+Like, just barely?
+
+174
+00:08:27,310 --> 00:08:28,065
+How are the dropped frames?
+
+175
+00:08:28,350 --> 00:08:30,009
+Am I, like, bouncing around all over the place?
+
+176
+00:08:30,070 --> 00:08:31,066
+Or can you, like, hear what I'm saying?
+
+177
+00:08:31,330 --> 00:08:31,856
+And see what I'm saying?
+
+178
+00:08:33,070 --> 00:08:35,515
+It says I'm dropping 20% of every single frame.
+
+179
+00:08:38,440 --> 00:08:39,438
+Oh, Dad's Pac-Man shirt!
+
+180
+00:08:39,520 --> 00:08:40,020
+I forgot!
+
+181
+00:08:40,580 --> 00:08:41,434
+Take a look at this fucking thing.
+
+182
+00:08:41,760 --> 00:08:42,384
+How awesome is that?
+
+183
+00:08:44,780 --> 00:08:46,159
+Yeah, best character ever.
+
+184
+00:08:46,220 --> 00:08:52,350
+Alright, let me just... I love your shirt.
+
+185
+00:08:52,610 --> 00:08:53,050
+Demonize.
+
+186
+00:08:53,050 --> 00:08:54,414
+Yeah, we'll go back to the demonize.
+
+187
+00:09:00,250 --> 00:09:01,257
+It actually looks like it's clearing up.
+
+188
+00:09:03,070 --> 00:09:04,513
+Let me try this.
+
+189
+00:09:07,900 --> 00:09:10,312
+Okay, I think it's cleared up.
+
+190
+00:09:11,760 --> 00:09:15,143
+We ran over the fucking hedge.
+
+191
+00:09:21,450 --> 00:09:21,890
+Hold on.
+
+192
+00:09:21,890 --> 00:09:25,109
+Give me one second, guys.
+
+193
+00:09:25,310 --> 00:09:26,005
+I'm going to be right back.
+
+194
+00:09:26,250 --> 00:09:26,750
+Give me one second.
+
+195
+00:11:39,100 --> 00:11:40,108
+Alright, we're just going to go for it.
+
+196
+00:11:41,720 --> 00:11:45,887
+I'm dropping like 10% of all my frames, but hopefully once I start going here, it'll even out.
+
+197
+00:11:47,670 --> 00:11:48,170
+Sorry, guys.
+
+198
+00:11:49,090 --> 00:11:49,701
+It's just the internet.
+
+199
+00:11:50,190 --> 00:11:50,960
+The internet sucks.
+
+200
+00:11:51,810 --> 00:11:52,397
+That's all you need to know.
+
+201
+00:11:53,610 --> 00:11:57,015
+Okay, when is fucking Congress going to pass the internet sucks bill?
+
+202
+00:12:00,080 --> 00:12:01,167
+Get me into that town hall.
+
+203
+00:12:03,340 --> 00:12:08,536
+I'll come to that town hall and I will write that bill where it's like the internet has to stop sucking
+
+204
+00:12:09,840 --> 00:12:11,673
+And, like, bring, like, the Comcast representative there.
+
+205
+00:12:12,760 --> 00:12:13,478
+And he'll be sitting there.
+
+206
+00:12:13,580 --> 00:12:15,490
+He'll say, that, like, fat fuck, whoever it is.
+
+207
+00:12:15,550 --> 00:12:17,399
+I don't even know if he's, like, fat.
+
+208
+00:12:19,730 --> 00:12:23,818
+He'll be sitting there with his, like, crown on and his, like, sultan cape, like, Oh, Halloween!
+
+209
+00:12:24,660 --> 00:12:28,675
+How dare you try to tell me that my internet service provider is not the best!
+
+210
+00:12:29,960 --> 00:12:31,764
+That's driving me to drink soda.
+
+211
+00:12:35,010 --> 00:12:35,510
+We're gonna try it.
+
+212
+00:12:36,410 --> 00:12:36,910
+Whatever.
+
+213
+00:12:37,690 --> 00:12:38,402
+Not much I can do about it.
+
+214
+00:12:38,830 --> 00:12:39,330
+Close your ears.
+
+215
+00:12:40,110 --> 00:12:40,905
+Here comes a loud noise.
+
+216
+00:12:41,150 --> 00:12:42,341
+Turn your volume down.
+
+217
+00:12:43,230 --> 00:12:45,487
+I can assure you, I'm warning you very, very nicely.
+
+218
+00:12:45,870 --> 00:12:46,637
+Turn your volume down.
+
+219
+00:12:47,970 --> 00:12:50,094
+And turn it back up in like another 30 seconds.
+
+220
+00:12:53,700 --> 00:12:54,200
+Okay.
+
+221
+00:12:55,540 --> 00:12:56,237
+Let's get that off.
+
+222
+00:12:56,360 --> 00:12:57,066
+Move back to the game.
+
+223
+00:12:58,580 --> 00:12:59,518
+Yeah, I'm sorry.
+
+224
+00:12:59,640 --> 00:13:04,366
+I mean, it's just bearable enough where like I'm dropping frames, but I'm still able to stream.
+
+225
+00:13:08,050 --> 00:13:14,422
+So we're just going to hope that it fucking gets by whatever the hell is going on.
+
+226
+00:13:19,010 --> 00:13:19,582
+Loud stream.
+
+227
+00:13:19,930 --> 00:13:20,626
+That wasn't even that loud.
+
+228
+00:13:20,810 --> 00:13:21,509
+Oh, no, never mind.
+
+229
+00:13:21,530 --> 00:13:22,298
+It's because I turned this down.
+
+230
+00:13:23,430 --> 00:13:24,115
+Alright, let's turn this up.
+
+231
+00:13:26,390 --> 00:13:27,052
+Let's get it to 4%.
+
+232
+00:13:29,540 --> 00:13:30,068
+Or 2% or something.
+
+233
+00:13:30,880 --> 00:13:31,380
+Okay.
+
+234
+00:13:32,800 --> 00:13:34,747
+This is Ultimate Epic Battle Simulator.
+
+235
+00:13:38,160 --> 00:13:39,049
+Why don't you lower the bitrate?
+
+236
+00:13:40,040 --> 00:13:41,172
+Um... It's not gonna help.
+
+237
+00:13:41,940 --> 00:13:44,394
+Because... It might... Oh, God.
+
+238
+00:13:45,500 --> 00:13:48,653
+My, uh... Upload is dropping down to, like... 500k.
+
+239
+00:13:50,400 --> 00:13:53,158
+So, even if I were to drop the bitrate, it doesn't even matter.
+
+240
+00:13:53,440 --> 00:13:54,972
+My, like... I'm at, like, 0.5 upload.
+
+241
+00:13:55,980 --> 00:13:56,786
+Sometimes, randomly.
+
+242
+00:13:57,390 --> 00:13:57,959
+So, that's not gonna help.
+
+243
+00:13:58,590 --> 00:13:59,764
+See, right now, it's at, like, 4,000.
+
+244
+00:14:00,230 --> 00:14:00,670
+Like, 3,500, 3,500, 3,500.
+
+245
+00:14:00,670 --> 00:14:01,050
+Oh, no!
+
+246
+00:14:01,050 --> 00:14:01,530
+It dropped down to 1,000!
+
+247
+00:14:01,530 --> 00:14:03,229
+Like, there's no way I would even know.
+
+248
+00:14:03,290 --> 00:14:03,911
+Unfortunately...
+
+249
+00:14:11,670 --> 00:14:19,124
+Dude, when you're at like the fucking mercy of random ass companies, that shit just like sucks.
+
+250
+00:14:22,290 --> 00:14:22,988
+But whatever.
+
+251
+00:14:23,070 --> 00:14:26,269
+I mean, I thought I'm going to just do overall quality like media.
+
+252
+00:14:26,370 --> 00:14:27,948
+I thought it was like the game that was fucking me up.
+
+253
+00:14:28,090 --> 00:14:28,736
+Apparently not.
+
+254
+00:14:29,180 --> 00:14:29,680
+Stay on high.
+
+255
+00:14:34,680 --> 00:14:38,238
+So if it becomes unbearable, I'm sorry.
+
+256
+00:14:38,540 --> 00:14:40,026
+There's nothing I can do about it at this point.
+
+257
+00:14:43,660 --> 00:14:44,768
+I'm so angry right now.
+
+258
+00:14:46,340 --> 00:14:48,832
+It's like every fucking couple months this shit just happens.
+
+259
+00:14:50,620 --> 00:14:55,017
+It's like Congress passed the fucking internet, like, can't suck bill.
+
+260
+00:14:55,760 --> 00:14:59,407
+So Comcast has to replace all their shitty infrastructure.
+
+261
+00:15:01,230 --> 00:15:02,108
+That's what I keep getting told.
+
+262
+00:15:02,190 --> 00:15:09,730
+It's like, oh, well, you see, you know down the street somebody blew it out with, like, they set up their wireless router wrong and it fucked up the whole network.
+
+263
+00:15:09,830 --> 00:15:10,934
+Why the fuck is that even allowed?
+
+264
+00:15:12,560 --> 00:15:18,119
+Yeah, you see, one of our nodes is, like, fucking 40 years old and, like, I, like, have to, like, kick it, like, ding!
+
+265
+00:15:18,300 --> 00:15:24,687
+Like, after I fucking take a wrench and, like, wrench the side of it and, like, it's fucking buried under, like, three feet of dirt.
+
+266
+00:15:28,030 --> 00:15:29,048
+Fucking replace all this shit.
+
+267
+00:15:29,170 --> 00:15:31,746
+And, like, don't... If you... Comcast, listen to me.
+
+268
+00:15:32,430 --> 00:15:37,867
+If people can, like, fucking set up their DIY of what router's wrong and it fucking kills the whole street...
+
+269
+00:15:38,670 --> 00:15:39,621
+Don't fucking let him do it.
+
+270
+00:15:40,470 --> 00:15:40,970
+You do it.
+
+271
+00:15:41,650 --> 00:15:42,317
+What the fuck?
+
+272
+00:15:43,550 --> 00:15:44,514
+That's what I keep getting told.
+
+273
+00:15:46,020 --> 00:15:51,639
+I keep getting told, somebody on the next block shit on their modem and it killed it.
+
+274
+00:15:51,960 --> 00:15:53,263
+What the fuck is that possible?
+
+275
+00:15:56,730 --> 00:15:57,230
+Let's go.
+
+276
+00:15:57,790 --> 00:15:58,747
+And now I'm like, now I'm upset.
+
+277
+00:15:58,910 --> 00:15:59,594
+Now I'm just upset.
+
+278
+00:16:02,090 --> 00:16:02,760
+Now I'm just angry.
+
+279
+00:16:03,470 --> 00:16:04,111
+Now I'm just angry.
+
+280
+00:16:09,440 --> 00:16:10,907
+See if I can make myself feel a little better.
+
+281
+00:16:13,720 --> 00:16:14,241
+That comb.
+
+282
+00:16:20,690 --> 00:16:21,190
+Yeah.
+
+283
+00:16:25,390 --> 00:16:25,890
+Let's go.
+
+284
+00:16:28,590 --> 00:16:36,200
+Alright, so... This game... How this game works... I'm, like, so on tilt right now because this is fucking stupid.
+
+285
+00:16:36,280 --> 00:16:37,990
+But anyways... This game is about...
+
+286
+00:16:39,640 --> 00:17:01,869
+gigantic battles you make a bunch of units you have them fight each other on various maps and you can either watch or you can take uh you can you can participate yourself so uh unit custom let's take a look you can choose from like all kinds of units and like all their different like health pools and stuff like that so it's it's pretty interesting who knows
+
+287
+00:17:04,390 --> 00:17:05,984
+So, uh, unit.
+
+288
+00:17:06,690 --> 00:17:08,000
+Footman, like, look at this all.
+
+289
+00:17:08,040 --> 00:17:08,300
+Look at it.
+
+290
+00:17:08,300 --> 00:17:09,147
+You got, like, chickens.
+
+291
+00:17:10,760 --> 00:17:11,405
+Wild man.
+
+292
+00:17:13,380 --> 00:17:13,880
+Catapult.
+
+293
+00:17:14,000 --> 00:17:14,977
+That's, like, a person, apparently.
+
+294
+00:17:15,160 --> 00:17:15,660
+Archer.
+
+295
+00:17:16,360 --> 00:17:16,860
+Footman.
+
+296
+00:17:17,440 --> 00:17:18,163
+Giant ogre.
+
+297
+00:17:19,970 --> 00:17:22,600
+And I can have as many of these as I want and on as many teams as I want.
+
+298
+00:17:25,210 --> 00:17:25,710
+Orc.
+
+299
+00:17:27,600 --> 00:17:28,459
+Fucking penguins?
+
+300
+00:17:28,520 --> 00:17:30,131
+Are you gonna have penguins fight each other?
+
+301
+00:17:31,340 --> 00:17:31,840
+Zombie?
+
+302
+00:17:33,000 --> 00:17:33,985
+Persian soldier?
+
+303
+00:17:35,050 --> 00:17:35,695
+Fucking turtles?
+
+304
+00:17:37,530 --> 00:17:42,002
+So, theoretically, I could have one giant turtle, or one giant archer.
+
+305
+00:17:45,110 --> 00:17:45,950
+Let's be very normal here.
+
+306
+00:17:45,950 --> 00:17:46,491
+Be very normal.
+
+307
+00:17:51,840 --> 00:17:55,935
+Let's start with like... We'll just see what happens when we actually do this.
+
+308
+00:17:57,400 --> 00:17:58,183
+We can come back to this later.
+
+309
+00:17:59,670 --> 00:18:02,449
+So we'll have... I don't know.
+
+310
+00:18:02,570 --> 00:18:03,070
+Let's see here.
+
+311
+00:18:11,530 --> 00:18:12,030
+So.
+
+312
+00:18:12,630 --> 00:18:15,569
+I guess we'll just do... Fantasy?
+
+313
+00:18:15,690 --> 00:18:16,190
+Fantasy?
+
+314
+00:18:17,840 --> 00:18:20,157
+We'll have Team Fantasy versus Team Animals.
+
+315
+00:18:20,580 --> 00:18:21,158
+No, we're not going to go.
+
+316
+00:18:21,240 --> 00:18:21,740
+That's a joke.
+
+317
+00:18:21,740 --> 00:18:22,570
+We're not going to the joke yet.
+
+318
+00:18:23,340 --> 00:18:26,846
+Okay, let's just do, like, Footmen versus Orc.
+
+319
+00:18:29,130 --> 00:18:30,366
+Orders, like, hold position.
+
+320
+00:18:30,710 --> 00:18:31,918
+And these, like, these guys will attack.
+
+321
+00:18:33,670 --> 00:18:35,249
+We'll go to the City of Lost Crusades.
+
+322
+00:18:35,330 --> 00:18:36,298
+Weather, it's going to be rainy.
+
+323
+00:18:37,690 --> 00:18:38,190
+And it's 7am.
+
+324
+00:18:38,410 --> 00:18:40,021
+That's when I start streaming.
+
+325
+00:18:41,430 --> 00:18:41,930
+7pm.
+
+326
+00:18:42,210 --> 00:18:42,972
+That's when the stream starts.
+
+327
+00:18:46,240 --> 00:18:48,924
+So, amount, there's 250 orcs versus 250 footmen.
+
+328
+00:18:53,470 --> 00:18:57,709
+I mean, I can put them in a different spot, right?
+
+329
+00:18:57,890 --> 00:18:58,767
+Okay, so here are the orcs.
+
+330
+00:18:58,950 --> 00:19:00,923
+They're going to be like inside the building.
+
+331
+00:19:01,970 --> 00:19:04,580
+So they obviously can have, they got to have a little bit less numbers.
+
+332
+00:19:04,660 --> 00:19:08,792
+We'll have like 400 medieval footmen coming in this door here.
+
+333
+00:19:11,620 --> 00:19:12,324
+Then we go in this way.
+
+334
+00:19:15,260 --> 00:19:16,245
+And these guys will be this way.
+
+335
+00:19:18,920 --> 00:19:19,557
+Let's just see.
+
+336
+00:19:19,680 --> 00:19:20,040
+I'm curious.
+
+337
+00:19:20,040 --> 00:19:20,540
+Let's see what happens.
+
+338
+00:19:22,560 --> 00:19:23,060
+250 versus 400.
+
+339
+00:19:23,100 --> 00:19:24,467
+Here it comes.
+
+340
+00:19:25,010 --> 00:19:25,330
+First battle.
+
+341
+00:19:25,330 --> 00:19:31,970
+We're just going to check it out.
+
+342
+00:19:31,990 --> 00:19:32,604
+Loading units.
+
+343
+00:19:32,890 --> 00:19:33,390
+Oh, God.
+
+344
+00:19:35,930 --> 00:19:38,514
+If I wasn't dropping frames before, I'll be dropping them now.
+
+345
+00:19:41,860 --> 00:19:42,898
+Mostly rain with some sun.
+
+346
+00:19:43,040 --> 00:19:43,701
+It's 7 p.m.
+
+347
+00:19:47,630 --> 00:19:48,394
+By the way, how's the stream?
+
+348
+00:19:51,230 --> 00:19:51,952
+I'm sure you'll be able to tell me.
+
+349
+00:19:54,220 --> 00:19:55,775
+Thank you, Sir Jimmy Jammer.
+
+350
+00:19:56,320 --> 00:19:57,867
+The battle starts at a soft 7pm.
+
+351
+00:20:00,460 --> 00:20:02,326
+God, can my computer even handle this shit?
+
+352
+00:20:07,060 --> 00:20:08,118
+It's going, apparently.
+
+353
+00:20:08,260 --> 00:20:09,059
+Turn off the rain.
+
+354
+00:20:09,120 --> 00:20:10,242
+Wait, the rain kills it?
+
+355
+00:20:13,850 --> 00:20:14,852
+Well, we'll find out.
+
+356
+00:20:23,690 --> 00:20:24,587
+Streams have been very eventful.
+
+357
+00:20:24,730 --> 00:20:26,972
+Blame Comcast and their terrible fucking service.
+
+358
+00:20:35,820 --> 00:20:36,959
+I mean, my CPU is, like, fine.
+
+359
+00:20:37,000 --> 00:20:39,234
+I think the game might have just crashed because I did rain.
+
+360
+00:20:40,140 --> 00:20:42,889
+Rain, like, actually does, like... Okay, it's early access, by the way.
+
+361
+00:20:46,440 --> 00:20:46,940
+And there it is.
+
+362
+00:20:48,240 --> 00:20:48,740
+Okay.
+
+363
+00:20:49,910 --> 00:20:50,410
+Game crashed.
+
+364
+00:20:55,790 --> 00:20:58,676
+When is fucking Congress gonna get involved and make this game work?
+
+365
+00:21:04,770 --> 00:21:08,642
+Where's the Congress bill that's gonna make sure that this game works?
+
+366
+00:21:11,490 --> 00:21:15,274
+You wonder why Congress has a fucking 6% approval rating.
+
+367
+00:21:21,700 --> 00:21:22,200
+Do it again.
+
+368
+00:21:22,200 --> 00:21:22,700
+No rain.
+
+369
+00:21:23,660 --> 00:21:24,160
+Clear.
+
+370
+00:21:25,820 --> 00:21:26,320
+Same deal.
+
+371
+00:21:26,580 --> 00:21:27,082
+Start battle.
+
+372
+00:21:31,100 --> 00:21:31,600
+Here we go.
+
+373
+00:21:34,730 --> 00:21:35,230
+Here it comes.
+
+374
+00:21:35,230 --> 00:21:35,736
+Okay, wait, here we go.
+
+375
+00:21:36,870 --> 00:21:37,414
+Where are the units?
+
+376
+00:21:39,390 --> 00:21:40,210
+I can move around the camera.
+
+377
+00:21:40,210 --> 00:21:40,970
+Oh, there they are.
+
+378
+00:21:40,970 --> 00:21:41,450
+Alright.
+
+379
+00:21:41,450 --> 00:21:42,477
+So here are the orcs.
+
+380
+00:21:44,270 --> 00:21:45,423
+And there are the footmen.
+
+381
+00:21:45,990 --> 00:21:47,441
+So we're going to press K to start battle.
+
+382
+00:21:48,630 --> 00:21:49,749
+We can move in a little faster here.
+
+383
+00:21:49,790 --> 00:21:50,649
+I think we can move people around.
+
+384
+00:21:50,710 --> 00:21:51,266
+Oh, God.
+
+385
+00:21:51,410 --> 00:21:51,910
+I just closed.
+
+386
+00:21:54,700 --> 00:21:55,200
+Alright.
+
+387
+00:21:55,830 --> 00:21:56,957
+So here are our orcs.
+
+388
+00:21:58,850 --> 00:22:00,175
+So to start the battle, I start the battle.
+
+389
+00:22:04,610 --> 00:22:05,508
+So these guys are defending.
+
+390
+00:22:05,590 --> 00:22:06,893
+Where are the attackers?
+
+391
+00:22:09,320 --> 00:22:09,820
+Oh, here they come.
+
+392
+00:22:09,840 --> 00:22:10,340
+Here they come.
+
+393
+00:22:11,560 --> 00:22:12,407
+How about you?
+
+394
+00:22:13,880 --> 00:22:15,349
+You fucking wanker.
+
+395
+00:22:17,080 --> 00:22:17,968
+That's what they're all saying.
+
+396
+00:22:19,300 --> 00:22:20,544
+So I can possess somebody?
+
+397
+00:22:22,690 --> 00:22:23,712
+Why are these guys not doing anything?
+
+398
+00:22:29,480 --> 00:22:30,996
+They're just, like, standing in a line here?
+
+399
+00:22:31,400 --> 00:22:32,242
+Why are they not moving?
+
+400
+00:22:36,110 --> 00:22:37,149
+They're all just piling in.
+
+401
+00:22:37,230 --> 00:22:39,748
+This is just turning into... Okay, this is just turning into my CPU.
+
+402
+00:22:39,990 --> 00:22:40,938
+I don't have the hyper-threading.
+
+403
+00:22:42,230 --> 00:22:42,808
+One guy died.
+
+404
+00:22:42,890 --> 00:22:50,257
+They're all so bunched up, they can't even... Who's gonna win this?
+
+405
+00:22:52,860 --> 00:22:54,210
+This is a traffic jam.
+
+406
+00:22:55,580 --> 00:22:56,504
+I'm gonna possess this guy.
+
+407
+00:22:58,050 --> 00:22:58,550
+Oh, shit.
+
+408
+00:22:58,670 --> 00:22:59,614
+We're, like, stuck in here.
+
+409
+00:23:01,140 --> 00:23:01,924
+How do you, like, attack?
+
+410
+00:23:05,060 --> 00:23:06,793
+Do I, like, what button do I press to attack?
+
+411
+00:23:07,720 --> 00:23:09,263
+Left-clicking alt-tabs the game.
+
+412
+00:23:13,130 --> 00:23:13,610
+Oh, shit.
+
+413
+00:23:13,610 --> 00:23:14,110
+Okay, there we go.
+
+414
+00:23:14,170 --> 00:23:17,948
+I don't even know who's gonna win this fight.
+
+415
+00:23:18,290 --> 00:23:18,790
+I really don't.
+
+416
+00:23:23,350 --> 00:23:25,080
+Oh man, do you have problems with your CPU?
+
+417
+00:23:26,710 --> 00:23:27,669
+Get the hyper-threading!
+
+418
+00:23:27,730 --> 00:23:28,230
+What the fuck?
+
+419
+00:23:28,260 --> 00:23:29,668
+These guys aren't even being hyper-threaded!
+
+420
+00:23:31,900 --> 00:23:33,894
+I'm working with a one core CPU right now.
+
+421
+00:23:34,760 --> 00:23:37,117
+Why wouldn't they go that way and check out the other core?
+
+422
+00:23:37,460 --> 00:23:39,099
+Or that way and free up a second core?
+
+423
+00:23:39,180 --> 00:23:40,623
+We're just doing a single core right here.
+
+424
+00:23:44,370 --> 00:23:45,468
+I told the orcs to defend?
+
+425
+00:23:45,610 --> 00:23:52,122
+Yeah, but... I wonder who's gonna... Obviously the orcs are gonna lose.
+
+426
+00:23:56,870 --> 00:23:57,871
+Alright, let's take control of this guy.
+
+427
+00:24:06,780 --> 00:24:07,563
+That didn't do anything.
+
+428
+00:24:12,740 --> 00:24:13,867
+Where is my controller?
+
+429
+00:24:16,100 --> 00:24:17,478
+Why does it keep alt-tabbing?
+
+430
+00:24:17,600 --> 00:24:21,346
+Okay, right-click to possess.
+
+431
+00:24:24,310 --> 00:24:28,750
+How do I get this guy out of here?
+
+432
+00:24:28,810 --> 00:24:29,673
+The game just turned off.
+
+433
+00:24:35,530 --> 00:24:36,849
+We're going to have to do a better fight than this.
+
+434
+00:24:36,950 --> 00:24:40,295
+Mostly Sunny.
+
+435
+00:24:43,120 --> 00:24:44,106
+It's mostly Sunny.
+
+436
+00:24:46,680 --> 00:24:47,878
+Am I controlling this guy?
+
+437
+00:24:48,000 --> 00:24:52,848
+I don't know why alt-tabbing...
+
+438
+00:24:53,990 --> 00:24:54,655
+Closes the game.
+
+439
+00:24:56,450 --> 00:24:57,154
+It really shouldn't be.
+
+440
+00:25:00,370 --> 00:25:01,288
+There's too many units here.
+
+441
+00:25:01,410 --> 00:25:02,833
+Let's do like a 1v1 or something.
+
+442
+00:25:09,670 --> 00:25:10,531
+How do I skip this?
+
+443
+00:25:15,900 --> 00:25:16,872
+Cinematic mode on.
+
+444
+00:25:17,540 --> 00:25:18,020
+Oh, there we go.
+
+445
+00:25:18,020 --> 00:25:18,520
+Okay.
+
+446
+00:25:18,740 --> 00:25:19,306
+Time scale.
+
+447
+00:25:20,720 --> 00:25:21,220
+What does that mean?
+
+448
+00:25:24,520 --> 00:25:28,506
+times two you can speed up time?
+
+449
+00:25:31,590 --> 00:25:46,590
+that's actually kind of funny okay I think I have a general gist of how this game works
+
+450
+00:25:54,650 --> 00:25:56,550
+So, we're gonna have a couple of teams here.
+
+451
+00:25:56,590 --> 00:25:58,797
+We're gonna have... Let's get out of here.
+
+452
+00:25:59,940 --> 00:26:00,597
+Avalanche Canyon.
+
+453
+00:26:00,700 --> 00:26:01,200
+This looks good.
+
+454
+00:26:02,460 --> 00:26:04,704
+So, up here, this is gonna be... It'll be 100.
+
+455
+00:26:08,110 --> 00:26:11,609
+Rank shape... Rank shape, like... Okay, there we go.
+
+456
+00:26:11,750 --> 00:26:14,615
+Let's do, like...
+
+457
+00:26:17,560 --> 00:26:17,980
+3?
+
+458
+00:26:17,980 --> 00:26:19,636
+4?
+
+459
+00:26:20,020 --> 00:26:20,546
+Like 1.4.
+
+460
+00:26:21,680 --> 00:26:22,669
+Or like 10.
+
+461
+00:26:23,780 --> 00:26:24,405
+Yeah, we'll do that.
+
+462
+00:26:26,140 --> 00:26:27,209
+We'll have... 1,000.
+
+463
+00:26:27,310 --> 00:26:31,928
+On the top of the hill is going to be... And they're going to attack.
+
+464
+00:26:32,330 --> 00:26:33,014
+Not hold position.
+
+465
+00:26:35,530 --> 00:26:36,030
+Team 1.
+
+466
+00:26:36,950 --> 00:26:37,450
+Not orcs.
+
+467
+00:26:37,490 --> 00:26:38,699
+1,000 giant... No, not 1,000 giant ogres.
+
+468
+00:26:40,050 --> 00:26:40,675
+That's not a good idea.
+
+469
+00:26:42,390 --> 00:26:42,830
+We'll go with 100.
+
+470
+00:26:42,830 --> 00:26:42,930
+No.
+
+471
+00:26:42,930 --> 00:26:45,659
+10 giant ogres.
+
+472
+00:26:48,970 --> 00:26:50,189
+Uh, footmen are kind of annoying.
+
+473
+00:26:50,250 --> 00:26:51,459
+Let's just go with, like, spearmen.
+
+474
+00:26:52,850 --> 00:26:53,574
+400 of those, it's fine.
+
+475
+00:26:56,510 --> 00:26:57,356
+Uh, World War II U.S.
+
+476
+00:26:57,920 --> 00:26:58,420
+soldier.
+
+477
+00:26:58,940 --> 00:26:59,987
+Those guys are gonna be, like, here.
+
+478
+00:27:02,120 --> 00:27:02,629
+Right there's fine.
+
+479
+00:27:03,260 --> 00:27:05,088
+We'll do, we'll do, like, a thousand of those.
+
+480
+00:27:07,620 --> 00:27:08,666
+And let's do ancient Greece.
+
+481
+00:27:10,840 --> 00:27:11,340
+No.
+
+482
+00:27:11,800 --> 00:27:12,300
+Fantasy.
+
+483
+00:27:13,680 --> 00:27:14,180
+No.
+
+484
+00:27:14,590 --> 00:27:15,195
+Uh, heroes.
+
+485
+00:27:16,810 --> 00:27:17,370
+Chuck Norris.
+
+486
+00:27:17,370 --> 00:27:18,075
+Okay, Chuck Norris.
+
+487
+00:27:20,070 --> 00:27:21,356
+We're gonna do 50 Chuck Norrises.
+
+488
+00:27:22,280 --> 00:27:23,036
+A Chuck Norris?
+
+489
+00:27:23,200 --> 00:27:24,508
+Really Chuck Norris?
+
+490
+00:27:26,500 --> 00:27:27,093
+Is this like 2004?
+
+491
+00:27:27,440 --> 00:27:34,300
+So here the 50 Chuck Norrises will be over here.
+
+492
+00:27:34,420 --> 00:27:36,020
+We're gonna put them in line formation 10.
+
+493
+00:27:36,040 --> 00:27:37,691
+I want them to be like in a line.
+
+494
+00:27:39,160 --> 00:27:39,782
+That sounds okay.
+
+495
+00:27:42,090 --> 00:27:44,723
+Now let's go with, um... Animals.
+
+496
+00:27:46,030 --> 00:27:48,000
+We'll just go with like 5,000 chickens.
+
+497
+00:27:50,070 --> 00:27:52,016
+And they're gonna be like over here, like this way.
+
+498
+00:27:56,670 --> 00:27:57,170
+Okay.
+
+499
+00:27:57,270 --> 00:27:57,650
+No?
+
+500
+00:27:57,650 --> 00:27:57,870
+Okay.
+
+501
+00:27:57,870 --> 00:27:58,370
+5,000 chickens.
+
+502
+00:27:59,610 --> 00:28:00,110
+Right there.
+
+503
+00:28:01,450 --> 00:28:01,950
+Uh, clear.
+
+504
+00:28:02,470 --> 00:28:02,970
+7pm.
+
+505
+00:28:03,070 --> 00:28:03,673
+Avalanche cannon.
+
+506
+00:28:06,850 --> 00:28:07,150
+And let's go.
+
+507
+00:28:07,150 --> 00:28:11,737
+Let's see what happens.
+
+508
+00:28:13,380 --> 00:28:14,538
+This computer's gonna freeze.
+
+509
+00:28:14,640 --> 00:28:18,173
+Alright, here it comes.
+
+510
+00:28:20,220 --> 00:28:20,600
+Where are they?
+
+511
+00:28:20,600 --> 00:28:26,086
+Where the hell is everybody?
+
+512
+00:28:30,510 --> 00:28:31,053
+Where is everybody?
+
+513
+00:28:34,590 --> 00:28:35,728
+Do you see any fucking people?
+
+514
+00:28:35,850 --> 00:28:36,571
+All I see is trees.
+
+515
+00:28:41,720 --> 00:28:47,367
+Uh... Start by... Wait, wait, wait, wait, wait, wait, wait, wait.
+
+516
+00:28:49,630 --> 00:28:50,196
+Are these bugs?
+
+517
+00:28:51,670 --> 00:28:53,228
+Oh no, these are chickens, these are the chickens, okay.
+
+518
+00:28:53,370 --> 00:28:54,242
+So where the hell is everybody else?
+
+519
+00:28:54,810 --> 00:28:55,398
+Oh shit!
+
+520
+00:28:56,230 --> 00:28:58,739
+No, like the spearmen versus the chickens, this is not gonna work!
+
+521
+00:29:01,570 --> 00:29:02,693
+Where the hell is everybody else?
+
+522
+00:29:08,490 --> 00:29:11,294
+And where... There's 5,000 chickens.
+
+523
+00:29:15,340 --> 00:29:16,488
+The chickens aren't actually gonna win.
+
+524
+00:29:18,180 --> 00:29:20,288
+No, this is just stupid.
+
+525
+00:29:23,720 --> 00:29:25,265
+Should I just take control of one of the chickens?
+
+526
+00:29:26,830 --> 00:29:27,330
+Okay.
+
+527
+00:29:31,330 --> 00:29:32,136
+What the fuck is that?
+
+528
+00:29:33,890 --> 00:29:35,155
+Why is there smoke coming over here?
+
+529
+00:29:39,150 --> 00:29:39,901
+This is not right.
+
+530
+00:29:40,530 --> 00:29:41,685
+Wait, who's throwing rocks?
+
+531
+00:29:42,110 --> 00:29:43,596
+Somebody's throwing rocks!
+
+532
+00:29:46,910 --> 00:29:47,756
+Hold on a second, what?
+
+533
+00:29:49,810 --> 00:29:51,913
+Why are there giant boulders falling down?
+
+534
+00:29:55,860 --> 00:29:57,593
+Hold on, wait, wait, wait, wait, wait, wait, wait, wait.
+
+535
+00:29:58,520 --> 00:30:00,650
+Wait, wait, where are those coming from?
+
+536
+00:30:02,800 --> 00:30:04,864
+This one guy's fighting a bunch of chickens.
+
+537
+00:30:08,370 --> 00:30:08,903
+He's gonna die.
+
+538
+00:30:09,190 --> 00:30:09,690
+He's dead.
+
+539
+00:30:09,830 --> 00:30:10,330
+They got a kill.
+
+540
+00:30:11,630 --> 00:30:12,680
+The chickens got one kill.
+
+541
+00:30:13,710 --> 00:30:14,466
+No, they got more than that.
+
+542
+00:30:14,630 --> 00:30:15,172
+Oh, shit.
+
+543
+00:30:19,430 --> 00:30:22,037
+The chickens just white blood celled.
+
+544
+00:30:23,160 --> 00:30:23,660
+These guys.
+
+545
+00:30:26,540 --> 00:30:27,040
+Chickens win.
+
+546
+00:30:31,820 --> 00:30:33,104
+What happened with the rest of the fight?
+
+547
+00:30:38,140 --> 00:30:39,388
+Wasn't there like a thousand people?
+
+548
+00:30:41,380 --> 00:30:42,023
+What the hell happened?
+
+549
+00:30:46,080 --> 00:30:47,545
+What happened to Chuck Norris?
+
+550
+00:30:51,680 --> 00:30:52,383
+Am I crazy?
+
+551
+00:30:56,420 --> 00:30:57,339
+Did this not show up?
+
+552
+00:30:57,400 --> 00:31:03,608
+I don't understand.
+
+553
+00:31:05,330 --> 00:31:08,189
+Okay, well, here with the chickens and shit, you probably had too many units.
+
+554
+00:31:08,290 --> 00:31:10,567
+No, no, you can have as many units as you possibly want.
+
+555
+00:31:10,990 --> 00:31:11,490
+Try it again.
+
+556
+00:31:13,690 --> 00:31:15,356
+Now they're all spawning inside of each other.
+
+557
+00:31:19,350 --> 00:31:19,850
+Okay.
+
+558
+00:31:20,790 --> 00:31:21,291
+Loading units.
+
+559
+00:31:24,360 --> 00:31:25,752
+Alright, they're the spearmen again.
+
+560
+00:31:26,680 --> 00:31:27,180
+Right?
+
+561
+00:31:31,020 --> 00:31:31,921
+Where the hell is everybody else?
+
+562
+00:31:38,850 --> 00:31:39,434
+What, like over here?
+
+563
+00:31:41,830 --> 00:31:42,768
+Probably need to be in the canyon.
+
+564
+00:31:42,850 --> 00:31:45,543
+I was under the assumption that they were all in the right spot.
+
+565
+00:31:46,890 --> 00:31:47,751
+I don't even see anybody else.
+
+566
+00:31:53,940 --> 00:31:55,146
+The spearmen's won, okay?
+
+567
+00:31:58,240 --> 00:32:00,820
+You can't spawn them when they fall through and die immediately.
+
+568
+00:32:00,880 --> 00:32:02,020
+Alright, well then here.
+
+569
+00:32:02,040 --> 00:32:02,540
+Here we go.
+
+570
+00:32:03,180 --> 00:32:03,680
+We'll do this.
+
+571
+00:32:10,920 --> 00:32:11,423
+How's this sound?
+
+572
+00:32:12,590 --> 00:32:12,970
+How's that?
+
+573
+00:32:12,970 --> 00:32:13,470
+Let's go.
+
+574
+00:32:20,590 --> 00:32:21,090
+Alright.
+
+575
+00:32:21,570 --> 00:32:22,236
+There we go.
+
+576
+00:32:23,750 --> 00:32:24,413
+Here are the chickens.
+
+577
+00:32:28,270 --> 00:32:29,934
+Oh, this is going to be a fucking shit show.
+
+578
+00:32:32,240 --> 00:32:33,246
+So there are the giant ogres.
+
+579
+00:32:35,620 --> 00:32:36,702
+These guys have machine guns.
+
+580
+00:32:44,840 --> 00:32:45,340
+Okay.
+
+581
+00:32:46,420 --> 00:32:47,502
+So the guys with the machine guns...
+
+582
+00:32:55,900 --> 00:32:57,618
+This is not fair.
+
+583
+00:32:57,800 --> 00:32:58,919
+This is not fair at all.
+
+584
+00:32:59,000 --> 00:33:00,469
+This has turned into a firecracker.
+
+585
+00:33:02,220 --> 00:33:03,559
+Holy shit, these guys are still alive!
+
+586
+00:33:03,620 --> 00:33:15,288
+These guys... Why is... Hold on, Chuck Norris is like invincible?
+
+587
+00:33:17,730 --> 00:33:19,370
+Why the fuck is Chuck Norris invincible?
+
+588
+00:33:19,370 --> 00:33:20,333
+That is so stupid.
+
+589
+00:33:22,180 --> 00:33:24,606
+Chuck Norris just kicks and instantly kills people.
+
+590
+00:33:26,450 --> 00:33:28,785
+I'm so glad we're reviving this meme from, like, 1998.
+
+591
+00:33:29,550 --> 00:33:33,075
+They can't die, apparently.
+
+592
+00:33:36,100 --> 00:33:36,791
+Oh, my God.
+
+593
+00:33:37,360 --> 00:33:38,459
+Wait, here come some more soldiers.
+
+594
+00:33:38,540 --> 00:33:39,567
+Here come the spearmen.
+
+595
+00:33:41,600 --> 00:33:43,684
+But nobody can beat Chuck Norris, apparently.
+
+596
+00:33:47,090 --> 00:33:48,216
+I'm gonna take control over Chuck Norris.
+
+597
+00:33:51,090 --> 00:33:51,928
+I can't take control of anybody?
+
+598
+00:33:52,010 --> 00:33:57,920
+Why not?
+
+599
+00:33:57,920 --> 00:33:58,618
+Oh my god.
+
+600
+00:33:58,700 --> 00:34:02,149
+Oh, they have meme armor.
+
+601
+00:34:06,660 --> 00:34:07,160
+Alright.
+
+602
+00:34:07,880 --> 00:34:08,380
+Alright.
+
+603
+00:34:08,460 --> 00:34:08,960
+Alright.
+
+604
+00:34:08,960 --> 00:34:09,460
+Okay.
+
+605
+00:34:09,720 --> 00:34:10,220
+We get it.
+
+606
+00:34:10,240 --> 00:34:10,600
+We get it.
+
+607
+00:34:10,600 --> 00:34:11,577
+Chuck Norris is gonna win.
+
+608
+00:34:11,740 --> 00:34:12,240
+We get it.
+
+609
+00:34:15,990 --> 00:34:16,898
+How do I fight, though?
+
+610
+00:34:18,390 --> 00:34:18,850
+That's the thing.
+
+611
+00:34:18,850 --> 00:34:19,492
+I wanna, like, attack.
+
+612
+00:34:25,650 --> 00:34:26,392
+Oh, that's how you do it.
+
+613
+00:34:30,540 --> 00:34:32,929
+This is fucking... This is real dumb.
+
+614
+00:34:33,090 --> 00:34:42,229
+Okay, we aren't using Chuck Norris anymore.
+
+615
+00:34:42,690 --> 00:34:43,545
+That's for certain.
+
+616
+00:34:43,810 --> 00:34:48,118
+Let's do unit customization.
+
+617
+00:34:49,100 --> 00:34:49,664
+Attack speed.
+
+618
+00:34:51,700 --> 00:35:13,380
+times 100 move speed times a thousand or times 99 okay times 10 health let's go with uh let's go let's go with 100 000. damage 33 that's fine uh let's see can I like can I do anything with him can I like change his uh
+
+619
+00:35:22,140 --> 00:35:23,326
+Attack speed, movement speed.
+
+620
+00:35:26,320 --> 00:35:27,579
+Okay, unit customize.
+
+621
+00:35:27,680 --> 00:35:32,588
+How do I, like... Let's go, like, a million health.
+
+622
+00:35:33,830 --> 00:35:34,330
+That's fine.
+
+623
+00:35:34,350 --> 00:35:35,647
+Attack speed times 100 times 10.
+
+624
+00:35:35,870 --> 00:35:37,093
+Can I make it bigger?
+
+625
+00:35:43,450 --> 00:35:44,515
+I can't, like, change this at all?
+
+626
+00:35:47,710 --> 00:35:48,692
+Okay, well, we're gonna have one...
+
+627
+00:35:51,960 --> 00:35:52,966
+One custom.
+
+628
+00:35:53,750 --> 00:35:54,250
+Tommy.
+
+629
+00:35:54,770 --> 00:35:55,285
+No, not 250 of them.
+
+630
+00:35:55,470 --> 00:36:00,362
+Okay, we're gonna get rid of these.
+
+631
+00:36:03,590 --> 00:36:04,090
+Uh, no.
+
+632
+00:36:04,110 --> 00:36:04,610
+No chickens.
+
+633
+00:36:04,730 --> 00:36:05,230
+Nothing.
+
+634
+00:36:07,600 --> 00:36:08,100
+None.
+
+635
+00:36:08,180 --> 00:36:08,680
+None.
+
+636
+00:36:09,360 --> 00:36:09,860
+None.
+
+637
+00:36:10,660 --> 00:36:11,160
+None.
+
+638
+00:36:11,240 --> 00:36:11,740
+Okay, here we go.
+
+639
+00:36:12,740 --> 00:36:15,331
+We're gonna do one super tortoise.
+
+640
+00:36:17,500 --> 00:36:19,530
+And I'm gonna do... Let's do a World War II U.S.
+
+641
+00:36:19,550 --> 00:36:20,050
+soldier.
+
+642
+00:36:21,860 --> 00:36:24,520
+Let's go with 50,000.
+
+643
+00:36:24,560 --> 00:36:25,166
+Let's go with 50,000.
+
+644
+00:36:26,480 --> 00:36:26,820
+Right here.
+
+645
+00:36:26,820 --> 00:36:27,559
+Facing that way.
+
+646
+00:36:27,580 --> 00:36:28,099
+That sounds good.
+
+647
+00:36:28,120 --> 00:36:28,340
+Alright.
+
+648
+00:36:28,340 --> 00:36:28,660
+That works.
+
+649
+00:36:28,660 --> 00:36:29,160
+Okay.
+
+650
+00:36:47,430 --> 00:36:48,348
+Is the stream lagging a little?
+
+651
+00:36:48,450 --> 00:36:48,950
+Yes, it is.
+
+652
+00:36:49,290 --> 00:36:52,404
+I'm having internet issues at the moment, which I deeply apologize for.
+
+653
+00:36:53,670 --> 00:36:55,349
+My internet is screwed up at the moment.
+
+654
+00:36:55,450 --> 00:36:57,256
+It just barely is allowing me to stream.
+
+655
+00:36:58,380 --> 00:36:59,434
+And it's making me very angry.
+
+656
+00:36:59,900 --> 00:37:02,179
+So I'm very sorry that this stream is going to be very laggy.
+
+657
+00:37:02,300 --> 00:37:02,800
+I'm sorry.
+
+658
+00:37:04,540 --> 00:37:05,524
+Alright, Tommy the Tortoise.
+
+659
+00:37:06,950 --> 00:37:07,896
+He has a million health, right?
+
+660
+00:37:09,990 --> 00:37:10,954
+Let's give him like another zero.
+
+661
+00:37:15,130 --> 00:37:16,139
+Let's make sure that's correct.
+
+662
+00:37:17,350 --> 00:37:17,770
+Save.
+
+663
+00:37:17,770 --> 00:37:18,190
+Yeah.
+
+664
+00:37:18,190 --> 00:37:18,893
+He's got 1, 2, 3.
+
+665
+00:37:20,280 --> 00:37:20,580
+1, 2, 3.
+
+666
+00:37:20,580 --> 00:37:21,448
+10 million health.
+
+667
+00:37:22,700 --> 00:37:26,084
+Let's see if Tommy the Tortoise can withstand an onslaught.
+
+668
+00:37:31,710 --> 00:37:32,941
+50,000 US troops.
+
+669
+00:37:33,890 --> 00:37:34,390
+There they are.
+
+670
+00:37:36,270 --> 00:37:38,705
+Versus one Tommy the Tortoise.
+
+671
+00:37:39,570 --> 00:37:40,070
+There he is.
+
+672
+00:37:41,130 --> 00:37:41,689
+Okay.
+
+673
+00:37:41,710 --> 00:37:42,210
+Wait.
+
+674
+00:37:42,370 --> 00:37:42,870
+What?
+
+675
+00:37:43,240 --> 00:37:43,791
+Here comes the fight.
+
+676
+00:37:44,240 --> 00:37:46,053
+In three... Oh, hold on.
+
+677
+00:37:46,960 --> 00:37:48,282
+Three, two, one, action.
+
+678
+00:37:54,430 --> 00:37:55,141
+Is he already dead?
+
+679
+00:37:55,750 --> 00:37:57,355
+Oh my god, it's just a wave.
+
+680
+00:37:59,080 --> 00:37:59,580
+Where is he?
+
+681
+00:37:59,700 --> 00:38:01,566
+Oh god.
+
+682
+00:38:05,880 --> 00:38:07,870
+He's not gonna be able to kill all these people?
+
+683
+00:38:09,960 --> 00:38:10,460
+Where is he?
+
+684
+00:38:10,700 --> 00:38:12,181
+This is gonna take all day.
+
+685
+00:38:22,970 --> 00:38:23,515
+Oh, my God.
+
+686
+00:38:24,000 --> 00:38:28,936
+Okay, what if he, like, carves... He's gonna carve a crop circle.
+
+687
+00:38:30,320 --> 00:38:30,985
+Let's see where he goes.
+
+688
+00:38:32,980 --> 00:38:34,544
+Watch him, like, draw a pentagram.
+
+689
+00:38:40,540 --> 00:38:41,483
+How much health does he have left?
+
+690
+00:38:44,110 --> 00:38:44,610
+Oh, boy.
+
+691
+00:38:44,750 --> 00:38:45,836
+Starting to lag a little.
+
+692
+00:38:48,490 --> 00:38:49,853
+He's just making his way slowly through.
+
+693
+00:38:56,490 --> 00:38:58,237
+Okay, he's kind of just eating his way through.
+
+694
+00:38:58,820 --> 00:38:59,858
+He's making his own maze.
+
+695
+00:39:00,000 --> 00:39:07,370
+I don't know how long this is going to go on for.
+
+696
+00:39:14,060 --> 00:39:16,830
+He's doing a pretty good job.
+
+697
+00:39:19,660 --> 00:39:22,828
+Although, hold on, let's like... Whoa!
+
+698
+00:39:23,430 --> 00:39:23,930
+Whoa!
+
+699
+00:39:26,010 --> 00:39:26,510
+What did I just do?
+
+700
+00:39:27,530 --> 00:39:28,368
+Hold on, I just did something.
+
+701
+00:39:28,470 --> 00:39:29,574
+Okay, I did times two speed.
+
+702
+00:39:33,970 --> 00:39:35,573
+Slow down, slow down, slow down, please.
+
+703
+00:39:38,820 --> 00:39:40,306
+What is his end game goal here?
+
+704
+00:39:41,470 --> 00:39:42,107
+He's going to make it out.
+
+705
+00:39:42,210 --> 00:39:43,489
+Did he just want to leave?
+
+706
+00:39:43,570 --> 00:39:45,636
+Alright, he made it out.
+
+707
+00:39:49,990 --> 00:39:51,753
+Okay, I'm kind of sick of this one.
+
+708
+00:39:55,940 --> 00:39:56,979
+Let's just see how much health he has.
+
+709
+00:39:57,040 --> 00:40:00,472
+Let me possess him.
+
+710
+00:40:02,980 --> 00:40:03,680
+Where did he go?
+
+711
+00:40:03,680 --> 00:40:04,040
+There he is.
+
+712
+00:40:04,040 --> 00:40:04,683
+Alright, let's possess him.
+
+713
+00:40:07,900 --> 00:40:09,405
+He has so much health.
+
+714
+00:40:11,170 --> 00:40:12,415
+Let's just run away and see what happens.
+
+715
+00:40:15,950 --> 00:40:17,318
+Let's play hide and go seek.
+
+716
+00:40:19,570 --> 00:40:20,717
+Come on, I can't climb up that.
+
+717
+00:40:22,930 --> 00:40:23,674
+Oh god.
+
+718
+00:40:26,790 --> 00:40:29,566
+Somebody is just doing a limit break in Final Fantasy.
+
+719
+00:40:30,270 --> 00:40:30,929
+Alright, I made it away.
+
+720
+00:40:30,970 --> 00:40:31,508
+I got away, I got away.
+
+721
+00:40:31,570 --> 00:40:35,083
+Let's see if they chase me.
+
+722
+00:40:37,130 --> 00:40:38,089
+Wow, that took three hours.
+
+723
+00:40:38,150 --> 00:40:39,049
+It's 10 p.m.
+
+724
+00:40:39,090 --> 00:40:39,590
+now.
+
+725
+00:40:43,250 --> 00:40:43,796
+Did they all go?
+
+726
+00:40:45,230 --> 00:40:45,948
+What if I, like, hide?
+
+727
+00:40:46,010 --> 00:40:50,600
+Alright, let's see where they are.
+
+728
+00:40:50,660 --> 00:40:52,980
+No, no, no, no, no.
+
+729
+00:40:52,980 --> 00:40:53,480
+Don't go back.
+
+730
+00:40:53,540 --> 00:40:54,044
+Don't go back.
+
+731
+00:40:56,180 --> 00:40:56,680
+Oh, God.
+
+732
+00:40:56,900 --> 00:40:57,999
+No, this is not what I wanted.
+
+733
+00:40:58,080 --> 00:41:04,198
+Alright, get out of here.
+
+734
+00:41:04,780 --> 00:41:05,280
+I'm doing a new one.
+
+735
+00:41:07,030 --> 00:41:08,117
+It felt like three hours.
+
+736
+00:41:09,970 --> 00:41:10,666
+Oh, is the stream dead?
+
+737
+00:41:10,830 --> 00:41:11,494
+No, we're still going.
+
+738
+00:41:12,580 --> 00:41:13,144
+We're still going.
+
+739
+00:41:15,480 --> 00:41:16,216
+Unit customization.
+
+740
+00:41:16,380 --> 00:41:20,029
+Okay, let's see what we have.
+
+741
+00:41:24,160 --> 00:41:25,009
+No more US soldier.
+
+742
+00:41:25,110 --> 00:41:25,697
+They're too crazy.
+
+743
+00:41:26,850 --> 00:41:27,350
+Catapult.
+
+744
+00:41:27,350 --> 00:41:28,235
+Okay, we'll do catapults.
+
+745
+00:41:30,590 --> 00:41:32,073
+We got penguins too, don't we?
+
+746
+00:41:35,520 --> 00:41:37,334
+Let's do a huge battle.
+
+747
+00:41:38,160 --> 00:41:39,120
+I wonder if my computer can handle it.
+
+748
+00:41:39,120 --> 00:41:39,738
+Let's get off this map.
+
+749
+00:41:39,820 --> 00:41:40,886
+Let's go to the world of thieves.
+
+750
+00:41:43,380 --> 00:41:43,997
+Start over here.
+
+751
+00:41:44,120 --> 00:41:44,772
+We'll get rid of this.
+
+752
+00:41:45,200 --> 00:41:45,400
+U.S.
+
+753
+00:41:45,400 --> 00:41:45,860
+soldier?
+
+754
+00:41:45,860 --> 00:41:46,360
+No.
+
+755
+00:41:47,730 --> 00:41:47,970
+None.
+
+756
+00:41:47,970 --> 00:41:48,470
+Okay.
+
+757
+00:41:50,390 --> 00:41:50,890
+Animals.
+
+758
+00:41:52,190 --> 00:41:52,690
+No.
+
+759
+00:41:53,630 --> 00:41:53,910
+Okay.
+
+760
+00:41:53,910 --> 00:41:54,474
+Golden knight.
+
+761
+00:41:56,650 --> 00:41:57,669
+What's the golden knight stats?
+
+762
+00:41:57,710 --> 00:41:58,640
+It must be something stupid.
+
+763
+00:41:59,650 --> 00:42:01,360
+It's going to be like a thousand damage or something, right?
+
+764
+00:42:03,190 --> 00:42:03,690
+Why is it not here?
+
+765
+00:42:08,060 --> 00:42:08,947
+What the hell is a golden knight?
+
+766
+00:42:10,660 --> 00:42:11,758
+Chicken versus Tommy.
+
+767
+00:42:11,900 --> 00:42:12,562
+Do the joke.
+
+768
+00:42:18,660 --> 00:42:19,455
+No more soldiers.
+
+769
+00:42:19,700 --> 00:42:20,244
+Ancient Greece.
+
+770
+00:42:22,140 --> 00:42:22,640
+Spartan.
+
+771
+00:42:22,760 --> 00:42:25,539
+Alright, let's just do... Evil.
+
+772
+00:42:25,720 --> 00:42:26,408
+We'll do zombies.
+
+773
+00:42:27,460 --> 00:42:32,338
+We're gonna do... Oh, Christ.
+
+774
+00:42:32,920 --> 00:42:33,918
+This might not be a good idea.
+
+775
+00:42:34,000 --> 00:42:36,623
+A million zombies.
+
+776
+00:42:44,110 --> 00:42:45,822
+This might be the end of my fucking computer.
+
+777
+00:42:46,910 --> 00:42:50,816
+Team 2 is going to be trebuchets.
+
+778
+00:42:53,860 --> 00:42:54,763
+Just catapults.
+
+779
+00:43:00,340 --> 00:43:01,439
+This is where we die.
+
+780
+00:43:01,520 --> 00:43:02,267
+This is where it ends.
+
+781
+00:43:03,740 --> 00:43:04,939
+And by the way, we're doing 5,000 catapults.
+
+782
+00:43:05,000 --> 00:43:05,661
+50,000 catapults.
+
+783
+00:43:05,300 --> 00:43:06,102
+Good luck.
+
+784
+00:43:15,080 --> 00:43:15,580
+Oh, no.
+
+785
+00:43:18,940 --> 00:43:19,763
+Hundreds... Oh, God.
+
+786
+00:43:24,160 --> 00:43:25,066
+Are we going to crash immediately?
+
+787
+00:43:25,690 --> 00:43:26,190
+We may have.
+
+788
+00:43:28,890 --> 00:43:29,390
+I'm not going to move.
+
+789
+00:43:30,770 --> 00:43:31,849
+If I move, I think I'll break everything.
+
+790
+00:43:31,910 --> 00:43:32,250
+Oh!
+
+791
+00:43:32,250 --> 00:43:34,869
+Oh!
+
+792
+00:43:35,070 --> 00:43:35,570
+Oh!
+
+793
+00:43:35,850 --> 00:43:36,350
+Oh!
+
+794
+00:43:37,750 --> 00:43:38,250
+Oh, my...
+
+795
+00:43:44,260 --> 00:43:44,844
+Oh my god.
+
+796
+00:43:45,590 --> 00:43:46,090
+Oh my god.
+
+797
+00:43:46,930 --> 00:43:47,430
+Oh my god.
+
+798
+00:43:47,510 --> 00:43:49,180
+Where are the catapults?
+
+799
+00:43:50,790 --> 00:43:52,400
+Could I even spawn the catapults in?
+
+800
+00:43:54,090 --> 00:43:54,692
+I don't think so.
+
+801
+00:43:56,600 --> 00:43:57,100
+I can't tell.
+
+802
+00:43:57,200 --> 00:43:58,006
+Where are they?
+
+803
+00:43:59,840 --> 00:44:00,481
+Where are the catapults?
+
+804
+00:44:05,070 --> 00:44:05,891
+It didn't say anybody won.
+
+805
+00:44:13,500 --> 00:44:13,980
+I don't know.
+
+806
+00:44:13,980 --> 00:44:14,489
+I don't understand.
+
+807
+00:44:15,160 --> 00:44:16,390
+Where did the catapults go?
+
+808
+00:44:17,720 --> 00:44:18,220
+Over here?
+
+809
+00:44:25,170 --> 00:44:25,873
+I'm going so slow.
+
+810
+00:44:29,970 --> 00:44:30,778
+Oh, is that them right there?
+
+811
+00:44:32,090 --> 00:44:34,160
+Oh, that's up to a part of the grass.
+
+812
+00:44:36,150 --> 00:44:36,776
+My computer's gonna break.
+
+813
+00:44:37,280 --> 00:44:37,848
+My computer's gonna break.
+
+814
+00:44:38,740 --> 00:44:39,468
+I'm at 4 FPS.
+
+815
+00:44:40,580 --> 00:44:41,322
+I thought these were trees.
+
+816
+00:44:43,890 --> 00:44:58,890
+These motherfuckers look like trees Oh god No It's not even- it's just a slideshow, you can't even tell what the fuck is going on
+
+817
+00:45:10,790 --> 00:45:11,322
+Yeah, sorry, guys.
+
+818
+00:45:11,690 --> 00:45:12,929
+I thought this was wood.
+
+819
+00:45:12,990 --> 00:45:15,123
+I thought this was just twigs on the ground.
+
+820
+00:45:16,230 --> 00:45:16,894
+Put it in slow motion.
+
+821
+00:45:19,250 --> 00:45:20,153
+And that was fast motion.
+
+822
+00:45:25,310 --> 00:45:26,618
+I gotta turn it off fast motion.
+
+823
+00:45:28,750 --> 00:45:29,319
+Oh, shit.
+
+824
+00:45:30,030 --> 00:45:30,569
+No, no, no.
+
+825
+00:45:30,610 --> 00:45:31,472
+Open this back up, please.
+
+826
+00:45:35,500 --> 00:45:36,000
+I'm gonna go 0.5.
+
+827
+00:45:38,160 --> 00:45:38,660
+See if that helps.
+
+828
+00:45:43,160 --> 00:45:44,441
+No, this is not going to work.
+
+829
+00:45:51,890 --> 00:45:52,390
+Remaining.
+
+830
+00:45:53,910 --> 00:45:54,090
+88,000.
+
+831
+00:45:54,090 --> 00:45:56,423
+How did a catapult die?
+
+832
+00:45:57,810 --> 00:45:58,438
+That's what I want to know.
+
+833
+00:45:59,470 --> 00:46:01,359
+Notice me how a fucking catapult actually died there.
+
+834
+00:46:03,770 --> 00:46:04,190
+It is running.
+
+835
+00:46:04,190 --> 00:46:04,868
+It is actually running.
+
+836
+00:46:04,930 --> 00:46:11,522
+I'm going to possess this.
+
+837
+00:46:16,290 --> 00:46:17,837
+I got to get me out of here.
+
+838
+00:46:18,520 --> 00:46:19,249
+Before my... Oh, no.
+
+839
+00:46:20,220 --> 00:46:21,156
+I think... Did we die?
+
+840
+00:46:21,420 --> 00:46:22,018
+Did the stream lose?
+
+841
+00:46:22,100 --> 00:46:22,663
+Did we lose the stream?
+
+842
+00:46:26,320 --> 00:46:27,485
+The stream went down there for a second.
+
+843
+00:46:31,120 --> 00:46:32,347
+I think stream might be going down, guys.
+
+844
+00:46:34,540 --> 00:46:35,598
+Comcast is striking again.
+
+845
+00:46:35,700 --> 00:46:36,302
+This might be the end.
+
+846
+00:46:41,140 --> 00:46:43,267
+It just turned down to 0k up for me.
+
+847
+00:46:47,060 --> 00:46:48,210
+Ugh, what a pain in the ass.
+
+848
+00:46:49,340 --> 00:46:49,840
+Honest to God.
+
+849
+00:46:49,920 --> 00:46:53,980
+That's so irritating, man.
+
+850
+00:46:54,060 --> 00:46:54,540
+It really is.
+
+851
+00:46:54,540 --> 00:47:10,250
+Like, can I just get, like, three months straight, or, like, two months straight without, like, my internet, like, having my upload just tanking for, like, two weeks in a row?
+
+852
+00:47:10,330 --> 00:47:13,620
+I don't understand.
+
+853
+00:47:16,730 --> 00:47:19,124
+It is not my computer that is causing those problems, by the way.
+
+854
+00:47:20,130 --> 00:47:26,038
+I have dropped 18,000 frames because Comcast is a piece of shit company.
+
+855
+00:47:27,620 --> 00:47:30,495
+And they suck at everything they do.
+
+856
+00:47:31,340 --> 00:47:35,170
+There's literally not one thing that Comcast does that is worth talking about.
+
+857
+00:47:35,250 --> 00:47:37,203
+They suck.
+
+858
+00:47:38,290 --> 00:47:41,087
+If you can avoid it, don't ever fucking buy it.
+
+859
+00:47:41,570 --> 00:47:42,254
+If you can't avoid it.
+
+860
+00:47:44,790 --> 00:47:45,559
+So, there you go.
+
+861
+00:47:46,430 --> 00:47:47,752
+There's my product review.
+
+862
+00:47:52,180 --> 00:47:54,709
+Complaining to Comcast gives them sexual pleasure.
+
+863
+00:47:54,870 --> 00:47:55,370
+Oh, God.
+
+864
+00:47:57,290 --> 00:47:58,720
+But thank you, Never Trust Purple, for the ten bucks.
+
+865
+00:48:00,070 --> 00:48:01,689
+Sir, there's a massive force crushing down on us.
+
+866
+00:48:01,770 --> 00:48:02,788
+We need to retreat immediately.
+
+867
+00:48:02,910 --> 00:48:03,688
+Nah, that's an army.
+
+868
+00:48:03,770 --> 00:48:05,289
+No, that's not an army.
+
+869
+00:48:05,350 --> 00:48:05,973
+That's grass.
+
+870
+00:48:09,270 --> 00:48:10,442
+Oh, thanks for the ten bucks, dude.
+
+871
+00:48:11,210 --> 00:48:12,769
+Also, thank you, Duke Nukem, for the two bucks.
+
+872
+00:48:12,870 --> 00:48:14,035
+Tommy is my lord and savior.
+
+873
+00:48:15,080 --> 00:48:15,816
+All... Oh, God.
+
+874
+00:48:16,020 --> 00:48:16,520
+Tommy.
+
+875
+00:48:16,840 --> 00:48:17,340
+The tortoise.
+
+876
+00:48:17,340 --> 00:48:18,112
+Well, thank you, Duke Nukem.
+
+877
+00:48:18,640 --> 00:48:19,445
+All hail Tommy.
+
+878
+00:48:21,840 --> 00:48:22,340
+The tortoise.
+
+879
+00:48:23,770 --> 00:48:24,984
+Sir Jimmy Jammer, thank you for the 10 bucks.
+
+880
+00:48:25,470 --> 00:48:26,747
+Tommy Turtle for the next Turbo Rumble.
+
+881
+00:48:26,970 --> 00:48:28,715
+Well, maybe that's a good character to pick for sure.
+
+882
+00:48:30,680 --> 00:48:32,378
+Thank you.
+
+883
+00:48:32,520 --> 00:48:33,568
+Jeebus, thanks for the 5 bucks.
+
+884
+00:48:35,140 --> 00:48:38,100
+Have 535 members of Congress versus one angry streamer.
+
+885
+00:48:38,140 --> 00:48:38,640
+Good idea.
+
+886
+00:48:41,340 --> 00:48:41,840
+Thank you, dude.
+
+887
+00:48:42,900 --> 00:48:44,810
+Wordy Memo, thank you for the 10 bucks.
+
+888
+00:48:46,900 --> 00:48:48,959
+Been watching since your tactical intervention video years ago.
+
+889
+00:48:49,100 --> 00:48:50,530
+Keep being a funny gamer.
+
+890
+00:48:51,960 --> 00:48:53,532
+That is one of my favorite videos ever.
+
+891
+00:48:54,520 --> 00:48:56,836
+So, I'm glad that's the one that you watched from.
+
+892
+00:48:57,380 --> 00:48:57,880
+So, thank you.
+
+893
+00:48:58,840 --> 00:49:01,770
+And thank you for the $10.
+
+894
+00:49:01,790 --> 00:49:05,049
+Also, SirJimmyJammer gave $10 saying, Hey, have you ever thought about playing Choice Chamber?
+
+895
+00:49:05,310 --> 00:49:05,810
+I have.
+
+896
+00:49:06,630 --> 00:49:07,348
+But I have never played it.
+
+897
+00:49:07,450 --> 00:49:08,036
+Maybe we'll check it out.
+
+898
+00:49:09,430 --> 00:49:09,930
+Maybe.
+
+899
+00:49:10,370 --> 00:49:10,870
+Maybe.
+
+900
+00:49:12,170 --> 00:49:13,249
+But yeah, we're going to keep going.
+
+901
+00:49:13,310 --> 00:49:14,135
+We're going to try some more things.
+
+902
+00:49:14,880 --> 00:49:17,859
+And I'm going to hang up the phone.
+
+903
+00:49:17,960 --> 00:49:18,560
+No, not hang up.
+
+904
+00:49:18,560 --> 00:49:19,200
+I'm going to call Comcast.
+
+905
+00:49:19,200 --> 00:49:19,700
+Comcast.
+
+906
+00:49:21,400 --> 00:49:25,210
+And be like, dude, my upload just went up to like 6,000 right there.
+
+907
+00:49:25,230 --> 00:49:26,127
+Like, what the fuck is going on?
+
+908
+00:49:26,290 --> 00:49:32,739
+Alright, let's try to do an actual battle.
+
+909
+00:49:33,660 --> 00:49:34,671
+None of this funny shit.
+
+910
+00:49:35,440 --> 00:49:36,091
+No more funny shit.
+
+911
+00:49:36,580 --> 00:49:37,944
+We can end on, like, funny shit.
+
+912
+00:49:42,760 --> 00:49:43,726
+Okay, let's go with...
+
+913
+00:49:46,000 --> 00:49:46,500
+Heroes.
+
+914
+00:49:47,100 --> 00:49:47,848
+No.
+
+915
+00:49:48,920 --> 00:49:49,420
+Medieval.
+
+916
+00:49:50,400 --> 00:49:51,428
+Let's just go with some footmen.
+
+917
+00:49:52,960 --> 00:49:53,460
+Over here.
+
+918
+00:49:54,740 --> 00:49:55,968
+I wish I could have more people on the same team.
+
+919
+00:49:57,880 --> 00:49:58,478
+I guess I can, right?
+
+920
+00:49:58,560 --> 00:49:58,880
+Team 1.
+
+921
+00:49:58,880 --> 00:49:59,384
+Yeah, okay.
+
+922
+00:50:01,400 --> 00:50:01,880
+Medieval.
+
+923
+00:50:01,880 --> 00:50:06,100
+I will have one golden knight inside the base here.
+
+924
+00:50:06,140 --> 00:50:11,530
+Let's do footmen.
+
+925
+00:50:11,570 --> 00:50:13,377
+We're going to have one golden knight on each side.
+
+926
+00:50:16,650 --> 00:50:22,200
+I wish you would spin this way It's like in here right there.
+
+927
+00:50:22,360 --> 00:50:23,064
+Can I zoom in good?
+
+928
+00:50:26,320 --> 00:50:41,620
+Okay, so he's gonna be in the front door Yeah, he'll be this is like the boss so he'll be right here I'll be standing behind Yeah, the last group of footmen
+
+929
+00:50:44,410 --> 00:50:45,308
+Remember, this is the Golden Knight.
+
+930
+00:50:45,390 --> 00:50:46,295
+This guy is fucking hard.
+
+931
+00:50:49,370 --> 00:50:51,376
+And then, up here, we're going to have some archers.
+
+932
+00:50:52,780 --> 00:50:53,260
+250 is okay there.
+
+933
+00:50:53,260 --> 00:50:53,440
+Team 1.
+
+934
+00:50:53,440 --> 00:50:57,539
+We're going to stay up in Medieval.
+
+935
+00:50:57,820 --> 00:50:58,926
+We're going to have archers.
+
+936
+00:51:01,400 --> 00:51:02,264
+And they will be up here.
+
+937
+00:51:05,340 --> 00:51:06,283
+Can they be standing anywhere?
+
+938
+00:51:08,110 --> 00:51:09,816
+They'll just be right here shooting.
+
+939
+00:51:13,930 --> 00:51:15,502
+And we're going to give them a better formation than this.
+
+940
+00:51:16,610 --> 00:51:18,887
+Give them like... I'm going to have to get rid of some of these.
+
+941
+00:51:19,350 --> 00:51:19,850
+Let's go with 200.
+
+942
+00:51:20,930 --> 00:51:21,552
+No, let's go with 100.
+
+943
+00:51:26,270 --> 00:51:26,750
+Two.
+
+944
+00:51:26,750 --> 00:51:27,170
+That works.
+
+945
+00:51:27,170 --> 00:51:27,670
+Okay.
+
+946
+00:51:28,150 --> 00:51:28,650
+There we go.
+
+947
+00:51:28,910 --> 00:51:31,907
+So when they come up the hill here, I'm going to have to deal with some archers.
+
+948
+00:51:32,470 --> 00:51:33,229
+We're doing a real battle.
+
+949
+00:51:33,250 --> 00:51:34,032
+This is a real battle.
+
+950
+00:51:37,180 --> 00:51:37,680
+Same thing.
+
+951
+00:51:37,700 --> 00:51:38,872
+Medieval.
+
+952
+00:51:39,680 --> 00:51:40,386
+This is team one.
+
+953
+00:51:41,860 --> 00:51:42,706
+This is the meat and potatoes.
+
+954
+00:51:44,540 --> 00:51:45,508
+We're gonna have heavy knights.
+
+955
+00:51:46,980 --> 00:51:48,243
+This is the meat and potato crew.
+
+956
+00:51:50,830 --> 00:51:52,435
+And we want a thousand of these guys.
+
+957
+00:51:57,590 --> 00:51:58,669
+And these guys are on defense.
+
+958
+00:51:58,730 --> 00:51:59,997
+I gotta change this to defense.
+
+959
+00:52:02,130 --> 00:52:03,400
+So these guys are gonna be right here.
+
+960
+00:52:04,730 --> 00:52:05,230
+Waiting.
+
+961
+00:52:05,750 --> 00:52:06,292
+Meat and potatoes.
+
+962
+00:52:08,440 --> 00:52:08,997
+And that's fine.
+
+963
+00:52:09,100 --> 00:52:10,112
+They're all on hold position.
+
+964
+00:52:10,820 --> 00:52:11,418
+These guys can attack.
+
+965
+00:52:11,480 --> 00:52:12,440
+No, no.
+
+966
+00:52:12,460 --> 00:52:12,760
+Hold position.
+
+967
+00:52:12,760 --> 00:52:13,260
+Hold position.
+
+968
+00:52:14,630 --> 00:52:15,567
+Hold position on the Archers.
+
+969
+00:52:15,750 --> 00:52:18,707
+Hold position on the... On the Green Knight.
+
+970
+00:52:19,150 --> 00:52:19,855
+Everybody hold position.
+
+971
+00:52:21,730 --> 00:52:22,487
+Except you guys can attack.
+
+972
+00:52:22,630 --> 00:52:23,130
+That's fine.
+
+973
+00:52:25,430 --> 00:52:31,680
+Team 2, on the other hand... Is going to have... We're going to go with... Ancient Greece.
+
+974
+00:52:31,840 --> 00:52:32,340
+Romans.
+
+975
+00:52:32,960 --> 00:52:33,460
+No.
+
+976
+00:52:34,520 --> 00:52:35,020
+Fantasy.
+
+977
+00:52:37,160 --> 00:52:38,770
+We're going to go with Orcs.
+
+978
+00:52:38,770 --> 00:52:40,507
+So there are way more orcs, right?
+
+979
+00:52:40,850 --> 00:52:42,642
+Because that's how it always is in every single video game.
+
+980
+00:52:43,770 --> 00:52:45,678
+The orcs always have like a fucking hundred million people.
+
+981
+00:52:48,310 --> 00:52:49,254
+So we'll go with 10,000 orcs.
+
+982
+00:52:50,800 --> 00:52:51,300
+Team 2.
+
+983
+00:52:52,460 --> 00:52:53,626
+And these, obviously, they're attacking.
+
+984
+00:52:56,220 --> 00:52:56,720
+Same deal.
+
+985
+00:52:56,820 --> 00:52:57,320
+Fantasy.
+
+986
+00:52:58,220 --> 00:52:58,720
+Orcs.
+
+987
+00:52:59,420 --> 00:53:00,349
+We need giant ogres.
+
+988
+00:53:01,600 --> 00:53:02,695
+They're going to be like back here.
+
+989
+00:53:03,080 --> 00:53:05,651
+And we're going to do 500 giant ogres.
+
+990
+00:53:07,900 --> 00:53:08,735
+And they get a hero, too.
+
+991
+00:53:08,980 --> 00:53:10,907
+They get, uh... They get Chuck Norris!
+
+992
+00:53:14,260 --> 00:53:14,760
+Where?
+
+993
+00:53:15,220 --> 00:53:16,109
+No, they don't get Chuck Norris.
+
+994
+00:53:16,250 --> 00:53:16,750
+Fuck that.
+
+995
+00:53:18,850 --> 00:53:19,350
+No.
+
+996
+00:53:19,950 --> 00:53:20,827
+Nobody gets Chuck Norris.
+
+997
+00:53:20,970 --> 00:53:21,474
+That's stupid.
+
+998
+00:53:23,310 --> 00:53:26,524
+Fantasy would go with, uh... Now we'll do... Instead of orcs.
+
+999
+00:53:27,750 --> 00:53:28,250
+Yeah.
+
+1000
+00:53:30,270 --> 00:53:31,646
+And they get some penguins, too.
+
+1001
+00:53:31,970 --> 00:53:32,230
+Right?
+
+1002
+00:53:32,230 --> 00:53:32,590
+You know what?
+
+1003
+00:53:32,590 --> 00:53:32,910
+Might as well.
+
+1004
+00:53:32,910 --> 00:53:34,386
+And they're gonna come... They're gonna flank from the other side.
+
+1005
+00:53:34,750 --> 00:53:35,654
+That's what the Uragas don't understand.
+
+1006
+00:53:37,240 --> 00:53:41,053
+So, like... Five... Let's go with, like... Let's go with, like, 3,000.
+
+1007
+00:53:43,180 --> 00:53:45,572
+3,000 penguins are gonna flank from this side.
+
+1008
+00:53:47,260 --> 00:53:47,902
+You guys didn't even know.
+
+1009
+00:53:50,390 --> 00:53:50,890
+Okay.
+
+1010
+00:53:52,990 --> 00:53:53,837
+This looks like a pretty good battle.
+
+1011
+00:53:55,330 --> 00:53:55,830
+I think I like this.
+
+1012
+00:53:55,830 --> 00:53:56,799
+You know, we're gonna hold position on here.
+
+1013
+00:53:58,030 --> 00:53:59,793
+So, these guys are the defenders, and here come the attackers.
+
+1014
+00:54:03,400 --> 00:54:03,900
+I think I'm ready.
+
+1015
+00:54:05,280 --> 00:54:06,003
+This looks pretty good, right?
+
+1016
+00:54:09,560 --> 00:54:10,252
+Make them team two.
+
+1017
+00:54:10,700 --> 00:54:11,325
+That's right, team two.
+
+1018
+00:54:13,280 --> 00:54:14,608
+Team two, team two, team two.
+
+1019
+00:54:16,500 --> 00:54:19,217
+Team one, team two, team two, team two.
+
+1020
+00:54:19,720 --> 00:54:20,220
+Okay.
+
+1021
+00:54:21,220 --> 00:54:23,074
+And then this is going to be a team three.
+
+1022
+00:54:23,940 --> 00:54:33,210
+Team three is going to be... One U.S.
+
+1023
+00:54:33,330 --> 00:54:33,830
+soldier.
+
+1024
+00:54:35,050 --> 00:54:37,560
+He's like gonna fucking sit in like the trenches, you know what I mean?
+
+1025
+00:54:37,660 --> 00:54:41,657
+Like one US soldier just got teleport time traveled here.
+
+1026
+00:54:42,380 --> 00:54:42,967
+He's gonna be over there.
+
+1027
+00:54:44,120 --> 00:54:44,620
+He's team three.
+
+1028
+00:54:45,340 --> 00:54:45,840
+You guys ready?
+
+1029
+00:54:47,540 --> 00:54:48,040
+I'm ready.
+
+1030
+00:54:49,240 --> 00:54:50,676
+Three, two, one.
+
+1031
+00:54:51,080 --> 00:54:51,664
+Let's begin the battle.
+
+1032
+00:54:53,840 --> 00:54:54,340
+No, not Tommy.
+
+1033
+00:54:54,360 --> 00:54:55,301
+Tommy will fuck the whole thing up.
+
+1034
+00:55:01,070 --> 00:55:01,892
+No warlocks.
+
+1035
+00:55:05,360 --> 00:55:06,769
+Let's make sure everybody's in the right place.
+
+1036
+00:55:08,580 --> 00:55:09,445
+That's very important.
+
+1037
+00:55:12,260 --> 00:55:12,806
+Loading units.
+
+1038
+00:55:14,140 --> 00:55:14,691
+Okay, there we go.
+
+1039
+00:55:15,120 --> 00:55:16,090
+They're loading over there.
+
+1040
+00:55:17,080 --> 00:55:17,623
+Got our archers.
+
+1041
+00:55:18,670 --> 00:55:19,209
+And there's the king.
+
+1042
+00:55:19,250 --> 00:55:22,702
+Remember, the goal is to kill the king.
+
+1043
+00:55:25,070 --> 00:55:26,269
+He's got his units here protecting.
+
+1044
+00:55:26,350 --> 00:55:26,915
+Oh, they're all holding.
+
+1045
+00:55:28,510 --> 00:55:30,409
+There are the archers when they come up the hill here.
+
+1046
+00:55:30,490 --> 00:55:33,382
+They're going to be bombarded by the archers.
+
+1047
+00:55:35,430 --> 00:55:36,687
+And then they have this to deal with as well.
+
+1048
+00:55:36,870 --> 00:55:38,638
+These are the meat and potatoes, the heavy knights.
+
+1049
+00:55:41,210 --> 00:55:46,508
+Moving over here, we have, obviously... I don't even know where he is.
+
+1050
+00:55:47,050 --> 00:55:47,788
+He's so far away.
+
+1051
+00:55:47,850 --> 00:55:50,060
+Alright, whose perspective do we want to watch this from?
+
+1052
+00:55:52,350 --> 00:55:53,940
+Like, one guy with a machine gun?
+
+1053
+00:55:55,430 --> 00:55:57,883
+I love how he's like, oh, this is gonna be so great.
+
+1054
+00:55:59,210 --> 00:56:00,238
+I'm so ready for this.
+
+1055
+00:56:01,830 --> 00:56:02,752
+Okay, I think we're ready.
+
+1056
+00:56:05,980 --> 00:56:07,684
+Let me make sure the other guys have their ogres.
+
+1057
+00:56:10,190 --> 00:56:12,119
+Team 2 wins so easy, the numbers are too much.
+
+1058
+00:56:14,530 --> 00:56:16,529
+And again, yes, I'm sorry for dropping these frames.
+
+1059
+00:56:16,670 --> 00:56:17,635
+I'm so sorry, guys.
+
+1060
+00:56:18,640 --> 00:56:19,158
+There's just nothing.
+
+1061
+00:56:19,220 --> 00:56:21,053
+If you just got to the stream, I'm so sorry.
+
+1062
+00:56:22,120 --> 00:56:23,499
+I'm having internet issues at the moment.
+
+1063
+00:56:23,560 --> 00:56:25,171
+And there are a fucking lot of these guys.
+
+1064
+00:56:26,500 --> 00:56:30,310
+Might have skewed... But they have to go through, like... Defense always wins.
+
+1065
+00:56:30,370 --> 00:56:33,880
+Don't you guys know that?
+
+1066
+00:56:33,960 --> 00:56:37,435
+These guys have to go through water, they have to deal with the random guy with the machine gun.
+
+1067
+00:56:38,540 --> 00:56:39,040
+Start battle.
+
+1068
+00:56:39,620 --> 00:56:40,120
+Here it goes.
+
+1069
+00:56:42,060 --> 00:56:42,460
+Here they go.
+
+1070
+00:56:42,460 --> 00:56:48,628
+They're not gonna just drown in the water, are they?
+
+1071
+00:56:50,350 --> 00:56:54,624
+I love how like fucking a thousand of them are going to fight the one soldier.
+
+1072
+00:56:56,350 --> 00:56:57,383
+Is that actually happening?
+
+1073
+00:56:57,990 --> 00:56:59,726
+We gotta get that one fucking guy over here.
+
+1074
+00:57:00,130 --> 00:57:00,630
+Where did he go?
+
+1075
+00:57:02,010 --> 00:57:02,634
+Where's the soldier?
+
+1076
+00:57:04,990 --> 00:57:05,430
+Oh, God.
+
+1077
+00:57:05,430 --> 00:57:06,958
+I lost track of the soldier.
+
+1078
+00:57:09,250 --> 00:57:09,848
+Oh, there he is.
+
+1079
+00:57:09,930 --> 00:57:10,835
+He's just like shooting.
+
+1080
+00:57:13,650 --> 00:57:14,314
+Oh, you dick.
+
+1081
+00:57:17,050 --> 00:57:17,979
+Look, he doesn't even know.
+
+1082
+00:57:19,170 --> 00:57:23,854
+This one soldier has no idea that like 5,000 units are coming after him.
+
+1083
+00:57:31,500 --> 00:57:32,911
+Are they... Where are they?
+
+1084
+00:57:33,960 --> 00:57:35,439
+Is he just gonna be able to do that the whole time?
+
+1085
+00:57:35,540 --> 00:57:36,402
+Alright, here we go!
+
+1086
+00:57:39,110 --> 00:57:39,610
+Here we go!
+
+1087
+00:57:40,730 --> 00:57:41,556
+Here comes the first battle!
+
+1088
+00:57:43,350 --> 00:57:44,589
+They just have to make their way up here.
+
+1089
+00:57:44,630 --> 00:57:47,019
+What do you mean they're drowning?
+
+1090
+00:57:49,810 --> 00:57:50,736
+Are they drowning in here?
+
+1091
+00:57:52,730 --> 00:57:54,037
+What the fuck are you guys doing?
+
+1092
+00:57:56,410 --> 00:57:56,910
+Turn right!
+
+1093
+00:57:59,190 --> 00:58:00,597
+Why did one guy turn right?
+
+1094
+00:58:03,230 --> 00:58:04,078
+You can't be this dumb.
+
+1095
+00:58:05,390 --> 00:58:06,789
+You don't understand how to go up.
+
+1096
+00:58:06,890 --> 00:58:09,217
+You think you just want to run straight through here.
+
+1097
+00:58:13,610 --> 00:58:14,649
+The soldier died.
+
+1098
+00:58:14,690 --> 00:58:19,539
+They're just slowly wrapping.
+
+1099
+00:58:20,040 --> 00:58:20,898
+I figured it out, guys.
+
+1100
+00:58:20,980 --> 00:58:22,295
+You have to walk on the path.
+
+1101
+00:58:22,680 --> 00:58:23,457
+Isn't that interesting?
+
+1102
+00:58:23,580 --> 00:58:24,189
+I figured it out.
+
+1103
+00:58:25,000 --> 00:58:25,500
+Die.
+
+1104
+00:58:25,600 --> 00:58:29,811
+Ow.
+
+1105
+00:58:33,360 --> 00:58:34,010
+Yeah, one guy.
+
+1106
+00:58:34,620 --> 00:58:35,707
+No, no, two guys figured it out.
+
+1107
+00:58:37,900 --> 00:58:40,047
+They're coming up one by fucking one.
+
+1108
+00:58:44,020 --> 00:58:45,087
+The soldier's dead.
+
+1109
+00:58:45,470 --> 00:58:46,723
+The soldier didn't kill anybody.
+
+1110
+00:58:47,430 --> 00:58:48,054
+Here come the archers.
+
+1111
+00:58:50,250 --> 00:58:50,750
+Oh dear.
+
+1112
+00:58:57,970 --> 00:58:59,315
+Where are these people going?
+
+1113
+00:59:03,390 --> 00:59:04,638
+Alright, let's speed this up.
+
+1114
+00:59:06,570 --> 00:59:07,070
+Times two.
+
+1115
+00:59:11,820 --> 00:59:13,427
+Oh my god, you fucking idiots.
+
+1116
+00:59:16,160 --> 00:59:17,343
+They can't even figure it out.
+
+1117
+00:59:24,620 --> 00:59:26,108
+Check on the soldier, the soldier's dead.
+
+1118
+00:59:28,560 --> 00:59:31,850
+The soldier was just aiming over here and shooting and he got swarmed by 500 orcs.
+
+1119
+00:59:31,890 --> 00:59:33,661
+Where are the penguins?
+
+1120
+00:59:35,230 --> 00:59:35,841
+Where are the penguins?
+
+1121
+00:59:36,310 --> 00:59:37,160
+Where are the penguins?
+
+1122
+00:59:37,990 --> 00:59:38,695
+Where are the penguins?
+
+1123
+00:59:40,730 --> 00:59:41,375
+Where are the penguins?
+
+1124
+00:59:43,530 --> 00:59:44,244
+Oh my god, what happened?
+
+1125
+00:59:44,530 --> 00:59:44,850
+Hold on.
+
+1126
+00:59:44,850 --> 00:59:46,039
+Wait, wait, wait, wait, wait, wait, wait, wait.
+
+1127
+00:59:47,570 --> 00:59:48,070
+Where'd they go?
+
+1128
+00:59:54,470 --> 00:59:56,800
+Why can you guys not figure this out?
+
+1129
+00:59:59,070 --> 00:59:59,570
+Oh, no.
+
+1130
+01:00:00,880 --> 01:00:01,911
+They're gonna get in the... Alright.
+
+1131
+01:00:02,680 --> 01:00:03,287
+Ladies and gentlemen.
+
+1132
+01:00:04,540 --> 01:00:06,271
+The penguins are smarter than the orcs.
+
+1133
+01:00:07,780 --> 01:00:08,663
+They like flanking.
+
+1134
+01:00:14,700 --> 01:00:15,756
+It's so dark, too.
+
+1135
+01:00:16,000 --> 01:00:16,861
+Mostly sunny, huh?
+
+1136
+01:00:21,990 --> 01:00:22,490
+Yeah.
+
+1137
+01:00:22,970 --> 01:00:24,057
+That's so fucking funny.
+
+1138
+01:00:26,250 --> 01:00:27,393
+And somehow they're making their way in.
+
+1139
+01:00:29,860 --> 01:00:31,166
+Well, congratulations guys.
+
+1140
+01:00:32,090 --> 01:00:32,590
+Nice work.
+
+1141
+01:01:08,770 --> 01:01:18,788
+This is the real battle.
+
+1142
+01:01:20,170 --> 01:01:21,621
+Have the orcs figured out how to get in here yet?
+
+1143
+01:01:22,910 --> 01:01:24,532
+Oh, they did, they did, they figured it out, they figured it out.
+
+1144
+01:01:29,960 --> 01:01:31,539
+It's finally getting to be sunny outside.
+
+1145
+01:01:31,620 --> 01:01:35,012
+Oh my god.
+
+1146
+01:01:37,440 --> 01:01:38,959
+Oh man, this is not going to be good.
+
+1147
+01:01:39,060 --> 01:01:40,046
+Wait, what about the Golden Knight?
+
+1148
+01:01:42,160 --> 01:01:43,859
+Forget about the distraction of penguins.
+
+1149
+01:01:43,940 --> 01:01:44,869
+I just don't do anything.
+
+1150
+01:01:44,950 --> 01:01:46,074
+I just walk up here and die.
+
+1151
+01:01:51,010 --> 01:01:53,013
+Look at how many bodies are just collecting right here.
+
+1152
+01:01:56,880 --> 01:01:58,191
+One penguin got a hit.
+
+1153
+01:01:59,240 --> 01:02:00,023
+One penguin...
+
+1154
+01:02:03,960 --> 01:02:08,188
+That's so funny to me that the first penguin that got up here just bit the shit out of this guy.
+
+1155
+01:02:15,180 --> 01:02:15,500
+Get him!
+
+1156
+01:02:15,500 --> 01:02:15,820
+Come on!
+
+1157
+01:02:15,820 --> 01:02:16,411
+Please bite him!
+
+1158
+01:02:16,940 --> 01:02:17,440
+Bite him!
+
+1159
+01:02:23,700 --> 01:02:25,434
+This is so fucking horrible.
+
+1160
+01:02:26,260 --> 01:02:27,669
+There's only two of us.
+
+1161
+01:02:29,420 --> 01:02:31,084
+There's only twelve of us.
+
+1162
+01:02:38,780 --> 01:02:39,220
+It's alright.
+
+1163
+01:02:39,220 --> 01:02:39,897
+The king is safe!
+
+1164
+01:02:40,000 --> 01:02:44,897
+This is so dumb.
+
+1165
+01:02:45,760 --> 01:02:46,718
+The penguins are the worst.
+
+1166
+01:02:46,820 --> 01:02:47,402
+How is this going?
+
+1167
+01:02:50,610 --> 01:02:52,037
+Look at these cockroaches.
+
+1168
+01:02:54,810 --> 01:02:56,137
+This shit is still going on.
+
+1169
+01:02:58,610 --> 01:02:59,972
+How are they still fighting?
+
+1170
+01:03:05,220 --> 01:03:07,336
+All they did, all they did is they just made Louisiana.
+
+1171
+01:03:07,840 --> 01:03:08,445
+That's all they did.
+
+1172
+01:03:10,460 --> 01:03:12,004
+They carefully crafted Louisiana.
+
+1173
+01:03:14,750 --> 01:03:15,250
+Good work.
+
+1174
+01:03:18,130 --> 01:03:19,972
+Here comes the march of penguins.
+
+1175
+01:03:26,320 --> 01:03:26,921
+Oh my god.
+
+1176
+01:03:33,310 --> 01:03:33,927
+Why do they slow?
+
+1177
+01:03:34,030 --> 01:03:34,919
+Alright, I'm taking control.
+
+1178
+01:03:35,950 --> 01:03:36,450
+Fuck this.
+
+1179
+01:03:37,790 --> 01:03:39,980
+I'm taking control of one of these guys and I'm going right for the fucking king.
+
+1180
+01:03:42,070 --> 01:03:42,692
+Just go for the king.
+
+1181
+01:03:45,380 --> 01:03:46,893
+I'm just gonna sneak around and just stab the king.
+
+1182
+01:03:47,680 --> 01:03:49,139
+Just like in Game of Thrones, that's how you do it.
+
+1183
+01:03:49,240 --> 01:03:50,763
+In Game of Thrones, I wouldn't even fight.
+
+1184
+01:03:58,260 --> 01:03:58,760
+Fuck.
+
+1185
+01:04:00,850 --> 01:04:01,849
+Oh my god, they're making progress.
+
+1186
+01:04:01,910 --> 01:04:02,873
+They're actually making progress.
+
+1187
+01:04:05,580 --> 01:04:06,307
+Holy shit, guys.
+
+1188
+01:04:07,600 --> 01:04:08,736
+All it took was thousands of them.
+
+1189
+01:04:09,000 --> 01:04:09,929
+The archers are so weak.
+
+1190
+01:04:11,100 --> 01:04:12,143
+They're so weak.
+
+1191
+01:04:17,180 --> 01:04:18,451
+Oh, come on, come on.
+
+1192
+01:04:19,420 --> 01:04:19,920
+Get up there.
+
+1193
+01:04:22,740 --> 01:04:23,259
+Get up there.
+
+1194
+01:04:23,300 --> 01:04:27,867
+How are we doing over here?
+
+1195
+01:04:35,720 --> 01:04:37,234
+This is where it's going to get real bad here.
+
+1196
+01:04:37,920 --> 01:04:38,928
+These guys finally made it up.
+
+1197
+01:04:40,380 --> 01:04:42,207
+These gigantic fucking guys made it up here.
+
+1198
+01:04:45,780 --> 01:04:46,439
+This is where it ends.
+
+1199
+01:04:46,480 --> 01:04:46,982
+This is where it ends.
+
+1200
+01:04:51,120 --> 01:04:51,620
+Yep.
+
+1201
+01:04:52,020 --> 01:04:52,657
+Oh, dear.
+
+1202
+01:04:52,780 --> 01:04:56,927
+Let's take control of one of these guys.
+
+1203
+01:04:58,470 --> 01:04:58,870
+Oh, God.
+
+1204
+01:04:58,870 --> 01:05:00,244
+My game just fucking crashed.
+
+1205
+01:05:00,770 --> 01:05:02,989
+We're okay.
+
+1206
+01:05:03,130 --> 01:05:03,510
+Get off him.
+
+1207
+01:05:03,510 --> 01:05:03,810
+Get off him.
+
+1208
+01:05:03,810 --> 01:05:03,890
+No.
+
+1209
+01:05:03,890 --> 01:05:04,390
+No.
+
+1210
+01:05:05,630 --> 01:05:07,269
+They're gonna get through this very, very quickly.
+
+1211
+01:05:07,350 --> 01:05:08,415
+There's so many of them left.
+
+1212
+01:05:11,730 --> 01:05:14,272
+We're getting really clo- Okay, alright, we got another penguin breach.
+
+1213
+01:05:25,660 --> 01:05:26,963
+The penguins are actually doing work.
+
+1214
+01:05:29,510 --> 01:05:30,010
+Uh...
+
+1215
+01:05:38,180 --> 01:05:58,280
+They're gonna make it in, they're breaching It's alright, the king, the fucking golden king is still alive We might have to barricade ourselves in here Come on How many penguins were there, by the way?
+
+1216
+01:05:59,910 --> 01:06:02,137
+They're not even showing up on the map
+
+1217
+01:06:06,150 --> 01:06:06,650
+Oh, no.
+
+1218
+01:06:06,690 --> 01:06:07,318
+Big guy got him.
+
+1219
+01:06:08,330 --> 01:06:09,679
+He might be too stupid to figure out where to go.
+
+1220
+01:06:11,290 --> 01:06:12,286
+Yeah, he thinks he's a little too dumb.
+
+1221
+01:06:12,530 --> 01:06:13,545
+Yeah, they're gonna start piling in.
+
+1222
+01:06:13,870 --> 01:06:14,893
+I gotta protect the fucking king.
+
+1223
+01:06:17,200 --> 01:06:18,979
+I don't think it's that way.
+
+1224
+01:06:19,060 --> 01:06:23,000
+Oh, God.
+
+1225
+01:06:23,060 --> 01:06:27,228
+3,000 of them?
+
+1226
+01:06:33,600 --> 01:06:35,446
+Oh, by the way, like, I need to ask.
+
+1227
+01:06:36,630 --> 01:06:38,166
+How laggy has the stream been?
+
+1228
+01:06:38,530 --> 01:06:41,089
+Like, has it been, like, un-fucking-bearable because of the Comcast bullshit?
+
+1229
+01:06:41,170 --> 01:06:43,286
+Because I'm looking over and I see, like, a ton of dropped frames.
+
+1230
+01:06:43,850 --> 01:06:45,360
+It's not be- Hold on, quiet, quiet, quiet, quiet.
+
+1231
+01:06:46,750 --> 01:06:47,250
+Get in there.
+
+1232
+01:06:48,330 --> 01:06:51,456
+Get in there!
+
+1233
+01:06:53,140 --> 01:06:54,272
+Oh, shit's about to get real.
+
+1234
+01:06:55,020 --> 01:06:55,987
+Shit's about to get real.
+
+1235
+01:06:57,800 --> 01:06:58,769
+I gotta roleplay as the king.
+
+1236
+01:07:00,040 --> 01:07:00,803
+Oh, no, they figured it out.
+
+1237
+01:07:06,060 --> 01:07:06,615
+It's horrible.
+
+1238
+01:07:06,820 --> 01:07:08,185
+I fucking hate Comcast.
+
+1239
+01:07:09,590 --> 01:07:11,208
+This is like fun too.
+
+1240
+01:07:11,410 --> 01:07:12,139
+Like what the fuck?
+
+1241
+01:07:13,030 --> 01:07:13,928
+Alright, time to play as the king.
+
+1242
+01:07:14,030 --> 01:07:21,940
+This is just like in that fucking Lord of the Rings movie.
+
+1243
+01:07:22,060 --> 01:07:25,504
+Alright, defend your king.
+
+1244
+01:07:30,950 --> 01:07:31,736
+freezes every minute.
+
+1245
+01:07:33,370 --> 01:07:34,160
+It's getting worse too.
+
+1246
+01:07:34,910 --> 01:07:37,179
+I can look over and see my bitrate is just dying.
+
+1247
+01:07:39,790 --> 01:07:41,439
+Wouldn't you like to watch a stream, guys?
+
+1248
+01:07:41,580 --> 01:07:43,799
+Instead of having Comcast suck asshole?
+
+1249
+01:07:43,860 --> 01:07:45,479
+I'm going to make up for this.
+
+1250
+01:07:45,540 --> 01:07:45,780
+Here we go.
+
+1251
+01:07:45,780 --> 01:07:47,858
+Come on.
+
+1252
+01:07:48,060 --> 01:07:50,000
+Here we go.
+
+1253
+01:07:50,000 --> 01:07:50,665
+Fucking game crashed.
+
+1254
+01:07:52,520 --> 01:07:53,894
+No, it didn't.
+
+1255
+01:07:54,460 --> 01:07:55,481
+The game is dead.
+
+1256
+01:08:02,950 --> 01:08:03,768
+Okay, the king's dead.
+
+1257
+01:08:03,870 --> 01:08:04,772
+That's it.
+
+1258
+01:08:09,800 --> 01:08:10,300
+That's it.
+
+1259
+01:08:10,300 --> 01:08:10,829
+King died.
+
+1260
+01:08:11,500 --> 01:08:12,605
+In two fucking seconds.
+
+1261
+01:08:16,300 --> 01:08:20,155
+Alright.
+
+1262
+01:08:21,440 --> 01:08:24,889
+I think, uh, I... I gotta have to call the stream.
+
+1263
+01:08:25,190 --> 01:08:25,824
+I'm sorry, guys.
+
+1264
+01:08:26,130 --> 01:08:28,849
+It's just... There's nothing I can do.
+
+1265
+01:08:29,010 --> 01:08:32,222
+I thought maybe if I gave it like an hour or so, it would fix itself.
+
+1266
+01:08:34,270 --> 01:08:37,665
+I figured maybe if I gave it like an hour, it would work.
+
+1267
+01:08:38,790 --> 01:08:41,848
+But I'm so sorry that something's going on with my internet.
+
+1268
+01:08:42,250 --> 01:08:47,004
+Like usual, like every like three months, Comcast decides that my upload just doesn't work anymore.
+
+1269
+01:08:48,930 --> 01:08:51,981
+I'm looking over right here and I'm seeing 26,000 dropped frames.
+
+1270
+01:08:54,710 --> 01:08:55,749
+21% of every frame was dropped.
+
+1271
+01:08:55,830 --> 01:09:00,193
+That means that like every three seconds, that means every four seconds the game like froze.
+
+1272
+01:09:10,220 --> 01:09:18,427
+We'll do this for a little bit longer, but, like, I can't, like... I can't, in, like, good conscience, continue streaming at, like, a 20% frame drop.
+
+1273
+01:09:21,910 --> 01:09:23,009
+Just because, like, that just sucks.
+
+1274
+01:09:23,090 --> 01:09:24,615
+It's not, like... That's not cool.
+
+1275
+01:09:28,850 --> 01:09:29,880
+It is not because of the game.
+
+1276
+01:09:30,870 --> 01:09:31,707
+It is because of my internet.
+
+1277
+01:09:31,850 --> 01:09:32,673
+I'm looking over at it right now.
+
+1278
+01:09:34,420 --> 01:09:36,369
+My CPU is only at, like, 48% or so.
+
+1279
+01:09:38,660 --> 01:09:42,693
+Right now, just sitting at this screen, I'm going down to, like, 2,000 up.
+
+1280
+01:09:45,080 --> 01:09:46,833
+Like, 1,500 up.
+
+1281
+01:09:47,780 --> 01:09:48,280
+100 up.
+
+1282
+01:09:48,780 --> 01:09:49,646
+It's just all over the place.
+
+1283
+01:09:51,760 --> 01:09:57,157
+Uh... Yeah, I think... Yeah, I'm sorry, guys.
+
+1284
+01:09:58,120 --> 01:10:00,666
+I wish there was something I could fucking do, but there's just nothing I can do.
+
+1285
+01:10:02,410 --> 01:10:03,477
+There is nothing I can do.
+
+1286
+01:10:05,290 --> 01:10:06,249
+One final boss battle.
+
+1287
+01:10:06,290 --> 01:10:10,749
+Alright, I'll do one, one final boss battle and then I gotta get out of here.
+
+1288
+01:10:10,930 --> 01:10:13,321
+Cause this is just like, this is like sincerely pissing me off.
+
+1289
+01:10:15,410 --> 01:10:19,960
+It's like, Comcast fucking business internet is like $125 a month.
+
+1290
+01:10:20,180 --> 01:10:23,493
+It's like, what the fuck?
+
+1291
+01:10:25,300 --> 01:10:29,189
+Like imagine if I was like a fucking actual like corporation that needed to use the internet.
+
+1292
+01:10:29,670 --> 01:10:32,695
+And like I couldn't, like customers couldn't get to my fucking website or something.
+
+1293
+01:10:36,320 --> 01:10:36,867
+It's just annoying.
+
+1294
+01:10:37,940 --> 01:10:41,507
+It's really annoying that this shit happens, like, every, like, two or three months.
+
+1295
+01:10:43,090 --> 01:10:47,030
+Every couple months, my internet's not gonna work for, like, fucking a week straight.
+
+1296
+01:10:47,090 --> 01:10:49,769
+That's really, really irritating.
+
+1297
+01:10:49,910 --> 01:10:50,414
+I'm sorry, guys.
+
+1298
+01:10:52,550 --> 01:10:57,497
+And I'll do one more boss battle, and after that, I have to call it and see if I can call Comcast and see what's going on.
+
+1299
+01:10:59,280 --> 01:11:03,413
+Because even, like, right now, like, even while I'm just sitting on the screen, am I dropping frames right here?
+
+1300
+01:11:05,440 --> 01:11:06,862
+Like, is it like every couple seconds?
+
+1301
+01:11:13,310 --> 01:11:13,931
+Annoying as hell.
+
+1302
+01:11:22,690 --> 01:11:23,190
+Looks fine.
+
+1303
+01:11:27,210 --> 01:11:27,837
+Now it's fine now?
+
+1304
+01:11:28,990 --> 01:11:30,022
+Uh, I don't know.
+
+1305
+01:11:30,730 --> 01:11:33,068
+I'm seeing like, I'm seeing the fucking red meter.
+
+1306
+01:11:33,370 --> 01:11:34,393
+It's like red, red, red, red.
+
+1307
+01:11:36,740 --> 01:11:39,268
+I can't change my ISP, unfortunately.
+
+1308
+01:11:39,810 --> 01:11:41,224
+I cannot change ISPs.
+
+1309
+01:11:41,830 --> 01:11:42,993
+I'm stuck with Comcast forever.
+
+1310
+01:11:48,730 --> 01:11:49,834
+Facecam frames are great.
+
+1311
+01:11:54,050 --> 01:11:55,227
+Well, here we go.
+
+1312
+01:11:55,470 --> 01:11:56,579
+Let's do another boss battle.
+
+1313
+01:11:58,070 --> 01:11:58,676
+I just dropped a few.
+
+1314
+01:12:00,210 --> 01:12:02,395
+I don't want it to be the fucking stream, you know?
+
+1315
+01:12:04,420 --> 01:12:05,058
+Restart the modem?
+
+1316
+01:12:05,120 --> 01:12:06,233
+That's not gonna do anything for me, man.
+
+1317
+01:12:06,780 --> 01:12:07,591
+I can promise you that.
+
+1318
+01:12:08,300 --> 01:12:10,268
+This is an issue that's persisting over the last, like, year.
+
+1319
+01:12:13,080 --> 01:12:16,108
+This is a problem that I've had to deal with, like, four times now.
+
+1320
+01:12:16,990 --> 01:12:17,988
+Like, every couple months.
+
+1321
+01:12:18,130 --> 01:12:20,186
+It's just so fucking aggravating.
+
+1322
+01:12:20,650 --> 01:12:23,667
+And I could be a broken record and keep saying that, but... You guys know me.
+
+1323
+01:12:24,250 --> 01:12:24,961
+I say the same thing.
+
+1324
+01:12:25,550 --> 01:12:28,210
+I repeat myself, like, 30 fucking times when I'm mad about something.
+
+1325
+01:12:28,250 --> 01:12:29,059
+I'm not sure if you guys realize that.
+
+1326
+01:12:30,090 --> 01:12:36,204
+If I'm angry with something, I just say it, like, nine times to, like, reiterate it to myself how angry I am.
+
+1327
+01:12:38,770 --> 01:12:39,749
+But let's do another boss battle.
+
+1328
+01:12:39,790 --> 01:12:41,176
+I'm gonna dip out of the facecam.
+
+1329
+01:12:44,090 --> 01:12:45,273
+Call Comcast on stream.
+
+1330
+01:12:48,280 --> 01:12:48,780
+I would.
+
+1331
+01:12:49,600 --> 01:12:50,912
+But, like, I don't think I can do that.
+
+1332
+01:12:51,740 --> 01:12:55,179
+Let me just say hello to some people that gave some cash.
+
+1333
+01:12:55,300 --> 01:12:55,978
+Some people gave money.
+
+1334
+01:12:56,060 --> 01:12:58,826
+I wanna say hello to those people.
+
+1335
+01:13:00,450 --> 01:13:01,342
+Stix Renegade gave another $5.
+
+1336
+01:13:01,890 --> 01:13:03,708
+There's no Verizon Fios or anything in Mass.
+
+1337
+01:13:03,870 --> 01:13:04,370
+No.
+
+1338
+01:13:04,950 --> 01:13:05,803
+No Stix, there is not.
+
+1339
+01:13:06,310 --> 01:13:09,397
+There is Fios in Massachusetts, but not in this area.
+
+1340
+01:13:10,720 --> 01:13:12,856
+Yeah, it's actually very rare to actually be able to get Fios.
+
+1341
+01:13:13,460 --> 01:13:15,492
+I would pay three times more money to get Fios, though.
+
+1342
+01:13:16,740 --> 01:13:28,248
+Because it's fucking, like, 30... Like, the base package for Fios... The basic dogshit base package is, like, five times faster than my, like, Comcast business package.
+
+1343
+01:13:30,650 --> 01:13:34,556
+That's, like, the fucking ludicrousness of Comcast.
+
+1344
+01:13:36,740 --> 01:13:37,699
+But, thanks a lot, Sticks.
+
+1345
+01:13:37,760 --> 01:13:38,839
+He also gave 10 bucks as well.
+
+1346
+01:13:38,920 --> 01:13:41,333
+He said, I think we'd rather deal with the lag than for you to call it.
+
+1347
+01:13:42,620 --> 01:13:44,979
+Yeah, but it's just a personal thing for me, you know?
+
+1348
+01:13:45,060 --> 01:13:46,960
+Like, I want my stream's, like, quality to be good.
+
+1349
+01:13:47,000 --> 01:13:51,018
+I don't want it to have to fucking deal with, like... Because think about people that just come into the stream.
+
+1350
+01:13:51,520 --> 01:13:52,405
+Let's figure it, right?
+
+1351
+01:13:53,150 --> 01:13:53,858
+That's a possibility.
+
+1352
+01:13:54,890 --> 01:13:59,018
+And random-ass people coming in and, like, being like, Oh, this stream sucks!
+
+1353
+01:14:00,360 --> 01:14:02,899
+Like, fuck, this guy's stream quality is fucking terrible.
+
+1354
+01:14:02,980 --> 01:14:04,091
+I want a good stream.
+
+1355
+01:14:04,920 --> 01:14:06,489
+And if I can't do that, then I don't want to do it.
+
+1356
+01:14:08,280 --> 01:14:09,379
+That's just how I feel.
+
+1357
+01:14:09,420 --> 01:14:12,080
+Alright, we're going to do a boss battle here.
+
+1358
+01:14:12,140 --> 01:14:16,750
+We're going to do... I want to play this game more, though.
+
+1359
+01:14:16,870 --> 01:14:20,403
+We're going to do one super animal versus one super... Let's see.
+
+1360
+01:14:22,370 --> 01:14:23,621
+Let's just do a super animal fight.
+
+1361
+01:14:24,650 --> 01:14:25,591
+It's going to be 5v5.
+
+1362
+01:14:32,900 --> 01:14:34,145
+They think you suck anyways.
+
+1363
+01:14:37,980 --> 01:14:39,356
+Coming from the guy that did the comb stream.
+
+1364
+01:14:39,740 --> 01:14:41,126
+No, but that was like a joke.
+
+1365
+01:14:42,170 --> 01:14:42,908
+That was a joke stream.
+
+1366
+01:14:42,990 --> 01:14:45,349
+And I dare you talk about how bad the comb stream was.
+
+1367
+01:14:45,410 --> 01:14:46,677
+That's one of my best streams.
+
+1368
+01:14:48,850 --> 01:14:51,262
+Alright, let's do... Let's go make a custom unit.
+
+1369
+01:14:52,850 --> 01:14:57,688
+This is gonna have... I don't even know how much that is.
+
+1370
+01:14:58,170 --> 01:14:58,670
+But don't worry.
+
+1371
+01:14:58,690 --> 01:14:59,733
+They're gonna do a ton of damage.
+
+1372
+01:15:05,630 --> 01:15:06,291
+Holy shit.
+
+1373
+01:15:16,190 --> 01:15:22,460
+Okay, we're gonna do... We'll have Tommy 2.
+
+1374
+01:15:22,500 --> 01:15:22,880
+Tommy 2.0.
+
+1375
+01:15:22,880 --> 01:15:23,220
+Tommy 2.0.
+
+1376
+01:15:23,220 --> 01:15:30,029
+No, he needs to have more health than that.
+
+1377
+01:15:38,220 --> 01:15:38,720
+Okay.
+
+1378
+01:15:40,660 --> 01:15:41,120
+Save unit.
+
+1379
+01:15:41,120 --> 01:15:41,620
+Tommy 2.0.
+
+1380
+01:15:44,040 --> 01:15:45,071
+Versus the ever formidable.
+
+1381
+01:15:45,920 --> 01:15:47,055
+So let's get custom in here.
+
+1382
+01:15:47,440 --> 01:15:47,940
+Custom.
+
+1383
+01:16:00,130 --> 01:16:00,630
+What the fuck?
+
+1384
+01:16:01,550 --> 01:16:02,191
+Can I not do that?
+
+1385
+01:16:13,390 --> 01:16:20,410
+I don't get it.
+
+1386
+01:16:20,470 --> 01:16:21,223
+Is he too out of control?
+
+1387
+01:16:21,590 --> 01:16:22,356
+Where's Tommy Two Point?
+
+1388
+01:16:24,090 --> 01:16:36,567
+Where's Tommy Two Point?
+
+1389
+01:16:39,120 --> 01:16:42,166
+Custom Tommy... Is the name too long?
+
+1390
+01:16:43,870 --> 01:16:45,463
+Hey, Sneegill, thank you for the $50.
+
+1391
+01:16:46,350 --> 01:16:46,995
+jermaSlug.
+
+1392
+01:16:48,790 --> 01:16:51,602
+Thank you, Sneegill, for the 50 fucking bucks.
+
+1393
+01:16:53,590 --> 01:16:54,090
+Tell me two.
+
+1394
+01:16:58,900 --> 01:17:00,512
+That's very, very, very generous of you, dude.
+
+1395
+01:17:01,580 --> 01:17:03,091
+$50 from Sneegill.
+
+1396
+01:17:04,380 --> 01:17:05,427
+With the jermaSlug emote, thank you.
+
+1397
+01:17:07,520 --> 01:17:08,000
+Tell me two.
+
+1398
+01:17:08,000 --> 01:17:08,741
+What?
+
+1399
+01:17:13,290 --> 01:17:14,140
+What the fuck?
+
+1400
+01:17:15,070 --> 01:17:15,570
+Tommy!
+
+1401
+01:17:16,110 --> 01:17:16,610
+Save him.
+
+1402
+01:17:17,270 --> 01:17:17,805
+Load selected.
+
+1403
+01:17:17,970 --> 01:17:18,470
+Tommy.
+
+1404
+01:17:19,110 --> 01:17:19,410
+Load him.
+
+1405
+01:17:19,410 --> 01:17:19,910
+10.
+
+1406
+01:17:27,970 --> 01:17:28,470
+Okay.
+
+1407
+01:17:34,660 --> 01:17:35,160
+Save unit.
+
+1408
+01:17:35,500 --> 01:17:36,087
+Save Tommy.
+
+1409
+01:17:37,300 --> 01:17:38,158
+Okay, so Tommy.
+
+1410
+01:17:38,240 --> 01:17:39,587
+That has to be Tommy now, right?
+
+1411
+01:17:41,880 --> 01:17:42,536
+Unit customization.
+
+1412
+01:17:42,700 --> 01:17:43,120
+Tommy.
+
+1413
+01:17:43,120 --> 01:17:43,620
+See?
+
+1414
+01:17:43,620 --> 01:17:44,322
+What the fuck was that?
+
+1415
+01:17:47,910 --> 01:17:48,717
+Tommy versus Timmy.
+
+1416
+01:17:50,310 --> 01:17:55,435
+The only difference is Timmy is... Timmy's a penguin.
+
+1417
+01:18:00,640 --> 01:18:01,140
+I don't even know.
+
+1418
+01:18:01,780 --> 01:18:02,428
+He might have more health.
+
+1419
+01:18:03,400 --> 01:18:04,107
+That's kind of not fair.
+
+1420
+01:18:05,360 --> 01:18:05,860
+Save unit.
+
+1421
+01:18:05,920 --> 01:18:06,420
+Timmy.
+
+1422
+01:18:09,160 --> 01:18:09,660
+Tommy.
+
+1423
+01:18:09,860 --> 01:18:10,542
+What the fuck?
+
+1424
+01:18:13,270 --> 01:18:14,778
+Why can I not- I don't understand this.
+
+1425
+01:18:16,830 --> 01:18:17,330
+Custom.
+
+1426
+01:18:19,210 --> 01:18:20,384
+Only Tommy is allowed.
+
+1427
+01:18:20,910 --> 01:18:21,673
+I can't do Timmy.
+
+1428
+01:18:25,570 --> 01:18:26,138
+Save unit.
+
+1429
+01:18:26,320 --> 01:18:26,964
+Save Timmy.
+
+1430
+01:18:29,700 --> 01:18:31,426
+Can I only have one fucking person?
+
+1431
+01:18:35,740 --> 01:18:36,398
+I can only have Tommy.
+
+1432
+01:18:36,480 --> 01:18:37,567
+It's gonna be Tommy versus Tommy.
+
+1433
+01:18:39,720 --> 01:18:40,220
+Good.
+
+1434
+01:18:40,360 --> 01:18:41,083
+Tommy versus Tommy.
+
+1435
+01:18:42,590 --> 01:18:43,095
+The boss battle.
+
+1436
+01:18:44,770 --> 01:18:46,250
+There we go.
+
+1437
+01:18:46,250 --> 01:18:49,250
+What else am I supposed to do?
+
+1438
+01:18:49,310 --> 01:18:49,932
+I'm just going to go here.
+
+1439
+01:18:54,890 --> 01:18:55,657
+Load selected.
+
+1440
+01:18:57,230 --> 01:18:57,761
+Load selected.
+
+1441
+01:18:58,210 --> 01:18:58,710
+He's not there.
+
+1442
+01:18:59,270 --> 01:18:59,770
+None.
+
+1443
+01:19:01,040 --> 01:19:01,540
+Save Timmy.
+
+1444
+01:19:04,380 --> 01:19:04,880
+No.
+
+1445
+01:19:10,500 --> 01:19:11,624
+I can only have Tommy.
+
+1446
+01:19:16,600 --> 01:19:17,102
+Fuck it, whatever.
+
+1447
+01:19:21,380 --> 01:19:22,098
+This is the last.
+
+1448
+01:19:22,180 --> 01:19:23,583
+This is the fucking... This is the one for the books.
+
+1449
+01:19:27,090 --> 01:19:30,589
+How are we even going to be able to tell who's on what team?
+
+1450
+01:19:30,710 --> 01:19:32,649
+They're just spawning on top of each other?
+
+1451
+01:19:32,730 --> 01:19:33,575
+No, they could be down here.
+
+1452
+01:19:35,990 --> 01:19:36,892
+Here's your boss battle.
+
+1453
+01:19:40,940 --> 01:19:41,865
+Overflow on health.
+
+1454
+01:19:44,880 --> 01:19:45,663
+Let's do nine health.
+
+1455
+01:19:47,150 --> 01:19:47,650
+Okay, there we go.
+
+1456
+01:19:48,330 --> 01:19:48,830
+So 999.
+
+1457
+01:19:50,650 --> 01:19:51,150
+Save.
+
+1458
+01:19:52,430 --> 01:19:53,429
+How much health can they have?
+
+1459
+01:19:53,470 --> 01:20:02,199
+Alright, Timby.
+
+1460
+01:20:03,220 --> 01:20:03,580
+Timby.
+
+1461
+01:20:03,580 --> 01:20:09,488
+Alright, so Timby, Timby, and Tommy.
+
+1462
+01:20:10,790 --> 01:20:11,679
+Alright, okay, I got Timby.
+
+1463
+01:20:12,770 --> 01:20:13,270
+That works.
+
+1464
+01:20:16,790 --> 01:20:18,595
+Alright, it's Timby vs. Tombi.
+
+1465
+01:20:20,540 --> 01:20:21,203
+Why are they so much bigger?
+
+1466
+01:20:25,460 --> 01:20:26,608
+Okay, Tombi vs. Timby.
+
+1467
+01:20:28,240 --> 01:20:34,451
+Let's go.
+
+1468
+01:20:39,100 --> 01:20:40,144
+Probably not more than 4 million.
+
+1469
+01:20:44,360 --> 01:20:45,373
+This might actually break my computer.
+
+1470
+01:20:45,900 --> 01:20:46,521
+Times 9999999 speed.
+
+1471
+01:20:50,910 --> 01:20:51,410
+Christ.
+
+1472
+01:20:52,530 --> 01:20:53,989
+Well, this might be the one to end it.
+
+1473
+01:20:54,030 --> 01:20:54,531
+Here we go.
+
+1474
+01:21:16,430 --> 01:21:17,231
+Why are they not attacking?
+
+1475
+01:21:36,280 --> 01:21:39,516
+Hold on, they're on fucking home position.
+
+1476
+01:21:40,420 --> 01:21:41,265
+They're on hold position.
+
+1477
+01:21:43,940 --> 01:21:44,696
+Game just like crap.
+
+1478
+01:21:44,860 --> 01:21:49,790
+Alright attack attack They don't do any fucking damage.
+
+1479
+01:21:49,850 --> 01:21:50,070
+We're good.
+
+1480
+01:21:50,070 --> 01:21:50,908
+They gotta do more than that.
+
+1481
+01:21:50,990 --> 01:22:05,910
+Alright, Timmy load selected damage 5,000 save And then Tim be a fuck with Tommy Tim be Tommy Tommy Will do Set 8,000 damage no 10,000 damage.
+
+1482
+01:22:10,940 --> 01:22:11,440
+Oh
+
+1483
+01:22:14,470 --> 01:22:15,998
+So that's Tommy and then we need Timby.
+
+1484
+01:22:18,350 --> 01:22:20,309
+Attack speed multiplier is going to be way higher than that.
+
+1485
+01:22:20,390 --> 01:22:20,890
+That's not fair.
+
+1486
+01:22:22,910 --> 01:22:23,410
+Save.
+
+1487
+01:22:24,810 --> 01:22:25,110
+Okay.
+
+1488
+01:22:25,110 --> 01:22:25,610
+Load selected.
+
+1489
+01:22:25,810 --> 01:22:26,310
+Timmy.
+
+1490
+01:22:28,910 --> 01:22:30,716
+He's got to do 5,000 damage.
+
+1491
+01:22:31,900 --> 01:22:32,508
+Save Timby.
+
+1492
+01:22:33,340 --> 01:22:33,820
+Okay.
+
+1493
+01:22:33,820 --> 01:22:34,506
+Now let's go back to Tommy.
+
+1494
+01:22:36,100 --> 01:22:36,600
+Looks good.
+
+1495
+01:22:36,880 --> 01:22:37,759
+Because they get 40,000 damage.
+
+1496
+01:22:37,800 --> 01:22:37,960
+Okay.
+
+1497
+01:22:37,960 --> 01:22:38,460
+Okay.
+
+1498
+01:22:44,380 --> 01:22:44,880
+Let's do it.
+
+1499
+01:22:56,470 --> 01:22:56,970
+Oh, God.
+
+1500
+01:22:57,150 --> 01:22:57,867
+My stream just died.
+
+1501
+01:22:58,010 --> 01:22:58,621
+Are we still live?
+
+1502
+01:22:59,150 --> 01:23:00,725
+I went down to 0k up right there.
+
+1503
+01:23:01,230 --> 01:23:02,095
+Are we actually still live?
+
+1504
+01:23:04,590 --> 01:23:06,090
+I don't know.
+
+1505
+01:23:06,110 --> 01:23:06,610
+I hope so.
+
+1506
+01:23:07,310 --> 01:23:07,810
+Here we go.
+
+1507
+01:23:09,400 --> 01:23:09,900
+Oh, God.
+
+1508
+01:23:22,430 --> 01:23:23,789
+I don't think anyone's gonna die.
+
+1509
+01:23:23,870 --> 01:23:30,464
+I'm just shaking.
+
+1510
+01:23:33,010 --> 01:23:33,988
+Oh, wait, wait, the Timbys.
+
+1511
+01:23:34,070 --> 01:23:35,414
+The Timbys have killed people.
+
+1512
+01:23:37,440 --> 01:23:38,121
+There are deaths.
+
+1513
+01:23:50,420 --> 01:23:50,995
+Oh, my God.
+
+1514
+01:23:51,200 --> 01:23:51,700
+Okay.
+
+1515
+01:23:52,040 --> 01:23:53,987
+Well, looks like the Timbies win.
+
+1516
+01:23:57,580 --> 01:23:58,522
+What does it look like from far away?
+
+1517
+01:24:03,350 --> 01:24:11,005
+We just made, like... We just made one of those half-moon desserts, except the person that made it had, like, a Bloody Finger.
+
+1518
+01:24:13,810 --> 01:24:14,310
+Yeah.
+
+1519
+01:24:14,900 --> 01:24:19,000
+The baker that made this half-moon cut his finger and didn't even give a shit.
+
+1520
+01:24:19,080 --> 01:24:20,061
+He still left it up on the rack.
+
+1521
+01:24:29,170 --> 01:24:29,899
+Ying and Yang.
+
+1522
+01:24:30,710 --> 01:24:31,755
+It does look like a Ying and Yang symbol.
+
+1523
+01:24:32,660 --> 01:24:33,160
+Yeah.
+
+1524
+01:24:33,740 --> 01:24:35,464
+Or one of those half moons.
+
+1525
+01:24:41,480 --> 01:24:43,399
+Well, I don't want to sit here for another three hours.
+
+1526
+01:24:43,460 --> 01:24:43,989
+Oh, wait.
+
+1527
+01:24:44,700 --> 01:24:45,759
+The Tommy's got four kills.
+
+1528
+01:24:45,800 --> 01:24:46,300
+Who cares?
+
+1529
+01:24:52,790 --> 01:24:53,315
+Who cares?
+
+1530
+01:24:55,090 --> 01:24:55,838
+I'm going to exit the game.
+
+1531
+01:24:56,970 --> 01:24:59,049
+I want to just make sure something important.
+
+1532
+01:24:59,130 --> 01:24:59,634
+Let's exit.
+
+1533
+01:25:01,870 --> 01:25:02,717
+And turn that off.
+
+1534
+01:25:04,390 --> 01:25:06,916
+So I'm not capping any game right now.
+
+1535
+01:25:08,760 --> 01:25:10,552
+The game capture is literally turned off.
+
+1536
+01:25:11,760 --> 01:25:14,599
+And as you can see, we are still dropping a shitload of frames.
+
+1537
+01:25:14,740 --> 01:25:15,985
+The game is not the problem.
+
+1538
+01:25:17,270 --> 01:25:19,595
+I'm at a very low upload right now.
+
+1539
+01:25:21,820 --> 01:25:23,859
+So even with the game turned off, I'm sorry.
+
+1540
+01:25:23,980 --> 01:25:25,601
+Unfortunately, this shit still sucks.
+
+1541
+01:25:36,830 --> 01:25:37,556
+Time for a magic show?
+
+1542
+01:25:39,230 --> 01:25:39,730
+Oh, God.
+
+1543
+01:25:40,430 --> 01:25:41,412
+No, not right now.
+
+1544
+01:25:45,600 --> 01:26:11,637
+um yeah I I don't want to have I I'm sorry guys I'm going to try to figure this out before tomorrow um at least I could stream for an hour and a half but seriously I don't want to have it be like oh at least I could stream for an hour and a half seriously god I I want to say so many awful things right now I just want to like scream swears and like yell
+
+1545
+01:26:16,400 --> 01:26:17,339
+Fucking Comcast, man.
+
+1546
+01:26:17,400 --> 01:26:17,926
+I swear to God.
+
+1547
+01:26:19,080 --> 01:26:21,059
+It's so funny because some guy called me.
+
+1548
+01:26:21,160 --> 01:26:23,620
+Some dude from Comcast fucking called my cell phone.
+
+1549
+01:26:23,620 --> 01:26:25,152
+It was like, oh, hi, Mr. Harrington.
+
+1550
+01:26:26,280 --> 01:26:27,309
+Now I'm dropping my comb.
+
+1551
+01:26:27,390 --> 01:26:28,141
+I'm fucking that upset.
+
+1552
+01:26:28,730 --> 01:26:30,365
+Oh, excuse me, Mr. Harrington.
+
+1553
+01:26:30,910 --> 01:26:32,467
+Yes, this is my... Oh, let me just tell you.
+
+1554
+01:26:32,770 --> 01:26:36,288
+I am one of the employees that is dedicated to your case.
+
+1555
+01:26:36,650 --> 01:26:37,788
+I'm so dedicated to this.
+
+1556
+01:26:37,930 --> 01:26:38,430
+Please.
+
+1557
+01:26:38,610 --> 01:26:41,679
+We're going to be like... Our plant's going to be monitoring your situation.
+
+1558
+01:26:41,900 --> 01:26:42,627
+It's like, okay, great.
+
+1559
+01:26:44,060 --> 01:26:44,560
+Thanks, dude.
+
+1560
+01:26:47,140 --> 01:26:47,711
+Like, what happened now?
+
+1561
+01:26:48,200 --> 01:26:52,459
+I'm gonna call this guy and he's gonna be like, oh, well, oh, so we're so sorry about this, Mr. Harrington.
+
+1562
+01:26:52,660 --> 01:26:53,620
+Let me look into this for you.
+
+1563
+01:26:53,620 --> 01:26:56,778
+And he's gonna hang up and be like, this guy's a fucking idiot.
+
+1564
+01:26:57,140 --> 01:26:58,043
+He thinks we're gonna help him?
+
+1565
+01:27:03,200 --> 01:27:04,423
+Why is he Donald Trump?
+
+1566
+01:27:07,670 --> 01:27:11,258
+I'm so sorry about that until you believe me, Mr. Harrington.
+
+1567
+01:27:12,440 --> 01:27:13,529
+Trumpcast.
+
+1568
+01:27:14,940 --> 01:27:15,710
+Let me tell you something.
+
+1569
+01:27:16,500 --> 01:27:19,157
+Mr. Harrington, I will fix this permanently.
+
+1570
+01:27:19,580 --> 01:27:20,735
+I'm going to get rid of Comcast.
+
+1571
+01:27:21,080 --> 01:27:22,256
+Comcast will not exist.
+
+1572
+01:27:22,560 --> 01:27:23,060
+Excuse me.
+
+1573
+01:27:23,240 --> 01:27:26,726
+Comcast will not exist when I'm done with it, I guarantee you.
+
+1574
+01:27:28,930 --> 01:27:29,634
+This is Trump.
+
+1575
+01:27:32,150 --> 01:27:33,337
+Yeah, I'm sorry, guys.
+
+1576
+01:27:35,650 --> 01:27:36,834
+I can't stream like this.
+
+1577
+01:27:38,820 --> 01:27:42,012
+You want to know how many frames I dropped over the course of that because of fucking Comcast?
+
+1578
+01:27:44,360 --> 01:27:44,860
+34,000.
+
+1579
+01:27:45,020 --> 01:27:47,724
+Sorry.
+
+1580
+01:27:51,450 --> 01:27:53,543
+Hopefully this weekend, maybe I can make it up to you guys.
+
+1581
+01:27:54,670 --> 01:27:55,170
+If I stream.
+
+1582
+01:27:56,070 --> 01:27:59,017
+Because this shit's got to go permanently.
+
+1583
+01:28:00,580 --> 01:28:01,298
+But thank you, everybody.
+
+1584
+01:28:01,360 --> 01:28:03,175
+There was a lot of fucking big donations tonight.
+
+1585
+01:28:03,840 --> 01:28:08,655
+And I'm sorry that the stream's technical quality may have been lower than it usually is.
+
+1586
+01:28:10,100 --> 01:28:12,656
+But thank you, just nonetheless, for hanging out anyways.
+
+1587
+01:28:13,200 --> 01:28:13,807
+You guys all rock.
+
+1588
+01:28:14,940 --> 01:28:15,790
+I'll see you guys tomorrow.
+
+1589
+01:28:16,700 --> 01:28:19,306
+I'll fucking hopefully figure this shit out and get it done.
+
+1590
+01:28:20,710 --> 01:28:22,581
+But in the meantime, take care, everybody.
+
+1591
+01:28:24,250 --> 01:28:27,215
+Thank you for hanging around for the hour and a half that I was at least able to stream 34,000 bits.
+
+1592
+01:28:36,150 --> 01:28:36,938
+That's a lot of frames.
+
+1593
+01:28:38,050 --> 01:28:38,550
+Yep.
+
+1594
+01:28:41,880 --> 01:28:43,634
+Yeah, and I said it earlier and I'll say it again.
+
+1595
+01:28:44,420 --> 01:28:48,400
+Could I just keep streaming at like a shitty fucking quality and like a bad bitrate and stuff?
+
+1596
+01:28:48,500 --> 01:28:49,366
+I don't want to do that.
+
+1597
+01:28:51,640 --> 01:28:53,199
+I don't want you guys to have to like deal with that.
+
+1598
+01:28:53,260 --> 01:28:55,685
+I want you guys to like be able to enjoy a clean stream.
+
+1599
+01:28:57,990 --> 01:29:00,147
+This game is worth another stream, to be honest.
+
+1600
+01:29:00,570 --> 01:29:02,141
+Yeah, I just... Yeah.
+
+1601
+01:29:03,470 --> 01:29:06,604
+If it works tomorrow, maybe I'll open up with this tomorrow and try some more actual battles.
+
+1602
+01:29:07,910 --> 01:29:08,850
+Or I'll do it this weekend.
+
+1603
+01:29:08,870 --> 01:29:10,905
+I'll give it another hour or two on stream this weekend, maybe.
+
+1604
+01:29:11,670 --> 01:29:12,769
+But goodnight, everybody.
+
+1605
+01:29:12,830 --> 01:29:17,166
+I apologize again for the internet issues.
+
+1606
+01:29:18,310 --> 01:29:18,877
+And take care.
+
+1607
+01:29:19,160 --> 01:29:19,770
+Have a good... Oh, ow!
+
+1608
+01:29:20,440 --> 01:29:20,800
+Take care.
+
+1609
+01:29:20,800 --> 01:29:21,550
+Have a good rest of your night, guys.
+
+1610
+01:29:22,360 --> 01:29:23,622
+Bye-bye.
+
+1611
+01:29:41,890 --> 01:29:42,390
+Thank you.
+
+1612
+01:30:16,190 --> 01:30:16,690
+you

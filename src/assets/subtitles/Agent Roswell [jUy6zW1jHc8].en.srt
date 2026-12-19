@@ -1,0 +1,3387 @@
+1
+00:00:03,960 --> 00:00:04,460
+Alright.
+
+2
+00:00:05,520 --> 00:00:07,609
+I want to get a controller for this one.
+
+3
+00:00:10,380 --> 00:00:12,382
+This seems like a controller game, so I'm going to use it.
+
+4
+00:00:19,290 --> 00:00:19,986
+Oh, the chopsticks.
+
+5
+00:00:20,170 --> 00:00:20,430
+Shit.
+
+6
+00:00:20,430 --> 00:00:20,930
+Yeah.
+
+7
+00:00:21,050 --> 00:00:21,734
+We'll do that later.
+
+8
+00:00:24,310 --> 00:00:25,129
+Don't let me forget that.
+
+9
+00:00:25,190 --> 00:00:25,530
+I'll do it.
+
+10
+00:00:25,530 --> 00:00:26,030
+I promise.
+
+11
+00:00:27,440 --> 00:00:27,940
+I can't right now.
+
+12
+00:00:27,960 --> 00:00:28,461
+I'm ready to go.
+
+13
+00:00:34,350 --> 00:00:35,709
+Make sure the audio's not loud.
+
+14
+00:00:35,770 --> 00:00:36,348
+Alright, let's go.
+
+15
+00:00:36,430 --> 00:00:39,090
+Okay.
+
+16
+00:00:39,110 --> 00:00:43,239
+I gotta change the... Do I have to change the title?
+
+17
+00:00:43,940 --> 00:00:44,581
+What's the title right now?
+
+18
+00:00:51,990 --> 00:00:52,997
+Being more considerate.
+
+19
+00:00:54,710 --> 00:00:55,435
+Oh, I think that's fine.
+
+20
+00:00:57,710 --> 00:00:58,331
+I'll do it, I promise.
+
+21
+00:01:06,710 --> 00:01:07,517
+Alright, hold on.
+
+22
+00:01:09,150 --> 00:01:10,497
+Uh, the game has to change, though.
+
+23
+00:01:13,010 --> 00:01:13,568
+Stream info.
+
+24
+00:01:13,630 --> 00:01:14,561
+Uh, alright.
+
+25
+00:01:15,310 --> 00:01:16,554
+This is gonna change to... Ros?
+
+26
+00:01:18,600 --> 00:01:19,485
+Roswell Agent?
+
+27
+00:01:22,360 --> 00:01:23,279
+Agent Roswell.
+
+28
+00:01:23,340 --> 00:01:23,840
+There it is.
+
+29
+00:01:24,080 --> 00:01:25,021
+That's the name of this game, right?
+
+30
+00:01:30,730 --> 00:01:31,230
+Yeah, okay.
+
+31
+00:01:31,470 --> 00:01:31,970
+Alright.
+
+32
+00:01:33,350 --> 00:01:33,850
+Coming back.
+
+33
+00:01:35,710 --> 00:01:36,689
+I can use chopsticks.
+
+34
+00:01:36,730 --> 00:01:37,170
+Yes, I can.
+
+35
+00:01:37,170 --> 00:01:43,290
+Uh, this is... Oh, there we go.
+
+36
+00:01:43,350 --> 00:01:43,850
+Okay.
+
+37
+00:01:48,770 --> 00:01:50,370
+I don't know how bad this audio is going to be.
+
+38
+00:01:50,410 --> 00:01:51,108
+I have no idea.
+
+39
+00:01:51,170 --> 00:01:55,480
+Okay, new game.
+
+40
+00:01:55,520 --> 00:01:59,449
+Does the controller even work?
+
+41
+00:02:03,820 --> 00:02:04,280
+Eight.
+
+42
+00:02:04,280 --> 00:02:04,700
+Okay, hold on.
+
+43
+00:02:04,700 --> 00:02:05,200
+Does this work?
+
+44
+00:02:11,760 --> 00:02:12,318
+No facecam?
+
+45
+00:02:12,380 --> 00:02:12,880
+You'll get it later.
+
+46
+00:02:24,310 --> 00:02:25,052
+Long drive 2?
+
+47
+00:02:27,840 --> 00:02:29,260
+Um, there's a car in this game.
+
+48
+00:02:29,280 --> 00:02:30,802
+I don't know if it's exactly what you think it is.
+
+49
+00:02:43,220 --> 00:02:43,861
+Going after the power?
+
+50
+00:02:56,760 --> 00:03:02,860
+Alright.
+
+51
+00:03:02,900 --> 00:03:03,763
+Am I moving this?
+
+52
+00:03:05,570 --> 00:03:06,171
+No, I don't think so.
+
+53
+00:03:16,100 --> 00:03:18,040
+Okay, there's a person over there.
+
+54
+00:03:18,060 --> 00:03:20,512
+Is this me?
+
+55
+00:03:22,000 --> 00:03:23,657
+Oh fuck, it's WASD.
+
+56
+00:03:23,900 --> 00:03:26,433
+Shit, I can't use the controller.
+
+57
+00:03:27,740 --> 00:03:28,759
+Power to the base is cutting out.
+
+58
+00:03:28,820 --> 00:03:31,560
+Take a Jeep to the electrical substation on the hill and check it out.
+
+59
+00:03:31,600 --> 00:03:35,359
+Okay, left shift is run.
+
+60
+00:03:35,540 --> 00:03:36,040
+Mouse look.
+
+61
+00:03:37,420 --> 00:03:38,928
+Change controls after prologue.
+
+62
+00:03:40,980 --> 00:03:41,790
+Pick up, activate.
+
+63
+00:03:41,810 --> 00:03:42,876
+I have a gun?
+
+64
+00:03:45,250 --> 00:03:47,176
+Jump and break, pick up, activate.
+
+65
+00:03:48,280 --> 00:03:48,878
+Fire weapon.
+
+66
+00:03:48,940 --> 00:03:56,118
+Okay.
+
+67
+00:03:57,120 --> 00:03:57,620
+Pick up.
+
+68
+00:04:00,500 --> 00:04:02,599
+Is this a first person shooter?
+
+69
+00:04:02,700 --> 00:04:04,279
+I thought this was like a third person game.
+
+70
+00:04:04,320 --> 00:04:07,573
+Okay, I need to get the Jeep.
+
+71
+00:04:09,380 --> 00:04:11,431
+Oh, first and th- You can switch?
+
+72
+00:04:13,120 --> 00:04:13,634
+Holy shit.
+
+73
+00:04:13,840 --> 00:04:14,685
+Okay, this is awesome.
+
+74
+00:04:17,320 --> 00:04:17,820
+Okay.
+
+75
+00:04:18,020 --> 00:04:19,192
+Zoom, unzoom, yeah.
+
+76
+00:04:19,900 --> 00:04:20,618
+Menu, mission.
+
+77
+00:04:20,700 --> 00:04:24,736
+Power to the base, cutting out, take a Jeep to the electrical substation on the hill.
+
+78
+00:04:25,780 --> 00:04:26,298
+Inventory.
+
+79
+00:04:26,360 --> 00:04:27,307
+Okay.
+
+80
+00:04:29,120 --> 00:04:29,772
+Change controls.
+
+81
+00:04:30,180 --> 00:04:32,185
+It's like weapon type, reload, scroll is weapon.
+
+82
+00:04:34,310 --> 00:04:35,181
+C is kick.
+
+83
+00:04:35,830 --> 00:04:36,605
+It's a kick.
+
+84
+00:04:36,850 --> 00:04:37,350
+Okay.
+
+85
+00:04:37,570 --> 00:04:38,070
+Roll.
+
+86
+00:04:42,270 --> 00:04:43,309
+Are these other- who are these people?
+
+87
+00:04:43,350 --> 00:04:45,275
+Did we work together?
+
+88
+00:04:47,160 --> 00:04:47,660
+melee?
+
+89
+00:04:50,430 --> 00:04:51,538
+Do I work with these people?
+
+90
+00:04:53,170 --> 00:04:53,688
+Grenade?
+
+91
+00:04:53,750 --> 00:04:58,270
+Are these enemies?
+
+92
+00:04:58,350 --> 00:04:59,669
+Or are these people that- I don't know.
+
+93
+00:04:59,730 --> 00:05:01,342
+I don't have grenades.
+
+94
+00:05:02,350 --> 00:05:02,914
+Grenade type?
+
+95
+00:05:05,550 --> 00:05:06,050
+Okay.
+
+96
+00:05:06,090 --> 00:05:06,652
+I need a Jeep.
+
+97
+00:05:10,730 --> 00:05:12,419
+These are like good guys, right?
+
+98
+00:05:12,520 --> 00:05:13,044
+We're on the same team?
+
+99
+00:05:14,920 --> 00:05:15,666
+I think we're on the same team.
+
+100
+00:05:17,420 --> 00:05:18,001
+Alright, I need a Jeep.
+
+101
+00:05:26,000 --> 00:05:26,500
+Where's her Jeep?
+
+102
+00:05:26,520 --> 00:05:28,772
+I can run faster than a car can drive, okay?
+
+103
+00:05:30,400 --> 00:05:30,922
+That's a Jeep?
+
+104
+00:05:35,500 --> 00:05:36,232
+This is not a Jeep.
+
+105
+00:05:36,700 --> 00:05:37,522
+Where's her Jeep?
+
+106
+00:05:46,240 --> 00:05:47,043
+Back at the tower?
+
+107
+00:05:51,740 --> 00:06:05,717
+Shit this is cheap right there Okay, I got a Jeep ladies and gentlemen plus one letter grade Okay, drive while driving use return to recover your vehicle of stuck
+
+108
+00:06:26,330 --> 00:06:28,477
+Drive to the electrical grid on the what?
+
+109
+00:06:32,270 --> 00:06:32,770
+Oh, it's over there.
+
+110
+00:06:38,830 --> 00:06:41,120
+Is there... Can I do... I can't do first person with this.
+
+111
+00:06:41,160 --> 00:06:45,770
+Alright, I got it.
+
+112
+00:06:50,720 --> 00:06:51,080
+Nice.
+
+113
+00:06:51,080 --> 00:06:51,580
+Okay, cool.
+
+114
+00:06:52,160 --> 00:06:53,860
+So, go in here and turn off the electricity?
+
+115
+00:06:53,880 --> 00:06:56,171
+Okay.
+
+116
+00:06:58,000 --> 00:06:58,500
+Activate.
+
+117
+00:06:58,600 --> 00:06:59,100
+Activated.
+
+118
+00:07:01,130 --> 00:07:01,630
+OW!
+
+119
+00:07:19,560 --> 00:07:20,664
+Can I kill it from here?
+
+120
+00:07:25,620 --> 00:07:26,424
+It's smoking!
+
+121
+00:07:27,770 --> 00:07:28,554
+Holy shit, it's an alien.
+
+122
+00:07:31,570 --> 00:07:32,070
+Oh god.
+
+123
+00:07:37,150 --> 00:07:38,349
+What am I supposed to do about this?
+
+124
+00:07:38,430 --> 00:07:44,158
+Okay, what's my task?
+
+125
+00:07:45,480 --> 00:07:46,081
+Oh shit, hold on.
+
+126
+00:07:53,570 --> 00:07:54,251
+He's running.
+
+127
+00:07:59,880 --> 00:08:00,380
+Okay.
+
+128
+00:08:00,620 --> 00:08:01,642
+Reset the circuit breaker.
+
+129
+00:08:05,690 --> 00:08:08,230
+Drive to that crash site and investigate wreckage.
+
+130
+00:08:08,290 --> 00:08:08,915
+What crash site?
+
+131
+00:08:10,710 --> 00:08:10,990
+Oh shit.
+
+132
+00:08:10,990 --> 00:08:11,490
+Alright, let's go.
+
+133
+00:08:17,370 --> 00:08:18,273
+They come in peace?
+
+134
+00:08:22,610 --> 00:08:23,268
+Oh, come on.
+
+135
+00:08:23,350 --> 00:08:26,990
+Alright.
+
+136
+00:08:27,050 --> 00:08:28,347
+It crashed over here?
+
+137
+00:08:28,570 --> 00:08:29,411
+I didn't even see it crash.
+
+138
+00:08:47,760 --> 00:08:48,759
+Let's get on the road, please.
+
+139
+00:08:48,800 --> 00:08:59,680
+I only have 30 bullets.
+
+140
+00:08:59,680 --> 00:09:00,180
+Is that bad?
+
+141
+00:09:00,240 --> 00:09:13,598
+Alright.
+
+142
+00:09:17,060 --> 00:09:18,260
+Check for survivors at the crash site.
+
+143
+00:09:18,260 --> 00:09:20,000
+Keep a lookout to the sky for more.
+
+144
+00:09:20,040 --> 00:09:24,710
+Alright, let's see if there's anybody here.
+
+145
+00:09:24,750 --> 00:09:28,530
+Anybody here?
+
+146
+00:09:28,550 --> 00:09:29,131
+LAPD, open up!
+
+147
+00:09:38,220 --> 00:09:38,580
+Uh, okay.
+
+148
+00:09:38,580 --> 00:09:39,602
+I don't know what's going on there, but...
+
+149
+00:09:44,770 --> 00:09:45,629
+There's nobody alive here.
+
+150
+00:09:45,690 --> 00:09:46,190
+Okay, whatever.
+
+151
+00:09:46,230 --> 00:09:47,190
+This is destroyed.
+
+152
+00:09:47,210 --> 00:09:48,096
+What about over here?
+
+153
+00:09:49,950 --> 00:09:50,977
+Are they, like, invading?
+
+154
+00:09:52,990 --> 00:09:53,893
+There's a shitload of them.
+
+155
+00:10:00,130 --> 00:10:00,510
+What the?
+
+156
+00:10:00,510 --> 00:10:01,010
+Okay.
+
+157
+00:10:03,430 --> 00:10:04,815
+What the fuck is happening?
+
+158
+00:10:08,990 --> 00:10:09,290
+Help!
+
+159
+00:10:09,290 --> 00:10:09,952
+Somebody help me!
+
+160
+00:10:16,430 --> 00:10:17,303
+I have no ammo left.
+
+161
+00:10:17,750 --> 00:10:18,491
+What the fuck?
+
+162
+00:10:27,340 --> 00:10:27,896
+What are they going to do?
+
+163
+00:10:28,040 --> 00:10:28,821
+They're going to cut into me.
+
+164
+00:10:46,500 --> 00:10:47,472
+Okay, what just happened?
+
+165
+00:10:48,080 --> 00:10:48,580
+What did they do?
+
+166
+00:10:48,660 --> 00:10:49,364
+What did they just do to me?
+
+167
+00:10:52,280 --> 00:10:53,805
+They turned the contrast up.
+
+168
+00:10:57,860 --> 00:11:04,789
+After first contact with the visitors in Roswell and the abduction of a military sergeant, a task force is created to deal with the possible threat of alien invaders.
+
+169
+00:11:05,470 --> 00:11:10,548
+That task force is known as BAIT, the Bureau for Alien Investigation and Termination.
+
+170
+00:11:11,210 --> 00:11:15,178
+As the son of the missing sergeant, you enroll to become an elite operative of the Bureau.
+
+171
+00:11:16,240 --> 00:11:26,089
+After the Apollo moon landings in July 1969, UFO activity spikes as reports and sightings are flooding in of the visitors returning, clearly in great numbers and strength.
+
+172
+00:11:27,150 --> 00:11:31,859
+Your job is to investigate these incidents and terminate anybody that's extraterrestrial.
+
+173
+00:11:32,460 --> 00:11:35,159
+While the Bureau creates a long-term strategy to deal with them.
+
+174
+00:11:35,280 --> 00:11:36,670
+You are Agent Roswell.
+
+175
+00:11:38,180 --> 00:11:38,680
+Okay.
+
+176
+00:11:41,720 --> 00:11:41,840
+Hello?
+
+177
+00:11:41,840 --> 00:11:42,340
+Hello?
+
+178
+00:11:44,590 --> 00:11:45,603
+Hello, Agent Roswell.
+
+179
+00:11:46,130 --> 00:11:47,364
+I'm Secretary Francis.
+
+180
+00:11:47,890 --> 00:11:49,503
+I hope your new office suits your needs.
+
+181
+00:11:50,330 --> 00:11:51,946
+UFO activity is on the rise.
+
+182
+00:11:52,390 --> 00:11:54,585
+You must investigate any reports you receive.
+
+183
+00:11:55,350 --> 00:11:57,137
+Please look at these on your computer terminal.
+
+184
+00:11:57,800 --> 00:11:58,474
+I'll be in touch.
+
+185
+00:11:58,780 --> 00:11:59,280
+Good luck.
+
+186
+00:12:01,000 --> 00:12:01,500
+Okay.
+
+187
+00:12:03,100 --> 00:12:03,600
+My computer.
+
+188
+00:12:04,120 --> 00:12:05,045
+Wait, what about the ballgame?
+
+189
+00:12:08,040 --> 00:12:12,326
+Welcome to a... What?
+
+190
+00:12:15,450 --> 00:12:16,257
+What the fuck?
+
+191
+00:12:17,750 --> 00:12:18,313
+This is spoilers.
+
+192
+00:12:19,400 --> 00:12:19,946
+No, exit.
+
+193
+00:12:21,200 --> 00:12:21,920
+Exit, that's spoilers.
+
+194
+00:12:21,920 --> 00:12:24,608
+I don't want to see those.
+
+195
+00:12:28,780 --> 00:12:31,214
+Farm 1, City 1, Desert 1, Pine Valley.
+
+196
+00:12:32,320 --> 00:12:32,960
+Side mission.
+
+197
+00:12:32,960 --> 00:12:34,431
+Alright, let's do City 1.
+
+198
+00:12:35,520 --> 00:12:38,508
+We've identified a group of radicals who call themselves CETA.
+
+199
+00:12:39,190 --> 00:12:41,065
+Supporters of extraterrestrial arrivals.
+
+200
+00:12:41,770 --> 00:12:44,987
+This group intends to contact or signal the aliens to land on Earth.
+
+201
+00:12:45,610 --> 00:12:48,967
+They believe they will bring about a new world order free from governments and capitalism.
+
+202
+00:12:49,630 --> 00:12:52,290
+They have been trying to rally support for their cause around the city.
+
+203
+00:12:52,310 --> 00:12:54,824
+They've also stolen sensitive documents from another agent.
+
+204
+00:12:55,970 --> 00:12:59,638
+Disband all CETA activity in the city and get back to the documents.
+
+205
+00:13:00,680 --> 00:13:01,180
+Okay.
+
+206
+00:13:05,620 --> 00:13:06,565
+It's a level creator?
+
+207
+00:13:09,480 --> 00:13:10,902
+So these people are working with the aliens.
+
+208
+00:13:18,210 --> 00:13:19,273
+Alright, I have a radar.
+
+209
+00:13:22,340 --> 00:13:25,242
+Get in your car stored in the underground car park.
+
+210
+00:13:34,690 --> 00:13:35,190
+Uh.
+
+211
+00:13:35,710 --> 00:13:36,210
+I can kick.
+
+212
+00:13:36,410 --> 00:13:37,588
+I can like fucking kick people.
+
+213
+00:13:37,710 --> 00:13:38,210
+I don't wanna.
+
+214
+00:13:39,850 --> 00:13:40,310
+Oh my god.
+
+215
+00:13:40,310 --> 00:13:40,810
+Put that down.
+
+216
+00:13:40,830 --> 00:13:41,330
+Put that down.
+
+217
+00:13:41,470 --> 00:13:41,950
+Put that down.
+
+218
+00:13:41,950 --> 00:13:42,629
+How do I put things away?
+
+219
+00:13:42,670 --> 00:13:44,224
+How do I put weapons away?
+
+220
+00:13:44,910 --> 00:13:45,654
+How do I put weapons away?
+
+221
+00:13:46,600 --> 00:13:47,308
+How do you put a weapon away?
+
+222
+00:13:48,480 --> 00:13:48,980
+I don't know.
+
+223
+00:13:52,430 --> 00:13:53,254
+Can I just take any car?
+
+224
+00:13:56,230 --> 00:13:57,249
+I can't just steal a car?
+
+225
+00:13:57,310 --> 00:13:57,983
+Yeah, I can.
+
+226
+00:13:58,350 --> 00:13:59,130
+What's wrong with this one?
+
+227
+00:13:59,130 --> 00:14:00,872
+Are they police?
+
+228
+00:14:06,740 --> 00:14:08,209
+I don't think that matters what car I take.
+
+229
+00:14:10,180 --> 00:14:11,279
+I'm absolutely taking the motorcycle.
+
+230
+00:14:11,360 --> 00:14:13,800
+There's no way I'm not taking this.
+
+231
+00:14:13,840 --> 00:14:14,658
+Okay.
+
+232
+00:14:14,740 --> 00:14:15,080
+Police.
+
+233
+00:14:15,080 --> 00:14:15,580
+I need to...
+
+234
+00:14:22,140 --> 00:14:23,082
+Stop, stop, stop it.
+
+235
+00:14:26,530 --> 00:14:27,123
+I need that bike.
+
+236
+00:14:27,430 --> 00:14:28,006
+I need the bike.
+
+237
+00:14:28,150 --> 00:14:28,650
+I need the bike.
+
+238
+00:14:28,670 --> 00:14:29,171
+I want the bike.
+
+239
+00:14:44,770 --> 00:14:46,809
+Oh, shit.
+
+240
+00:14:46,870 --> 00:14:47,370
+Oh, no.
+
+241
+00:14:47,730 --> 00:14:48,230
+Okay.
+
+242
+00:14:48,950 --> 00:14:49,775
+Can I get the motorcycle?
+
+243
+00:14:52,130 --> 00:14:52,630
+Shit.
+
+244
+00:14:53,430 --> 00:14:54,709
+Uh, I don't think- can I turn it around?
+
+245
+00:14:54,750 --> 00:14:59,055
+I don't think I can get it to turn.
+
+246
+00:15:03,480 --> 00:15:04,255
+Holy shit.
+
+247
+00:15:04,540 --> 00:15:05,527
+Oh my god, that was awful.
+
+248
+00:15:07,240 --> 00:15:07,740
+Where did she go?
+
+249
+00:15:07,800 --> 00:15:12,328
+Fuck you.
+
+250
+00:15:13,770 --> 00:15:14,270
+What?
+
+251
+00:15:14,610 --> 00:15:15,349
+It just disappears?
+
+252
+00:15:15,370 --> 00:15:17,636
+Alright, just give me- give me my car.
+
+253
+00:15:23,470 --> 00:15:24,459
+That's a gunshot.
+
+254
+00:15:25,770 --> 00:15:27,414
+Why am I kicking gunshots?
+
+255
+00:15:33,090 --> 00:15:35,233
+Why is like 30 people screaming?
+
+256
+00:15:39,640 --> 00:15:40,773
+Holy shit, what?
+
+257
+00:15:41,340 --> 00:15:43,176
+Oh my god, that's so much blood.
+
+258
+00:15:43,660 --> 00:15:44,912
+That was so much blood.
+
+259
+00:15:45,760 --> 00:15:47,833
+There's not that much blood inside of somebody.
+
+260
+00:15:48,980 --> 00:15:50,915
+Holy f- Oh my god.
+
+261
+00:15:51,560 --> 00:15:52,060
+Okay.
+
+262
+00:15:57,690 --> 00:15:58,190
+Can I eat?
+
+263
+00:15:59,270 --> 00:16:00,064
+How much does food cost?
+
+264
+00:16:00,390 --> 00:16:01,492
+How do I get under there?
+
+265
+00:16:11,810 --> 00:16:13,520
+That like, stalk scream.
+
+266
+00:16:15,330 --> 00:16:16,252
+How do I go underground?
+
+267
+00:16:23,290 --> 00:16:24,771
+No, don't- Is there like a subway?
+
+268
+00:16:35,480 --> 00:16:36,384
+How do I get underground?
+
+269
+00:16:40,020 --> 00:16:42,776
+This bus cannot figure out what's going on because the thing's in the way.
+
+270
+00:16:43,420 --> 00:16:44,089
+What are they doing?
+
+271
+00:16:44,130 --> 00:16:44,799
+Why are they fighting?
+
+272
+00:16:45,590 --> 00:16:46,691
+What is this guy doing?
+
+273
+00:17:03,470 --> 00:17:04,621
+Hit the eject button.
+
+274
+00:17:05,650 --> 00:17:06,955
+The guy ejected.
+
+275
+00:17:10,790 --> 00:17:13,154
+I'm going to steal this because this guy has no idea what's going on.
+
+276
+00:17:16,320 --> 00:17:17,173
+Alright, get out of the car.
+
+277
+00:17:17,600 --> 00:17:18,107
+Get out of the car.
+
+278
+00:17:18,960 --> 00:17:19,460
+That's enough.
+
+279
+00:17:20,100 --> 00:17:20,600
+Get out.
+
+280
+00:17:22,060 --> 00:17:22,576
+Get out of the car.
+
+281
+00:17:22,700 --> 00:17:26,127
+Um, what?
+
+282
+00:17:27,930 --> 00:17:28,605
+Where did you come from?
+
+283
+00:17:28,850 --> 00:17:29,772
+You spawned as...
+
+284
+00:17:34,000 --> 00:17:34,500
+What?
+
+285
+00:17:51,740 --> 00:17:53,683
+Why is your car so much more armor?
+
+286
+00:18:11,460 --> 00:18:12,613
+Alright, I'm playing the game.
+
+287
+00:18:13,200 --> 00:18:14,086
+I hear a helicopter.
+
+288
+00:18:16,180 --> 00:18:22,729
+Why is there a hel- Why is this game Grand Theft Auto?
+
+289
+00:18:23,250 --> 00:18:28,175
+This just became a really just low-grade Grand Theft Auto.
+
+290
+00:18:32,300 --> 00:18:34,500
+Okay, well, I'm just- I don't know where this thing is.
+
+291
+00:18:34,540 --> 00:18:36,839
+I don't know how to get to the underground lair.
+
+292
+00:18:36,960 --> 00:18:37,562
+I have no idea.
+
+293
+00:18:40,230 --> 00:18:41,573
+What's- now he's- now there's a problem.
+
+294
+00:18:50,650 --> 00:18:51,238
+Oh god.
+
+295
+00:18:52,130 --> 00:18:53,046
+What is he doing?
+
+296
+00:18:53,250 --> 00:18:53,750
+Okay.
+
+297
+00:18:57,140 --> 00:18:58,366
+Where- I need to get this car.
+
+298
+00:19:00,960 --> 00:19:01,460
+WHAT?!
+
+299
+00:19:02,640 --> 00:19:03,140
+No!
+
+300
+00:19:03,340 --> 00:19:04,333
+It's not in this game!
+
+301
+00:19:04,860 --> 00:19:05,913
+It's impossible!
+
+302
+00:19:06,480 --> 00:19:07,711
+It's literally impossible!
+
+303
+00:19:08,640 --> 00:19:09,258
+It's impossible.
+
+304
+00:19:09,320 --> 00:19:10,379
+Are you serious?
+
+305
+00:19:10,420 --> 00:19:17,489
+You've got to be kidding me.
+
+306
+00:19:17,930 --> 00:19:25,349
+This is the same person?
+
+307
+00:19:25,910 --> 00:19:26,456
+I don't know.
+
+308
+00:19:27,810 --> 00:19:29,092
+Why did you put this in here?
+
+309
+00:19:34,780 --> 00:19:35,897
+I can't fucking believe it.
+
+310
+00:19:36,060 --> 00:19:37,104
+I am shocked right now.
+
+311
+00:19:38,910 --> 00:19:40,697
+It's something that felt real familiar, I'll be honest.
+
+312
+00:19:44,010 --> 00:19:44,510
+I want the bike.
+
+313
+00:19:44,530 --> 00:19:45,651
+I want the bike.
+
+314
+00:19:53,780 --> 00:19:54,798
+Is that actually in the game?
+
+315
+00:19:54,920 --> 00:19:55,656
+Yeah, it is.
+
+316
+00:19:55,860 --> 00:19:57,540
+What is that guy just... Why is that guy floating around?
+
+317
+00:19:57,560 --> 00:20:04,750
+You cannot ride bikes.
+
+318
+00:20:13,270 --> 00:20:13,849
+It's down there.
+
+319
+00:20:13,870 --> 00:20:14,370
+Okay.
+
+320
+00:20:18,160 --> 00:20:19,451
+If you guys don't know why, I just freaked out.
+
+321
+00:20:20,600 --> 00:20:21,969
+That's in Grab That Auto 5.
+
+322
+00:20:23,600 --> 00:20:24,573
+It's an old video I made.
+
+323
+00:20:25,100 --> 00:20:26,835
+We played a bunch of shitty GTA clones.
+
+324
+00:20:27,460 --> 00:20:30,425
+And that song appeared in like four or five of them in a row.
+
+325
+00:20:33,690 --> 00:20:34,851
+Oh, that's shocking to see that.
+
+326
+00:20:42,640 --> 00:20:43,140
+I've seen what happens.
+
+327
+00:20:43,140 --> 00:20:46,825
+Alright, so where's my car?
+
+328
+00:20:51,010 --> 00:20:51,860
+Yeah, like five years ago.
+
+329
+00:20:52,710 --> 00:20:54,055
+Alright, what the fuck?
+
+330
+00:20:58,030 --> 00:20:59,433
+I can't fucking believe it.
+
+331
+00:21:03,260 --> 00:21:04,126
+What does it want me to do?
+
+332
+00:21:06,340 --> 00:21:08,397
+Get in your car in the underground car park.
+
+333
+00:21:08,780 --> 00:21:09,421
+Where is my car?
+
+334
+00:21:14,950 --> 00:21:15,650
+Oh, it's- is that it?
+
+335
+00:21:15,650 --> 00:21:19,755
+Yeah, I did not just put a- that's not my car.
+
+336
+00:21:37,410 --> 00:21:39,733
+Oh, destroy three protest rally trucks.
+
+337
+00:21:58,380 --> 00:22:01,257
+So these are the people that want the aliens to take over.
+
+338
+00:22:01,720 --> 00:22:02,885
+Is that what I'm understanding?
+
+339
+00:22:06,020 --> 00:22:07,513
+My fucking right ear hurts.
+
+340
+00:22:08,240 --> 00:22:08,740
+Ow.
+
+341
+00:22:09,610 --> 00:22:10,110
+Ow.
+
+342
+00:22:11,950 --> 00:22:12,601
+What the fuck?
+
+343
+00:22:13,130 --> 00:22:14,238
+Wait, why do I have this?
+
+344
+00:22:16,050 --> 00:22:17,191
+Oh my god.
+
+345
+00:22:24,380 --> 00:22:26,143
+Why is all of a sudden it's a James Bond car?
+
+346
+00:22:36,760 --> 00:22:37,445
+What is it saying?
+
+347
+00:22:39,480 --> 00:22:40,166
+Abduct me.
+
+348
+00:22:41,960 --> 00:22:43,177
+Aliens, come in peace.
+
+349
+00:22:43,400 --> 00:22:43,941
+Abduct me.
+
+350
+00:22:51,750 --> 00:22:53,523
+No, I put- I don't want this- I don't want to put that out.
+
+351
+00:22:54,450 --> 00:22:55,196
+I want to read the signs.
+
+352
+00:22:57,090 --> 00:22:57,711
+What does it say?
+
+353
+00:23:01,460 --> 00:23:02,850
+Extraterrestrials are here.
+
+354
+00:23:04,160 --> 00:23:04,802
+Welcome to Earth.
+
+355
+00:23:10,540 --> 00:23:11,040
+I love UFOs.
+
+356
+00:23:12,110 --> 00:23:13,665
+I mean, they're not doing anything wrong.
+
+357
+00:23:14,230 --> 00:23:15,676
+Like, what's illegal about this?
+
+358
+00:23:18,870 --> 00:23:20,211
+The aliens are attacking.
+
+359
+00:23:27,880 --> 00:23:28,543
+Beam me up.
+
+360
+00:23:32,600 --> 00:23:32,980
+How do I do?
+
+361
+00:23:32,980 --> 00:23:35,339
+I have to destroy these?
+
+362
+00:23:35,420 --> 00:23:41,787
+Where's my car?
+
+363
+00:23:45,090 --> 00:23:45,918
+Beam me up.
+
+364
+00:23:47,070 --> 00:23:47,953
+What are you looking at?
+
+365
+00:23:53,490 --> 00:23:54,634
+Things were different in the 50s.
+
+366
+00:23:59,050 --> 00:24:00,739
+Do I need to knock out their truck?
+
+367
+00:24:02,810 --> 00:24:03,310
+Did I do it?
+
+368
+00:24:11,860 --> 00:24:12,599
+Abduct me now.
+
+369
+00:24:12,640 --> 00:24:17,307
+I mean, look, if somebody wanted the aliens to abduct him, I can't tell you not to do that.
+
+370
+00:24:19,210 --> 00:24:20,291
+Do they want to take over Earth?
+
+371
+00:24:31,260 --> 00:24:33,181
+You have the- Oh yeah, right.
+
+372
+00:24:44,670 --> 00:24:48,837
+Uh... Did that do anything?
+
+373
+00:24:56,230 --> 00:24:56,972
+Okay, I think I did it.
+
+374
+00:25:00,960 --> 00:25:01,460
+Alright, watch out.
+
+375
+00:25:01,480 --> 00:25:01,980
+Get out of the way.
+
+376
+00:25:02,250 --> 00:25:11,846
+I mean, do we know the motive?
+
+377
+00:25:13,910 --> 00:25:16,579
+The briefing that we got said that they want the aliens to take over.
+
+378
+00:25:16,800 --> 00:25:19,476
+And they want to, like, kill everybody and abduct everybody.
+
+379
+00:25:20,120 --> 00:25:21,062
+That's what we're understanding?
+
+380
+00:25:30,360 --> 00:25:31,502
+Little green men are cool.
+
+381
+00:25:34,990 --> 00:25:41,779
+This is like people ju- This is- I don't see anything going on that's wrong.
+
+382
+00:25:58,980 --> 00:26:00,304
+I want to watch out.
+
+383
+00:26:05,080 --> 00:26:06,223
+Little sus men.
+
+384
+00:26:09,230 --> 00:26:10,269
+Put the cars in the ocean?
+
+385
+00:26:10,350 --> 00:26:10,850
+Yeah.
+
+386
+00:26:23,690 --> 00:26:25,089
+You're supposed to be wrong.
+
+387
+00:26:25,190 --> 00:26:25,932
+That's what's wrong.
+
+388
+00:26:29,120 --> 00:26:33,800
+Move, move, move out of the way.
+
+389
+00:26:33,800 --> 00:26:34,300
+Oh, boy.
+
+390
+00:26:37,100 --> 00:26:38,503
+This would be a great time for you to move out of the way.
+
+391
+00:26:41,250 --> 00:26:42,088
+Move out of the way.
+
+392
+00:26:42,170 --> 00:26:42,570
+Good.
+
+393
+00:26:42,570 --> 00:26:43,070
+Alright.
+
+394
+00:26:44,430 --> 00:26:45,781
+You're going to soft walk yourself?
+
+395
+00:26:46,850 --> 00:26:47,539
+I don't think I am.
+
+396
+00:26:48,450 --> 00:26:49,511
+This is going right into the ocean.
+
+397
+00:26:55,940 --> 00:26:56,440
+It's stuck?
+
+398
+00:26:56,500 --> 00:26:59,786
+Okay, I think I have to... I have to ditch both cars.
+
+399
+00:27:01,850 --> 00:27:02,350
+Oh, fuck.
+
+400
+00:27:02,370 --> 00:27:02,870
+Hold on.
+
+401
+00:27:11,590 --> 00:27:12,333
+Is there an invisible wall?
+
+402
+00:27:13,900 --> 00:27:14,400
+Oh, alright.
+
+403
+00:27:28,570 --> 00:27:29,397
+What happened to this person?
+
+404
+00:27:30,850 --> 00:27:31,350
+Watch out!
+
+405
+00:27:41,690 --> 00:27:44,554
+Why are there just people lying on the ground, like, ran over?
+
+406
+00:28:00,010 --> 00:28:01,146
+Why am I driving the taxi?
+
+407
+00:28:01,390 --> 00:28:01,750
+I don't know.
+
+408
+00:28:01,750 --> 00:28:03,189
+Because it was available.
+
+409
+00:28:03,250 --> 00:28:03,750
+Okay.
+
+410
+00:28:19,280 --> 00:28:23,549
+Move this out of the way.
+
+411
+00:28:28,400 --> 00:28:28,640
+What?
+
+412
+00:28:28,640 --> 00:28:29,120
+Did I?
+
+413
+00:28:29,120 --> 00:28:29,620
+Did I?
+
+414
+00:28:29,760 --> 00:28:31,006
+Is that the mission complete music?
+
+415
+00:28:34,080 --> 00:28:34,638
+I can't tell.
+
+416
+00:28:34,700 --> 00:28:37,840
+No, no.
+
+417
+00:28:37,840 --> 00:28:39,159
+Okay, it's regular music.
+
+418
+00:28:39,220 --> 00:28:40,022
+Okay.
+
+419
+00:28:46,260 --> 00:28:46,863
+I have to destroy it.
+
+420
+00:28:50,120 --> 00:28:51,062
+I want to get some more info here.
+
+421
+00:28:59,060 --> 00:28:59,718
+Oh my god.
+
+422
+00:28:59,800 --> 00:29:03,897
+Alright, I'm good.
+
+423
+00:29:04,680 --> 00:29:08,943
+Shut down the illegal pirate radio broadcasters attempting to signal the aliens.
+
+424
+00:29:17,190 --> 00:29:19,169
+People are just trying to signal the aliens?
+
+425
+00:29:19,230 --> 00:29:20,856
+Have the aliens attacked yet?
+
+426
+00:29:24,950 --> 00:29:27,305
+I need to understand more of what's going on.
+
+427
+00:29:28,030 --> 00:29:29,310
+Have the aliens attacked yet?
+
+428
+00:29:29,330 --> 00:29:32,108
+They have?
+
+429
+00:29:32,350 --> 00:29:32,930
+At the start of the game.
+
+430
+00:29:32,930 --> 00:29:34,117
+Did they attack like a city?
+
+431
+00:29:36,390 --> 00:29:37,844
+They literally killed your father.
+
+432
+00:29:38,510 --> 00:29:39,010
+Oh, okay.
+
+433
+00:29:49,020 --> 00:29:50,073
+What the fuck was that?
+
+434
+00:29:50,700 --> 00:29:51,200
+Hey!
+
+435
+00:29:53,320 --> 00:29:54,081
+Who's shooting at me?
+
+436
+00:29:59,190 --> 00:30:03,116
+Oh wait, that- What the fuck?
+
+437
+00:30:11,950 --> 00:30:12,984
+This is the radio tower.
+
+438
+00:30:13,390 --> 00:30:14,732
+So they're trying to signal the aliens.
+
+439
+00:30:19,720 --> 00:30:20,473
+My fucking head.
+
+440
+00:30:20,920 --> 00:30:21,581
+That was so loud.
+
+441
+00:30:28,610 --> 00:30:29,155
+Is it fall damage?
+
+442
+00:30:30,650 --> 00:30:31,150
+Yep.
+
+443
+00:30:33,370 --> 00:30:33,870
+Watch out.
+
+444
+00:30:44,260 --> 00:30:45,843
+I swear to god you walk faster than driving.
+
+445
+00:30:50,190 --> 00:30:51,772
+I kind of want a skateboard or something too though.
+
+446
+00:30:58,160 --> 00:30:58,852
+I did not want to do that.
+
+447
+00:30:59,340 --> 00:31:00,201
+Can I not take the skateboard?
+
+448
+00:31:10,430 --> 00:31:11,753
+So where are the aliens now?
+
+449
+00:31:19,870 --> 00:31:21,172
+Alright, get up here.
+
+450
+00:31:32,150 --> 00:31:36,140
+Are they going to shoot me?
+
+451
+00:31:36,180 --> 00:31:36,280
+Yep.
+
+452
+00:31:36,280 --> 00:31:40,185
+He's trying to shoot me.
+
+453
+00:31:55,360 --> 00:31:56,091
+How do you dodge, Roel?
+
+454
+00:31:56,680 --> 00:31:57,320
+Oh, that's how you dodge.
+
+455
+00:31:57,320 --> 00:31:57,820
+Okay.
+
+456
+00:32:03,800 --> 00:32:04,959
+I shot him in the fucking head!
+
+457
+00:32:05,020 --> 00:32:15,133
+I... So it's like... Is there anybody up here?
+
+458
+00:32:24,910 --> 00:32:29,775
+I don't even know how to react to this game.
+
+459
+00:32:34,520 --> 00:32:35,059
+Uh-oh.
+
+460
+00:32:35,100 --> 00:32:36,459
+Ultimate fall joke incoming.
+
+461
+00:32:36,560 --> 00:32:37,060
+I saw it.
+
+462
+00:32:37,120 --> 00:32:37,620
+I saw it.
+
+463
+00:32:37,820 --> 00:32:38,339
+Do you think I'll die?
+
+464
+00:32:38,380 --> 00:32:40,046
+What do you think?
+
+465
+00:32:41,110 --> 00:32:42,132
+Is this a fall that will kill me?
+
+466
+00:32:49,670 --> 00:32:50,796
+Nope.
+
+467
+00:32:53,510 --> 00:32:54,079
+Okay, we're fine.
+
+468
+00:32:54,120 --> 00:33:01,500
+Alright, there's a guy on the roof, though.
+
+469
+00:33:01,500 --> 00:33:02,000
+I have to be aware.
+
+470
+00:33:04,730 --> 00:33:06,897
+And if he shoots me once, I'm dead.
+
+471
+00:33:11,230 --> 00:33:13,368
+This thing is giving me, like, anxiety.
+
+472
+00:33:13,590 --> 00:33:14,770
+I don't like how close it's getting.
+
+473
+00:33:14,770 --> 00:33:15,890
+I don't like how weird it's acting.
+
+474
+00:33:15,910 --> 00:33:20,089
+Alright.
+
+475
+00:33:20,210 --> 00:33:20,690
+Can I aggro?
+
+476
+00:33:20,690 --> 00:33:26,980
+God damn it.
+
+477
+00:33:27,000 --> 00:33:28,042
+He's gonna shoot me once and I'm gonna die.
+
+478
+00:33:36,220 --> 00:33:36,895
+You're up even higher.
+
+479
+00:33:37,120 --> 00:33:37,620
+Wait.
+
+480
+00:33:40,620 --> 00:33:40,980
+Where are you?
+
+481
+00:33:40,980 --> 00:33:41,719
+Are you just sitting right there?
+
+482
+00:33:41,740 --> 00:33:55,130
+Okay.
+
+483
+00:33:55,810 --> 00:33:56,310
+I did it.
+
+484
+00:33:58,250 --> 00:33:59,227
+You've regen health over time.
+
+485
+00:33:59,430 --> 00:34:00,270
+Don't stand too close to this.
+
+486
+00:34:00,270 --> 00:34:01,380
+It's going to explode and kill me.
+
+487
+00:34:02,410 --> 00:34:02,750
+Alright.
+
+488
+00:34:02,750 --> 00:34:04,285
+I'm on the rooftops.
+
+489
+00:34:04,850 --> 00:34:06,622
+The aliens don't have any more broadcasting equipment.
+
+490
+00:34:07,770 --> 00:34:09,219
+I stole secret files from Bait.
+
+491
+00:34:09,320 --> 00:34:09,890
+Retrieve them.
+
+492
+00:34:10,420 --> 00:34:12,578
+There's an activity in the industrial district.
+
+493
+00:34:12,820 --> 00:34:14,127
+Check the garages and roofs.
+
+494
+00:34:16,380 --> 00:34:17,141
+Where are the aliens?
+
+495
+00:34:28,260 --> 00:34:29,152
+You're the alien.
+
+496
+00:34:29,720 --> 00:34:30,322
+Where are they?
+
+497
+00:34:37,740 --> 00:34:38,386
+That's heavy bass.
+
+498
+00:34:40,040 --> 00:34:40,901
+I like the heavy bass.
+
+499
+00:34:53,250 --> 00:34:53,912
+What else you got?
+
+500
+00:34:58,770 --> 00:34:59,358
+Alright.
+
+501
+00:35:00,230 --> 00:35:00,750
+I like it.
+
+502
+00:35:14,280 --> 00:35:16,063
+This feels very iPad gamey.
+
+503
+00:35:19,990 --> 00:35:21,018
+No, this is not porn music.
+
+504
+00:35:22,430 --> 00:35:23,913
+This is... Watch out.
+
+505
+00:35:33,010 --> 00:35:35,129
+To me, this is first name, last name.
+
+506
+00:35:35,210 --> 00:35:37,839
+Dev on App Store.
+
+507
+00:35:41,250 --> 00:35:44,989
+It's not, you know, not like, oh, like, uh... Firestuff Studios!
+
+508
+00:35:45,110 --> 00:35:45,610
+Nope.
+
+509
+00:35:50,590 --> 00:35:52,582
+This is first name, last name dev on the App Store.
+
+510
+00:35:54,030 --> 00:35:56,152
+Alright, so I have to stop them from... Alright, let's stop them.
+
+511
+00:36:02,860 --> 00:36:03,372
+Alright, there's one.
+
+512
+00:36:03,740 --> 00:36:04,160
+How many people?
+
+513
+00:36:04,160 --> 00:36:06,308
+Do I have to get... This is not good.
+
+514
+00:36:09,700 --> 00:36:10,200
+Wait, recover.
+
+515
+00:36:21,630 --> 00:36:24,074
+Um... You're under arrest!
+
+516
+00:36:28,240 --> 00:36:29,992
+Can I land on him?
+
+517
+00:36:31,140 --> 00:36:31,659
+Please do.
+
+518
+00:36:31,680 --> 00:36:32,461
+I got him.
+
+519
+00:36:47,140 --> 00:36:47,654
+Oh, it hurts.
+
+520
+00:36:47,900 --> 00:36:48,483
+Alright, hold on.
+
+521
+00:36:50,050 --> 00:36:50,658
+What's the goal?
+
+522
+00:36:51,610 --> 00:36:53,448
+Okay, alright, alright, alright.
+
+523
+00:36:53,670 --> 00:36:54,852
+I gotta get the boxes full of files.
+
+524
+00:37:04,690 --> 00:37:05,233
+Files in here.
+
+525
+00:37:08,750 --> 00:37:09,250
+What?
+
+526
+00:37:19,700 --> 00:37:20,160
+Okay.
+
+527
+00:37:20,160 --> 00:37:20,400
+Got it.
+
+528
+00:37:20,400 --> 00:37:22,050
+What else?
+
+529
+00:37:22,050 --> 00:37:22,615
+There's files.
+
+530
+00:37:24,330 --> 00:37:24,887
+What was even in here?
+
+531
+00:37:24,970 --> 00:37:29,765
+Is that gonna explode?
+
+532
+00:37:31,270 --> 00:37:31,949
+Of course it is.
+
+533
+00:37:31,970 --> 00:37:33,505
+Okay.
+
+534
+00:37:33,970 --> 00:37:34,470
+No files?
+
+535
+00:37:34,550 --> 00:37:37,833
+Where are these files?
+
+536
+00:37:46,200 --> 00:37:46,882
+There's nothing even in here.
+
+537
+00:37:49,610 --> 00:37:50,898
+Check the garages and the roofs.
+
+538
+00:37:52,670 --> 00:37:53,170
+Dude.
+
+539
+00:37:55,110 --> 00:37:56,324
+This is literally Saints Row.
+
+540
+00:37:56,810 --> 00:37:59,478
+I should literally play Saints Row on stream.
+
+541
+00:37:59,960 --> 00:38:00,460
+Don't you think?
+
+542
+00:38:03,040 --> 00:38:04,382
+I should literally play Saints Row.
+
+543
+00:38:08,950 --> 00:38:09,912
+Any of these other ones open?
+
+544
+00:38:17,070 --> 00:38:17,837
+Only like first two.
+
+545
+00:38:19,330 --> 00:38:20,389
+Yeah, I play like Saints Row 2.
+
+546
+00:38:20,450 --> 00:38:28,099
+I'm out of bullets.
+
+547
+00:38:29,120 --> 00:38:29,659
+Okay, we're fine.
+
+548
+00:38:29,680 --> 00:38:31,119
+Give me that gun.
+
+549
+00:38:31,160 --> 00:38:33,283
+Give me that gun!
+
+550
+00:38:47,750 --> 00:38:48,910
+There's a shitload of people up there.
+
+551
+00:38:48,930 --> 00:39:00,265
+Give me that gun.
+
+552
+00:39:04,260 --> 00:39:05,964
+Can I not pick it up?
+
+553
+00:39:12,320 --> 00:39:16,693
+Please fall off so I don't have to... I gotta get up there.
+
+554
+00:39:19,040 --> 00:39:20,428
+I don't even know how many files I have to find.
+
+555
+00:39:22,660 --> 00:39:23,325
+Oh, shit, there we go.
+
+556
+00:39:25,280 --> 00:39:25,859
+Okay, how many more?
+
+557
+00:39:25,900 --> 00:39:27,159
+Recovered a box.
+
+558
+00:39:27,240 --> 00:39:29,139
+I think there's one or two more, maybe?
+
+559
+00:39:29,200 --> 00:39:31,660
+Play two, three, and four.
+
+560
+00:39:31,680 --> 00:39:32,762
+I at least want to do two and three.
+
+561
+00:39:36,190 --> 00:39:37,011
+Absolutely, without doubt.
+
+562
+00:39:53,870 --> 00:39:55,097
+How was I supposed to do that?
+
+563
+00:39:57,310 --> 00:39:58,605
+How was I ever supposed to do that?
+
+564
+00:39:59,010 --> 00:39:59,569
+Are you serious?
+
+565
+00:39:59,590 --> 00:40:14,590
+I don't even... No missions yet?
+
+566
+00:40:16,640 --> 00:40:17,337
+Oh, fuck off.
+
+567
+00:40:17,480 --> 00:40:17,780
+Really?
+
+568
+00:40:17,780 --> 00:40:21,685
+Oh, what?
+
+569
+00:40:26,290 --> 00:40:27,469
+I want to see the aliens.
+
+570
+00:40:27,550 --> 00:40:32,720
+Alright, no fucking around.
+
+571
+00:40:32,760 --> 00:40:33,338
+I'm doing this quick.
+
+572
+00:40:33,400 --> 00:40:34,058
+I want to see aliens.
+
+573
+00:40:34,120 --> 00:40:35,310
+Yeah, no more fucking around.
+
+574
+00:40:35,310 --> 00:40:37,548
+We're keeping this on.
+
+575
+00:40:37,730 --> 00:40:39,592
+I'm trying to not take one point of damage.
+
+576
+00:41:00,440 --> 00:41:15,120
+I can't believe this is gonna be... That guy just fucked everything up.
+
+577
+00:41:21,160 --> 00:41:23,462
+He's got tire marks all over his butt, okay.
+
+578
+00:41:31,950 --> 00:41:32,450
+Can't fire?
+
+579
+00:41:33,350 --> 00:41:33,720
+Can't shoot.
+
+580
+00:41:33,720 --> 00:41:38,320
+I thought the car had guns.
+
+581
+00:41:38,340 --> 00:41:40,523
+Did I...
+
+582
+00:42:01,300 --> 00:42:02,742
+Okay, I'm stuck under here.
+
+583
+00:42:07,670 --> 00:42:08,709
+Get the fuck out of here!
+
+584
+00:42:08,770 --> 00:42:11,645
+I think he crushed his head.
+
+585
+00:42:12,570 --> 00:42:13,070
+Jesus.
+
+586
+00:42:14,910 --> 00:42:15,996
+Why do I have a sniper?
+
+587
+00:42:18,730 --> 00:42:20,219
+Where did I get a sniper rifle from?
+
+588
+00:42:20,320 --> 00:42:27,119
+How are you still alive?
+
+589
+00:42:27,320 --> 00:42:28,221
+I don't understand.
+
+590
+00:42:49,990 --> 00:42:50,490
+Okay.
+
+591
+00:42:51,830 --> 00:42:53,520
+Somebody said this game sucks.
+
+592
+00:42:55,110 --> 00:42:57,730
+Don't, we can't review the game until we get to see the aliens.
+
+593
+00:42:57,770 --> 00:43:02,023
+Don't you, I can't review it until we see aliens on the screen.
+
+594
+00:43:04,410 --> 00:43:05,528
+Hold off your judgments.
+
+595
+00:43:05,650 --> 00:43:06,150
+Hold them now.
+
+596
+00:43:10,430 --> 00:43:10,950
+Oh, come on.
+
+597
+00:43:23,840 --> 00:43:25,979
+This weapon sucks absolute fucking ass.
+
+598
+00:43:26,060 --> 00:43:26,722
+Are you kidding me?
+
+599
+00:43:30,130 --> 00:43:30,697
+What just happened?
+
+600
+00:43:31,690 --> 00:43:32,673
+Somebody's car exploded.
+
+601
+00:43:38,770 --> 00:43:39,270
+What?
+
+602
+00:43:40,550 --> 00:43:41,663
+What is this head lean?
+
+603
+00:43:42,330 --> 00:43:43,349
+I shot him right in the head.
+
+604
+00:43:43,390 --> 00:43:48,470
+Throw a grenade?
+
+605
+00:43:48,530 --> 00:43:49,952
+I don't have any grenades.
+
+606
+00:43:56,620 --> 00:43:57,120
+Fuck you!
+
+607
+00:43:57,720 --> 00:43:59,838
+God damn it!
+
+608
+00:44:00,060 --> 00:44:00,638
+He's gonna kill me.
+
+609
+00:44:00,720 --> 00:44:01,230
+He's gonna kill me.
+
+610
+00:44:01,250 --> 00:44:01,750
+It's over.
+
+611
+00:44:10,070 --> 00:44:10,731
+This sucks!
+
+612
+00:44:15,920 --> 00:44:16,565
+What the fuck?
+
+613
+00:44:18,380 --> 00:44:18,880
+How?
+
+614
+00:44:18,940 --> 00:44:20,779
+He's inside of the thing!
+
+615
+00:44:20,880 --> 00:44:22,321
+He's inside?
+
+616
+00:44:33,310 --> 00:44:34,389
+Jeremiah, I don't think there's gonna be aliens.
+
+617
+00:44:34,430 --> 00:44:35,209
+There's gonna be aliens!
+
+618
+00:44:35,230 --> 00:44:35,610
+You have to wait.
+
+619
+00:44:35,610 --> 00:44:42,610
+I have a sniper rifle.
+
+620
+00:44:42,610 --> 00:44:44,240
+I'm just gonna snipe from, like, another building.
+
+621
+00:44:45,830 --> 00:44:46,330
+Yeah.
+
+622
+00:44:46,650 --> 00:44:47,819
+I'm just sniping from another building.
+
+623
+00:44:49,150 --> 00:44:50,191
+I'm climbing up and I'm gonna snipe.
+
+624
+00:44:59,800 --> 00:45:00,476
+Did you pay for this?
+
+625
+00:45:00,660 --> 00:45:01,383
+I- Yes, I did.
+
+626
+00:45:05,220 --> 00:45:06,766
+I think it's... I think it could be fun.
+
+627
+00:45:07,870 --> 00:45:08,978
+We have to get out of this segment.
+
+628
+00:45:10,750 --> 00:45:11,150
+Trust me.
+
+629
+00:45:11,150 --> 00:45:11,650
+You gotta trust.
+
+630
+00:45:13,510 --> 00:45:15,570
+It's hard... Okay, this is really hard to drive.
+
+631
+00:45:15,610 --> 00:45:16,929
+It just skids around all over the place.
+
+632
+00:45:17,030 --> 00:45:17,290
+Why?
+
+633
+00:45:17,290 --> 00:45:18,109
+Is the handbrake on?
+
+634
+00:45:18,150 --> 00:45:21,895
+I would not be driving it like this.
+
+635
+00:45:34,270 --> 00:45:35,669
+Okay, I gotta climb up somewhere.
+
+636
+00:45:35,710 --> 00:45:38,068
+I want a good view.
+
+637
+00:45:38,290 --> 00:45:53,290
+Let's get off.
+
+638
+00:45:55,440 --> 00:46:04,051
+There's only one guy up here.
+
+639
+00:46:26,220 --> 00:46:30,209
+I shot him in the head!
+
+640
+00:46:30,830 --> 00:46:34,449
+I shot him in his head!
+
+641
+00:46:34,570 --> 00:46:45,244
+In his head!
+
+642
+00:46:55,650 --> 00:46:56,169
+Oh my god.
+
+643
+00:46:56,210 --> 00:47:07,458
+Give me the sniper.
+
+644
+00:47:10,180 --> 00:47:10,680
+Sniper!
+
+645
+00:47:11,760 --> 00:47:13,469
+Give me the fucking sniper rifle!
+
+646
+00:47:13,570 --> 00:47:14,151
+Which one is it?
+
+647
+00:47:43,790 --> 00:47:48,358
+Give me this weapon.
+
+648
+00:47:49,640 --> 00:47:52,143
+Okay, shooting people in the head doesn't matter.
+
+649
+00:48:04,280 --> 00:48:09,635
+Okay, good.
+
+650
+00:48:11,400 --> 00:48:12,520
+Now, are there plans up here?
+
+651
+00:48:12,540 --> 00:48:14,029
+I need to see the aliens in the city.
+
+652
+00:48:14,110 --> 00:48:14,750
+I'm sorry, guys.
+
+653
+00:48:14,750 --> 00:48:15,292
+This is how it works.
+
+654
+00:48:21,890 --> 00:48:22,390
+Okay.
+
+655
+00:48:23,670 --> 00:48:24,176
+There we go.
+
+656
+00:48:25,470 --> 00:48:25,970
+Plans.
+
+657
+00:48:27,570 --> 00:48:28,070
+Plans.
+
+658
+00:48:30,580 --> 00:48:33,359
+There are three or four- There's a lot more plans.
+
+659
+00:48:33,460 --> 00:48:34,287
+Holy shit, this sucks.
+
+660
+00:48:35,740 --> 00:48:36,644
+Alright, what about the other buildings?
+
+661
+00:48:40,500 --> 00:48:41,820
+There's two plans in this building.
+
+662
+00:48:41,840 --> 00:48:47,089
+There's aliens in the room with you right now.
+
+663
+00:48:47,870 --> 00:48:48,387
+They were.
+
+664
+00:48:48,490 --> 00:48:50,550
+You just saw me get, like, shocked or whatever.
+
+665
+00:48:50,570 --> 00:48:51,070
+Electrocuted.
+
+666
+00:49:10,830 --> 00:49:12,068
+I did mocap for this game.
+
+667
+00:49:12,210 --> 00:49:12,710
+Did you really?
+
+668
+00:49:20,420 --> 00:49:20,974
+Oh, nice.
+
+669
+00:49:21,200 --> 00:49:22,504
+You did the mocap?
+
+670
+00:49:27,040 --> 00:49:27,819
+I have to see an alien.
+
+671
+00:49:27,860 --> 00:49:28,160
+I'm sorry.
+
+672
+00:49:28,160 --> 00:49:28,821
+That's the way it is.
+
+673
+00:49:49,210 --> 00:49:50,160
+Real mocap actor?
+
+674
+00:49:51,090 --> 00:49:51,873
+That's pretty sick dude.
+
+675
+00:49:55,570 --> 00:49:56,070
+What was it like?
+
+676
+00:49:59,700 --> 00:50:00,200
+Is it cool?
+
+677
+00:50:09,600 --> 00:50:10,629
+Where the fuck is this thing?
+
+678
+00:50:11,940 --> 00:50:13,029
+It has to be one more.
+
+679
+00:50:13,170 --> 00:50:13,670
+Where?
+
+680
+00:50:23,900 --> 00:50:25,019
+It's in one of these random buildings.
+
+681
+00:50:25,100 --> 00:50:25,600
+Come on.
+
+682
+00:50:30,020 --> 00:50:30,440
+Over here?
+
+683
+00:50:30,440 --> 00:50:33,480
+Over here.
+
+684
+00:50:33,480 --> 00:50:33,600
+Okay.
+
+685
+00:50:33,600 --> 00:50:34,100
+Right here.
+
+686
+00:50:36,680 --> 00:50:38,583
+My neck just got so itchy for no reason.
+
+687
+00:50:42,390 --> 00:50:42,690
+No.
+
+688
+00:50:42,690 --> 00:50:42,890
+No.
+
+689
+00:50:42,890 --> 00:50:43,210
+Other side.
+
+690
+00:50:43,210 --> 00:50:50,529
+Alright.
+
+691
+00:50:50,770 --> 00:50:51,579
+Finally, this one's done.
+
+692
+00:50:52,670 --> 00:50:53,254
+Mission complete.
+
+693
+00:50:55,910 --> 00:50:56,557
+Thank God, alright.
+
+694
+00:50:57,770 --> 00:50:58,932
+Alright, nice.
+
+695
+00:51:07,630 --> 00:51:08,130
+Awesome.
+
+696
+00:51:10,070 --> 00:51:10,615
+Okay, City 2.
+
+697
+00:51:12,090 --> 00:51:14,859
+We believe that the aliens have the ability to hide in plain sight.
+
+698
+00:51:15,060 --> 00:51:17,894
+Use the detector to identify any aliens disguised as pedestrians.
+
+699
+00:51:19,220 --> 00:51:21,451
+We report they're at three locations marked on your radar.
+
+700
+00:51:23,180 --> 00:51:24,922
+Exterminate any you uncover immediately.
+
+701
+00:51:33,930 --> 00:51:53,667
+I've had more fun watching your paint walls and House Flipper Once I see the aliens I don't worry Hey people, thanks for the five community subs alright, so this is my get to the location so this this determines if somebody's an alien I
+
+702
+00:51:58,380 --> 00:51:58,880
+Does this hurt?
+
+703
+00:52:02,940 --> 00:52:04,099
+This does not seem to hurt.
+
+704
+00:52:04,140 --> 00:52:12,710
+30-90 OMEGALUL.
+
+705
+00:52:12,770 --> 00:52:17,154
+Are you really telling me 30-90 OMEGALUL in a game like this?
+
+706
+00:52:23,320 --> 00:52:26,140
+Here comes day Dallas levels of subordination.
+
+707
+00:52:26,200 --> 00:52:28,819
+I don't think so.
+
+708
+00:52:28,920 --> 00:52:29,724
+Not even close.
+
+709
+00:52:33,220 --> 00:52:34,183
+Alright.
+
+710
+00:52:36,390 --> 00:52:42,278
+Somebody over here is an alien.
+
+711
+00:52:56,130 --> 00:52:57,129
+Do I want other people to know?
+
+712
+00:52:57,190 --> 00:53:03,699
+Which one is an alien?
+
+713
+00:53:28,630 --> 00:53:29,213
+There's more?
+
+714
+00:53:32,050 --> 00:53:32,971
+How are there more aliens?
+
+715
+00:53:44,980 --> 00:53:45,646
+Do I go somewhere else?
+
+716
+00:53:47,100 --> 00:53:47,460
+What is what?
+
+717
+00:53:47,460 --> 00:53:47,960
+What is that?
+
+718
+00:53:54,320 --> 00:53:54,820
+Oh shit!
+
+719
+00:53:58,900 --> 00:54:00,903
+Wait, is it like a false alarm or does it actually do it?
+
+720
+00:54:16,310 --> 00:54:17,136
+Next location, okay.
+
+721
+00:54:19,270 --> 00:54:20,715
+We've seen the aliens now.
+
+722
+00:54:22,080 --> 00:54:22,950
+Now I need to check everybody.
+
+723
+00:54:23,780 --> 00:54:24,280
+Oh shit!
+
+724
+00:54:58,140 --> 00:55:00,388
+You're ready to stay calm.
+
+725
+00:55:03,640 --> 00:55:07,147
+Alright, you're all clean.
+
+726
+00:55:08,590 --> 00:55:10,586
+He doesn't have another game prepared, OMEGALUL.
+
+727
+00:55:11,030 --> 00:55:11,530
+Dang!
+
+728
+00:55:12,150 --> 00:55:16,078
+You know, you're... You've got a great eye.
+
+729
+00:55:16,900 --> 00:55:17,657
+You've got a great eye.
+
+730
+00:55:17,800 --> 00:55:18,553
+You should... Yeah.
+
+731
+00:55:18,980 --> 00:55:19,622
+You should, uh...
+
+732
+00:55:22,350 --> 00:55:23,781
+He doesn't have anything else planned for today.
+
+733
+00:55:24,930 --> 00:55:26,257
+Uh, well, not technically, no.
+
+734
+00:55:26,700 --> 00:55:27,398
+He didn't have anything else.
+
+735
+00:55:27,480 --> 00:55:27,980
+Nope.
+
+736
+00:55:32,720 --> 00:55:33,343
+This is the plan.
+
+737
+00:55:36,800 --> 00:55:38,894
+Although, there are other... Actually, there are other options.
+
+738
+00:55:39,900 --> 00:55:40,400
+What?
+
+739
+00:55:40,560 --> 00:55:41,418
+I want to play it tomorrow.
+
+740
+00:55:41,520 --> 00:55:46,600
+I don't want to do the game I'm supposed to play tomorrow, today.
+
+741
+00:55:46,680 --> 00:55:49,582
+You guys aliens?
+
+742
+00:56:00,630 --> 00:56:00,930
+Nobody.
+
+743
+00:56:00,930 --> 00:56:01,430
+Okay.
+
+744
+00:56:05,030 --> 00:56:05,830
+Let me see what else I got.
+
+745
+00:56:05,850 --> 00:56:06,555
+Okay.
+
+746
+00:56:07,340 --> 00:56:08,919
+I want to see one more area and then fine.
+
+747
+00:56:09,000 --> 00:56:11,989
+I want to see one more zone and then I'll be fine.
+
+748
+00:56:15,480 --> 00:56:16,214
+Jump King DLC?
+
+749
+00:56:16,500 --> 00:56:16,880
+No.
+
+750
+00:56:16,880 --> 00:56:17,658
+Not at a chance in hell.
+
+751
+00:56:17,760 --> 00:56:18,578
+Not in a million years.
+
+752
+00:56:18,660 --> 00:56:26,846
+Nope.
+
+753
+00:56:31,710 --> 00:56:32,210
+Pawn Shop?
+
+754
+00:56:32,210 --> 00:56:34,838
+Yeah, the Pawn Shop game is tomorrow and I feel like that's an entire stream.
+
+755
+00:56:38,830 --> 00:56:43,075
+What we're looking for right now is a way to potentially have another maybe like hour and a half.
+
+756
+00:56:46,840 --> 00:56:47,627
+I'm running people over.
+
+757
+00:56:49,140 --> 00:56:55,460
+Alright, it's down there.
+
+758
+00:56:55,480 --> 00:56:56,001
+What?
+
+759
+00:56:59,430 --> 00:56:59,930
+What?
+
+760
+00:57:03,610 --> 00:57:04,372
+Where is it?
+
+761
+00:57:08,460 --> 00:57:09,018
+Deltarune?
+
+762
+00:57:09,080 --> 00:57:10,008
+I don't want to play Deltarune.
+
+763
+00:57:11,500 --> 00:57:15,496
+It's been so long since Chapter 1 that I have to play Chapter 1 before I do Chapter 2 again.
+
+764
+00:57:16,620 --> 00:57:17,563
+So we're going to do that next weekend.
+
+765
+00:57:19,350 --> 00:57:20,415
+I forget everything.
+
+766
+00:57:23,530 --> 00:57:27,265
+I don't want to jump into Chapter 2 without... I literally couldn't even tell you who the main character's name is.
+
+767
+00:57:28,430 --> 00:57:28,930
+I couldn't tell you.
+
+768
+00:57:28,950 --> 00:57:29,990
+There's like three or four characters.
+
+769
+00:57:30,010 --> 00:57:31,312
+I have no idea what their names are.
+
+770
+00:57:37,860 --> 00:57:40,111
+What the fuck is... How do I get down there?
+
+771
+00:57:42,060 --> 00:57:42,560
+Alien.
+
+772
+00:57:42,720 --> 00:57:52,833
+Is that not an alien?
+
+773
+00:57:58,830 --> 00:57:59,623
+That was an alien, though.
+
+774
+00:58:00,050 --> 00:58:00,550
+Alright, well.
+
+775
+00:58:01,980 --> 00:58:02,639
+How do I get down?
+
+776
+00:58:02,680 --> 00:58:04,783
+Wait, what's this staring at me?
+
+777
+00:58:15,880 --> 00:58:16,434
+And destroy.
+
+778
+00:58:16,700 --> 00:58:17,988
+And destroy all humans.
+
+779
+00:58:19,920 --> 00:58:20,507
+Not this time.
+
+780
+00:58:21,720 --> 00:58:22,784
+I have no idea where the fuck I'm supposed to go.
+
+781
+00:58:24,290 --> 00:58:24,790
+He's not dead.
+
+782
+00:58:30,890 --> 00:58:33,499
+Apparently underground or down under somewhere.
+
+783
+00:58:33,740 --> 00:58:34,708
+I don't get it.
+
+784
+00:58:36,180 --> 00:58:36,725
+I pick Ross.
+
+785
+00:58:38,180 --> 00:58:42,690
+We'll see what I have.
+
+786
+00:58:47,020 --> 00:58:48,238
+Alright, we'll switch games.
+
+787
+00:58:48,360 --> 00:58:49,029
+Don't worry.
+
+788
+00:58:49,900 --> 00:58:50,697
+Everybody relax.
+
+789
+00:58:50,860 --> 00:58:52,759
+I just wanted to see the aliens.
+
+790
+00:58:52,840 --> 00:58:53,841
+Everybody relax.
+
+791
+00:59:07,460 --> 00:59:08,322
+I don't know how to get... Okay.
+
+792
+00:59:16,240 --> 00:59:17,774
+What about this farm and desert?
+
+793
+00:59:18,500 --> 00:59:19,000
+Desert one.
+
+794
+00:59:19,040 --> 00:59:20,760
+Alright, desert.
+
+795
+00:59:20,760 --> 00:59:21,862
+I just want to see the desert one.
+
+796
+00:59:26,870 --> 00:59:27,667
+Play The Long Drive?
+
+797
+00:59:27,830 --> 00:59:28,551
+No, I don't think so.
+
+798
+00:59:36,360 --> 00:59:37,218
+Check out the junkyard.
+
+799
+00:59:37,320 --> 00:59:38,241
+Oh, this is actually kind of cool.
+
+800
+00:59:54,260 --> 00:59:55,818
+Next game is just this game.
+
+801
+00:59:56,040 --> 00:59:57,121
+No, we'll play something else for like an hour.
+
+802
+01:00:06,390 --> 01:00:07,382
+I have to see if it's possible.
+
+803
+01:00:08,030 --> 01:00:09,350
+Every game of the gas station, you need to know.
+
+804
+01:00:09,370 --> 01:00:16,497
+It works.
+
+805
+01:00:20,240 --> 01:00:20,740
+I can't move.
+
+806
+01:00:25,190 --> 01:00:26,370
+Alright, let me see what I... Hold on.
+
+807
+01:00:26,390 --> 01:00:26,770
+Can I fly?
+
+808
+01:00:26,770 --> 01:00:28,386
+If you can fly a plane, give me a break, right?
+
+809
+01:00:28,770 --> 01:00:29,270
+Just hold on.
+
+810
+01:00:40,800 --> 01:00:41,100
+Really?
+
+811
+01:00:41,100 --> 01:00:41,600
+Come on.
+
+812
+01:00:42,860 --> 01:00:43,360
+Come on.
+
+813
+01:00:45,340 --> 01:00:46,680
+Alright, fine, fine.
+
+814
+01:00:46,700 --> 01:00:47,200
+It was cool.
+
+815
+01:00:47,340 --> 01:00:47,840
+I liked it.
+
+816
+01:00:48,320 --> 01:00:48,820
+I liked it.
+
+817
+01:00:48,850 --> 01:00:50,973
+But I think we saw what we wanted to see, and I'm gonna move on.
+
+818
+01:00:55,660 --> 01:01:00,320
+What do we got?
+
+819
+01:01:00,320 --> 01:01:00,998
+-2 letter grade?
+
+820
+01:01:01,060 --> 01:01:01,320
+No!
+
+821
+01:01:01,320 --> 01:01:02,039
+What are you talking about?
+
+822
+01:01:02,060 --> 01:01:02,560
+That's not fair.
+
+823
+01:01:08,580 --> 01:01:09,121
+That's not fair.
+
+824
+01:01:13,370 --> 01:01:16,902
+Alright, we got... Oh, shit!
+
+825
+01:01:19,330 --> 01:01:21,483
+I have that stupid... Well, not stupid.
+
+826
+01:01:22,650 --> 01:01:23,336
+No, I have this, too.
+
+827
+01:01:25,110 --> 01:01:25,610
+I got this too.
+
+828
+01:01:25,690 --> 01:01:26,190
+Alright.
+
+829
+01:01:27,150 --> 01:01:32,005
+By a show of hands, I downloaded this game the other day.
+
+830
+01:01:33,750 --> 01:01:36,826
+It's called Animal Ultimate Simulator Battle.
+
+831
+01:01:37,510 --> 01:01:38,010
+What's it called?
+
+832
+01:01:39,270 --> 01:01:40,649
+Animal Revolt Battle Sim.
+
+833
+01:01:40,690 --> 01:01:45,635
+It looked like it was kind of insane.
+
+834
+01:01:51,260 --> 01:01:52,164
+Is it a YouTuber game?
+
+835
+01:01:55,660 --> 01:01:56,471
+It's a YouTuber game.
+
+836
+01:01:57,160 --> 01:01:57,985
+It's a YouTuber bait.
+
+837
+01:02:00,700 --> 01:02:01,418
+Let's try it.
+
+838
+01:02:01,480 --> 01:02:01,780
+Whatever.
+
+839
+01:02:01,780 --> 01:02:03,419
+I'm not playing the game.
+
+840
+01:02:03,480 --> 01:02:04,512
+I'm not playing Pawn Shop.
+
+841
+01:02:05,160 --> 01:02:06,106
+I want to play that tomorrow.
+
+842
+01:02:08,540 --> 01:02:09,259
+Get the chopsticks.
+
+843
+01:02:09,280 --> 01:02:10,191
+I'll get the chopsticks in a minute.
+
+844
+01:02:10,900 --> 01:02:11,780
+Before the stream ends, I promise.
+
+845
+01:02:11,800 --> 01:02:13,399
+Alright, give me a second.
+
+846
+01:02:13,500 --> 01:02:14,408
+Let me open this game up.
+
+847
+01:02:15,680 --> 01:02:17,024
+See if this is like a funny game or not.

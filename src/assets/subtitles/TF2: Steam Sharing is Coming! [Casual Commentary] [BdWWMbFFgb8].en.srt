@@ -1,0 +1,299 @@
+1
+00:00:09,110 --> 00:00:10,364
+Hey, what is going on everybody?
+
+2
+00:00:10,850 --> 00:00:14,747
+Jermoch here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,550 --> 00:00:21,408
+And tonight, I'm going to be playing as the Pyro using the Degreaser, the Flare Gun, and I believe the Neon Annihilator.
+
+4
+00:00:22,010 --> 00:00:25,360
+I didn't take it off from the Pyroshark video, so it's just still on there.
+
+5
+00:00:25,440 --> 00:00:26,555
+I don't think I kill anybody with it.
+
+6
+00:00:26,920 --> 00:00:27,819
+I don't think I do anything with it.
+
+7
+00:00:27,880 --> 00:00:29,158
+It just kind of sits in the melee slot.
+
+8
+00:00:29,300 --> 00:00:29,800
+But...
+
+9
+00:00:30,120 --> 00:00:33,259
+Today we have something very, very interesting to discuss.
+
+10
+00:00:33,400 --> 00:00:39,910
+A very, very crazy thing was just announced this past week by Valve, and it's Steam-related.
+
+11
+00:00:40,190 --> 00:00:50,139
+Those of you that don't know, there's gonna be a link in the description for you to check this out, because this is completely game-changing when it comes to gaming with your friends, your family members, and that sort of thing.
+
+12
+00:00:50,700 --> 00:00:54,038
+Steam has released an idea called the Sharing System.
+
+13
+00:00:54,400 --> 00:01:04,610
+It isn't in beta yet, it's going to be coming in beta soon, and essentially what this does is makes it so you can share your games with your close friends and your family members.
+
+14
+00:01:04,690 --> 00:01:06,948
+Now you're probably wondering, well what the hell are you talking about?
+
+15
+00:01:07,170 --> 00:01:09,329
+You mean like somebody can sit next to me and like watch me play?
+
+16
+00:01:09,470 --> 00:01:09,970
+No, no, no, no, no.
+
+17
+00:01:10,570 --> 00:01:15,899
+You give them access to your Steam library, and they can play all the games
+
+18
+00:01:16,660 --> 00:01:19,259
+that you've pretty much ever bought on Steam.
+
+19
+00:01:19,420 --> 00:01:34,260
+This includes single-player games, I'm sure it's gonna include multiplayer games, I don't know what their restrictions are going to be, because this is, again, just been announced and no one's really sure exactly what's gonna be happening, but you give them access to your Steam library and they can play all of your games.
+
+20
+00:01:34,380 --> 00:01:37,788
+Now, what this means is that close friends of yours
+
+21
+00:01:38,770 --> 00:01:52,420
+If you buy a game, and you want them to check it out, you don't have to log in with your Steam account on their computer, and install it from there, and log out and change your password later because you don't want, like, your dickhead friend, like, coming in and hacking your account.
+
+22
+00:01:52,840 --> 00:01:53,472
+That's gonna change.
+
+23
+00:01:53,880 --> 00:02:04,598
+They can just have access to your games, and as long as you are not on your Steam account playing any games or logged into that same game, they can play anything they want that's on your Steam account.
+
+24
+00:02:05,540 --> 00:02:16,170
+And the reason why this is a little bit strange and sort of... I don't want to say unnecessary, because this is a very cool feature, but it's gonna make people buy less games, you know what I mean?
+
+25
+00:02:16,270 --> 00:02:25,859
+Like, if you have a buddy that bought BioShock Infinite, which is a solely single-player game, there is no multiplayer, there is no, oh, I want to jump in a server with a buddy of mine and play BioShock, no.
+
+26
+00:02:26,520 --> 00:02:53,560
+you're gonna be able to play that game and get the whole experience of that game without paying a single dime, unless they have some type of requirement system where if a new AAA game comes out, you can't share it for like two or three months, which I think that's what's probably gonna happen, because can you imagine if all your friends on your friends list, you went into like a pact with them, and you said, oh hey, I'll buy GTA 5, you buy like Dinosaur D-Day 2, and he'll buy Super Mario 6.
+
+27
+00:02:53,880 --> 00:02:55,233
+That's not on PC, but you get the idea.
+
+28
+00:02:55,900 --> 00:03:19,070
+And you all just share it with each other and you spent like 60 bucks, and you got four games like that I'm sure they're going to have something in place where you can't do that, but still the point still stands It's a very strange feature to be announcing and a very cool one And I'd like to get you guys opinion on it So if you have anything to say about the new Steam trade not Steam trading Steam ah Steam Sharing why can I not think of a damn word?
+
+29
+00:03:19,750 --> 00:03:21,122
+then leave it in the comments below.
+
+30
+00:03:21,950 --> 00:03:31,520
+And kind of transitioning to this next topic, it's part of the same topic, but the reason why they're doing this, I believe, is because of what Origin has decided to do.
+
+31
+00:03:31,660 --> 00:03:41,799
+If you don't know what Origin has decided, Origin is the EA kind of Steam competitor, and what they decided to do is they said, okay, if you buy a game on Origin and you don't like it,
+
+32
+00:03:42,520 --> 00:03:46,360
+You can return it and get your money back within a certain amount of time.
+
+33
+00:03:46,440 --> 00:03:48,126
+I believe it's like 7 days or 14 days or something.
+
+34
+00:03:49,230 --> 00:03:50,262
+I don't know the exact time.
+
+35
+00:03:50,950 --> 00:03:55,930
+But I believe this is a direct result of the Origin Refund system.
+
+36
+00:03:56,030 --> 00:03:59,389
+Because never before have you ever been able to do that.
+
+37
+00:03:59,490 --> 00:04:03,390
+You've never been able to refund to return PC games.
+
+38
+00:04:03,470 --> 00:04:07,599
+That's been a huge thing ever since PC gaming was invented.
+
+39
+00:04:08,100 --> 00:04:09,191
+You would walk into GameStop...
+
+40
+00:04:10,160 --> 00:04:13,679
+And this is all before Steam had any retail system.
+
+41
+00:04:13,780 --> 00:04:15,219
+You couldn't buy anything online.
+
+42
+00:04:15,280 --> 00:04:19,270
+There was no online retailers where you could buy digital downloads of games.
+
+43
+00:04:19,370 --> 00:04:20,685
+It was not really a thing yet.
+
+44
+00:04:21,150 --> 00:04:28,399
+And you walk up to the counter with your copy of Warcraft 3, and the guy behind the counter would tell you, oh, uh, you know, you can't return this.
+
+45
+00:04:29,120 --> 00:04:30,555
+And you're like, well, why not?
+
+46
+00:04:31,060 --> 00:04:36,079
+Well, it's because you could just copy the CD key down, return it, and have the thing installed on your computer.
+
+47
+00:04:36,420 --> 00:04:41,910
+So never was there ever a way to return PC games unless it was broken.
+
+48
+00:04:41,990 --> 00:04:45,006
+Unless you opened the box up and the disk was in like 11 pieces.
+
+49
+00:04:45,690 --> 00:04:48,347
+That was the only way you could ever return PC games.
+
+50
+00:04:48,830 --> 00:04:50,900
+And Origin is kind of changing the game with that.
+
+51
+00:04:51,000 --> 00:04:54,056
+So I think this is really a direct result of Origin's moves.
+
+52
+00:04:54,800 --> 00:05:07,210
+Which I guess makes sense, because Origin has kind of been like ten rungs down on the ladder behind Steam, and they're trying to find ways to bring themselves back up, to get more people to want to use Origin, and that's definitely one of the ways you can do that.
+
+53
+00:05:07,690 --> 00:05:14,107
+So Steam, likewise, where there's competition, there's going to be compromises, and there's going to be things that are going to change, probably said to themselves, well...
+
+54
+00:05:15,270 --> 00:05:21,670
+we should probably do something similar to stay competitive, to stay as number one, because Steam is number one.
+
+55
+00:05:21,770 --> 00:05:23,966
+There is no competitor to Steam, in my opinion.
+
+56
+00:05:24,470 --> 00:05:26,768
+It's the best platform for games, it really is.
+
+57
+00:05:26,990 --> 00:05:36,240
+Everybody uses it, everybody loves it, and they're trying to keep their, you know, the throne, the king's trying to stay on the throne, if you get my drift, and it should be coming out soon.
+
+58
+00:05:36,580 --> 00:05:38,177
+So, I can't, I can't wait.
+
+59
+00:05:38,500 --> 00:05:40,176
+I cannot wait for the Steam sharing system.
+
+60
+00:05:40,620 --> 00:05:41,475
+What the fuck was that?
+
+61
+00:05:41,760 --> 00:05:43,159
+Alright guys, that's gonna wrap up this video.
+
+62
+00:05:43,260 --> 00:05:46,139
+Just a quick little talk about what's been going on with Steam.
+
+63
+00:05:46,360 --> 00:05:49,820
+And if you have any thoughts, please leave it in the discussion board.
+
+64
+00:05:49,900 --> 00:05:50,914
+It is the comment section.
+
+65
+00:05:51,340 --> 00:05:52,819
+And one more very important thing.
+
+66
+00:05:52,900 --> 00:05:56,669
+I rolled the person that won the Razer Nostromo.
+
+67
+00:05:56,870 --> 00:05:59,109
+So please, check your YouTube PMs.
+
+68
+00:05:59,250 --> 00:06:03,469
+Check them like twice, because I'm still waiting on a reply from somebody.
+
+69
+00:06:03,590 --> 00:06:08,110
+So, I might re-roll it in a day or two if this person does not get to me in the next couple of days.
+
+70
+00:06:08,190 --> 00:06:09,622
+So check your YouTube PMs.
+
+71
+00:06:10,570 --> 00:06:11,070
+Please!
+
+72
+00:06:11,310 --> 00:06:11,810
+Okay.
+
+73
+00:06:11,840 --> 00:06:12,340
+Good night, everybody.
+
+74
+00:06:12,720 --> 00:06:13,339
+See you all next time.
+
+75
+00:06:13,380 --> 00:06:15,261
+And of course, take care, everybody.

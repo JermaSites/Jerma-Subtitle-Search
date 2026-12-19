@@ -1,0 +1,411 @@
+1
+00:00:06,920 --> 00:00:07,420
+Bye.
+
+2
+00:00:08,600 --> 00:00:09,815
+Hey, what is going on, everybody?
+
+3
+00:00:10,260 --> 00:00:14,048
+Jeremiah here with a Team Fortress 2 gameplay commentary.
+
+4
+00:00:14,870 --> 00:00:21,328
+And tonight, I'm going to be playing as the Demoman with the Lock and Load, the Shield of Righteousness, and the Eyelander.
+
+5
+00:00:22,070 --> 00:00:23,143
+I don't know why the Eyelander's on.
+
+6
+00:00:23,670 --> 00:00:25,958
+I mean, I think I killed maybe one person with it.
+
+7
+00:00:26,600 --> 00:00:33,899
+It doesn't go through my brain at the given time that maybe I should probably take this thing off and put on a sword that's not going to gimp me for the rest of this game.
+
+8
+00:00:34,280 --> 00:00:34,780
+But I didn't.
+
+9
+00:00:34,800 --> 00:00:36,627
+It stays on whatever we're going to move on.
+
+10
+00:00:37,550 --> 00:00:40,049
+And the first thing we're going to talk about is my new computer.
+
+11
+00:00:40,130 --> 00:00:41,396
+It's sitting up here on the shelf.
+
+12
+00:00:42,080 --> 00:00:43,555
+It looks beautiful, looks pretty.
+
+13
+00:00:44,000 --> 00:00:45,516
+I want to kiss it right on the face.
+
+14
+00:00:45,900 --> 00:00:49,799
+Now, I'm going to show you some pictures because I promised that I would show you what it looked like.
+
+15
+00:00:50,100 --> 00:00:53,938
+You know, people wondering what the case looked like, how does it look, what lights are inside of it.
+
+16
+00:00:54,420 --> 00:00:58,078
+There's one thing that I kind of don't like about it, and it's very, very minor.
+
+17
+00:00:58,560 --> 00:01:05,958
+It's a very stupid thing to not like, but the light on the graphics card, if you can see there, it says GeForce GTX in like a bright lime green.
+
+18
+00:01:06,620 --> 00:01:07,120
+It's cool.
+
+19
+00:01:07,280 --> 00:01:07,996
+I think it's interesting.
+
+20
+00:01:08,160 --> 00:01:11,220
+But sometimes it kind of catches my eye because I'm looking straight at it.
+
+21
+00:01:11,260 --> 00:01:12,554
+I'll show you a couple pictures here.
+
+22
+00:01:13,060 --> 00:01:17,720
+You can see how it's just GeForce GTX like right in my face almost at all times.
+
+23
+00:01:17,780 --> 00:01:20,155
+And there's probably some way to turn that off in the BIOS.
+
+24
+00:01:20,920 --> 00:01:22,051
+I just don't know how to do that.
+
+25
+00:01:22,900 --> 00:01:23,536
+But I love this thing.
+
+26
+00:01:23,700 --> 00:01:24,080
+It's great.
+
+27
+00:01:24,080 --> 00:01:24,614
+It's amazing.
+
+28
+00:01:24,840 --> 00:01:26,871
+It allows me to do 1080p videos 100% reliable now.
+
+29
+00:01:28,480 --> 00:01:30,797
+There will never be a 720p video on this channel.
+
+30
+00:01:31,280 --> 00:01:35,077
+It's always gonna be 1080p from now until the hour of our death.
+
+31
+00:01:35,820 --> 00:01:36,329
+Amen.
+
+32
+00:01:36,960 --> 00:01:39,119
+But yes, if it looks better, please let me know.
+
+33
+00:01:39,260 --> 00:01:45,688
+If it looks worse, then that would be pretty odd, considering that this is like one of the only times I've ever been able to reliably record 1080p.
+
+34
+00:01:47,070 --> 00:01:53,899
+And, I don't know, you'd probably have to stuff a thermometer up my ass and I'd be probably have a fever at that point because I'd be very steamin' mad.
+
+35
+00:01:55,000 --> 00:01:57,278
+Anyways, why did I just say that?
+
+36
+00:01:57,520 --> 00:01:58,535
+That was a very weird thing to say.
+
+37
+00:01:58,900 --> 00:02:10,890
+So, what I want to talk about in this video is not so much the computer, we already kind of went over that, but I want to talk about this gameplay and getting mad at video games, getting angry at games.
+
+38
+00:02:10,950 --> 00:02:14,448
+A lot of you guys know that I happen to do that from time to time, I swear.
+
+39
+00:02:14,950 --> 00:02:17,164
+You know, don't say swears.
+
+40
+00:02:18,190 --> 00:02:18,690
+Look, I said it.
+
+41
+00:02:18,770 --> 00:02:19,385
+There, I said it.
+
+42
+00:02:19,610 --> 00:02:20,110
+I said it.
+
+43
+00:02:20,290 --> 00:02:22,705
+I actually said it for the second time in my life.
+
+44
+00:02:23,450 --> 00:02:24,489
+And we're gonna talk about swears.
+
+45
+00:02:24,570 --> 00:02:25,589
+We're gonna talk about swearing.
+
+46
+00:02:25,670 --> 00:02:28,980
+We're gonna talk about energy coming out of your body when you're playing games.
+
+47
+00:02:29,080 --> 00:02:33,098
+And this gameplay right here is one of those times when I was a little upset.
+
+48
+00:02:33,540 --> 00:02:34,474
+I might have been a little angry.
+
+49
+00:02:34,880 --> 00:02:35,674
+I might have been... You mad?
+
+50
+00:02:35,980 --> 00:02:36,693
+Yeah, I was.
+
+51
+00:02:37,040 --> 00:02:37,540
+And here's why.
+
+52
+00:02:38,060 --> 00:02:40,047
+What you haven't seen in this gameplay so far...
+
+53
+00:02:40,930 --> 00:02:42,265
+is us getting steamrolled.
+
+54
+00:02:42,690 --> 00:02:46,010
+We were getting destroyed for like ten straight minutes.
+
+55
+00:02:46,070 --> 00:02:51,849
+Like, there was two rounds before this, or three rounds before this, where we were losing substantially.
+
+56
+00:02:52,090 --> 00:03:00,519
+And not even to the point where, oh, there's like two people on your team that are okay, and there's like three people on the other team that are doing great.
+
+57
+00:03:01,020 --> 00:03:02,238
+No, we were just getting crushed.
+
+58
+00:03:02,400 --> 00:03:07,698
+Like, you know, you've had those games, we've all had them, where the cart starts at the starting point, and...
+
+59
+00:03:08,320 --> 00:03:13,630
+in like two blinks of an eye, you look over and the card is past like the second goddamn point.
+
+60
+00:03:13,710 --> 00:03:16,806
+It was one of those games, and it happened a couple times in a row.
+
+61
+00:03:17,470 --> 00:03:31,510
+And it's very frustrating, and I don't think getting mad at games is particularly a bad thing, or getting frustrated at games, but when you get mad at other people, that's when things start to get a little out of hand.
+
+62
+00:03:31,590 --> 00:03:34,547
+And let's say you're like, oh, this medic on my team sucks!
+
+63
+00:03:35,150 --> 00:03:35,988
+Fucking kill him!
+
+64
+00:03:36,090 --> 00:03:36,590
+Like, no.
+
+65
+00:03:37,130 --> 00:03:39,300
+That's not how I get really mad at games.
+
+66
+00:03:39,340 --> 00:03:43,788
+When I get mad at games, I get mad at, like, the stuff in the games, rather than the people playing them.
+
+67
+00:03:44,730 --> 00:03:50,099
+Except if your name is Star, then, like, fuck you, because, like, you do it on purpose.
+
+68
+00:03:50,960 --> 00:03:58,549
+But what I'm getting at here, the real purpose of this video is when you get flustered or when you get mad at a certain game, it doesn't have to just be Team Fortress 2.
+
+69
+00:03:59,230 --> 00:03:59,808
+It could be anything.
+
+70
+00:03:59,870 --> 00:04:00,563
+It could be a MOBA.
+
+71
+00:04:00,970 --> 00:04:01,829
+It could be an FPS.
+
+72
+00:04:01,890 --> 00:04:02,770
+It could be an RTS.
+
+73
+00:04:02,770 --> 00:04:04,183
+It really doesn't matter what it is.
+
+74
+00:04:04,950 --> 00:04:05,984
+You lose your edge.
+
+75
+00:04:06,390 --> 00:04:11,299
+I mean, there are probably some people that when they get mad, they play better, but I'm not one of those people.
+
+76
+00:04:11,780 --> 00:04:19,839
+When I get pissed off at something, when I get really annoyed at something, my skill level goes down like 60% because I'm just sitting there like...
+
+77
+00:04:20,360 --> 00:04:23,616
+Fuckin' god, you think your stupid game sucks?
+
+78
+00:04:24,500 --> 00:04:26,895
+And you can't even focus on what you're trying to do.
+
+79
+00:04:27,760 --> 00:04:37,649
+And if you just took a second, one second or two seconds, to just sit back in your chair for a second, let it run its course, and then go back into what you were doing,
+
+80
+00:04:38,390 --> 00:04:39,465
+you'll be much better off.
+
+81
+00:04:39,810 --> 00:04:42,867
+This gameplay you're watching right now is that exact case.
+
+82
+00:04:43,370 --> 00:04:44,384
+I was playing like shit.
+
+83
+00:04:44,770 --> 00:04:45,748
+We were getting destroyed.
+
+84
+00:04:45,850 --> 00:04:50,848
+I was playing like shit pretty much all day as well, trying to record some stuff, trying to get some cool footage.
+
+85
+00:04:51,470 --> 00:04:54,565
+And then this happened after I just calmed down.
+
+86
+00:04:55,570 --> 00:04:57,043
+So the moral of the story is this.
+
+87
+00:04:57,910 --> 00:05:12,540
+It's okay to get frustrated, it's okay to get mad at games, because the more you get frustrated, the more you will actually learn, because that means you didn't do something correctly, or you learn about a new game mechanic, or a player was just better than you, and you can learn off of what they did.
+
+88
+00:05:13,120 --> 00:05:15,215
+So it's okay to get frustrated.
+
+89
+00:05:15,840 --> 00:05:29,650
+Just try not to go totally overboard, because once you fall off the boat, and there's like a storm, like lightning striking and stuff, and it's like the boat is going up and down on the waves, once you go overboard, that life vest ain't gonna help you.
+
+90
+00:05:30,070 --> 00:05:35,989
+You think somebody's gonna throw it to you, and it's gonna land in front of you, you're gonna be swimming to it like, and you're gonna go under.
+
+91
+00:05:36,450 --> 00:05:37,162
+That's what's gonna happen.
+
+92
+00:05:37,610 --> 00:05:38,463
+So don't go overboard.
+
+93
+00:05:38,950 --> 00:05:40,082
+Just stay on the goddamn boat.
+
+94
+00:05:40,770 --> 00:05:41,478
+Yell at the captain.
+
+95
+00:05:41,700 --> 00:05:45,517
+If the captain's, like, going over these waves like shitty, then be like, Hey, captain, fuck you.
+
+96
+00:05:46,180 --> 00:05:46,959
+You suck at boating.
+
+97
+00:05:47,020 --> 00:05:54,180
+Alright, well, you don't have to... That would be kind of mean, but just don't go overboard.
+
+98
+00:05:54,260 --> 00:05:56,847
+Because once you're there, it's hard to come back.
+
+99
+00:05:57,810 --> 00:05:59,628
+And with that, I'm going to wrap up this video, guys.
+
+100
+00:05:59,810 --> 00:06:01,169
+Thank you all so much for watching.
+
+101
+00:06:01,250 --> 00:06:02,162
+I really do appreciate it.
+
+102
+00:06:02,710 --> 00:06:04,209
+And I'll see you guys all next time.
+
+103
+00:06:04,310 --> 00:06:04,810
+And of course...

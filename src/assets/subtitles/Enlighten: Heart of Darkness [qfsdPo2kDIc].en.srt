@@ -1,0 +1,303 @@
+1
+00:00:06,930 --> 00:00:09,709
+Hey, what's going on, everybody?
+
+2
+00:00:09,870 --> 00:00:18,590
+Jerma here with another episode of Enlighten, the series, of course, where I go back in time, look at a title that was overlooked by a lot of people.
+
+3
+00:00:18,630 --> 00:00:25,148
+Well, maybe not so much overlooked by people, but a title that fell through the cracks and nobody really talks about anymore.
+
+4
+00:00:25,750 --> 00:00:28,078
+So this time I'm going to talk about Heart of Darkness.
+
+5
+00:00:28,540 --> 00:00:29,614
+No, not the book.
+
+6
+00:00:30,100 --> 00:00:31,819
+This has nothing to do with the book.
+
+7
+00:00:31,920 --> 00:00:33,539
+It's got the same name, though.
+
+8
+00:00:33,620 --> 00:00:34,210
+It's kind of funny.
+
+9
+00:00:34,800 --> 00:00:37,857
+So the guy responsible for this game, his name is Eric Shahi.
+
+10
+00:00:38,460 --> 00:00:42,678
+And he's sort of the grandfather of cinematic storytelling in video games.
+
+11
+00:00:43,140 --> 00:00:45,349
+Eric Shahi is the guy that made Another World.
+
+12
+00:00:45,710 --> 00:00:50,528
+And if you type Another World into Google, you're going to find a million different articles on this guy.
+
+13
+00:00:51,170 --> 00:00:53,044
+And if it wasn't for guys like Eric Shahi,
+
+14
+00:00:53,850 --> 00:01:01,509
+We would probably be stuck still in the press A to jump, press B to shoot, kill the boss at the end of the game type gameplay.
+
+15
+00:01:02,110 --> 00:01:04,365
+But let's start talking about Heart of Darkness.
+
+16
+00:01:05,050 --> 00:01:07,907
+Gonna do this in review style, just like in the last video.
+
+17
+00:01:08,450 --> 00:01:11,792
+So what do you say we go back in time?
+
+18
+00:01:22,100 --> 00:01:22,684
+Space!
+
+19
+00:01:23,670 --> 00:01:25,283
+The infinite journey.
+
+20
+00:01:26,130 --> 00:01:28,430
+These are the stories of... No, that's not how this works.
+
+21
+00:01:28,470 --> 00:01:35,199
+This is Heart of Darkness, a game so full of imagination that it couldn't even handle itself.
+
+22
+00:01:35,980 --> 00:01:44,039
+Releasing in 1998 under the now defunct Interplay, Heart of Darkness is the definition of development and publishing struggles.
+
+23
+00:01:44,580 --> 00:01:46,557
+The game saw many, many different delays.
+
+24
+00:01:46,960 --> 00:01:51,209
+Mostly, it was to create the game's many cutscenes and pre-rendered backgrounds.
+
+25
+00:01:51,750 --> 00:01:57,648
+Not to mention the bidding war that went between a bunch of different companies on who was actually going to distribute this game.
+
+26
+00:01:58,410 --> 00:02:01,038
+For all these shortcomings though, the game did do quite well.
+
+27
+00:02:01,560 --> 00:02:03,275
+Over a million copies sold.
+
+28
+00:02:03,860 --> 00:02:06,458
+Now that's quite a success for any game company standards.
+
+29
+00:02:06,740 --> 00:02:08,054
+So what happened to this game?
+
+30
+00:02:08,600 --> 00:02:09,799
+How come you don't really hear about it?
+
+31
+00:02:09,840 --> 00:02:11,047
+How come nobody cares about it?
+
+32
+00:02:11,490 --> 00:02:13,205
+It's because of Ocarina of Time.
+
+33
+00:02:13,830 --> 00:02:25,040
+Ocarina of Time, Banjo-Kazooie, and Resident Evil 2 all released in this same year, and Banjo-Kazooie actually released one day before Heart of Darkness.
+
+34
+00:02:25,560 --> 00:02:28,717
+So it's a big uphill battle, especially Ocarina of Time.
+
+35
+00:02:29,260 --> 00:02:32,609
+Ocarina of Time is considered one of the best games ever created.
+
+36
+00:02:33,170 --> 00:02:37,279
+So when your game is going up against those types of games, you're in a little bit of trouble.
+
+37
+00:02:42,210 --> 00:02:47,328
+Heart of Darkness is about a young boy named Andy, a young middle schooler with an authority problem.
+
+38
+00:02:47,810 --> 00:02:53,848
+After getting in trouble at school, in what seems to be a regular occurrence, Andy meets up with his faithful companion Whiskey.
+
+39
+00:02:54,590 --> 00:02:59,867
+After a strange eclipse sucks away his dog companion, Andy rushes home to start his journey of rescue.
+
+40
+00:03:00,650 --> 00:03:03,355
+The story is pretty cut and dry, but it can be cute in the right places.
+
+41
+00:03:11,490 --> 00:03:13,887
+The cutscenes in the game are very, very interesting.
+
+42
+00:03:14,290 --> 00:03:17,459
+They always start and always end in gameplay.
+
+43
+00:03:18,000 --> 00:03:24,418
+It can be something as simple as talking to your dog, or dropping you in front of a 50-foot monster that's about to eat off your face.
+
+44
+00:03:24,940 --> 00:03:27,778
+And this is something that Heart of Darkness does very, very well.
+
+45
+00:03:28,180 --> 00:03:29,675
+They give you a sense of urgency.
+
+46
+00:03:30,140 --> 00:03:36,879
+You have to pay attention to the cutscenes, because if you don't, if you get up and go get a soda somewhere, you're gonna sit back down and be dead over and over again.
+
+47
+00:03:37,360 --> 00:03:39,638
+And these cutscenes are really, really streamlined.
+
+48
+00:03:39,840 --> 00:03:41,376
+Sometimes you don't even know they're happening.
+
+49
+00:03:41,760 --> 00:03:45,569
+It's a fantastic mechanic that really should be the norm for the industry.
+
+50
+00:03:46,050 --> 00:03:54,285
+More people need to take a page out of the Half-Life book and have cutscenes and have cinematics be part of the experience rather than just be something you load and watch.
+
+51
+00:03:57,170 --> 00:04:01,279
+So gameplay-wise, Heart of Darkness plays just like the other Eric Chahi games.
+
+52
+00:04:01,800 --> 00:04:07,118
+In most situations you are going to be jumping on platforms, climbing on walls, or solving strange puzzles.
+
+53
+00:04:07,700 --> 00:04:11,489
+Difficulty-wise, this game is on an incredibly difficult scale.
+
+54
+00:04:12,010 --> 00:04:16,817
+The controls are very difficult to get used to, and at points the game is just unfair.
+
+55
+00:04:18,960 --> 00:04:24,309
+Your only real means of defense is a wonky laser beam gun and a magical green goo attack.
+
+56
+00:04:24,990 --> 00:04:28,546
+So what I'm trying to say is, you are going to die in this game.
+
+57
+00:04:29,350 --> 00:04:33,508
+Over, and over, and over, and over again.
+
+58
+00:04:34,030 --> 00:04:37,628
+So prime your wall to be ready for a controller to go through it.
+
+59
+00:04:38,050 --> 00:04:43,379
+And it can be also said that Heart of Darkness has some very, very graphic death animations.
+
+60
+00:04:43,980 --> 00:04:47,599
+You get ripped apart, you get squished, you get crushed.
+
+61
+00:04:47,880 --> 00:04:50,324
+There are a lot of terrible ways to die in this game.
+
+62
+00:04:54,430 --> 00:04:57,808
+The game is also very, very short, spanning two discs.
+
+63
+00:04:58,290 --> 00:05:01,267
+It only takes about two and a half hours to beat the entire game.
+
+64
+00:05:01,790 --> 00:05:06,268
+Most of the room is taken up by, of course, the cutscenes, 30 minutes of them on both discs.
+
+65
+00:05:06,670 --> 00:05:13,319
+But if you can take the stress of the gameplay and you don't mind watching a cutscene every now and then, this game has to be played.
+
+66
+00:05:14,060 --> 00:05:20,340
+Eric Chahi has created a fantastic game, and I am so glad that he got back into the industry.
+
+67
+00:05:20,420 --> 00:05:22,597
+He created that new game from Dust.
+
+68
+00:05:23,020 --> 00:05:24,255
+That is an Eric Chahi game.
+
+69
+00:05:24,640 --> 00:05:27,137
+So it's great to see him getting back into it after so long.
+
+70
+00:05:27,600 --> 00:05:30,059
+But that's going to wrap up this episode of Enlightened, guys.
+
+71
+00:05:30,240 --> 00:05:31,559
+Thank you so much for watching.
+
+72
+00:05:31,620 --> 00:05:32,716
+I really do appreciate it.
+
+73
+00:05:33,020 --> 00:05:35,373
+And go check out this game if you have a chance.
+
+74
+00:05:36,620 --> 00:05:37,575
+So thank you, everybody.
+
+75
+00:05:37,860 --> 00:05:39,074
+I will see you all next time.
+
+76
+00:05:39,580 --> 00:05:41,618
+Take care, everybody.

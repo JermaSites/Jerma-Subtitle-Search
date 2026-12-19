@@ -1,0 +1,363 @@
+1
+00:00:02,020 --> 00:00:03,519
+Hey, what's up, MethodGaming?
+
+2
+00:00:03,620 --> 00:00:06,668
+Jerma here with Monday's edition of Team Fortress 2.
+
+3
+00:00:07,550 --> 00:00:10,907
+Gonna be playing as the combat engineer on King of the Hill Harvest.
+
+4
+00:00:11,490 --> 00:00:25,860
+King of the Hill maps are my absolute favorite map type in this game, only because it is the quickest, because as a lot of you might know, Team Fortress 2 games can take a very long time, especially on payload and especially on five control point maps.
+
+5
+00:00:26,540 --> 00:00:32,109
+So if you are new to the game, and by the way, I need to mention this, because I didn't mention this in my first video on Method.
+
+6
+00:00:32,770 --> 00:00:35,546
+Free to play, Team Fortress 2 is free.
+
+7
+00:00:36,250 --> 00:00:39,587
+You just have to go download Steam and then go download Team Fortress 2.
+
+8
+00:00:40,210 --> 00:00:41,429
+It is completely free.
+
+9
+00:00:41,490 --> 00:00:43,029
+You don't need to buy anything.
+
+10
+00:00:43,070 --> 00:00:44,597
+You can play the whole game for free.
+
+11
+00:00:45,300 --> 00:00:50,879
+So knowing that, King of the Hill maps are probably the easiest to learn because you don't really have to go anywhere.
+
+12
+00:00:51,300 --> 00:00:52,775
+They're very, very small maps.
+
+13
+00:00:53,260 --> 00:00:57,280
+So it's not like you're going to be getting out of the spawn going, where am I going?
+
+14
+00:00:57,320 --> 00:00:58,147
+What time is it?
+
+15
+00:00:58,490 --> 00:01:00,169
+You're just going to get right into the action.
+
+16
+00:01:00,290 --> 00:01:03,706
+It's as close to a TDM, I guess you could say, as possible.
+
+17
+00:01:04,570 --> 00:01:07,370
+So real quickly, divert your eyes to the top part of the screen.
+
+18
+00:01:07,430 --> 00:01:12,379
+You're gonna see two sets of numbers, one in red, one in blue, to differentiate the two teams.
+
+19
+00:01:12,940 --> 00:01:17,989
+Whoever caps the point in the middle, there is one point in the middle, starts a countdown on their team.
+
+20
+00:01:18,450 --> 00:01:21,346
+Whoever gets to zero first is the winner of the game.
+
+21
+00:01:22,010 --> 00:01:23,790
+Excluding, of course, overtime.
+
+22
+00:01:23,830 --> 00:01:31,760
+And if you don't know what overtime is, overtime is if there's one person on that point from the enemy team, we can't win the game.
+
+23
+00:01:31,980 --> 00:01:37,459
+Even if we are at 0.00, the point has to be completely clear for you to win the game.
+
+24
+00:01:37,760 --> 00:01:40,276
+So overtime can actually take a pretty long time.
+
+25
+00:01:40,820 --> 00:01:48,389
+I've seen overtimes go five or six minutes simply because the enemy team will not go down without a fight.
+
+26
+00:01:48,950 --> 00:01:49,728
+I like to see that.
+
+27
+00:01:49,810 --> 00:01:50,822
+Real perseverance.
+
+28
+00:01:51,530 --> 00:01:54,446
+So anyways, I told you I was playing as the Combat Engineer.
+
+29
+00:01:55,210 --> 00:01:59,508
+Now, some of you may be wondering what am I talking about when I say Combat Engineer.
+
+30
+00:02:00,070 --> 00:02:06,788
+For those of you that are unfamiliar, Team Fortress 2 has nine classes and each class kinda has a subclass.
+
+31
+00:02:07,350 --> 00:02:08,495
+Multiple subclasses.
+
+32
+00:02:09,480 --> 00:02:13,358
+and all the items you are collecting and all the things you need to pick up when you play the game.
+
+33
+00:02:13,800 --> 00:02:17,296
+A lot of people have coined this game an MMO FPS.
+
+34
+00:02:18,180 --> 00:02:20,576
+For good reason though, I completely understand.
+
+35
+00:02:21,240 --> 00:02:23,396
+So I'm playing Offensive Engineer.
+
+36
+00:02:24,000 --> 00:02:34,999
+Engineer is typically a defensive class, mostly because you build a sentry, you build a dispenser, you build a teleporter, and then you just sit around and wait for people to just get murdered by your sentry.
+
+37
+00:02:35,520 --> 00:02:38,690
+With this particular loadout, you are on the front lines.
+
+38
+00:02:38,850 --> 00:02:42,248
+More often than not, you're running around dropping these Mini-Sentries.
+
+39
+00:02:42,710 --> 00:02:44,179
+That's right, Mini-Sentries.
+
+40
+00:02:44,280 --> 00:02:46,697
+They're little tiny baby versions of the big sentry.
+
+41
+00:02:47,060 --> 00:02:48,799
+They don't take any time really to build.
+
+42
+00:02:48,860 --> 00:02:50,626
+They just drop and go, and they shoot...
+
+43
+00:02:51,590 --> 00:02:53,324
+You'll probably hear it a lot during the gameplay.
+
+44
+00:02:54,090 --> 00:02:58,447
+And it turns the Engineer into more of a support class rather than a defensive class.
+
+45
+00:02:59,150 --> 00:03:01,769
+It also happens to be my class of choice.
+
+46
+00:03:01,950 --> 00:03:09,039
+If I'm playing on Team Fortress more often than not, I'm gonna be playing Engineer, and I'm gonna be playing Combat Engineer, because I think it's the most fun.
+
+47
+00:03:09,660 --> 00:03:11,300
+But that is the beauty of Team Fortress.
+
+48
+00:03:11,320 --> 00:03:19,009
+There are so many different options, so many different play styles, that you can log on, find your niche, and really enjoy the game to its complete fullest.
+
+49
+00:03:19,990 --> 00:03:23,668
+Let's talk about some tactics now on King of the Hill Harvest as a combat NG.
+
+50
+00:03:24,150 --> 00:03:25,529
+You'll take a look out here when I get outside.
+
+51
+00:03:25,570 --> 00:03:26,649
+Look at where my dispenser is.
+
+52
+00:03:26,690 --> 00:03:31,500
+That is the best spot, in my opinion, for your dispenser, because everyone's trying to find health.
+
+53
+00:03:31,560 --> 00:03:37,798
+It's right next to the point, and it's in a spot where nobody can really take it down unless they come over to our side of the map.
+
+54
+00:03:38,340 --> 00:03:48,419
+But that is what your Mini-Sentry is for, you can place it in a position where if anyone does come over here that's not being healed by a medic, that's not really aware of the situation, they're gonna start getting shot by your Mini-Sentry.
+
+55
+00:03:49,000 --> 00:03:52,588
+And of course you can always put down a big sentry in a more discreet location.
+
+56
+00:03:53,350 --> 00:04:10,189
+Dispensers are incredibly important, especially when they're right up here on the front lines, because, guys, there's only a couple really good health packs in this entire map, and they're split up between the sides of the blue team and the red team, so there's really only two health packs you can actually get without having to run all the way back to the spawn.
+
+57
+00:04:10,770 --> 00:04:16,910
+So having this here is so essential because it lets people get right back into the fight, not having to run around looking for a health pack.
+
+58
+00:04:16,950 --> 00:04:20,480
+They can just come right to your dispenser and go, Hey, how you doing?
+
+59
+00:04:20,580 --> 00:04:22,158
+Thanks for the free health and free ammo.
+
+60
+00:04:22,320 --> 00:04:23,218
+I really appreciate it.
+
+61
+00:04:23,300 --> 00:04:24,217
+I'll talk to you next time.
+
+62
+00:04:24,360 --> 00:04:25,057
+Thanks, asshole.
+
+63
+00:04:25,180 --> 00:04:25,829
+And then walk away.
+
+64
+00:04:26,600 --> 00:04:29,536
+Everybody has a love-hate relationship with their engineer friends.
+
+65
+00:04:30,340 --> 00:04:32,470
+So I'm up here on their rooftop right now.
+
+66
+00:04:32,550 --> 00:04:36,168
+Gonna place a Mini-Sentry down there to try and get a couple of damage sprays on them.
+
+67
+00:04:36,570 --> 00:04:40,828
+It's really awesome when you put this on their side of the map because nobody knows it's ever here.
+
+68
+00:04:41,350 --> 00:04:45,420
+And when they walk out and start getting shot by a sentry, they're like, whoa, whoa, whoa, I'm on my side of the map.
+
+69
+00:04:45,480 --> 00:04:46,393
+What the hell is going on?
+
+70
+00:04:46,880 --> 00:04:51,257
+And they look up and before they have time to react, they potentially could be dead or you'll get an assist.
+
+71
+00:04:51,900 --> 00:04:57,029
+which will give you crits on your frontier justice if the sentry is destroyed, which happens right now.
+
+72
+00:04:57,470 --> 00:05:02,559
+Shoot this medic in his face and go after the heavy that's inside, but the heavy dies before I get a chance to shoot him.
+
+73
+00:05:03,300 --> 00:05:06,260
+We have less than 25 seconds now on the clock remaining.
+
+74
+00:05:06,320 --> 00:05:07,916
+We have this pretty much on lockdown.
+
+75
+00:05:08,300 --> 00:05:10,930
+Coming around to their spawn area, trying to find someone to shoot.
+
+76
+00:05:11,010 --> 00:05:12,149
+Get behind this heavy.
+
+77
+00:05:12,230 --> 00:05:14,767
+Get on top of his head, which was pretty funny.
+
+78
+00:05:15,150 --> 00:05:15,769
+Get the kill on him.
+
+79
+00:05:15,810 --> 00:05:17,249
+Get this oblivious heavy as well.
+
+80
+00:05:17,290 --> 00:05:19,868
+But he spins around and goes, wait a second, I ain't having this.
+
+81
+00:05:20,230 --> 00:05:22,249
+And starts unloading on me, but I get out of there in time.
+
+82
+00:05:22,350 --> 00:05:24,629
+Get the frontier justice crits, but it doesn't matter.
+
+83
+00:05:24,710 --> 00:05:25,210
+We win.
+
+84
+00:05:25,520 --> 00:05:27,134
+3, 2, 1, victory right here.
+
+85
+00:05:27,880 --> 00:05:30,657
+Tough fragging as an engineer, which is always a good feeling.
+
+86
+00:05:31,120 --> 00:05:32,819
+Thank you all so much for watching.
+
+87
+00:05:32,900 --> 00:05:33,947
+I really do appreciate it.
+
+88
+00:05:34,410 --> 00:05:35,130
+Stay tuned, guys.
+
+89
+00:05:35,130 --> 00:05:37,287
+We got a lot of cool stuff coming in the next couple of days.
+
+90
+00:05:37,710 --> 00:05:38,967
+And I will see you all next time.
+
+91
+00:05:39,190 --> 00:05:40,175
+Take care, everybody.

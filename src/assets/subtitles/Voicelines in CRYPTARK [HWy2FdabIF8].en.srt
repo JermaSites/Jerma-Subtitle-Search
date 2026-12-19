@@ -1,0 +1,523 @@
+1
+00:00:00,050 --> 00:00:05,005
+And it depressurized, move out to the arming area, and careful you don't bang up my flight deck.
+
+2
+00:00:06,650 --> 00:00:14,979
+I would recommend lowering our equipment overhead to increase our potential profits, but that goes against my firm belief in OVERWHELMING FIREPOWER.
+
+3
+00:00:16,340 --> 00:00:18,831
+Sorry, but sometimes I get a little tickle in my throat.
+
+4
+00:00:20,880 --> 00:00:26,507
+Let's go, a bounty's been posted, and every privateer tugboat in the sector's looking for a piece of the action.
+
+5
+00:00:28,710 --> 00:00:30,286
+Come on, let's get you geared up.
+
+6
+00:00:30,710 --> 00:00:35,304
+I can hear the comm chat if I'm on a cruise, and there's no way those mooks are going to beat us to the fight.
+
+7
+00:00:37,490 --> 00:00:38,322
+There's the Cryptark.
+
+8
+00:00:38,870 --> 00:00:42,928
+Due to target saturation, I'm just going to go ahead and remove the heat locks on all your weapons.
+
+9
+00:00:43,430 --> 00:00:45,240
+You'll be fine, probably.
+
+10
+00:00:47,230 --> 00:00:48,664
+You see the size of these things?
+
+11
+00:00:49,270 --> 00:00:49,981
+Just give me a moment.
+
+12
+00:00:50,550 --> 00:00:53,462
+I got the feeling my poor suit ain't coming back from this.
+
+13
+00:00:55,230 --> 00:00:58,387
+Barrels worn out, armor melted through, servos stripped down?
+
+14
+00:00:58,950 --> 00:01:02,917
+Gah, I'm gonna need to grow another pair of arms to keep up with these refits.
+
+15
+00:01:04,780 --> 00:01:07,658
+Hey, we got a few wins under our belt now, but don't get sloppy.
+
+16
+00:01:08,000 --> 00:01:10,391
+These upcoming ships will need a good whack to open up.
+
+17
+00:01:12,240 --> 00:01:14,857
+Pioneer suit is fed, fueled, and ready to frag.
+
+18
+00:01:15,280 --> 00:01:18,386
+No funny business now, and you have her back home before 11.
+
+19
+00:01:20,630 --> 00:01:25,179
+I'm pretty sure I used enough tape, but just keep an eye on the starboard compression Jack.
+
+20
+00:01:25,680 --> 00:01:27,409
+It might pop off if you pull too many Gs.
+
+21
+00:01:29,400 --> 00:01:33,218
+Pre-flight is green, rack manacles unlocked, and munition cassettes are up and spinning.
+
+22
+00:01:33,640 --> 00:01:35,167
+Whenever you're ready, slowpoke.
+
+23
+00:01:37,780 --> 00:01:39,596
+Hey, look at that sucker pump!
+
+24
+00:01:39,980 --> 00:01:43,926
+The cryptochorus trashed, and my suit made it out in one piece, too!
+
+25
+00:01:46,630 --> 00:01:51,888
+Listen, this domino projector will let you operate multiple suits at once, but they're sympathetically linked.
+
+26
+00:01:52,410 --> 00:01:54,646
+Armor and ammunition are shared between the two.
+
+27
+00:01:55,150 --> 00:01:57,907
+If one gets trashed, you both go down in flames, right?
+
+28
+00:01:58,410 --> 00:01:59,455
+Simple quantum physics.
+
+29
+00:02:02,230 --> 00:02:02,965
+Check, check.
+
+30
+00:02:03,190 --> 00:02:03,896
+You hear me in there?
+
+31
+00:02:04,360 --> 00:02:06,991
+Sometimes the neural splitting makes pilots a little bit fuzzy.
+
+32
+00:02:09,360 --> 00:02:13,818
+I ramped up your telejection matrix for these extended ranges, but I haven't tested it much.
+
+33
+00:02:14,340 --> 00:02:18,254
+If it only gets you halfway back, I apologize in advance.
+
+34
+00:02:20,020 --> 00:02:22,516
+Those shunt engines will be getting a good workout.
+
+35
+00:02:23,060 --> 00:02:27,734
+After you pop it's security core, you'll be able to siphon out enough juice to jump to the next ship in the fleet.
+
+36
+00:02:29,700 --> 00:02:32,589
+Your armament parts should have made contact with the derelict fleet by now.
+
+37
+00:02:32,970 --> 00:02:37,717
+We just rerouted most of these from the supply chain, so I'm not really sure what's in them.
+
+38
+00:02:39,560 --> 00:02:44,174
+Right, let's go down the checklist here and make sure you didn't knock any screws loose on the trip over.
+
+39
+00:02:46,200 --> 00:02:49,726
+Look, whatever happens out there, just don't let them take you alive, okay?
+
+40
+00:02:51,830 --> 00:02:54,707
+We found a few more of those dead lobster fellas that came here before us.
+
+41
+00:02:55,150 --> 00:02:59,508
+Except these ones are drilled full of alien cybernetics and riddled with experimental vivisections.
+
+42
+00:03:00,130 --> 00:03:02,798
+Real scary part is, they're not even that old.
+
+43
+00:03:03,340 --> 00:03:04,588
+A few decades tops.
+
+44
+00:03:06,660 --> 00:03:07,949
+One of your weapons is out of ammo!
+
+45
+00:03:09,620 --> 00:03:12,778
+There should be some supply pods we launched earlier kicking around the ship.
+
+46
+00:03:13,060 --> 00:03:14,127
+You can rearm at one of them.
+
+47
+00:03:15,920 --> 00:03:19,757
+I noticed every time you come back from a mission, you're shot full of holes.
+
+48
+00:03:20,320 --> 00:03:25,227
+Maybe try out this new cloaking field and save me some trouble with the welding, huh?
+
+49
+00:03:27,550 --> 00:03:30,188
+We got our hands on some EMP weaponry.
+
+50
+00:03:30,530 --> 00:03:32,501
+This gear will scramble those critters good.
+
+51
+00:03:34,190 --> 00:03:34,690
+Check.
+
+52
+00:03:34,970 --> 00:03:36,446
+Now spit out a few grenades.
+
+53
+00:03:36,870 --> 00:03:38,896
+Make sure the feed hasn't gummed up again.
+
+54
+00:03:40,520 --> 00:03:41,020
+Good.
+
+55
+00:03:41,360 --> 00:03:43,618
+Finally, fire up that shield generator.
+
+56
+00:03:43,900 --> 00:03:47,434
+I'd rather you burn out the power cell than bring my suit back with holes in it.
+
+57
+00:03:49,000 --> 00:03:50,756
+Keep an eye out for these alien terminals.
+
+58
+00:03:51,180 --> 00:03:57,308
+In exchange for their data banks, our benefactors will be providing us with new equipment licenses for better weapons and gear.
+
+59
+00:03:58,950 --> 00:04:03,587
+They're also licensing us some serious military gear for these advanced data terminals.
+
+60
+00:04:04,450 --> 00:04:07,896
+I guess they expect us to give all these toys back when we're done here.
+
+61
+00:04:10,120 --> 00:04:11,134
+Hey, look at us.
+
+62
+00:04:11,540 --> 00:04:13,657
+We got our mitts on some new equipment licenses.
+
+63
+00:04:14,020 --> 00:04:17,427
+Plug it in the loadout rig here, and I'll get you all geared up, sonny.
+
+64
+00:04:19,010 --> 00:04:21,968
+Hey, remember, all this stuff's got to be paid for.
+
+65
+00:04:22,330 --> 00:04:25,299
+Equipment costs are only logged after you leave the hangar.
+
+66
+00:04:25,740 --> 00:04:28,486
+So feel free to test out new weapons on the target simp.
+
+67
+00:04:30,210 --> 00:04:38,269
+Judging by the energy scarring on this alien chassis we pulled in and a few other examples, it looks like there was some pretty intense infighting within the fleet.
+
+68
+00:04:38,730 --> 00:04:45,258
+Seems to have been bad blood between those with excessive cyber alterations and those keen on keeping all their original bits intact.
+
+69
+00:04:46,820 --> 00:04:54,477
+Pretty obvious which side runs that argument, but a civil war of that scale does explain the militarized hostility we've been encountering on these ships.
+
+70
+00:04:55,940 --> 00:05:00,059
+I'm no art expert, but even I can tell what's going on in this drawing we had recovered.
+
+71
+00:05:00,300 --> 00:05:04,158
+These alien folk were happy and frolicking on their nice green homeworld.
+
+72
+00:05:04,560 --> 00:05:05,936
+But then, bam!
+
+73
+00:05:06,320 --> 00:05:08,326
+A second sun shows up and crashes the party.
+
+74
+00:05:09,910 --> 00:05:18,049
+Ran that star map data we had through the retro simulator again, and sure enough, their home system hooked up with a wayward star, and they got hit with a double sunrise.
+
+75
+00:05:18,450 --> 00:05:18,950
+Whew!
+
+76
+00:05:19,170 --> 00:05:23,445
+Looks like all that solar backwashing gravitational torsion was enough to glass the place.
+
+77
+00:05:25,030 --> 00:05:29,048
+These alien ships are chock-full of advanced tech and science stuff we'd never dreamed of.
+
+78
+00:05:29,390 --> 00:05:34,678
+But I can safely say that their propulsion systems are woefully disappointing, to be polite.
+
+79
+00:05:36,400 --> 00:05:45,139
+Looking at these engine parts we pulled from the last job, no FTL drives, no wormhole stabilizers, no STC folder arrays, just plain-jane sub-light thrusters.
+
+80
+00:05:45,540 --> 00:05:50,268
+They may have come from real far away, but buddy, they sure took the scenic route to get here.
+
+81
+00:05:51,630 --> 00:05:53,687
+Local vector with target vessel is locked.
+
+82
+00:05:54,030 --> 00:05:54,976
+Operate light screen.
+
+83
+00:05:57,190 --> 00:06:01,423
+If this is what these guys did to lawbreakers, I'm glad we still use the good old death penalty.
+
+84
+00:06:03,610 --> 00:06:09,179
+This poor fella's been hardwired directly into his gunnery station, along with what seems to be a list of infractions.
+
+85
+00:06:09,680 --> 00:06:14,535
+What's more, it looks like most of his brain case has been filled with targeting computers and chemical injectors.
+
+86
+00:06:16,060 --> 00:06:17,464
+Lobotomy by Cybernetics.
+
+87
+00:06:19,550 --> 00:06:23,323
+They've been out here for so long, they're cannibalizing themselves for parts.
+
+88
+00:06:25,390 --> 00:06:29,359
+I was wondering what these more freakish alien machines were designed to do exactly.
+
+89
+00:06:29,660 --> 00:06:32,216
+But this nasty looking cutter seems to answer my question.
+
+90
+00:06:32,820 --> 00:06:35,011
+Reclamation of salvageable materials.
+
+91
+00:06:36,960 --> 00:06:39,956
+Checklists are cleared, Pioneer spit shined and weapons free.
+
+92
+00:06:40,680 --> 00:06:42,886
+I'll get the angle grinder out for when you get back.
+
+93
+00:06:44,610 --> 00:06:46,085
+You're getting lit up like a light bulb!
+
+94
+00:06:46,570 --> 00:06:47,926
+Activate one of those repair kits.
+
+95
+00:06:48,230 --> 00:06:50,396
+I'll get to a repair pod and patch up my suit.
+
+96
+00:06:52,000 --> 00:06:53,417
+Guns racked and ammo stacked.
+
+97
+00:06:53,700 --> 00:06:54,976
+Time for some fireworks.
+
+98
+00:06:55,280 --> 00:06:57,411
+Don't be shy with those trigger fingers now.
+
+99
+00:06:59,180 --> 00:07:01,688
+Micro, nuclear, tactical warheads.
+
+100
+00:07:02,230 --> 00:07:04,768
+The government officially condemns the use of these things.
+
+101
+00:07:05,090 --> 00:07:08,056
+I guess that's why they're letting us take them for a spin instead.
+
+102
+00:07:09,860 --> 00:07:14,758
+The contractors have opened up a few new weapon licenses in exchange for recovered data terminals.
+
+103
+00:07:15,180 --> 00:07:17,306
+We'll need this heavier ordnance moving forward.
+
+104
+00:07:18,990 --> 00:07:22,287
+Now they're licensing us industrial equipment instead of weapons.
+
+105
+00:07:22,930 --> 00:07:25,147
+Corrosive unguent projector.
+
+106
+00:07:25,550 --> 00:07:27,802
+Some sort of ghoul gun for dissolving scrap metal.
+
+107
+00:07:29,370 --> 00:07:32,579
+Got some new special munitions fresh off the black site.
+
+108
+00:07:33,100 --> 00:07:35,272
+Nano trackers and vectin stabilizers.
+
+109
+00:07:36,620 --> 00:07:39,933
+Back in my day, bullets only flew in the direction you pointed.
+
+110
+00:07:41,560 --> 00:07:45,427
+The old gunhead here's got four weapon hardpoints and four item brackets.
+
+111
+00:07:47,230 --> 00:07:50,543
+First up, rattle off a few rounds from the machine gun into the targets.
+
+112
+00:07:52,270 --> 00:07:52,770
+Check.
+
+113
+00:07:53,050 --> 00:07:56,939
+Next, the ram spike should punch a hole through anything that gets too close.
+
+114
+00:07:57,580 --> 00:07:58,143
+Targets up!
+
+115
+00:07:59,770 --> 00:08:01,738
+I got all the armaments cataloged by type.
+
+116
+00:08:02,140 --> 00:08:04,757
+Be sure to let me know how much ammo you want for each gun, too.
+
+117
+00:08:05,240 --> 00:08:06,629
+These things get hungry out there.
+
+118
+00:08:08,200 --> 00:08:13,728
+Lastly, there's four utility item brackets that can be loaded up with whatever goodies you think might come in handy.
+
+119
+00:08:15,310 --> 00:08:18,567
+I can modify the amount of hull durability your suit has as well.
+
+120
+00:08:19,050 --> 00:08:21,683
+Bolting on extra plating can get pricey, though.
+
+121
+00:08:23,230 --> 00:08:24,906
+Right, let's get down to business.
+
+122
+00:08:25,270 --> 00:08:29,084
+You got four weapon points that can carry whatever hardware we got licenses for.
+
+123
+00:08:30,670 --> 00:08:36,378
+Your aim must be getting shoddy, because our cleaner on the inside just sent us an alien beastie, fully intact.
+
+124
+00:08:37,900 --> 00:08:41,177
+A fossilized skeleton with extensive cybernetic augmentations.
+
+125
+00:08:41,700 --> 00:08:44,829
+Well, skeleton might be giving it too much credit.
+
+126
+00:08:45,150 --> 00:08:49,308
+This guy's not much more than a skull and spinal column with a murder machine wrapper.
+
+127
+00:08:49,650 --> 00:08:52,386
+He's long dead, but his implants don't seem to know that.
+
+128
+00:08:52,970 --> 00:08:54,896
+Creepy robotic bone puppet.
+
+129
+00:08:56,280 --> 00:09:00,198
+Remember, you can test fire any of your weapons at the targets for no cost.
+
+130
+00:09:00,620 --> 00:09:04,318
+Looks and feels just like the real thing, but it's all AR simulated.
+
+131
+00:09:04,640 --> 00:09:09,332
+You didn't think I'd really let you blast all that heavy artillery inside my pressurized hangar, did you?

@@ -1,0 +1,2779 @@
+1
+00:01:37,300 --> 00:01:38,029
+Hi, hi everybody.
+
+2
+00:01:38,070 --> 00:01:41,202
+Today we're going to play Wall-E Phones Home.
+
+3
+00:01:43,270 --> 00:01:43,830
+Watch your ears.
+
+4
+00:01:43,830 --> 00:01:44,727
+No, you don't have to watch your ears.
+
+5
+00:01:44,890 --> 00:01:45,320
+I lied.
+
+6
+00:01:45,320 --> 00:01:45,939
+Don't worry about that.
+
+7
+00:01:45,960 --> 00:01:46,704
+Everything's going to be okay.
+
+8
+00:01:49,800 --> 00:01:50,604
+A little irritated today.
+
+9
+00:01:52,090 --> 00:01:53,210
+Didn't wake up on the wrong side of the bed.
+
+10
+00:01:53,210 --> 00:01:54,303
+Had a pretty good day, actually.
+
+11
+00:01:54,870 --> 00:01:55,717
+Had a very good day.
+
+12
+00:01:57,410 --> 00:01:58,410
+I'm thinking about E3.
+
+13
+00:01:58,430 --> 00:02:00,609
+It's going to be fun.
+
+14
+00:02:00,690 --> 00:02:02,295
+It's coming up this Monday, Tuesday time.
+
+15
+00:02:03,980 --> 00:02:05,938
+But a little irritated by a couple of things.
+
+16
+00:02:06,200 --> 00:02:08,580
+Just a slight irritation of a few things very specifically.
+
+17
+00:02:08,620 --> 00:02:09,528
+We'll go over them real quickly.
+
+18
+00:02:11,000 --> 00:02:13,175
+If you weren't here earlier, you may not have been here.
+
+19
+00:02:13,940 --> 00:02:15,810
+Maybe like 15, 20 minutes ago.
+
+20
+00:02:17,560 --> 00:02:18,060
+We had a poll.
+
+21
+00:02:19,250 --> 00:02:22,527
+That poll was designed for you guys to vote on the game we were going to play.
+
+22
+00:02:23,130 --> 00:02:24,943
+I had two games that we narrowed it down to.
+
+23
+00:02:25,830 --> 00:02:28,229
+And one of them was not the one I'm playing right now.
+
+24
+00:02:28,430 --> 00:02:29,260
+It was not this one.
+
+25
+00:02:30,030 --> 00:02:32,365
+Let's go ahead and switch over just so we're done with the intro.
+
+26
+00:02:33,230 --> 00:02:34,249
+Put the fucking music on.
+
+27
+00:02:34,290 --> 00:02:35,394
+The nice fucking music.
+
+28
+00:02:36,760 --> 00:02:37,868
+Put on the nice fucking music.
+
+29
+00:02:39,620 --> 00:02:40,838
+So it wasn't supposed to be this.
+
+30
+00:02:40,980 --> 00:02:41,627
+This one didn't win.
+
+31
+00:02:42,740 --> 00:02:43,507
+The Saboteur one.
+
+32
+00:02:44,820 --> 00:02:47,674
+I bought the Saboteur on goodoldgames.com.
+
+33
+00:02:49,000 --> 00:02:51,159
+Which, you know, it has its own launcher.
+
+34
+00:02:51,220 --> 00:02:54,275
+It has its own emulation software built into the game.
+
+35
+00:02:55,240 --> 00:02:58,096
+They have DOS boxes pretty much built in to make sure it works.
+
+36
+00:02:58,880 --> 00:03:00,093
+It don't fucking work.
+
+37
+00:03:00,740 --> 00:03:01,528
+It just doesn't open.
+
+38
+00:03:02,780 --> 00:03:03,592
+So, don't worry.
+
+39
+00:03:04,100 --> 00:03:04,600
+It's okay.
+
+40
+00:03:05,020 --> 00:03:08,096
+If a Jerma tries to play games that are fucking more than five years old, they don't open.
+
+41
+00:03:08,880 --> 00:03:09,489
+No matter what I do.
+
+42
+00:03:10,260 --> 00:03:16,189
+Like, God seriously looks down every time I fucking buy a game that's more than five years old and goes, Good luck, dickhead!
+
+43
+00:03:16,730 --> 00:03:22,608
+And fucking, like, throws a lightning bolt down, and then, like, Loki's the fucking backstabs me, just like in Smite, and that game sucks.
+
+44
+00:03:23,230 --> 00:03:23,650
+No, it doesn't.
+
+45
+00:03:23,650 --> 00:03:24,150
+That game's fine.
+
+46
+00:03:24,170 --> 00:03:24,630
+That game's fine.
+
+47
+00:03:24,630 --> 00:03:25,269
+You'll like that game.
+
+48
+00:03:25,290 --> 00:03:25,610
+Go get it.
+
+49
+00:03:25,610 --> 00:03:26,589
+Go play Smite if you like it.
+
+50
+00:03:26,630 --> 00:03:31,306
+It's a fucking top-down... I mean, all the top-down fucking League of Legends games that people like for no reason.
+
+51
+00:03:32,430 --> 00:03:35,565
+That people pretend to like because they think it's cool.
+
+52
+00:03:36,630 --> 00:03:38,660
+Well, play the one that's the third-person one.
+
+53
+00:03:38,720 --> 00:03:39,060
+Smite.
+
+54
+00:03:39,060 --> 00:03:39,653
+Smite.com.
+
+55
+00:03:39,980 --> 00:03:40,737
+Smitegame.com.
+
+56
+00:03:40,860 --> 00:03:41,360
+Check it out.
+
+57
+00:03:43,540 --> 00:03:45,237
+Alright.
+
+58
+00:03:45,520 --> 00:03:46,020
+We're ready to go.
+
+59
+00:03:48,010 --> 00:03:49,266
+This game might not be any good.
+
+60
+00:03:49,570 --> 00:03:50,208
+That's my point.
+
+61
+00:03:50,270 --> 00:03:51,022
+I'm like scared.
+
+62
+00:03:51,510 --> 00:03:52,880
+This game might not fucking be good.
+
+63
+00:03:52,940 --> 00:03:54,020
+But by the way, hold on a second.
+
+64
+00:03:54,040 --> 00:03:56,354
+We're on extreme quality level.
+
+65
+00:03:57,260 --> 00:03:58,508
+Just want to make sure you guys are aware of that.
+
+66
+00:04:00,360 --> 00:04:01,498
+Controls, I'm sure I'll learn.
+
+67
+00:04:01,600 --> 00:04:02,469
+This is phoning home.
+
+68
+00:04:02,590 --> 00:04:03,538
+This game's going to flag out.
+
+69
+00:04:04,910 --> 00:04:05,607
+There is no next.
+
+70
+00:04:05,710 --> 00:04:06,767
+Actually, there is a next.
+
+71
+00:04:06,950 --> 00:04:07,521
+There is a next.
+
+72
+00:04:07,950 --> 00:04:08,854
+There are two nexts.
+
+73
+00:04:10,240 --> 00:04:12,375
+And at this point... Shut up, bird.
+
+74
+00:04:13,120 --> 00:04:14,693
+At this point, I, like, don't care.
+
+75
+00:04:15,580 --> 00:04:16,879
+Like, what happens after this.
+
+76
+00:04:16,960 --> 00:04:19,400
+Because, like, I already got really irritated with the whole fucking saboteur thing.
+
+77
+00:04:19,440 --> 00:04:20,226
+That game looked really fun.
+
+78
+00:04:22,000 --> 00:04:24,149
+Uh, wait, there's Ultimate Battle Epic Simulator.
+
+79
+00:04:24,310 --> 00:04:28,025
+Ultimate Epic Battle Simulator came out with its 1.0 update.
+
+80
+00:04:29,150 --> 00:04:29,908
+So, there's that.
+
+81
+00:04:30,010 --> 00:04:30,759
+They added some stuff.
+
+82
+00:04:31,770 --> 00:04:33,209
+Apparently, it might be worth checking out.
+
+83
+00:04:33,270 --> 00:04:36,007
+And then there's also Sniper Ghost Wolf 3.
+
+84
+00:04:36,510 --> 00:04:39,002
+Sniper Ghost Wolf 3 is still... Sniper Ghost Warrior 3.
+
+85
+00:04:40,550 --> 00:04:41,703
+It is still an option.
+
+86
+00:04:42,350 --> 00:04:46,055
+Even though nobody... None of you want me to fucking play it.
+
+87
+00:04:49,560 --> 00:04:51,195
+So, I mean, there's that.
+
+88
+00:04:51,720 --> 00:04:53,903
+There are a couple of next options.
+
+89
+00:04:59,590 --> 00:05:00,313
+Oh, let me just make a tweet.
+
+90
+00:05:04,570 --> 00:05:05,070
+And there it is.
+
+91
+00:05:11,240 --> 00:05:27,899
+Sniper series sucks We'll see how far we get in this I'm not gonna judge I went into this tonight was gonna be pretty open and we're just gonna be just chillin and playing it for a few hours You know how it is Holy shit, somebody just gave fi- What's with the explosions?
+
+92
+00:05:28,800 --> 00:05:30,886
+SticksRenegade just gave 50 fucking dollars
+
+93
+00:05:32,250 --> 00:05:33,240
+Thanks a lot, Stix Renegade.
+
+94
+00:05:34,210 --> 00:05:35,709
+Don't worry, we come to these streams for you.
+
+95
+00:05:35,770 --> 00:05:36,949
+At least I do, not for the games.
+
+96
+00:05:37,010 --> 00:05:40,725
+You can even just pick your fucking nose for hours and I will watch it.
+
+97
+00:05:41,870 --> 00:05:43,382
+I will watch because you're the best.
+
+98
+00:05:44,390 --> 00:05:46,162
+Well, Stix, that's very, very kind of you.
+
+99
+00:05:47,430 --> 00:05:51,857
+But even still, I don't want my streams to not be...
+
+100
+00:05:53,980 --> 00:06:01,829
+Boring I'm not a boring guy and even a very high energy person so like I get I don't want to be boring You want to watch a boring stream?
+
+101
+00:06:02,850 --> 00:06:07,790
+I'll give you a couple of fucking names that you could go watch one of them's Vinny God damn it.
+
+102
+00:06:07,850 --> 00:06:08,250
+I'm sorry.
+
+103
+00:06:08,250 --> 00:06:14,830
+I was a joke that was a callback to like fucking four days ago That was a callback to like four days ago.
+
+104
+00:06:14,890 --> 00:06:15,409
+That was a joke.
+
+105
+00:06:15,450 --> 00:06:20,977
+It's a complete fabrication his stream is fucking fantastic Okay, like that was a fucking callback
+
+106
+00:06:23,460 --> 00:06:24,068
+Don't worry.
+
+107
+00:06:24,270 --> 00:06:24,821
+It was a joke.
+
+108
+00:06:25,250 --> 00:06:29,149
+Vinny, if somebody links this to you, I still get like 12 seconds on the odd shot or the VOD or whatever.
+
+109
+00:06:29,450 --> 00:06:29,950
+It was a joke.
+
+110
+00:06:29,970 --> 00:06:30,350
+Fuck you.
+
+111
+00:06:30,350 --> 00:06:30,859
+You're a good dude.
+
+112
+00:06:31,470 --> 00:06:32,464
+We followed each other on Twitter.
+
+113
+00:06:32,870 --> 00:06:34,150
+We just followed each other on Twitter.
+
+114
+00:06:34,170 --> 00:06:34,912
+That's how you know we're cool.
+
+115
+00:06:37,540 --> 00:06:38,560
+I don't think you guys even knew that.
+
+116
+00:06:38,580 --> 00:06:40,054
+I mean, we followed each other on Twitter.
+
+117
+00:06:40,660 --> 00:06:43,380
+That's a big fucking step in being like best fucking friends.
+
+118
+00:06:43,380 --> 00:06:46,429
+You know what I mean?
+
+119
+00:06:46,790 --> 00:06:47,872
+I don't get that reference.
+
+120
+00:06:53,140 --> 00:06:57,074
+I love this, like, alright, here's something funny, though, about this whole thing.
+
+121
+00:06:58,620 --> 00:07:00,796
+Like, I haven't, like, never, like, spoken to him.
+
+122
+00:07:01,420 --> 00:07:03,219
+We went back and forth, just like, hey, what's up, dude?
+
+123
+00:07:03,360 --> 00:07:03,991
+Hey, what's up, man?
+
+124
+00:07:04,480 --> 00:07:04,980
+Like, that was it.
+
+125
+00:07:05,340 --> 00:07:07,545
+That was, like, the extent of our, like, hey, what's going on, man?
+
+126
+00:07:10,050 --> 00:07:11,733
+Following each other on Twitter, might as well be married.
+
+127
+00:07:16,340 --> 00:07:23,170
+It was just a callback to the... You saw the fucking dumb shitty car crash stream that I did like last week.
+
+128
+00:07:23,370 --> 00:07:24,300
+That was a callback joke.
+
+129
+00:07:25,290 --> 00:07:26,089
+He's a swell guy.
+
+130
+00:07:26,150 --> 00:07:27,668
+He's fucking funny and his streams are great.
+
+131
+00:07:27,850 --> 00:07:28,835
+So don't worry about that.
+
+132
+00:07:29,820 --> 00:07:31,518
+Alright, um, but thank you, Styx.
+
+133
+00:07:31,720 --> 00:07:32,259
+Appreciate that.
+
+134
+00:07:32,280 --> 00:07:37,037
+And also, Hole of One, let's just get a little, this is going to be a shitty opening cutscene, this is guaranteed, so let's just, let's talk over it.
+
+135
+00:07:38,040 --> 00:07:40,417
+Uh, Reaper 500, thanks for the 500.
+
+136
+00:07:40,800 --> 00:07:41,639
+This is loud, too.
+
+137
+00:07:41,700 --> 00:07:45,090
+Ion, we are experiencing an irresistible gravitational pull.
+
+138
+00:07:45,090 --> 00:07:47,350
+I don't know if you guys can hear me, but Reaper, thanks for the 500.
+
+139
+00:07:47,350 --> 00:07:50,090
+Let me know that you are the only stripper that I ask to spend money on.
+
+140
+00:07:50,090 --> 00:07:50,929
+This is not a simulation.
+
+141
+00:07:50,990 --> 00:07:52,250
+Don't make me look bad.
+
+142
+00:07:52,250 --> 00:07:53,442
+This is not a simulation.
+
+143
+00:07:54,250 --> 00:07:55,910
+Dropping fuel reserves as per protocol.
+
+144
+00:07:55,950 --> 00:07:59,078
+Thank you.
+
+145
+00:07:59,980 --> 00:08:18,060
+He recalls fitting low energy and plans what I never said that I was kidding We're going there's no audio brace for impact This is just a wall-e ripoff Don't worry my stream sucks I
+
+146
+00:08:32,610 --> 00:08:33,207
+Oh god, hold on.
+
+147
+00:08:33,310 --> 00:08:33,938
+Hold on a second.
+
+148
+00:08:34,970 --> 00:08:35,729
+It's very important.
+
+149
+00:08:35,770 --> 00:08:36,960
+Thank you, Mr. Sandman, for the 10 bucks.
+
+150
+00:08:37,020 --> 00:08:38,998
+They say, why have I given you 100 dollars?
+
+151
+00:08:39,260 --> 00:08:39,760
+I don't know, man.
+
+152
+00:08:54,450 --> 00:08:55,410
+Thank you for the 10 bucks.
+
+153
+00:08:55,430 --> 00:08:57,240
+Also, thank you, Hall of One Zombie, for the 15 bucks.
+
+154
+00:08:59,090 --> 00:09:02,220
+Your perseverance don't... But don't still don't understand.
+
+155
+00:09:02,280 --> 00:09:03,419
+Alright, what do I do?
+
+156
+00:09:03,460 --> 00:09:03,960
+L to what?
+
+157
+00:09:04,220 --> 00:09:04,772
+L is like the journal.
+
+158
+00:09:05,160 --> 00:09:05,875
+Weaponize yourself.
+
+159
+00:09:06,140 --> 00:09:06,888
+W, A, S, D is move.
+
+160
+00:09:08,060 --> 00:09:09,171
+I do... Hold on.
+
+161
+00:09:10,040 --> 00:09:11,589
+I do need... This is very important.
+
+162
+00:09:13,460 --> 00:09:20,410
+I need... The sensitivity is way too high.
+
+163
+00:09:20,470 --> 00:09:22,708
+I think it's probably in controls.
+
+164
+00:09:22,950 --> 00:09:23,574
+It sure is.
+
+165
+00:09:26,070 --> 00:09:29,230
+Uh, sensitivity... Yeah, yeah, move that way down.
+
+166
+00:09:29,290 --> 00:09:33,090
+Okay, is that better?
+
+167
+00:09:33,130 --> 00:09:36,405
+Yeah, that's better.
+
+168
+00:09:37,430 --> 00:09:38,999
+Might be a little too low, but that's fine.
+
+169
+00:09:39,120 --> 00:09:39,913
+Alright, so what do I do here?
+
+170
+00:09:40,380 --> 00:09:41,028
+Walk off the plane?
+
+171
+00:09:41,940 --> 00:09:42,440
+Pick up.
+
+172
+00:09:42,520 --> 00:09:47,259
+E. Okay, that is better than nothing.
+
+173
+00:09:47,480 --> 00:09:51,116
+Okay, I can... Apparently I have a fucking... I have a tuba.
+
+174
+00:09:52,000 --> 00:09:52,695
+A mini tuba.
+
+175
+00:09:52,900 --> 00:09:54,984
+I have a mini black tuba.
+
+176
+00:09:57,690 --> 00:09:59,076
+Well, the mouth part of the tuba.
+
+177
+00:09:59,880 --> 00:10:00,380
+What's that part?
+
+178
+00:10:01,080 --> 00:10:01,599
+Does this hurt you?
+
+179
+00:10:01,620 --> 00:10:02,368
+Can you get hurt in this game?
+
+180
+00:10:03,540 --> 00:10:04,040
+Yes, you can.
+
+181
+00:10:04,040 --> 00:10:05,027
+Alright, I'm just making sure.
+
+182
+00:10:06,920 --> 00:10:08,017
+That noise is really annoying.
+
+183
+00:10:08,220 --> 00:10:11,147
+Alright, what do I... There's fucking dinosaurs in this game.
+
+184
+00:10:12,590 --> 00:10:14,296
+There's like giant pterodactyls.
+
+185
+00:10:18,110 --> 00:10:20,836
+Okay, this game is... Everyone thought this game was going to be fucking boring.
+
+186
+00:10:23,060 --> 00:10:24,236
+I don't know about that one, guys.
+
+187
+00:10:24,560 --> 00:10:26,451
+This might be really, really interesting.
+
+188
+00:10:28,040 --> 00:10:28,540
+Where do I go?
+
+189
+00:10:29,400 --> 00:10:30,504
+Weaponize yourself.
+
+190
+00:10:32,010 --> 00:10:32,745
+Power up fuel.
+
+191
+00:10:32,970 --> 00:10:37,082
+Access crafting tools via the inventory.
+
+192
+00:10:39,750 --> 00:10:40,280
+Yeah, that one.
+
+193
+00:10:40,850 --> 00:10:41,350
+Activate.
+
+194
+00:10:41,650 --> 00:10:42,470
+I don't have anything else.
+
+195
+00:10:42,490 --> 00:10:44,350
+I wasn't really paying that much attention.
+
+196
+00:10:44,370 --> 00:10:45,907
+Up here?
+
+197
+00:10:46,210 --> 00:10:46,712
+Can you jump?
+
+198
+00:10:50,630 --> 00:10:51,570
+I can hover, apparently.
+
+199
+00:10:51,590 --> 00:10:53,969
+If I hold the button down.
+
+200
+00:10:54,130 --> 00:10:54,630
+Okay, cool.
+
+201
+00:10:56,010 --> 00:10:56,820
+Now look at this.
+
+202
+00:10:57,670 --> 00:10:59,363
+I guess that is what they call life.
+
+203
+00:11:00,250 --> 00:11:01,280
+Pretty atrocious stuff.
+
+204
+00:11:02,370 --> 00:11:02,870
+Be careful.
+
+205
+00:11:04,150 --> 00:11:04,650
+Huh?
+
+206
+00:11:08,380 --> 00:11:09,279
+Is it fall damage?
+
+207
+00:11:09,320 --> 00:11:09,820
+I hope not.
+
+208
+00:11:09,860 --> 00:11:11,273
+You are almost out of fuel.
+
+209
+00:11:12,040 --> 00:11:14,252
+Watch for mushrooms and flowers.
+
+210
+00:11:15,580 --> 00:11:16,606
+Looks like it's crap fuel.
+
+211
+00:11:19,300 --> 00:11:24,110
+Ion's reserves of fuel are very low and it needs to stuff up on it to run the thruster.
+
+212
+00:11:24,270 --> 00:11:26,890
+I ordered the trainee to look out for mushrooms and flowers.
+
+213
+00:11:26,890 --> 00:11:28,066
+I was just kidding about Vinny, by the way.
+
+214
+00:11:28,370 --> 00:11:29,098
+Like, I was kidding.
+
+215
+00:11:30,210 --> 00:11:31,605
+To collect the two ingredients we need.
+
+216
+00:11:32,130 --> 00:11:33,645
+Two mitox and one seed.
+
+217
+00:11:34,210 --> 00:11:37,680
+Without the thruster, Ion would face insurmountable difficulties in rocky terrain.
+
+218
+00:11:37,760 --> 00:11:37,920
+Okay.
+
+219
+00:11:37,920 --> 00:11:42,234
+Alright, unlocked fuel.
+
+220
+00:11:44,260 --> 00:11:45,455
+Fuel, there it is.
+
+221
+00:11:45,880 --> 00:11:47,052
+Refills 30% of the fuel for the thruster.
+
+222
+00:11:47,800 --> 00:11:49,244
+Yeah.
+
+223
+00:11:54,700 --> 00:11:55,234
+Don't tell him!
+
+224
+00:11:55,440 --> 00:11:56,243
+Don't really tell him!
+
+225
+00:12:00,220 --> 00:12:02,074
+It's gonna be so awkward when I see him at E3.
+
+226
+00:12:02,900 --> 00:12:04,099
+And I like give him a high five.
+
+227
+00:12:04,180 --> 00:12:05,317
+Is he even going to E3?
+
+228
+00:12:05,500 --> 00:12:07,230
+I don't know.
+
+229
+00:12:07,310 --> 00:12:07,810
+Maybe.
+
+230
+00:12:09,650 --> 00:12:11,106
+I don't think I can... I don't have any items.
+
+231
+00:12:11,470 --> 00:12:12,197
+I can't craft that yet.
+
+232
+00:12:13,470 --> 00:12:16,210
+I'm assuming I'm gonna need like rocks and stones and shit.
+
+233
+00:12:16,250 --> 00:12:21,900
+Oh, there are the mushrooms.
+
+234
+00:12:21,980 --> 00:12:22,480
+Okay.
+
+235
+00:12:23,520 --> 00:12:24,269
+Scan resource.
+
+236
+00:12:25,100 --> 00:12:26,527
+Scanned matter categorized.
+
+237
+00:12:27,230 --> 00:12:27,730
+Mitox.
+
+238
+00:12:28,390 --> 00:12:29,947
+Part one of the fuel recipe.
+
+239
+00:12:30,190 --> 00:12:30,690
+Cool.
+
+240
+00:12:30,830 --> 00:12:31,857
+Now look for flowers.
+
+241
+00:12:33,750 --> 00:12:36,190
+So this is, we gotta get the roses and we gotta get the mitox.
+
+242
+00:12:36,210 --> 00:12:38,003
+Did you notice the symbols on your compass?
+
+243
+00:12:38,990 --> 00:12:39,490
+Yeah.
+
+244
+00:12:40,010 --> 00:12:43,389
+Once a resource is scanned, your compass will point to similar signatures.
+
+245
+00:12:43,490 --> 00:12:43,990
+Cool.
+
+246
+00:12:44,990 --> 00:12:45,906
+These are flowers, right?
+
+247
+00:12:46,110 --> 00:12:48,885
+Variety is the key to learning about the planet.
+
+248
+00:12:49,730 --> 00:12:52,302
+Keep exploring and identifying new resources.
+
+249
+00:12:54,170 --> 00:12:54,670
+Okay, cool.
+
+250
+00:12:56,010 --> 00:13:10,300
+So this is just Wall-E and what was that dumb space game that was like terrible and was fun for like 45 minutes and it was in development for like six years and everybody thought it was going to be the best game ever made and it turned out it was just kind of like crappy and you like scanned for resources and shit.
+
+251
+00:13:10,360 --> 00:13:10,860
+What was that game?
+
+252
+00:13:14,340 --> 00:13:14,840
+Skyland?
+
+253
+00:13:15,140 --> 00:13:16,332
+No, Skyfall.
+
+254
+00:13:17,080 --> 00:13:17,662
+What was it called?
+
+255
+00:13:20,750 --> 00:13:21,250
+No Man's Sky.
+
+256
+00:13:21,330 --> 00:13:21,830
+There it was.
+
+257
+00:13:22,250 --> 00:13:23,253
+I'm going to get all these mushrooms.
+
+258
+00:13:25,720 --> 00:13:55,110
+mobile unit agility status success a spark of hope still you are trying to kill the butterfly where are these aren't these are not flowers of your structural integrity avoid heat avoid aggressive life there there's some flowers avoid falling from great heights you can improve structural integrity with hull repairs or circuit perch there are the flowers extract those seeds matter categorized seeds
+
+259
+00:13:56,070 --> 00:13:57,684
+Part two of the fuel recipe.
+
+260
+00:13:58,370 --> 00:14:01,279
+Now check your inventory and craft some fuel.
+
+261
+00:14:01,720 --> 00:14:02,220
+Okay.
+
+262
+00:14:03,440 --> 00:14:04,398
+Craft some fuel.
+
+263
+00:14:04,480 --> 00:14:04,980
+Okay.
+
+264
+00:14:05,080 --> 00:14:05,946
+How do we craft fuel?
+
+265
+00:14:07,940 --> 00:14:08,506
+Craft item.
+
+266
+00:14:09,860 --> 00:14:12,434
+Make sure you always have enough fuel in store.
+
+267
+00:14:13,660 --> 00:14:14,160
+Okay.
+
+268
+00:14:14,380 --> 00:14:17,649
+And try finding other resources while I continue my analysis.
+
+269
+00:14:18,030 --> 00:14:18,410
+Two of those.
+
+270
+00:14:18,410 --> 00:14:18,910
+Alright, cool.
+
+271
+00:14:18,990 --> 00:14:19,370
+Got it.
+
+272
+00:14:19,370 --> 00:14:21,526
+Watch for anything that catches your eye.
+
+273
+00:14:22,130 --> 00:14:22,815
+So it is going, huh?
+
+274
+00:14:24,690 --> 00:14:26,332
+Is there like a goal here?
+
+275
+00:14:32,620 --> 00:14:35,114
+Why would there be rain on my screen?
+
+276
+00:14:36,100 --> 00:14:37,155
+This is a third-person game.
+
+277
+00:14:37,480 --> 00:14:37,980
+Wow.
+
+278
+00:14:39,640 --> 00:14:42,220
+You can really, really pull out.
+
+279
+00:14:42,240 --> 00:14:42,380
+Okay.
+
+280
+00:14:42,380 --> 00:14:45,320
+Fix the circuitry.
+
+281
+00:14:45,320 --> 00:14:45,820
+Alright.
+
+282
+00:14:59,460 --> 00:15:00,419
+So how do I learn how to do that?
+
+283
+00:15:00,460 --> 00:15:01,698
+Circuit purge.
+
+284
+00:15:01,800 --> 00:15:06,356
+Jetport inventory, collect the necessary resources, and craft that circuit purge.
+
+285
+00:15:07,540 --> 00:15:08,465
+We need to phone home.
+
+286
+00:15:11,160 --> 00:15:12,274
+He said the title, okay.
+
+287
+00:15:12,760 --> 00:15:14,465
+So we need three of these squids.
+
+288
+00:15:16,230 --> 00:15:17,378
+Two baby squids.
+
+289
+00:15:18,970 --> 00:15:21,106
+One baby squid, three full grown squids.
+
+290
+00:15:21,690 --> 00:15:24,763
+And two of my old intro from like 2011.
+
+291
+00:15:26,530 --> 00:15:29,080
+As if the planet is sucking the water out of them.
+
+292
+00:15:29,140 --> 00:15:29,640
+Okay, got it.
+
+293
+00:15:30,140 --> 00:15:30,640
+Strain.
+
+294
+00:15:32,920 --> 00:15:35,939
+Strain.
+
+295
+00:15:36,020 --> 00:15:36,742
+Roll credits.
+
+296
+00:15:43,480 --> 00:15:44,678
+It's kind of relaxing so far.
+
+297
+00:15:44,840 --> 00:15:46,279
+I can't wait till I fight a dinosaur.
+
+298
+00:15:46,320 --> 00:15:46,842
+It's going to be fun.
+
+299
+00:15:50,880 --> 00:15:51,380
+Alright.
+
+300
+00:15:51,840 --> 00:15:52,415
+How much do I need?
+
+301
+00:15:52,620 --> 00:15:55,460
+I need two of these.
+
+302
+00:15:55,520 --> 00:15:56,708
+Where are these?
+
+303
+00:15:58,540 --> 00:15:59,583
+Look out for tree stumps.
+
+304
+00:16:01,810 --> 00:16:02,452
+Tree stumps.
+
+305
+00:16:07,990 --> 00:16:09,001
+Hmm.
+
+306
+00:16:09,870 --> 00:16:10,370
+Hmm.
+
+307
+00:16:10,750 --> 00:16:12,685
+Hmm.
+
+308
+00:16:13,290 --> 00:16:14,698
+Ooh, lightning!
+
+309
+00:16:16,850 --> 00:16:17,547
+This is shit.
+
+310
+00:16:17,650 --> 00:16:18,150
+Hey!
+
+311
+00:16:18,770 --> 00:16:19,869
+Hold on, don't say that yet.
+
+312
+00:16:19,950 --> 00:16:20,390
+What is this?
+
+313
+00:16:20,390 --> 00:16:23,563
+What does that mean?
+
+314
+00:16:25,110 --> 00:16:26,213
+Well, just, this is the tutorial.
+
+315
+00:16:29,020 --> 00:16:30,067
+It's teaching us these things.
+
+316
+00:16:32,160 --> 00:16:32,924
+This looks like a tree trunk.
+
+317
+00:16:36,200 --> 00:16:36,824
+Let's go over here.
+
+318
+00:16:39,080 --> 00:16:40,179
+How can a robot be out in the rain?
+
+319
+00:16:40,220 --> 00:16:40,801
+That's a good question.
+
+320
+00:16:44,690 --> 00:16:45,150
+Just wait.
+
+321
+00:16:45,150 --> 00:16:46,692
+I'm going to be fighting dinosaurs.
+
+322
+00:16:52,640 --> 00:16:53,476
+Game sucks.
+
+323
+00:16:53,700 --> 00:16:55,178
+No, the game doesn't suck.
+
+324
+00:16:55,300 --> 00:16:56,266
+You see what I have in my hand?
+
+325
+00:16:58,380 --> 00:16:59,339
+There's fighting in this game.
+
+326
+00:16:59,380 --> 00:16:59,919
+I have a weapon.
+
+327
+00:16:59,960 --> 00:17:01,142
+I'm just going to watch out for the creepers.
+
+328
+00:17:06,030 --> 00:17:06,530
+Oh, there we go.
+
+329
+00:17:07,190 --> 00:17:07,730
+Oh, it's okay.
+
+330
+00:17:07,730 --> 00:17:08,734
+This is the first obstacle.
+
+331
+00:17:12,270 --> 00:17:14,289
+I thought you could hold it down forever, but you can't.
+
+332
+00:17:14,350 --> 00:17:15,779
+Your structural integrity is below 50%.
+
+333
+00:17:17,390 --> 00:17:20,736
+You should try to repair your hull and be more careful.
+
+334
+00:17:22,820 --> 00:17:24,044
+I need to pick up the little squids.
+
+335
+00:17:28,580 --> 00:17:30,551
+This entertainment media is insufficient.
+
+336
+00:17:32,160 --> 00:17:32,671
+Just wait.
+
+337
+00:17:33,080 --> 00:17:35,070
+It's gonna get... Just hold on a second.
+
+338
+00:17:35,170 --> 00:17:36,088
+Stop reading chat.
+
+339
+00:17:36,170 --> 00:17:37,105
+I have to read chat.
+
+340
+00:17:37,390 --> 00:17:39,800
+That's my job, is to read chat.
+
+341
+00:17:42,350 --> 00:17:42,870
+Don't you understand?
+
+342
+00:17:42,870 --> 00:17:44,946
+This is just teaching us how to collect things.
+
+343
+00:17:45,470 --> 00:17:47,761
+Okay, I need one of these little things.
+
+344
+00:17:49,710 --> 00:17:51,199
+Look out for tree stumps.
+
+345
+00:17:51,400 --> 00:17:51,917
+Where the hell is it?
+
+346
+00:17:52,020 --> 00:17:52,841
+I need one tree stump.
+
+347
+00:18:11,430 --> 00:18:12,413
+No tree stump here.
+
+348
+00:18:18,390 --> 00:18:18,890
+Tree stump?
+
+349
+00:18:20,470 --> 00:18:21,313
+No, this is like gold.
+
+350
+00:18:22,960 --> 00:18:23,556
+What the hell is this?
+
+351
+00:18:23,720 --> 00:18:24,120
+No.
+
+352
+00:18:24,120 --> 00:18:28,326
+I can get the superconductive.
+
+353
+00:18:31,410 --> 00:18:34,638
+My data predicted it, but it is usually produced in labs.
+
+354
+00:18:35,240 --> 00:18:37,780
+We know of no other planet where it is safely lying around.
+
+355
+00:18:37,800 --> 00:18:39,779
+You call your job being that of a kindergartner.
+
+356
+00:18:39,880 --> 00:18:40,180
+What?
+
+357
+00:18:40,180 --> 00:18:40,867
+Reading chat?
+
+358
+00:18:42,020 --> 00:18:42,944
+What are you implying?
+
+359
+00:18:44,630 --> 00:18:49,949
+There's a tree stump.
+
+360
+00:18:50,190 --> 00:18:50,690
+Finally.
+
+361
+00:18:51,250 --> 00:18:52,297
+Alright, good, good, good.
+
+362
+00:18:54,370 --> 00:18:55,089
+Cool, now I can make it.
+
+363
+00:18:55,130 --> 00:18:55,630
+Circuit purge, craft it.
+
+364
+00:18:55,710 --> 00:18:56,210
+Okay, I got one.
+
+365
+00:18:56,230 --> 00:18:56,730
+Got it.
+
+366
+00:18:57,210 --> 00:18:57,848
+Got it complete.
+
+367
+00:18:57,910 --> 00:18:58,410
+Need to make a call.
+
+368
+00:18:58,470 --> 00:18:59,830
+No next, I don't want to see next yet.
+
+369
+00:18:59,830 --> 00:19:03,170
+This game was 20 bucks, I'm getting my 20 dollars worth.
+
+370
+00:19:03,170 --> 00:19:05,153
+That's one hour per dollar.
+
+371
+00:19:26,350 --> 00:19:29,750
+So, you're gonna have to deal with it.
+
+372
+00:19:29,750 --> 00:19:31,482
+One hour per dollar of time spent.
+
+373
+00:19:32,650 --> 00:19:33,484
+I ain't... Wait, wait.
+
+374
+00:19:33,830 --> 00:19:34,916
+Look, I'm gonna veto this.
+
+375
+00:19:37,330 --> 00:19:40,470
+I have the executive order I can make to not do next.
+
+376
+00:19:40,530 --> 00:19:41,109
+That doesn't matter.
+
+377
+00:19:41,150 --> 00:19:45,059
+You guys can have like a... You guys can have like a fucking election referendum all you want.
+
+378
+00:19:50,090 --> 00:19:51,337
+Keep like that election going.
+
+379
+00:19:51,880 --> 00:19:52,979
+I ain't gonna fucking... I don't care.
+
+380
+00:19:53,020 --> 00:19:53,521
+I don't care.
+
+381
+00:19:57,250 --> 00:19:57,869
+Go through it!
+
+382
+00:19:57,890 --> 00:19:59,012
+What the fuck?
+
+383
+00:20:04,480 --> 00:20:06,217
+It's 30 minutes per dollar, everybody knows that.
+
+384
+00:20:06,500 --> 00:20:07,297
+Alright, what do I have to do?
+
+385
+00:20:07,420 --> 00:20:08,059
+Fix this leakage?
+
+386
+00:20:08,100 --> 00:20:09,097
+We're ready to go.
+
+387
+00:20:09,260 --> 00:20:09,760
+This hurts.
+
+388
+00:20:10,860 --> 00:20:11,260
+My head.
+
+389
+00:20:11,260 --> 00:20:13,964
+Alright, now... Do I have any drinks?
+
+390
+00:20:26,080 --> 00:20:27,713
+We need to use your backup system.
+
+391
+00:20:28,560 --> 00:20:31,076
+There is a small hilltop to the northwest.
+
+392
+00:20:31,760 --> 00:20:32,978
+Okay, we gotta go get the backup.
+
+393
+00:20:33,100 --> 00:20:34,412
+We gotta go call in full enforcement.
+
+394
+00:20:35,260 --> 00:20:35,760
+Follow it.
+
+395
+00:20:35,900 --> 00:20:36,594
+God, fuck.
+
+396
+00:20:36,880 --> 00:20:39,152
+I seriously, like, keep thinking I have more than that.
+
+397
+00:20:40,580 --> 00:20:41,420
+We're almost getting there, guys.
+
+398
+00:20:41,440 --> 00:20:44,335
+Did you see that pterodactyl that flew overhead?
+
+399
+00:20:45,220 --> 00:20:46,019
+Everyone's saying next.
+
+400
+00:20:46,080 --> 00:20:47,490
+We haven't even gotten to the first boss.
+
+401
+00:20:48,980 --> 00:20:51,694
+Always an interesting topic in resource discussions on P1.
+
+402
+00:20:52,800 --> 00:20:55,111
+Do we really need those expensive backup systems?
+
+403
+00:20:56,980 --> 00:20:58,254
+Yes, we need them.
+
+404
+00:20:58,860 --> 00:21:02,327
+Without your long-wave transmitter, we would be lost right now.
+
+405
+00:21:03,930 --> 00:21:05,890
+I'm going to get a gun and shit, probably.
+
+406
+00:21:05,930 --> 00:21:07,019
+See?
+
+407
+00:21:08,310 --> 00:21:09,161
+That was perfect.
+
+408
+00:21:09,870 --> 00:21:10,393
+Alright, this way.
+
+409
+00:21:13,930 --> 00:21:18,579
+Helping the onboard unit is a High Point in the career of any young exploration unit.
+
+410
+00:21:19,320 --> 00:21:21,751
+Why is this guy's name a fucking resolution setting?
+
+411
+00:21:23,780 --> 00:21:24,280
+It's freaking me out.
+
+412
+00:21:24,300 --> 00:21:25,723
+I keep thinking it's trying to change my resolution.
+
+413
+00:21:29,930 --> 00:21:30,430
+Scan it.
+
+414
+00:21:32,130 --> 00:21:32,630
+Look, here we go.
+
+415
+00:21:36,820 --> 00:21:37,320
+See?
+
+416
+00:21:37,460 --> 00:21:38,108
+Now we're at the cutscene.
+
+417
+00:21:39,100 --> 00:21:42,323
+This is when, like, the mad dog is going to jump out of there.
+
+418
+00:21:50,510 --> 00:21:51,307
+289 by 65.
+
+419
+00:21:51,470 --> 00:21:56,569
+Yeah, that's some... That's some, like, 1975 resolution right there.
+
+420
+00:21:56,770 --> 00:21:57,270
+Failed.
+
+421
+00:21:57,650 --> 00:21:59,076
+P1 out of range.
+
+422
+00:22:00,200 --> 00:22:03,260
+Alright, what was the point of that huge cutscene?
+
+423
+00:22:03,320 --> 00:22:06,827
+Alright, what...
+
+424
+00:22:12,700 --> 00:22:14,373
+That is a major setback.
+
+425
+00:22:15,320 --> 00:22:18,075
+Our chance of safely returning home is down to 2.22%.
+
+426
+00:22:19,020 --> 00:22:20,352
+See, I'm at like 2.2% completion.
+
+427
+00:22:21,320 --> 00:22:21,680
+Game time.
+
+428
+00:22:21,680 --> 00:22:24,115
+It looks like we need more power for our radio unit.
+
+429
+00:22:24,960 --> 00:22:26,300
+Let me finish my analysis.
+
+430
+00:22:26,320 --> 00:22:26,820
+Here it goes.
+
+431
+00:22:26,820 --> 00:22:31,209
+It's gonna go... In the meantime, it cannot hurt to collect more and varied resources.
+
+432
+00:22:31,490 --> 00:22:32,218
+Watch out, Wally!
+
+433
+00:22:33,230 --> 00:22:35,505
+Protect yourself from the... The Tetra!
+
+434
+00:22:36,270 --> 00:22:37,000
+The Tetra Dactyl!
+
+435
+00:22:37,690 --> 00:22:38,915
+It's gonna swoop in and be like...
+
+436
+00:22:42,570 --> 00:22:43,401
+I guarantee you.
+
+437
+00:22:44,050 --> 00:22:44,550
+I bet you $1,000.
+
+438
+00:22:45,010 --> 00:22:50,374
+I bet you $1,000 that it's gonna go... Refund?
+
+439
+00:22:57,520 --> 00:22:58,020
+No!
+
+440
+00:22:58,180 --> 00:22:58,942
+I'm not done.
+
+441
+00:23:04,420 --> 00:23:07,210
+Ion, would you please slowly count to 10?
+
+442
+00:23:07,310 --> 00:23:08,955
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10.
+
+443
+00:23:13,510 --> 00:23:16,428
+How do I count?
+
+444
+00:23:16,750 --> 00:23:17,269
+What's going on?
+
+445
+00:23:17,290 --> 00:23:29,000
+And so he's gonna shut off and it's gonna be like, oh no, where am I supposed to go?
+
+446
+00:23:29,060 --> 00:23:29,578
+He ran out of juice.
+
+447
+00:23:29,640 --> 00:23:30,341
+He ran out of power.
+
+448
+00:23:40,180 --> 00:23:41,351
+Full check complete.
+
+449
+00:23:42,380 --> 00:23:45,593
+As you might have guessed, we have a lot of work ahead of us, Ion.
+
+450
+00:23:47,160 --> 00:23:48,052
+Highest priority.
+
+451
+00:23:48,640 --> 00:23:50,508
+There is an emergency signal to the south.
+
+452
+00:23:51,030 --> 00:23:51,736
+Find the source.
+
+453
+00:23:53,250 --> 00:23:53,530
+You got it.
+
+454
+00:23:53,530 --> 00:23:54,138
+Let's get some fuel.
+
+455
+00:23:54,990 --> 00:23:58,166
+There is an old radio mast on a hilltop to the south.
+
+456
+00:23:58,910 --> 00:24:00,306
+I set a marker on your compass.
+
+457
+00:24:00,650 --> 00:24:02,129
+That's 200 fucking feet away.
+
+458
+00:24:02,170 --> 00:24:04,027
+Let's check it out and see if we can use it.
+
+459
+00:24:04,350 --> 00:24:05,108
+That's not that far.
+
+460
+00:24:05,190 --> 00:24:06,797
+A little thruster exercise for you.
+
+461
+00:24:07,640 --> 00:24:08,618
+We're doing exercises.
+
+462
+00:24:08,720 --> 00:24:09,334
+Stop it.
+
+463
+00:24:09,620 --> 00:24:10,469
+Stop saying next.
+
+464
+00:24:11,460 --> 00:24:13,227
+Emergency next.
+
+465
+00:24:16,220 --> 00:24:18,808
+Not every stream has to be a funny stream.
+
+466
+00:24:19,290 --> 00:24:23,307
+This is a play game and survive as Wally stream.
+
+467
+00:24:24,050 --> 00:24:25,918
+Not every stream has to be funny.
+
+468
+00:24:28,670 --> 00:24:30,429
+Every single stream doesn't have to be comedy.
+
+469
+00:24:30,490 --> 00:24:31,542
+We're just playing the game.
+
+470
+00:24:32,190 --> 00:24:33,490
+Wally... I don't even know the name of the game.
+
+471
+00:24:33,510 --> 00:24:34,662
+Check your inventory for a teleporter.
+
+472
+00:24:35,390 --> 00:24:37,301
+Surface scanning shows you will need one.
+
+473
+00:24:38,850 --> 00:24:40,014
+Wait, check your inventory for what?
+
+474
+00:24:41,540 --> 00:24:42,040
+Teleporter?
+
+475
+00:24:44,600 --> 00:24:45,131
+Hole repair.
+
+476
+00:24:45,600 --> 00:24:48,796
+Use hole repair to increase structural integrity.
+
+477
+00:24:49,620 --> 00:24:50,120
+I did it.
+
+478
+00:24:50,540 --> 00:24:51,427
+Okay, I can do it on my own.
+
+479
+00:24:53,060 --> 00:24:54,179
+Fuel teleporter.
+
+480
+00:24:54,240 --> 00:24:57,026
+80 charges, okay.
+
+481
+00:25:03,300 --> 00:25:04,668
+Teleport to the next game.
+
+482
+00:25:06,820 --> 00:25:07,320
+No.
+
+483
+00:25:08,220 --> 00:25:09,577
+Let's see what it is.
+
+484
+00:25:09,800 --> 00:25:10,518
+We have to see.
+
+485
+00:25:10,580 --> 00:25:14,074
+You guys really want me to move to the next game?
+
+486
+00:25:15,480 --> 00:25:16,347
+It's Ghost Wolf.
+
+487
+00:25:16,810 --> 00:25:17,712
+Sniper Ghost Wolf 3.
+
+488
+00:25:20,740 --> 00:25:46,639
+sniper ghost warrior 3 is like the next game you understand that right you want me to next to that fucking game that will be big news yeah I'm looking at the chat right now people are saying no don't do that completely defunct too bad we could have used it but I do detect a possible path to the south see look at the lava has been set on your compass go there
+
+489
+00:25:47,880 --> 00:25:48,796
+I'm not, I don't hate this.
+
+490
+00:25:49,000 --> 00:25:51,124
+This is not, I don't, I'm not, not enjoying this.
+
+491
+00:25:53,810 --> 00:25:55,182
+The canyon is too deep.
+
+492
+00:25:56,070 --> 00:25:58,367
+No chance to cross it without a teleporter.
+
+493
+00:25:58,770 --> 00:25:59,270
+What?
+
+494
+00:26:00,770 --> 00:26:01,745
+You better build one.
+
+495
+00:26:02,030 --> 00:26:04,230
+Alright, I need, how do I, I need five of these, three of these.
+
+496
+00:26:04,250 --> 00:26:04,858
+What the hell are these?
+
+497
+00:26:05,750 --> 00:26:06,250
+Cronos?
+
+498
+00:26:06,910 --> 00:26:07,555
+Creonobles?
+
+499
+00:26:08,320 --> 00:26:08,925
+And crystals.
+
+500
+00:26:10,680 --> 00:26:11,669
+Where the fuck do I get these?
+
+501
+00:26:12,880 --> 00:26:13,851
+Where am I supposed to get these from?
+
+502
+00:26:14,600 --> 00:26:15,690
+You're telling me I can't make that jump?
+
+503
+00:26:16,680 --> 00:26:17,401
+Bullshit, I can.
+
+504
+00:26:28,660 --> 00:26:30,833
+Ion, I can't read your signal.
+
+505
+00:26:32,080 --> 00:26:34,029
+Ion, please report back.
+
+506
+00:26:36,540 --> 00:26:39,807
+A gas that usually requires extreme pressure just to exist.
+
+507
+00:26:41,390 --> 00:26:41,890
+Where am I?
+
+508
+00:26:42,530 --> 00:26:45,385
+Creonobl and photonics outside of a lab.
+
+509
+00:26:46,450 --> 00:26:48,002
+That will be big news on P1, Ion.
+
+510
+00:26:49,090 --> 00:26:49,917
+We must phone home.
+
+511
+00:26:51,450 --> 00:26:52,089
+It's okay, it's okay.
+
+512
+00:26:52,130 --> 00:26:52,838
+We're good, we're good, we're good.
+
+513
+00:26:53,910 --> 00:26:55,259
+No, we're not nexting yet.
+
+514
+00:26:56,890 --> 00:26:58,816
+Not until we get to see the first enemy of the game.
+
+515
+00:27:03,410 --> 00:27:03,990
+Look, we're right here.
+
+516
+00:27:03,990 --> 00:27:04,534
+Everything's fine.
+
+517
+00:27:05,320 --> 00:27:06,238
+Yeah, we're good.
+
+518
+00:27:06,360 --> 00:27:07,954
+Alright, where can I go here?
+
+519
+00:27:08,720 --> 00:27:09,220
+Yeah, I know.
+
+520
+00:27:09,280 --> 00:27:10,537
+I need the teleporter.
+
+521
+00:27:10,780 --> 00:27:12,258
+I need the crate.
+
+522
+00:27:12,440 --> 00:27:13,059
+Give me a second.
+
+523
+00:27:13,100 --> 00:27:15,555
+The first enemy was the ground you couldn't walk on.
+
+524
+00:27:16,400 --> 00:27:16,900
+I know.
+
+525
+00:27:28,160 --> 00:27:28,660
+Here we go.
+
+526
+00:27:28,700 --> 00:27:29,787
+Now I get these tubes.
+
+527
+00:27:31,660 --> 00:27:32,382
+Pick up some of this stuff.
+
+528
+00:27:38,280 --> 00:27:39,690
+You guys are harsh tonight.
+
+529
+00:27:41,220 --> 00:27:42,788
+We don't even know how the game is.
+
+530
+00:27:45,260 --> 00:27:46,960
+Go back to the next game until they're begging.
+
+531
+00:27:47,000 --> 00:27:50,242
+You guys are going to be begging me to come back to Wali when we open Sniper Ghost Warrior 3.
+
+532
+00:28:00,690 --> 00:28:01,642
+Hey Jerma, fuck you.
+
+533
+00:28:02,290 --> 00:28:02,790
+That one.
+
+534
+00:28:04,390 --> 00:28:07,937
+This is a guy in the chat that just goes, hey, hey, fuck you.
+
+535
+00:28:09,160 --> 00:28:09,772
+I'm sorry.
+
+536
+00:28:10,180 --> 00:28:10,877
+I'm sorry.
+
+537
+00:28:11,000 --> 00:28:11,689
+What the hell?
+
+538
+00:28:12,460 --> 00:28:15,110
+I'm just trying to have fun in my fucking WALL-E game.
+
+539
+00:28:17,540 --> 00:28:18,786
+Why is everybody so mad?
+
+540
+00:28:19,510 --> 00:28:20,046
+I'm sorry.
+
+541
+00:28:20,190 --> 00:28:22,859
+I'm like having fun with the cute WALL-E thruster game.
+
+542
+00:28:25,930 --> 00:28:27,878
+Using sprint mode requires energy.
+
+543
+00:28:28,440 --> 00:28:29,613
+Your batteries are below 75%.
+
+544
+00:28:30,300 --> 00:28:31,440
+I just need a couple of crystals.
+
+545
+00:28:31,440 --> 00:28:33,795
+Sooner or later, you will need to recharge them.
+
+546
+00:28:34,500 --> 00:28:35,707
+Have fun on your own time.
+
+547
+00:28:38,120 --> 00:28:38,620
+I will.
+
+548
+00:28:39,120 --> 00:28:40,193
+Power cell unlocked.
+
+549
+00:28:40,740 --> 00:28:43,907
+What the hell is this?
+
+550
+00:28:45,310 --> 00:28:45,810
+Okay.
+
+551
+00:28:46,090 --> 00:28:46,838
+No, I don't want that.
+
+552
+00:28:48,010 --> 00:28:48,669
+We need a teleporter.
+
+553
+00:28:48,710 --> 00:28:49,658
+We need two crystals.
+
+554
+00:28:51,170 --> 00:28:52,754
+Where the hell am I gonna get these?
+
+555
+00:28:58,490 --> 00:29:03,730
+Once we get out of the tutorial, we'll figure out if this is the next situation.
+
+556
+00:29:03,810 --> 00:29:05,358
+I know a lot of you guys say it is already.
+
+557
+00:29:07,470 --> 00:29:09,709
+But I don't necessarily believe that yet.
+
+558
+00:29:09,870 --> 00:29:10,370
+Not yet.
+
+559
+00:29:17,400 --> 00:29:19,039
+Once the pterodactyl flew over, you guys knew.
+
+560
+00:29:19,120 --> 00:29:20,003
+Come on.
+
+561
+00:29:25,500 --> 00:29:26,565
+Spore for a year?
+
+562
+00:29:29,960 --> 00:29:31,406
+This entire game is a tutorial?
+
+563
+00:29:34,900 --> 00:29:37,430
+Is it raining at my house, too?
+
+564
+00:29:37,490 --> 00:29:39,615
+Okay, bye-bye.
+
+565
+00:29:45,850 --> 00:29:46,634
+No crystals.
+
+566
+00:29:50,210 --> 00:29:51,129
+Play Trials Fusion.
+
+567
+00:29:51,190 --> 00:29:51,872
+Trials Fusion is fun.
+
+568
+00:29:54,380 --> 00:29:56,111
+I'm gonna re-re-fun this game.
+
+569
+00:29:57,660 --> 00:29:59,032
+You need to refill your tanks.
+
+570
+00:30:00,000 --> 00:30:01,004
+But where are the crystals?
+
+571
+00:30:04,640 --> 00:30:05,747
+Where are the crystals?
+
+572
+00:30:07,940 --> 00:30:08,891
+But where is Dr. Wily?
+
+573
+00:30:09,660 --> 00:30:10,463
+That's a good question.
+
+574
+00:30:12,050 --> 00:30:15,769
+We may be able to order it in the radar room.
+
+575
+00:30:15,910 --> 00:30:16,770
+And we'll find Dr. Wily.
+
+576
+00:30:16,770 --> 00:30:17,291
+Okay, um...
+
+577
+00:30:25,980 --> 00:30:33,239
+Listen, guys, we may be able to find a, um... A, uh... Shows at the top of the crystals.
+
+578
+00:30:33,640 --> 00:30:35,174
+I think you have to, like, find them first.
+
+579
+00:30:35,860 --> 00:30:37,147
+Before it shows up on the radar.
+
+580
+00:30:37,830 --> 00:30:41,006
+You know, like, we may be able to find those, uh, crystals.
+
+581
+00:30:41,790 --> 00:30:44,212
+When we find those crystals, we'll find Dr. Ali.
+
+582
+00:30:53,320 --> 00:30:54,554
+You guys are so harsh.
+
+583
+00:30:55,140 --> 00:30:56,586
+You guys are so harsh tonight.
+
+584
+00:30:59,760 --> 00:31:01,598
+Oh, terrible, boring, awful.
+
+585
+00:31:01,840 --> 00:31:02,340
+Jesus.
+
+586
+00:31:03,700 --> 00:31:05,099
+We're not even like 30 minutes in.
+
+587
+00:31:05,160 --> 00:31:13,014
+We just need to find a crystal.
+
+588
+00:31:16,780 --> 00:31:17,799
+Find him in the next game.
+
+589
+00:31:17,880 --> 00:31:22,127
+Alright, I mean...
+
+590
+00:31:24,210 --> 00:31:25,119
+Yeah, alright.
+
+591
+00:31:26,330 --> 00:31:27,074
+Wait, what?
+
+592
+00:31:30,350 --> 00:31:32,242
+We have to fight one enemy before we go.
+
+593
+00:31:33,390 --> 00:31:34,697
+Very important.
+
+594
+00:31:35,180 --> 00:31:36,145
+I'm getting burnt apparently.
+
+595
+00:31:38,860 --> 00:31:40,020
+Oh, shut up.
+
+596
+00:31:40,040 --> 00:31:40,360
+I know.
+
+597
+00:31:40,360 --> 00:31:40,700
+I know.
+
+598
+00:31:40,700 --> 00:31:41,882
+Just level this heal, who cares.
+
+599
+00:31:57,400 --> 00:31:58,726
+Just play Subnautica?
+
+600
+00:31:59,670 --> 00:32:00,859
+It doesn't have a cute character label.
+
+601
+00:32:02,390 --> 00:32:03,298
+There are no enemies?
+
+602
+00:32:04,570 --> 00:32:05,050
+So what was that?
+
+603
+00:32:05,050 --> 00:32:07,348
+Just that giant pterodactyl in the beginning?
+
+604
+00:32:07,630 --> 00:32:09,054
+Then where is a fucking crystal?
+
+605
+00:32:11,000 --> 00:32:12,149
+Now I am getting kind of angry.
+
+606
+00:32:13,440 --> 00:32:15,381
+Why wouldn't there be like a crystal really close?
+
+607
+00:32:27,830 --> 00:32:31,346
+Like, you think if I have to find a crystal, I have to find one.
+
+608
+00:32:32,250 --> 00:32:34,278
+To continue to play the very beginning of the game.
+
+609
+00:32:34,900 --> 00:32:36,787
+That they would put them fucking everywhere.
+
+610
+00:32:40,680 --> 00:32:41,585
+Where the hell would they be?
+
+611
+00:32:44,640 --> 00:32:46,587
+That was an advanced civilization.
+
+612
+00:32:47,370 --> 00:32:49,463
+We are not the first visitors, Ion.
+
+613
+00:32:50,610 --> 00:32:51,569
+Wonder why they vanished.
+
+614
+00:32:51,610 --> 00:32:53,596
+But maybe they're still around.
+
+615
+00:32:55,020 --> 00:32:57,278
+Careful, that's not what I want style.
+
+616
+00:32:57,480 --> 00:33:02,039
+That's not what I wanted Scanned matter categorized unknown.
+
+617
+00:33:02,380 --> 00:33:15,640
+It's just like dark matter centuries filed under black residue analysis initiated Only gonna give us a few more minutes to find the you have to find this item.
+
+618
+00:33:15,700 --> 00:33:23,055
+That's not going to be very good The black residue is a natural high-frequency transistor Exactly what we need it doesn't say
+
+619
+00:33:25,480 --> 00:33:26,865
+All the strange stuff on this planet.
+
+620
+00:33:28,190 --> 00:33:29,729
+The other ones say where they're from, right?
+
+621
+00:33:29,810 --> 00:33:31,781
+And that black residue.
+
+622
+00:33:33,310 --> 00:33:35,622
+There's something very special about this place.
+
+623
+00:33:37,150 --> 00:33:37,715
+Very strange.
+
+624
+00:33:39,210 --> 00:33:40,077
+And very dangerous.
+
+625
+00:33:41,790 --> 00:33:43,074
+He better not find us.
+
+626
+00:33:49,010 --> 00:33:50,015
+It's near the mission?
+
+627
+00:33:51,060 --> 00:33:51,770
+Guys, guys.
+
+628
+00:33:52,420 --> 00:33:53,751
+You have to find...
+
+629
+00:33:54,820 --> 00:33:57,954
+and scan the crystal before it shows up on the compass.
+
+630
+00:33:59,320 --> 00:34:00,687
+I've not found and scanned it yet.
+
+631
+00:34:03,020 --> 00:34:04,002
+You have to find it first.
+
+632
+00:34:14,380 --> 00:34:15,713
+Did I not just pass the crystal?
+
+633
+00:34:16,420 --> 00:34:17,041
+I don't think so.
+
+634
+00:34:29,900 --> 00:34:30,474
+Fucking E.T.
+
+635
+00:34:30,700 --> 00:34:31,200
+phone home.
+
+636
+00:34:31,960 --> 00:34:33,740
+You gonna fill a landfill with this one too?
+
+637
+00:34:33,780 --> 00:34:37,566
+Oh my god.
+
+638
+00:34:40,390 --> 00:34:42,112
+I can't even- I don't even have- I have no fuel.
+
+639
+00:34:50,040 --> 00:34:51,201
+Anybody see a crystal?
+
+640
+00:34:58,250 --> 00:35:00,254
+What the fuck is a goddamn crystal?
+
+641
+00:35:03,840 --> 00:35:04,340
+What is this?
+
+642
+00:35:05,260 --> 00:35:05,760
+First enemy.
+
+643
+00:35:05,980 --> 00:35:07,520
+I told you all we need to... No, it's not an enemy.
+
+644
+00:35:07,540 --> 00:35:08,394
+That's a fucking tube.
+
+645
+00:35:08,720 --> 00:35:09,758
+That's just... That's a tree trunk.
+
+646
+00:35:09,900 --> 00:35:10,400
+Okay.
+
+647
+00:35:15,260 --> 00:35:17,103
+I see one sniper ghost warrior.
+
+648
+00:35:27,000 --> 00:35:31,740
+And now I need, like, I... First enemy.
+
+649
+00:35:31,780 --> 00:35:32,305
+Yeah, tree.
+
+650
+00:35:34,020 --> 00:35:34,764
+Hold on a second.
+
+651
+00:35:35,950 --> 00:35:37,100
+Like, honest to fucking God.
+
+652
+00:35:38,210 --> 00:35:39,042
+Give me one second.
+
+653
+00:35:39,550 --> 00:35:41,528
+I'm just gonna go to, like... Shouldn't they just be here?
+
+654
+00:35:41,710 --> 00:35:42,210
+Crystal.
+
+655
+00:35:54,690 --> 00:35:55,987
+Alright, it's gonna tell me, oh, it's broken.
+
+656
+00:35:56,250 --> 00:35:57,428
+Okay, I can't go this way.
+
+657
+00:35:57,550 --> 00:35:59,024
+So, like, is that it over there?
+
+658
+00:35:59,590 --> 00:36:00,503
+Like, the purple shit?
+
+659
+00:36:00,950 --> 00:36:01,802
+But I can't go over there.
+
+660
+00:36:02,370 --> 00:36:04,825
+But I do detect a possible path to the south.
+
+661
+00:36:05,750 --> 00:36:07,683
+A new marker has been set on your compass.
+
+662
+00:36:08,650 --> 00:36:09,150
+Go there.
+
+663
+00:36:09,730 --> 00:36:10,220
+Yeah, okay.
+
+664
+00:36:10,220 --> 00:36:14,557
+And it's gonna say, you can't do it, but those purple things look like they would be crystals, don't you think?
+
+665
+00:36:15,300 --> 00:36:16,692
+That canyon is too deep.
+
+666
+00:36:17,560 --> 00:36:19,850
+No chance to cross it without a teleporter.
+
+667
+00:36:22,280 --> 00:36:23,245
+You better build one.
+
+668
+00:36:26,380 --> 00:36:26,880
+Okay.
+
+669
+00:36:27,620 --> 00:36:30,164
+So, like, you have to assume that the crystals would be, like, over here somewhere.
+
+670
+00:36:34,510 --> 00:36:35,709
+I can't go around the canyon.
+
+671
+00:36:35,790 --> 00:36:37,956
+He just told me I have to teleport over this.
+
+672
+00:36:43,190 --> 00:36:45,436
+I mean, like, can't I just go the long way?
+
+673
+00:36:47,040 --> 00:36:47,973
+Is that a threat?
+
+674
+00:36:48,440 --> 00:36:49,463
+You have to build one.
+
+675
+00:36:54,340 --> 00:36:54,918
+Try to go over.
+
+676
+00:36:54,980 --> 00:36:56,551
+I already tried to do that and it didn't work.
+
+677
+00:36:57,820 --> 00:36:59,460
+The only thing I can think of is going around it.
+
+678
+00:36:59,500 --> 00:37:04,086
+38 minutes of WALL-E.
+
+679
+00:37:07,750 --> 00:37:09,209
+I guess I can just go around it.
+
+680
+00:37:09,270 --> 00:37:10,358
+I don't know.
+
+681
+00:37:12,110 --> 00:37:13,127
+Getting close to the heat.
+
+682
+00:37:13,290 --> 00:37:14,984
+So why did it tell me I have to teleport?
+
+683
+00:37:15,650 --> 00:37:16,130
+I just did it.
+
+684
+00:37:16,130 --> 00:37:20,510
+Only a quarter of your fuel is left.
+
+685
+00:37:20,550 --> 00:37:22,514
+You need to refill your tanks.
+
+686
+00:37:24,940 --> 00:37:26,896
+Use sprint mode requires energy.
+
+687
+00:37:27,440 --> 00:37:28,699
+Your batteries are below 75%.
+
+688
+00:37:28,800 --> 00:37:30,420
+Alright, where are those crystals?
+
+689
+00:37:30,460 --> 00:37:32,787
+Sooner or later, you will need to recharge them.
+
+690
+00:37:37,360 --> 00:37:39,223
+1,800 people watching me fight chat.
+
+691
+00:37:44,130 --> 00:37:46,900
+I can't go over this because I'm going to get burned.
+
+692
+00:37:49,530 --> 00:37:50,554
+I don't think I can make this.
+
+693
+00:37:52,420 --> 00:37:52,974
+Oh, please.
+
+694
+00:37:53,240 --> 00:37:53,959
+God, Wally!
+
+695
+00:37:53,980 --> 00:37:54,981
+Yeah, give me that.

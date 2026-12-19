@@ -1,0 +1,355 @@
+1
+00:00:08,720 --> 00:00:09,935
+Hey, what is going on, everybody?
+
+2
+00:00:10,320 --> 00:00:14,208
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,010 --> 00:00:18,309
+And tonight, not exactly sure what I'm going to be playing as.
+
+4
+00:00:18,410 --> 00:00:21,369
+I'm going to be playing as one of the nine classes, I assume.
+
+5
+00:00:21,450 --> 00:00:24,064
+Maybe even the tenth class, the Indian Chief Master.
+
+6
+00:00:25,170 --> 00:00:25,803
+No, I have no idea.
+
+7
+00:00:26,150 --> 00:00:28,587
+So this video is not going to talk about Team Fortress 2.
+
+8
+00:00:29,010 --> 00:00:30,144
+It's going to be a discussion video.
+
+9
+00:00:30,590 --> 00:00:36,480
+It's going to be something that was brought up last night when I was hanging out in Starz stream.
+
+10
+00:00:36,580 --> 00:00:40,479
+If you were there, then you probably know what this commentary is going to be about.
+
+11
+00:00:40,580 --> 00:00:43,247
+But if you weren't there, let me briefly bring this up.
+
+12
+00:00:44,210 --> 00:00:47,328
+We were playing a game in Alpha, and it's called Cannon Brawl.
+
+13
+00:00:47,710 --> 00:00:48,210
+It's pretty fun.
+
+14
+00:00:48,780 --> 00:00:54,700
+It's a 1v1 type of Worms RTS hybrid base building tower shooting game, and it's great.
+
+15
+00:00:54,760 --> 00:00:55,539
+I suggest you pick it up.
+
+16
+00:00:55,580 --> 00:00:56,815
+It's like less than 10 bucks.
+
+17
+00:00:57,200 --> 00:01:02,538
+If you got the money, you and your friend can have at least a few hours of fun, regardless of any of that.
+
+18
+00:01:03,300 --> 00:01:06,399
+a couple of developers were actually in the stream chat.
+
+19
+00:01:06,480 --> 00:01:09,349
+The guys that made the game were hanging out in Star's stream.
+
+20
+00:01:09,830 --> 00:01:10,729
+We got to talking with them.
+
+21
+00:01:10,790 --> 00:01:11,510
+They were legitimate.
+
+22
+00:01:11,510 --> 00:01:12,489
+They weren't like making it up.
+
+23
+00:01:12,530 --> 00:01:14,288
+It wasn't like, oh yeah, I'm the developer.
+
+24
+00:01:14,530 --> 00:01:15,506
+And it just wasn't them.
+
+25
+00:01:15,750 --> 00:01:18,049
+It was actually them, which was cool in itself.
+
+26
+00:01:18,210 --> 00:01:19,665
+I love talking to developers.
+
+27
+00:01:20,110 --> 00:01:25,147
+I love seeing where they're coming from, seeing their angles, finding out stuff about them, the backstory, etc.
+
+28
+00:01:25,970 --> 00:01:29,426
+And that kind of conversation got into people talking about in the comments section.
+
+29
+00:01:30,170 --> 00:01:38,459
+how much they hate certain developers because they don't do certain things, they have bad customer support, and screw them, like, like, fuck EA.
+
+30
+00:01:39,160 --> 00:01:44,438
+And that's the topic of this discussion, that's the topic of this video, that's where I want to go with this.
+
+31
+00:01:44,940 --> 00:01:53,538
+Because when you say something like, in quotes, fuck EA, end quotes, what you're effectively saying is this.
+
+32
+00:01:54,460 --> 00:01:58,037
+At least for the most part, this is what people mean when they utter this phrase.
+
+33
+00:01:58,540 --> 00:02:02,749
+What they're really talking about is the consumer-company relationship.
+
+34
+00:02:03,390 --> 00:02:05,990
+And the consumer-company relationship can mean a million different things.
+
+35
+00:02:06,030 --> 00:02:08,968
+It can mean the amount of money you have to spend on something.
+
+36
+00:02:09,310 --> 00:02:14,459
+It can mean who's in charge that's making broad-spectrum company decisions.
+
+37
+00:02:14,920 --> 00:02:15,548
+It could mean...
+
+38
+00:02:16,560 --> 00:02:21,100
+how the company reacts to negative criticism or positive criticism.
+
+39
+00:02:21,180 --> 00:02:23,008
+It can mean a bunch of different things.
+
+40
+00:02:23,570 --> 00:02:27,729
+But a lot of people really, really get upset with, and I'm in this category myself.
+
+41
+00:02:27,870 --> 00:02:28,659
+I'm included in this.
+
+42
+00:02:29,670 --> 00:02:34,759
+I get really mad at a company when they blatantly just mishandle the stuff I just said.
+
+43
+00:02:35,180 --> 00:02:35,680
+For instance...
+
+44
+00:02:36,440 --> 00:02:39,759
+When a company charges way too much money for something, it annoys me.
+
+45
+00:02:40,020 --> 00:02:43,709
+When a company doesn't follow through on promises it makes, it annoys me.
+
+46
+00:02:43,990 --> 00:02:48,447
+When a company has a CEO that's like a complete dickwad, that annoys me.
+
+47
+00:02:49,150 --> 00:02:55,769
+But something that we all have to keep in mind is it's not just one guy that makes a video game.
+
+48
+00:02:56,190 --> 00:03:00,599
+It's not just one dude that is making all these decisions for this company.
+
+49
+00:03:01,100 --> 00:03:05,356
+There are thousands and thousands of people that are working for EA.
+
+50
+00:03:06,480 --> 00:03:13,418
+There are artists, there are programmers, there are coders, there are marketing people, there are advertising people, there are people on the board.
+
+51
+00:03:14,320 --> 00:03:18,619
+If it's just one person you don't like, then do you really hate the company?
+
+52
+00:03:18,780 --> 00:03:21,277
+Or do you hate the person that's in charge?
+
+53
+00:03:21,780 --> 00:03:25,008
+Or do you hate this one particular person on the development team?
+
+54
+00:03:25,590 --> 00:03:28,448
+I'm going to give you a real situation of this.
+
+55
+00:03:28,850 --> 00:03:30,241
+For instance, Diablo 3.
+
+56
+00:03:31,330 --> 00:03:35,049
+Diablo 3 was one of my most anticipated games ever.
+
+57
+00:03:35,310 --> 00:03:37,246
+Like, I was waiting so much for that game.
+
+58
+00:03:37,710 --> 00:03:38,769
+I couldn't wait for it to come out.
+
+59
+00:03:38,810 --> 00:03:44,038
+The second it came out, I bought it like, midnight release, let's go, I'm gonna spend like 30 hours playing this game straight.
+
+60
+00:03:45,000 --> 00:03:47,054
+And I had a little bit of fun in D3.
+
+61
+00:03:48,000 --> 00:03:48,932
+I enjoyed myself.
+
+62
+00:03:49,560 --> 00:03:53,777
+But after a while, it started to really annoy me that the developers...
+
+63
+00:03:54,420 --> 00:03:59,729
+took this game such in a far direction away from one of my favorite games of all time, which is Diablo II.
+
+64
+00:04:00,290 --> 00:04:07,739
+I made a review of Diablo 3, and I even said, if you're a die-hard Diablo II fan, this game's gonna let you down in a lot of places.
+
+65
+00:04:08,240 --> 00:04:09,268
+And it really got me thinking,
+
+66
+00:04:10,700 --> 00:04:14,197
+Do I hate Blizzard for making Diablo 3 the way they did?
+
+67
+00:04:14,760 --> 00:04:19,929
+I guess maybe there'd be a couple of rage moments when I was sitting in a game going, man, like, I hate Blizzard.
+
+68
+00:04:20,430 --> 00:04:21,228
+What the hell, man?
+
+69
+00:04:21,310 --> 00:04:22,409
+Like, what did you do to this game?
+
+70
+00:04:22,470 --> 00:04:23,709
+Like, how could you, Blizzard?
+
+71
+00:04:23,750 --> 00:04:27,139
+In quotes, just like the same EA, how could you?
+
+72
+00:04:27,320 --> 00:04:28,152
+Fuck you, EA.
+
+73
+00:04:28,680 --> 00:04:30,513
+But then you break it down even more, and it's like, but who...
+
+74
+00:04:31,480 --> 00:04:33,399
+who was even really responsible for this.
+
+75
+00:04:33,460 --> 00:04:40,589
+It was not Blizzard as a whole, it was only like a few guys in Blizzard that probably made these decisions.
+
+76
+00:04:41,010 --> 00:04:51,479
+The Starcraft guys didn't do it, the friggin' Warcraft team had nothing to do with it, so why would I hate Blizzard as a company when it only was a couple of people that really had the say?
+
+77
+00:04:52,420 --> 00:04:57,938
+And something else to keep in mind is most of the people that work for these companies, guys, are just going to work.
+
+78
+00:04:58,500 --> 00:05:02,440
+They're just going to work, and they're doing their thing, and they're going home, and they're going home to their family.
+
+79
+00:05:02,460 --> 00:05:07,109
+They're working their ass off as a programmer, or an artist, or a coder, or a concept designer.
+
+80
+00:05:07,770 --> 00:05:10,589
+And then they leave, and they go home to their families.
+
+81
+00:05:10,690 --> 00:05:15,228
+And they don't read forum posts about how much people hate the company that they work for.
+
+82
+00:05:15,630 --> 00:05:18,880
+Hell, they might not even like the company they work for, but they're doing it anyways.
+
+83
+00:05:18,980 --> 00:05:20,331
+And my whole point here is...
+
+84
+00:05:21,480 --> 00:05:32,290
+When you make a generalization about really anything, you include all the people that you really didn't mean to include when you made the generalization.
+
+85
+00:05:32,510 --> 00:05:34,028
+So, just keep that in mind.
+
+86
+00:05:34,170 --> 00:05:36,749
+It's something that we were talking about in the stream, and I was like, you know what?
+
+87
+00:05:36,910 --> 00:05:38,530
+I want to make a commentary about this.
+
+88
+00:05:38,570 --> 00:05:42,707
+I want to see what everybody has to say, so please, in the comment section below,
+
+89
+00:05:43,390 --> 00:06:02,275
+leave what you think about this leave your opinions on this and maybe some generalizations that you've made over the last couple of years because I know I've done plenty of them when it comes to game companies for sure but yeah that's gonna wrap it up here guys thank you all so much for watching I really do appreciate it and I'll see you guys all next time and of course take care everybody

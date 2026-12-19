@@ -35,26 +35,11 @@ jobs:
 
       - name: Install Python packages
         run: |
-          uv venv
-          source .venv/bin/activate
-          uv pip install b2[full]
-          deactivate
-
           cd get_subtitles
           uv venv
           source .venv/bin/activate
           uv pip install -r requirements.txt
           uv pip install --upgrade --pre yt-dlp
-
-      - name: Authenticate B2 CLI
-        run: |
-          source .venv/bin/activate
-          b2 account authorize "${{ secrets.B2_APP_KEY_ID }}" "${{ secrets.B2_APP_KEY }}" &> /dev/null
-
-      - name: Download Subtitles.json
-        run: |
-          source .venv/bin/activate
-          b2 file download b2://jerma-subtitles/Subtitles.json ../assets/Subtitles.json
 
       - name: Write cookie file
         run: echo "${{ secrets.COOKIES }}" > get_subtitles/cookies.txt
@@ -87,25 +72,19 @@ jobs:
             fi
           done
 
-      - name: Upload Subtitles.json
-        run: |
-          source .venv/bin/activate
-          b2 file upload jerma-subtitles ../assets/Subtitles.json Subtitles.json &> /dev/null
-
       - name: Commit
         run: |
           cd ../../
 
-          new_entries=()
+          git add src/assets/videos.json
+          git commit -m 'chore: update videos.json' || true
 
-          for file in $(git ls-files --others --exclude-standard src/assets/subtitles/*.lrc); do
-            filename=$(basename "$file")
+          git ls-files -z --others --exclude-standard 'src/assets/subtitles/*.en.srt' | while IFS= read -r -d '' file; do
+            id=$(basename "$file" | sed -nE 's/^.* \[([^][]+)\]\.en\.srt$/\1/p')
+            title=$(jq -r --arg id "$id" '.[] | select(.id == $id) | .title' src/assets/videos.json)
 
-            title=$(jq -r --arg fname "$filename" '.[] | select(.subtitle_filename == $fname) | .title' src/assets/Subtitles.json)
-
-            new_entries+=("$title")
             git add "$file"
-            git commit -m "chore: add subtitles for $title"
+            git commit -m "chore: add subtitles for ${title:-$id}"
           done
 
           git add src/scripts/get_subtitles/downloaded.txt

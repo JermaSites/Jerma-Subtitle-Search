@@ -1,0 +1,331 @@
+1
+00:00:07,170 --> 00:00:09,689
+Hey, what is going on, everybody?
+
+2
+00:00:09,890 --> 00:00:14,007
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,690 --> 00:00:22,600
+And tonight, gonna be playing as the Engineer with the Widowmaker, the Mini-Sentry Gunslinger, and the Pistol.
+
+4
+00:00:22,760 --> 00:00:25,295
+It's gonna be on Barn Blitz Defense on the last point.
+
+5
+00:00:26,080 --> 00:00:28,420
+But we are not going to talk about the gameplay.
+
+6
+00:00:28,440 --> 00:00:38,199
+We're going to talk about the update stuff and how tomorrow, Wednesday, meet the Pyros coming out and we got a bunch of new stuff, bunch of new items, some new sets.
+
+7
+00:00:38,840 --> 00:00:39,889
+My brain is racked right now.
+
+8
+00:00:39,990 --> 00:00:41,084
+I cannot wait to talk about this.
+
+9
+00:00:41,530 --> 00:00:45,747
+Now, how I typically do my update videos, guys, is I wait till it's all out.
+
+10
+00:00:46,410 --> 00:00:53,529
+Wait till I can actually get my hands on this stuff before I give, obviously, my demonstrations and my first opinions on them and stuff like that.
+
+11
+00:00:54,070 --> 00:00:55,547
+So that video will be out tomorrow.
+
+12
+00:00:55,770 --> 00:00:59,948
+The second I can get my hands on all these items and make a video, it will be live on this channel.
+
+13
+00:01:00,430 --> 00:01:04,026
+But in the meantime, let's talk about what we've seen so far.
+
+14
+00:01:04,850 --> 00:01:10,359
+So Monday, they showed us, in my opinion, the best part about this entire update.
+
+15
+00:01:10,780 --> 00:01:14,177
+We're getting a new official game mode to Team Fortress 2.
+
+16
+00:01:14,880 --> 00:01:20,498
+The last official game mode was DeGroot Keep, and a lot of people don't even consider that a game mode.
+
+17
+00:01:21,080 --> 00:01:26,158
+And we've gotten stuff like Saxon Hill, we've gotten stuff like Prop Hunt and WarioWare.
+
+18
+00:01:26,600 --> 00:01:30,549
+Those are all great community mods, but we haven't seen an official one in so long.
+
+19
+00:01:30,950 --> 00:01:32,589
+So this is just so exciting to me.
+
+20
+00:01:32,710 --> 00:01:34,344
+I can't wait to play this, can't wait to try it.
+
+21
+00:01:34,970 --> 00:01:46,560
+I have no idea how the game mode works, but the way it sounds on the Valve website, it's kind of like Left 4 Dead 2 scavenge mode, where you had one team had to fill up a tank, and the other team had to stop them from doing that.
+
+22
+00:01:47,000 --> 00:01:49,657
+And if the first team fills the tank up and the rocket takes off,
+
+23
+00:01:50,120 --> 00:01:51,315
+then they win the game.
+
+24
+00:01:51,680 --> 00:01:53,877
+And then they flip, of course, sides and vice versa.
+
+25
+00:01:54,300 --> 00:01:56,075
+So I think that's kind of how it's going to work.
+
+26
+00:01:56,620 --> 00:01:59,057
+Maybe red team is defense or maybe not.
+
+27
+00:01:59,540 --> 00:02:01,929
+Maybe it's you're both fighting for the same rocket.
+
+28
+00:02:02,350 --> 00:02:03,209
+Blue team and red team.
+
+29
+00:02:03,270 --> 00:02:04,129
+That would be pretty interesting.
+
+30
+00:02:04,170 --> 00:02:08,947
+You know, you have a bar on the top that goes back and forth depending on how much fuel the certain side has put in.
+
+31
+00:02:09,690 --> 00:02:12,529
+This is all speculation at this point because I have no idea.
+
+32
+00:02:12,690 --> 00:02:13,643
+But I do know one thing.
+
+33
+00:02:14,150 --> 00:02:15,896
+It's probably going to be a lot of fun.
+
+34
+00:02:16,900 --> 00:02:20,679
+So today, Tuesday, we got a bunch of different items for some of the classes.
+
+35
+00:02:20,820 --> 00:02:24,258
+We got some scout stuff, sniper, soldier, and pyro.
+
+36
+00:02:24,740 --> 00:02:27,098
+And I actually really want to talk about the pyro item.
+
+37
+00:02:27,420 --> 00:02:29,040
+I'll go over the stuff obviously tomorrow.
+
+38
+00:02:29,040 --> 00:02:31,357
+I'm going to do a big, huge video on all this stuff.
+
+39
+00:02:31,840 --> 00:02:33,627
+But I want to talk about the pyro item mostly.
+
+40
+00:02:34,370 --> 00:02:38,188
+Link will be in the description for all these items, and you can scroll down and see what I'm talking about.
+
+41
+00:02:38,710 --> 00:02:41,466
+This pyro item is a secondary, I think.
+
+42
+00:02:42,210 --> 00:02:44,706
+But the stats on it are very, very odd.
+
+43
+00:02:45,310 --> 00:02:46,984
+So for instance, it's called the Scorch Shot, right?
+
+44
+00:02:47,650 --> 00:02:55,059
+Flare knocks back target on hit and ignites enemies in a small radius, and there's a minus 50% damage penalty on this thing.
+
+45
+00:02:55,780 --> 00:02:56,631
+So my question is this.
+
+46
+00:02:57,360 --> 00:03:03,618
+If this is a secondary, why would you ever equip this rather than the flare gun or the detonator or the shotgun?
+
+47
+00:03:04,240 --> 00:03:07,597
+Knocking somebody back for a secondary, it's essentially a compression blast.
+
+48
+00:03:08,280 --> 00:03:13,389
+But as a pyro, we use our compression blast to utilize our secondaries.
+
+49
+00:03:13,970 --> 00:03:18,548
+So if I compression blast somebody and then switch to this and shoot them, I'm gonna compression blast them twice.
+
+50
+00:03:19,150 --> 00:03:19,985
+I don't think it crits.
+
+51
+00:03:20,230 --> 00:03:22,646
+I'm not sure if it even does any of those things the flare gun does.
+
+52
+00:03:23,290 --> 00:03:27,319
+and the minus 50% damage penalty, I feel like this is a primary.
+
+53
+00:03:27,660 --> 00:03:31,637
+I feel like it should be a primary, because I can't think of a use for it if it was a secondary.
+
+54
+00:03:32,220 --> 00:03:41,079
+If it were a primary, think about launching somebody in the air with this, then switching to something like the Reserve Shooter, or the detonator, or the flare gun, and getting the crit.
+
+55
+00:03:41,620 --> 00:03:42,739
+That would make some sense.
+
+56
+00:03:42,800 --> 00:03:44,952
+That would be interesting, especially because of the minus 50% damage.
+
+57
+00:03:46,260 --> 00:03:51,178
+You could essentially turn this into a compression blaster, and that's its job, and that's what it's used for.
+
+58
+00:03:51,780 --> 00:03:56,409
+But I think I have to stop making all these assumptions on this item before I even sit down and use it.
+
+59
+00:03:56,810 --> 00:03:58,486
+But that's my favorite part about Team Fortress.
+
+60
+00:03:58,910 --> 00:04:01,627
+Sitting down, speculating on items, because we don't even know.
+
+61
+00:04:02,150 --> 00:04:04,979
+There could be more stuff tomorrow that complements this item.
+
+62
+00:04:05,400 --> 00:04:05,936
+I don't even know yet.
+
+63
+00:04:06,080 --> 00:04:06,580
+Nobody knows.
+
+64
+00:04:06,640 --> 00:04:08,093
+That's the beauty of Team Fortress.
+
+65
+00:04:08,920 --> 00:04:14,049
+So tomorrow is Wednesday, which is the launch of the update, and of course the launch of Meet the Pyro.
+
+66
+00:04:14,590 --> 00:04:15,764
+So here's a little fun fact for you.
+
+67
+00:04:16,290 --> 00:04:25,889
+Meet the Pyro comes out tomorrow, Meet the Medic came out exactly one year ago, and before that, Meet the Spy came out two full years behind Meet the Medic.
+
+68
+00:04:26,390 --> 00:04:31,788
+So it's kind of interesting, they took two years to make Meet the Medic, and pretty much less than one to make Meet the Pyro.
+
+69
+00:04:32,550 --> 00:04:42,560
+I remember looking at that coming in 2012 image that's on the main page, and I thought to myself, there's no freaking way they're going to introduce Meet the Pyro in the first or second quarter.
+
+70
+00:04:42,640 --> 00:04:43,191
+There's no way.
+
+71
+00:04:43,660 --> 00:04:48,658
+I thought this was going to come out in like November or December, right at the very end of 2012.
+
+72
+00:04:49,160 --> 00:04:50,415
+And I was proven wrong.
+
+73
+00:04:50,820 --> 00:04:52,733
+And that's pretty awesome because I can't wait to see it.
+
+74
+00:04:53,760 --> 00:04:55,418
+So yeah, that's going to wrap up the video, guys.
+
+75
+00:04:55,640 --> 00:04:57,100
+Thank you all so much for watching.
+
+76
+00:04:57,100 --> 00:04:57,994
+I really do appreciate it.
+
+77
+00:04:58,420 --> 00:05:00,599
+And let's see how this update comes through.
+
+78
+00:05:00,720 --> 00:05:01,594
+Let's see how awesome it is.
+
+79
+00:05:01,960 --> 00:05:03,420
+Let's see how cool Meet the Pyro is.
+
+80
+00:05:03,440 --> 00:05:05,516
+I'm sure we're all going to be talking about this tomorrow.
+
+81
+00:05:06,000 --> 00:05:11,198
+There will be a video on this channel tomorrow as well, talking about all the items in detail, showing them in gameplay form.
+
+82
+00:05:11,880 --> 00:05:16,449
+Just wanted to make this video telling you how excited I am, and I can't wait for Meet the Pyro, and I can't wait for these items!
+
+83
+00:05:17,050 --> 00:05:20,934
+But yeah, anyways, I'll see you guys all next time, and take care, everybody.

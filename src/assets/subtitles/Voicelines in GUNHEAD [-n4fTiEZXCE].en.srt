@@ -1,0 +1,467 @@
+1
+00:00:00,130 --> 00:00:03,167
+Energy weapons like this are a real pain to calibrate.
+
+2
+00:00:03,610 --> 00:00:05,823
+Try not to smack the lens out of alignment, will you?
+
+3
+00:00:07,130 --> 00:00:11,499
+Oh, boy, do I love high caliber cannons.
+
+4
+00:00:11,980 --> 00:00:14,493
+They make pretty good can openers, if you know what I mean.
+
+5
+00:00:15,980 --> 00:00:17,134
+What's better than one gun?
+
+6
+00:00:17,660 --> 00:00:19,588
+How about six strapped together?
+
+7
+00:00:22,440 --> 00:00:23,776
+Good thing we're fighting robots.
+
+8
+00:00:24,140 --> 00:00:27,013
+A good old EMP pulse will shut them right down.
+
+9
+00:00:28,420 --> 00:00:31,737
+I sent ahead some of these repair pods just in case you need to patch up my suit.
+
+10
+00:00:32,280 --> 00:00:34,478
+They're for emergency use only, though.
+
+11
+00:00:34,700 --> 00:00:36,571
+It ain't easy to restock these things.
+
+12
+00:00:38,140 --> 00:00:40,217
+Ah, this supply pod has some good gear in it.
+
+13
+00:00:40,580 --> 00:00:42,957
+Your suit has limited equipment slots for stuff you can use.
+
+14
+00:00:43,320 --> 00:00:44,917
+Some items are passive upgrades.
+
+15
+00:00:45,200 --> 00:00:46,389
+Others will need to be triggered.
+
+16
+00:00:46,530 --> 00:00:48,081
+Just make sure you read the manual.
+
+17
+00:00:49,290 --> 00:00:52,087
+These alien key codes can be used to open up locked doors.
+
+18
+00:00:52,570 --> 00:00:54,887
+Or you can just go big and blow up the door system instead.
+
+19
+00:00:55,350 --> 00:00:56,057
+That's what I would do.
+
+20
+00:00:57,410 --> 00:01:01,568
+In preparation for salvage ops, the client seeded the fleet with these handy supply pods.
+
+21
+00:01:02,090 --> 00:01:06,697
+I never got the memo for an inventory list, so I guess each one will be a little surprise.
+
+22
+00:01:08,260 --> 00:01:10,779
+Hey, hey, a super-sized shotgun.
+
+23
+00:01:10,860 --> 00:01:16,088
+Nothing beats a good old-fashioned slug throw-off for when you need to punch holes in things.
+
+24
+00:01:17,330 --> 00:01:17,830
+Nukes?
+
+25
+00:01:18,250 --> 00:01:19,221
+I thought these were banned.
+
+26
+00:01:20,070 --> 00:01:20,570
+Oh, well.
+
+27
+00:01:21,870 --> 00:01:23,726
+Rockets always remind me of something.
+
+28
+00:01:24,250 --> 00:01:26,803
+Like beautiful birds taking flight.
+
+29
+00:01:28,150 --> 00:01:29,745
+Coming up on a target specimen here.
+
+30
+00:01:30,310 --> 00:01:32,743
+It could be hiding out in any one of these ships.
+
+31
+00:01:34,130 --> 00:01:36,919
+Hey, we're going on the offensive to take down a target specimen.
+
+32
+00:01:37,360 --> 00:01:38,430
+I'll warm up the gunhead.
+
+33
+00:01:39,560 --> 00:01:42,493
+The old gunhead's polished up and ready to spit fire.
+
+34
+00:01:44,060 --> 00:01:48,776
+I went through the pre-flight inspection three times, so if anything rattles loose, it ain't my fault.
+
+35
+00:01:50,100 --> 00:01:53,534
+If you don't make it back, I'll be sure to give my condolences to your hamster.
+
+36
+00:01:55,000 --> 00:01:58,558
+I just loaded up my special reserve munitions into the gunhead's hoppers.
+
+37
+00:01:59,000 --> 00:02:01,066
+You find some nice targets out there, will you?
+
+38
+00:02:02,470 --> 00:02:02,970
+No!
+
+39
+00:02:03,430 --> 00:02:04,278
+My suit!
+
+40
+00:02:05,610 --> 00:02:06,541
+Oh, jeez.
+
+41
+00:02:07,330 --> 00:02:08,198
+I hope I can fix that.
+
+42
+00:02:09,430 --> 00:02:10,249
+Scrap the mission.
+
+43
+00:02:10,310 --> 00:02:11,296
+We're dead in the water.
+
+44
+00:02:13,650 --> 00:02:15,397
+For a second, I didn't think you'd pull that off.
+
+45
+00:02:16,100 --> 00:02:18,812
+Hopefully these Gemini things don't have any more relatives.
+
+46
+00:02:20,460 --> 00:02:23,528
+Hey, it looks like the fly knocked out the spider.
+
+47
+00:02:24,110 --> 00:02:25,223
+Now, can we torch this place?
+
+48
+00:02:25,850 --> 00:02:27,421
+It's giving me the heebie-jeebies.
+
+49
+00:02:28,770 --> 00:02:29,270
+Good work!
+
+50
+00:02:29,550 --> 00:02:32,158
+The Python has lost magneto-field cohesion.
+
+51
+00:02:32,620 --> 00:02:34,532
+All we have to do now is pick up all the pieces.
+
+52
+00:02:35,780 --> 00:02:37,215
+This here is the license terminal.
+
+53
+00:02:37,700 --> 00:02:41,597
+If we fork out the fees, our client will add new goodies to pick up from their supply pods.
+
+54
+00:02:42,180 --> 00:02:47,328
+We still don't have any say as to what each pod will contain, so it's a bit of a crapshoot as to what you'll find in there.
+
+55
+00:02:48,910 --> 00:02:52,397
+At least when you buy the license, they're kind enough to throw in the first one for free.
+
+56
+00:02:53,740 --> 00:02:58,755
+Now that you made it through your first scrap without getting too dinged up, let me introduce you to the loadout terminal.
+
+57
+00:03:00,240 --> 00:03:03,529
+Here you can rig up your suit however your little heart desires.
+
+58
+00:03:04,030 --> 00:03:05,380
+You don't even need my help to do it.
+
+59
+00:03:06,670 --> 00:03:09,748
+Twice the targets means you'll have to bring twice the firepower.
+
+60
+00:03:10,170 --> 00:03:11,154
+That's just basic math.
+
+61
+00:03:12,620 --> 00:03:17,829
+Hey, hey, hey, hey, this Target brief says the Matriarch Target has an arachnoid physiotype.
+
+62
+00:03:18,550 --> 00:03:20,665
+I hate spiders.
+
+63
+00:03:21,330 --> 00:03:23,723
+What sort of freak has that many limbs?
+
+64
+00:03:25,050 --> 00:03:28,287
+So, we're going after an alien Matriarch.
+
+65
+00:03:28,950 --> 00:03:40,888
+You mean to tell me all these ugly critters got an even uglier mama, and an even uglier papa, and even uglier siblings, and even uglier kids, and even uglier grandparents, and even uglier friends, and even uglier family members of those friends?
+
+66
+00:03:42,270 --> 00:03:45,807
+Oh, hey, my correctional officer used to call himself Python.
+
+67
+00:03:46,370 --> 00:03:50,115
+But after a little incident with a shiv, we started calling him Inchworm.
+
+68
+00:03:54,080 --> 00:03:56,536
+Oh, would you look at the guns on that tyrant?
+
+69
+00:03:57,180 --> 00:04:00,620
+I've never seen anything so beautiful in all of my life.
+
+70
+00:04:00,700 --> 00:04:03,157
+I'm so sorry.
+
+71
+00:04:03,640 --> 00:04:04,790
+I'm getting a little choked up here.
+
+72
+00:04:05,940 --> 00:04:07,607
+Juggernaut target signature locked in.
+
+73
+00:04:08,190 --> 00:04:10,802
+Judging by the residuals, this fellow looks like a big one.
+
+74
+00:04:12,390 --> 00:04:16,899
+The intel brief says this Juggernaut target is some kind of fleet enforcement unit.
+
+75
+00:04:17,400 --> 00:04:20,454
+Sounds like judge, jury, and executioner all in one killer package.
+
+76
+00:04:21,860 --> 00:04:23,595
+They really calling this thing the Criken?
+
+77
+00:04:24,140 --> 00:04:25,052
+Who do they think we are?
+
+78
+00:04:25,720 --> 00:04:27,549
+Peg-legged salty sea dogs.
+
+79
+00:04:29,900 --> 00:04:32,016
+They calling this thing the Observer?
+
+80
+00:04:32,580 --> 00:04:34,308
+Sure doesn't sound very menacing to me.
+
+81
+00:04:34,770 --> 00:04:35,282
+What's it gonna do?
+
+82
+00:04:35,590 --> 00:04:36,918
+Give us the evil eye?
+
+83
+00:04:38,830 --> 00:04:42,560
+Hey, these are some killer aftermarket parts here.
+
+84
+00:04:42,620 --> 00:04:46,194
+Now this will spruce up the old gun head nicely.
+
+85
+00:04:47,760 --> 00:04:49,254
+Hey, this looks like a great idea.
+
+86
+00:04:49,900 --> 00:04:50,723
+Why didn't I think of that?
+
+87
+00:04:52,490 --> 00:04:55,687
+I gotta say, you're handling yourself pretty well out there, kid.
+
+88
+00:04:56,210 --> 00:04:57,505
+Don't let it get to your head, though.
+
+89
+00:04:57,990 --> 00:05:01,203
+My gun head is the one doing all the heavy lifting, after all.
+
+90
+00:05:02,890 --> 00:05:06,208
+Intel shows we'll be going up against some heavy opposition in these next few ships.
+
+91
+00:05:06,650 --> 00:05:09,877
+Better break out the big guns and have some fun.
+
+92
+00:05:11,180 --> 00:05:13,120
+Hey, could you be a little more careful out there?
+
+93
+00:05:13,160 --> 00:05:16,314
+I don't want to spend all my smoke breaks buffing out dents.
+
+94
+00:05:17,780 --> 00:05:18,814
+All done fussing over there?
+
+95
+00:05:19,260 --> 00:05:22,153
+Then head over to the hangar bay and I'll get you sorted out for lunch.
+
+96
+00:05:23,720 --> 00:05:25,696
+Pop off a few of those new missiles.
+
+97
+00:05:26,160 --> 00:05:27,737
+Don't worry about the ammo in the hangar.
+
+98
+00:05:27,980 --> 00:05:29,224
+It's all just simulated in here.
+
+99
+00:05:31,290 --> 00:05:31,790
+That's it.
+
+100
+00:05:31,970 --> 00:05:33,064
+You're ready to rumble.
+
+101
+00:05:33,510 --> 00:05:36,047
+Hangar depressurized and mission light is green.
+
+102
+00:05:36,570 --> 00:05:40,117
+Bring back my suit in one piece, or I'm sending your next of kin the repair bill.
+
+103
+00:05:41,680 --> 00:05:47,296
+The captain had to sell off some gear to pay the bills, so our selection of suits is a little strapped right now.
+
+104
+00:05:48,720 --> 00:05:49,634
+Feeling snug in there?
+
+105
+00:05:50,020 --> 00:05:51,054
+Sorry about the smell.
+
+106
+00:05:51,460 --> 00:05:53,927
+I had to clean the last pilot out with a pressure washer.
+
+107
+00:05:54,970 --> 00:06:02,507
+I know moving around in a pioneer suit is old news to a rock crusher like you, but the gunhead here has some special modifications.
+
+108
+00:06:03,670 --> 00:06:06,248
+I hot-rodded the thruster jets for better vertical mobility.
+
+109
+00:06:06,470 --> 00:06:07,822
+Try and get a feel for the propulsion.
+
+110
+00:06:08,650 --> 00:06:10,515
+Just be mindful of the fuel cell gauge.
+
+111
+00:06:12,140 --> 00:06:14,957
+I also added vectored gimbals for quick directional boosts.
+
+112
+00:06:15,500 --> 00:06:17,626
+Be sure to use them for dodging incoming fire.
+
+113
+00:06:19,090 --> 00:06:25,178
+Speaking of firepower, you've got four weapon hardpoints to deal with whatever gribblies are out there waiting for you in the dark.
+
+114
+00:06:26,820 --> 00:06:27,320
+Oh, good.
+
+115
+00:06:27,960 --> 00:06:31,327
+Next up, try to ram Spike for when things get a little too close and personal.
+
+116
+00:06:32,930 --> 00:06:36,207
+Alright, so for each mission, I'll leave you some tech we got the licenses for.
+
+117
+00:06:36,830 --> 00:06:38,432
+Pick it up to see what you got this time.

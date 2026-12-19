@@ -1,0 +1,4439 @@
+1
+00:00:05,790 --> 00:00:06,290
+Hello.
+
+2
+00:00:07,260 --> 00:00:09,063
+Is this a controller game or is it a mouse keyboard?
+
+3
+00:00:20,400 --> 00:00:21,061
+Mouse keyboard is better.
+
+4
+00:00:30,060 --> 00:00:34,938
+I'll try it with mouse keyboard first, if I don't like it, and then I'm going to move to controller.
+
+5
+00:00:35,480 --> 00:00:36,530
+I did controller with the last game.
+
+6
+00:00:36,530 --> 00:00:38,654
+I think it was really good.
+
+7
+00:00:42,340 --> 00:00:43,588
+That game was good, man.
+
+8
+00:00:43,870 --> 00:00:44,758
+I liked that one a lot.
+
+9
+00:00:45,990 --> 00:00:47,232
+Hit me right where I wanted it to.
+
+10
+00:00:53,180 --> 00:00:54,980
+Okay, so everything is crab.
+
+11
+00:00:55,020 --> 00:00:55,520
+Here it is.
+
+12
+00:00:56,730 --> 00:00:57,274
+How's the audio?
+
+13
+00:00:59,150 --> 00:01:01,192
+Should I turn it up?
+
+14
+00:01:08,640 --> 00:01:09,339
+Okay, new run.
+
+15
+00:01:09,380 --> 00:01:11,230
+I think the settings are fine.
+
+16
+00:01:11,250 --> 00:01:11,851
+Yeah, they're fine.
+
+17
+00:01:16,640 --> 00:01:17,597
+Selective pressure.
+
+18
+00:01:17,760 --> 00:01:18,260
+Pressure 1.
+
+19
+00:01:19,800 --> 00:01:20,442
+New genetic.
+
+20
+00:01:22,650 --> 00:01:23,386
+Uh, okay.
+
+21
+00:01:23,550 --> 00:01:24,361
+Like, this is just level 1?
+
+22
+00:01:25,070 --> 00:01:25,570
+Oh, no.
+
+23
+00:01:26,640 --> 00:01:33,572
+exploration mode this mode won't unlock etiquette is that like easy mode alright wsd
+
+24
+00:01:38,100 --> 00:01:45,289
+dash space aim your attacks with the mouse and press to attack aim your okay let's do it
+
+25
+00:01:46,550 --> 00:01:48,754
+Your attack and dash cooldowns are shown below your character.
+
+26
+00:01:51,500 --> 00:01:52,000
+Got it.
+
+27
+00:01:52,490 --> 00:01:53,569
+You need food to evolve.
+
+28
+00:01:53,630 --> 00:01:55,776
+Stay on top of food to consume it.
+
+29
+00:01:57,020 --> 00:01:58,108
+Need Fu to evolve.
+
+30
+00:01:58,470 --> 00:01:59,410
+Is this like Darwin?
+
+31
+00:01:59,430 --> 00:02:00,471
+This is Darwin's Island.
+
+32
+00:02:09,500 --> 00:02:10,443
+Okay, I just evolved.
+
+33
+00:02:12,970 --> 00:02:13,470
+Carapace?
+
+34
+00:02:14,650 --> 00:02:15,416
+Damage resistance?
+
+35
+00:02:17,070 --> 00:02:18,640
+More eyes, which is sense.
+
+36
+00:02:18,640 --> 00:02:19,187
+What is senses?
+
+37
+00:02:20,280 --> 00:02:23,708
+Creates the distance at which points of interest in alpha enemies are perceived.
+
+38
+00:02:24,850 --> 00:02:26,013
+So this is like vision range.
+
+39
+00:02:28,820 --> 00:02:31,528
+We have an official Steam controller review, by the way.
+
+40
+00:02:32,350 --> 00:02:32,992
+This is official.
+
+41
+00:02:35,160 --> 00:02:37,640
+This is actually from SuperParadox, who is in the chat.
+
+42
+00:02:37,660 --> 00:02:39,530
+This is the first real impressions of the Steam controller.
+
+43
+00:02:39,530 --> 00:02:40,430
+This is an actual review.
+
+44
+00:02:40,450 --> 00:02:41,077
+I'm reading the whole thing.
+
+45
+00:02:42,310 --> 00:02:42,810
+Are you ready?
+
+46
+00:02:46,230 --> 00:02:48,278
+I was an enjoyer of the original Steam Controller.
+
+47
+00:02:48,920 --> 00:02:54,129
+I got it and the steam link in a trade with a dude at my fraternity for half a bottle of vodka.
+
+48
+00:02:54,990 --> 00:03:01,899
+I tried to play The Witcher 3, but that game sucks because Geralt controls like a tank in a swamp, and the controller didn't help.
+
+49
+00:03:02,980 --> 00:03:04,080
+Well, you're really starting off.
+
+50
+00:03:04,080 --> 00:03:04,580
+You're hitting.
+
+51
+00:03:06,050 --> 00:03:08,183
+This is a big grabber in the first paragraph.
+
+52
+00:03:09,450 --> 00:03:09,950
+Okay.
+
+53
+00:03:10,620 --> 00:03:11,139
+You got me here.
+
+54
+00:03:11,160 --> 00:03:11,660
+You hooked me here.
+
+55
+00:03:12,670 --> 00:03:14,580
+For my first impression, I played Deltarune.
+
+56
+00:03:14,640 --> 00:03:16,293
+Shout out to Deltarune deputies.
+
+57
+00:03:17,160 --> 00:03:19,716
+Kingdom Hearts 2, Random Access Mayhem.
+
+58
+00:03:20,260 --> 00:03:22,692
+It's like if Hades and ULTRAKILL had a baby, Game of the Year 2024.
+
+59
+00:03:24,260 --> 00:03:26,928
+Undertale and the menus of Final Fantasy VII's remake.
+
+60
+00:03:27,670 --> 00:03:29,645
+Historically for these games, I've used a Steam Deck.
+
+61
+00:03:30,270 --> 00:03:34,687
+PS5 controller, and the 8-bit Duo Nintendo Switch controller.
+
+62
+00:03:35,410 --> 00:03:42,326
+The only downside I can note for these games is that I can't in good faith make the buttons use the PlayStation glyphs for Kingdom Hearts.
+
+63
+00:03:43,850 --> 00:03:45,918
+That's fucked up.
+
+64
+00:03:48,870 --> 00:03:49,472
+Unbelievable.
+
+65
+00:03:51,540 --> 00:03:54,838
+The D-pad is an actual fucking D-pad PogChamp.
+
+66
+00:03:55,240 --> 00:03:55,955
+They swore there.
+
+67
+00:03:56,200 --> 00:03:56,700
+That wasn't me.
+
+68
+00:03:58,450 --> 00:04:03,037
+Wait, actual D-pad, like the buttons, the actual D-pad buttons, not a circle that swivels around?
+
+69
+00:04:05,060 --> 00:04:05,560
+Okay.
+
+70
+00:04:06,710 --> 00:04:08,626
+In terms of the build, it's surprisingly light.
+
+71
+00:04:09,090 --> 00:04:15,079
+I don't have a scale, but it feels a lot lighter than the OG Steam Controller, and maybe a little lighter than the PS5 controller.
+
+72
+00:04:15,920 --> 00:04:19,428
+The position of the front-facing buttons and D-pad are perfect for my hands.
+
+73
+00:04:20,110 --> 00:04:25,087
+It's like the opposite of the OG Joy-Cons and how fucking small those things are.
+
+74
+00:04:25,950 --> 00:04:28,688
+Oh, and there's no input lag from the wireless puck.
+
+75
+00:04:29,070 --> 00:04:31,016
+This thing is probably magic or radioactive.
+
+76
+00:04:32,260 --> 00:04:32,760
+Okay.
+
+77
+00:04:32,880 --> 00:04:33,491
+Stop cursing.
+
+78
+00:04:33,980 --> 00:04:35,328
+They wrote this in their review.
+
+79
+00:04:37,220 --> 00:04:41,268
+The biggest thing I wanted this controller for was the trackpads and typing.
+
+80
+00:04:42,210 --> 00:04:46,699
+I have my own Grandpa Gamer setup, and I want something I can type with quickly.
+
+81
+00:04:47,460 --> 00:04:52,998
+The dual trackpads each give you access to half of a keyboard, and you can type really fast with it.
+
+82
+00:04:53,740 --> 00:04:57,328
+There's a learning curve, and I still suck at it, but one day, oh seven.
+
+83
+00:04:58,230 --> 00:05:01,978
+Anyways, there's an included clip of what looks like if you wanted to watch
+
+84
+00:05:02,920 --> 00:05:06,478
+I couldn't test the gyro grip inputs because I wanted to be fast.
+
+85
+00:05:06,780 --> 00:05:07,280
+LOL.
+
+86
+00:05:08,620 --> 00:05:09,750
+Deltarune Tomorrow.
+
+87
+00:05:10,920 --> 00:05:13,109
+This is from SuperParadox, up and coming reviewer.
+
+88
+00:05:15,840 --> 00:05:16,845
+There's a video of the keyboard.
+
+89
+00:05:20,060 --> 00:05:20,560
+Hold on.
+
+90
+00:05:24,480 --> 00:05:25,006
+That is neat.
+
+91
+00:05:26,260 --> 00:05:27,337
+Can I pull this on the stream?
+
+92
+00:05:27,500 --> 00:05:28,543
+Let me see if I can copy this.
+
+93
+00:05:34,000 --> 00:05:35,383
+I can't, how can I not download this?
+
+94
+00:05:38,910 --> 00:05:39,410
+Oh, there it is.
+
+95
+00:05:41,820 --> 00:05:42,710
+Alright, let's see this.
+
+96
+00:05:43,600 --> 00:05:44,661
+This is the keyboard function.
+
+97
+00:05:54,130 --> 00:05:57,226
+You got all the personal, identical information on this, right?
+
+98
+00:05:58,070 --> 00:05:58,969
+We got that confirmed?
+
+99
+00:05:59,010 --> 00:05:59,510
+It's just you?
+
+100
+00:06:00,690 --> 00:06:01,190
+Just making sure.
+
+101
+00:06:06,230 --> 00:06:06,730
+Okay.
+
+102
+00:06:13,760 --> 00:06:14,710
+It's just their username.
+
+103
+00:06:14,730 --> 00:06:15,551
+Alright, alright, we're good.
+
+104
+00:06:26,350 --> 00:06:27,552
+Alright, so here's the keyboard working.
+
+105
+00:06:31,460 --> 00:06:34,926
+Playing this video full screen freaks me out because I feel like I'm in, this is my Steam.
+
+106
+00:06:42,300 --> 00:06:43,110
+This is weird.
+
+107
+00:06:43,880 --> 00:06:44,641
+This is weird.
+
+108
+00:07:01,260 --> 00:07:02,018
+That's weird.
+
+109
+00:07:02,120 --> 00:07:03,766
+It's like you have two tiny hands.
+
+110
+00:07:04,970 --> 00:07:06,269
+It's like two little hands.
+
+111
+00:07:06,310 --> 00:07:09,175
+I feel like you're a, like a little like Pokémon character.
+
+112
+00:07:17,590 --> 00:07:18,515
+What do you got in your Steam library?
+
+113
+00:07:19,420 --> 00:07:19,920
+Okay, cool.
+
+114
+00:07:20,200 --> 00:07:22,166
+Okay, okay, okay, okay, okay, okay.
+
+115
+00:07:26,780 --> 00:07:27,702
+Alright, well, thanks for the review.
+
+116
+00:07:32,270 --> 00:07:32,917
+That was a good review.
+
+117
+00:07:33,220 --> 00:07:35,786
+Actually got me interested in the Steam controller, the new one.
+
+118
+00:07:37,790 --> 00:07:38,290
+Very cool.
+
+119
+00:07:38,820 --> 00:07:39,220
+Thanks for that.
+
+120
+00:07:39,220 --> 00:07:39,942
+Appreciate it.
+
+121
+00:07:43,710 --> 00:07:47,955
+Everyone, Clap Super Paradox, that was the review I was looking for, and I got it.
+
+122
+00:07:52,240 --> 00:07:52,943
+Maybe I'll go check it out.
+
+123
+00:07:54,710 --> 00:07:56,215
+Alright, so what the hell am I doing here?
+
+124
+00:08:01,350 --> 00:08:02,515
+Tale-based evolutions.
+
+125
+00:08:03,740 --> 00:08:04,120
+I want...
+
+126
+00:08:04,120 --> 00:08:11,733
+I'll get the tail Chosen evolutions may affect how your character looks and plays
+
+127
+00:08:16,080 --> 00:08:16,784
+Now survive.
+
+128
+00:08:19,500 --> 00:08:20,284
+This thing's attacking me!
+
+129
+00:08:23,380 --> 00:08:26,089
+Sand slows you down and can cause heatwave events during the day.
+
+130
+00:08:26,290 --> 00:08:26,730
+Oh shit.
+
+131
+00:08:26,730 --> 00:08:27,569
+No, no, that's my food!
+
+132
+00:08:27,610 --> 00:08:28,110
+Get out of here!
+
+133
+00:08:29,350 --> 00:08:30,858
+Yay, fucking little monster!
+
+134
+00:08:33,310 --> 00:08:34,545
+Uh oh.
+
+135
+00:08:34,970 --> 00:08:38,613
+Okay, well I don't do that.
+
+136
+00:08:48,360 --> 00:08:49,062
+Will they eat each other?
+
+137
+00:08:54,740 --> 00:08:55,240
+Okay.
+
+138
+00:08:55,990 --> 00:08:57,226
+Meat food progress plus 30.
+
+139
+00:08:57,490 --> 00:08:57,830
+Okay.
+
+140
+00:08:57,830 --> 00:09:00,081
+Alters the amount of progress gained by consuming meat.
+
+141
+00:09:01,770 --> 00:09:04,598
+modifies the chances to roll evolutions of the prey type.
+
+142
+00:09:05,280 --> 00:09:06,684
+Alright, so I can be a meat eater.
+
+143
+00:09:08,950 --> 00:09:18,157
+more tail evolutions yeah let's do meat you probably enjoy a Steam Deck
+
+144
+00:09:21,440 --> 00:09:28,375
+Um, yeah, the problem I have with the Steam Deck is I feel like I have an iPad and I have a Switch.
+
+145
+00:09:30,440 --> 00:09:34,109
+Anything that I would want to do on a Steam Deck can kind of split between those.
+
+146
+00:09:38,300 --> 00:09:39,697
+And the small amount of things that I would...
+
+147
+00:09:39,900 --> 00:09:44,596
+The thing is, the small amount of things I would want to do are actually pretty big deals.
+
+148
+00:09:45,760 --> 00:09:49,552
+Because you can't, there's no access to your Steam library on iPad.
+
+149
+00:09:52,080 --> 00:09:53,765
+Okay.
+
+150
+00:09:55,630 --> 00:09:57,178
+feeding speed and regen.
+
+151
+00:09:59,290 --> 00:10:00,134
+Oh, what about a beak?
+
+152
+00:10:03,790 --> 00:10:05,850
+Long pecking attack that deals ability damage.
+
+153
+00:10:05,870 --> 00:10:06,951
+What do I have for ability right now?
+
+154
+00:10:13,340 --> 00:10:14,275
+New attack unlocked.
+
+155
+00:10:14,560 --> 00:10:16,679
+You can adjust your loadout during an enemy evolution.
+
+156
+00:10:16,820 --> 00:10:18,009
+Alright, so I got a beak attack.
+
+157
+00:10:19,360 --> 00:10:20,242
+And then a bop.
+
+158
+00:10:23,270 --> 00:10:23,770
+Sick.
+
+159
+00:10:26,030 --> 00:10:26,732
+That thing looks kind of hard.
+
+160
+00:10:34,230 --> 00:10:35,072
+Can I get through shields?
+
+161
+00:10:43,250 --> 00:10:44,884
+Maybe it's when he's swinging I have to hit him?
+
+162
+00:10:45,650 --> 00:10:45,870
+Yep.
+
+163
+00:10:45,870 --> 00:10:48,652
+Alright, eat him!
+
+164
+00:10:57,640 --> 00:10:58,568
++2 physical?
+
+165
+00:10:59,900 --> 00:11:02,389
+Yeah, definitely.
+
+166
+00:11:05,300 --> 00:11:06,903
+Hi, should I do anything weird to do at nighttime?
+
+167
+00:11:17,980 --> 00:11:18,759
+Why do you have abs?
+
+168
+00:11:18,820 --> 00:11:20,644
+Because I just got the strength thing.
+
+169
+00:11:28,060 --> 00:11:28,599
+Get out of here.
+
+170
+00:11:28,640 --> 00:11:29,222
+This is my food.
+
+171
+00:11:33,500 --> 00:11:34,414
+Okay, attack penalty.
+
+172
+00:11:34,840 --> 00:11:35,429
+I get fur.
+
+173
+00:11:36,200 --> 00:11:37,082
+Meat food progress.
+
+174
+00:11:43,580 --> 00:11:47,563
+They're leveled up immediately Carnival level 3?
+
+175
+00:11:55,150 --> 00:11:55,650
+Social?
+
+176
+00:11:55,900 --> 00:11:58,172
+Creates the chance to charm enemies with specific abilities.
+
+177
+00:11:59,820 --> 00:12:00,762
+Or seven plating.
+
+178
+00:12:03,830 --> 00:12:04,330
+I think it's that.
+
+179
+00:12:15,790 --> 00:12:24,877
+I look like a weirdo I gotta find a big meaty bison or something
+
+180
+00:12:29,360 --> 00:12:30,038
+Beak level two.
+
+181
+00:12:30,100 --> 00:12:32,686
+Yeah.
+
+182
+00:12:39,080 --> 00:12:39,861
+Beak level three.
+
+183
+00:12:39,100 --> 00:12:39,600
+Okay.
+
+184
+00:12:43,320 --> 00:12:44,223
+I need more ability.
+
+185
+00:12:46,170 --> 00:12:47,142
+Is he, these are my stats here.
+
+186
+00:12:47,850 --> 00:12:48,350
+Trickster.
+
+187
+00:12:55,750 --> 00:12:57,301
+Okay, sharp or long?
+
+188
+00:12:58,670 --> 00:13:00,276
+Beak attacks penetrate enemy plating.
+
+189
+00:13:01,420 --> 00:13:02,076
+That's awesome.
+
+190
+00:13:02,220 --> 00:13:05,232
+Or can be used on unoccupied burrows to spawn food.
+
+191
+00:13:07,160 --> 00:13:07,660
+F sharp.
+
+192
+00:13:12,450 --> 00:13:14,071
+You make some probably goofy characters, huh?
+
+193
+00:13:24,520 --> 00:13:25,081
+More physical.
+
+194
+00:13:33,790 --> 00:13:34,440
+Eat the bones too.
+
+195
+00:13:35,050 --> 00:13:36,552
+There's good nutrients in there.
+
+196
+00:13:44,380 --> 00:13:46,363
+Eat that, eat it!
+
+197
+00:13:51,850 --> 00:13:52,350
+Yes.
+
+198
+00:13:55,170 --> 00:13:55,812
+More physical.
+
+199
+00:13:58,860 --> 00:14:00,046
+I want to be unbeatable.
+
+200
+00:14:01,010 --> 00:14:01,868
+What's that little weirdo?
+
+201
+00:14:01,970 --> 00:14:02,470
+Get over here.
+
+202
+00:14:06,690 --> 00:14:07,431
+Crab tar?
+
+203
+00:14:52,840 --> 00:14:53,624
+Don't fall apart.
+
+204
+00:14:54,610 --> 00:14:55,255
+Alright, eat him.
+
+205
+00:14:57,330 --> 00:14:58,866
+Okay, carnivore level three.
+
+206
+00:14:59,210 --> 00:15:00,012
+No, plating level two.
+
+207
+00:15:04,020 --> 00:15:04,847
+He's delicious.
+
+208
+00:15:06,420 --> 00:15:06,920
+Regen?
+
+209
+00:15:14,670 --> 00:15:16,196
+which is carnivore level three.
+
+210
+00:15:19,850 --> 00:15:20,350
+Sharpen.
+
+211
+00:15:20,820 --> 00:15:23,607
+Greases damage dealt by every contact attack for 10 seconds.
+
+212
+00:15:25,070 --> 00:15:26,494
+Scales with your predator affinity.
+
+213
+00:15:28,280 --> 00:15:29,503
+Oh man, that's kind of insane.
+
+214
+00:15:35,960 --> 00:15:37,079
+This is +2 ability.
+
+215
+00:15:37,120 --> 00:15:42,091
+So this scales on ability, but this also scales off of affinity for predator.
+
+216
+00:15:46,040 --> 00:15:48,124
+Is this just better to have more base damage?
+
+217
+00:15:51,070 --> 00:15:51,570
+Maybe so.
+
+218
+00:15:53,910 --> 00:15:54,914
+Yeah, do it again.
+
+219
+00:15:58,490 --> 00:16:00,750
+Chris, how often food drops are turned into health food.
+
+220
+00:16:00,750 --> 00:16:02,576
+I don't want health food.
+
+221
+00:16:03,720 --> 00:16:04,220
+Area.
+
+222
+00:16:18,700 --> 00:16:19,439
+Okay, my guy's jacked.
+
+223
+00:16:19,460 --> 00:16:24,240
+How could I hit through shields?
+
+224
+00:16:24,260 --> 00:16:25,323
+Am I crazy?
+
+225
+00:16:27,850 --> 00:16:29,295
+That's my- Get over here, that's my food.
+
+226
+00:16:34,210 --> 00:16:34,710
+More plating.
+
+227
+00:16:38,040 --> 00:16:38,480
+What the hell?
+
+228
+00:16:38,480 --> 00:16:39,705
+Everyone's coming over to get my food!
+
+229
+00:16:41,150 --> 00:16:43,192
+Oh my god, it's a whole crew.
+
+230
+00:16:52,900 --> 00:16:54,195
+Okay, physical or ability?
+
+231
+00:16:54,600 --> 00:16:54,900
+Ability.
+
+232
+00:16:54,900 --> 00:16:59,907
+I don't know what the fuck that was, but I have a lot of food to eat.
+
+233
+00:17:16,600 --> 00:17:21,246
+Okay, smaller, more plating, gain a random legendary evolution.
+
+234
+00:17:24,890 --> 00:17:25,390
+Which one?
+
+235
+00:17:36,400 --> 00:17:37,649
+I think the random one's kind of cool.
+
+236
+00:17:39,060 --> 00:17:39,923
+Body slam.
+
+237
+00:17:41,550 --> 00:17:42,775
+So this replaces my little bump.
+
+238
+00:17:44,160 --> 00:17:46,906
+Close range attack that deals physical damage and scales with max HP.
+
+239
+00:17:49,150 --> 00:17:49,993
+Alright, so I need more health.
+
+240
+00:17:54,590 --> 00:17:55,090
+Okay.
+
+241
+00:17:55,770 --> 00:17:56,651
+So it's a big slam?
+
+242
+00:18:03,020 --> 00:18:03,941
+You gotta be really close.
+
+243
+00:18:14,450 --> 00:18:16,337
+Body slam is a useless restart.
+
+244
+00:18:17,240 --> 00:18:18,703
+I can replace it if it's that useless.
+
+245
+00:18:26,580 --> 00:18:27,080
+God.
+
+246
+00:18:39,590 --> 00:18:41,350
+All these scavengers, get out of here.
+
+247
+00:18:41,390 --> 00:18:42,552
+What is this little guy in a hat?
+
+248
+00:18:46,500 --> 00:18:47,604
+Oh my goodness, okay.
+
+249
+00:18:49,210 --> 00:18:49,710
+More plating.
+
+250
+00:18:55,100 --> 00:18:57,039
+I'm leveling up so much.
+
+251
+00:18:57,140 --> 00:18:58,041
+Feeding speed, yeah.
+
+252
+00:19:03,270 --> 00:19:04,620
+That's like the fifth time I've leveled up.
+
+253
+00:19:05,870 --> 00:19:06,531
+Uh, more plating.
+
+254
+00:19:17,380 --> 00:19:17,880
+Okay.
+
+255
+00:19:28,480 --> 00:19:29,667
+Come on, open up.
+
+256
+00:19:31,960 --> 00:19:34,062
+These little cats just kind of come and snipe you.
+
+257
+00:19:40,670 --> 00:19:42,092
+Is somebody hiding in the tree or something?
+
+258
+00:19:55,730 --> 00:19:56,697
+Fuck off, this is mine.
+
+259
+00:19:57,120 --> 00:19:57,695
+Beak level 4.
+
+260
+00:19:57,880 --> 00:20:03,484
+I don't care if the meat's poisoned, it's meat.
+
+261
+00:20:11,310 --> 00:20:12,033
+Can I, should I eat this?
+
+262
+00:20:14,040 --> 00:20:14,783
+Whoa.
+
+263
+00:20:16,370 --> 00:20:19,197
+At level 3, unlocks key arm-based evolutions.
+
+264
+00:20:20,300 --> 00:20:22,865
+Arms, tentacles, or ruminant?
+
+265
+00:20:25,050 --> 00:20:27,270
++2 ability and speed.
+
+266
+00:20:27,310 --> 00:20:30,434
+Dude, this arms for sure.
+
+267
+00:20:46,520 --> 00:20:47,020
+Get out of here.
+
+268
+00:20:50,220 --> 00:20:51,262
+That guy almost just killed me.
+
+269
+00:20:56,550 --> 00:20:57,840
+Alright, meat food progress.
+
+270
+00:20:57,880 --> 00:20:58,441
+I guess I'll do that.
+
+271
+00:21:05,410 --> 00:21:06,393
+This game's crazy.
+
+272
+00:21:12,250 --> 00:21:13,134
+Is there multiplayer?
+
+273
+00:21:16,330 --> 00:21:16,830
+Leech.
+
+274
+00:21:19,080 --> 00:21:20,242
+Maybe get some regen.
+
+275
+00:21:35,350 --> 00:21:36,273
+I'm afraid to go into the heat.
+
+276
+00:21:40,710 --> 00:21:41,210
+What's happening?
+
+277
+00:21:41,970 --> 00:21:42,350
+Is that okay?
+
+278
+00:21:42,350 --> 00:21:42,850
+Is that good?
+
+279
+00:21:44,170 --> 00:21:44,758
+Wait, is that bad?
+
+280
+00:21:45,590 --> 00:21:55,819
+What does that mean?
+
+281
+00:21:56,800 --> 00:21:57,590
+I want to get this.
+
+282
+00:21:57,590 --> 00:21:58,379
+Is it like a star?
+
+283
+00:21:58,500 --> 00:21:59,000
+What is that?
+
+284
+00:22:08,680 --> 00:22:11,143
+Uh... Oh my god, arms too.
+
+285
+00:22:27,920 --> 00:22:29,402
+Oh fuck, I'm gonna die!
+
+286
+00:22:34,650 --> 00:22:36,852
+No, get away from me!
+
+287
+00:22:43,540 --> 00:22:44,040
+Give me this meat!
+
+288
+00:22:45,560 --> 00:22:46,060
+Ow!
+
+289
+00:22:46,060 --> 00:22:46,560
+Hide!
+
+290
+00:22:57,540 --> 00:22:58,683
+Oh my god!
+
+291
+00:23:00,930 --> 00:23:01,430
+Bake.
+
+292
+00:23:06,400 --> 00:23:07,125
+Uh, give legs.
+
+293
+00:23:07,770 --> 00:23:08,532
+I can actually run around.
+
+294
+00:23:15,790 --> 00:23:16,451
+Oh, that's so much better.
+
+295
+00:23:32,790 --> 00:23:36,074
+Alright, I'm starting to become the alpha male, so they're all coming for me now.
+
+296
+00:23:49,930 --> 00:23:51,932
+Yeah, everybody wants to go for the alpha, I see.
+
+297
+00:24:00,820 --> 00:24:01,750
+Finding points of interest.
+
+298
+00:24:01,750 --> 00:24:02,250
+Give me the area.
+
+299
+00:24:12,570 --> 00:24:13,574
+What's going on with that star?
+
+300
+00:24:15,420 --> 00:24:16,141
+Why can I not pick it up?
+
+301
+00:24:33,640 --> 00:24:35,149
+It's an enemy
+
+302
+00:24:37,100 --> 00:24:37,600
+Okay.
+
+303
+00:24:39,440 --> 00:24:41,315
+Oh, it's the speed every time, right?
+
+304
+00:24:42,000 --> 00:24:42,936
+Yeah, look at how much faster I am.
+
+305
+00:24:43,160 --> 00:24:43,660
+This is crazy.
+
+306
+00:24:55,200 --> 00:24:56,159
+You got four legs now?
+
+307
+00:24:56,220 --> 00:24:57,470
+Yeah, I got four legs.
+
+308
+00:24:57,510 --> 00:24:58,832
+Alright, thank god.
+
+309
+00:25:03,100 --> 00:25:04,431
+Oh, there's a lot going on up here.
+
+310
+00:25:05,460 --> 00:25:05,960
+Okay.
+
+311
+00:25:06,980 --> 00:25:08,059
+Very low physical damage attack.
+
+312
+00:25:08,140 --> 00:25:10,652
+Use automatically even while on cooldown.
+
+313
+00:25:12,460 --> 00:25:12,983
+That's okay.
+
+314
+00:25:14,190 --> 00:25:17,319
+Pinching attack that deals ability damage with each of the two pinchers.
+
+315
+00:25:21,470 --> 00:25:22,716
+Somebody said you could reroll.
+
+316
+00:25:25,850 --> 00:25:28,794
+But I can approve the available evolutions by one rarity level.
+
+317
+00:25:34,260 --> 00:25:34,760
+What if I do this?
+
+318
+00:25:37,590 --> 00:25:38,303
+Oh, man.
+
+319
+00:25:38,710 --> 00:25:39,452
+What if I do it again?
+
+320
+00:25:42,940 --> 00:25:44,483
+Dude, what if I do it again?
+
+321
+00:25:53,300 --> 00:26:02,452
+holy shit whining when you damage attempt to charm nearby enemies double the charm chance for the animal damaging you
+
+322
+00:26:12,100 --> 00:26:15,625
+I could brawl over here.
+
+323
+00:26:18,530 --> 00:26:19,231
+Definitely ability.
+
+324
+00:26:29,560 --> 00:26:31,298
+Take 100 poison damage in one run.
+
+325
+00:26:31,480 --> 00:26:33,524
+Oh, okay.
+
+326
+00:26:41,940 --> 00:26:46,370
+Cool down, yeah.
+
+327
+00:26:46,370 --> 00:26:46,911
+Uh, area.
+
+328
+00:26:56,140 --> 00:26:56,640
+Eat him.
+
+329
+00:26:56,960 --> 00:26:59,046
+Alright, what does the heat thing do?
+
+330
+00:27:00,530 --> 00:27:01,611
+What is the actual downside of it?
+
+331
+00:27:16,440 --> 00:27:19,002
+I'm not gonna be taking burn damage or something, right?
+
+332
+00:27:30,430 --> 00:27:30,930
+Mushroom.
+
+333
+00:27:34,020 --> 00:27:35,163
+Oh fuck, I poisoned myself.
+
+334
+00:27:41,100 --> 00:27:41,663
+Regen by three.
+
+335
+00:27:42,850 --> 00:27:43,489
+Yeah, sorry.
+
+336
+00:27:43,510 --> 00:27:44,434
+Somebody got to it first.
+
+337
+00:27:48,650 --> 00:27:51,134
+Great stoner, high damage range attack.
+
+338
+00:28:02,630 --> 00:28:04,035
+Yeah, go to the question mark, let me see.
+
+339
+00:28:08,450 --> 00:28:09,892
+Don't you dare touch the golden fruit.
+
+340
+00:28:23,490 --> 00:28:24,392
+Aren't I a meat eater though?
+
+341
+00:28:29,060 --> 00:28:30,345
+That's kind of very, yeah.
+
+342
+00:28:34,480 --> 00:28:36,679
+Max HP by 7, ability damage by 1.
+
+343
+00:28:36,840 --> 00:28:37,340
+Yeah.
+
+344
+00:28:37,670 --> 00:28:38,932
+Ability damage.
+
+345
+00:28:47,790 --> 00:28:49,914
+Dude, I am smoking everybody.
+
+346
+00:28:59,110 --> 00:28:59,809
+That guy's kind of big.
+
+347
+00:28:59,850 --> 00:29:02,490
+And there's a whirlpool over there.
+
+348
+00:29:02,530 --> 00:29:03,231
+I'm not going over there.
+
+349
+00:29:10,160 --> 00:29:11,005
+What was that?
+
+350
+00:29:11,910 --> 00:29:12,671
+Oh, it was a mirage.
+
+351
+00:29:18,960 --> 00:29:19,739
+Yep, definitely.
+
+352
+00:29:19,760 --> 00:29:20,260
+Wait.
+
+353
+00:29:25,330 --> 00:29:26,372
+Oh, was it already maxed out?
+
+354
+00:29:33,690 --> 00:29:34,249
+Anthropod.
+
+355
+00:29:34,270 --> 00:29:36,483
+Unlockton adds more legs to the evolution pool.
+
+356
+00:29:37,550 --> 00:29:40,835
+Scuttle cooldown reduced by 50% but can only be executed laterally.
+
+357
+00:29:44,200 --> 00:29:45,169
+I don't have any arms.
+
+358
+00:29:46,380 --> 00:29:47,162
+I guess I'm doing that.
+
+359
+00:29:50,490 --> 00:29:51,617
+Oh my god, that's creepy.
+
+360
+00:29:53,850 --> 00:29:54,911
+I think the boss is coming.
+
+361
+00:30:15,590 --> 00:30:16,090
+Come here.
+
+362
+00:30:17,070 --> 00:30:20,873
+Come here!
+
+363
+00:30:29,720 --> 00:30:30,220
+Come here!
+
+364
+00:30:45,100 --> 00:30:46,004
+I'm whooping his ass!
+
+365
+00:30:50,220 --> 00:30:51,078
+This dude is dead.
+
+366
+00:30:51,180 --> 00:30:52,450
+Eat him!
+
+367
+00:30:53,620 --> 00:30:54,925
+I just, I destroyed that guy.
+
+368
+00:30:56,270 --> 00:30:56,770
+Alright.
+
+369
+00:30:57,010 --> 00:30:57,713
+Um, alpha.
+
+370
+00:30:59,620 --> 00:31:00,248
+Let me read these.
+
+371
+00:31:01,280 --> 00:31:05,127
+Every 10 seconds, gain progress equal to 5 times your prey affinity value.
+
+372
+00:31:06,710 --> 00:31:07,412
+That's low, though.
+
+373
+00:31:10,900 --> 00:31:12,670
+Terrain types apply different movement penalties.
+
+374
+00:31:12,690 --> 00:31:14,470
+A higher terrain adaptation will diminish the impact.
+
+375
+00:31:14,510 --> 00:31:15,550
+Okay, so it's just better.
+
+376
+00:31:15,550 --> 00:31:16,697
+I can just fly around.
+
+377
+00:31:18,870 --> 00:31:20,368
+Social size max HP.
+
+378
+00:31:20,530 --> 00:31:21,971
+What is a gregarious affinity?
+
+379
+00:31:32,140 --> 00:31:33,204
+I guess it's either this or this.
+
+380
+00:31:37,420 --> 00:31:39,242
+Well, now I'm the alpha.
+
+381
+00:31:47,610 --> 00:31:50,818
+I'm the alpha, you're the alpha, we're the wolves together.
+
+382
+00:31:51,680 --> 00:31:54,042
+Werewolves, we own the night.
+
+383
+00:32:06,210 --> 00:32:07,992
+Ha ha ha ha!
+
+384
+00:32:16,760 --> 00:32:18,942
+Dude, you know how long I've been waiting to pull that one out?
+
+385
+00:32:28,090 --> 00:32:28,590
+Hold on.
+
+386
+00:32:31,070 --> 00:32:33,355
+Social attack that can charm?
+
+387
+00:32:40,770 --> 00:32:43,116
+Werewolves, we own the night.
+
+388
+00:32:48,830 --> 00:32:52,037
+I think about that song sometimes and I just kind of laugh.
+
+389
+00:32:58,610 --> 00:32:59,251
+Golden mushroom.
+
+390
+00:33:03,420 --> 00:33:04,303
+More mass.
+
+391
+00:33:06,350 --> 00:33:07,136
+Upgrade that shit.
+
+392
+00:33:08,950 --> 00:33:09,450
+again.
+
+393
+00:33:12,740 --> 00:33:13,382
+Ultimate Mass
+
+394
+00:33:19,080 --> 00:33:20,238
+Come on, everybody come to me.
+
+395
+00:33:20,340 --> 00:33:23,384
+How about that?
+
+396
+00:33:27,250 --> 00:33:27,750
+Even bigger.
+
+397
+00:33:37,920 --> 00:33:39,280
+I'm the biggest one on the block here.
+
+398
+00:33:39,280 --> 00:33:40,182
+Yeah, good.
+
+399
+00:33:44,890 --> 00:33:45,390
+Come to me.
+
+400
+00:33:45,470 --> 00:33:45,670
+Good.
+
+401
+00:33:45,670 --> 00:33:45,930
+Come on.
+
+402
+00:33:45,930 --> 00:33:46,430
+You want some?
+
+403
+00:33:48,760 --> 00:33:49,696
+Oh my god, they killed me!
+
+404
+00:33:49,960 --> 00:33:50,460
+They killed me!
+
+405
+00:33:51,000 --> 00:33:51,500
+They killed me!
+
+406
+00:33:55,940 --> 00:33:56,440
+What?
+
+407
+00:33:58,480 --> 00:34:00,370
+Turtoid++ did 134 damage to me?
+
+408
+00:34:00,370 --> 00:34:00,770
+What the f- what?
+
+409
+00:34:00,770 --> 00:34:01,271
+That was fun.
+
+410
+00:34:13,990 --> 00:34:14,786
+Immune system?
+
+411
+00:34:14,990 --> 00:34:15,490
+Okay.
+
+412
+00:34:19,010 --> 00:34:20,473
+Genetically deleted.
+
+413
+00:34:24,440 --> 00:34:25,131
+Let's do that again.
+
+414
+00:34:25,660 --> 00:34:26,259
+Okay, I get it.
+
+415
+00:34:26,300 --> 00:34:26,760
+That was fun.
+
+416
+00:34:26,760 --> 00:34:28,171
+Let's do it again.
+
+417
+00:34:29,320 --> 00:34:30,145
+I'll try something else this time.
+
+418
+00:34:32,700 --> 00:34:33,488
+Wait, maybe we should eat fruit.
+
+419
+00:34:34,700 --> 00:34:36,135
+Okay, I'm gonna have like a fruit diet.
+
+420
+00:34:36,660 --> 00:34:37,882
+How do I... Can I move it?
+
+421
+00:34:46,640 --> 00:34:47,140
+Leech.
+
+422
+00:34:54,440 --> 00:34:54,940
+Elusive.
+
+423
+00:34:56,140 --> 00:34:57,190
+Stinger is cool too though.
+
+424
+00:34:57,190 --> 00:34:59,533
+Okay, I'll do elusive.
+
+425
+00:35:06,320 --> 00:35:07,002
+I'm going to share this.
+
+426
+00:35:09,370 --> 00:35:10,322
+We don't have to be bad.
+
+427
+00:35:10,970 --> 00:35:11,900
+We don't have to eat anything.
+
+428
+00:35:12,890 --> 00:35:14,334
+Actually, apples are far too brown.
+
+429
+00:35:16,780 --> 00:35:17,619
+Oh, these are delicious.
+
+430
+00:35:17,660 --> 00:35:18,361
+Uh...
+
+431
+00:35:27,940 --> 00:35:29,261
+These are kind of the same thing, aren't they?
+
+432
+00:35:42,350 --> 00:35:42,850
+Hello.
+
+433
+00:35:44,100 --> 00:35:44,600
+Oh.
+
+434
+00:35:51,410 --> 00:35:52,038
+I don't eat that.
+
+435
+00:35:52,200 --> 00:35:52,700
+I want this.
+
+436
+00:36:05,060 --> 00:36:06,823
+Offered food drops are turned into health food.
+
+437
+00:36:10,210 --> 00:36:10,710
+This one, right?
+
+438
+00:36:11,930 --> 00:36:16,154
+We want health food, don't we?
+
+439
+00:36:22,160 --> 00:36:22,664
+Get out of here.
+
+440
+00:36:24,760 --> 00:36:26,188
+Oh no, he got a taste for meat.
+
+441
+00:36:28,180 --> 00:36:28,726
+What was that?
+
+442
+00:36:29,900 --> 00:36:30,581
+What did you taste like?
+
+443
+00:36:39,330 --> 00:36:39,830
+Small?
+
+444
+00:36:43,980 --> 00:36:44,683
+This sucks.
+
+445
+00:36:49,280 --> 00:36:50,281
+This is a piece of shit.
+
+446
+00:37:05,370 --> 00:37:06,751
+That is six damage a swing.
+
+447
+00:37:19,140 --> 00:37:21,348
+Okay, reroll.
+
+448
+00:37:22,010 --> 00:37:24,096
+Okay, Forager.
+
+449
+00:37:28,930 --> 00:37:29,613
+And poison resist.
+
+450
+00:37:31,580 --> 00:37:32,768
+I'm trying to play more passively.
+
+451
+00:37:34,480 --> 00:37:35,740
+Because I can just scavenge, right?
+
+452
+00:37:35,760 --> 00:37:37,467
+They'll get into fights and I can just eat their...
+
+453
+00:37:38,250 --> 00:37:39,095
+I can just eat them when they die.
+
+454
+00:37:41,350 --> 00:37:42,057
+That's correct, right?
+
+455
+00:37:42,340 --> 00:37:43,263
+I don't have permanent aggro.
+
+456
+00:37:49,240 --> 00:37:50,301
+Start fighting!
+
+457
+00:38:01,270 --> 00:38:01,770
+Oh shit!
+
+458
+00:38:03,380 --> 00:38:04,750
+Oh no, now I'm the food!
+
+459
+00:38:04,790 --> 00:38:06,495
+No!
+
+460
+00:38:11,270 --> 00:38:11,770
+Ugh!
+
+461
+00:38:22,500 --> 00:38:23,111
+Get out of here.
+
+462
+00:38:23,660 --> 00:38:24,374
+Good stun, dude.
+
+463
+00:38:24,700 --> 00:38:25,200
+Good stun.
+
+464
+00:38:40,460 --> 00:38:40,840
+Okay.
+
+465
+00:38:40,840 --> 00:38:44,508
+Maybe I should put just did all damage resistance and small.
+
+466
+00:38:49,640 --> 00:38:50,181
+But it's fast!
+
+467
+00:39:02,140 --> 00:39:03,100
+Uh, we'll do the dodge again.
+
+468
+00:39:03,120 --> 00:39:07,369
+My goal is to not be hurtable.
+
+469
+00:39:08,030 --> 00:39:09,457
+So I can actually be a scavenger.
+
+470
+00:39:11,870 --> 00:39:12,370
+Oh God.
+
+471
+00:39:21,950 --> 00:39:23,454
+I'll share it with you, then I'll kill you.
+
+472
+00:39:29,650 --> 00:39:30,971
+You have to come out eventually.
+
+473
+00:39:40,400 --> 00:39:41,980
+You're gonna have to come out of there eventually.
+
+474
+00:39:41,980 --> 00:39:42,480
+Fine.
+
+475
+00:39:51,110 --> 00:39:52,013
+Mmm, mushroom.
+
+476
+00:39:54,700 --> 00:39:55,604
+Ooh, delicious.
+
+477
+00:39:59,680 --> 00:40:00,301
+More agile.
+
+478
+00:40:11,200 --> 00:40:12,502
+Thank you.
+
+479
+00:40:16,610 --> 00:40:17,110
+Oh, wait.
+
+480
+00:40:17,150 --> 00:40:17,829
+Oh, I have to fight this.
+
+481
+00:40:17,850 --> 00:40:18,310
+Wait, wait, wait.
+
+482
+00:40:18,310 --> 00:40:19,411
+Does that thing... Somebody else fight it?
+
+483
+00:40:30,500 --> 00:40:31,342
+Oh no!
+
+484
+00:40:34,590 --> 00:40:35,872
+My reach is so small.
+
+485
+00:40:55,270 --> 00:40:55,791
+My God.
+
+486
+00:41:12,290 --> 00:41:13,391
+He's too small.
+
+487
+00:41:22,660 --> 00:41:23,160
+No!
+
+488
+00:41:32,200 --> 00:41:33,662
+It tastes poison too, that's not fair.
+
+489
+00:41:47,760 --> 00:41:48,546
+He's surrendering.
+
+490
+00:41:49,070 --> 00:41:50,890
+Wait, should I let him surrender?
+
+491
+00:41:50,930 --> 00:41:54,419
+No, don't let him surrender.
+
+492
+00:41:54,640 --> 00:41:55,162
+Get over there.
+
+493
+00:41:58,880 --> 00:41:59,719
+You called your boys.
+
+494
+00:41:59,780 --> 00:42:00,482
+That's what happened.
+
+495
+00:42:08,900 --> 00:42:10,286
+There's gonna be a frenzy over here.
+
+496
+00:42:13,220 --> 00:42:13,380
+Ow!
+
+497
+00:42:13,380 --> 00:42:13,880
+No!
+
+498
+00:42:15,270 --> 00:42:16,542
+Kangaroo, get over here and help!
+
+499
+00:42:17,370 --> 00:42:17,870
+No!
+
+500
+00:42:23,200 --> 00:42:23,837
+Oh, fuck!
+
+501
+00:42:23,960 --> 00:42:24,460
+Help me!
+
+502
+00:42:27,290 --> 00:42:27,790
+Help!
+
+503
+00:42:28,430 --> 00:42:29,553
+Somebody help, please!
+
+504
+00:42:31,820 --> 00:42:32,220
+No!
+
+505
+00:42:32,220 --> 00:42:32,992
+He's gonna kill me!
+
+506
+00:42:33,540 --> 00:42:34,102
+Into the Whirlpool!
+
+507
+00:42:37,110 --> 00:42:38,353
+He was impossible to outrun.
+
+508
+00:42:44,750 --> 00:42:45,250
+Damn it.
+
+509
+00:42:45,400 --> 00:42:45,900
+Try again.
+
+510
+00:43:01,220 --> 00:43:01,770
+I'm trying that again.
+
+511
+00:43:01,790 --> 00:43:05,817
+Alright, we're going antlers.
+
+512
+00:43:07,340 --> 00:43:08,001
+Headbutt attack.
+
+513
+00:43:26,200 --> 00:43:32,710
+eat the apples 10% damage to yourself?
+
+514
+00:43:32,750 --> 00:43:33,250
+that's fine
+
+515
+00:43:40,000 --> 00:43:40,500
+trunk.
+
+516
+00:43:44,760 --> 00:43:47,009
+Damage, one to two, one to six.
+
+517
+00:43:47,270 --> 00:43:49,812
+Physical or ability, the lowest of the two of them.
+
+518
+00:43:59,780 --> 00:44:00,220
+That's better.
+
+519
+00:44:00,220 --> 00:44:02,422
+What's that?
+
+520
+00:44:14,690 --> 00:44:15,431
+you Jen.
+
+521
+00:44:24,760 --> 00:44:25,301
+refreshing.
+
+522
+00:44:33,050 --> 00:44:33,716
+You make them fat?
+
+523
+00:44:35,110 --> 00:44:35,831
+I'll do the fat, yeah.
+
+524
+00:44:45,880 --> 00:44:46,707
+Oh, it's a big swipe!
+
+525
+00:44:48,420 --> 00:44:48,920
+Cool
+
+526
+00:45:00,920 --> 00:45:08,790
+Get a load of the snout on this guy Uh, fatter
+
+527
+00:45:19,750 --> 00:45:21,231
+Dude, trunk is pretty good.
+
+528
+00:45:33,180 --> 00:45:34,305
+Okay, question mark time.
+
+529
+00:45:37,660 --> 00:45:38,882
+Don't I have a resistance to cold?
+
+530
+00:45:50,480 --> 00:45:52,065
+Okay, I don't really hurt that guy.
+
+531
+00:45:56,340 --> 00:45:57,585
+Ow, this guy hurts a lot.
+
+532
+00:46:00,920 --> 00:46:01,420
+Ow.
+
+533
+00:46:01,820 --> 00:46:02,320
+Not good.
+
+534
+00:46:09,670 --> 00:46:10,594
+This guy's following me.
+
+535
+00:46:13,830 --> 00:46:14,270
+He's gonna kill.
+
+536
+00:46:14,270 --> 00:46:14,837
+I gotta get out of here.
+
+537
+00:46:15,140 --> 00:46:17,223
+He's gonna kill me.
+
+538
+00:46:33,290 --> 00:46:33,790
+What?
+
+539
+00:46:53,100 --> 00:46:54,563
+Well, I can't even afford it.
+
+540
+00:46:57,510 --> 00:46:58,389
+So this is my ally?
+
+541
+00:46:58,430 --> 00:47:01,454
+Alright, so don't hurt this little mouse.
+
+542
+00:47:19,390 --> 00:47:19,890
+Reroll.
+
+543
+00:47:22,910 --> 00:47:23,439
+Charm, wait.
+
+544
+00:47:24,090 --> 00:47:28,118
+Charms the nearest enemy in the target direction while it charms you may use an ability again to command it.
+
+545
+00:47:29,100 --> 00:47:29,600
+Yeah.
+
+546
+00:47:31,340 --> 00:47:31,840
+Alright.
+
+547
+00:47:32,340 --> 00:47:32,840
+Let's do it.
+
+548
+00:47:38,150 --> 00:47:40,340
+Get over here.
+
+549
+00:47:42,630 --> 00:47:45,700
+Okay, I'm gonna have a whole army of people to do my bidding.
+
+550
+00:47:48,650 --> 00:47:49,150
+Attack!
+
+551
+00:48:08,100 --> 00:48:09,293
+Good.
+
+552
+00:48:09,960 --> 00:48:12,057
+There we go Awesome.
+
+553
+00:48:12,360 --> 00:48:13,802
+Well, I'm gonna eat your body
+
+554
+00:48:19,330 --> 00:48:19,972
+Who killed you?
+
+555
+00:48:22,200 --> 00:48:23,341
+You let this little shit kill you?
+
+556
+00:48:32,790 --> 00:48:33,409
+Probably this, right?
+
+557
+00:48:33,450 --> 00:48:34,351
+If I'm going charm build.
+
+558
+00:48:45,970 --> 00:48:46,470
+Get over here.
+
+559
+00:48:52,460 --> 00:48:52,981
+Kill that.
+
+560
+00:49:02,770 --> 00:49:03,506
+Okay, more antlers.
+
+561
+00:49:03,690 --> 00:49:04,511
+No charm level two.
+
+562
+00:49:10,180 --> 00:49:10,680
+Go that way.
+
+563
+00:49:15,420 --> 00:49:22,007
+Good I see you brought fish for me, my friend
+
+564
+00:49:24,550 --> 00:49:26,235
+What a curious little creature you are.
+
+565
+00:49:28,060 --> 00:49:28,581
+And there's two.
+
+566
+00:49:36,010 --> 00:49:36,531
+Oh shit.
+
+567
+00:49:40,360 --> 00:49:40,860
+No!
+
+568
+00:49:41,780 --> 00:49:42,090
+Help!
+
+569
+00:49:42,090 --> 00:49:42,833
+It's too deep!
+
+570
+00:49:47,510 --> 00:49:48,298
+Alright, I'm out.
+
+571
+00:49:49,570 --> 00:49:50,848
+Oh my god, dude.
+
+572
+00:49:50,990 --> 00:49:51,656
+This is bad.
+
+573
+00:49:52,160 --> 00:49:52,862
+I'm so slow.
+
+574
+00:50:01,300 --> 00:50:02,108
+He's gonna kill me.
+
+575
+00:50:03,380 --> 00:50:06,530
+Can you charm it?
+
+576
+00:50:09,580 --> 00:50:10,120
+I don't think I can.
+
+577
+00:50:10,120 --> 00:50:10,620
+I just tried.
+
+578
+00:50:15,790 --> 00:50:16,349
+No, you can't.
+
+579
+00:50:16,390 --> 00:50:20,900
+I haven't even taken his shield off yet.
+
+580
+00:50:25,570 --> 00:50:26,070
+I'm gonna hide.
+
+581
+00:50:31,530 --> 00:50:32,913
+Why is there a giant crevice in the way?
+
+582
+00:50:39,730 --> 00:50:40,468
+Take aggro!
+
+583
+00:50:40,570 --> 00:50:41,755
+Take aggro, please!
+
+584
+00:50:43,160 --> 00:50:44,483
+Take aggro from me.
+
+585
+00:50:47,810 --> 00:50:48,793
+Get him stuck in the- I'm dead.
+
+586
+00:50:51,140 --> 00:50:51,741
+I know where to go.
+
+587
+00:51:00,220 --> 00:51:01,718
+Dude, that first run was crazy.
+
+588
+00:51:01,880 --> 00:51:05,131
+And then I started... being a prey animal.
+
+589
+00:51:07,700 --> 00:51:11,065
+No wonder it's harder to play when you play as a prey animal.
+
+590
+00:51:14,670 --> 00:51:15,170
+Alright.
+
+591
+00:51:15,810 --> 00:51:17,999
+We're going... super mode again.
+
+592
+00:51:18,140 --> 00:51:18,724
+Alright, here we go.
+
+593
+00:51:21,140 --> 00:51:21,640
+Regen.
+
+594
+00:51:22,250 --> 00:51:23,392
+I'm doing full tank build.
+
+595
+00:51:28,440 --> 00:51:37,976
+All damage mitigation, all regen, all health Perfect Wait
+
+596
+00:51:40,520 --> 00:51:41,219
+I don't want that.
+
+597
+00:51:41,260 --> 00:51:44,504
+I don't want this shit.
+
+598
+00:51:57,490 --> 00:52:06,041
+I'll be a fish More regen I'm gonna take the regen
+
+599
+00:52:12,530 --> 00:52:14,097
+This game is also really good too.
+
+600
+00:52:14,800 --> 00:52:17,278
+These last couple games have been great.
+
+601
+00:52:17,580 --> 00:52:18,265
+Like really great.
+
+602
+00:52:18,950 --> 00:52:19,450
+This is fun.
+
+603
+00:52:26,680 --> 00:52:27,261
+Yeah, size.
+
+604
+00:52:34,430 --> 00:52:35,457
+I know what it's like, man.
+
+605
+00:52:35,860 --> 00:52:37,587
+I know what it's like to be in the position you're in.
+
+606
+00:52:41,020 --> 00:52:42,003
+But I must consume you.
+
+607
+00:52:47,140 --> 00:52:49,263
+Feeding speed is probably good for faster levels, it's true.
+
+608
+00:52:54,190 --> 00:52:54,754
+More regen.
+
+609
+00:52:57,310 --> 00:52:58,280
+So what do these actually do?
+
+610
+00:52:58,300 --> 00:53:01,364
+Are they just in the way?
+
+611
+00:53:20,020 --> 00:53:22,406
+A body slam's not good, but it might be if I...
+
+612
+00:53:23,730 --> 00:53:24,557
+I'm gonna try and make it work.
+
+613
+00:53:26,190 --> 00:53:27,637
+Because if I do max health and stuff...
+
+614
+00:53:30,530 --> 00:53:30,970
+Might be worth it.
+
+615
+00:53:30,970 --> 00:53:31,851
+I'm going to go across this way.
+
+616
+00:53:42,680 --> 00:53:43,522
+Alright, that's a full level.
+
+617
+00:53:47,670 --> 00:53:48,170
+Hump.
+
+618
+00:53:49,020 --> 00:53:52,954
+Okay, gain permanent max HP when health food is eaten while at maximum health.
+
+619
+00:53:54,560 --> 00:53:55,060
+Ooh.
+
+620
+00:54:01,360 --> 00:54:02,382
+Like a camel hump.
+
+621
+00:54:06,330 --> 00:54:06,833
+Right, okay.
+
+622
+00:54:09,310 --> 00:54:11,254
+Alright, we're good, we're good, we're good, we're good.
+
+623
+00:54:19,170 --> 00:54:21,093
+I always feel bad about killing the top hat birds.
+
+624
+00:54:36,320 --> 00:54:38,762
+Can I sleep if I go in one of those holes?
+
+625
+00:54:48,290 --> 00:54:55,523
+The clothes make the man Alright, I need to eat some more health food
+
+626
+00:54:59,470 --> 00:55:00,817
+So what constitutes health food?
+
+627
+00:55:01,540 --> 00:55:02,670
+Is it anything that would heal you?
+
+628
+00:55:02,690 --> 00:55:05,776
+Or are they talking about lettuce?
+
+629
+00:55:13,890 --> 00:55:15,511
+It's the sparkling food, okay.
+
+630
+00:55:26,060 --> 00:55:26,641
+feeding speed.
+
+631
+00:55:35,420 --> 00:55:35,920
+Oh come on.
+
+632
+00:55:37,350 --> 00:55:37,850
+Coward.
+
+633
+00:55:53,660 --> 00:55:54,261
+Body slam.
+
+634
+00:56:02,670 --> 00:56:06,075
+I would love some more speed or some more damage or something.
+
+635
+00:56:20,510 --> 00:56:21,691
+Alright, I'll get a level here.
+
+636
+00:56:28,540 --> 00:56:29,040
+Regen.
+
+637
+00:56:38,800 --> 00:56:40,645
+It's success rate of mushroom identification.
+
+638
+00:56:42,610 --> 00:56:44,900
+More poison or increase mushroom spawning rate.
+
+639
+00:56:44,960 --> 00:56:45,460
+Probably that.
+
+640
+00:56:45,460 --> 00:56:46,901
+Be able to identify them.
+
+641
+00:56:59,570 --> 00:57:00,280
+This guy's gonna kill me.
+
+642
+00:57:01,010 --> 00:57:02,059
+Uh-oh, okay, right, right, right.
+
+643
+00:57:02,160 --> 00:57:03,183
+Alright, I can take you.
+
+644
+00:57:05,330 --> 00:57:06,191
+I got huge regen.
+
+645
+00:57:20,720 --> 00:57:21,220
+Finally.
+
+646
+00:57:32,350 --> 00:57:32,850
+Go ahead.
+
+647
+00:57:51,580 --> 00:57:52,420
+Give me all that food.
+
+648
+00:57:52,420 --> 00:57:56,847
+Alright, going much better this time.
+
+649
+00:57:58,390 --> 00:57:59,854
+More regen and more feeding speed.
+
+650
+00:58:06,270 --> 00:58:07,171
+Rethinking Hmm
+
+651
+00:58:21,970 --> 00:58:24,688
+That's good, but this just feels like it always needs to be picked.
+
+652
+00:58:25,070 --> 00:58:25,570
+Always.
+
+653
+00:58:39,650 --> 00:58:41,313
+Dude, you hit hard, holy shit.
+
+654
+00:58:51,550 --> 00:58:52,199
+I need that regen.
+
+655
+00:58:52,260 --> 00:58:52,961
+I don't wanna eat that yet.
+
+656
+00:58:58,190 --> 00:58:58,690
+Come on!
+
+657
+00:58:59,940 --> 00:59:01,462
+Come on, don't let a mouse come get it.
+
+658
+00:59:25,560 --> 00:59:26,782
+Refreshing plus something.
+
+659
+00:59:35,600 --> 00:59:36,249
+I want to be a cat.
+
+660
+00:59:36,290 --> 00:59:37,012
+That seems kind of funny.
+
+661
+00:59:45,130 --> 00:59:46,060
+This game's really cozy.
+
+662
+00:59:46,080 --> 00:59:46,769
+I'm falling asleep.
+
+663
+00:59:47,660 --> 00:59:48,289
+That's fine.
+
+664
+00:59:49,060 --> 00:59:49,861
+That's a pretty cozy game.
+
+665
+01:00:00,140 --> 01:00:00,663
+A lot of meat.
+
+666
+01:00:03,320 --> 01:00:04,021
+I'm freezing.
+
+667
+01:00:11,350 --> 01:00:12,733
+Uh, definitely thorns.
+
+668
+01:00:21,730 --> 01:00:22,511
+Sonic the Hedgehog.
+
+669
+01:00:32,780 --> 01:00:34,248
+Free food and DNA.
+
+670
+01:00:34,590 --> 01:00:35,673
+Why did you not pick all this up?
+
+671
+01:00:37,880 --> 01:00:39,008
+And dude, it is crazy.
+
+672
+01:00:40,580 --> 01:00:41,826
+Multiplayer, this would go so hard.
+
+673
+01:00:42,570 --> 01:00:43,152
+It'd be so much fun.
+
+674
+01:00:49,350 --> 01:00:56,660
+jump I think but it's just too good to not it's too good to not take this
+
+675
+01:01:15,430 --> 01:01:15,930
+Eat quick.
+
+676
+01:01:26,290 --> 01:01:26,790
+Okay.
+
+677
+01:01:27,210 --> 01:01:27,768
+It's a new day.
+
+678
+01:01:27,830 --> 01:01:28,330
+Good.
+
+679
+01:01:37,930 --> 01:01:38,430
+Whoa.
+
+680
+01:01:51,890 --> 01:01:52,771
+Didn't even have that much meat.
+
+681
+01:01:58,740 --> 01:01:59,100
+Spit.
+
+682
+01:01:59,100 --> 01:02:00,866
+Uh, I want plating.
+
+683
+01:02:05,460 --> 01:02:06,440
+Killer of everything.
+
+684
+01:02:06,460 --> 01:02:06,760
+Dude, what?
+
+685
+01:02:06,760 --> 01:02:07,399
+What do you mean, dude?
+
+686
+01:02:07,420 --> 01:02:07,700
+What?
+
+687
+01:02:07,700 --> 01:02:08,200
+What?
+
+688
+01:02:08,690 --> 01:02:09,581
+Was I not supposed to kill that?
+
+689
+01:02:10,310 --> 01:02:11,912
+It was a huge source of food.
+
+690
+01:02:23,250 --> 01:02:25,016
+Does that mean that they're poisoned or diseased or something?
+
+691
+01:02:26,340 --> 01:02:27,969
+What the fuck did you just do?
+
+692
+01:02:28,130 --> 01:02:30,478
+Oh my god, dude!
+
+693
+01:02:33,970 --> 01:02:36,089
+That guy just annihilated me.
+
+694
+01:02:36,150 --> 01:02:37,115
+He hit me twice.
+
+695
+01:02:38,220 --> 01:02:38,720
+Alright.
+
+696
+01:02:38,960 --> 01:02:40,226
+I'm going hard on this next one.
+
+697
+01:02:40,910 --> 01:02:41,469
+I'm going to take a break.
+
+698
+01:02:41,490 --> 01:02:41,990
+I'll be back.
+
+699
+01:02:46,260 --> 01:02:47,585
+Damn it.
+
+700
+01:02:51,800 --> 01:02:54,549
+Wait, I can start with different...
+
+701
+01:02:54,910 --> 01:02:56,990
+Hold on, this game's a lot more elaborate than I thought it was.
+
+702
+01:02:57,010 --> 01:02:59,373
+Alright, I'll be right back.
+
+703
+01:06:35,570 --> 01:06:36,070
+Cool.
+
+704
+01:06:46,830 --> 01:06:47,330
+Cool.
+
+705
+01:06:53,230 --> 01:06:54,454
+Probably go for like another hour or so.
+
+706
+01:06:56,060 --> 01:06:57,362
+And then I'll be live again tomorrow.
+
+707
+01:07:03,830 --> 01:07:04,554
+I'm probably going to play this.
+
+708
+01:07:07,530 --> 01:07:11,500
+Ster and I are going to play... No, you know what?
+
+709
+01:07:11,600 --> 01:07:12,471
+I'll do some Tamodachi.
+
+710
+01:07:13,240 --> 01:07:14,259
+I want to check in on the island.
+
+711
+01:07:14,340 --> 01:07:16,753
+So we'll do this like another... We'll do like one or two more runs of this.
+
+712
+01:07:18,060 --> 01:07:21,128
+And I'll do some Tamarachi for like half an hour just to check in on the island.
+
+713
+01:07:25,580 --> 01:07:28,427
+Let's do some more.
+
+714
+01:07:33,620 --> 01:07:34,120
+Pressure 1.
+
+715
+01:07:34,280 --> 01:07:35,982
+I wonder what this all actually means.
+
+716
+01:07:52,090 --> 01:07:52,590
+Yay.
+
+717
+01:07:56,670 --> 01:07:58,463
+Yeah, we'll do at least like an hour of Tamagotchi.
+
+718
+01:07:59,330 --> 01:07:59,830
+That sounds good.
+
+719
+01:08:00,740 --> 01:08:02,746
+And then Ster and I are gonna play Re-Animal tomorrow.
+
+720
+01:08:04,330 --> 01:08:05,778
+And that's probably going to be it.
+
+721
+01:08:06,200 --> 01:08:08,409
+It'll be however long it takes us to beat the game.
+
+722
+01:08:08,750 --> 01:08:09,637
+That'll probably be the whole stream.
+
+723
+01:08:11,230 --> 01:08:12,375
+I'm going back to damage.
+
+724
+01:08:13,740 --> 01:08:15,481
+Size, physical damage, power.
+
+725
+01:08:27,830 --> 01:08:28,572
+Scare Saturdays.
+
+726
+01:08:31,480 --> 01:08:31,980
+Where was this?
+
+727
+01:08:34,690 --> 01:08:35,438
+Oh, that's kind of cool.
+
+728
+01:08:36,530 --> 01:08:37,573
+You can hold it in your mouth.
+
+729
+01:08:40,680 --> 01:08:41,642
+How much can I run over?
+
+730
+01:08:44,670 --> 01:08:45,170
+Scales.
+
+731
+01:08:45,800 --> 01:08:48,464
+Now I'm looking real goofy.
+
+732
+01:09:04,110 --> 01:09:09,736
+That's cannibalism if you eat that, don't do that More scales
+
+733
+01:09:13,300 --> 01:09:14,524
+Uh, I don't know what time we're gonna do it.
+
+734
+01:09:16,570 --> 01:09:18,230
+I would imagine probably around this time.
+
+735
+01:09:18,250 --> 01:09:19,918
+When does Ster usually start streaming?
+
+736
+01:09:22,430 --> 01:09:31,963
+like an hour or so ago two hours ago so I imagine probably around like that one to three ish pacific
+
+737
+01:09:37,630 --> 01:09:38,270
+More cheeks.
+
+738
+01:09:52,360 --> 01:09:53,302
+Maybe we should do some poison.
+
+739
+01:10:00,060 --> 01:10:00,661
+I'll try poison.
+
+740
+01:10:09,710 --> 01:10:10,512
+So I need ability.
+
+741
+01:10:18,710 --> 01:10:19,650
+I guess I can just pick them up.
+
+742
+01:10:19,650 --> 01:10:20,412
+I can have two at a time.
+
+743
+01:10:26,410 --> 01:10:28,600
+Oh, we're not doing that, but I just unlocked that.
+
+744
+01:10:30,850 --> 01:10:35,183
+Consuming a piece of food has a 0.2 times chance to charm nearby enemies.
+
+745
+01:10:37,710 --> 01:10:39,754
+Or plus four to stone or ammo cap.
+
+746
+01:10:42,580 --> 01:10:43,301
+It's probably this one.
+
+747
+01:10:59,810 --> 01:11:00,789
+Was that an Eastern time?
+
+748
+01:11:00,830 --> 01:11:01,579
+My Eastern friends?
+
+749
+01:11:01,620 --> 01:11:01,860
+Yeah.
+
+750
+01:11:01,860 --> 01:11:03,202
+It's around like 5 p.m. 6 p.m.
+
+751
+01:11:09,730 --> 01:11:10,297
+Oh, yep.
+
+752
+01:11:11,250 --> 01:11:11,794
+Extra poison.
+
+753
+01:11:13,870 --> 01:11:14,170
+Oh.
+
+754
+01:11:14,170 --> 01:11:14,670
+Oh.
+
+755
+01:11:14,930 --> 01:11:15,470
+Oh.
+
+756
+01:11:15,470 --> 01:11:16,111
+Oh.
+
+757
+01:11:25,570 --> 01:11:26,231
+I am so cold.
+
+758
+01:11:31,080 --> 01:11:33,093
+Greatly increases one random stat.
+
+759
+01:11:34,160 --> 01:11:34,660
+Social?
+
+760
+01:11:35,220 --> 01:11:35,882
+Aw, man.
+
+761
+01:11:43,660 --> 01:11:44,647
+Attack area.
+
+762
+01:11:45,090 --> 01:11:45,991
+Oh, man.
+
+763
+01:11:59,340 --> 01:11:59,840
+ally.
+
+764
+01:12:05,990 --> 01:12:06,926
+Physical damage by one.
+
+765
+01:12:07,150 --> 01:12:07,873
+Gain a full level.
+
+766
+01:12:09,460 --> 01:12:11,831
+Because I want to get more... Yeah, that's what I was looking for.
+
+767
+01:12:13,840 --> 01:12:14,340
+Stinger.
+
+768
+01:12:27,210 --> 01:12:28,351
+It scales off ability, right?
+
+769
+01:12:39,540 --> 01:12:40,040
+Chonky?
+
+770
+01:12:50,420 --> 01:12:51,569
+Alright, let's go get...
+
+771
+01:12:53,040 --> 01:12:54,104
+The things over here are awesome.
+
+772
+01:12:55,870 --> 01:12:57,994
+Who needs to eat food when you can touch magical trees?
+
+773
+01:13:06,570 --> 01:13:10,858
+If you could have a small Diablo 4 sucks or a large Diablo 4 sucks, which would you choose?
+
+774
+01:13:11,680 --> 01:13:12,962
+That's also- that stirs me.
+
+775
+01:13:28,400 --> 01:13:29,203
+Ability, that's good.
+
+776
+01:13:30,870 --> 01:13:32,532
+I want my stab to be crazy.
+
+777
+01:13:38,460 --> 01:13:39,262
+Oh my god!
+
+778
+01:13:42,650 --> 01:13:43,508
+He's crazy.
+
+779
+01:13:43,590 --> 01:13:44,576
+He's crazy hard.
+
+780
+01:13:45,380 --> 01:13:46,379
+Please die from the poison.
+
+781
+01:13:46,440 --> 01:13:48,195
+Please die from the... Oh my goodness.
+
+782
+01:13:48,720 --> 01:13:49,490
+Oh my goodness.
+
+783
+01:13:49,490 --> 01:13:50,049
+I was going...
+
+784
+01:13:50,090 --> 01:13:52,145
+I had something going there too, and it's so frustrating.
+
+785
+01:13:52,810 --> 01:13:53,655
+I can't believe it.
+
+786
+01:13:54,480 --> 01:13:55,129
+I couldn't go anywhere.
+
+787
+01:13:55,920 --> 01:13:57,264
+I was just fucking food.
+
+788
+01:13:59,170 --> 01:13:59,670
+Damn it.
+
+789
+01:13:59,850 --> 01:14:00,749
+Why did I do that?
+
+790
+01:14:00,790 --> 01:14:01,880
+Why did I even go over there?
+
+791
+01:14:03,050 --> 01:14:04,869
+I shouldn't have even attacked for no reason.
+
+792
+01:14:05,010 --> 01:14:06,615
+They had stars over their heads.
+
+793
+01:14:08,360 --> 01:14:08,860
+Alright.
+
+794
+01:14:09,170 --> 01:14:10,717
+Last one, last one, last one, last one.
+
+795
+01:14:11,380 --> 01:14:13,006
+And then I'm gonna do, um, Tamodachi.
+
+796
+01:14:17,080 --> 01:14:17,900
+This is a good one though.
+
+797
+01:14:17,920 --> 01:14:19,161
+This is a stellar game.
+
+798
+01:14:27,170 --> 01:14:28,339
+The first run was crazy.
+
+799
+01:14:28,420 --> 01:14:29,481
+I almost beat the whole game.
+
+800
+01:14:45,270 --> 01:14:47,059
+I got a chicken breast thawing in the sink.
+
+801
+01:14:47,240 --> 01:14:48,420
+Help me thaw them faster.
+
+802
+01:14:48,420 --> 01:14:51,903
+Well, that's something that you should have thought of yesterday.
+
+803
+01:15:01,590 --> 01:15:03,507
+No way, I one-guide you, LOL.
+
+804
+01:15:03,890 --> 01:15:04,751
+Well, you two-guide me.
+
+805
+01:15:24,800 --> 01:15:25,830
+I'm doing what I did last time.
+
+806
+01:15:25,870 --> 01:15:27,091
+I was gonna have a ton of armor.
+
+807
+01:15:34,500 --> 01:15:35,663
+Good luck getting through my plate.
+
+808
+01:15:41,820 --> 01:15:42,363
+Put your chicken...
+
+809
+01:15:43,510 --> 01:15:44,630
+I'm not reading what that person said.
+
+810
+01:15:44,630 --> 01:15:46,089
+You're gonna... You know what I mean?
+
+811
+01:15:46,150 --> 01:15:50,135
+I'm not doing that.
+
+812
+01:15:53,740 --> 01:15:54,240
+Good.
+
+813
+01:15:57,440 --> 01:15:58,162
+Now I look cool.
+
+814
+01:16:04,320 --> 01:16:06,102
+Exoskeleton Bug Millennium Boy.
+
+815
+01:16:23,190 --> 01:16:23,751
+Get over here.
+
+816
+01:16:28,380 --> 01:16:28,820
+Exactly.
+
+817
+01:16:28,820 --> 01:16:29,921
+Now I'm nice and red.
+
+818
+01:16:52,480 --> 01:16:53,281
+Mm-hmm
+
+819
+01:17:10,100 --> 01:17:11,824
+Don't fuck with me, I'm gonna have a stinger.
+
+820
+01:17:18,500 --> 01:17:21,106
+Do you know one of the world's most dangerous animals?
+
+821
+01:17:22,930 --> 01:17:24,589
+Big things come in small packages.
+
+822
+01:17:24,650 --> 01:17:25,263
+Did you know that?
+
+823
+01:17:25,570 --> 01:17:28,039
+There's a small octopus that can
+
+824
+01:17:28,240 --> 01:17:31,603
+kill you it's a small little blue octopus and it'll kill you
+
+825
+01:17:39,430 --> 01:17:45,718
+So those of you saying that you need to be bigger and stronger, think about the blue poison octopus that can kill you if you touch it.
+
+826
+01:18:03,230 --> 01:18:04,131
+Get your ass out of here.
+
+827
+01:18:13,780 --> 01:18:14,421
+More poison.
+
+828
+01:18:21,770 --> 01:18:23,377
+That feeding speed is so bad.
+
+829
+01:18:24,180 --> 01:18:25,713
+It needs to be way faster than that.
+
+830
+01:18:26,460 --> 01:18:26,960
+It's terrible.
+
+831
+01:18:39,650 --> 01:18:44,720
+Alright, getting close to the first boss.
+
+832
+01:18:44,720 --> 01:18:46,982
+I need way more plate and I need way more damage.
+
+833
+01:18:55,810 --> 01:18:56,391
+It's stealing food.
+
+834
+01:19:14,460 --> 01:19:15,345
+How is this any good?
+
+835
+01:19:17,940 --> 01:19:19,376
+Of the imposing type.
+
+836
+01:19:19,720 --> 01:19:21,506
+What does that mean, imposing type?
+
+837
+01:19:22,830 --> 01:19:23,330
+Does that mean...
+
+838
+01:19:27,970 --> 01:19:30,937
+So imposing will be this.
+
+839
+01:19:32,180 --> 01:19:33,783
+So it makes it so they roll less.
+
+840
+01:19:42,400 --> 01:19:43,282
+Feel like I shouldn't do that.
+
+841
+01:19:47,310 --> 01:19:53,137
+turtle down become protected for a short time stuns the enemy when blocking their contact attack at the right time
+
+842
+01:19:55,860 --> 01:20:04,427
+Definitely And it's space There's like a parry?
+
+843
+01:20:08,790 --> 01:20:09,750
+That sounds kind of amazing.
+
+844
+01:20:09,750 --> 01:20:13,920
+Alright, well I can't dash anymore.
+
+845
+01:20:13,940 --> 01:20:15,531
+That's kind of unfortunate.
+
+846
+01:20:16,740 --> 01:20:17,881
+You're gonna die in that hole.
+
+847
+01:20:30,270 --> 01:20:30,770
+Ability.
+
+848
+01:20:51,720 --> 01:20:53,969
+Crazy there are 9,000 people watching right now.
+
+849
+01:20:54,270 --> 01:20:56,810
+And so many people potentially will see and read my message.
+
+850
+01:20:56,850 --> 01:20:58,154
+I'm so zonked.
+
+851
+01:21:03,430 --> 01:21:04,692
+Poison's actually awesome.
+
+852
+01:21:20,800 --> 01:21:21,300
+Shit!
+
+853
+01:21:21,660 --> 01:21:22,481
+No, I got it, I got it.
+
+854
+01:21:29,090 --> 01:21:30,011
+It's not stunning him though.
+
+855
+01:21:42,570 --> 01:21:43,070
+Eat!
+
+856
+01:21:46,720 --> 01:21:47,402
+Oh yeah, that one.
+
+857
+01:21:50,850 --> 01:21:51,890
+And I have a super barrier.
+
+858
+01:21:51,890 --> 01:21:52,472
+That's awesome.
+
+859
+01:21:55,720 --> 01:21:56,522
+Okay, this is important.
+
+860
+01:21:59,210 --> 01:21:59,834
+Maybe tentacles?
+
+861
+01:22:02,110 --> 01:22:04,332
+Because that's more ability and speed.
+
+862
+01:22:11,900 --> 01:22:13,843
+I don't know what I look like right now.
+
+863
+01:22:26,520 --> 01:22:27,803
+That would be kind of good for a boss fight.
+
+864
+01:22:31,210 --> 01:22:32,753
+I'll take the sure thing.
+
+865
+01:22:42,430 --> 01:22:43,553
+Not you, not you, not you.
+
+866
+01:22:46,600 --> 01:22:47,846
+My god, that move is so good.
+
+867
+01:22:50,980 --> 01:22:52,642
+That move is unbelievable.
+
+868
+01:23:06,450 --> 01:23:10,537
+dodge I'm even smaller now
+
+869
+01:23:18,430 --> 01:23:19,192
+How small can you get?
+
+870
+01:23:27,430 --> 01:23:28,331
+Don't fuck with that guy.
+
+871
+01:23:34,600 --> 01:23:36,125
+I'll be happy if I make it past the second boss.
+
+872
+01:23:40,380 --> 01:23:41,580
+Don't fuck with that guy either.
+
+873
+01:23:41,580 --> 01:23:42,511
+Oh my god, why did I do that?
+
+874
+01:23:43,340 --> 01:23:44,322
+He smelled my fear.
+
+875
+01:23:48,850 --> 01:23:49,771
+That's diseased meat!
+
+876
+01:23:59,440 --> 01:24:00,065
+Oh, that's good.
+
+877
+01:24:02,200 --> 01:24:02,700
+Wait.
+
+878
+01:24:07,910 --> 01:24:08,431
+Yeah.
+
+879
+01:24:19,230 --> 01:24:20,372
+I don't care if I eat poison.
+
+880
+01:24:26,820 --> 01:24:27,360
+What's up with you?
+
+881
+01:24:27,360 --> 01:24:27,860
+Get away from me.
+
+882
+01:24:39,750 --> 01:24:40,230
+Die!
+
+883
+01:24:40,230 --> 01:24:41,691
+Die!
+
+884
+01:24:54,380 --> 01:24:55,642
+Wow, that's a huge piece of meat!
+
+885
+01:25:00,990 --> 01:25:03,892
+On-Damaged increases physical ability for 4 seconds.
+
+886
+01:25:12,640 --> 01:25:13,763
+I mean, that seems kind of good.
+
+887
+01:25:16,090 --> 01:25:18,076
+But what if I take a chance?
+
+888
+01:25:23,030 --> 01:25:23,613
+I'll take the regen.
+
+889
+01:25:26,730 --> 01:25:28,655
+I'll take this and I'm going to upgrade it.
+
+890
+01:25:33,990 --> 01:25:35,312
+Don't we want to have something that makes us better?
+
+891
+01:25:42,260 --> 01:25:43,021
+I died, OK?
+
+892
+01:25:52,010 --> 01:25:54,462
+As long as I parry, I should be able to live through everything.
+
+893
+01:25:56,150 --> 01:25:56,711
+If I can parry.
+
+894
+01:26:27,870 --> 01:26:35,020
+beating speed dodge this cat wants to oh my god
+
+895
+01:26:51,820 --> 01:26:52,723
+Everybody get away from me, please!
+
+896
+01:26:57,560 --> 01:26:58,060
+Stinger too.
+
+897
+01:27:01,430 --> 01:27:02,209
+What's wrong with my eyes?
+
+898
+01:27:02,250 --> 01:27:07,397
+I look like Gary from SpongeBob.
+
+899
+01:27:18,290 --> 01:27:19,392
+Okay, boss coming up here.
+
+900
+01:27:30,830 --> 01:27:31,511
+Get out of here!
+
+901
+01:27:36,120 --> 01:27:39,306
+Okay.
+
+902
+01:27:41,410 --> 01:27:41,630
+No.
+
+903
+01:27:41,630 --> 01:27:44,883
+I need more defense.
+
+904
+01:27:46,750 --> 01:27:47,331
+I'll take that.
+
+905
+01:28:07,030 --> 01:28:09,059
+Zero alcohol beer greater than normal beer.
+
+906
+01:28:09,380 --> 01:28:10,268
+Can we talk about that?
+
+907
+01:28:11,540 --> 01:28:14,093
+You know, I don't think I've ever had a zero alcohol beer in my life.
+
+908
+01:28:15,600 --> 01:28:16,221
+I'm not sure I have.
+
+909
+01:28:19,750 --> 01:28:20,792
+It was always interesting to me though.
+
+910
+01:28:29,670 --> 01:28:30,170
+Oops.
+
+911
+01:28:36,320 --> 01:28:37,085
+Okay, this is gonna be hard.
+
+912
+01:28:39,480 --> 01:28:40,807
+Just battle of dots.
+
+913
+01:28:41,290 --> 01:28:41,790
+That's it.
+
+914
+01:28:53,860 --> 01:28:54,962
+Why does it have to get dark right now?
+
+915
+01:29:01,170 --> 01:29:01,891
+Fuck off please!
+
+916
+01:29:14,980 --> 01:29:15,682
+Oh, there's a lot.
+
+917
+01:29:18,890 --> 01:29:19,499
+Why did I do that?
+
+918
+01:29:19,540 --> 01:29:21,112
+I'm stuck!
+
+919
+01:29:22,260 --> 01:29:22,660
+No!
+
+920
+01:29:22,660 --> 01:29:25,203
+There's so fucking many of these things!
+
+921
+01:29:38,330 --> 01:29:39,330
+Die, please!
+
+922
+01:29:39,330 --> 01:29:42,116
+Oh my god!
+
+923
+01:29:44,000 --> 01:29:45,971
+This though, I have to kill the rest of the bugs?
+
+924
+01:29:47,480 --> 01:29:48,882
+GIVE ME THE GIANT FRUIT PLEASE!
+
+925
+01:30:01,100 --> 01:30:03,250
+Oh my god, fuck all of you guys.
+
+926
+01:30:03,290 --> 01:30:04,491
+There's a thousand bugs.
+
+927
+01:30:13,760 --> 01:30:15,342
+That weasel is going to eat all of my food.
+
+928
+01:30:31,150 --> 01:30:33,073
+I'm gonna do this for the entire day, apparently.
+
+929
+01:30:46,630 --> 01:30:48,336
+I love how the- you're all fighting me.
+
+930
+01:30:49,260 --> 01:30:51,225
+You know there are bugs everywhere right now?
+
+931
+01:30:57,300 --> 01:30:58,679
+Why are you all attacking me?
+
+932
+01:30:58,740 --> 01:30:59,742
+Why would this happen to me?
+
+933
+01:31:11,100 --> 01:31:12,003
+That cat's worth a lot.
+
+934
+01:31:17,700 --> 01:31:18,586
+God, there's too many.
+
+935
+01:31:20,880 --> 01:31:21,899
+Okay, we're good.
+
+936
+01:31:21,960 --> 01:31:22,761
+That was horrifying.
+
+937
+01:31:43,010 --> 01:31:44,112
+Dude, I just eat every mushroom.
+
+938
+01:31:47,880 --> 01:31:48,380
+Upgrade it.
+
+939
+01:31:48,740 --> 01:31:49,462
+But what should I take?
+
+940
+01:31:53,030 --> 01:31:53,530
+Carapace.
+
+941
+01:32:06,080 --> 01:32:09,932
+Fight each other, you deckhead.
+
+942
+01:32:12,600 --> 01:32:14,646
+Fight each other, you fucking deckheads.
+
+943
+01:32:18,960 --> 01:32:20,158
+That guy almost killed me.
+
+944
+01:32:20,280 --> 01:32:20,826
+Do you see that?
+
+945
+01:32:22,040 --> 01:32:22,886
+This is where it gets real.
+
+946
+01:32:24,700 --> 01:32:26,070
+Get away from me, please.
+
+947
+01:32:27,320 --> 01:32:29,223
+No, please stop it.
+
+948
+01:32:32,850 --> 01:32:34,543
+Dude, these guys hurt so much.
+
+949
+01:32:35,550 --> 01:32:37,594
+The little dogs that have the wings.
+
+950
+01:32:40,240 --> 01:32:41,099
+Oh, he's so fast.
+
+951
+01:32:41,160 --> 01:32:41,861
+Please, don't.
+
+952
+01:32:46,690 --> 01:32:48,051
+Get away from me!
+
+953
+01:33:00,740 --> 01:33:03,167
+No, no, and then all of a sudden, everybody just walks over after I have to kill it.
+
+954
+01:33:04,450 --> 01:33:04,950
+All the free food.
+
+955
+01:33:15,080 --> 01:33:15,661
+That's insane.
+
+956
+01:33:23,830 --> 01:33:24,210
+You upgraded?
+
+957
+01:33:24,210 --> 01:33:25,756
+That was at max rarity already, was it?
+
+958
+01:33:26,980 --> 01:33:28,122
+Oh shit, I didn't know.
+
+959
+01:33:41,380 --> 01:33:44,602
+Reh, reh, reh, reh, reh.
+
+960
+01:33:55,410 --> 01:33:55,910
+Nice try.
+
+961
+01:33:58,410 --> 01:33:58,950
+Smartass.
+
+962
+01:34:11,060 --> 01:34:13,123
+Speeding speed, I'll take it every time.
+
+963
+01:34:17,930 --> 01:34:20,154
+Get the cat, get the cat, get the cat, get the cat.
+
+964
+01:34:27,850 --> 01:34:29,037
+Alright, boss incoming.
+
+965
+01:34:29,440 --> 01:34:29,940
+I'm ready.
+
+966
+01:34:30,680 --> 01:34:31,523
+I'm really fast.
+
+967
+01:34:33,230 --> 01:34:34,485
+I have my cooldowns.
+
+968
+01:34:34,870 --> 01:34:37,052
+I'm just gonna do poison and run, poison and run, poison and run.
+
+969
+01:34:46,580 --> 01:34:48,469
+You need to seriously leave me alone.
+
+970
+01:34:48,590 --> 01:34:53,614
+Alright, this is bad.
+
+971
+01:35:01,020 --> 01:35:01,781
+Okay, I'm good, I'm good.
+
+972
+01:35:12,850 --> 01:35:13,651
+Just let the regen come.
+
+973
+01:35:19,500 --> 01:35:20,952
+What is fucking killing me?!
+
+974
+01:35:21,880 --> 01:35:23,687
+He just did almost my entire health pool!
+
+975
+01:35:27,200 --> 01:35:28,403
+I need- do I have regen?
+
+976
+01:35:36,100 --> 01:35:39,033
+I ate a lethal mushroom, well now I gotta walk around!
+
+977
+01:35:40,620 --> 01:35:41,443
+That sucks!
+
+978
+01:35:45,540 --> 01:35:46,129
+It's alright, I'm good.
+
+979
+01:35:46,880 --> 01:35:47,870
+Just regen, regen.
+
+980
+01:35:47,870 --> 01:35:50,019
+I don't have to fight it.
+
+981
+01:35:50,260 --> 01:35:50,842
+I can just sit right here.
+
+982
+01:35:53,550 --> 01:35:54,050
+Oh, God.
+
+983
+01:35:55,360 --> 01:35:56,141
+Oh, God.
+
+984
+01:36:07,090 --> 01:36:07,590
+Level up.
+
+985
+01:36:07,910 --> 01:36:08,871
+That was a level up mushroom.
+
+986
+01:36:37,830 --> 01:36:39,094
+Good, now everybody else can fight it.
+
+987
+01:36:40,860 --> 01:36:42,298
+Oh, he just crushed the guy at the top.
+
+988
+01:36:42,480 --> 01:36:43,561
+No, the top bad guy's right there.
+
+989
+01:36:55,170 --> 01:36:57,734
+Did that hit me?
+
+990
+01:37:09,790 --> 01:37:10,719
+Get this guy out of here.
+
+991
+01:37:10,840 --> 01:37:13,844
+These people, these absolute vultures are coming in now.
+
+992
+01:37:24,340 --> 01:37:24,840
+GIVE ME THAT!
+
+993
+01:37:30,840 --> 01:37:31,340
+Speed?
+
+994
+01:37:31,340 --> 01:37:32,183
+Oh yeah, definitely that.
+
+995
+01:37:37,720 --> 01:37:39,230
+You think you're going to come in and snipe me right here?
+
+996
+01:37:39,230 --> 01:37:39,730
+Oh.
+
+997
+01:37:40,120 --> 01:37:40,621
+Okay.
+
+998
+01:38:00,800 --> 01:38:02,228
+Dude, this is going to get ugly in a second.
+
+999
+01:38:02,650 --> 01:38:03,320
+This is going to get ugly.
+
+1000
+01:38:04,010 --> 01:38:04,670
+Okay, okay, okay.
+
+1001
+01:38:04,670 --> 01:38:05,189
+Come on, come on.
+
+1002
+01:38:05,230 --> 01:38:05,670
+Eat it all.
+
+1003
+01:38:05,670 --> 01:38:06,070
+Eat it all.
+
+1004
+01:38:06,070 --> 01:38:06,570
+Eat it all.
+
+1005
+01:38:07,750 --> 01:38:08,250
+Eat it all.
+
+1006
+01:38:13,260 --> 01:38:13,782
+Yeah!
+
+1007
+01:38:15,450 --> 01:38:16,272
+Get away from my feast!
+
+1008
+01:38:24,070 --> 01:38:24,713
+Get away from me, please!
+
+1009
+01:38:27,750 --> 01:38:29,568
+I am a slithering tentacle monster.
+
+1010
+01:38:29,730 --> 01:38:30,514
+You cannot kill me.
+
+1011
+01:38:33,730 --> 01:38:34,852
+I am a tentacle creature.
+
+1012
+01:38:38,600 --> 01:38:39,865
+I have 50 tentacles.
+
+1013
+01:38:41,330 --> 01:38:42,311
+You have two legs?
+
+1014
+01:38:48,840 --> 01:38:49,958
+Only, only two.
+
+1015
+01:38:50,080 --> 01:38:51,384
+I have 40.
+
+1016
+01:38:57,440 --> 01:38:58,713
+Can you fit down a tube?
+
+1017
+01:38:59,440 --> 01:39:00,261
+I can fit down a tube.
+
+1018
+01:39:06,690 --> 01:39:07,190
+Ow!
+
+1019
+01:39:12,400 --> 01:39:13,061
+Uh, what do I want?
+
+1020
+01:39:20,670 --> 01:39:21,393
+What are you on about?
+
+1021
+01:39:22,980 --> 01:39:23,480
+I don't know.
+
+1022
+01:39:23,520 --> 01:39:25,402
+I'm getting in the zone.
+
+1023
+01:39:31,570 --> 01:39:32,513
+Oh my god!
+
+1024
+01:39:34,540 --> 01:39:35,209
+I must escape.
+
+1025
+01:39:35,270 --> 01:39:35,993
+I must find a way out.
+
+1026
+01:39:37,740 --> 01:39:39,266
+I can be stronger another day.
+
+1027
+01:39:43,000 --> 01:39:44,623
+I just need to get on top of somebody's head.
+
+1028
+01:39:49,450 --> 01:39:50,240
+Suck out their brain.
+
+1029
+01:39:50,990 --> 01:39:51,912
+Yes, yes, their brain.
+
+1030
+01:39:55,940 --> 01:39:57,127
+That'll be way smarter.
+
+1031
+01:39:59,140 --> 01:39:59,883
+They're killing me.
+
+1032
+01:40:01,450 --> 01:40:03,177
+Oh, get the castle away from me!
+
+1033
+01:40:06,490 --> 01:40:06,990
+Fuck off!
+
+1034
+01:40:08,150 --> 01:40:08,650
+Ow!
+
+1035
+01:40:09,740 --> 01:40:10,060
+Help!
+
+1036
+01:40:10,060 --> 01:40:11,220
+Somebody, please!
+
+1037
+01:40:11,240 --> 01:40:12,363
+Sorry!
+
+1038
+01:40:18,600 --> 01:40:19,980
+Oh my god, they're camping!
+
+1039
+01:40:19,980 --> 01:40:21,349
+No!
+
+1040
+01:40:22,900 --> 01:40:23,820
+No, please!
+
+1041
+01:40:23,820 --> 01:40:25,283
+I want to see what the last boss is!
+
+1042
+01:40:28,310 --> 01:40:28,835
+Oh my god, you...
+
+1043
+01:40:30,350 --> 01:40:31,912
+I slither away.
+
+1044
+01:40:47,800 --> 01:40:48,581
+This guy's gonna kill me.
+
+1045
+01:40:53,370 --> 01:40:55,673
+You always choose to do that when I can't block it.
+
+1046
+01:41:09,190 --> 01:41:10,223
+Remember, guys, he's 41.
+
+1047
+01:41:10,790 --> 01:41:11,617
+40!
+
+1048
+01:41:12,040 --> 01:41:13,711
+Ah, it's a cat again!
+
+1049
+01:41:14,960 --> 01:41:15,460
+Oh!
+
+1050
+01:41:26,640 --> 01:41:28,330
+Oh no, it's a big version of me.
+
+1051
+01:41:29,860 --> 01:41:30,981
+How will I ever survive?
+
+1052
+01:41:41,250 --> 01:41:41,951
+I know, I was just...
+
+1053
+01:41:48,760 --> 01:41:49,388
+No way!
+
+1054
+01:41:50,240 --> 01:41:51,162
+No way!
+
+1055
+01:41:55,030 --> 01:41:56,739
+That was cra- That was impossible!
+
+1056
+01:41:58,690 --> 01:41:59,594
+Did I just get a picture of it?
+
+1057
+01:42:00,900 --> 01:42:01,419
+Oh, cool.
+
+1058
+01:42:01,440 --> 01:42:01,940
+I did.
+
+1059
+01:42:06,970 --> 01:42:07,890
+How are you supposed to deal with that?
+
+1060
+01:42:07,890 --> 01:42:09,974
+I think you gotta have a really strong build.
+
+1061
+01:42:13,140 --> 01:42:14,803
+Mushrooms did the most damage to you.
+
+1062
+01:42:18,710 --> 01:42:26,747
+me dude I just eat I eat them every time I see them
+
+1063
+01:42:28,270 --> 01:42:29,559
+They're like Isaac pills.
+
+1064
+01:42:29,740 --> 01:42:30,700
+I just pick it up.
+
+1065
+01:42:30,700 --> 01:42:31,781
+I'm going to eat it every time.
+
+1066
+01:42:38,450 --> 01:42:43,254
+cool ow my arm that would have been good to have right now
+
+1067
+01:42:51,940 --> 01:42:52,582
+So now it's funny.
+
+1068
+01:42:57,520 --> 01:42:58,196
+So this is a new...
+
+1069
+01:42:58,340 --> 01:43:00,021
+Hold on, is this a new type?
+
+1070
+01:43:09,810 --> 01:43:11,234
+You do choose, okay.
+
+1071
+01:43:13,800 --> 01:43:14,557
+Points of interest?
+
+1072
+01:43:14,680 --> 01:43:15,763
+Oh wait, that was different.
+
+1073
+01:43:21,160 --> 01:43:21,664
+Ah, I see.
+
+1074
+01:43:23,660 --> 01:43:24,160
+Cool.
+
+1075
+01:43:25,260 --> 01:43:25,760
+Alright.
+
+1076
+01:43:26,400 --> 01:43:29,409
+Uh, I'm gonna move on to... Tomodachi Life.
+
+1077
+01:43:29,730 --> 01:43:32,294
+Just gonna check in for like... Like 20 minutes, maybe.
+
+1078
+01:43:41,130 --> 01:43:43,813
+Maybe a little bit longer, maybe like an hour tops.
+
+1079
+01:43:51,060 --> 01:43:51,701
+Bye.
+
+1080
+01:43:59,770 --> 01:44:00,516
+Let's go right to it.
+
+1081
+01:44:02,270 --> 01:44:03,056
+Two great games, though.
+
+1082
+01:44:04,750 --> 01:44:10,410
+Froggy Hates Snow and Everything is a Crab, whatever this game is called.
+
+1083
+01:44:10,410 --> 01:44:11,792
+Is this game called Everything is Crab?
+
+1084
+01:44:22,770 --> 01:44:26,099
+They're pretty much the two top games on Steam right now in the trending tab.
+
+1085
+01:44:26,480 --> 01:44:27,009
+Very, very good.
+
+1086
+01:44:27,620 --> 01:44:28,317
+Highly recommend.
+
+1087
+01:44:28,460 --> 01:44:28,960
+Very fun.
+
+1088
+01:44:30,720 --> 01:44:31,667
+Maybe I'll play some more of that later.
+
+1089
+01:44:33,340 --> 01:44:33,840
+Very good.
+
+1090
+01:44:33,840 --> 01:44:34,622
+Everything is crab.
+
+1091
+01:44:41,340 --> 01:44:42,623
+That's not my PC fan.
+
+1092
+01:44:45,470 --> 01:44:51,395
+We can... Yeah, guys, this new GPU I got is seriously powerful.
+
+1093
+01:44:57,080 --> 01:45:02,229
+Uh, I set up a, that's my fan, that's my AC and my fan going.
+
+1094
+01:45:08,240 --> 01:45:10,009
+Sometimes it goes into Giga mode.
+
+1095
+01:45:12,140 --> 01:45:14,653
+But when I told you guys that, because I'm in Vegas,
+
+1096
+01:45:16,140 --> 01:45:21,573
+when it gets to be 100 degrees or even lower, sometimes it can get to be seriously less than 90.
+
+1097
+01:45:24,780 --> 01:45:30,048
+And this room that I'm in right now just heats up sometimes to 90 to 95 degrees in the room.
+
+1098
+01:45:31,310 --> 01:45:32,997
+it just stays there for like four or five hours.
+
+1099
+01:45:33,740 --> 01:45:34,951
+One of the reasons, honestly,
+
+1100
+01:45:35,940 --> 01:45:38,567
+that I can stream a little bit more in the summertime now.
+
+1101
+01:45:39,930 --> 01:45:40,981
+Not that I couldn't before.
+
+1102
+01:45:41,830 --> 01:45:42,330
+It's just...
+
+1103
+01:45:43,510 --> 01:45:45,857
+It was so crazy hot in this room.
+
+1104
+01:45:47,020 --> 01:45:53,110
+that I finally got like a new fan and AC kind of setup here.
+
+1105
+01:45:53,150 --> 01:45:56,282
+I did some tweaking.
+
+1106
+01:45:58,190 --> 01:45:59,936
+So it's actually way more comfortable.
+
+1107
+01:46:01,100 --> 01:46:02,977
+HVAC Andy.
+
+1108
+01:46:03,340 --> 01:46:03,840
+Yeah.
+
+1109
+01:46:09,720 --> 01:46:10,646
+Alright, let me get this up.
+
+1110
+01:46:11,290 --> 01:46:12,054
+We'll go right into it.

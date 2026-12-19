@@ -1,0 +1,411 @@
+1
+00:00:08,790 --> 00:00:10,046
+Hey, what is going on, everybody?
+
+2
+00:00:10,390 --> 00:00:13,767
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,410 --> 00:00:19,368
+And tonight, I'm going to be playing as the Sniper with the... No, no, that was... I almost said the Machina.
+
+4
+00:00:19,790 --> 00:00:23,729
+With the Heatmaker, the... Darwin's Danger Shield?
+
+5
+00:00:23,910 --> 00:00:25,540
+I... God damn it, I just don't remember.
+
+6
+00:00:25,600 --> 00:00:29,177
+I actually think it's the Razorback because there were a lot of spies on the other team.
+
+7
+00:00:29,820 --> 00:00:31,594
+And the Tribalman Shiv.
+
+8
+00:00:32,400 --> 00:00:40,519
+So this video we're going to talk about... I started this sort of little mini-series a while ago and I never really followed up on it, so today we're going to follow up on it.
+
+9
+00:00:40,880 --> 00:00:43,978
+It is, what would I add into Team Fortress 2?
+
+10
+00:00:44,320 --> 00:00:47,537
+And we're going to be covering the sniper today, because I'm playing as the sniper.
+
+11
+00:00:48,100 --> 00:00:50,457
+And of course, I want to get your guys' opinions on all this stuff.
+
+12
+00:00:50,840 --> 00:00:56,569
+Last time, when I talked about the engineer, we had a really, really good discussion going in the comments section, so do that again.
+
+13
+00:00:57,210 --> 00:01:06,290
+Whatever you'd like to see added for the sniper, or what you think would be cool for the sniper, whether it's a melee secondary or a new primary, please put it in the comments section.
+
+14
+00:01:06,330 --> 00:01:07,163
+Let's keep that going.
+
+15
+00:01:07,650 --> 00:01:15,580
+So, talking about the sniper, of course, he has his primary, which is the sniper rifle, and they didn't really deviate that much, except for the Huntsman.
+
+16
+00:01:15,620 --> 00:01:20,848
+The Huntsman is a huge deviation from his typical primary, and that's kind of where I want to go here.
+
+17
+00:01:22,090 --> 00:01:32,440
+And it's something that a lot of people have actually talked about, and I think there is a Steam Workshop item of this, and I think it is an incredible idea, and they really should think about implementing this.
+
+18
+00:01:32,940 --> 00:01:35,359
+It is a boomerang primary.
+
+19
+00:01:35,480 --> 00:01:37,915
+Not a secondary, a boomerang primary.
+
+20
+00:01:38,800 --> 00:01:46,250
+And after sitting here for about 45 minutes or so, just thinking about it and talking about what I'm going to do with this commentary to myself, I've come up with this.
+
+21
+00:01:46,610 --> 00:01:47,865
+And let me know what you guys think about this.
+
+22
+00:01:48,230 --> 00:01:53,268
+I'm not sure if this is 100% the best thing that could possibly be for this item, but it's what I think would be cool.
+
+23
+00:01:53,770 --> 00:01:54,689
+So you cock it back.
+
+24
+00:01:54,750 --> 00:01:55,849
+Let's say you have it in your left hand.
+
+25
+00:01:55,930 --> 00:01:59,748
+You come out of spawn and there's a Demoman 50 yards in front of you on the enemy team.
+
+26
+00:02:00,190 --> 00:02:00,946
+You cock it back.
+
+27
+00:02:01,150 --> 00:02:02,946
+There's a bar in the lower right that fills up.
+
+28
+00:02:03,410 --> 00:02:06,666
+Once that thing's filled up, it's going to go max distance and maybe...
+
+29
+00:02:07,590 --> 00:02:10,150
+It would mini-crit if you filled that bar up all the way.
+
+30
+00:02:10,150 --> 00:02:11,687
+And the bar wouldn't be just one second.
+
+31
+00:02:12,010 --> 00:02:16,048
+I would think it would be something around like two or three full seconds before you got a mini-crit.
+
+32
+00:02:16,390 --> 00:02:21,239
+Therefore, making it not just an easy weapon, just a bang, bang, bang, just get mini-crits over and over again with this thing.
+
+33
+00:02:21,660 --> 00:02:22,198
+So picture this.
+
+34
+00:02:22,260 --> 00:02:26,000
+A Demoman is coming at you, and he's spamming his stickies at you.
+
+35
+00:02:26,040 --> 00:02:27,396
+He's shooting his grenade launcher at you.
+
+36
+00:02:27,720 --> 00:02:28,378
+You fall back.
+
+37
+00:02:28,440 --> 00:02:29,459
+You're charging this thing up.
+
+38
+00:02:29,500 --> 00:02:30,159
+You whip around.
+
+39
+00:02:30,200 --> 00:02:30,852
+You throw it.
+
+40
+00:02:31,280 --> 00:02:47,039
+And maybe you're taking it off to the side a little bit to try and compensate for the curve that would be happening, because how I picture this is the weapon comes out straight, and then kind of takes a curve and swings over to the right-hand side, making skill shots available for you to do.
+
+41
+00:02:48,100 --> 00:03:00,890
+And to keep discussing this skill shot idea, maybe instead of, throw away the mini crit idea I just came up with, what if instead of holding the button down gave you crits, think of that bar filling up, that's the arc.
+
+42
+00:03:01,330 --> 00:03:09,388
+The more you hold it down, the more insane arc you are going to get, and maybe it could go through people, rather than just hitting one.
+
+43
+00:03:10,250 --> 00:03:14,019
+And TF2 really does need more stuff like this in the game.
+
+44
+00:03:14,520 --> 00:03:25,659
+I know they're harder to balance because if you have five rocket launchers with a soldier, and then you come out with a soldier rifle, you're gonna have to- it's- you're redesigning like the whole class from the ground up, essentially.
+
+45
+00:03:25,980 --> 00:03:27,354
+But they are so cool,
+
+46
+00:03:27,940 --> 00:03:30,640
+and it gives a much more variety-based gameplay.
+
+47
+00:03:30,700 --> 00:03:41,830
+You can make a bunch of different combinations, rather than having, oh, I'm gonna use this sniper rifle and the Jurati, or this sniper rifle and the Jurati, or this sniper rifle and the Jurati.
+
+48
+00:03:42,110 --> 00:03:43,770
+You have a lot of different options.
+
+49
+00:03:43,790 --> 00:03:44,962
+When you come out with different...
+
+50
+00:03:45,770 --> 00:03:48,850
+core class mechanics that get changed, you can go nuts.
+
+51
+00:03:48,870 --> 00:03:50,218
+You can have so many different options.
+
+52
+00:03:50,520 --> 00:03:59,279
+I think I would love to see more stuff like this involved in Team Fortress 2, because I think it would breathe a lot more air up the butt of TF2.
+
+53
+00:03:59,520 --> 00:04:05,797
+That's a really bad way to say that, but it would breathe more air and breathe life into this game again.
+
+54
+00:04:06,760 --> 00:04:15,900
+Now, TF2 does not necessarily need a burst of fresh air underneath it to make it to have people play it, because there, of course, is a community behind Team Fortress 2.
+
+55
+00:04:16,040 --> 00:04:17,240
+There are still active players.
+
+56
+00:04:17,240 --> 00:04:18,495
+It's still a really active game.
+
+57
+00:04:18,920 --> 00:04:27,000
+But at least for me, seeing these new things implemented, these new core gameplay class mechanics put in the game, I get so excited.
+
+58
+00:04:27,080 --> 00:04:31,790
+Like, when the Heatmaker came out, I was like, oh, well, cool, the Heatmaker.
+
+59
+00:04:31,870 --> 00:04:32,901
+It's another sniper rifle.
+
+60
+00:04:33,730 --> 00:04:34,230
+Sweet.
+
+61
+00:04:34,390 --> 00:04:39,119
+When the Huntsman came out, I was like, holy shit, what the hell is this thing?
+
+62
+00:04:39,760 --> 00:04:41,156
+The same thing, is this a boomerang?
+
+63
+00:04:41,560 --> 00:04:43,219
+There's a boomerang in the game right now?
+
+64
+00:04:43,320 --> 00:04:46,247
+I gotta go play this game, holy shit, cancel all my appointments.
+
+65
+00:04:47,310 --> 00:04:50,059
+Like seriously, we get excited for new things.
+
+66
+00:04:50,240 --> 00:04:51,899
+That's the nature of human beings.
+
+67
+00:04:52,020 --> 00:04:53,159
+We look forward to things.
+
+68
+00:04:53,240 --> 00:04:54,173
+We want to see things.
+
+69
+00:04:54,680 --> 00:05:04,219
+And I'm not going to say that I'm getting sick of the same sniper rifle with different stats or the same grenade launcher or sticky bomb launcher.
+
+70
+00:05:04,820 --> 00:05:07,957
+What I'm getting is kind of not... I'm just going to say it.
+
+71
+00:05:08,500 --> 00:05:18,550
+I think I feel this way because Valve has spoiled us for so many years with free content that they're just like, well, damn, we don't know what else to give you.
+
+72
+00:05:18,970 --> 00:05:20,482
+Here's another shotgun.
+
+73
+00:05:21,470 --> 00:05:24,278
+They're spending a lot more development time in other games.
+
+74
+00:05:25,180 --> 00:05:34,649
+And I'll reiterate it one more time, balancing these items, these brand new items, can be impossible, and sometimes they can break the entire game.
+
+75
+00:05:35,150 --> 00:05:37,149
+We all saw what happened with the Mini Century.
+
+76
+00:05:37,230 --> 00:05:48,989
+When the Mini Century first came out, people weren't really that concerned about it, but the Mini Century has really changed everything about the Engineer, and a lot of people do not like that and hate that item.
+
+77
+00:05:49,510 --> 00:05:54,239
+So when you implement, let's say the Boomerang comes out, and they try to balance it, they put some development time behind it,
+
+78
+00:05:54,720 --> 00:05:55,938
+And the thing is just broken.
+
+79
+00:05:56,080 --> 00:05:57,619
+And it's really powerful.
+
+80
+00:05:57,720 --> 00:05:58,680
+It's just unbelievable.
+
+81
+00:05:58,700 --> 00:06:01,077
+And there's no reason to ever equip the sniper rifles.
+
+82
+00:06:01,480 --> 00:06:02,999
+That stinks.
+
+83
+00:06:03,060 --> 00:06:03,560
+That sucks.
+
+84
+00:06:03,750 --> 00:06:04,497
+But where do you balance it?
+
+85
+00:06:05,970 --> 00:06:10,027
+Where do you draw the line into what you want and what you're willing to live with?
+
+86
+00:06:10,790 --> 00:06:15,749
+Because this game was originally balanced and designed around all the stock items.
+
+87
+00:06:16,110 --> 00:06:19,510
+If you just play on a stock server, the game is supposed to be completely balanced.
+
+88
+00:06:19,530 --> 00:06:24,419
+They spent a lot of time doing that, but ever since they've been implementing these items, things have changed a lot.
+
+89
+00:06:24,700 --> 00:06:32,960
+And that's something we all have to remember and realize, that almost 80% of the items in this game are not release items.
+
+90
+00:06:33,120 --> 00:06:35,795
+They have been added in the last seven years.
+
+91
+00:06:36,680 --> 00:06:40,920
+But I will get off of that tangent now and wrap up the video, guys.
+
+92
+00:06:41,000 --> 00:06:42,540
+So thank you all so much for watching.
+
+93
+00:06:42,540 --> 00:06:43,415
+I really do appreciate it.
+
+94
+00:06:43,740 --> 00:06:44,614
+And let me know what you think.
+
+95
+00:06:44,960 --> 00:06:46,269
+Throw some stuff in the comment section.
+
+96
+00:06:46,350 --> 00:06:48,287
+What would you like to see added as the sniper?
+
+97
+00:06:48,650 --> 00:06:53,948
+Whether it's, like I said in the beginning, if it's a primary, secondary, melee, whatever you guys think would be cool.
+
+98
+00:06:54,510 --> 00:06:55,624
+And maybe try to balance it.
+
+99
+00:06:56,070 --> 00:06:59,467
+Maybe talk about the balance issue I brought up in this conversation as well.
+
+100
+00:07:00,030 --> 00:07:01,230
+So yeah, guys, thank you so much for watching.
+
+101
+00:07:01,250 --> 00:07:01,983
+That's my time.
+
+102
+00:07:02,390 --> 00:07:03,409
+And I'll see you all next time.
+
+103
+00:07:03,470 --> 00:07:05,833
+And of course, take care, everybody.

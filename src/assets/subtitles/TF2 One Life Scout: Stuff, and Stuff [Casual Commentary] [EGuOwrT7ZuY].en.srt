@@ -1,0 +1,383 @@
+1
+00:00:06,970 --> 00:00:10,149
+Hey, what is going on everybody?
+
+2
+00:00:10,270 --> 00:00:10,787
+Yo, what's up?
+
+3
+00:00:10,890 --> 00:00:11,390
+How you doing?
+
+4
+00:00:11,430 --> 00:00:11,930
+How you been?
+
+5
+00:00:11,950 --> 00:00:12,460
+How's your day?
+
+6
+00:00:13,010 --> 00:00:16,470
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+7
+00:00:16,530 --> 00:00:19,567
+And that was a little different than my usual intro.
+
+8
+00:00:20,090 --> 00:00:24,960
+But tonight I'm going to be playing as the scout with the default scattergun, the Mad Milk, and the candy cane.
+
+9
+00:00:25,040 --> 00:00:28,278
+And this is going to be a very casual gameplay commentary.
+
+10
+00:00:28,640 --> 00:00:30,414
+I'll catch up about a few things.
+
+11
+00:00:31,140 --> 00:00:31,730
+What happened right here?
+
+12
+00:00:32,360 --> 00:00:32,863
+What happened right here?
+
+13
+00:00:34,030 --> 00:00:34,530
+Look at this.
+
+14
+00:00:34,830 --> 00:00:36,102
+How am I still alive?
+
+15
+00:00:36,910 --> 00:00:38,937
+You got a Demoman, a Soldier, and a Medic.
+
+16
+00:00:39,620 --> 00:00:41,114
+And I have the Candy Cane.
+
+17
+00:00:41,800 --> 00:00:43,719
+I don't know how I made it out of that alive.
+
+18
+00:00:43,820 --> 00:00:44,674
+I really can't tell you.
+
+19
+00:00:45,040 --> 00:00:46,493
+But anyways, I want to talk about a few things.
+
+20
+00:00:47,320 --> 00:00:48,630
+Very importantly, the gameplay.
+
+21
+00:00:48,630 --> 00:00:53,847
+We're going to do a little bit of a play-by-play here as to watch me missing this Medic over and over again.
+
+22
+00:00:54,630 --> 00:00:57,030
+It's yellow gibbous night, apparently, on this server.
+
+23
+00:00:57,050 --> 00:01:00,430
+You're going to see more than one, two, or even three of those.
+
+24
+00:01:00,490 --> 00:01:01,057
+See the guy right there?
+
+25
+00:01:02,050 --> 00:01:03,548
+What's with the medics wearing the yellow gibbouses?
+
+26
+00:01:03,710 --> 00:01:04,170
+I don't know.
+
+27
+00:01:04,170 --> 00:01:04,798
+Maybe they're friends.
+
+28
+00:01:04,920 --> 00:01:05,420
+I have no idea.
+
+29
+00:01:05,780 --> 00:01:09,857
+But anyways, I want to say apologize very, very quickly right first off the bat here.
+
+30
+00:01:10,560 --> 00:01:14,016
+I'm sorry that my livestream didn't happen last weekend.
+
+31
+00:01:14,820 --> 00:01:15,772
+And there was a couple reasons why.
+
+32
+00:01:16,380 --> 00:01:21,978
+It was mostly due to the fact that I didn't- my internet's been like acting really stupid lately.
+
+33
+00:01:22,540 --> 00:01:26,557
+Uploading videos to YouTube and trying to stream and really anything to do with online.
+
+34
+00:01:27,180 --> 00:01:28,128
+It's been very slow.
+
+35
+00:01:28,430 --> 00:01:33,027
+So I'm hoping that I have the capabilities to stream for more than
+
+36
+00:01:33,750 --> 00:01:50,079
+a couple hours because I initially wanted to do almost an entire day of streaming and if my internet can't handle it then that's gonna suck really badly if I don't have the capabilities to be able to do it so what I'm gonna do is I'm gonna plan the stream hopefully if it doesn't happen this weekend
+
+37
+00:01:50,940 --> 00:01:54,199
+And then it's just going to happen next weekend.
+
+38
+00:01:54,300 --> 00:01:55,915
+Because I'm not going to put it off any further.
+
+39
+00:01:56,400 --> 00:02:02,030
+If my internet's still being stupid, then I'm just going to have to deal with it if it's still like that in a couple weeks.
+
+40
+00:02:02,090 --> 00:02:03,245
+Maybe I'll drop the settings a little bit.
+
+41
+00:02:03,670 --> 00:02:04,130
+I don't know.
+
+42
+00:02:04,130 --> 00:02:05,224
+I haven't really crossed that bridge yet.
+
+43
+00:02:05,690 --> 00:02:06,190
+But...
+
+44
+00:02:06,840 --> 00:02:11,040
+Let's get back into talking about the things happening on the screen, because I never do that.
+
+45
+00:02:11,100 --> 00:02:16,799
+I know a lot of you guys want to see more of the kind of gameplay-oriented content.
+
+46
+00:02:17,200 --> 00:02:25,430
+I do a lot of goofy stuff and a lot of weird, crazy, like, live shenanigans, but I am going to try to get back at least once a month to talk about the gameplay here.
+
+47
+00:02:25,610 --> 00:02:28,788
+So, it is on Turbine, as you probably already have guessed.
+
+48
+00:02:29,150 --> 00:02:30,389
+I think I've said that already in the beginning.
+
+49
+00:02:30,470 --> 00:02:35,047
+I don't remember, but we're on Turbine right now, and Turbine for Scout...
+
+50
+00:02:35,950 --> 00:02:53,680
+is like impossible to play and the only reason why that is is as a scout your main goal is to at least on this particular uh game type on capture the flag you're supposed to go pick up the flag there are always at least two or three engineers in that flag room on turbine and on two forts so
+
+51
+00:02:54,520 --> 00:02:57,980
+It's almost impossible to play Scout on maps like this, but I don't know why I'm doing it.
+
+52
+00:02:58,020 --> 00:03:10,149
+I think I just felt like doing it, and I said to myself, I don't care if I don't cap the flag or not, I just want to run around and kill people in mid, and try to hang around the hallways here and not go for the flag, if that makes any sense at all.
+
+53
+00:03:11,190 --> 00:03:18,240
+And a lot of you guys watching right now might say, well, Jerma, why didn't you just change to a Demoman or a Medic or a Soldier or something?
+
+54
+00:03:18,300 --> 00:03:23,129
+Something that can take out sentry guns or help push the team into the intelligence room.
+
+55
+00:03:23,590 --> 00:03:24,424
+And the answer is very simple.
+
+56
+00:03:24,750 --> 00:03:25,775
+And a lot of you guys can relate to this.
+
+57
+00:03:26,660 --> 00:03:31,360
+Sometimes you just want to play a certain class, and you're doing well with that class.
+
+58
+00:03:31,420 --> 00:03:35,020
+You're not like, you know, just going zero points and not doing anything for the team.
+
+59
+00:03:35,080 --> 00:03:37,759
+You're doing pretty well, and you don't really feel like changing.
+
+60
+00:03:37,840 --> 00:03:41,179
+And that class changes for me all the time.
+
+61
+00:03:41,320 --> 00:03:47,939
+So sometimes I'll jump on Demoman and play absolutely terribly, and I'll jump on Spy and be doing well.
+
+62
+00:03:48,380 --> 00:03:52,496
+You just fit into the mood of the class that you happen to be playing at that given time.
+
+63
+00:03:53,520 --> 00:03:58,379
+As you can see right there, the sentry is literally right there, and that scout was pretty brave.
+
+64
+00:03:58,680 --> 00:04:00,596
+I give you two thumbs up for trying there, scout.
+
+65
+00:04:01,060 --> 00:04:03,058
+But it was going to be very difficult for you to get out of there.
+
+66
+00:04:03,320 --> 00:04:04,940
+And me, I'm just backing myself up.
+
+67
+00:04:04,980 --> 00:04:08,828
+I don't want to get in any trouble here, because I know I'm on a streak.
+
+68
+00:04:09,510 --> 00:04:19,079
+And when you get on a streak like this, when you get like 8, 9, 10 kills in a row, and you can probably reach to one of the records you hold... I think the record I have for scout kills in one life is 16...
+
+69
+00:04:20,660 --> 00:04:23,399
+And I just barely don't get it in this gameplay.
+
+70
+00:04:23,540 --> 00:04:25,019
+And you play a lot differently.
+
+71
+00:04:25,100 --> 00:04:29,520
+When you know that you could get that little thing to pop up and say, hey, you know, you passed your record.
+
+72
+00:04:29,600 --> 00:04:30,633
+It's like, oh, nice.
+
+73
+00:04:31,140 --> 00:04:34,700
+But you play very cautiously when that happens because you don't want to die.
+
+74
+00:04:34,740 --> 00:04:44,590
+Dying is like the worst thing when you know you're on a good streak because the times when you would have risked trying to do something, you will pull back and you'll be a little bit more cautious about it.
+
+75
+00:04:44,670 --> 00:04:47,446
+That's kind of what I was doing here, kind of playing the field a little bit.
+
+76
+00:04:48,230 --> 00:04:51,418
+And I guess it brings me to the question of the video, so to speak.
+
+77
+00:04:52,000 --> 00:04:59,438
+Doesn't have to be as Scout, doesn't have to be as any particular class, but what is the highest amount of kills that you have in one life?
+
+78
+00:05:00,380 --> 00:05:02,149
+Is it 40 with a Demoman?
+
+79
+00:05:02,290 --> 00:05:03,589
+Is it like 30 or something?
+
+80
+00:05:03,650 --> 00:05:06,927
+I think my highest, I'm pretty sure my highest is with the Heavy.
+
+81
+00:05:07,490 --> 00:05:09,060
+And it's like 27 or like 35 or something.
+
+82
+00:05:10,550 --> 00:05:11,128
+I can't remember.
+
+83
+00:05:11,190 --> 00:05:14,879
+But I know it's just about 30, if not a little more than 30 with the Heavy.
+
+84
+00:05:15,400 --> 00:05:21,380
+I'm going to assume that most of us have most of those with the Heavy or one of the big power classes.
+
+85
+00:05:21,480 --> 00:05:22,259
+But maybe differently.
+
+86
+00:05:22,320 --> 00:05:25,239
+Maybe some of you guys have that with Sniper or Spy or something.
+
+87
+00:05:25,340 --> 00:05:25,840
+Let me know.
+
+88
+00:05:26,360 --> 00:05:27,658
+And we're going to end the video there, guys.
+
+89
+00:05:27,780 --> 00:05:29,373
+So just a quick little casual commentary.
+
+90
+00:05:30,200 --> 00:05:32,289
+It's been a beautiful couple days here in Boston.
+
+91
+00:05:32,430 --> 00:05:34,369
+Hopefully, some of you guys are enjoying the summer.
+
+92
+00:05:34,450 --> 00:05:36,629
+Hopefully, some of you guys are getting out of school right now.
+
+93
+00:05:36,730 --> 00:05:39,347
+Some of you seniors in college are probably already out.
+
+94
+00:05:39,770 --> 00:05:45,299
+And congratulations if you happen to have graduated from either high school or college in the last couple weeks or in the weeks to come.
+
+95
+00:05:45,940 --> 00:05:47,319
+And I'll see you guys all next time.
+
+96
+00:05:47,420 --> 00:05:49,783
+And of course, take care, everybody.

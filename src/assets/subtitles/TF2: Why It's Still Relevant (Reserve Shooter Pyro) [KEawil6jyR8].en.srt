@@ -1,0 +1,403 @@
+1
+00:00:08,830 --> 00:00:10,517
+Hey, what is going on, everybody?
+
+2
+00:00:11,100 --> 00:00:15,397
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:16,220 --> 00:00:18,758
+And tonight, I'm gonna be playing as the Pyro.
+
+4
+00:00:19,000 --> 00:00:21,300
+And before I get started, I do have to apologize.
+
+5
+00:00:21,320 --> 00:00:22,896
+I am getting a little bit of a cold.
+
+6
+00:00:23,340 --> 00:00:26,596
+Because I went to Burgah Boy's house, and Burgah Boy, of course, has a cold.
+
+7
+00:00:27,300 --> 00:00:28,319
+And I'm gonna get it.
+
+8
+00:00:28,400 --> 00:00:31,359
+So I'm getting a stuffy nose now, I'm getting a little bit of a head cold.
+
+9
+00:00:31,480 --> 00:00:33,114
+But, you know, I had this topic in my head...
+
+10
+00:00:33,880 --> 00:00:35,100
+And I wanted to go over it a little bit.
+
+11
+00:00:35,120 --> 00:00:38,677
+I wanted to talk about it with you guys because I find it to be very, very important.
+
+12
+00:00:39,240 --> 00:00:43,508
+And it has to do with why has Team Fortress lasted this long?
+
+13
+00:00:44,330 --> 00:00:51,430
+And when I say this long, I'm really talking about why has the community stayed for this long?
+
+14
+00:00:51,590 --> 00:00:54,268
+Why have we been playing this game for over five years?
+
+15
+00:00:54,630 --> 00:00:56,157
+At least for me, I've been playing this game.
+
+16
+00:00:56,800 --> 00:00:57,813
+for over five years.
+
+17
+00:00:58,360 --> 00:01:05,499
+I started back in Team Fortress Classic, as a lot of you guys know, and I've been playing this game ever since, and I've never got that urge to stop playing.
+
+18
+00:01:06,040 --> 00:01:07,640
+Sure, I've taken a couple breaks here and there.
+
+19
+00:01:07,680 --> 00:01:10,860
+I've taken one or two breaks, maybe one or two months.
+
+20
+00:01:10,900 --> 00:01:12,050
+I don't feel like playing it, whatever.
+
+21
+00:01:12,110 --> 00:01:12,984
+I'll wait for some updates.
+
+22
+00:01:13,330 --> 00:01:15,069
+But I always come back.
+
+23
+00:01:15,190 --> 00:01:19,107
+There's never been a time when I haven't played this game between two or three months.
+
+24
+00:01:19,910 --> 00:01:25,698
+And it was actually during this gameplay, right here, that I had this epiphany, I guess you could call it.
+
+25
+00:01:26,940 --> 00:01:31,256
+My brain was kind of just telling me, Jeremy, why are you still playing this game?
+
+26
+00:01:32,340 --> 00:01:36,610
+It's been five years and you're still having this much fun playing this game?
+
+27
+00:01:36,650 --> 00:01:38,286
+Because I love this game.
+
+28
+00:01:38,750 --> 00:01:42,547
+This is one of my favorite games, probably my number one favorite game of all time.
+
+29
+00:01:43,230 --> 00:01:46,050
+And it's really slugged its way up there.
+
+30
+00:01:46,110 --> 00:01:47,045
+It never was like that.
+
+31
+00:01:47,370 --> 00:01:49,418
+This game was probably two or three on the list.
+
+32
+00:01:49,980 --> 00:01:53,656
+But it's made its way up to number one, and I'm trying to think why.
+
+33
+00:01:54,500 --> 00:01:56,038
+And the answer is very, very simple.
+
+34
+00:01:56,200 --> 00:01:58,756
+And I thought about this for a while, but it's very, very simple.
+
+35
+00:01:59,380 --> 00:02:02,408
+It has to do with developer attention.
+
+36
+00:02:03,270 --> 00:02:07,248
+Now, I'm going to bring up a couple of different companies here and a couple of different game franchises.
+
+37
+00:02:07,790 --> 00:02:09,865
+This is not meant to hate on anyone.
+
+38
+00:02:10,530 --> 00:02:11,939
+I love these games as well.
+
+39
+00:02:12,100 --> 00:02:13,514
+I play these games all the time.
+
+40
+00:02:14,060 --> 00:02:17,839
+So don't worry, this is not me saying, well, this game sucks.
+
+41
+00:02:17,960 --> 00:02:18,993
+No, no, no, that's not what I'm saying.
+
+42
+00:02:19,540 --> 00:02:20,040
+But anyways...
+
+43
+00:02:20,920 --> 00:02:23,214
+Take a look at Call of Duty or Battlefield 3.
+
+44
+00:02:24,240 --> 00:02:28,437
+There are recent iterations, I'm not talking about the franchises in general, of Modern Warfare 3 and Battlefield 3.
+
+45
+00:02:29,300 --> 00:02:33,518
+So they get content updates, they get patches, bug fixes, all that kind of stuff all the time.
+
+46
+00:02:34,100 --> 00:02:44,969
+The main problem with those updates are, there's a couple of things that I think are wrong with the industry right now, but mostly those content updates are usually not free, at least for Call of Duty.
+
+47
+00:02:45,850 --> 00:02:47,730
+And they're not really that much of a change.
+
+48
+00:02:47,770 --> 00:02:52,240
+They're adding maybe some maps, they're buffing or nerfing a gun or something like that.
+
+49
+00:02:52,320 --> 00:02:57,517
+The changes that they make are not that drastic and they're not that forward-moving.
+
+50
+00:02:58,400 --> 00:03:06,689
+You go to Team Fortress though, almost all of Team Fortress' big updates are massive, massive game-changing updates.
+
+51
+00:03:07,290 --> 00:03:08,785
+And that's why people keep coming back.
+
+52
+00:03:09,270 --> 00:03:18,170
+That's why I keep playing, that's why I keep my butt sitting in the chair, because I know they're gonna add something crazy for the Soldier, they're gonna add something insane.
+
+53
+00:03:18,170 --> 00:03:21,419
+Look at the Pyro, the Phlogistinator, nobody really saw that coming.
+
+54
+00:03:21,860 --> 00:03:25,477
+And they keep trying to change the game, and they keep listening to the community.
+
+55
+00:03:26,220 --> 00:03:30,677
+And the reason why this all came up when I was playing Pyro is very, very important.
+
+56
+00:03:31,540 --> 00:03:37,378
+the Pyro back in 2007 is wildly different than the Pyro now.
+
+57
+00:03:37,960 --> 00:03:40,236
+They didn't even have a compression blast.
+
+58
+00:03:40,740 --> 00:03:43,477
+The compression blast was added into the game in an update.
+
+59
+00:03:44,040 --> 00:03:46,508
+So you gotta remember, the Pyro before the compression blast
+
+60
+00:03:47,090 --> 00:03:48,064
+You were an ambusher.
+
+61
+00:03:48,450 --> 00:03:53,689
+You kinda hid behind corners, you WM1'd into people, and you only had a default shotgun.
+
+62
+00:03:54,030 --> 00:03:58,019
+And you couldn't blow anybody away, pull the shotgun out like we do now, and shoot people.
+
+63
+00:03:58,460 --> 00:03:59,796
+That's not how it used to work.
+
+64
+00:04:00,180 --> 00:04:03,157
+You just used to run down a hallway holding down the mouse button.
+
+65
+00:04:03,740 --> 00:04:05,939
+Now look at what you can do as the Pyro now.
+
+66
+00:04:06,040 --> 00:04:09,909
+There are so many fun, incredible options to play with.
+
+67
+00:04:10,370 --> 00:04:11,162
+There's the flare gun.
+
+68
+00:04:11,690 --> 00:04:14,027
+There's the Reserve Shooter, which I'm using right now.
+
+69
+00:04:14,450 --> 00:04:15,323
+There's the detonator.
+
+70
+00:04:15,750 --> 00:04:17,288
+Or you could just use the default shotgun.
+
+71
+00:04:17,470 --> 00:04:19,387
+And they keep adding more stuff.
+
+72
+00:04:19,670 --> 00:04:20,567
+And there's the Manmelter.
+
+73
+00:04:20,750 --> 00:04:21,923
+There's all kinds of stuff.
+
+74
+00:04:22,590 --> 00:04:25,229
+And I think that's why the game has lasted so long.
+
+75
+00:04:25,410 --> 00:04:27,526
+That is why this game is still one of the best.
+
+76
+00:04:27,990 --> 00:04:29,945
+That's still why everybody keeps playing it.
+
+77
+00:04:30,590 --> 00:04:35,859
+They just have so much attention to their franchises, and they really care about what's going into their games.
+
+78
+00:04:36,500 --> 00:04:41,660
+And that's not to say that DICE and, you know, Infinity Ward and Treyarch, they don't put a lot of time into their games.
+
+79
+00:04:41,700 --> 00:04:42,514
+That's not what I'm saying.
+
+80
+00:04:42,840 --> 00:04:43,591
+Of course they do.
+
+81
+00:04:44,260 --> 00:04:48,158
+All these game developers, they put blood, sweat, and tears into all their products.
+
+82
+00:04:48,700 --> 00:04:52,608
+But it's just the way that Valve goes about doing business that I seem to really, really love.
+
+83
+00:04:53,830 --> 00:05:00,450
+And what you're watching right now, by the way, is you watched a spy clip, a little bonus clip, of just a sequence of ridiculous events.
+
+84
+00:05:00,530 --> 00:05:02,336
+I couldn't even believe that all happened, but...
+
+85
+00:05:03,460 --> 00:05:05,976
+Wanted to add that because, of course, the pyro game was a little short.
+
+86
+00:05:06,560 --> 00:05:08,540
+So, thank you all so much for watching.
+
+87
+00:05:08,560 --> 00:05:09,876
+This is going to wrap up the video.
+
+88
+00:05:10,200 --> 00:05:13,210
+And keep the discussion going in the comment section, guys.
+
+89
+00:05:13,330 --> 00:05:14,764
+Let me know what you got to say about all this.
+
+90
+00:05:15,330 --> 00:05:17,729
+I would love to jump in and chime in on some of the comments as well.
+
+91
+00:05:17,830 --> 00:05:18,701
+So, let me know what you think.
+
+92
+00:05:19,350 --> 00:05:24,560
+And, of course, happy Mother's Day to all you mothers or all of your mothers.
+
+93
+00:05:24,600 --> 00:05:25,735
+I think I phrased that right.
+
+94
+00:05:26,140 --> 00:05:27,319
+But, yeah, happy Mother's Day, everybody.
+
+95
+00:05:27,360 --> 00:05:28,960
+I'm a day late, but it's okay.
+
+96
+00:05:29,000 --> 00:05:30,209
+At least it's the thought that counts.
+
+97
+00:05:31,700 --> 00:05:32,738
+So yeah, take it easy, guys.
+
+98
+00:05:32,840 --> 00:05:33,379
+Black screen.
+
+99
+00:05:33,400 --> 00:05:34,078
+I got to get out of here.
+
+100
+00:05:34,140 --> 00:05:35,547
+So I'll see you guys all next time.
+
+101
+00:05:36,290 --> 00:05:38,800
+And take care, everybody.

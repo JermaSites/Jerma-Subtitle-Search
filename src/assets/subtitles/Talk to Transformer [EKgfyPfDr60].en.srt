@@ -1,0 +1,6727 @@
+1
+00:00:02,860 --> 00:00:03,360
+Good morning.
+
+2
+00:00:04,570 --> 00:00:07,244
+Or good... Good afternoon.
+
+3
+00:00:08,470 --> 00:00:09,536
+Is it morning for anybody right now?
+
+4
+00:00:12,150 --> 00:00:13,276
+What time is it right now for anybody?
+
+5
+00:00:16,030 --> 00:00:17,517
+It's 1.30 Pacific.
+
+6
+00:00:20,110 --> 00:00:20,934
+So what time is it?
+
+7
+00:00:22,000 --> 00:00:22,500
+Let me look at it.
+
+8
+00:00:23,000 --> 00:00:24,479
+Let me look at the big country map.
+
+9
+00:00:24,580 --> 00:00:25,080
+Let's see.
+
+10
+00:00:27,320 --> 00:00:27,992
+Map of the world.
+
+11
+00:00:28,460 --> 00:00:29,242
+I'm curious about this.
+
+12
+00:00:32,310 --> 00:00:34,779
+Alright, so what time is it in Russia right now?
+
+13
+00:00:37,590 --> 00:00:38,090
+Or Japan?
+
+14
+00:00:38,150 --> 00:00:39,669
+Right?
+
+15
+00:00:39,710 --> 00:00:41,191
+What time is it in Japan or China?
+
+16
+00:00:50,100 --> 00:00:50,600
+It's 10.30 a.m.
+
+17
+00:00:51,100 --> 00:00:51,619
+in Hawaii.
+
+18
+00:00:51,640 --> 00:00:52,140
+There you go.
+
+19
+00:00:52,320 --> 00:00:54,603
+Good morning, those of you that live in Hawaii.
+
+20
+00:01:01,050 --> 00:01:01,691
+Welcome to the stream.
+
+21
+00:01:06,000 --> 00:01:09,547
+Today, we are going to do something a little different.
+
+22
+00:01:10,870 --> 00:01:14,724
+I did declare last night this was going to be a fuckface stream, and it is.
+
+23
+00:01:16,370 --> 00:01:23,998
+We're going to start with the super higher AI learning predictive text machine called Talk to Transformer.
+
+24
+00:01:26,200 --> 00:01:27,352
+Highly requested last night.
+
+25
+00:01:28,120 --> 00:01:29,632
+Pretty good way to open up a fuckface stream.
+
+26
+00:01:30,640 --> 00:01:32,370
+And then we're probably going to move on to Jackbox.
+
+27
+00:01:34,140 --> 00:01:34,945
+Haven't done that in a while.
+
+28
+00:01:35,830 --> 00:01:38,183
+So I'll probably do that for like, I don't know, 2-3 hours?
+
+29
+00:01:39,530 --> 00:01:41,609
+Do this for like... an hour?
+
+30
+00:01:41,670 --> 00:01:42,599
+I don't know, 30 minutes?
+
+31
+00:01:42,660 --> 00:01:45,695
+How long can you re- how can you realistically do this for more than an hour?
+
+32
+00:01:46,700 --> 00:01:48,504
+I guess you could just sit here and write sentences, right?
+
+33
+00:01:55,480 --> 00:02:04,156
+But the reason why I'm starting so early and the reason why we're stopping so early is because I have to go pick somebody up at the airport.
+
+34
+00:02:06,200 --> 00:02:07,090
+And then hang out with somebody.
+
+35
+00:02:07,130 --> 00:02:14,886
+So that's why the last couple of streams have been in the earlier afternoon Pacific.
+
+36
+00:02:16,910 --> 00:02:18,668
+No, it's not star, OK?
+
+37
+00:02:18,850 --> 00:02:20,024
+I was going to make that really clear.
+
+38
+00:02:20,550 --> 00:02:21,914
+You know, I wish it was sometimes.
+
+39
+00:02:24,100 --> 00:02:25,505
+I think I'm going to see him real soon, though.
+
+40
+00:02:29,400 --> 00:02:32,114
+Sometimes, you know, I just wish my fucking friend would come and visit me.
+
+41
+00:02:33,240 --> 00:02:35,586
+But I haven't visited him either, so, you know.
+
+42
+00:02:37,370 --> 00:02:38,637
+I haven't gone, like, to see him.
+
+43
+00:02:40,870 --> 00:02:42,655
+No, everybody has to come see me.
+
+44
+00:02:47,870 --> 00:02:48,456
+But, yeah.
+
+45
+00:02:49,690 --> 00:02:51,598
+I think, actually, I'll see him in the summer.
+
+46
+00:02:52,020 --> 00:02:52,520
+Yeah.
+
+47
+00:02:55,580 --> 00:02:56,629
+I'm trapped in my house.
+
+48
+00:02:57,920 --> 00:02:59,416
+Germany is the center of the universe.
+
+49
+00:02:59,780 --> 00:03:02,825
+That's a pretty good way to start what we are about to start.
+
+50
+00:03:05,590 --> 00:03:06,713
+I think that's a good one to start on.
+
+51
+00:03:13,830 --> 00:03:22,719
+So, uh, this little machine here, what this does is when you type in a sentence or a paragraph or a phrase,
+
+52
+00:03:23,600 --> 00:03:45,378
+this will make up an entire predictive story predictive text it just it just essentially is a story generator or phrase generator like when you're typing on your phone I don't know where it even pulls information from it just works I yeah
+
+53
+00:03:47,380 --> 00:03:49,036
+This is blindingly bright.
+
+54
+00:03:49,460 --> 00:03:50,564
+Can you adjust the colors?
+
+55
+00:03:52,150 --> 00:03:52,847
+Hold on, let me see.
+
+56
+00:03:52,950 --> 00:03:53,713
+Is it bright?
+
+57
+00:03:57,390 --> 00:03:57,995
+How bright is it?
+
+58
+00:03:59,810 --> 00:04:00,310
+Maybe I can.
+
+59
+00:04:00,370 --> 00:04:01,677
+Let me see if I can adjust the brightness.
+
+60
+00:04:04,230 --> 00:04:05,030
+Oh, check this shit out.
+
+61
+00:04:05,030 --> 00:04:05,530
+Yeah, I can.
+
+62
+00:04:07,190 --> 00:04:07,690
+No, I can't.
+
+63
+00:04:09,340 --> 00:04:09,840
+Oh, yeah.
+
+64
+00:04:10,020 --> 00:04:10,666
+Look what I can do.
+
+65
+00:04:12,200 --> 00:04:13,341
+Look at what I'm capable of.
+
+66
+00:04:20,290 --> 00:04:21,268
+That might be a little too much.
+
+67
+00:04:21,350 --> 00:04:26,330
+Hold on.
+
+68
+00:04:26,350 --> 00:04:27,464
+Uh, hue shift.
+
+69
+00:04:27,930 --> 00:04:28,715
+We can make it green?
+
+70
+00:04:31,210 --> 00:04:31,830
+Whoa, hold on.
+
+71
+00:04:31,830 --> 00:04:32,715
+I can make it, like, purple.
+
+72
+00:04:33,540 --> 00:04:34,367
+No, that blue is fine.
+
+73
+00:04:35,900 --> 00:04:36,400
+That's fine.
+
+74
+00:04:37,660 --> 00:04:38,660
+Turn it up a little bit more.
+
+75
+00:04:38,680 --> 00:04:38,960
+Is that good?
+
+76
+00:04:38,960 --> 00:04:40,359
+Is that easier on your eyes?
+
+77
+00:04:40,400 --> 00:04:45,950
+Can you see it better?
+
+78
+00:04:45,950 --> 00:04:47,289
+Put the contrast up a little bit more.
+
+79
+00:04:47,330 --> 00:04:47,893
+That should be fine.
+
+80
+00:04:49,300 --> 00:04:53,017
+Alright, so, we're going to press complete text, we're going to just test it out and see what it does.
+
+81
+00:04:53,760 --> 00:04:55,084
+So remember, it's the center of the universe.
+
+82
+00:04:59,920 --> 00:05:01,643
+Now, I kind of want to make it so I have to scroll down.
+
+83
+00:05:06,550 --> 00:05:07,838
+Hold on, wait, wait, wait, wait, wait, wait.
+
+84
+00:05:09,930 --> 00:05:12,080
+This is really fucking long.
+
+85
+00:05:14,430 --> 00:05:17,397
+Let me make it so you can't see this shit until I'm ready to show it.
+
+86
+00:05:22,370 --> 00:05:22,986
+I need to do this.
+
+87
+00:05:23,130 --> 00:05:23,630
+Hold on.
+
+88
+00:05:32,050 --> 00:05:32,690
+You know what I mean?
+
+89
+00:05:32,690 --> 00:05:34,688
+I don't want you guys... I don't want it to be a spoiler.
+
+90
+00:05:34,890 --> 00:05:35,970
+I want to be able to read it.
+
+91
+00:05:35,990 --> 00:05:40,199
+There we go.
+
+92
+00:05:40,500 --> 00:05:41,000
+Okay.
+
+93
+00:05:42,320 --> 00:05:45,060
+Alright, so... This is the first thing we've generated.
+
+94
+00:05:45,100 --> 00:05:47,109
+I'm going to dramatically read every single one of these.
+
+95
+00:05:49,740 --> 00:05:50,500
+So you know what that means.
+
+96
+00:05:50,500 --> 00:05:52,022
+You're going to get fucking voices today!
+
+97
+00:05:58,370 --> 00:06:00,593
+So, why don't we start?
+
+98
+00:06:12,070 --> 00:06:13,963
+Jerma is the center of the universe.
+
+99
+00:06:14,970 --> 00:06:20,117
+The only other planet in our solar system is Neptune because there is no ice in its orbit.
+
+100
+00:06:22,000 --> 00:06:25,827
+While the atmosphere of Mars is much thinner, the atmosphere of Jupiter
+
+101
+00:06:27,170 --> 00:06:33,267
+has a larger density than the atmosphere of Mars, which makes it much less dense than the atmosphere of Earth.
+
+102
+00:06:34,450 --> 00:06:43,347
+This can account for the fact that Jupiter has so many moons and is so crowded with comets that moons orbit Jupiter more than planets do.
+
+103
+00:06:44,810 --> 00:06:46,536
+This is similar to our own moon.
+
+104
+00:06:47,800 --> 00:07:00,509
+In addition, while planets like Jupiter and Saturn have surface areas about the size as our own planet, planets like Earth have many times the area of our moon compared to other worlds.
+
+105
+00:07:01,690 --> 00:07:07,006
+And so, the density of our atmosphere is closer to the Earth.
+
+106
+00:07:08,470 --> 00:07:15,044
+So while planets can have water oceans, the majority of the water on Earth lies within the atmosphere.
+
+107
+00:07:17,550 --> 00:07:25,679
+Because Venus has no atmosphere, it is completely vapor-filled and is the only planet in our solar system that can be seen with the naked eye.
+
+108
+00:07:26,720 --> 00:07:43,219
+Venus has an atmosphere that can withstand a tremendous amount of ultraviolet radiation, since water vapor and the light it emits is the... This is just a gigantic logic problem.
+
+109
+00:07:45,440 --> 00:07:47,843
+I feel like I'm gonna have to solve for X here at some point.
+
+110
+00:07:54,670 --> 00:07:55,170
+Okay.
+
+111
+00:07:56,830 --> 00:07:59,362
+The only other planet in our solar system is Neptune.
+
+112
+00:08:01,110 --> 00:08:03,157
+How does that make, wait, what are they talking about?
+
+113
+00:08:06,790 --> 00:08:09,813
+They just went off on like a huge tangent on how Mars and Earth and
+
+114
+00:08:17,680 --> 00:08:20,600
+Okay, we can stop this music for now.
+
+115
+00:08:20,640 --> 00:08:22,800
+Let's go back around to contextual music.
+
+116
+00:08:22,840 --> 00:08:27,117
+Let's say less science.
+
+117
+00:08:27,800 --> 00:08:29,439
+Well, I didn't know that was going to happen.
+
+118
+00:08:29,560 --> 00:08:43,138
+There, you happy?
+
+119
+00:09:02,270 --> 00:09:08,029
+I... I... I eat boogers, haha.
+
+120
+00:09:08,290 --> 00:09:09,488
+I probably shouldn't tell you this, though.
+
+121
+00:09:09,610 --> 00:09:10,841
+Just go and have a look anyway.
+
+122
+00:09:11,830 --> 00:09:12,878
+It was fun while it lasted.
+
+123
+00:09:14,470 --> 00:09:22,249
+Lying back against the wall, Kor gave the bentro look that told her the boy didn't care that she was lying right next to him.
+
+124
+00:09:22,810 --> 00:09:23,747
+Asami, though, did.
+
+125
+00:09:23,910 --> 00:09:25,728
+It was a simple but effective tactic.
+
+126
+00:09:25,910 --> 00:09:26,410
+What...
+
+127
+00:09:59,750 --> 00:10:02,598
+Alright, so it didn't know what to do with that.
+
+128
+00:10:03,320 --> 00:10:04,344
+It didn't know what to do with that.
+
+129
+00:10:09,120 --> 00:10:12,587
+It just, we got the first sentence and then it went on some fucking fan fiction.
+
+130
+00:10:13,850 --> 00:10:14,350
+Alright.
+
+131
+00:10:16,710 --> 00:10:17,364
+Keep reading.
+
+132
+00:10:17,650 --> 00:10:18,910
+I'm not going to read that.
+
+133
+00:10:18,930 --> 00:10:20,433
+I'm going to break a rule here.
+
+134
+00:10:29,490 --> 00:10:31,154
+I'm not gonna break any rules, okay?
+
+135
+00:10:38,470 --> 00:10:51,668
+Here, here you go!
+
+136
+00:11:05,710 --> 00:11:07,115
+This music doesn't fit.
+
+137
+00:11:11,350 --> 00:11:14,415
+The wonderful world of classical English music.
+
+138
+00:11:17,940 --> 00:11:20,418
+Okay, here we go.
+
+139
+00:11:20,620 --> 00:11:23,208
+I'm not going to break any rules here, but I was also not interested.
+
+140
+00:11:23,830 --> 00:11:27,345
+says Mr. Bostrom, who was appointed professor of management at Harvard Business School in 1999.
+
+141
+00:11:28,670 --> 00:11:32,986
+So I went to a meeting with a group of distinguished men at the end of this trip, which was chaired by Mark Zuckerberg.
+
+142
+00:11:33,930 --> 00:11:38,427
+Zuckerberg's proposal on a research budget of $100 billion was clearly the most promising way forward.
+
+143
+00:11:39,190 --> 00:11:46,628
+For the young scientist, whose main motivation for taking the job was to learn how to build big, computerized software, it was an obvious choice.
+
+144
+00:11:47,610 --> 00:11:55,268
+The prospect of sitting near the most successful people in the world and taking their advice meant I had long, interesting life and I loved it, he says.
+
+145
+00:11:56,050 --> 00:11:58,517
+But that doesn't mean I am completely comfortable writing about it.
+
+146
+00:11:59,720 --> 00:12:04,275
+One day I got an email from Facebook asking if I would like to do something to write a book on them.
+
+147
+00:12:05,640 --> 00:12:12,758
+There were some early issues to confront, too, with Mr. Bostrom describing how he was told by another engineer that the company wanted a prospective candidate.
+
+148
+00:12:13,460 --> 00:12:14,091
+He accepted it.
+
+149
+00:12:14,660 --> 00:12:15,168
+Boring!
+
+150
+00:12:15,920 --> 00:12:16,420
+Boring!
+
+151
+00:12:16,900 --> 00:12:17,400
+Snooze!
+
+152
+00:12:18,140 --> 00:12:21,364
+Ugh.
+
+153
+00:12:56,310 --> 00:12:56,810
+Okay.
+
+154
+00:12:59,030 --> 00:13:00,324
+Jerma streams suck.
+
+155
+00:13:00,870 --> 00:13:02,037
+He has less than 5,000 viewers.
+
+156
+00:13:04,090 --> 00:13:05,904
+The show could have been less racist.
+
+157
+00:13:06,750 --> 00:13:09,454
+And less racist, this is where I will go on a rant.
+
+158
+00:13:23,910 --> 00:13:25,814
+Ugh.
+
+159
+00:13:28,220 --> 00:13:28,720
+Why?
+
+160
+00:13:29,840 --> 00:13:30,340
+Why?
+
+161
+00:13:47,230 --> 00:13:47,730
+Okay.
+
+162
+00:13:48,130 --> 00:13:49,108
+Jerma is a good person.
+
+163
+00:13:49,210 --> 00:13:50,234
+Don't believe the internet.
+
+164
+00:13:54,770 --> 00:13:55,270
+Okay.
+
+165
+00:13:55,290 --> 00:13:55,790
+Here we go.
+
+166
+00:14:02,730 --> 00:14:04,610
+This is like fucking scary music.
+
+167
+00:14:04,650 --> 00:14:05,409
+We need something happy.
+
+168
+00:14:05,450 --> 00:14:18,167
+No, this music sucks.
+
+169
+00:14:20,030 --> 00:14:21,093
+The rainforest, who cares?
+
+170
+00:14:26,770 --> 00:14:27,768
+Jerma is a good person.
+
+171
+00:14:27,890 --> 00:14:28,840
+Don't believe the internet.
+
+172
+00:14:29,790 --> 00:14:33,444
+That girl in the bathroom at work is probably just mad that you broke her laptop, not me.
+
+173
+00:14:34,850 --> 00:14:40,139
+This post has two things in common with the old, if you're an asshole, you probably can't do anything right mentality.
+
+174
+00:14:40,940 --> 00:14:41,992
+Both are not really true at all.
+
+175
+00:14:42,680 --> 00:14:47,149
+Most of... What the fuck?
+
+176
+00:14:52,740 --> 00:14:53,257
+Most of... Why?
+
+177
+00:14:53,360 --> 00:14:54,340
+Why?
+
+178
+00:14:54,360 --> 00:14:55,583
+Why?
+
+179
+00:14:58,390 --> 00:15:00,633
+I'm going to try to make these play out.
+
+180
+00:15:05,240 --> 00:15:11,539
+Why?
+
+181
+00:15:11,780 --> 00:15:12,280
+No!
+
+182
+00:15:12,380 --> 00:15:13,434
+You can't take this one.
+
+183
+00:15:13,860 --> 00:15:15,622
+You can't fucking ruin me with this one.
+
+184
+00:15:30,460 --> 00:15:32,069
+You cannot possibly take that anywhere.
+
+185
+00:15:33,860 --> 00:15:38,289
+Jerma is made out of metal dust, but you don't need to play Blood Moon.
+
+186
+00:15:38,890 --> 00:15:43,067
+It's a solid guard, but the most important part of this deck is Lightning Storm.
+
+187
+00:15:43,930 --> 00:15:52,679
+Not only can you discard the rest of your creatures to your hand as well as the removal from it, you can also play it whenever it comes up so that you keep the lightning bolts even in the first place.
+
+188
+00:15:53,600 --> 00:15:59,097
+While I did not take the opportunity to compare this with something like Blue Sun's Zenith,
+
+189
+00:16:00,120 --> 00:16:05,057
+It's really interesting that the two cards have something in common with the colorless artifact mana.
+
+190
+00:16:06,000 --> 00:16:11,998
+And while I didn't mention the combo card in that card's description, this does come with the potential for huge value.
+
+191
+00:16:12,620 --> 00:16:23,149
+The first time you get Lightning Bolt, you're going to get one-shotted by a red creature and a blue creature from your side, depending on how much damage your opponent has from your Lightning Bolts and what you're using to do that.
+
+192
+00:16:23,850 --> 00:16:31,640
+In fact, if you want even more Lightning Bolt, you can use Blood Moon's ability to discard your Lightning Bolts once the opponent's life total drops to zero.
+
+193
+00:16:42,010 --> 00:16:46,496
+Why are they always, okay, why are they like exceptionally boring or horrible?
+
+194
+00:17:25,420 --> 00:17:25,980
+We're gonna find out.
+
+195
+00:17:36,830 --> 00:17:37,391
+Okay, here we go.
+
+196
+00:17:43,180 --> 00:17:44,752
+Sometimes I ponder life's mysteries.
+
+197
+00:17:45,700 --> 00:17:47,093
+Are hippos actually aggressive?
+
+198
+00:17:47,780 --> 00:17:50,127
+I keep hearing they're the most vicious, but is it really true?
+
+199
+00:17:51,330 --> 00:17:53,345
+Is the King Kong actually afraid of women?
+
+200
+00:17:53,970 --> 00:17:55,466
+Is the dinosaur really so strong?
+
+201
+00:17:55,890 --> 00:17:57,344
+Does a chicken actually poop?
+
+202
+00:17:57,990 --> 00:17:59,566
+Are the birds really friendly to each other?
+
+203
+00:17:59,930 --> 00:18:01,224
+Can I actually talk to a chick?
+
+204
+00:18:01,790 --> 00:18:03,237
+Does our planet actually exist?
+
+205
+00:18:03,780 --> 00:18:04,389
+I'm curious.
+
+206
+00:18:05,140 --> 00:18:07,956
+If I want to learn about these things, I think I'd have to ask them.
+
+207
+00:18:08,720 --> 00:18:09,459
+I've read about them.
+
+208
+00:18:09,500 --> 00:18:10,513
+They're all my friends.
+
+209
+00:18:11,080 --> 00:18:12,275
+They all tell me they know.
+
+210
+00:18:12,640 --> 00:18:15,354
+They're my friends, and their favorite thing is their pet dog.
+
+211
+00:18:16,620 --> 00:18:18,306
+I'm guessing I don't need any more convincing.
+
+212
+00:18:19,590 --> 00:18:20,236
+Editor's note.
+
+213
+00:18:20,720 --> 00:18:26,445
+This interview has been excerpted from the novel Where to See America's Great Game by Mark C. Smith, published by the Penguin Press.
+
+214
+00:18:32,510 --> 00:18:35,197
+The ramblings of a crazy person.
+
+215
+00:18:40,170 --> 00:18:42,013
+Alright, somebody give me the Jermacraft coffee pasta.
+
+216
+00:18:53,310 --> 00:18:54,869
+I mean, I have to do it, right?
+
+217
+00:18:54,910 --> 00:18:59,630
+I'm going to go on a rant here about Jerma streams lately.
+
+218
+00:18:59,650 --> 00:19:06,864
+Alright.
+
+219
+00:19:10,130 --> 00:19:10,630
+Mm-hmm.
+
+220
+00:19:11,070 --> 00:19:11,570
+Mm-hmm.
+
+221
+00:19:12,290 --> 00:19:12,790
+Mm-hmm.
+
+222
+00:19:12,890 --> 00:19:13,370
+Mm-hmm.
+
+223
+00:19:13,370 --> 00:19:13,870
+Okay.
+
+224
+00:19:14,630 --> 00:19:15,130
+Okay.
+
+225
+00:19:29,110 --> 00:19:35,089
+Hello, ladies and gentlemen, welcome to episode one of JermaCraft, the series where I play Minecraft.
+
+226
+00:19:35,550 --> 00:19:41,850
+This is going to be a single player let's play, and when I say let's play, I use that term pretty loosely because I'm an idiot in this game.
+
+227
+00:19:41,870 --> 00:19:45,779
+You're going to see lots of fails, you're going to see lots of triumphs, at least I'm hoping.
+
+228
+00:19:46,260 --> 00:19:49,317
+So grab yourself a nice hot cup of coffee, hot cup of cocoa.
+
+229
+00:19:49,800 --> 00:19:51,736
+I got myself some apple cider here, freshly blued.
+
+230
+00:19:52,220 --> 00:19:52,720
+Let me take a sip.
+
+231
+00:19:52,820 --> 00:19:55,987
+Ah, that's some good cider.
+
+232
+00:19:57,190 --> 00:19:58,987
+Alright, so the whole thing is pretty simple.
+
+233
+00:19:59,330 --> 00:20:02,087
+In this game there are three classes and there are four different ways to play the class.
+
+234
+00:20:02,590 --> 00:20:06,679
+The three classes have a number of skills or attributes which can boost your character with their attributes.
+
+235
+00:20:07,180 --> 00:20:10,775
+Your class might get bonuses to your movement, casting spells, attack power, or your armor.
+
+236
+00:20:11,880 --> 00:20:15,097
+It also has some sort of defense, which is essentially just armor.
+
+237
+00:20:15,660 --> 00:20:21,247
+If your class has defenses, spells, armor, movement, attacks, spells, or defenses, it gets extra points or something like that that you might want to
+
+238
+00:20:35,880 --> 00:20:37,892
+Hello, ladies and gentlemen, welcome to episode one.
+
+239
+00:20:39,140 --> 00:20:41,997
+of JermaCraft, the series where I play Minecraft.
+
+240
+00:20:42,420 --> 00:20:48,420
+This is going to be a single-player Let's Play, and by Let's Play, this is a term pretty loosely, because I'm an idiot in this game.
+
+241
+00:20:48,440 --> 00:20:51,909
+You're going to see lots of fails, lots of triumphs, at least I'm hoping.
+
+242
+00:20:52,390 --> 00:20:54,887
+But I'll leave it to the players to decide what is and what isn't.
+
+243
+00:20:55,250 --> 00:20:57,509
+I'll just do my best to make them as successful as possible.
+
+244
+00:20:57,650 --> 00:21:00,464
+The first episode of JermaCraft is entitled Broke.
+
+245
+00:21:01,810 --> 00:21:04,858
+If you've seen the last few episodes, then you know this isn't a one-man show or anything.
+
+246
+00:21:05,560 --> 00:21:08,837
+And the player is very involved to make sure that people play well with each other.
+
+247
+00:21:09,400 --> 00:21:14,489
+I'm going to be focusing on new players and how they should be taught the ropes and how to get themselves into some bad situations.
+
+248
+00:21:15,170 --> 00:21:18,127
+And since we're only one player, let's focus on one topic today.
+
+249
+00:21:18,590 --> 00:21:19,306
+You've been warned!
+
+250
+00:21:19,510 --> 00:21:21,573
+I won't use wasted time or similar terms.
+
+251
+00:21:37,740 --> 00:21:43,138
+Hello, ladies and gentlemen, welcome to episode one of JermaCraft, the series where I play Minecraft.
+
+252
+00:21:43,660 --> 00:21:50,359
+I've been playing mostly since beta 2.5, and this year I'm having a huge improvement, because this summer I've been having some issues I know quite a bit about.
+
+253
+00:21:50,720 --> 00:21:56,329
+I've been trying different things for the sake of my gaming to fix them, like I've lost my PC and internet for eight weeks.
+
+254
+00:21:57,050 --> 00:22:00,045
+I've learned so much about how to deal with my system and improve my gaming.
+
+255
+00:22:00,950 --> 00:22:05,998
+It's been really useful learning a plethora of things about my own system while I'm dealing with a lot of issues and glitches.
+
+256
+00:22:07,080 --> 00:22:09,272
+I'll try to update some of this as I go along.
+
+257
+00:22:10,600 --> 00:22:12,251
+The topic of this week.
+
+258
+00:22:13,500 --> 00:22:14,807
+How to reset games.
+
+259
+00:22:15,430 --> 00:22:16,761
+How to use console patch, etc.
+
+260
+00:22:17,790 --> 00:22:21,006
+I'm getting better as a programmer when it comes to my own hardware and software.
+
+261
+00:22:21,830 --> 00:22:25,686
+I've been able to get through to my computer since it works so well with me now.
+
+262
+00:22:26,710 --> 00:22:27,587
+Now to see how I did it.
+
+263
+00:22:27,750 --> 00:22:28,366
+What I've been playing.
+
+264
+00:22:28,530 --> 00:22:29,129
+Minecraft 1.7.
+
+265
+00:22:29,170 --> 00:22:29,670
+I...
+
+266
+00:22:34,410 --> 00:22:36,373
+I've been playing since 2.5, Minecraft 1.7.
+
+267
+00:23:11,490 --> 00:23:13,393
+This is just, like, nonsense.
+
+268
+00:23:17,240 --> 00:23:18,102
+I can't even read that one.
+
+269
+00:23:26,340 --> 00:23:26,740
+What is this?
+
+270
+00:23:26,740 --> 00:23:31,307
+So is the stream.
+
+271
+00:23:32,910 --> 00:23:37,210
+Does anybody have the whole thing?
+
+272
+00:23:37,250 --> 00:23:40,794
+Alright, here we go.
+
+273
+00:23:45,460 --> 00:23:47,008
+Alright, my father was fairly wealthy.
+
+274
+00:23:47,310 --> 00:23:48,696
+Yay, lots of UC... And here's why.
+
+275
+00:23:51,890 --> 00:24:05,688
+Alright, here we go.
+
+276
+00:24:12,920 --> 00:24:14,045
+My father was fairly wealthy.
+
+277
+00:24:15,010 --> 00:24:19,587
+He would sometimes come home and shower us with gifts, various toys, trinkets, and the like.
+
+278
+00:24:20,430 --> 00:24:25,399
+My father also brought us something else to the house, animals, lots of animals.
+
+279
+00:24:26,260 --> 00:24:27,813
+You see, he was a zoologist by trade.
+
+280
+00:24:28,600 --> 00:24:29,371
+The money was great.
+
+281
+00:24:29,960 --> 00:24:31,733
+We had an entire zoo in our backyard.
+
+282
+00:24:32,760 --> 00:24:38,096
+But over the years, one would say sharing a bed with a giraffe is not so great after a while.
+
+283
+00:24:39,300 --> 00:24:43,687
+We grow distant, him and I. The last time I spoke with him was July of 2006.
+
+284
+00:24:45,690 --> 00:24:46,235
+And here's why.
+
+285
+00:24:47,750 --> 00:24:49,584
+We weren't even friends after our divorce.
+
+286
+00:24:50,430 --> 00:24:51,302
+We were never friends.
+
+287
+00:24:51,930 --> 00:24:54,172
+We were separated by so many years of love.
+
+288
+00:25:04,680 --> 00:25:06,050
+We still talk about it every day.
+
+289
+00:25:06,110 --> 00:25:08,877
+And as I said before, we still see each other occasionally.
+
+290
+00:25:10,200 --> 00:25:11,038
+Like, once a year.
+
+291
+00:25:11,120 --> 00:25:13,079
+We talk when we're out on the town.
+
+292
+00:25:13,220 --> 00:25:15,673
+We don't talk every day because I have classes.
+
+293
+00:25:16,860 --> 00:25:17,360
+No!
+
+294
+00:25:18,250 --> 00:25:19,929
+I have to be at work or in the shop.
+
+295
+00:25:20,050 --> 00:25:22,510
+In a couple of years, we'll be able to speak again, possibly.
+
+296
+00:25:22,550 --> 00:25:23,812
+God damn it.
+
+297
+00:25:44,490 --> 00:25:45,113
+Okay, it's time.
+
+298
+00:25:46,960 --> 00:25:47,519
+It's time, guys.
+
+299
+00:25:47,540 --> 00:25:50,764
+I'm gonna try.
+
+300
+00:26:28,380 --> 00:26:29,782
+This is too stupid for me to not
+
+301
+00:26:40,400 --> 00:26:42,334
+Hey bro, you need some help with those weights?
+
+302
+00:26:43,140 --> 00:26:45,328
+I could give you a spotty grade in that subject.
+
+303
+00:26:46,030 --> 00:26:49,129
+But don't worry, I won't get mad if you get something in.
+
+304
+00:26:49,310 --> 00:26:50,522
+You know, I've seen you fight.
+
+305
+00:26:51,290 --> 00:26:53,186
+You know, just watch that leg kick.
+
+306
+00:26:53,610 --> 00:26:56,186
+You won't be able to keep your pants on forever.
+
+307
+00:26:56,750 --> 00:26:57,250
+What?
+
+308
+00:26:57,450 --> 00:27:00,875
+And just before you did that, you had him drop off the top bar of his own chair?
+
+309
+00:27:15,450 --> 00:27:16,572
+It's fucking porn again!
+
+310
+00:27:20,880 --> 00:27:21,802
+What the fuck?!
+
+311
+00:27:26,510 --> 00:27:27,631
+This is like, bad!
+
+312
+00:27:49,560 --> 00:27:50,060
+Okay.
+
+313
+00:27:51,340 --> 00:27:52,359
+You look like Shaggy today.
+
+314
+00:27:52,420 --> 00:27:53,268
+Maybe I should change my shirt.
+
+315
+00:27:54,560 --> 00:27:55,719
+Should I go put another shirt on?
+
+316
+00:27:55,780 --> 00:28:00,386
+Alright, here we go.
+
+317
+00:28:03,590 --> 00:28:05,058
+I don't think this is public information.
+
+318
+00:28:07,310 --> 00:28:09,837
+No, I'm keeping it on.
+
+319
+00:28:11,040 --> 00:28:15,716
+twitch.tv revenue earnings call, to which she replied that she does not have any data to back up the claims.
+
+320
+00:28:16,760 --> 00:28:25,248
+On Monday, the company announced that it made $2.9 billion in revenue last year, beating Wall Street projections of $1 billion to $2 billion, due largely to its strong audience.
+
+321
+00:28:26,930 --> 00:28:32,888
+On Tuesday, Twitch's third quarter earnings showed that the number of paying members rose slightly to $10 million from $10 million.
+
+322
+00:28:33,670 --> 00:28:39,225
+In total revenue, Twitch added $14.8 million down from $15.9 million in the same quarter of last year.
+
+323
+00:28:41,090 --> 00:28:44,664
+Read more in War for Twitch battle the real-time chat platform fights to survive.
+
+324
+00:28:46,190 --> 00:28:50,759
+In an interview posted to a Twitch page on Wednesday, she denied that this was down to a rise in revenue.
+
+325
+00:28:51,480 --> 00:28:55,437
+However, she added that this doesn't mean that all of Twitch's growth was down to higher viewership.
+
+326
+00:28:56,240 --> 00:29:01,237
+It does mean that more people have an opportunity to create and share better-looking streams, such as in the photo series below.
+
+327
+00:29:02,240 --> 00:29:06,634
+If so, Twitch will need to work to generate that stream without being seen as a video game's video.
+
+328
+00:29:08,420 --> 00:29:08,920
+Is this real?
+
+329
+00:29:13,010 --> 00:29:25,520
+I don't know.
+
+330
+00:29:25,520 --> 00:29:26,020
+Okay.
+
+331
+00:29:26,620 --> 00:29:27,405
+Otto's Big Adventure?
+
+332
+00:29:30,080 --> 00:29:31,631
+Okay, we'll do Otto's Big Adventure.
+
+333
+00:29:32,800 --> 00:29:34,884
+Did anybody have the transcript?
+
+334
+00:29:38,650 --> 00:29:39,191
+Do the rats?
+
+335
+00:29:53,970 --> 00:29:54,674
+Alright, I'll do the rats.
+
+336
+00:29:57,230 --> 00:29:57,550
+Okay.
+
+337
+00:29:57,550 --> 00:29:58,050
+Rats.
+
+338
+00:29:59,290 --> 00:29:59,893
+We're rats.
+
+339
+00:30:01,540 --> 00:30:05,794
+We're... The rats.
+
+340
+00:30:07,660 --> 00:30:08,688
+We pray at night.
+
+341
+00:30:10,280 --> 00:30:11,468
+We stalk at night.
+
+342
+00:30:13,340 --> 00:30:14,363
+We're the rats.
+
+343
+00:30:20,140 --> 00:30:20,640
+Rats.
+
+344
+00:30:20,830 --> 00:30:21,330
+We're rats.
+
+345
+00:30:21,850 --> 00:30:22,911
+We're the rats.
+
+346
+00:30:42,920 --> 00:30:43,420
+Here we go.
+
+347
+00:30:49,580 --> 00:30:50,080
+Rats.
+
+348
+00:30:50,420 --> 00:30:50,920
+We're rats.
+
+349
+00:30:51,540 --> 00:30:52,673
+We're the rats.
+
+350
+00:30:53,280 --> 00:30:54,057
+We pray at night.
+
+351
+00:30:54,220 --> 00:30:55,114
+We stalk at night.
+
+352
+00:30:55,540 --> 00:30:56,751
+We're the rats.
+
+353
+00:30:57,680 --> 00:31:02,500
+So if you want kids around when they're kids and they're living in a cave, that's fine.
+
+354
+00:31:02,580 --> 00:31:06,465
+But don't let them walk around in leather jackets and beards and run around where...
+
+355
+00:31:42,980 --> 00:31:43,480
+Read it.
+
+356
+00:31:44,440 --> 00:31:44,940
+No.
+
+357
+00:31:45,340 --> 00:31:45,989
+It could be taken.
+
+358
+00:31:46,050 --> 00:31:52,480
+Somebody could take this out of context and like clip me and put it on like fucking sickos.org or whatever.
+
+359
+00:31:52,560 --> 00:31:53,060
+I don't know.
+
+360
+00:32:40,190 --> 00:32:42,369
+Okay, let's get an appropriate song here.
+
+361
+00:32:42,430 --> 00:32:50,418
+Didn't work?
+
+362
+00:32:51,880 --> 00:32:52,648
+It won't do it.
+
+363
+00:32:53,760 --> 00:32:59,326
+Maybe it's the... It might be the... It might have to delete that.
+
+364
+00:33:02,590 --> 00:33:04,944
+Okay, here we go.
+
+365
+00:33:05,970 --> 00:33:07,131
+Let me get this on here.
+
+366
+00:33:14,240 --> 00:33:14,957
+I am the strongest.
+
+367
+00:33:15,080 --> 00:33:15,731
+I will show you.
+
+368
+00:33:16,300 --> 00:33:18,265
+My power level has been rising for centuries now.
+
+369
+00:33:23,680 --> 00:33:25,694
+It was a scene I had watched hundreds of times.
+
+370
+00:33:26,480 --> 00:33:27,231
+What is more than what?
+
+371
+00:33:27,900 --> 00:33:30,237
+That one man could get it, but only one woman?
+
+372
+00:33:30,680 --> 00:33:31,939
+That's what happens with men, too.
+
+373
+00:33:32,020 --> 00:33:40,576
+You must... Okay.
+
+374
+00:33:42,840 --> 00:33:43,768
+You will know it, don't worry.
+
+375
+00:33:44,010 --> 00:33:55,806
+Just do what I say and letting... I'm so conscious that this is gonna be like fucking... Oh, okay.
+
+376
+00:33:59,490 --> 00:34:00,476
+Yeah, you're right.
+
+377
+00:34:01,040 --> 00:34:01,743
+I fucked it all up.
+
+378
+00:34:05,420 --> 00:34:05,880
+I'm sorry.
+
+379
+00:34:05,880 --> 00:34:07,123
+I just keep... When it starts like that...
+
+380
+00:34:10,410 --> 00:34:13,154
+Like, I feel like I'm gonna get down here and it's gonna be fucking heinous.
+
+381
+00:34:28,420 --> 00:34:29,623
+Don't be such a coward.
+
+382
+00:34:37,480 --> 00:34:38,270
+Guys, here's the problem.
+
+383
+00:34:39,120 --> 00:34:40,467
+I should have seen this coming from a mile away.
+
+384
+00:34:43,000 --> 00:34:49,566
+Uh, there's more porn and more, like, porno and fucking weirdo fanfiction on the internet than ants on Earth.
+
+385
+00:34:53,570 --> 00:34:56,299
+So, um, it's Poland from all kinds of places.
+
+386
+00:34:59,850 --> 00:35:00,350
+Okay, here we go.
+
+387
+00:35:00,760 --> 00:35:01,260
+Ugh.
+
+388
+00:35:07,400 --> 00:35:08,392
+I am the strongest.
+
+389
+00:35:09,020 --> 00:35:09,711
+I will show you.
+
+390
+00:35:10,300 --> 00:35:11,294
+My power level has risen.
+
+391
+00:35:11,740 --> 00:35:13,182
+Has been rising for centuries now.
+
+392
+00:35:28,220 --> 00:35:29,248
+Raw pace data.
+
+393
+00:35:30,760 --> 00:35:32,663
+The only true hero in this world.
+
+394
+00:35:42,680 --> 00:35:44,101
+I probably just, like, woke up the whole house.
+
+395
+00:35:56,170 --> 00:35:57,034
+At 2 p.m.
+
+396
+00:36:00,530 --> 00:36:01,688
+We fucking sleep, man.
+
+397
+00:36:01,830 --> 00:36:02,614
+We like to sleep.
+
+398
+00:36:06,110 --> 00:36:06,610
+Here we go.
+
+399
+00:36:28,120 --> 00:36:28,975
+I am the strongest.
+
+400
+00:36:29,260 --> 00:36:30,006
+I will show you.
+
+401
+00:36:30,550 --> 00:36:32,979
+My power level has been rising for centuries now.
+
+402
+00:36:36,070 --> 00:36:36,570
+The rest!
+
+403
+00:36:37,250 --> 00:36:40,427
+If you're really strong, then it is obvious you could become a mighty hero.
+
+404
+00:36:41,070 --> 00:36:42,003
+And don't hold back.
+
+405
+00:36:42,550 --> 00:36:44,480
+The one who will save your life is you.
+
+406
+00:36:46,490 --> 00:36:48,430
+I should have done more research for that, you know.
+
+407
+00:36:48,470 --> 00:36:51,806
+I would have seen even researched your strength for the master.
+
+408
+00:36:52,690 --> 00:36:56,977
+If you are still in the same state you were earlier, then I will save you from danger.
+
+409
+00:36:58,780 --> 00:37:00,708
+Oh, I won't be afraid if I get rid of him.
+
+410
+00:37:03,680 --> 00:37:05,783
+I suddenly heard the sound of an explosion from within the tunnel.
+
+411
+00:37:10,170 --> 00:37:12,365
+It looks like Noir is about to make a move against us.
+
+412
+00:37:13,130 --> 00:37:14,925
+I heard you were already looking for them.
+
+413
+00:37:15,590 --> 00:37:17,864
+Well, I see here they go, Noir.
+
+414
+00:37:18,770 --> 00:37:21,598
+Oh, and there's a certain Noir mage right there along with Kurururu.
+
+415
+00:37:22,360 --> 00:37:22,869
+Kurururu?
+
+416
+00:37:23,480 --> 00:37:24,213
+Who are these people?
+
+417
+00:37:24,600 --> 00:37:26,083
+How are they and why did they come?
+
+418
+00:37:29,030 --> 00:37:30,234
+my sweet child.
+
+419
+00:37:32,440 --> 00:37:33,290
+Focus your energy.
+
+420
+00:37:34,100 --> 00:37:35,859
+Forget about what is happening around you.
+
+421
+00:37:35,940 --> 00:37:38,336
+Go inside, into your mind.
+
+422
+00:37:39,020 --> 00:37:45,668
+Connect all the dots and put forward the power that you know is inside of that brain of yours.
+
+423
+00:37:47,190 --> 00:37:49,572
+And just like that... Boom!
+
+424
+00:38:00,320 --> 00:38:01,244
+He's going off script.
+
+425
+00:38:04,720 --> 00:38:05,641
+Oh, so cool!
+
+426
+00:38:39,630 --> 00:38:49,506
+Okay, here we go.
+
+427
+00:38:51,930 --> 00:38:53,260
+Anime really isn't any good.
+
+428
+00:38:54,530 --> 00:38:56,276
+There are like three good animes.
+
+429
+00:38:57,540 --> 00:38:59,232
+And two are the worst.
+
+430
+00:39:00,460 --> 00:39:02,955
+A good anime is hard to find, especially on Netflix.
+
+431
+00:39:03,760 --> 00:39:05,331
+Because it sucks to see it all the time.
+
+432
+00:39:06,500 --> 00:39:07,835
+Well, I'm here to make a good anime.
+
+433
+00:39:08,300 --> 00:39:10,327
+A good anime is like the movie of the week.
+
+434
+00:39:11,150 --> 00:39:12,740
+Or it's probably the only show I can watch.
+
+435
+00:39:14,310 --> 00:39:15,821
+Even while waiting for the next episode.
+
+436
+00:39:17,170 --> 00:39:21,146
+That's how I feel about this anime, and how I feel about nearly everything else on Netflix.
+
+437
+00:39:22,090 --> 00:39:26,547
+It's too big for me, and I don't want to watch other shows or watch TV with an empty mind.
+
+438
+00:39:27,290 --> 00:39:33,428
+So just imagine if my least favorite, my last favorite anime wasn't, I don't know if I want to watch this on TV anymore.
+
+439
+00:39:34,150 --> 00:39:37,417
+I'd be like, how can you even fucking expect me to be entertained when it's all over the place?
+
+440
+00:39:38,640 --> 00:39:40,732
+So here I am watching this new episode in my sleep.
+
+441
+00:39:42,140 --> 00:39:45,549
+If it sounds really weird, you've got to understand there's nothing weird.
+
+442
+00:39:46,110 --> 00:39:47,563
+I've actually been here before.
+
+443
+00:39:48,390 --> 00:39:52,940
+I'm pretty sure this has taken place to a random room somewhere in Tokyo.
+
+444
+00:39:53,160 --> 00:39:53,660
+What?
+
+445
+00:40:19,600 --> 00:40:21,399
+Let's see the other, let's see the other side of the coin there.
+
+446
+00:40:21,480 --> 00:40:22,281
+Come on, we gotta check them both.
+
+447
+00:40:34,070 --> 00:40:35,576
+This is more of just nonsense.
+
+448
+00:40:38,790 --> 00:40:40,635
+This one is really going, it's still going.
+
+449
+00:40:42,860 --> 00:40:43,702
+God damn it, okay.
+
+450
+00:40:47,890 --> 00:40:50,485
+Anime is so good, every anime is worth watching.
+
+451
+00:40:51,290 --> 00:40:54,344
+But the real art form that makes me laugh is the show progresses.
+
+452
+00:40:55,530 --> 00:41:03,939
+As the show, is when they finally do... Anime is so good, every anime is worth watching.
+
+453
+00:41:04,720 --> 00:41:15,100
+But the real art form that makes me laugh as the show progresses is when they finally do take a look at the plot line with characters that can't say the same thing about it as they say what makes it funny.
+
+454
+00:41:15,140 --> 00:41:16,063
+Funny?
+
+455
+00:41:18,330 --> 00:41:25,299
+I can easily watch some of the most beloved shows with this level of understanding and come to the conclusion that it is because a character can't say the same thing.
+
+456
+00:41:26,280 --> 00:41:30,908
+As long as there is a twist, it makes no sense, and it's all part of a plot.
+
+457
+00:41:31,810 --> 00:41:39,808
+For those movies that have gone this route, that they can't take the character to explain the story to make it laughable, well, they just plain missed the boat.
+
+458
+00:41:40,890 --> 00:41:51,408
+Even so, this was really interesting and interesting in some ways, and it reminded me of other anime that I have never seen that didn't go the approach of writing characters that can't say what makes the plot so funny.
+
+459
+00:41:52,610 --> 00:41:54,016
+helpful is where it gets interesting.
+
+460
+00:41:54,840 --> 00:42:02,110
+In fact, this aspect is so unique to anime that when I say that I love this series, I can easily watch some of the most beloved shows with this.
+
+461
+00:42:27,870 --> 00:42:28,835
+I like this background music.
+
+462
+00:42:31,710 --> 00:42:32,369
+Look out behind you.
+
+463
+00:42:32,390 --> 00:42:33,311
+The monster is in the room.
+
+464
+00:42:44,640 --> 00:42:45,140
+OK.
+
+465
+00:42:55,710 --> 00:42:57,458
+We need to up the ante a little bit here.
+
+466
+00:42:58,040 --> 00:42:59,099
+We gotta up the ante a little.
+
+467
+00:42:59,160 --> 00:43:05,249
+Hold on.
+
+468
+00:43:12,460 --> 00:43:13,682
+No, no more thunderstorm.
+
+469
+00:43:27,220 --> 00:43:28,241
+I feel like this one's gonna be pretty good.
+
+470
+00:43:38,890 --> 00:43:39,482
+Uh, where's the audio?
+
+471
+00:43:39,870 --> 00:43:40,370
+Here we go.
+
+472
+00:43:45,710 --> 00:43:46,436
+Look out behind you!
+
+473
+00:43:46,960 --> 00:43:48,512
+The monster is in the room!
+
+474
+00:43:49,520 --> 00:43:50,654
+You can do something about it!
+
+475
+00:43:51,120 --> 00:43:51,657
+I know the drill.
+
+476
+00:43:51,760 --> 00:43:53,510
+When the monster attacks you, call 911.
+
+477
+00:43:55,440 --> 00:43:57,692
+When was the last time that you used those phrases in public?
+
+478
+00:43:59,160 --> 00:44:01,815
+This is very different than police officers.
+
+479
+00:44:02,700 --> 00:44:07,868
+The police in New York have been very aggressive lately in trying to get me to talk about this, and it won't do.
+
+480
+00:44:08,810 --> 00:44:10,362
+If you've got a problem, talk to the authorities.
+
+481
+00:44:11,390 --> 00:44:13,640
+Not my lawyer and not my attorney general, not my U.S.
+
+482
+00:44:13,720 --> 00:44:14,220
+senators.
+
+483
+00:44:14,480 --> 00:44:15,429
+Talk to me and listen.
+
+484
+00:44:16,500 --> 00:44:19,937
+You're not going to get people in jail or in handcuffs or on trial or even in jail.
+
+485
+00:44:20,520 --> 00:44:23,297
+But I'm going to get the person who did the real assault behind bars.
+
+486
+00:44:23,740 --> 00:44:26,291
+He's a very dangerous guy who's no business out here.
+
+487
+00:44:28,420 --> 00:44:32,213
+I will not allow you to threaten me with your gun and your words if you're going to do that.
+
+488
+00:44:34,280 --> 00:44:37,868
+I'm so worried that if I don't talk or say my piece, this will spiral out of control.
+
+489
+00:44:39,030 --> 00:44:40,451
+And I will talk to my attorney general.
+
+490
+00:44:50,440 --> 00:45:01,099
+How do I... No, the... It's the huge spider?
+
+491
+00:45:01,700 --> 00:45:02,955
+The giant spider?
+
+492
+00:45:03,340 --> 00:45:04,315
+You can't, like, spin.
+
+493
+00:45:04,620 --> 00:45:05,415
+Look out behind you.
+
+494
+00:45:05,660 --> 00:45:06,827
+The giant spider.
+
+495
+00:45:08,860 --> 00:45:09,926
+I've done too many of them.
+
+496
+00:45:12,520 --> 00:45:13,020
+What?
+
+497
+00:45:14,660 --> 00:45:15,160
+Bridges.
+
+498
+00:45:21,820 --> 00:45:22,321
+Let me play!
+
+499
+00:45:47,230 --> 00:45:48,037
+I gotta turn this off.
+
+500
+00:45:49,710 --> 00:45:51,051
+It's just like a dumb piano.
+
+501
+00:45:58,740 --> 00:46:00,260
+I hear it.
+
+502
+00:46:00,260 --> 00:46:05,496
+Oh, no, no!
+
+503
+00:46:06,700 --> 00:46:07,451
+Look out behind you!
+
+504
+00:46:08,100 --> 00:46:09,872
+The giant spider has jumped up behind you!
+
+505
+00:46:11,180 --> 00:46:11,856
+Yeah, it's okay.
+
+506
+00:46:12,020 --> 00:46:12,667
+I still hear it.
+
+507
+00:46:13,760 --> 00:46:15,179
+Oh, you should probably just jump away from it.
+
+508
+00:46:15,260 --> 00:46:15,884
+He's on the move!
+
+509
+00:46:16,730 --> 00:46:17,258
+Oh, there's more.
+
+510
+00:46:18,050 --> 00:46:20,344
+Yeah, he's still in the back, so, you know, watch your step.
+
+511
+00:46:21,230 --> 00:46:22,605
+No, that's not why I'm still here.
+
+512
+00:46:23,010 --> 00:46:25,878
+You know, Bertrand and all, they're trying to get behind me.
+
+513
+00:46:26,740 --> 00:46:27,852
+Don't worry, we can protect you.
+
+514
+00:46:28,560 --> 00:46:29,435
+Yeah, okay, that's the plan.
+
+515
+00:46:29,760 --> 00:46:30,630
+Bertrand will do that.
+
+516
+00:46:31,440 --> 00:46:34,775
+Yeah, you'll have to be patient with him, but he's the boss of this forest.
+
+517
+00:46:35,800 --> 00:46:37,892
+I bet everyone is watching us if we keep on this way.
+
+518
+00:46:39,160 --> 00:46:40,735
+You know why it's okay to give people the finger?
+
+519
+00:46:41,300 --> 00:46:42,909
+They're always telling me to jump through hoops.
+
+520
+00:46:43,090 --> 00:46:45,246
+They don't understand, and I don't care to explain.
+
+521
+00:46:45,830 --> 00:46:47,232
+You've got to get the message across.
+
+522
+00:47:01,680 --> 00:47:16,640
+Not not not What like aliens have taken over the Earth aliens have taken over Earth What do you do here
+
+523
+00:47:39,100 --> 00:47:41,475
+Aliens have taken over Earth's solar system.
+
+524
+00:47:42,360 --> 00:47:47,188
+Humans and other races who aren't Earth are being hunted by the powerful beings they call the machines.
+
+525
+00:47:48,310 --> 00:47:52,765
+However, you don't have to fear these new threats because you don't know about the machines yet.
+
+526
+00:47:54,250 --> 00:48:03,759
+With no one to save you, no one to protect you, and no information about the machines, you must discover your true purpose and fight in the battle for humanity with the others from around the world.
+
+527
+00:48:05,220 --> 00:48:14,929
+Play as a single-player character or as an AI-controlled avatar in multiplayer battles and multiplayer battles with the AI to find out who you are fighting for.
+
+528
+00:48:16,530 --> 00:48:24,078
+You will experience the story of the Machine Wars in four episodes at the beginning of the campaign by following a journey throughout the world of space.
+
+529
+00:48:25,760 --> 00:48:26,329
+What is new?
+
+530
+00:48:27,080 --> 00:48:28,413
+Now with Game Dogs.
+
+531
+00:48:29,160 --> 00:48:34,597
+We have added Game Dogs to our system and added access to content in the game section of the website.
+
+532
+00:48:35,420 --> 00:48:40,689
+You can still play on your PC or Mac using a compatible gaming device or a mobile OS running Chrome or Firefox.
+
+533
+00:48:41,230 --> 00:48:44,818
+The new Game Dogs app is available on both iOS and Android.
+
+534
+00:48:50,430 --> 00:48:52,028
+That was just an ad on TV.
+
+535
+00:48:52,230 --> 00:48:54,534
+That was just like a two-minute YouTube ad.
+
+536
+00:48:58,800 --> 00:49:02,947
+They pull you in with something fake in the beginning and then it's just a video game or it's just a TV show.
+
+537
+00:49:04,570 --> 00:49:06,993
+Actual E3 presentation.
+
+538
+00:49:33,660 --> 00:49:34,160
+Okay.
+
+539
+00:49:35,280 --> 00:49:36,426
+Here to announce our new game at E3.
+
+540
+00:49:39,300 --> 00:49:39,800
+Hold on.
+
+541
+00:49:41,800 --> 00:49:42,300
+Wait.
+
+542
+00:49:42,380 --> 00:49:42,820
+Wait a minute.
+
+543
+00:49:42,820 --> 00:49:43,441
+This is important.
+
+544
+00:49:51,890 --> 00:49:52,390
+Nobody move.
+
+545
+00:49:57,890 --> 00:49:58,552
+I have to find this.
+
+546
+00:50:05,010 --> 00:50:05,629
+Oh, hold on.
+
+547
+00:50:05,670 --> 00:50:06,649
+This is so important.
+
+548
+00:50:06,710 --> 00:50:07,471
+I have to hold on to this.
+
+549
+00:50:12,140 --> 00:50:12,600
+Give it to me.
+
+550
+00:50:12,600 --> 00:50:13,100
+Come on.
+
+551
+00:50:13,360 --> 00:50:13,998
+I know it's here.
+
+552
+00:50:14,080 --> 00:50:14,699
+I know it's here.
+
+553
+00:50:14,720 --> 00:50:21,900
+Wait, is this real?
+
+554
+00:50:21,980 --> 00:50:27,724
+No, it's not even real.
+
+555
+00:50:35,070 --> 00:50:36,100
+It's not even real.
+
+556
+00:50:37,150 --> 00:50:38,029
+Okay, nevermind.
+
+557
+00:50:38,070 --> 00:50:40,116
+I thought it was real.
+
+558
+00:50:41,600 --> 00:50:42,641
+You'll see what I mean in a minute.
+
+559
+00:50:53,250 --> 00:50:55,562
+I'm here to announce our new game at E3.
+
+560
+00:50:57,230 --> 00:50:59,663
+It's called Tales from the Tomb Raider.
+
+561
+00:51:00,930 --> 00:51:03,707
+You'll probably hear plenty of that from people all over in Australia.
+
+562
+00:51:04,290 --> 00:51:07,755
+In the United States, it'll be called Tale from the Tomb Raider.
+
+563
+00:51:20,360 --> 00:51:23,024
+Hold on, I have to start over.
+
+564
+00:51:34,020 --> 00:51:35,336
+Okay, this is gonna be hard to do.
+
+565
+00:51:35,700 --> 00:51:36,661
+I'm gonna try as hard as I can.
+
+566
+00:51:46,530 --> 00:51:48,301
+I'm here to announce our new game at E3.
+
+567
+00:51:49,830 --> 00:51:52,284
+It's called Tales from the Tomb Raider.
+
+568
+00:51:53,250 --> 00:51:55,937
+You probably hear that, plenty of that from people all over in Australia.
+
+569
+00:51:56,920 --> 00:51:59,947
+In the United States, it'll be called Tale from the Tomb Raider.
+
+570
+00:52:01,370 --> 00:52:03,905
+It's not going to be called Tale from the Tomb Raider yet.
+
+571
+00:52:04,650 --> 00:52:06,766
+It's going to be called Tales from the Tomb Raider.
+
+572
+00:52:07,310 --> 00:52:08,297
+I love the sound of that name.
+
+573
+00:52:08,800 --> 00:52:10,222
+It's going to be called Tale from...
+
+574
+00:52:33,000 --> 00:52:34,431
+I'm here to announce our new game at E3.
+
+575
+00:52:35,640 --> 00:52:37,192
+It's called Tales from the Tomb Raider.
+
+576
+00:52:38,200 --> 00:52:40,194
+You probably hear plenty of that from people over in Australia.
+
+577
+00:52:41,140 --> 00:52:43,614
+In the United States, it'll be called Tale from the Tomb Raider.
+
+578
+00:52:44,660 --> 00:52:46,987
+No, it's not gonna be called Tale from the Tomb Raider yet.
+
+579
+00:52:47,810 --> 00:52:49,944
+It's gonna be called Tales from the Tomb Raider.
+
+580
+00:52:50,830 --> 00:52:51,962
+I love the sound of that name.
+
+581
+00:52:52,690 --> 00:52:56,575
+It's gonna be called Tale from the Tomb Raider for some sort of convention in 2014.
+
+582
+00:53:00,460 --> 00:53:06,437
+The Tomb Raider title is being developed by a group of team members, and they're actually talking about a new game!
+
+583
+00:53:07,360 --> 00:53:10,417
+One of these days we're going to announce that game at E3 this year.
+
+584
+00:53:11,040 --> 00:53:11,730
+Or soon after.
+
+585
+00:53:12,400 --> 00:53:13,914
+Or maybe even early next year.
+
+586
+00:53:14,620 --> 00:53:24,019
+But at this point we're actually trying to convince people to actually buy and play the game instead of coming just to enjoy the game and see their own photos in its world.
+
+587
+00:53:24,640 --> 00:53:27,817
+But as far as we know, this isn't a sequel or a reboot right now.
+
+588
+00:53:28,280 --> 00:53:29,041
+So I know.
+
+589
+00:53:38,410 --> 00:53:47,541
+I really like the sound of that name tale of the tomb raider tales of the tomb raider and now ladies and gentlemen please welcome the head of Xbox studio phil spencer
+
+590
+00:54:08,350 --> 00:54:11,295
+Okay, alright, hey, hey, everybody, how are you here?
+
+591
+00:54:13,940 --> 00:54:15,291
+Yeah, okay, that's right.
+
+592
+00:54:16,320 --> 00:54:17,832
+Cool, really cool, very cool.
+
+593
+00:54:18,800 --> 00:54:19,300
+Yeah.
+
+594
+00:54:23,840 --> 00:54:25,712
+I'm here to announce our new game at E3.
+
+595
+00:54:26,940 --> 00:54:31,215
+The next game from our studio is about to be released on PC.
+
+596
+00:54:32,640 --> 00:54:36,097
+This is because the game is on PC and Xbox One.
+
+597
+00:54:36,700 --> 00:54:40,813
+And due to some technical issues, we can't show it in our booth.
+
+598
+00:54:42,920 --> 00:54:50,449
+We believe that PC and PlayStation 4 users will have many more features and more fun than consoles.
+
+599
+00:54:51,250 --> 00:54:53,761
+So please check out the game on our forums.
+
+600
+00:54:55,750 --> 00:54:59,978
+If you wanna keep up to date on our progress in your favorite gaming platform,
+
+601
+00:55:00,760 --> 00:55:06,828
+We're looking into other projects like the next game in the upcoming Super Monkey Ball series.
+
+602
+00:55:08,410 --> 00:55:09,574
+Thank you for reading.
+
+603
+00:55:14,950 --> 00:55:16,169
+Thank you for reading.
+
+604
+00:55:16,210 --> 00:55:17,845
+Oh, that's what throws it off.
+
+605
+00:55:18,410 --> 00:55:19,459
+Thank you for reading.
+
+606
+00:55:20,870 --> 00:55:22,784
+And please come get to know us.
+
+607
+00:55:23,630 --> 00:55:24,997
+We hope to see you at E3 this year.
+
+608
+00:55:27,650 --> 00:55:29,034
+Thank you for reading.
+
+609
+00:55:31,040 --> 00:55:33,950
+Phil Spencer would be backstage, and he'd walk off.
+
+610
+00:55:34,010 --> 00:55:37,165
+People, like, four of his assistants would be like, Phil, are you alright?
+
+611
+00:55:38,270 --> 00:55:39,070
+Do you need some water?
+
+612
+00:55:39,090 --> 00:55:40,649
+What are you talking about?
+
+613
+00:55:40,710 --> 00:55:41,210
+What?
+
+614
+00:55:42,670 --> 00:55:43,921
+Super Monkey Ball.
+
+615
+00:55:44,950 --> 00:55:46,126
+What the fuck was going on up here?
+
+616
+00:55:46,430 --> 00:55:48,249
+The next game from our studio is about to be released on PC.
+
+617
+00:55:48,390 --> 00:55:50,622
+This is because the game is on PC and Xbox One.
+
+618
+00:55:52,130 --> 00:55:54,953
+We believe that PC and PS4 users...
+
+619
+00:56:00,320 --> 00:56:06,750
+Phil Spencer, like, took, like, three or four, like, Xanaxes and, like, got on stage and just started talking.
+
+620
+00:56:06,790 --> 00:56:10,990
+Oh, my God.
+
+621
+00:56:11,050 --> 00:56:13,952
+We'll do no one.
+
+622
+00:56:23,060 --> 00:56:23,634
+Alright.
+
+623
+00:56:23,860 --> 00:56:24,761
+We'll do Todd Howard now.
+
+624
+00:56:46,130 --> 00:56:47,450
+This is going to be hard to get through.
+
+625
+00:56:47,470 --> 00:56:50,515
+This is going to be really, really, really hard to get through.
+
+626
+00:56:59,610 --> 00:57:05,181
+Ladies and gentlemen, please welcome the head of Bethesda Softworks, Todd Howard.
+
+627
+00:57:09,710 --> 00:57:10,010
+I don't know.
+
+628
+00:57:10,010 --> 00:57:11,000
+What does Todd sound like?
+
+629
+00:57:11,950 --> 00:57:12,450
+Okay.
+
+630
+00:57:13,450 --> 00:57:13,810
+Right.
+
+631
+00:57:13,810 --> 00:57:14,310
+Alright.
+
+632
+00:57:14,590 --> 00:57:15,902
+Thank you, thank you so much.
+
+633
+00:57:16,810 --> 00:57:19,110
+Look, yeah, fuck yeah, fuck yeah!
+
+634
+00:57:19,130 --> 00:57:20,242
+Right, you know, fuck yeah!
+
+635
+00:57:21,030 --> 00:57:21,753
+Fuck yeah!
+
+636
+00:57:25,570 --> 00:57:26,070
+Thank you.
+
+637
+00:57:27,910 --> 00:57:28,410
+Thank you.
+
+638
+00:57:28,450 --> 00:57:29,231
+Alright, quiet.
+
+639
+00:57:34,940 --> 00:57:36,599
+I'm here to announce our new game at E3.
+
+640
+00:57:36,720 --> 00:57:39,367
+Yeah, that's right.
+
+641
+00:57:40,490 --> 00:57:45,818
+This new entry in the award-winning genre comes out on the second week of June.
+
+642
+00:57:47,180 --> 00:57:51,036
+We're also introducing a new multiplayer mode known as Team Deathmatch.
+
+643
+00:57:52,040 --> 00:58:01,597
+We haven't announced any details as to how this would work until now, but it's a lot like Dominion, except a little faster with three different modes.
+
+644
+00:58:03,280 --> 00:58:07,456
+One has a very simple element of capture and hold, but it's very unforgiving.
+
+645
+00:58:08,400 --> 00:58:13,256
+The other two have a little more strategy in it, with you controlling all three bases at once.
+
+646
+00:58:14,500 --> 00:58:21,277
+If you win a match, then you win, because your team gets kills and captures all three bases together.
+
+647
+00:58:22,380 --> 00:58:34,112
+At the end of the day, if one of your bases is captured, then it's out of game and you can win a bunch of coins, which means you can take control of the rest of the game and play the exact same map.
+
+648
+00:58:47,950 --> 00:58:48,980
+This portion right here.
+
+649
+00:58:50,050 --> 00:58:51,663
+I thought I was going to crack on this one.
+
+650
+00:58:52,470 --> 00:58:54,986
+You're coming to E3 to announce team deathmatch?
+
+651
+00:58:55,670 --> 00:58:56,291
+A game mode?
+
+652
+00:59:03,240 --> 00:59:03,620
+Another one.
+
+653
+00:59:03,620 --> 00:59:04,120
+I like these.
+
+654
+00:59:12,380 --> 00:59:12,880
+One more.
+
+655
+00:59:38,910 --> 00:59:40,228
+These are all so stupid.
+
+656
+00:59:40,370 --> 00:59:40,992
+Alright, hold on.
+
+657
+00:59:46,430 --> 00:59:54,897
+Ladies and gentlemen, please welcome to the stage the president of Nintendo of America, Dave Bowser.
+
+658
+00:59:58,900 --> 01:00:00,637
+Hey, hey, hey, how are you?
+
+659
+01:00:00,900 --> 01:00:01,626
+How is everybody doing?
+
+660
+01:00:03,180 --> 01:00:04,931
+That's right, yeah, yeah, yeah.
+
+661
+01:00:06,480 --> 01:00:08,178
+Welcome, everybody, to E3.
+
+662
+01:00:08,340 --> 01:00:10,099
+Oh, yeah, that's right.
+
+663
+01:00:10,160 --> 01:00:10,799
+Let me take a look.
+
+664
+01:00:10,820 --> 01:00:11,543
+Hey, hey, easy.
+
+665
+01:00:14,980 --> 01:00:18,926
+For the first time ever, we are at E3.
+
+666
+01:00:21,450 --> 01:00:28,750
+And let me just burn some time while the technical people... Yeah, that's me.
+
+667
+01:00:28,870 --> 01:00:30,188
+Alright.
+
+668
+01:00:30,330 --> 01:00:30,830
+Ahem.
+
+669
+01:00:38,530 --> 01:00:40,661
+I'm here to announce our new game at E3.
+
+670
+01:00:42,350 --> 01:00:47,486
+After working on a lot of different things recently, we're finally getting ready to reveal this project.
+
+671
+01:00:48,610 --> 01:00:53,205
+The game is called Witches of the Deep, and it's for PC.
+
+672
+01:00:54,830 --> 01:00:56,261
+What is Witches of the Deep?
+
+673
+01:00:57,550 --> 01:01:03,746
+Witches of the Deep is the most immersive game we've made so far, although it's not just for the PC.
+
+674
+01:01:05,190 --> 01:01:09,627
+I would like to make this announcement more personally in order to let the players know.
+
+675
+01:01:10,550 --> 01:01:14,248
+If you played the game or played with a friend, you know what I'm talking about.
+
+676
+01:01:14,770 --> 01:01:18,166
+I'm talking about the feeling of freedom that comes from trying something new.
+
+677
+01:01:19,090 --> 01:01:20,543
+I hope you will have the same feeling.
+
+678
+01:01:21,350 --> 01:01:30,368
+Witches Die is being developed at the same time as Website and we will be sharing this title to everyone through our Facebook and Tumblr.
+
+679
+01:01:31,630 --> 01:01:35,678
+The game is created entirely from the ground up by a team of game producers.
+
+680
+01:01:36,660 --> 01:01:38,153
+Our story has been told so far.
+
+681
+01:01:39,020 --> 01:01:43,917
+We are currently writing and recording some music and writing the final scripts of the music.
+
+682
+01:01:44,680 --> 01:01:46,202
+Our goal on the release...
+
+683
+01:02:00,850 --> 01:02:02,252
+I can't turn off the crop
+
+684
+01:02:31,430 --> 01:02:31,930
+Alright.
+
+685
+01:02:32,690 --> 01:02:33,608
+Where is this one?
+
+686
+01:02:33,730 --> 01:02:34,230
+It's right here.
+
+687
+01:02:36,060 --> 01:02:36,560
+Okay, so.
+
+688
+01:02:38,120 --> 01:02:38,620
+Ugh.
+
+689
+01:03:05,020 --> 01:03:06,141
+We are delaying our new game.
+
+690
+01:03:28,720 --> 01:03:33,188
+Ladies and gentlemen, please welcome to the stage Gabe Newell.
+
+691
+01:03:34,550 --> 01:03:36,152
+from Half-Life Softworks.
+
+692
+01:03:43,040 --> 01:03:43,540
+Thank you.
+
+693
+01:03:43,680 --> 01:03:44,451
+Thank you, everybody.
+
+694
+01:03:45,140 --> 01:03:45,640
+Whoa.
+
+695
+01:03:46,720 --> 01:03:48,749
+Okay, so everybody needs to settle down here.
+
+696
+01:03:48,950 --> 01:03:49,450
+Okay.
+
+697
+01:03:50,090 --> 01:03:50,728
+Yes, I did.
+
+698
+01:03:50,790 --> 01:03:51,290
+No, I didn't.
+
+699
+01:03:51,590 --> 01:03:51,990
+Okay.
+
+700
+01:03:51,990 --> 01:03:52,390
+Very much.
+
+701
+01:03:52,390 --> 01:03:52,890
+Thank you.
+
+702
+01:03:54,650 --> 01:03:55,090
+Yeah.
+
+703
+01:03:55,090 --> 01:03:55,490
+Okay.
+
+704
+01:03:55,490 --> 01:03:55,990
+Here we are.
+
+705
+01:03:56,350 --> 01:04:00,849
+We're here.
+
+706
+01:04:01,070 --> 01:04:01,570
+Wow.
+
+707
+01:04:01,870 --> 01:04:02,370
+Interesting.
+
+708
+01:04:02,460 --> 01:04:02,960
+Wow.
+
+709
+01:04:12,060 --> 01:04:12,560
+Hold on.
+
+710
+01:04:17,280 --> 01:04:21,779
+We are sorry we are delaying our new game to 2013.
+
+711
+01:04:22,140 --> 01:04:22,640
+Yeah, I know.
+
+712
+01:04:28,630 --> 01:04:30,562
+Not many of you here today, unfortunately.
+
+713
+01:04:31,770 --> 01:04:33,218
+We are delaying our new game to 2013.
+
+714
+01:04:35,530 --> 01:04:43,819
+A few days ago, a few days later, when we reached out to Warner Brothers, we were assured the delay would be brought under control.
+
+715
+01:04:44,860 --> 01:04:45,389
+At least for now.
+
+716
+01:04:46,100 --> 01:04:47,985
+But no further information was forthcoming.
+
+717
+01:04:49,590 --> 01:04:56,427
+At some point in 2011, we also came across an official FAQ from Warner Brothers that stated,
+
+718
+01:04:57,630 --> 01:05:01,606
+We would like to thank you for your great love and support of the Kingdom Hearts franchise.
+
+719
+01:05:02,590 --> 01:05:16,259
+And in a recent business decision, we decided that Kingdom Hearts Unchained X would not be going forward when the previous game was released and would end up on its own terms and for its own time.
+
+720
+01:05:18,540 --> 01:05:19,166
+Advertisement.
+
+721
+01:05:20,720 --> 01:05:22,070
+This is where the story started.
+
+722
+01:05:23,500 --> 01:05:29,468
+A few weeks ago, Warner Brothers released a press release that announced a series of new games for Kingdom Hearts 2.
+
+723
+01:05:31,110 --> 01:05:45,819
+One of the most popular things about Kingdom Hearts fans is the fact that this series takes on so many different forms, including the addition of a new game feature featuring a new game in Kingdom Hearts 2, reads the press release.
+
+724
+01:05:47,020 --> 01:05:50,770
+This is precisely what we'd like to introduce in Kingdom Hearts Unchained.
+
+725
+01:05:54,780 --> 01:05:55,283
+And that is all.
+
+726
+01:05:57,820 --> 01:05:58,320
+Thank you.
+
+727
+01:06:06,700 --> 01:06:07,200
+Oh, come on.
+
+728
+01:06:07,220 --> 01:06:07,720
+Oh, come on.
+
+729
+01:06:07,840 --> 01:06:08,340
+Fuck you.
+
+730
+01:06:08,340 --> 01:06:11,439
+Yeah, I've wanted to say it for a very long time.
+
+731
+01:06:11,680 --> 01:06:12,361
+Fuck you all.
+
+732
+01:06:23,170 --> 01:06:24,552
+How could he say something like that?
+
+733
+01:06:49,500 --> 01:06:49,900
+No!
+
+734
+01:06:49,900 --> 01:06:50,522
+God damn it!
+
+735
+01:06:57,980 --> 01:06:59,165
+No, that's like the meme!
+
+736
+01:07:00,330 --> 01:07:02,994
+Like my brain just typed the thing that's the meme!
+
+737
+01:07:25,600 --> 01:07:28,194
+My brain literally just typed, like, the meme.
+
+738
+01:07:29,200 --> 01:07:30,343
+The shitty meme.
+
+739
+01:07:36,200 --> 01:07:36,763
+God damn it.
+
+740
+01:07:39,960 --> 01:07:47,310
+For some reason, like, neighbor, I don't know, like, E-I-G, I don't know why my brain was like, yeah, that's correct.
+
+741
+01:07:56,560 --> 01:07:57,867
+That was unintentional, lad.
+
+742
+01:07:58,530 --> 01:07:59,929
+I wouldn't be that much of a dick to Gabe.
+
+743
+01:07:59,970 --> 01:08:00,932
+He's a fucking great guy.
+
+744
+01:08:09,550 --> 01:08:10,062
+No, he's not.
+
+745
+01:08:10,410 --> 01:08:10,590
+What?
+
+746
+01:08:10,590 --> 01:08:11,193
+He's not?
+
+747
+01:08:14,550 --> 01:08:15,050
+Low IQ.
+
+748
+01:08:15,270 --> 01:08:17,156
+I blame my low IQ brain on that.
+
+749
+01:08:18,300 --> 01:08:19,279
+That's not what I wanted to do.
+
+750
+01:08:19,340 --> 01:08:19,962
+I'm just stupid.
+
+751
+01:08:26,760 --> 01:08:29,974
+After nine years of development, hopefully it has been worth the wait.
+
+752
+01:08:31,300 --> 01:08:40,829
+My favorite part about the mod was the fact that I could just install the file manually into your user's username, documents, my games, my first action directory.
+
+753
+01:08:41,770 --> 01:08:43,683
+You did not need to put it in any other location.
+
+754
+01:08:44,730 --> 01:08:45,414
+Thanks for reading.
+
+755
+01:08:46,680 --> 01:08:47,180
+Edit.
+
+756
+01:08:47,640 --> 01:08:50,516
+I've decided not to add any of the existing mods.
+
+757
+01:08:51,280 --> 01:08:53,574
+I'll start with the main one and then move on to the others.
+
+758
+01:08:54,560 --> 01:09:01,369
+Also, just for funsies, I've added in a couple extra scripts so you can simply execute the mod just to give you more ammo.
+
+759
+01:09:02,490 --> 01:09:06,046
+I will also have to rewrite the description because it's really not that important.
+
+760
+01:09:06,890 --> 01:09:08,341
+Thanks again, everyone.
+
+761
+01:09:09,490 --> 01:09:12,378
+For more information, please refer to the original description here.
+
+762
+01:09:13,160 --> 01:09:20,269
+Github.com, Aurora Gaming, TheBigBoyA1V, TheBigBoy1AV, Oddball, Issues.
+
+763
+01:09:35,170 --> 01:09:36,455
+Why do I have scary music?
+
+764
+01:09:40,250 --> 01:09:40,851
+I don't want that mod.
+
+765
+01:09:49,260 --> 01:09:50,068
+Click the link.
+
+766
+01:09:51,180 --> 01:09:52,459
+I don't know what this is.
+
+767
+01:09:52,500 --> 01:09:53,859
+It probably doesn't even exist anymore.
+
+768
+01:09:53,900 --> 01:10:03,196
+I'm really mad that I typed that out like that.
+
+769
+01:10:05,480 --> 01:10:06,001
+Alright, um, okay.
+
+770
+01:10:10,890 --> 01:10:11,711
+How about... What's a song?
+
+771
+01:10:22,500 --> 01:10:23,444
+That's not a song, but you know.
+
+772
+01:10:26,920 --> 01:10:28,062
+Do all of Basket Case.
+
+773
+01:10:44,440 --> 01:10:44,940
+What?
+
+774
+01:10:48,860 --> 01:10:49,447
+Okay, really.
+
+775
+01:10:50,460 --> 01:10:55,749
+Frogs will become an alternate reality for many, while fans will be disappointed to know that the series isn't returning until 2019.
+
+776
+01:10:56,310 --> 01:11:01,485
+The episode opens with a brief footage of the future, including the time travelers themselves.
+
+777
+01:11:03,090 --> 01:11:09,517
+The new episode will appear on November 16, 2018, the same day Marvel Comics' Captain America Civil War opens in theaters.
+
+778
+01:11:12,880 --> 01:11:13,541
+Okay, as an ad.
+
+779
+01:11:35,990 --> 01:11:37,893
+When does Tale of the Tomb Raider release, I wonder?
+
+780
+01:11:41,720 --> 01:11:44,163
+It's Tales of the Tomb Raider, not for other countries.
+
+781
+01:12:04,630 --> 01:12:06,474
+When does Tale of the Tomb Raider release?
+
+782
+01:12:09,240 --> 01:12:20,889
+Sorrowful Dead drummer Billy Breathes and bassist Mike Campbell are excited about Tales of the Tomb Raider coming to Xbox One and Windows 10 in early 2016, according to guitarist Mike Campbell in Rolling Stone.
+
+783
+01:12:22,110 --> 01:12:27,216
+A Microsoft representative reached out to EAM for an answer, but didn't take the report seriously.
+
+784
+01:12:30,200 --> 01:12:32,769
+Why would Microsoft reach out for it?
+
+785
+01:12:33,050 --> 01:12:35,869
+Why wouldn't the magazine reach out for an answer?
+
+786
+01:12:35,990 --> 01:12:39,155
+Why would they decline a comment from Microsoft?
+
+787
+01:12:42,180 --> 01:12:43,522
+It doesn't make any sense.
+
+788
+01:12:57,280 --> 01:13:15,380
+it says tales but let's change it and see okay here we go when does tales of the tomb raider release some reports say the release takes place April 25th 2016 but that's only one day
+
+789
+01:13:20,190 --> 01:13:20,846
+At 4 p.m.
+
+790
+01:13:21,030 --> 01:13:29,658
+Eastern Time on that same day, we will get a notification from Valve that the vault is open for you to play it, according to the news release.
+
+791
+01:13:31,200 --> 01:13:31,700
+There it is.
+
+792
+01:13:57,130 --> 01:14:21,130
+what takes take take wait what do you mean take what are you talking about what happened what happened what happened oh whatever well let's see when takes of the tomb raider takes of the tombs raider takes of the tombs raider is an iPad game
+
+793
+01:14:26,330 --> 01:14:28,572
+that is desperately trying to get you to download it.
+
+794
+01:14:36,400 --> 01:14:37,208
+Okay, fine.
+
+795
+01:14:38,400 --> 01:14:47,179
+What will... This is like... This is like English as my second language, apparently.
+
+796
+01:14:47,860 --> 01:14:50,730
+What will Takes of the Tombs Raider be rated?
+
+797
+01:14:53,880 --> 01:14:54,380
+Alright.
+
+798
+01:15:00,800 --> 01:15:02,058
+A bit different for this week's game.
+
+799
+01:15:02,200 --> 01:15:05,076
+You see, a few different ways that a new game is expected to be.
+
+800
+01:15:05,820 --> 01:15:08,836
+One has to do with marketing, and that is by putting ads on the front page.
+
+801
+01:15:09,480 --> 01:15:15,549
+Many have mentioned that a new game has to have content that will sell for free to make up for not getting any ads.
+
+802
+01:15:16,370 --> 01:15:19,738
+Well, that kind of has to get a little boring.
+
+803
+01:15:20,400 --> 01:15:23,889
+With this week's game and some of its other options, that is exactly what happens.
+
+804
+01:15:24,390 --> 01:15:30,219
+This week's Take of the Tombs Raider will be the last game of the season that hasn't been released yet.
+
+805
+01:15:31,040 --> 01:15:37,738
+They expect us to see the game come out a little bit later in January than usual, so hopefully by then, it will have sold out.
+
+806
+01:15:38,520 --> 01:15:44,270
+It also won't be the end of the season, which means it will have some free copies on sale for a few weeks.
+
+807
+01:15:49,660 --> 01:15:54,137
+Take of the Tomb Raider is available for free order on Steam.
+
+808
+01:15:54,940 --> 01:15:56,986
+Are they calling this the Game of the Week?
+
+809
+01:15:58,230 --> 01:16:06,169
+On a somewhat related note, this week's Game of the Week are some games... That was all over the place.
+
+810
+01:16:06,530 --> 01:16:09,830
+What will Tales of the Tomb Raider be rated?
+
+811
+01:16:09,870 --> 01:16:15,674
+I'll ask about the Game of the Week after this.
+
+812
+01:16:24,160 --> 01:16:24,660
+Oh boy.
+
+813
+01:16:26,860 --> 01:16:27,360
+What?
+
+814
+01:16:29,420 --> 01:16:30,144
+What does this mean?
+
+815
+01:16:33,300 --> 01:16:34,487
+Okay, this is weird.
+
+816
+01:16:35,070 --> 01:16:37,042
+What will Tales of the Tomb Raider be rated?
+
+817
+01:16:38,410 --> 01:16:44,067
+It will be rated T for teen, but you'll still be able to use other content that's approved for older age groups.
+
+818
+01:16:45,090 --> 01:16:50,287
+I'll also be allowing players 18 and up to have a non-commercial online game.
+
+819
+01:16:51,290 --> 01:16:53,016
+Do I have to own Tomb Raider?
+
+820
+01:16:57,370 --> 01:17:05,526
+Just putting the blanket statement out that you're gonna allow and like completely and totally support like porn mods?
+
+821
+01:17:07,870 --> 01:17:10,798
+Do I have to own the Tomb Raider game to play the online multiplayer?
+
+822
+01:17:11,520 --> 01:17:17,457
+Some of the online games that already support multiplayer will still continue to function for players on PS3 and Xbox 360.
+
+823
+01:17:18,600 --> 01:17:24,188
+However, I think there will be more content added to the servers so that they're ready for Xbox One.
+
+824
+01:17:25,370 --> 01:17:28,202
+Do I have to own Tales of the Tomb Raider to play the online multiplayer?
+
+825
+01:17:29,930 --> 01:17:34,017
+I'd like to say yes, but we don't have any official details on the matter just yet.
+
+826
+01:17:35,640 --> 01:17:37,034
+I don't buy games.
+
+827
+01:17:37,600 --> 01:17:41,246
+Will your Xbox Live games fail to download?
+
+828
+01:17:50,020 --> 01:17:51,708
+What a stupid statement.
+
+829
+01:17:54,360 --> 01:18:10,280
+As a reminder, PS3 gamers who own a PS3 can play games through the cloud and even download... And even download from Xbox Live in their online mode on their PS3.
+
+830
+01:18:15,970 --> 01:18:16,899
+This is the best one.
+
+831
+01:18:18,050 --> 01:18:19,865
+I don't buy games.
+
+832
+01:18:20,530 --> 01:18:24,034
+Will your Xbox Live games fail to download?
+
+833
+01:18:29,520 --> 01:18:30,527
+That's unbelievable.
+
+834
+01:18:32,440 --> 01:18:35,187
+I feel like that's like a fucking question that somebody has had to answer.
+
+835
+01:18:36,490 --> 01:18:39,699
+Someone somewhere in some comment section or some review or something.
+
+836
+01:18:43,910 --> 01:18:44,410
+Alright.
+
+837
+01:18:49,110 --> 01:18:49,792
+What's the game of the week?
+
+838
+01:18:55,350 --> 01:18:56,086
+I don't buy games.
+
+839
+01:18:56,290 --> 01:18:57,592
+Will your games fail to download?
+
+840
+01:19:16,180 --> 01:19:17,002
+What is the game of the week?
+
+841
+01:19:21,110 --> 01:19:21,610
+No, no.
+
+842
+01:19:25,430 --> 01:19:25,936
+Game of the week.
+
+843
+01:19:27,210 --> 01:19:28,987
+Week one, team opponent points scores.
+
+844
+01:19:29,330 --> 01:19:30,984
+Score by points, points by.
+
+845
+01:19:31,670 --> 01:19:35,886
+With a total of seven points from New England Jets at the New Orleans Saints.
+
+846
+01:19:37,050 --> 01:19:41,946
+Mine is 4.513 minus 2677 to the Jacksonville Jaguars at the Oakland Raiders.
+
+847
+01:19:43,010 --> 01:19:45,547
+7.5 points from the Tennessee Titans at Houston, Texas.
+
+848
+01:19:45,950 --> 01:19:47,078
+We had the Kansas City Chiefs.
+
+849
+01:19:48,650 --> 01:19:49,010
+.451313, 577.
+
+850
+01:19:48,690 --> 01:19:49,574
+There's no New England Jets.
+
+851
+01:19:53,130 --> 01:19:57,420
+They're all playing at the same time.
+
+852
+01:20:01,530 --> 01:20:04,229
+Chicago Bears at the Dallas Cowboys at the Miami Dolphins.
+
+853
+01:20:04,350 --> 01:20:06,083
+They scored seven points on the field.
+
+854
+01:20:07,070 --> 01:20:19,639
+against the Denver Broncos, who also at the same time were playing at the Minnesota Vikings, who scored negative eight points during the same time period versus the Jacksonville Jaguars, who were also at the Carolina Panthers versus the Los Angeles Chargers.
+
+855
+01:20:21,120 --> 01:20:26,897
+The Washington Redskins were versus the New England Patriots, and they scored two touchdowns, 20 minus 7.
+
+856
+01:20:28,040 --> 01:20:39,988
+And then they were also playing the Indianapolis Colts versus the Tampa Bay Buccaneers, who scored a latitude 15, longitude 17 at the New Orleans Saints versus the Atlanta Falcons versus the Tennessee Titans.
+
+857
+01:20:42,850 --> 01:20:44,420
+Every single team played at the same time.
+
+858
+01:20:45,930 --> 01:20:47,434
+Tennessee played themselves.
+
+859
+01:20:52,910 --> 01:20:54,157
+Wait, the Tennessee Titans.
+
+860
+01:20:56,330 --> 01:20:57,741
+There's no New England Jets.
+
+861
+01:20:58,790 --> 01:21:00,641
+So the New England Jets won the game.
+
+862
+01:21:02,230 --> 01:21:06,679
+Okay, the only way this is possible is that this is like 500 people on the field at the same time.
+
+863
+01:21:07,140 --> 01:21:16,573
+So the New England Patriots and the Jets made one team during this mess and decided to be on the same team and like switch shirts and stuff.
+
+864
+01:21:26,970 --> 01:21:28,265
+Every single team played.
+
+865
+01:21:28,670 --> 01:21:29,729
+Alright, what's the game of the week?
+
+866
+01:21:29,770 --> 01:21:30,580
+Give us a video game.
+
+867
+01:21:30,600 --> 01:21:32,021
+What's the video game of the week?
+
+868
+01:21:42,350 --> 01:21:43,073
+Write dialog?
+
+869
+01:21:47,970 --> 01:21:48,470
+It's thinking.
+
+870
+01:21:54,810 --> 01:21:57,163
+What... What the fuck is this?
+
+871
+01:21:58,450 --> 01:22:04,220
+Is this... No, this is just... No, we need video game.
+
+872
+01:22:04,460 --> 01:22:05,769
+What is the video game?
+
+873
+01:22:07,480 --> 01:22:08,768
+What is the video game of the week?
+
+874
+01:22:10,560 --> 01:22:14,045
+I don't want to do any more... Coordinate spreads.
+
+875
+01:22:26,660 --> 01:22:31,206
+I don't... is this even... I... Okay.
+
+876
+01:22:55,390 --> 01:22:57,128
+Hey guys, what's the video game of the week?
+
+877
+01:22:57,270 --> 01:22:58,303
+It's a little different each week.
+
+878
+01:22:58,910 --> 01:23:05,528
+You can watch out for our video game of the week every Tuesday on the Twitch channel, or by following us on Twitter, Reddit, Facebook, Tumblr, and YouTube.
+
+879
+01:23:06,390 --> 01:23:10,504
+You can also follow me on the blog at jasonwilkinson.com.
+
+880
+01:23:12,090 --> 01:23:16,438
+You can also ask questions on the official forums at fandomofthebigplanet.com.
+
+881
+01:23:17,780 --> 01:23:20,347
+Please help bring this show to life here on the Big Bang Theory.
+
+882
+01:23:21,210 --> 01:23:27,527
+This episode also brought to you by Join Sheldon and Jeremy in this special one-hour special of the Big Bang Theory.
+
+883
+01:23:28,490 --> 01:23:35,090
+Links and merch, Big Bang Theory Facebook page, Big Bang Theory Twitter account, Big Bang Theory Instagram.
+
+884
+01:23:35,230 --> 01:23:39,438
+If you enjoy the podcast and want more, check out my other projects listed on my About Me page.
+
+885
+01:23:40,500 --> 01:23:46,860
+For more information on any of the shows and our projects mentioned, and for all the latest episodes and trailer info, head over to my iTunes and Stitcher page.
+
+886
+01:23:46,920 --> 01:23:47,536
+Thanks for listening.
+
+887
+01:23:47,680 --> 01:23:48,180
+Links...
+
+888
+01:23:52,360 --> 01:23:53,047
+Is this made up?
+
+889
+01:23:54,360 --> 01:23:55,721
+Just predictive, made up words?
+
+890
+01:24:04,190 --> 01:24:05,412
+Big bang theory.
+
+891
+01:24:15,010 --> 01:24:21,438
+What is the PS4 game of the week?
+
+892
+01:24:23,040 --> 01:24:28,152
+What are the best games of the year?
+
+893
+01:24:31,900 --> 01:24:33,705
+And then the next one is going to be who won the Oscar.
+
+894
+01:24:35,550 --> 01:24:46,750
+Who is... No, I'm not... What?
+
+895
+01:24:46,910 --> 01:24:49,440
+I don't... Okay, well, we'll try it.
+
+896
+01:24:52,010 --> 01:24:53,556
+What are the best games of the year?
+
+897
+01:24:56,770 --> 01:24:57,270
+For 2014.
+
+898
+01:24:58,990 --> 01:25:01,378
+I don't think you can make a claim for best video game ever.
+
+899
+01:25:02,060 --> 01:25:03,574
+There are so many that are quite excellent.
+
+900
+01:25:04,220 --> 01:25:06,956
+Whether that's Uncharted, BioShock, or Mario Kart 8 Deluxe.
+
+901
+01:25:07,720 --> 01:25:13,678
+Games like Splinter Cell Blacklist, Grand Theft Auto 5, Forza, Motorsport 6 all seem to have their fair share of fans.
+
+902
+01:25:14,460 --> 01:25:15,749
+I think it's really an amazing year.
+
+903
+01:25:15,830 --> 01:25:19,465
+What do you think about 2014's big tech releases?
+
+904
+01:25:20,690 --> 01:25:25,879
+I don't necessarily know, but when I go to see the big tech stuff, it just feels better than what I normally get.
+
+905
+01:25:26,640 --> 01:25:28,515
+I mean, I'm not saying GTA V is a great release.
+
+906
+01:25:29,140 --> 01:25:33,236
+I'm more saying that it's definitely the best GTA game to date, and it's got some very cool features.
+
+907
+01:25:34,240 --> 01:25:40,589
+I definitely enjoy the new things like split screen for the best in business racing games, but obviously, what are you really playing?
+
+908
+01:25:41,450 --> 01:25:42,555
+What you're really playing is Grand Theft Auto.
+
+909
+01:25:43,700 --> 01:25:46,797
+That's when you're playing against other gamers online through Grand Theft Auto Online.
+
+910
+01:25:47,400 --> 01:25:49,207
+Or against other racers by others.
+
+911
+01:25:49,850 --> 01:25:59,939
+So it's really... I definitely enjoy the new things like split screen for the best in the business racing games.
+
+912
+01:26:01,420 --> 01:26:03,769
+But obviously what you're really playing is Grand Theft Auto.
+
+913
+01:26:06,500 --> 01:26:07,161
+This isn't fake?
+
+914
+01:26:23,820 --> 01:26:24,781
+Best in the business.
+
+915
+01:26:33,010 --> 01:26:33,971
+Taking a while for this one.
+
+916
+01:26:56,870 --> 01:26:58,610
+I don't know if this is real.
+
+917
+01:26:58,650 --> 01:27:00,817
+I don't think this is real.
+
+918
+01:27:01,780 --> 01:27:04,632
+I have no idea if this is real, but I'm going to go for it.
+
+919
+01:27:06,360 --> 01:27:06,800
+Is it?
+
+920
+01:27:06,800 --> 01:27:07,260
+I don't know.
+
+921
+01:27:07,260 --> 01:27:08,729
+Okay.
+
+922
+01:27:10,560 --> 01:27:11,588
+Who won the Oscar?
+
+923
+01:27:13,020 --> 01:27:21,298
+Oscar winner Joaquin Phoenix is not nominated for an Academy Award, despite him getting an ovation by a capacity crowd at Thursday's Tony Awards.
+
+924
+01:27:22,080 --> 01:27:32,529
+The 42-year-old actor received a standing ovation and applause throughout the ceremony, with other celebrities including Lady Gaga, Miley Cyrus, and Jennifer Hudson also receiving special guests this evening.
+
+925
+01:27:33,530 --> 01:27:43,409
+Phoenix has been nominated in numerous categories over the past 10 years, most recently for the best performance in an ensemble cast including Bill Murray, Tom Hanks, Jason Robards, and Julianne Moore.
+
+926
+01:27:44,150 --> 01:27:54,439
+However, as much as that might be a bit of a surprise, Phoenix has always held a particular soft spot in the hearts of young actors, and in particular in a group of aspiring Hollywood stars.
+
+927
+01:27:55,380 --> 01:28:10,099
+This is partly because Phoenix plays Dr. Phil on a CBS program called The Talk, and in 2006, the singer made headlines for being spotted in a pair of suit, jacket, and ties after attending a performance of the movie Walking with Dinosaurs.
+
+928
+01:28:11,260 --> 01:28:15,264
+I got the biggest standing ovation this evening's Tony Awards and I haven't walked.
+
+929
+01:28:21,470 --> 01:28:23,577
+Joaquin Phoenix, does he play Dr. Phil?
+
+930
+01:28:27,750 --> 01:28:28,774
+No, does he?
+
+931
+01:28:33,070 --> 01:28:34,922
+Walking with dinosaurs.
+
+932
+01:28:36,110 --> 01:28:38,713
+I got the biggest standing ovation and I haven't even walked.
+
+933
+01:28:43,580 --> 01:28:44,080
+He does?
+
+934
+01:28:44,080 --> 01:28:46,139
+No, he, no, doc, what do you mean?
+
+935
+01:28:46,260 --> 01:28:53,190
+Dr. Phil is... He does.
+
+936
+01:28:53,330 --> 01:28:53,871
+What?
+
+937
+01:29:14,630 --> 01:29:20,998
+what if one word just says no yeah that'd be funny stop the questions I and I like the questions oh wait wait there
+
+938
+01:29:45,120 --> 01:29:48,785
+Does Jerma985 deserve... What?
+
+939
+01:30:03,050 --> 01:30:03,550
+What?
+
+940
+01:30:07,450 --> 01:30:08,292
+What the fuck is this?
+
+941
+01:30:12,220 --> 01:30:12,720
+What?
+
+942
+01:30:22,720 --> 01:30:26,279
+Does Jerma985 deserve Dan Olson?
+
+943
+01:30:26,460 --> 01:30:28,033
+I hate people who play video games.
+
+944
+01:30:28,840 --> 01:30:29,576
+The Tesseract.
+
+945
+01:30:29,780 --> 01:30:33,435
+I'm actually starting to find my preferred method of dealing with video games to be going to an indie game jam.
+
+946
+01:30:34,540 --> 01:30:35,040
+LOL.
+
+947
+01:30:35,120 --> 01:30:37,139
+Good times from Ian Chong.
+
+948
+01:30:37,200 --> 01:30:37,700
+Yup.
+
+949
+01:30:38,000 --> 01:30:38,522
+He's cool.
+
+950
+01:30:41,130 --> 01:30:41,991
+It's you guys talking.
+
+951
+01:30:56,040 --> 01:31:05,332
+The best part of... Is it folders?
+
+952
+01:31:19,210 --> 01:31:19,710
+Right?
+
+953
+01:31:22,850 --> 01:31:23,488
+Is there a D there?
+
+954
+01:31:23,570 --> 01:31:24,633
+Is it like fold-gers?
+
+955
+01:31:27,120 --> 01:31:27,806
+Is it folders?
+
+956
+01:31:29,320 --> 01:31:29,820
+Folgers?
+
+957
+01:31:31,490 --> 01:31:32,692
+No, it's Folgers, with a G.
+
+958
+01:32:00,100 --> 01:32:03,554
+The best part of waking up is Folgers in your cup.
+
+959
+01:32:04,940 --> 01:32:08,649
+They have a great assortment of fresh and dried fruits and veggies and delicious sandwiches.
+
+960
+01:32:08,930 --> 01:32:09,430
+So good.
+
+961
+01:32:10,350 --> 01:32:14,447
+The rest of the day we drove to the river park and enjoyed some paddle boarding and kayaking.
+
+962
+01:32:15,050 --> 01:32:18,518
+We ended up on the south side of the park which is where we stayed while we were out.
+
+963
+01:32:19,560 --> 01:32:24,768
+We found the place nice and cool and we walked all the way through the park to the north side where we stopped for breakfast.
+
+964
+01:32:25,750 --> 01:32:29,307
+To make up for the delay, the driver decided to take our bags out back, which was a surprise.
+
+965
+01:32:29,930 --> 01:32:33,307
+She was like, oh no, you know, that's not a car park you're on.
+
+966
+01:32:33,990 --> 01:32:35,022
+Let's try our next stop.
+
+967
+01:32:35,750 --> 01:32:39,498
+But the whole time we were walking, it was super cute, even in a bad mood.
+
+968
+01:32:40,360 --> 01:32:45,098
+It's actually really nice to stay in this area as it's closer to home and it's closer to my apartment and my parents.
+
+969
+01:32:45,680 --> 01:32:49,537
+I think because this area is much less busy than any other area when I'm around.
+
+970
+01:32:50,260 --> 01:32:51,643
+By the end of the morning, I started to
+
+971
+01:32:54,690 --> 01:32:55,831
+It's a normie blog.
+
+972
+01:33:03,800 --> 01:33:04,300
+What?
+
+973
+01:33:05,160 --> 01:33:05,660
+Hey.
+
+974
+01:33:15,030 --> 01:33:20,778
+No, my... Going kayaking.
+
+975
+01:33:34,290 --> 01:33:34,790
+Don't go.
+
+976
+01:33:34,930 --> 01:33:35,430
+Stay here.
+
+977
+01:33:36,650 --> 01:33:37,010
+I got it.
+
+978
+01:33:37,010 --> 01:33:37,510
+I can do it.
+
+979
+01:33:52,390 --> 01:34:01,664
+Don't move.
+
+980
+01:34:05,430 --> 01:34:08,509
+Welcome to the Nintendo Direct, E3 2014.
+
+981
+01:34:08,730 --> 01:34:20,480
+The first big announcement of E3 2014 was a new updated version of its website dedicated to Nintendo, along with the official trailer for Animal Crossing, New Leaf and Super Smash Bros.
+
+982
+01:34:20,580 --> 01:34:22,952
+for the Wii U and Xbox One, and PlayStation 4.
+
+983
+01:34:24,680 --> 01:34:30,716
+A new Nintendo Direct is held now, which is the culmination of two weeks long events, from October 26th to the 31st.
+
+984
+01:34:32,200 --> 01:34:36,817
+The two days are spent on presentations, demos, and interviews with Nintendo on a number of topics.
+
+985
+01:34:37,720 --> 01:34:47,318
+With this Direct still in the early stages, we've gathered a list of the best of the best announcements as reported by media, as well as some of the best news that was revealed in the videos.
+
+986
+01:34:48,120 --> 01:34:54,728
+You can expect to know what Nintendo has in store for us before all the rest of you have been given what you've paid for over the last year.
+
+987
+01:34:56,870 --> 01:35:01,638
+For our coverage from E3, please use the links below as our guide.
+
+988
+01:35:02,540 --> 01:35:07,998
+Nintendo Directs for Nintendo Switch, New Nintendo 3DS, New Nintendo 3DS XL.
+
+989
+01:35:08,580 --> 01:35:10,402
+Subscribe, rate, and comment below.
+
+990
+01:35:25,850 --> 01:35:28,693
+Come on, come on, come on.
+
+991
+01:35:35,640 --> 01:35:36,556
+That's his first sentence.
+
+992
+01:35:36,800 --> 01:35:37,300
+Fuck.
+
+993
+01:35:41,610 --> 01:35:47,139
+Mario Maker 2 is in its third version of its popular Mario game series since the 2014.
+
+994
+01:35:47,680 --> 01:35:58,678
+Released on the Wii U, Nintendo 3DS, and Nintendo 3DS XL, the game was announced on Monday and went on sale earlier this month as part of a weekend bundle deal.
+
+995
+01:35:59,660 --> 01:36:10,618
+It's not surprising the games have struggled to make its mark on consumers after its 2014 release, with many fans questioning how Mario Maker will hold up to later, more mature versions of the series.
+
+996
+01:36:11,640 --> 01:36:16,797
+Now, Microsoft is trying to remedy that problem by releasing the new version of Minecraft.
+
+997
+01:36:17,740 --> 01:36:19,987
+See more on Nintendo Switch Launch Bundle.
+
+998
+01:36:20,810 --> 01:36:30,428
+The new version of Minecraft, dubbed Minecraft 6.3, has been released for the Xbox One this weekend and is part of a Microsoft exclusive weekend promotion.
+
+999
+01:36:31,290 --> 01:36:40,907
+Minecraft 6.3 is the first version of the game released for Windows 8 or Windows Store 8.1 and also supports the new Nintendo 3DS XL gamepad.
+
+1000
+01:36:42,750 --> 01:36:48,185
+However, the new version also requires players to upgrade to the new Nintendo Switch console.
+
+1001
+01:36:49,770 --> 01:36:58,545
+And Nintendo says that is why players can no longer jump into Minecraft with Minecraft 1.1 installed and running.
+
+1002
+01:37:01,470 --> 01:37:02,875
+Minecraft 6.3, by the way.
+
+1003
+01:37:06,990 --> 01:37:10,254
+The new Nintendo 3DS XL gamepad
+
+1004
+01:37:22,180 --> 01:37:22,786
+No, people are leaving.
+
+1005
+01:37:24,320 --> 01:37:25,381
+What's a storefront?
+
+1006
+01:37:33,430 --> 01:37:34,035
+Oh, boy.
+
+1007
+01:37:35,710 --> 01:37:37,985
+Yoshi is returning in Nintendogs.
+
+1008
+01:37:38,790 --> 01:37:40,217
+We'll get to see him in this week's update.
+
+1009
+01:37:40,860 --> 01:37:44,358
+So look for us to keep you updated on how he reacts to our new characters.
+
+1010
+01:37:44,780 --> 01:37:46,000
+Yoshi in Nintendogs.
+
+1011
+01:37:46,020 --> 01:37:47,362
+You don't have to go see the direct.
+
+1012
+01:38:07,670 --> 01:38:08,271
+Come on, come on, come on.
+
+1013
+01:38:13,420 --> 01:38:14,430
+Okay, okay, okay, okay.
+
+1014
+01:38:15,380 --> 01:38:15,880
+Star Fox.
+
+1015
+01:38:17,580 --> 01:38:18,609
+Big Star Fox announcement here.
+
+1016
+01:38:19,980 --> 01:38:26,989
+Star Fox Switch has been delayed due by the Nicholas team's ongoing support for Pokémon Go.
+
+1017
+01:38:27,930 --> 01:38:34,498
+They're pushing on with development of the upcoming title, and the team is also hard at work securing more games for the platform, including an announcement.
+
+1018
+01:38:36,340 --> 01:38:43,309
+For years, game developers have relied on the popularity of Pokémon Go and other applications to secure funding from Nintendo for development.
+
+1019
+01:38:44,210 --> 01:38:50,567
+Nicholas will also be working on more projects that are not the core title, but specialized like a Pokémon game.
+
+1020
+01:38:51,510 --> 01:38:58,879
+In fact, if a game is licensed and released and has a dedicated platform, you can count on Nicholas to be working on these.
+
+1021
+01:38:59,820 --> 01:39:04,588
+And it'll be interesting to see what projects Nicholas works on next and what its next titles include.
+
+1022
+01:39:05,970 --> 01:39:14,379
+It's worth noting that Pokémon Go's success can also be attributed to its mobile and gaming versions, allowing users to get in, out, and interact with Pokémon in different ways.
+
+1023
+01:39:15,160 --> 01:39:29,473
+The game even takes the same approaches to Pokémon-related items with its item collecting mechanics, including using PokeStops as an in-app store and in-app purchases user interface where users can... It's just Pokémon.
+
+1024
+01:39:37,040 --> 01:39:38,350
+Can I stream the Direct?
+
+1025
+01:39:39,660 --> 01:39:40,341
+Am I allowed to do that?
+
+1026
+01:39:45,490 --> 01:39:46,930
+Like, can I do that?
+
+1027
+01:39:46,950 --> 01:39:47,691
+Can I like stream it?
+
+1028
+01:40:02,220 --> 01:40:03,164
+Because I just need a sentence.
+
+1029
+01:40:07,160 --> 01:40:07,660
+Let's see here.
+
+1030
+01:40:21,650 --> 01:40:22,378
+What's going on?
+
+1031
+01:40:23,590 --> 01:40:24,209
+What is going on?
+
+1032
+01:40:24,250 --> 01:40:24,750
+You're right.
+
+1033
+01:40:33,420 --> 01:40:36,345
+I don't... I don't see anybody... I don't see anybody doing... streaming the direct...
+
+1034
+01:40:39,430 --> 01:40:40,569
+I'm not sure if I can.
+
+1035
+01:40:40,610 --> 01:40:42,434
+I don't know.
+
+1036
+01:40:45,220 --> 01:40:46,078
+Okay, wait, somebody else.
+
+1037
+01:40:46,200 --> 01:40:46,962
+Yeah, okay, hold on.
+
+1038
+01:40:53,120 --> 01:40:53,650
+Where the hell is it?
+
+1039
+01:40:54,160 --> 01:41:00,310
+Alright, I just need to hear what they say.
+
+1040
+01:41:00,610 --> 01:41:01,514
+I just need one sentence.
+
+1041
+01:41:05,450 --> 01:41:05,950
+Where is it?
+
+1042
+01:41:16,380 --> 01:41:17,285
+Okay, Nintendo Direct.
+
+1043
+01:41:20,340 --> 01:41:21,595
+Super Mario Maker 2 Direct.
+
+1044
+01:41:21,980 --> 01:41:22,480
+Okay, here it is.
+
+1045
+01:41:24,680 --> 01:41:26,500
+We just need whatever the first thing we hear is.
+
+1046
+01:41:26,540 --> 01:41:27,040
+Okay?
+
+1047
+01:41:27,640 --> 01:41:28,140
+Ready?
+
+1048
+01:41:29,500 --> 01:41:30,000
+Done.
+
+1049
+01:41:52,470 --> 01:41:53,510
+You don't even need to watch that direct.
+
+1050
+01:41:53,510 --> 01:41:54,411
+You don't have to leave.
+
+1051
+01:42:01,580 --> 01:42:04,928
+Tap this icon here and day becomes night.
+
+1052
+01:42:05,630 --> 01:42:08,725
+You are now part of a magical world, the realm of our dreams.
+
+1053
+01:42:09,830 --> 01:42:13,238
+So I guess there are a few things wrong with what that last line says.
+
+1054
+01:42:14,040 --> 01:42:19,700
+And I guess I could be thinking of some sort of magic that I can talk and feel in place and be within.
+
+1055
+01:42:19,740 --> 01:42:21,607
+Or maybe that doesn't happen at all.
+
+1056
+01:42:22,270 --> 01:42:28,628
+And when we are able to truly come and be here with you and speak with you, it will be a more wonderful experience.
+
+1057
+01:42:29,470 --> 01:42:30,220
+Well, thanks for listening.
+
+1058
+01:42:30,910 --> 01:42:34,307
+And as usual, I hope you have a lot of fun during this week's lesson.
+
+1059
+01:42:34,950 --> 01:42:40,308
+If you have any questions for me or the host, I'm always available on Tumblr for questions regarding this blog as well.
+
+1060
+01:42:40,930 --> 01:42:46,467
+I'm also free with a couple of free weeks of writing in exchange for reviews, links, and posts.
+
+1061
+01:42:47,350 --> 01:42:49,557
+Check out some of the links that I've written in the past for a taste.
+
+1062
+01:42:50,340 --> 01:42:54,657
+If you want to be notified when I publish more posts that might be of interest to you, you can sign up below.
+
+1063
+01:42:55,360 --> 01:42:56,691
+I'd like to hear your thoughts on this blog.
+
+1064
+01:42:57,700 --> 01:42:58,623
+Why is everybody on Tumblr?
+
+1065
+01:43:04,000 --> 01:43:06,519
+If you hit the angry sun, Mario will lose a life.
+
+1066
+01:43:06,600 --> 01:43:18,476
+Okay.
+
+1067
+01:43:32,330 --> 01:43:33,631
+Let's see what happens.
+
+1068
+01:43:41,060 --> 01:43:43,512
+If you hit the angry sun, Mario will lose a life.
+
+1069
+01:43:45,300 --> 01:43:48,057
+A lot of Mario is fun, and I think he has always been.
+
+1070
+01:43:48,520 --> 01:43:49,020
+I like it.
+
+1071
+01:43:49,390 --> 01:43:52,464
+But the characters in Mario games tend to have a very special way of making me cry.
+
+1072
+01:43:53,650 --> 01:43:56,423
+My favorite game to play while crying is Sonic Lost World.
+
+1073
+01:43:58,050 --> 01:44:01,577
+I don't play video games, but there has always been something I like to do when I'm crying.
+
+1074
+01:44:03,220 --> 01:44:05,296
+I usually do this before watching something sad.
+
+1075
+01:44:05,860 --> 01:44:08,387
+I just play the games and it takes me back to the real thing.
+
+1076
+01:44:09,690 --> 01:44:11,685
+I'm a bit of a sadist when it comes to my games.
+
+1077
+01:44:12,410 --> 01:44:15,786
+I usually like to listen and think about my mistakes and why I made them.
+
+1078
+01:44:16,730 --> 01:44:27,328
+When you're playing Mario, when you're sad, there will likely be something to think about, but when playing something sad, when you're sad, you can take in that experience in a different way.
+
+1079
+01:44:28,690 --> 01:44:33,599
+I always love Mario's music, so my first suggestion would be to listen to the game while crying.
+
+1080
+01:44:34,460 --> 01:44:34,960
+It can...
+
+1081
+01:44:45,780 --> 01:44:47,953
+It can really ring to the edge of your seat.
+
+1082
+01:44:49,200 --> 01:44:52,380
+And... I wasn't prepared for that one.
+
+1083
+01:44:52,400 --> 01:44:56,934
+I wasn't prepared for it.
+
+1084
+01:44:58,800 --> 01:44:59,432
+What else we got?
+
+1085
+01:44:59,880 --> 01:45:01,800
+One more and then I'm gonna stop doing video games.
+
+1086
+01:45:01,800 --> 01:45:02,689
+This is too much fun.
+
+1087
+01:45:02,790 --> 01:45:07,616
+But if you hit the moon, you'll wipe out a screen full of enemies.
+
+1088
+01:45:18,720 --> 01:45:20,082
+You don't even need to fuckin' watch the direct.
+
+1089
+01:45:27,550 --> 01:45:28,472
+More fun than Days Gone.
+
+1090
+01:45:35,490 --> 01:45:36,289
+This one sucks.
+
+1091
+01:45:36,330 --> 01:45:37,764
+I don't even need the music.
+
+1092
+01:45:38,390 --> 01:45:40,547
+But if you hit the moon, you wipe out a screen full of enemies.
+
+1093
+01:45:40,910 --> 01:45:42,362
+Just keep your focus on that screen.
+
+1094
+01:45:43,290 --> 01:45:45,709
+Also know that the game has not been released on Xbox One or PC.
+
+1095
+01:45:45,850 --> 01:45:46,986
+You can check out the demo here.
+
+1096
+01:45:47,270 --> 01:45:49,000
+You can also download the game on PC here.
+
+1097
+01:45:50,750 --> 01:45:51,250
+Okay.
+
+1098
+01:45:56,640 --> 01:45:58,753
+At night, expect a surprise or two.
+
+1099
+01:45:59,940 --> 01:46:03,505
+Depending on the theme...
+
+1100
+01:46:39,430 --> 01:46:43,298
+At night, expect a surprise or two, depending on the theme and how things are presented.
+
+1101
+01:46:44,140 --> 01:46:47,968
+It should be about an hour long, but there might be a couple of extras like some new faces.
+
+1102
+01:46:48,790 --> 01:46:54,868
+There's also some nice lighting and a nice view, so it is more of a short story with more action than a true movie.
+
+1103
+01:46:55,430 --> 01:46:59,118
+But it's good fun, and there are plenty of other people to play with, if you want to.
+
+1104
+01:47:00,040 --> 01:47:09,257
+The story starts in 1774 in an English town called Freetown, and runs through the years, from the Civil War to when the country decided to leave the Union.
+
+1105
+01:47:10,800 --> 01:47:13,533
+The American colonies were devastated by war.
+
+1106
+01:47:14,940 --> 01:47:16,320
+It's hard to fucking do some of these.
+
+1107
+01:47:16,340 --> 01:47:17,341
+They're just so out there.
+
+1108
+01:47:48,080 --> 01:47:51,665
+Alright, you just saw the whole direction.
+
+1109
+01:48:13,700 --> 01:48:14,861
+Why is lizard capitalized?
+
+1110
+01:48:22,810 --> 01:48:24,582
+Oh my god, what the fuck is this?
+
+1111
+01:48:25,850 --> 01:48:26,350
+Okay.
+
+1112
+01:48:40,950 --> 01:48:46,947
+If you combine a dog and a lizard, you get the lizards.
+
+1113
+01:48:48,090 --> 01:48:49,094
+The lizard will go off.
+
+1114
+01:48:50,580 --> 01:48:54,634
+But if you combine a dog and a lizard, you'll get the dog.
+
+1115
+01:48:56,340 --> 01:49:02,875
+Which means you need both these pieces to be in order to form a proper functioning lizard.
+
+1116
+01:49:05,340 --> 01:49:12,334
+So it was a long while before I could see the world beyond those two small legs, until the last bit of my life changed.
+
+1117
+01:49:15,460 --> 01:49:16,609
+My legs began to grow.
+
+1118
+01:49:18,040 --> 01:49:23,436
+I developed legs as an adult, which gave me a chance to travel and meet so many others in my community.
+
+1119
+01:49:24,960 --> 01:49:29,367
+My children's legs also gave me this chance to experience life with other people.
+
+1120
+01:49:30,870 --> 01:49:34,764
+They gave me the chance to live life with other people and explore different cultures.
+
+1121
+01:49:36,450 --> 01:49:39,415
+Now my children are the only ones who need those legs to live.
+
+1122
+01:49:42,160 --> 01:49:47,509
+I am so blessed that I've had such an amazing journey and the people in my life have become so much nicer.
+
+1123
+01:49:48,430 --> 01:49:51,585
+Life with my kids and my new legs were just amazing to me.
+
+1124
+01:49:52,570 --> 01:49:53,645
+They're beautiful faces.
+
+1125
+01:49:53,990 --> 01:49:58,546
+They've even gone to places I'm a long way away from in different directions.
+
+1126
+01:49:59,590 --> 01:50:02,349
+It's so cool because my kids and I have to go.
+
+1127
+01:50:02,430 --> 01:50:07,797
+We have to go.
+
+1128
+01:50:45,310 --> 01:50:45,810
+Okay.
+
+1129
+01:50:46,590 --> 01:50:47,090
+I don't know.
+
+1130
+01:50:49,050 --> 01:50:51,029
+This one's not even sad, it's just fucking weird.
+
+1131
+01:50:51,090 --> 01:50:56,236
+No, no Mario music.
+
+1132
+01:50:59,800 --> 01:51:02,403
+In the ground theme, Goombas will float.
+
+1133
+01:51:39,260 --> 01:51:44,516
+If you combine a rat and a donkey in the ground theme, Goombas will float over them until they die.
+
+1134
+01:51:45,740 --> 01:51:47,896
+They look like two tiny Goombas playing chicken.
+
+1135
+01:51:48,520 --> 01:51:52,313
+Mike Wojcicki, Donkey Kong Country CFO.
+
+1136
+01:51:54,500 --> 01:51:59,837
+For those of you that prefer video games over music, Donkey Kong Country 3 is also a solid game.
+
+1137
+01:52:00,760 --> 01:52:02,927
+And it's worth mentioning that some of the characters don't even appear.
+
+1138
+01:52:03,870 --> 01:52:07,958
+You don't hear them when you kill the giant goombas or the goombas come out of the ground after beating the game.
+
+1139
+01:52:08,740 --> 01:52:13,948
+And you don't hear them while the player does anything with the super mushroom after defeating the crazy Goron.
+
+1140
+01:52:15,230 --> 01:52:18,565
+A few of the characters also appear in a small area on the game's loading screen.
+
+1141
+01:52:19,630 --> 01:52:20,998
+On Kong Skull Island.
+
+1142
+01:52:22,970 --> 01:52:27,487
+The game starts with Kong having to defeat his way through what appears to be many flying enemies.
+
+1143
+01:52:28,350 --> 01:52:34,708
+The only enemy he's encountered in his exploration of the island, he can easily beat without using any other weapons or items.
+
+1144
+01:52:35,610 --> 01:52:50,270
+When he finds King Slump's nest to start his journey, he's... Somebody said to try this one.
+
+1145
+01:53:05,520 --> 01:53:07,418
+Use the last sentence of this to make a new one?
+
+1146
+01:53:07,640 --> 01:53:08,140
+Okay.
+
+1147
+01:53:17,050 --> 01:53:18,212
+Use the last sentence.
+
+1148
+01:53:27,890 --> 01:53:29,994
+Here we go.
+
+1149
+01:53:38,930 --> 01:53:41,398
+Let me tell you a sad story.
+
+1150
+01:53:45,130 --> 01:53:47,343
+There was once a young boy who was not well liked.
+
+1151
+01:53:48,610 --> 01:53:51,817
+The older his friends became, the more bitter his hatred escalated.
+
+1152
+01:53:53,380 --> 01:53:57,516
+Every day they were beaten up so badly, he lost half of his face.
+
+1153
+01:53:58,440 --> 01:54:01,014
+His eyes were swollen shut and he was covered in bandages.
+
+1154
+01:54:02,240 --> 01:54:04,093
+To see how he really felt was beyond words.
+
+1155
+01:54:05,060 --> 01:54:08,034
+And every time it seemed they could just keep going, the punishment would get worse.
+
+1156
+01:54:09,400 --> 01:54:11,473
+One day a woman stopped in to buy some bread.
+
+1157
+01:54:12,520 --> 01:54:13,574
+He didn't listen to her.
+
+1158
+01:54:14,080 --> 01:54:14,907
+He didn't seem to care.
+
+1159
+01:54:16,540 --> 01:54:19,034
+Then one day he walked right into her bedroom.
+
+1160
+01:54:20,000 --> 01:54:21,385
+She screamed and ran out screaming.
+
+1161
+01:54:22,630 --> 01:54:25,190
+The next morning she said to her parents, I don't know what I did to him.
+
+1162
+01:54:25,250 --> 01:54:25,833
+You're useless.
+
+1163
+01:54:29,550 --> 01:54:30,961
+He just stood there and didn't even move.
+
+1164
+01:54:32,090 --> 01:54:33,982
+All the while the old man tried to comfort him.
+
+1165
+01:54:35,170 --> 01:54:36,963
+Then one day there was some sort of accident.
+
+1166
+01:54:37,870 --> 01:54:44,587
+A boy was playing with his friends and the big wooden hammer fell on one of his friends and knocked him down as well.
+
+1167
+01:54:45,710 --> 01:54:50,436
+At the hospital the nurse looked on but still she said, not that bad and then something.
+
+1168
+01:54:53,500 --> 01:54:54,966
+Isn't this a Goomba story?
+
+1169
+01:54:58,600 --> 01:54:59,589
+The big wooden hammer.
+
+1170
+01:55:00,700 --> 01:55:02,186
+That's Mario with the Goombas.
+
+1171
+01:55:05,380 --> 01:55:07,929
+Princess Peach, like, they're just walking around, like, screaming.
+
+1172
+01:55:08,150 --> 01:55:17,485
+Let's try another one.
+
+1173
+01:55:20,410 --> 01:55:21,128
+It's not that bad.
+
+1174
+01:55:21,190 --> 01:55:32,368
+Alright, okay, let me tell you a sad story.
+
+1175
+01:55:33,590 --> 01:55:34,090
+Uh...
+
+1176
+01:55:36,060 --> 01:55:38,965
+Okay, I don't... We might have to abort this one halfway through.
+
+1177
+01:55:42,010 --> 01:55:43,220
+Let me tell you a sad story.
+
+1178
+01:55:44,410 --> 01:55:44,960
+Two friends.
+
+1179
+01:55:45,510 --> 01:55:46,761
+My best friend and myself.
+
+1180
+01:55:47,730 --> 01:55:49,897
+We were young and cute and cute little girls.
+
+1181
+01:55:50,780 --> 01:55:51,473
+We loved games.
+
+1182
+01:55:51,860 --> 01:55:52,508
+We loved music.
+
+1183
+01:55:53,460 --> 01:55:54,612
+We loved movies and books.
+
+1184
+01:55:55,320 --> 01:55:56,511
+We made fun of each other.
+
+1185
+01:55:57,500 --> 01:55:58,674
+And our mom liked games.
+
+1186
+01:55:59,220 --> 01:56:00,035
+We liked music.
+
+1187
+01:56:00,340 --> 01:56:01,395
+We loved Disney movies.
+
+1188
+01:56:01,780 --> 01:56:02,550
+We loved sports.
+
+1189
+01:56:03,260 --> 01:56:04,634
+And we all enjoyed playing games.
+
+1190
+01:56:05,180 --> 01:56:06,947
+We went to a game every weekend.
+
+1191
+01:56:07,690 --> 01:56:08,784
+It was always about the games.
+
+1192
+01:56:09,290 --> 01:56:11,727
+We would sit alone and play each other's computer games.
+
+1193
+01:56:12,110 --> 01:56:15,625
+And our mom would always ask what was that cool thing that we played.
+
+1194
+01:56:16,650 --> 01:56:17,555
+We would say that it was fun.
+
+1195
+01:56:20,410 --> 01:56:24,497
+And then when she wanted to play something that would involve kids, she took off.
+
+1196
+01:56:26,200 --> 01:56:27,410
+And that's when it gets weird.
+
+1197
+01:56:28,640 --> 01:56:29,572
+So then that's what happened.
+
+1198
+01:56:30,220 --> 01:56:35,610
+Because while my friends and I had a blast playing our first electronic games, I didn't have a great time.
+
+1199
+01:56:35,670 --> 01:56:37,232
+Something is wrong here, but you won't find...
+
+1200
+01:56:50,850 --> 01:56:52,152
+It was always about the games.
+
+1201
+01:57:01,390 --> 01:57:01,890
+Whatever.
+
+1202
+01:57:11,600 --> 01:57:12,100
+What?
+
+1203
+01:57:13,700 --> 01:57:14,502
+What the fuck?
+
+1204
+01:57:17,990 --> 01:57:19,818
+This one's all over the place.
+
+1205
+01:57:20,240 --> 01:57:22,091
+I don't even... Just...
+
+1206
+01:57:23,560 --> 01:57:28,000
+Let me tell you a sad story. For weeks I had been thinking the worst about my daughter and I was so ashamed about that.
+
+1207
+01:57:28,000 --> 01:57:30,557
+I would not take her out of bed every night because I really loved her.
+
+1208
+01:57:31,000 --> 01:57:39,000
+I don't mean to be a cruel mother or take all the credit for anything that happened but my wife is so nice to me that I was just looking at you and I couldn't put my face up so she wouldn't notice that I was crying.
+
+1209
+01:57:39,000 --> 01:57:46,998
+That's when I knew something- I knew I had to do something my wife came home from work and gave me a list of the friends we would be spending the night with.
+
+1210
+01:57:47,780 --> 01:57:56,938
+I don't know if I was the smartest person ever to think about any of this but after talking with several people two men and a woman I remember one of them telling me she's going to be so lonely tonight.
+
+1211
+01:57:58,000 --> 01:58:08,737
+I put together about $500 out of my own pocket and started planning I asked about my wife's and told my daughter to stay home while I sent the money home with friends she wanted to have dinner with that night with her.
+
+1212
+01:58:11,000 --> 01:58:13,243
+I don't- I have no idea...
+
+1213
+01:58:30,870 --> 01:58:31,370
+Ok.
+
+1214
+01:58:32,550 --> 01:58:33,529
+The world is a beautiful place.
+
+1215
+01:58:33,590 --> 01:58:36,954
+What is this?
+
+1216
+01:58:53,720 --> 01:58:54,934
+The world is a beautiful place.
+
+1217
+01:58:55,500 --> 01:58:56,472
+Beautiful all the time.
+
+1218
+01:58:57,060 --> 01:58:59,367
+I'm just happy you can see the trees and the sunset.
+
+1219
+01:59:00,430 --> 01:59:01,238
+I wish I knew your name.
+
+1220
+01:59:02,410 --> 01:59:04,703
+I don't know how to get it, but I wish I knew you.
+
+1221
+01:59:05,850 --> 01:59:07,036
+Molly to Charlie's girlfriend.
+
+1222
+01:59:10,030 --> 01:59:14,119
+Due to her life stolen from her, Molly may be very naive.
+
+1223
+01:59:14,360 --> 01:59:15,409
+Naive in naivety.
+
+1224
+01:59:16,740 --> 01:59:22,392
+That was shown quite clearly when she told Charlie's girlfriend, Nicole, that she wanted a ride for her birthday.
+
+1225
+01:59:26,080 --> 01:59:34,598
+When Nicole found out that Molly was missing and wanted to speak with Charlie's girlfriend, Charlie's girlfriend, Molly, immediately blamed herself and immediately took Nicole to the school.
+
+1226
+01:59:35,680 --> 01:59:39,056
+Charlie's girlfriend could just see that the girl was scared and started to get angry.
+
+1227
+01:59:39,780 --> 01:59:45,897
+This is how Molly began to distrust strangers, such as Nicole, Charlie, or the police, and often began telling Charlie to go away and not come back.
+
+1228
+01:59:46,940 --> 01:59:52,299
+When Molly was trying to get rid of Charlie's girlfriend, she did a similar trick to Charlie as she also tried to get rid of Nicole.
+
+1229
+01:59:52,600 --> 01:59:55,525
+When the situation became complicated, she realized Charlie... What the fuck?
+
+1230
+01:59:59,030 --> 02:00:00,192
+The world is a beautiful place.
+
+1231
+02:00:30,900 --> 02:00:31,476
+I fixed it.
+
+1232
+02:00:31,600 --> 02:00:32,100
+I fixed it.
+
+1233
+02:00:35,310 --> 02:00:41,919
+It's pretty relaxed.
+
+1234
+02:00:59,940 --> 02:01:01,143
+This is just meaningless.
+
+1235
+02:01:03,870 --> 02:01:06,449
+I don't think I can ride the Superman roller coaster.
+
+1236
+02:01:06,590 --> 02:01:08,744
+It looks too tall and scary on the front.
+
+1237
+02:01:09,690 --> 02:01:12,937
+One man wrote, I just want to ride it to visit.
+
+1238
+02:01:14,140 --> 02:01:18,418
+A Facebook friend who identified himself as David said it wouldn't make a difference for him.
+
+1239
+02:01:18,840 --> 02:01:20,170
+He only rolled the roller coaster at night.
+
+1240
+02:01:21,580 --> 02:01:22,339
+I like to ride.
+
+1241
+02:01:22,380 --> 02:01:24,236
+I just prefer to ride at night.
+
+1242
+02:01:24,760 --> 02:01:28,676
+His post read, I would rather ride on our local amusement park.
+
+1243
+02:01:29,780 --> 02:01:38,150
+I have a 7 to 15 year old son, so I want him to never be bored or not be distracted by the fact that my son rides one day.
+
+1244
+02:01:38,230 --> 02:01:40,344
+I don't know how old your son is.
+
+1245
+02:01:41,350 --> 02:01:43,263
+He's between 7 and 15.
+
+1246
+02:01:44,370 --> 02:01:45,739
+I have no idea.
+
+1247
+02:01:45,820 --> 02:01:48,072
+I missed a few birthdays.
+
+1248
+02:01:49,460 --> 02:01:50,904
+That's a gigantic gap.
+
+1249
+02:01:57,260 --> 02:02:00,089
+It's somewhere between 7 and 15, you know.
+
+1250
+02:02:00,370 --> 02:02:01,391
+He's a kid.
+
+1251
+02:02:41,800 --> 02:02:42,578
+Okay, here we go.
+
+1252
+02:02:42,680 --> 02:02:43,180
+Ready?
+
+1253
+02:02:51,470 --> 02:02:53,522
+Six Flags is the best amusement park.
+
+1254
+02:02:54,810 --> 02:03:00,706
+It's a great place to get your fix while you spend the day, and you can count on them to offer you the ultimate family experience.
+
+1255
+02:03:01,990 --> 02:03:04,466
+We had been visiting their theme park for the last five years.
+
+1256
+02:03:05,010 --> 02:03:11,439
+We've enjoyed our time there so much, we decided to move on to another location for our visit and the first thing we found was the parking.
+
+1257
+02:03:12,480 --> 02:03:13,305
+We were confused.
+
+1258
+02:03:14,270 --> 02:03:21,648
+So we went back to the park with our four-wheelers and went through three additional cars before walking right past another large park.
+
+1259
+02:03:22,670 --> 02:03:23,170
+That was it.
+
+1260
+02:03:23,710 --> 02:03:28,966
+We drove past the same cars and then stopped a second time with no one there or our SUV.
+
+1261
+02:03:30,470 --> 02:03:33,947
+But this time we didn't even bother leaving the lot for it to be in sight.
+
+1262
+02:03:34,610 --> 02:03:35,812
+It was just another car.
+
+1263
+02:03:39,680 --> 02:03:40,966
+It was just another car.
+
+1264
+02:03:44,340 --> 02:03:48,098
+It was just another car park with one other vehicle or even a single vehicle on the lot.
+
+1265
+02:03:48,580 --> 02:03:50,595
+There are four vehicle limits.
+
+1266
+02:03:51,340 --> 02:03:53,559
+They made me look like a fool and I had to take it out.
+
+1267
+02:03:53,620 --> 02:04:00,033
+But I did finally manage to move one of the two spaces I decided to stay.
+
+1268
+02:04:03,680 --> 02:04:06,229
+They have a long story that includes a lot of comments from customers.
+
+1269
+02:04:06,610 --> 02:04:07,472
+We were on the road.
+
+1270
+02:04:14,310 --> 02:04:14,810
+God damn it.
+
+1271
+02:04:14,830 --> 02:04:16,741
+I wish I could fucking compose myself on some of these.
+
+1272
+02:04:18,210 --> 02:04:20,570
+But when you... But you're driving around in circles.
+
+1273
+02:04:20,590 --> 02:04:22,005
+They have a shitload of parking lots.
+
+1274
+02:04:22,530 --> 02:04:26,317
+When you paid to get in and then you're driving around for parking and there's a four vehicle limit.
+
+1275
+02:04:27,600 --> 02:04:30,858
+And you're taking three cars and four four-wheelers?
+
+1276
+02:04:31,320 --> 02:04:32,279
+How many four-wheelers?
+
+1277
+02:04:32,320 --> 02:04:33,327
+How many cars do you have?
+
+1278
+02:04:35,360 --> 02:04:37,872
+You're just driving around looking for a parking spot.
+
+1279
+02:04:39,420 --> 02:04:40,762
+Fmeric, thanks for the 10 community subs.
+
+1280
+02:04:47,350 --> 02:04:47,670
+Thank you.
+
+1281
+02:04:47,670 --> 02:04:48,170
+That's 10.
+
+1282
+02:04:48,590 --> 02:04:49,090
+Big subs.
+
+1283
+02:04:49,410 --> 02:04:50,111
+Really appreciate that.
+
+1284
+02:04:55,660 --> 02:04:56,172
+God damn it.
+
+1285
+02:04:56,500 --> 02:04:56,820
+Alright.
+
+1286
+02:04:56,820 --> 02:04:57,260
+Let's try it.
+
+1287
+02:04:57,260 --> 02:04:57,760
+I like these.
+
+1288
+02:04:58,820 --> 02:04:59,841
+But thank you for the 10 subs.
+
+1289
+02:05:22,650 --> 02:05:24,705
+Six Flags is the best amusement park.
+
+1290
+02:05:25,430 --> 02:05:28,879
+They're located in Orlando, Florida, which is in the middle of Florida.
+
+1291
+02:05:29,460 --> 02:05:32,456
+The Orlando attractions are outstanding and are worth checking out.
+
+1292
+02:05:33,280 --> 02:05:36,127
+I had the opportunity to visit the following parks during a promotional tour.
+
+1293
+02:05:37,230 --> 02:05:40,847
+Inn of Dreams is one of the top attractions that's currently under construction.
+
+1294
+02:05:41,550 --> 02:05:46,687
+They did not say if the opening will take place soon or not, but I was told that the attraction should be ready at the end of summer 2017.
+
+1295
+02:05:47,510 --> 02:05:51,757
+I will give Inn of Dreams a 9 out of 10 for their experience.
+
+1296
+02:05:53,560 --> 02:05:56,460
+You can check out some photos below.
+
+1297
+02:05:56,500 --> 02:05:59,805
+It didn't even go.
+
+1298
+02:06:03,270 --> 02:06:05,089
+What are your favorite amusement park attractions?
+
+1299
+02:06:05,210 --> 02:06:06,364
+Let me know in the comment section.
+
+1300
+02:06:06,810 --> 02:06:09,227
+Do you enjoy visiting the parks in and out of Orlando?
+
+1301
+02:06:09,670 --> 02:06:11,526
+Do you have any experiences to share with us?
+
+1302
+02:06:11,950 --> 02:06:12,450
+Share with us.
+
+1303
+02:06:12,910 --> 02:06:13,991
+Like this video if you can.
+
+1304
+02:06:27,120 --> 02:06:27,778
+I'll do Disney World.
+
+1305
+02:06:27,860 --> 02:06:28,601
+One more Six Flags.
+
+1306
+02:06:46,240 --> 02:06:47,179
+I'm gonna try.
+
+1307
+02:06:47,240 --> 02:06:49,567
+I'm gonna try really hard.
+
+1308
+02:06:53,600 --> 02:06:54,832
+Oh, this is fucking hilarious.
+
+1309
+02:06:55,580 --> 02:06:57,099
+Oh, this huge bitch just came in.
+
+1310
+02:06:57,160 --> 02:06:58,309
+I'm gonna try as hard as I can.
+
+1311
+02:06:58,390 --> 02:06:59,503
+This is like the best one of the night.
+
+1312
+02:07:00,070 --> 02:07:01,157
+This is the best one of the whole day.
+
+1313
+02:07:03,050 --> 02:07:03,550
+Okay.
+
+1314
+02:07:05,330 --> 02:07:07,444
+Thank you so much to Lexi.
+
+1315
+02:07:08,310 --> 02:07:11,000
+Lexi Z for the hundred fucking bucks.
+
+1316
+02:07:11,060 --> 02:07:13,851
+10,000 bits.
+
+1317
+02:07:16,360 --> 02:07:18,159
+They say, I can't remember the last time I laughed this much.
+
+1318
+02:07:18,260 --> 02:07:19,979
+I'm crying of laughter and gasping for air.
+
+1319
+02:07:20,060 --> 02:07:21,259
+Thank you so much for making my day.
+
+1320
+02:07:21,320 --> 02:07:22,851
+Sincerely, an EU pleb.
+
+1321
+02:07:24,060 --> 02:07:25,258
+That's a fucking ton of money, Lexi.
+
+1322
+02:07:25,380 --> 02:07:25,880
+Thank you.
+
+1323
+02:07:26,470 --> 02:07:27,310
+I'm glad you're having a good time.
+
+1324
+02:07:27,330 --> 02:07:28,374
+This is fucking, this is a blast.
+
+1325
+02:07:32,610 --> 02:07:34,463
+Gasping for air, but yeah, a hundred bucks.
+
+1326
+02:07:35,530 --> 02:07:41,134
+And I'm going to compose myself as hard as I fucking can because this one has to be done completely without cracking.
+
+1327
+02:07:48,060 --> 02:07:48,841
+This is stupid.
+
+1328
+02:07:54,150 --> 02:07:55,229
+I have to get it out of my system.
+
+1329
+02:07:55,270 --> 02:07:56,851
+I gotta like fucking shake my body.
+
+1330
+02:08:08,800 --> 02:08:10,726
+Six Flags is the best amusement park.
+
+1331
+02:08:11,950 --> 02:08:15,447
+It's a park for fun, and I think it's pretty amazing.
+
+1332
+02:08:16,150 --> 02:08:18,646
+When we visited, our park had a really nice view from the park.
+
+1333
+02:08:19,230 --> 02:08:21,220
+You can see the entire park at your own pace for $5.
+
+1334
+02:08:23,130 --> 02:08:24,746
+This is a fun, cheap ride.
+
+1335
+02:08:25,210 --> 02:08:31,988
+For $8, you'll get a ride or two that takes you through the whole park, including a little fun boat ride down the park's pirate ship.
+
+1336
+02:08:32,630 --> 02:08:38,059
+So you get your ride, some food, and then you go back down in the boat and ride through the fun ride.
+
+1337
+02:08:38,900 --> 02:08:45,258
+The ride includes the ride itself with the boat, fun ride, a few drinks, and some souvenirs.
+
+1338
+02:08:46,020 --> 02:08:49,127
+It's a great place to hang out with your friends and a great place to visit during the day.
+
+1339
+02:08:50,330 --> 02:08:51,907
+All in all, this place is well worth the $7.
+
+1340
+02:08:52,230 --> 02:08:54,187
+They have tons of rides.
+
+1341
+02:08:54,530 --> 02:09:07,004
+I've been looking forward to some of my friends coming there, including the Great Wall of China, the Three Kings, King Kong, the world's biggest monkey rides, all the giant bats,
+
+1342
+02:09:26,410 --> 02:09:30,028
+The Great Wall of China is in six flags.
+
+1343
+02:09:30,450 --> 02:09:32,570
+It's five dollars, by the way, eight dollars.
+
+1344
+02:09:32,610 --> 02:09:37,901
+What a fucking value for seven dollars to go see the Great Wall of China.
+
+1345
+02:09:42,550 --> 02:09:44,356
+The Three Kings.
+
+1346
+02:09:48,310 --> 02:10:13,110
+biggest monkey rides oh this is fucking I want to like I want to like eat this one oh it's dude just this sentence here this is like the ride includes the ride itself with the boat fun ride it's just like oh my god more fucking huge amount of money
+
+1347
+02:10:20,900 --> 02:10:22,646
+Thank you for the hundred fucking bucks, smotherm.
+
+1348
+02:10:26,720 --> 02:10:27,341
+10,000 bits.
+
+1349
+02:10:32,730 --> 02:10:34,179
+Well, I know where I'm heading this summer.
+
+1350
+02:10:35,950 --> 02:10:36,714
+Six Chinas!
+
+1351
+02:10:39,830 --> 02:10:44,408
+Can you imagine if somebody was talking about, like, this place, Six Flags, and, yeah, yeah, this is cool.
+
+1352
+02:10:44,950 --> 02:10:46,084
+They have a fun boat ride.
+
+1353
+02:10:46,610 --> 02:10:47,561
+You can have a few drinks.
+
+1354
+02:10:48,350 --> 02:10:48,730
+It's cool.
+
+1355
+02:10:48,730 --> 02:10:49,625
+You can hang out with your friends.
+
+1356
+02:10:49,890 --> 02:10:51,416
+You can also visit the Great Wall of China.
+
+1357
+02:10:52,580 --> 02:10:53,424
+And the Three Kings.
+
+1358
+02:10:56,620 --> 02:10:58,537
+This is like a historical landmark.
+
+1359
+02:10:58,880 --> 02:11:00,159
+This is not an amusement park.
+
+1360
+02:11:00,260 --> 02:11:00,770
+What do you, what?
+
+1361
+02:11:01,300 --> 02:11:02,960
+Why is Six Flags right here?
+
+1362
+02:11:03,000 --> 02:11:06,927
+And it's only seven bucks.
+
+1363
+02:11:08,370 --> 02:11:09,672
+Then you get all the giant bats.
+
+1364
+02:11:16,900 --> 02:11:20,616
+Yeah, the world's biggest monkey ride.
+
+1365
+02:11:21,500 --> 02:11:23,145
+What does that even fucking mean?
+
+1366
+02:11:28,080 --> 02:11:29,584
+Like look, is this included?
+
+1367
+02:11:32,130 --> 02:11:35,468
+Is King Kong included in the world's biggest monkey rides?
+
+1368
+02:11:35,930 --> 02:11:37,912
+This is the world's biggest monkey ride.
+
+1369
+02:11:46,600 --> 02:11:47,661
+I feel like I have to do one more.
+
+1370
+02:12:06,920 --> 02:12:08,885
+This is, give me a fucking break.
+
+1371
+02:12:14,920 --> 02:12:15,622
+Okay, you ready?
+
+1372
+02:12:18,650 --> 02:12:20,509
+Okay, this is the last Six Flags.
+
+1373
+02:12:20,630 --> 02:12:21,814
+Last one from Six Flags.
+
+1374
+02:12:26,530 --> 02:12:28,682
+Six Flags is an amazing amusement park.
+
+1375
+02:12:30,070 --> 02:12:31,022
+We've always said that.
+
+1376
+02:12:31,650 --> 02:12:33,746
+It's one of the nicest locations around as well.
+
+1377
+02:12:34,350 --> 02:12:37,322
+The ride is fun and the staff are all fantastic.
+
+1378
+02:12:39,110 --> 02:12:41,446
+I always liked the rides because of their unique nature.
+
+1379
+02:12:42,110 --> 02:12:45,156
+Our friend got the two-day pass, which included the 5000 and 8000.
+
+1380
+02:12:47,480 --> 02:12:49,711
+While my friend loved it, the other two fell in love with it.
+
+1381
+02:12:51,600 --> 02:12:57,238
+The 5000 has a great layout, a great sound, a great view of the park with parking behind you.
+
+1382
+02:12:57,700 --> 02:12:58,915
+There's a lot of people walking around.
+
+1383
+02:12:59,300 --> 02:13:00,749
+We had the 1.25 mile loop track of it.
+
+1384
+02:13:02,700 --> 02:13:11,418
+The 8000 is about five blocks long that goes around every park and there's benches on the end for people to sit and talk.
+
+1385
+02:13:12,260 --> 02:13:19,709
+We really enjoyed both and the only issue that came up was that they had to change the speed of the loop as that was confusing for children.
+
+1386
+02:13:20,430 --> 02:13:25,668
+They would go faster after the loop as they're getting the feel of it and then slower when they're taking it back.
+
+1387
+02:13:26,310 --> 02:13:29,325
+It was frustrating that they had to change the pace after just three minutes.
+
+1388
+02:13:30,350 --> 02:13:38,075
+While they are great... From my understanding, this was $5,000 to walk around in a circle.
+
+1389
+02:13:45,160 --> 02:13:46,203
+and the $8,000 one is smaller.
+
+1390
+02:13:52,580 --> 02:13:53,445
+Wait, it's a marathon.
+
+1391
+02:13:54,410 --> 02:13:56,204
+An 8K, we had the 1.2, wait.
+
+1392
+02:13:56,970 --> 02:13:58,950
+Wait, hold on.
+
+1393
+02:13:58,970 --> 02:14:03,316
+Wait, it's a five kilometer run?
+
+1394
+02:14:18,390 --> 02:14:18,971
+They said miles.
+
+1395
+02:14:22,380 --> 02:14:24,230
+You just go to Six Flags to do a 5K?
+
+1396
+02:14:25,980 --> 02:14:29,085
+I thought I was talking about it was five grand or eight grand packages.
+
+1397
+02:14:32,690 --> 02:14:33,170
+One more.
+
+1398
+02:14:33,170 --> 02:14:34,484
+I fucking, I have to.
+
+1399
+02:14:35,110 --> 02:14:35,610
+I'm sorry.
+
+1400
+02:14:48,830 --> 02:14:50,106
+No, this one, we got a bad one.
+
+1401
+02:14:50,410 --> 02:14:51,276
+This one just, like, sucks.
+
+1402
+02:14:53,190 --> 02:14:54,369
+Six Flags is the best amusement park.
+
+1403
+02:14:54,410 --> 02:14:55,349
+It's a unique nature in history.
+
+1404
+02:14:55,390 --> 02:14:56,955
+Make it more than just a place to go to sleep.
+
+1405
+02:14:58,500 --> 02:14:59,742
+This one sucks.
+
+1406
+02:15:12,560 --> 02:15:13,641
+Okay, this is the last one.
+
+1407
+02:15:30,510 --> 02:15:31,010
+Okay.
+
+1408
+02:15:32,970 --> 02:15:34,272
+Final one from Six Flags.
+
+1409
+02:15:40,020 --> 02:15:41,833
+Six Flags is the best amusement park.
+
+1410
+02:15:42,780 --> 02:15:44,015
+I love the roller coasters.
+
+1411
+02:15:44,480 --> 02:15:47,235
+Roller coasters, amusement parks, roller coasters.
+
+1412
+02:15:48,040 --> 02:15:49,614
+It's always crazy and has such great music.
+
+1413
+02:15:50,340 --> 02:15:55,217
+I was going to try the Haunted Mansion at least once, but then after watching the video, it looked really good on TV.
+
+1414
+02:15:56,100 --> 02:16:00,108
+I did get one roller skater, but I was too afraid to ride because of how weird it looked.
+
+1415
+02:16:00,870 --> 02:16:03,987
+I was going to try roller coasters next day after watching the video.
+
+1416
+02:16:04,630 --> 02:16:09,167
+But then I realized that I still have a lot of stuff to do while I wait, which is not fun.
+
+1417
+02:16:09,910 --> 02:16:13,026
+I guess I'll stick with the attractions for now, but I'll definitely come back next year.
+
+1418
+02:16:13,810 --> 02:16:14,937
+I love watching this video.
+
+1419
+02:16:15,420 --> 02:16:17,835
+There were so many things to consider, and it was really interesting.
+
+1420
+02:16:18,600 --> 02:16:23,767
+I'll try to read the directions on the website and make sure I get my roller coaster properly constructed.
+
+1421
+02:16:39,000 --> 02:16:42,780
+You could really make many choices if you follow it very precisely.
+
+1422
+02:16:42,820 --> 02:16:45,283
+It just wasn't there for me, and it was too weird.
+
+1423
+02:16:51,510 --> 02:16:52,309
+I love this one.
+
+1424
+02:16:52,330 --> 02:16:54,119
+I'm a big fan of Roller Coaster's roller.
+
+1425
+02:16:56,170 --> 02:17:02,410
+He's gonna build his own, like, Mount Doom in his backyard?
+
+1426
+02:17:02,470 --> 02:17:04,035
+You're gonna build your own, like...
+
+1427
+02:17:05,480 --> 02:17:06,612
+Superman Ride of Steel?
+
+1428
+02:17:07,360 --> 02:17:08,160
+I did not read that.
+
+1429
+02:17:08,180 --> 02:17:08,996
+I did not see that part.
+
+1430
+02:17:09,220 --> 02:17:09,800
+That threw me off.
+
+1431
+02:17:23,870 --> 02:17:24,370
+Ugh.
+
+1432
+02:17:44,360 --> 02:17:57,397
+oh my god my fucking my throat hurts oh how long holy shit's been two hours and 20 minutes oh god
+
+1433
+02:18:10,410 --> 02:18:14,637
+Alright, so we need... No, no, no, it can't be that again.
+
+1434
+02:18:16,120 --> 02:18:25,132
+Well, like, I don't know, what's... If I play Disney music, I'm going to jail.
+
+1435
+02:18:33,060 --> 02:18:33,560
+How about this one?
+
+1436
+02:18:41,520 --> 02:18:43,103
+Disney World sucks to see us.
+
+1437
+02:18:51,660 --> 02:18:57,536
+More news... Disney World sucks to see us.
+
+1438
+02:18:58,900 --> 02:19:01,152
+Battleship has been shut down until further notice.
+
+1439
+02:19:02,600 --> 02:19:03,633
+More news and updates though.
+
+1440
+02:19:04,240 --> 02:19:07,696
+The Hollywood Reporter has issued the following statement after the Disney Parks and Resorts announcement.
+
+1441
+02:19:08,480 --> 02:19:13,388
+This morning, Marvel announced that Guardians of the Galaxy 4 will be returning to theaters on March 5th, 2017.
+
+1442
+02:19:14,930 --> 02:19:19,607
+As it is a brand new franchise, the announcement of a movie is always the biggest event of a company's lifespan.
+
+1443
+02:19:20,390 --> 02:19:24,707
+At this late stage of the game, nothing is announced, even with an official announcement the following week.
+
+1444
+02:19:25,530 --> 02:19:36,289
+However, after reading the statement Disney released after we were able to go backstage with the cast at the opening night premiere party in Burbank and see the trailer from last weekend's movie, I think we can all agree with them it'll happen.
+
+1445
+02:19:36,950 --> 02:19:42,359
+Marvel and Marvel Studios have invested a hell of a lot of talent into this universe, and I applaud them for pulling it together to do so.
+
+1446
+02:19:43,040 --> 02:19:52,357
+To all their fans out there, Marvel has been wonderful to visit, and we will see you again in a few weeks for yet another exciting release in another chapter of Marvel Studios' Phase 1 Avengers.
+
+1447
+02:19:54,180 --> 02:19:55,362
+They're going backwards.
+
+1448
+02:19:59,250 --> 02:19:59,750
+Phase one.
+
+1449
+02:19:59,750 --> 02:20:00,250
+Avengers.
+
+1450
+02:20:33,080 --> 02:20:34,840
+This one seems all over the place.
+
+1451
+02:20:34,880 --> 02:20:36,642
+Okay, let's try it.
+
+1452
+02:20:45,870 --> 02:20:46,370
+Okay.
+
+1453
+02:20:52,270 --> 02:20:53,898
+I fell asleep during the presentation.
+
+1454
+02:20:56,330 --> 02:20:59,196
+And my son did not wake up until four hours later.
+
+1455
+02:21:01,120 --> 02:21:06,529
+While some people complained to me that they were sleep-deprived while they were watching it, it was not until after 4 a.m.
+
+1456
+02:21:07,350 --> 02:21:08,059
+or 6 a.m.
+
+1457
+02:21:08,910 --> 02:21:09,455
+that I woke up.
+
+1458
+02:21:11,270 --> 02:21:17,758
+My son stayed up later than me, and I have always known that I slept for five or six hours before an appointment.
+
+1459
+02:21:19,180 --> 02:21:23,676
+I remember not being sleepy in the morning, or even when I went to work.
+
+1460
+02:21:24,720 --> 02:21:26,443
+It was the night before my first birthday.
+
+1461
+02:21:31,450 --> 02:21:32,841
+My parents are both doctors.
+
+1462
+02:21:33,970 --> 02:21:36,906
+My mother-in-law is in obstetrics and gynecology.
+
+1463
+02:21:37,630 --> 02:21:44,926
+And while the two jobs are completely different positions, it is clear that our family's backgrounds have little to do with each other or our work schedules.
+
+1464
+02:21:46,630 --> 02:21:59,968
+The main difference between attending an obstetrician or gynecologist and an anesthesiologist is that a doctor is trained from an early age to handle medical emergencies, to be able to offer better care and to give faster feedback.
+
+1465
+02:22:01,310 --> 02:22:10,542
+Both a medical doctor and an anesthesiologist are trained in anesthesiology, which is the application of current medical techniques to... Wait, am I under anesthesia?
+
+1466
+02:22:16,910 --> 02:22:17,540
+Hold on, wait.
+
+1467
+02:22:18,130 --> 02:22:22,994
+Am I... Is it... Was I just on... I was under anesthesia.
+
+1468
+02:22:29,340 --> 02:22:29,840
+Alright, I'm
+
+1469
+02:22:38,620 --> 02:22:40,402
+Okay, I'll do a wrestling intro after this one.
+
+1470
+02:22:47,150 --> 02:22:48,489
+We've been playing for too long.
+
+1471
+02:22:48,530 --> 02:22:49,439
+I need to capture again.
+
+1472
+02:22:49,540 --> 02:22:50,040
+Yeah.
+
+1473
+02:23:08,430 --> 02:23:22,629
+I'm just gonna put something on Random music in the background
+
+1474
+02:23:32,750 --> 02:23:34,483
+I have trouble sleeping, I said.
+
+1475
+02:23:35,390 --> 02:23:35,937
+What's the matter?
+
+1476
+02:23:36,950 --> 02:23:38,904
+And then when I lay down, it won't go on.
+
+1477
+02:23:39,790 --> 02:23:43,618
+To which I told her not to worry, for she will be able to get me up again in six minutes.
+
+1478
+02:23:44,660 --> 02:23:45,752
+She looked at me with disgust.
+
+1479
+02:23:46,520 --> 02:23:48,211
+She then looked at me with disgust.
+
+1480
+02:23:49,520 --> 02:23:56,257
+Then she pulled me up by the shoulders again till I gave up all hope and asked all my questions that she might be able to help me.
+
+1481
+02:23:57,580 --> 02:23:58,844
+The time was three in the evening.
+
+1482
+02:24:00,450 --> 02:24:02,199
+When I saw myself on the floor...
+
+1483
+02:24:04,230 --> 02:24:06,621
+I was in pain and had blood running down my face.
+
+1484
+02:24:08,590 --> 02:24:12,765
+After some time I woke up, and I saw the man sitting there who could not reach me.
+
+1485
+02:24:14,150 --> 02:24:15,700
+Hello, Mr. Jackson, how's the end?
+
+1486
+02:24:17,110 --> 02:24:23,859
+And I answered him without a word, as if it was very simple, since I knew it could only be solved by a miracle.
+
+1487
+02:24:24,920 --> 02:24:26,673
+No, he said, it's nothing.
+
+1488
+02:24:27,580 --> 02:24:28,267
+My wife's dead.
+
+1489
+02:24:29,500 --> 02:24:32,213
+He looked with surprise at me as well as I did at him.
+
+1490
+02:24:33,620 --> 02:24:35,683
+He was trembling like a leaf that's just broken.
+
+1491
+02:25:27,820 --> 02:25:35,936
+Okay.
+
+1492
+02:25:37,680 --> 02:25:43,387
+In this corner, weighing in at 260 pounds from Burbank, California, the Cruiser Crusher.
+
+1493
+02:25:46,130 --> 02:25:47,100
+As he says in the video.
+
+1494
+02:25:48,090 --> 02:25:51,586
+When you think about the size of that thing, it's a miracle that I can make it out.
+
+1495
+02:25:52,410 --> 02:25:55,507
+It looks like it's in trouble, so I'm not too worried about it.
+
+1496
+02:25:56,010 --> 02:25:59,097
+I'm really excited for to get started on my next ride.
+
+1497
+02:26:00,200 --> 02:26:01,171
+The last ride of your life.
+
+1498
+02:26:01,980 --> 02:26:02,729
+The end of your road.
+
+1499
+02:26:03,640 --> 02:26:04,140
+It's yours.
+
+1500
+02:26:05,200 --> 02:26:06,562
+Check out this video for more photos.
+
+1501
+02:26:23,000 --> 02:26:26,024
+Here we go.
+
+1502
+02:27:08,760 --> 02:27:10,652
+It cleans out pores and heals blemishes.
+
+1503
+02:27:11,920 --> 02:27:14,294
+Use it to hydrate the skin with the benefits of coconut oil.
+
+1504
+02:27:15,420 --> 02:27:17,916
+It leaves an impossibly beautiful, almost organic look.
+
+1505
+02:27:18,620 --> 02:27:22,296
+The oil transforms your skin and creates a truly luxurious effect.
+
+1506
+02:27:23,240 --> 02:27:33,752
+The coconut oil provides hydration, hydrating, and nourishing ingredients like coconut flaxseed oil and aloe vera gel, and the oil helps to replenish damaged sebaceous glands.
+
+1507
+02:28:13,700 --> 02:28:14,200
+No.
+
+1508
+02:28:16,090 --> 02:28:16,674
+Go forward.
+
+1509
+02:28:19,190 --> 02:28:20,017
+Optimus Prime.
+
+1510
+02:28:21,530 --> 02:28:23,044
+This is the last page I was at.
+
+1511
+02:28:23,710 --> 02:28:25,345
+I typed in talk to Transformer.
+
+1512
+02:28:25,910 --> 02:28:27,650
+Optimus Prime, Bumblebee, Megatron.
+
+1513
+02:28:27,650 --> 02:28:28,303
+I gotta take that one.
+
+1514
+02:28:28,650 --> 02:28:31,636
+Optimus Prime, Bumblebee, Megatron, Transform and talk to Transformer.
+
+1515
+02:28:33,860 --> 02:28:35,417
+Okay.
+
+1516
+02:28:35,740 --> 02:28:36,321
+Fuck, what was it?
+
+1517
+02:28:55,580 --> 02:29:00,348
+Bumbly V. Why am I playing YouTuber music?
+
+1518
+02:29:01,890 --> 02:29:03,806
+Because I was going to do a YouTuber ad for makeup.
+
+1519
+02:29:04,310 --> 02:29:16,666
+Alright, here we go.
+
+1520
+02:29:21,330 --> 02:29:22,822
+Is this the theme song to Transformers?
+
+1521
+02:29:23,870 --> 02:29:25,004
+Oh, it's the old Transformers.
+
+1522
+02:29:25,470 --> 02:29:26,354
+I want, like, the new one.
+
+1523
+02:29:29,690 --> 02:29:30,333
+Alright, this is fine.
+
+1524
+02:29:34,530 --> 02:29:38,162
+Optimus Prime, Megatron, and Bumblebee.
+
+1525
+02:29:40,370 --> 02:29:45,198
+The Autobots are later encountered again in a fight against them, which ends with the latter being defeated.
+
+1526
+02:29:46,060 --> 02:29:48,852
+Prime's body is then dropped into the sea by Starscream.
+
+1527
+02:29:50,760 --> 02:29:54,056
+A few years later, Galvatron was fighting his fellow primates.
+
+1528
+02:29:54,880 --> 02:30:01,838
+After suffering from a debilitating brain disorder, he had to take a rest, and was then replaced by a new body.
+
+1529
+02:30:02,720 --> 02:30:09,489
+Later, Megatron took the new body on his ship for his own purposes of testing its abilities.
+
+1530
+02:30:10,510 --> 02:30:11,035
+To no avail.
+
+1531
+02:30:12,470 --> 02:30:16,545
+Later, Galvatron used its powerful powers to destroy the Autobots on Cybertron.
+
+1532
+02:30:17,790 --> 02:30:22,258
+Galvatron would later come up with a plan to use these powers on Cybertron himself.
+
+1533
+02:30:23,540 --> 02:30:29,128
+He used some of the new body's power to create a gigantic giant Energon beast.
+
+1534
+02:30:30,850 --> 02:30:34,467
+The beast was so massive it actually affected the size of Cybertron.
+
+1535
+02:30:35,230 --> 02:30:40,598
+The beast used these powers on the Autobots, allowing them to eventually destroy that monstrous being.
+
+1536
+02:30:41,760 --> 02:30:50,729
+In another scenario, Starscream used Megatron to create Energon Beast to be used to power a massive weapon which would destroy the moon.
+
+1537
+02:30:51,730 --> 02:30:52,230
+Despite
+
+1538
+02:31:29,440 --> 02:31:30,907
+I hate to leave a review this bad.
+
+1539
+02:31:33,400 --> 02:31:36,532
+But it's all because I wasn't in a good mood last week.
+
+1540
+02:31:38,700 --> 02:31:40,538
+So how do we feel about the current state of both our homes?
+
+1541
+02:31:40,760 --> 02:31:42,111
+Our pets?
+
+1542
+02:31:43,200 --> 02:31:43,700
+Our marriage?
+
+1543
+02:31:45,020 --> 02:31:50,627
+How do we feel about the fact that I will be giving a free presentation at a local pet convention this year, but I have to cancel?
+
+1544
+02:31:53,110 --> 02:31:56,546
+I would like to have the opportunity to talk to the people at the conference about pet therapy.
+
+1545
+02:31:57,450 --> 02:31:58,301
+I would like to be invited.
+
+1546
+02:31:58,970 --> 02:32:02,625
+I'd like to talk to other pet therapy professionals, but I've already missed that last time.
+
+1547
+02:32:03,830 --> 02:32:05,964
+We've already missed the holidays with our families, to be honest.
+
+1548
+02:32:06,870 --> 02:32:07,733
+And there's nothing to do.
+
+1549
+02:32:09,360 --> 02:32:10,911
+You can't even attend the Pet Expo.
+
+1550
+02:32:12,100 --> 02:32:15,547
+I'm not even allowed into any of the pet shows because I've missed all the parties.
+
+1551
+02:32:17,030 --> 02:32:21,579
+It's really difficult for me to be able to attend these events and not feel like my life is in jeopardy.
+
+1552
+02:32:21,880 --> 02:32:22,380
+What?
+
+1553
+02:32:23,720 --> 02:32:26,055
+There are a lot of myths out there about animal behavior.
+
+1554
+02:32:26,800 --> 02:32:28,907
+I just want to stress out on this one.
+
+1555
+02:32:32,440 --> 02:32:32,940
+Myth.
+
+1556
+02:32:33,440 --> 02:32:34,773
+Dog owners are too strict.
+
+1557
+02:32:35,540 --> 02:32:39,979
+Dog... What is at this convention?
+
+1558
+02:32:40,260 --> 02:32:41,745
+Is it a bunch of wild bears?
+
+1559
+02:32:46,760 --> 02:32:48,797
+Alright, let's use this myth.
+
+1560
+02:32:49,200 --> 02:32:50,532
+Dog owners are too strict.
+
+1561
+02:32:51,480 --> 02:33:04,357
+Dogs are... What the fuck?
+
+1562
+02:33:10,060 --> 02:33:10,560
+Okay.
+
+1563
+02:33:17,250 --> 02:33:18,236
+This one didn't even need music.
+
+1564
+02:33:20,470 --> 02:33:22,042
+Dog owners are too strict.
+
+1565
+02:33:23,010 --> 02:33:27,107
+Dogs are smart about obedience routines, but many dog owners simply are not.
+
+1566
+02:33:27,850 --> 02:33:33,719
+As a result, many dogs are not only misbehaving, but also causing problems for owners and other visitors alike.
+
+1567
+02:33:34,680 --> 02:33:38,108
+If you live in an apartment complex, you are one of the most frequent visitors to your apartment building.
+
+1568
+02:33:38,850 --> 02:33:54,479
+If, as a result, you discover that one-bedroom apartments you once occupied in an older building no longer function smoothly, or other furniture has deteriorated severely, or that your dog has been barking and barking and so forth, it's highly likely your dogs will cause the trouble for other visitors as well.
+
+1569
+02:33:56,180 --> 02:34:13,399
+A 2012 study conducted by Dr. Richard L. Poulin and his colleagues published in the September 2012 issue of Veterinary Practice suggests that no matter how good a dog may be at obedience training programs, it is difficult to train and test them adequately because they are trained and tested only on a limited number of dogs.
+
+1570
+02:34:14,400 --> 02:34:20,870
+Poulin and his team examined the relationships between six types of dog behaviors identified in previous studies by the American Kennel Club and
+
+1571
+02:34:27,260 --> 02:34:41,339
+boring this is just the rest of the paper we just got the rest of the article
+
+1572
+02:35:02,890 --> 02:35:04,632
+I'm just gonna read a whole science article.
+
+1573
+02:35:45,030 --> 02:35:47,118
+This stream is making me ResidentSleeper.
+
+1574
+02:35:47,620 --> 02:35:48,616
+Laugh out loud.
+
+1575
+02:35:48,860 --> 02:35:49,634
+At GoFundMe, LOL.
+
+1576
+02:35:49,960 --> 02:35:50,794
+At GoFundMe, LOL.
+
+1577
+02:35:51,120 --> 02:35:52,095
+At GoFundMe, LOL.
+
+1578
+02:35:52,420 --> 02:35:54,940
+Ay, ay, ay, ay, ay, ay.
+
+1579
+02:35:54,980 --> 02:35:55,974
+I hope so.
+
+1580
+02:35:56,360 --> 02:35:58,629
+And so can make this thread awesome.
+
+1581
+02:35:58,870 --> 02:35:59,190
+Ay, yo.
+
+1582
+02:35:59,190 --> 02:35:59,943
+I hope so.
+
+1583
+02:36:00,370 --> 02:36:01,886
+And so can make this thread awesome, LOL.
+
+1584
+02:36:02,310 --> 02:36:03,209
+Ay, I hope so.
+
+1585
+02:36:03,270 --> 02:36:04,171
+And so make this thread awesome, LOL.
+
+1586
+02:36:32,460 --> 02:36:33,292
+Epic donation.
+
+1587
+02:36:33,860 --> 02:36:41,509
+Hey, Kappa's in the chat.
+
+1588
+02:36:42,790 --> 02:36:45,969
+I'm an optimist because I know it can wait, and I like that.
+
+1589
+02:36:46,210 --> 02:36:49,656
+I'm a pessimist because I always wait until I know you'll see something I'm not expecting.
+
+1590
+02:36:52,320 --> 02:36:52,820
+What?
+
+1591
+02:37:18,090 --> 02:37:19,811
+DOOM OST for this one.
+
+1592
+02:37:31,440 --> 02:37:31,940
+What?
+
+1593
+02:37:33,020 --> 02:37:33,520
+That's it.
+
+1594
+02:37:43,860 --> 02:37:44,936
+Type Undertale.
+
+1595
+02:37:45,180 --> 02:37:46,224
+I'm not sure I want to do that.
+
+1596
+02:37:50,800 --> 02:37:52,823
+Dante's trip to Six Flags.
+
+1597
+02:38:10,490 --> 02:38:11,104
+I've been to hell.
+
+1598
+02:38:11,350 --> 02:38:17,138
+In the last 10 years, the number of American people... Okay, we're going to do a different one.
+
+1599
+02:38:43,120 --> 02:38:44,359
+Back to six flags.
+
+1600
+02:38:44,400 --> 02:38:53,373
+No, I'm just having trouble with this one.
+
+1601
+02:38:57,900 --> 02:38:59,126
+Here's my Yelp review.
+
+1602
+02:39:01,720 --> 02:39:02,140
+Play the song.
+
+1603
+02:39:02,140 --> 02:39:03,221
+I have to wait till I get something.
+
+1604
+02:39:13,630 --> 02:39:19,838
+Uh, no, this is... Mm-mm.
+
+1605
+02:39:41,000 --> 02:39:43,883
+You're going to get six flags advertising for the next six months.
+
+1606
+02:39:49,830 --> 02:39:52,012
+I'm just going to write total nonsense after this.
+
+1607
+02:40:01,100 --> 02:40:02,948
+Do a roses or red violets or blue?
+
+1608
+02:40:06,020 --> 02:40:06,582
+It doesn't have anything.
+
+1609
+02:40:09,230 --> 02:40:11,704
+This is the one that's going to make the machine not know what to do.
+
+1610
+02:40:12,710 --> 02:40:13,210
+Wow.
+
+1611
+02:40:14,390 --> 02:40:14,972
+That's surprising.
+
+1612
+02:40:21,130 --> 02:40:22,269
+Mine isn't working also.
+
+1613
+02:40:22,350 --> 02:40:22,850
+Uh-oh.
+
+1614
+02:40:26,150 --> 02:40:27,149
+Did we kill the website?
+
+1615
+02:40:27,190 --> 02:40:35,150
+Uh-oh.
+
+1616
+02:40:35,190 --> 02:40:36,172
+The website's broken.
+
+1617
+02:40:39,680 --> 02:40:41,503
+Alright, everybody X out of the window.
+
+1618
+02:40:46,370 --> 02:40:47,116
+Yeah, I think it's over.
+
+1619
+02:40:48,810 --> 02:40:52,024
+This is the... I don't know, I'm glad when I said that.
+
+1620
+02:40:53,470 --> 02:40:54,786
+Is it my internet that's fucking up?
+
+1621
+02:40:55,070 --> 02:40:55,570
+No.
+
+1622
+02:41:01,310 --> 02:41:07,304
+Well, I think... Quick, everybody leave.
+
+1623
+02:41:10,010 --> 02:41:11,596
+I think we're gonna have to move on to Jackbox.
+
+1624
+02:41:12,560 --> 02:41:13,567
+The website is currently down.
+
+1625
+02:41:15,640 --> 02:41:17,346
+And we're... What time is it?
+
+1626
+02:41:21,260 --> 02:41:23,026
+I don't know if we can do Jackbox.
+
+1627
+02:41:24,370 --> 02:41:26,970
+We can probably play like one... I don't want to just open up and play one game.
+
+1628
+02:41:26,990 --> 02:41:27,490
+I guess we could.
+
+1629
+02:41:28,990 --> 02:41:30,359
+I didn't think we're gonna be doing this for three hours.
+
+1630
+02:41:32,150 --> 02:41:34,608
+I got about like... I have like another hour and a half or so.
+
+1631
+02:41:34,810 --> 02:41:35,531
+Like one to two hours.
+
+1632
+02:41:42,600 --> 02:41:44,869
+We could probably do a couple of Jackbox games.
+
+1633
+02:41:47,500 --> 02:41:48,040
+Yeah, we'll do that.
+
+1634
+02:41:48,040 --> 02:41:48,745
+Let me try this one more time.
+
+1635
+02:41:50,960 --> 02:41:52,120
+This was the funniest shit ever, though.
+
+1636
+02:41:52,120 --> 02:41:53,303
+I mean, what a funny website.
+
+1637
+02:42:00,960 --> 02:42:05,520
+Hour... Well, like, an hour to play and then, like, 30 minutes to do the end of the stream.
+
+1638
+02:42:05,580 --> 02:42:08,104
+Kind of hang out and do bits and subs and stuff.
+
+1639
+02:42:12,470 --> 02:42:13,392
+Let me refresh the page.
+
+1640
+02:42:19,910 --> 02:42:20,410
+Did it work?
+
+1641
+02:42:36,480 --> 02:42:36,980
+Yahtzee?
+
+1642
+02:42:37,000 --> 02:42:38,515
+No, no, no, no.
+
+1643
+02:42:38,980 --> 02:42:39,480
+No Yahtzee.
+
+1644
+02:42:40,140 --> 02:42:41,064
+We'll do a couple of Jackbox.
+
+1645
+02:42:44,820 --> 02:42:46,729
+Mario Yahtzee is the new GeoGuessr.
+
+1646
+02:42:48,900 --> 02:42:49,600
+The page is working.
+
+1647
+02:42:49,600 --> 02:42:50,277
+The AI is down.
+
+1648
+02:42:50,380 --> 02:42:50,880
+That's okay.
+
+1649
+02:42:50,940 --> 02:42:51,440
+We'll just move on.
+
+1650
+02:42:51,460 --> 02:42:53,060
+I'm going to do Jackbox Party Pack 3.
+
+1651
+02:42:53,080 --> 02:43:00,069
+That was really fun, though.
+
+1652
+02:43:08,320 --> 02:43:09,159
+You promised Yahtzee?
+
+1653
+02:43:09,200 --> 02:43:10,600
+I played Yahtzee last night.
+
+1654
+02:43:10,620 --> 02:43:13,333
+I just did it.
+
+1655
+02:43:14,920 --> 02:43:16,119
+Is your Discord invite only?
+
+1656
+02:43:16,180 --> 02:43:16,680
+No.
+
+1657
+02:43:16,920 --> 02:43:17,790
+It is open to anyone.
+
+1658
+02:43:18,680 --> 02:43:19,560
+It is a public Discord.
+
+1659
+02:43:19,560 --> 02:43:20,473
+You can hang out.
+
+1660
+02:43:20,940 --> 02:43:21,920
+There's plenty of channels there.
+
+1661
+02:43:21,920 --> 02:43:22,888
+There's a sub only room.
+
+1662
+02:43:24,220 --> 02:43:25,611
+But you don't have... What do you mean no you didn't?
+
+1663
+02:43:26,740 --> 02:43:29,251
+I beat Mario in World Series last night.
+
+1664
+02:43:31,140 --> 02:43:31,813
+Okay.
+
+1665
+02:43:32,140 --> 02:43:32,600
+Jackbox.
+
+1666
+02:43:32,600 --> 02:43:33,408
+We're going to do Jackbox 3.
+
+1667
+02:43:34,520 --> 02:43:35,460
+And we'll do it for about an hour.
+
+1668
+02:43:35,480 --> 02:43:42,828
+Let me change the title.
+
+1669
+02:43:44,210 --> 02:43:44,767
+Thanks for hanging out.
+
+1670
+02:43:44,850 --> 02:43:47,036
+If you just kind of drop by to see what this was.
+
+1671
+02:43:48,420 --> 02:43:49,608
+We'll do Jackbox for an hour.
+
+1672
+02:43:49,870 --> 02:43:51,281
+And, by the way, I'll be back this weekend.
+
+1673
+02:43:52,450 --> 02:43:56,407
+So Saturday and Sunday we're going to go... We're going to do MS-DOS Night.
+
+1674
+02:43:57,210 --> 02:43:57,989
+Probably on Saturday.
+
+1675
+02:43:58,010 --> 02:43:59,790
+I don't think that would make the most sense.
+
+1676
+02:43:59,810 --> 02:44:00,310
+Saturday night.
+
+1677
+02:44:01,370 --> 02:44:03,164
+We'll do part two of MS-DOS Night.
+
+1678
+02:44:03,950 --> 02:44:06,705
+And then Sunday we're going to do Sam & Mac's episode one and two.
+
+1679
+02:44:07,670 --> 02:44:12,400
+And depending on how I'm feeling, we might just try to power through all three episodes.
+
+1680
+02:44:12,420 --> 02:44:14,151
+Because it's not six, it's five.
+
+1681
+02:44:15,700 --> 02:44:17,960
+They might be willing to power through them.
+
+1682
+02:44:17,980 --> 02:44:18,480
+We'll see.

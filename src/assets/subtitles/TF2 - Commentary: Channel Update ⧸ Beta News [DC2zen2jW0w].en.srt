@@ -1,0 +1,419 @@
+1
+00:00:09,650 --> 00:00:10,789
+Hey, what is going on everybody?
+
+2
+00:00:10,850 --> 00:00:14,018
+Jerma here again with the Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,580 --> 00:00:20,378
+Today I'm going to be playing as the soldier with the black box, the Reserve Shooter, and the equalizer.
+
+4
+00:00:21,140 --> 00:00:23,476
+But I kind of want to talk about something else.
+
+5
+00:00:24,040 --> 00:00:29,319
+I'll bring up the gameplay every now and then, but I really, really want to talk about something that's kind of important.
+
+6
+00:00:29,740 --> 00:00:32,008
+The direction of my channel.
+
+7
+00:00:32,750 --> 00:00:36,769
+and where I plan on being in the next six months, what I'm going to be uploading.
+
+8
+00:00:36,950 --> 00:00:43,120
+I want to keep you guys in the loop because I don't just want to start uploading random games and have you guys go, whoa, what is going on here?
+
+9
+00:00:43,180 --> 00:00:43,680
+What is this?
+
+10
+00:00:44,400 --> 00:00:50,309
+So before I even get started with that, I want to tell you guys that this channel is going to be and will always be
+
+11
+00:00:51,050 --> 00:00:53,045
+a Team Fortress 2 content channel.
+
+12
+00:00:53,730 --> 00:00:55,686
+I never plan on abandoning the game.
+
+13
+00:00:56,150 --> 00:00:56,926
+I never have.
+
+14
+00:00:57,110 --> 00:01:00,787
+I've been playing the game since it released in beta, and I've never gotten sick of it yet.
+
+15
+00:01:01,370 --> 00:01:05,458
+I don't plan on getting sick of it, so I'll probably be uploading Team Fortress 2 content
+
+16
+00:01:06,260 --> 00:01:07,432
+Until I die.
+
+17
+00:01:08,220 --> 00:01:12,317
+So, don't be afraid of this video, me telling you some new things I want to try.
+
+18
+00:01:13,000 --> 00:01:14,919
+There's a lot of new games coming out, guys.
+
+19
+00:01:15,020 --> 00:01:18,908
+A lot of big, big titles that everyone's really excited about.
+
+20
+00:01:19,630 --> 00:01:24,928
+I'll get into the ones that I'm most excited for and the ones that I'm going to be playing and uploading on this channel.
+
+21
+00:01:25,430 --> 00:01:30,088
+This channel will probably always be predominantly Evolve channel.
+
+22
+00:01:30,650 --> 00:01:34,379
+I don't really plan on getting the Modern Warfare games or Battlefield or anything like that.
+
+23
+00:01:34,960 --> 00:02:03,290
+valve right now has Dota 2 and Counter-Strike the new Counter-Strike global offensive in development right now not really sure when they're gonna come out but when they do come out guys I'm going to be making a lot of videos on those games I was a really really huge Counter-Strike 1.6 fan and a Counter-Strike source fan once Team Fortress 2 came out though that all ended because Team Fortress 2 really just trumped all the other games in my opinion but regardless
+
+24
+00:02:04,150 --> 00:02:08,210
+Gonna be really excited for the new Counter-Strike, and Dota 2 is a really interesting game.
+
+25
+00:02:08,310 --> 00:02:12,160
+I played a lot of Dota when it was a Warcraft mod, back when I was a big Blizzard fan.
+
+26
+00:02:12,220 --> 00:02:13,292
+We'll get into that in a second.
+
+27
+00:02:13,980 --> 00:02:16,757
+So expect a lot of videos on those two games.
+
+28
+00:02:17,240 --> 00:02:18,766
+Now getting back to Blizzard...
+
+29
+00:02:19,670 --> 00:02:24,627
+I was a huge Diablo II fan, almost to the point where it was a sickness.
+
+30
+00:02:25,350 --> 00:02:31,439
+So naturally, when Diablo 3 is coming out, I am insanely excited for that game.
+
+31
+00:02:31,920 --> 00:02:36,717
+So there's gonna be a lot of Diablo 3 content on this channel, but that's pretty much it.
+
+32
+00:02:37,480 --> 00:02:40,897
+I don't really plan on doing many other games besides those three coming up.
+
+33
+00:02:41,620 --> 00:02:43,166
+And you have to keep something in mind.
+
+34
+00:02:44,010 --> 00:02:50,068
+These games that I'm mentioning right now, guys, are potentially six or seven months away.
+
+35
+00:02:50,690 --> 00:02:54,887
+Diablo 3 is supposed to release at the end of this year, but you guys know Blizzard.
+
+36
+00:02:55,590 --> 00:02:56,495
+That's never going to happen.
+
+37
+00:02:57,340 --> 00:02:58,392
+That will never happen.
+
+38
+00:02:59,160 --> 00:03:02,456
+Diablo 3 will probably come out sometime next year.
+
+39
+00:03:03,260 --> 00:03:07,377
+Nobody knows, but that is the direction that I want to take this channel in.
+
+40
+00:03:07,980 --> 00:03:11,108
+Hopefully some of you guys are as excited for these games as I am.
+
+41
+00:03:11,790 --> 00:03:15,608
+I haven't been this excited for new games since I was probably 15 or 16.
+
+42
+00:03:16,130 --> 00:03:18,664
+It is a terrific time to be a gamer.
+
+43
+00:03:19,810 --> 00:03:22,184
+So let's talk about some Team Fortress 2, huh?
+
+44
+00:03:23,170 --> 00:03:25,617
+Had a special request to play on 2Fort.
+
+45
+00:03:26,500 --> 00:03:29,277
+Gotta tell you guys, I'm not a big 2Fort fan.
+
+46
+00:03:29,800 --> 00:03:34,190
+I'm not a big CTF fan, because CTF games really, really drag on.
+
+47
+00:03:34,250 --> 00:03:35,606
+They go for a million years.
+
+48
+00:03:35,930 --> 00:03:36,785
+They never end.
+
+49
+00:03:37,090 --> 00:03:41,037
+And speaking of never ending, look at the timer for this 24-7 2Fort server.
+
+50
+00:03:42,980 --> 00:03:44,714
+Like, over a hundred minutes.
+
+51
+00:03:45,380 --> 00:03:46,833
+Like, oh my god.
+
+52
+00:03:47,620 --> 00:03:52,657
+That's why these games can just turn into messes where nothing happens for like three hours.
+
+53
+00:03:53,640 --> 00:04:00,898
+So anyways, the Team Fortress 2 beta just updated for the first time in, what, two months or something like that?
+
+54
+00:04:01,640 --> 00:04:03,768
+They just added a bunch of new cool content.
+
+55
+00:04:04,410 --> 00:04:07,327
+In the beta now, you can wear multiple miscellaneous items.
+
+56
+00:04:07,770 --> 00:04:16,829
+So for a lot of you guys that have multiple spy miscellaneouses or engineer miscs, it's really cool because now you can put both on rather than have to choose one miscellaneous item.
+
+57
+00:04:17,210 --> 00:04:18,098
+That's really interesting.
+
+58
+00:04:18,380 --> 00:04:22,537
+The number one change for me, I was so happy when I saw this because it's been a while.
+
+59
+00:04:23,140 --> 00:04:24,695
+And they didn't do anything with the Widowmaker.
+
+60
+00:04:25,180 --> 00:04:28,037
+And I was thinking, are they... They're not going to do anything with this?
+
+61
+00:04:28,580 --> 00:04:30,034
+Are they going to leave it like this?
+
+62
+00:04:30,720 --> 00:04:31,080
+Nope.
+
+63
+00:04:31,080 --> 00:04:33,328
+Apparently they are buffing the Widowmaker, guys.
+
+64
+00:04:33,970 --> 00:04:37,467
+No longer in the beta does it take 60 metal to shoot the weapon.
+
+65
+00:04:37,970 --> 00:04:40,869
+It now only takes 30 metal to shoot the weapon.
+
+66
+00:04:40,990 --> 00:04:42,526
+So that's a huge change.
+
+67
+00:04:42,890 --> 00:04:46,077
+Because if you do the math, 30 times 6 is only 180.
+
+68
+00:04:47,440 --> 00:04:52,057
+So you're going to have the same amount of shots as the regular shotgun if you have full metal.
+
+69
+00:04:52,880 --> 00:04:54,619
+I'm not sure how the mechanic actually works.
+
+70
+00:04:54,700 --> 00:04:56,008
+I don't have the beta installed.
+
+71
+00:04:56,430 --> 00:04:58,507
+But regardless, it's definitely a welcome change.
+
+72
+00:04:58,850 --> 00:05:01,086
+I'm glad they're finally doing something with the Widowmaker.
+
+73
+00:05:01,590 --> 00:05:02,240
+So thumbs up.
+
+74
+00:05:02,870 --> 00:05:06,718
+You're doing engineers everywhere a great service and a great justice.
+
+75
+00:05:07,400 --> 00:05:11,378
+Because I'm so glad that I'm not going to have to be able to only pick the Frontier Justice.
+
+76
+00:05:11,880 --> 00:05:14,035
+Frontier Justice is my favorite item in the game.
+
+77
+00:05:14,680 --> 00:05:19,689
+But, you know, it's cool to mix up and not have to use the same damn thing over and over again.
+
+78
+00:05:20,290 --> 00:05:21,684
+That's the problem with the Engineer.
+
+79
+00:05:22,250 --> 00:05:26,519
+He only has three, maybe two or three good loadout options.
+
+80
+00:05:26,920 --> 00:05:29,455
+So you're using the same stuff over and over again.
+
+81
+00:05:30,260 --> 00:05:31,473
+So it's definitely a good change.
+
+82
+00:05:32,120 --> 00:05:35,756
+But I want a sentry that shoots electric missile bombs.
+
+83
+00:05:36,800 --> 00:05:37,711
+I'm just kidding, that's not true.
+
+84
+00:05:38,460 --> 00:05:39,935
+So I'll wrap this up now.
+
+85
+00:05:40,440 --> 00:05:44,258
+Wanted to give you guys a channel update and a couple little snippets from the beta update.
+
+86
+00:05:44,780 --> 00:05:47,476
+Just to let you guys know where my head's at, what I plan on doing.
+
+87
+00:05:48,240 --> 00:05:50,458
+Oh, and by the way, my birthday was awesome.
+
+88
+00:05:50,660 --> 00:05:52,968
+Thank you everybody for giving me birthday wishes.
+
+89
+00:05:53,490 --> 00:05:56,727
+I read every single one of those comments, read every single one of my channel comments.
+
+90
+00:05:57,350 --> 00:05:57,850
+Thank you.
+
+91
+00:05:57,910 --> 00:05:59,584
+Thank you for the birthday wishes, and...
+
+92
+00:06:00,310 --> 00:06:03,589
+When you have your birthday, happy birthday, whenever it is.
+
+93
+00:06:03,710 --> 00:06:08,659
+If your birthday is seven months from now or like two weeks from now, happy birthday from Jerma.
+
+94
+00:06:09,340 --> 00:06:11,039
+So thank you all so much for watching again.
+
+95
+00:06:11,100 --> 00:06:11,951
+I really appreciate it.
+
+96
+00:06:12,600 --> 00:06:15,859
+And let me know in the comments what games you're excited for.
+
+97
+00:06:15,960 --> 00:06:19,998
+It doesn't matter if they're going to come out this month or next month or two years from now.
+
+98
+00:06:20,460 --> 00:06:22,059
+What games do you guys want to play?
+
+99
+00:06:22,140 --> 00:06:23,678
+What games are you guys excited for?
+
+100
+00:06:23,880 --> 00:06:24,632
+I'd really like to know.
+
+101
+00:06:25,120 --> 00:06:25,620
+So let me know.
+
+102
+00:06:26,340 --> 00:06:26,956
+Take care, everybody.
+
+103
+00:06:27,120 --> 00:06:27,884
+I'll see you all next time.
+
+104
+00:06:30,640 --> 00:06:32,143
+The enemy has taken our intelligence.
+
+105
+00:06:41,220 --> 00:06:41,720
+Victory.

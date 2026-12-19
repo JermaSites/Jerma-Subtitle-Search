@@ -1,0 +1,1639 @@
+1
+00:00:03,750 --> 00:00:04,250
+What is that?
+
+2
+00:00:07,250 --> 00:00:09,089
+Okay, ultimate test.
+
+3
+00:00:09,190 --> 00:00:10,736
+Can you see every frame?
+
+4
+00:00:13,950 --> 00:00:14,536
+Do you see all those?
+
+5
+00:00:15,810 --> 00:00:18,408
+I gotta get the most amount of frame data in one image.
+
+6
+00:00:18,710 --> 00:00:20,016
+Okay, we did a bunch of frame data.
+
+7
+00:00:20,820 --> 00:00:24,994
+So that means it needs to be like, it has to be like a bunch of stuff flying around.
+
+8
+00:00:26,800 --> 00:00:27,343
+This is perfect.
+
+9
+00:00:28,750 --> 00:00:36,717
+Cause this is like a bunch of fucking cords and wires and it needs to like a lot of, look at all those pixels, all the individual pixels on the lines that have to be calculated in one second.
+
+10
+00:00:40,040 --> 00:00:40,540
+Did you see them all?
+
+11
+00:00:46,160 --> 00:00:46,660
+Yeah.
+
+12
+00:00:53,280 --> 00:00:53,780
+I think we're good.
+
+13
+00:00:57,540 --> 00:00:58,040
+Nice.
+
+14
+00:00:59,360 --> 00:01:15,460
+right I think we're ready to play uh true crime streets of New York we're good yeah are we ready are we actually gonna do this whoa whoa whoa whoa whoa whoa whoa
+
+15
+00:01:32,720 --> 00:01:34,289
+Oh, by the way, I figured out who I look like.
+
+16
+00:01:36,080 --> 00:01:41,095
+Um, those of you that have seen Gremlins 2, you know the guy that runs the TV station?
+
+17
+00:01:42,540 --> 00:01:44,635
+That is identical to who I look like.
+
+18
+00:01:45,360 --> 00:01:47,071
+With this haircut and this fucking face.
+
+19
+00:01:48,380 --> 00:01:51,795
+Identical to the guy that runs the Gremlins 2 TV station.
+
+20
+00:01:52,940 --> 00:01:54,799
+He got the tie and he's like, whoa, those things are crazy!
+
+21
+00:01:54,900 --> 00:01:55,796
+Those things are wild!
+
+22
+00:01:56,040 --> 00:01:56,540
+It's that guy.
+
+23
+00:01:59,480 --> 00:02:02,454
+All the fucking things can't get out of here.
+
+24
+00:02:03,620 --> 00:02:04,140
+Oh, wait, wait, wait.
+
+25
+00:02:04,140 --> 00:02:04,560
+Yeah, good idea.
+
+26
+00:02:04,560 --> 00:02:05,060
+I'll get a picture.
+
+27
+00:02:07,280 --> 00:02:10,544
+Uh, Gremlins 2 TV Executive.
+
+28
+00:02:16,090 --> 00:02:19,245
+No, Gremlins 2... I'll reenact the whole tie scene.
+
+29
+00:02:20,270 --> 00:02:21,172
+That sounds like a good idea, right?
+
+30
+00:02:25,380 --> 00:02:28,737
+Remlins 2, uh, like, scene.
+
+31
+00:02:29,220 --> 00:02:33,236
+The scene where he puts the tie down, and he finally is convinced.
+
+32
+00:02:34,080 --> 00:02:34,902
+I gotta reenact the whole thing.
+
+33
+00:02:41,800 --> 00:02:42,300
+Remlins 2.
+
+34
+00:02:44,840 --> 00:02:45,487
+Uh, the shredder.
+
+35
+00:02:46,580 --> 00:02:47,080
+Shredder scene.
+
+36
+00:02:48,340 --> 00:02:48,840
+Okay, here it is.
+
+37
+00:02:49,100 --> 00:02:49,837
+Lionel Luthor!
+
+38
+00:02:49,960 --> 00:02:50,440
+There he is.
+
+39
+00:02:50,440 --> 00:02:50,940
+Here he comes.
+
+40
+00:02:52,570 --> 00:02:54,456
+I'll try to reenact the whole thing as Lionel Luther.
+
+41
+00:02:55,640 --> 00:02:56,439
+So I've got to get this ready.
+
+42
+00:02:56,480 --> 00:02:56,820
+Hold on.
+
+43
+00:02:56,820 --> 00:02:57,040
+Sorry.
+
+44
+00:02:57,040 --> 00:02:57,642
+Give me one second.
+
+45
+00:03:02,720 --> 00:03:06,344
+I've got to put on subtitles so I can actually read along too.
+
+46
+00:03:12,690 --> 00:03:14,025
+By the way, are you wondering why I'm doing this?
+
+47
+00:03:14,490 --> 00:03:16,119
+It's to make sure that it stays green.
+
+48
+00:03:18,270 --> 00:03:19,312
+I ain't fucking around right now.
+
+49
+00:03:22,680 --> 00:03:23,337
+I'm still looking.
+
+50
+00:03:23,460 --> 00:03:24,799
+You might be wondering, why don't you just play the game?
+
+51
+00:03:24,860 --> 00:03:26,722
+Because I need to make sure that we're not going to drop any frames.
+
+52
+00:03:33,150 --> 00:03:33,693
+Oh, god damn it.
+
+53
+00:03:36,490 --> 00:03:36,790
+Who?
+
+54
+00:03:36,790 --> 00:03:37,290
+Me?
+
+55
+00:03:38,590 --> 00:03:39,619
+Are they talking about me?
+
+56
+00:03:40,850 --> 00:03:41,477
+What is happening?
+
+57
+00:03:42,530 --> 00:03:43,329
+I have no idea.
+
+58
+00:03:43,390 --> 00:03:43,964
+Okay, hold on.
+
+59
+00:03:44,190 --> 00:03:45,148
+I've got to make sure I do this right.
+
+60
+00:03:45,230 --> 00:03:46,273
+I need subtitles on.
+
+61
+00:03:53,310 --> 00:03:54,628
+He has over 170,000 subscribers.
+
+62
+00:03:54,810 --> 00:03:55,873
+What the hell are you doing?
+
+63
+00:04:01,010 --> 00:04:02,195
+Why am I getting this right now?
+
+64
+00:04:03,560 --> 00:04:03,900
+There we go.
+
+65
+00:04:03,900 --> 00:04:04,426
+Okay, here we go.
+
+66
+00:04:05,680 --> 00:04:06,786
+I gotta close captioning.
+
+67
+00:04:09,480 --> 00:04:11,084
+I don't think I can do closed captioning.
+
+68
+00:04:13,650 --> 00:04:15,226
+This is gonna be so fucking stupid.
+
+69
+00:04:15,670 --> 00:04:16,187
+I'm gonna try.
+
+70
+00:04:16,290 --> 00:04:19,998
+I haven't seen this scene in 15 years, 10 years probably.
+
+71
+00:04:25,770 --> 00:04:26,270
+Here we go.
+
+72
+00:04:28,570 --> 00:04:29,286
+Window capture.
+
+73
+00:04:29,450 --> 00:04:30,376
+Let's just get it there.
+
+74
+00:04:32,690 --> 00:04:33,246
+Looks good.
+
+75
+00:04:33,390 --> 00:04:37,595
+Make sure we gotta get this in the right spot.
+
+76
+00:04:42,680 --> 00:04:45,500
+Okay.
+
+77
+00:04:45,540 --> 00:04:52,770
+We gotta like spin this around.
+
+78
+00:05:00,940 --> 00:05:01,280
+Here we go.
+
+79
+00:05:01,280 --> 00:05:02,124
+I'm gonna try it.
+
+80
+00:05:05,960 --> 00:05:06,961
+I haven't seen the scene in 15 years.
+
+81
+00:05:38,100 --> 00:05:42,666
+Get away with it!
+
+82
+00:06:15,670 --> 00:06:16,937
+Yeah, I think so.
+
+83
+00:06:19,350 --> 00:06:21,152
+I hate using these machines by myself.
+
+84
+00:06:43,810 --> 00:06:44,898
+Oh, wait, that's not allowed.
+
+85
+00:06:46,450 --> 00:06:47,956
+Who gives a fuck?
+
+86
+00:06:51,530 --> 00:06:52,521
+That was, like, a minute.
+
+87
+00:06:53,370 --> 00:06:54,729
+And plus, I was... Hold on a second.
+
+88
+00:06:54,770 --> 00:06:55,270
+Wait a minute.
+
+89
+00:06:55,390 --> 00:06:55,890
+Wait a minute.
+
+90
+00:06:55,990 --> 00:06:56,410
+Wait a minute.
+
+91
+00:06:56,410 --> 00:07:01,117
+Before you cry foul here, hold on a second, lawyers in the chat.
+
+92
+00:07:03,060 --> 00:07:04,999
+I was changing that.
+
+93
+00:07:05,080 --> 00:07:09,508
+I was, on top of that, doing a piece on the piece...
+
+94
+00:07:10,670 --> 00:07:16,548
+So therefore, I was artistically changing the original for parody purposes.
+
+95
+00:07:17,290 --> 00:07:19,836
+So get the fuck out of here.
+
+96
+00:07:26,470 --> 00:07:32,890
+I'm just happy.
+
+97
+00:07:32,910 --> 00:07:34,313
+I'm so happy that we can play this now.
+
+98
+00:07:37,740 --> 00:07:39,404
+Wait, there were horns in the background this whole time?
+
+99
+00:07:46,760 --> 00:07:48,670
+There were car noises the whole time.
+
+100
+00:07:50,560 --> 00:07:51,060
+Fuck.
+
+101
+00:07:54,480 --> 00:07:56,462
+Nobody was watching my small screen.
+
+102
+00:08:03,530 --> 00:08:04,030
+Nuke!
+
+103
+00:08:05,510 --> 00:08:06,010
+I'm ready.
+
+104
+00:08:09,210 --> 00:08:10,460
+Yeah, New York license plate.
+
+105
+00:08:11,770 --> 00:08:15,580
+It only took us a fucking full hour before the stream.
+
+106
+00:08:15,700 --> 00:08:16,180
+Hold on a minute.
+
+107
+00:08:16,180 --> 00:08:17,259
+I have to move this.
+
+108
+00:08:17,340 --> 00:08:17,905
+This is not good.
+
+109
+00:08:19,620 --> 00:08:20,732
+You can always tell when I get excited.
+
+110
+00:08:21,540 --> 00:08:22,604
+That was me getting excited.
+
+111
+00:08:27,580 --> 00:08:29,250
+Okay, license plate is going to be J-E-X.
+
+112
+00:08:29,310 --> 00:08:34,442
+Because J-E-X is back.
+
+113
+00:08:37,950 --> 00:08:38,572
+How does this look?
+
+114
+00:08:43,030 --> 00:09:09,488
+uh how does that look 44 minutes don't get excited well we might lose why did I do that I don't know that was weird saving data yeah don't turn off the memory card save successful are we ready for the opening cutscene yeah I think so oh this is needs to be moved a little bit there we go holy we're gonna get the opening cutscene
+
+115
+00:09:13,230 --> 00:09:13,730
+Everybody hold on.
+
+116
+00:09:13,830 --> 00:09:15,482
+Wait, I gotta change the Twitch thing.
+
+117
+00:09:16,490 --> 00:09:17,069
+Enjoy the cutscene.
+
+118
+00:09:17,090 --> 00:09:18,256
+Manhattan Island.
+
+119
+00:09:20,790 --> 00:09:29,199
+25 square miles of crowds, concrete, crimes so cold they'd wither the soul and freeze the blood.
+
+120
+00:09:30,460 --> 00:09:31,532
+Millions exist here.
+
+121
+00:09:32,320 --> 00:09:37,887
+Walking streets that may swallow them whole or spit out their bones.
+
+122
+00:09:47,220 --> 00:09:55,590
+When you've been locked away for the better part of 15 years, you've got no choice but to rely on those closest to you to watch out for your interests outside.
+
+123
+00:09:55,710 --> 00:09:57,310
+Oh, shit, somebody gave me $100.
+
+124
+00:09:57,330 --> 00:09:58,228
+Oh, my fucking god.
+
+125
+00:09:58,330 --> 00:09:58,944
+Cigarette spaghetti.
+
+126
+00:09:59,230 --> 00:10:00,709
+Thanks for the $100, like, 30 minutes ago.
+
+127
+00:10:00,770 --> 00:10:03,129
+Take this and fix your fucking internet.
+
+128
+00:10:03,250 --> 00:10:03,913
+You trug your door.
+
+129
+00:10:08,230 --> 00:10:08,710
+Frog you.
+
+130
+00:10:08,710 --> 00:10:10,148
+I don't know, I can't say that word.
+
+131
+00:10:10,290 --> 00:10:11,574
+Thank you so much for the 100 bucks.
+
+132
+00:10:13,520 --> 00:10:15,152
+It's a lot of money, man.
+
+133
+00:10:16,180 --> 00:10:16,938
+Thank you, Cigarette Spaghetti.
+
+134
+00:10:17,020 --> 00:10:24,180
+Am I... Alright, are we ready?
+
+135
+00:10:24,280 --> 00:10:29,393
+I'm so excited.
+
+136
+00:10:32,080 --> 00:10:33,460
+By the way, this is on the PlayStation 2.
+
+137
+00:10:33,480 --> 00:10:35,328
+This is the original PlayStation 2 version.
+
+138
+00:10:37,940 --> 00:10:39,246
+This looks pretty blurry.
+
+139
+00:10:42,420 --> 00:10:48,808
+Now this is also, Sleeping Dogs is next in line.
+
+140
+00:10:50,870 --> 00:10:52,897
+This is the next game in the series, technically.
+
+141
+00:10:53,600 --> 00:10:56,350
+I need to change this a little bit.
+
+142
+00:10:59,280 --> 00:11:03,145
+Obviously a heavy subject matter here so behave I ain't the only one
+
+143
+00:11:25,910 --> 00:11:26,841
+What you talking about, nigga?
+
+144
+00:11:27,550 --> 00:11:28,960
+Your boy's fucked up, Cav.
+
+145
+00:11:30,470 --> 00:11:31,959
+My pops are still alive.
+
+146
+00:11:33,790 --> 00:11:38,509
+Let's go.
+
+147
+00:11:38,850 --> 00:11:40,037
+I'm here.
+
+148
+00:11:40,540 --> 00:11:44,010
+Kill that fucking Marcus.
+
+149
+00:11:47,240 --> 00:11:51,625
+You wait, you wait.
+
+150
+00:11:56,090 --> 00:11:56,774
+Dude, do I get to play the game?
+
+151
+00:11:59,710 --> 00:12:00,632
+Oh my god, this looks horrible.
+
+152
+00:12:04,380 --> 00:12:07,279
+Wow, this is... This is not what I remember it looking like.
+
+153
+00:12:07,380 --> 00:12:10,779
+Hold R, aim.
+
+154
+00:12:10,980 --> 00:12:12,290
+Hold L1, auto-target.
+
+155
+00:12:13,640 --> 00:12:14,602
+And R1 is firing.
+
+156
+00:12:19,550 --> 00:12:24,297
+Alright, we're good.
+
+157
+00:12:26,420 --> 00:12:33,030
+I feel like I'm playing a Resident Evil 1 right now.
+
+158
+00:12:33,210 --> 00:12:33,913
+Like, that's the crap.
+
+159
+00:12:37,710 --> 00:12:39,214
+I think it's because it's on PlayStation 2.
+
+160
+00:12:41,980 --> 00:12:42,845
+Climb to the window, you got it.
+
+161
+00:12:45,540 --> 00:12:45,900
+How do I?
+
+162
+00:12:45,900 --> 00:12:46,240
+Oh, L2.
+
+163
+00:12:46,240 --> 00:12:46,782
+There we go.
+
+164
+00:12:51,140 --> 00:12:52,547
+You missed the 60 FPS.
+
+165
+00:12:53,070 --> 00:12:54,213
+I actually couldn't get this to run.
+
+166
+00:12:59,670 --> 00:13:00,654
+It's just Hypercam 2.
+
+167
+00:13:01,860 --> 00:13:02,360
+Who's this?
+
+168
+00:13:03,680 --> 00:13:04,758
+Oh, this is a guy.
+
+169
+00:13:04,880 --> 00:13:05,380
+Okay.
+
+170
+00:13:13,860 --> 00:13:14,280
+Oh, wow.
+
+171
+00:13:14,280 --> 00:13:15,307
+This is snap aiming.
+
+172
+00:13:17,400 --> 00:13:18,679
+I remember the days of snap aiming.
+
+173
+00:13:18,780 --> 00:13:19,280
+GTA 4.
+
+174
+00:13:19,380 --> 00:13:21,878
+You could just go like this.
+
+175
+00:13:22,100 --> 00:13:22,380
+Tap.
+
+176
+00:13:22,380 --> 00:13:23,807
+I think I can get in the car.
+
+177
+00:13:26,360 --> 00:13:26,943
+How do you get in the car?
+
+178
+00:13:28,130 --> 00:13:28,731
+No, you can't.
+
+179
+00:13:32,340 --> 00:13:34,187
+I can barely even see what's happening.
+
+180
+00:13:34,850 --> 00:13:36,776
+I might have to turn the brightness up.
+
+181
+00:13:41,110 --> 00:13:41,913
+Where am I getting shot from?
+
+182
+00:13:47,290 --> 00:13:47,790
+Oh, there we go.
+
+183
+00:13:47,930 --> 00:13:50,112
+All I had to do was press L1 and it showed me where to go.
+
+184
+00:13:59,180 --> 00:14:00,084
+That's so difficult.
+
+185
+00:14:01,410 --> 00:14:02,401
+You just have to tap L1.
+
+186
+00:14:03,170 --> 00:14:03,963
+My kind of game.
+
+187
+00:14:04,410 --> 00:14:05,508
+You just have to press L1.
+
+188
+00:14:05,630 --> 00:14:08,650
+Alright, turn up the brightness.
+
+189
+00:14:08,670 --> 00:14:09,640
+How do I turn the brightness up?
+
+190
+00:14:10,590 --> 00:14:11,215
+That's a good question.
+
+191
+00:14:13,170 --> 00:14:13,776
+That's not how you do it.
+
+192
+00:14:15,370 --> 00:14:16,252
+I was trying to hit the pause menu.
+
+193
+00:14:24,150 --> 00:14:24,857
+Five years later.
+
+194
+00:14:25,160 --> 00:14:25,660
+On the fourth.
+
+195
+00:14:27,180 --> 00:14:28,528
+That's crazy, ain't it?
+
+196
+00:14:28,910 --> 00:14:30,499
+Don't they always have, like, celebrities in here?
+
+197
+00:14:30,640 --> 00:14:31,538
+I skipped five years.
+
+198
+00:14:31,640 --> 00:14:33,322
+I didn't... I just pressed the... I pressed the button.
+
+199
+00:15:01,600 --> 00:15:04,120
+Oh, there's J. John Jameson from Spider-Man.
+
+200
+00:15:04,160 --> 00:15:06,529
+Did you get the photo of Spider-Man yet?
+
+201
+00:15:06,750 --> 00:15:08,328
+You got it, Vic.
+
+202
+00:15:08,490 --> 00:15:08,990
+Sure.
+
+203
+00:15:28,990 --> 00:15:31,129
+This is the same as, uh, what's the same game?
+
+204
+00:15:31,210 --> 00:15:33,792
+That was, that was, I liked that little end there.
+
+205
+00:15:43,000 --> 00:15:44,699
+Well, Akinator, it sure did change.
+
+206
+00:15:44,780 --> 00:15:45,391
+Alright.
+
+207
+00:15:45,900 --> 00:15:46,340
+Alright.
+
+208
+00:15:46,340 --> 00:15:46,840
+Hold on.
+
+209
+00:15:46,880 --> 00:15:47,736
+Can I do this?
+
+210
+00:15:47,920 --> 00:15:49,723
+Is there... Select melee or hand-to-hand mode?
+
+211
+00:15:59,760 --> 00:16:00,260
+Hold on a minute.
+
+212
+00:16:00,760 --> 00:16:04,086
+Is there a... Hold on.
+
+213
+00:16:06,770 --> 00:16:07,439
+Game completion.
+
+214
+00:16:08,290 --> 00:16:08,790
+Career.
+
+215
+00:16:10,210 --> 00:16:10,710
+Evidence.
+
+216
+00:16:11,650 --> 00:16:12,235
+Case select.
+
+217
+00:16:13,910 --> 00:16:18,169
+Is there a... Music player.
+
+218
+00:16:18,350 --> 00:16:22,077
+I turned all the music off, by the way, because I don't want to get this whole stream turned off.
+
+219
+00:16:23,980 --> 00:16:24,320
+Here we go.
+
+220
+00:16:24,320 --> 00:16:24,820
+Options.
+
+221
+00:16:25,120 --> 00:16:26,199
+No brightness or anything?
+
+222
+00:16:26,260 --> 00:16:27,299
+Shit.
+
+223
+00:16:27,360 --> 00:16:27,860
+Shit.
+
+224
+00:16:28,690 --> 00:16:30,223
+Yeah, display widescreen on.
+
+225
+00:16:31,030 --> 00:16:31,530
+No.
+
+226
+00:16:32,930 --> 00:16:34,269
+I think I can, I may be able to do it through here.
+
+227
+00:16:34,330 --> 00:16:36,248
+Let me try to turn it up through here.
+
+228
+00:16:36,430 --> 00:16:37,224
+Alright.
+
+229
+00:16:37,550 --> 00:16:38,050
+Pray.
+
+230
+00:16:38,690 --> 00:16:39,816
+Pray that this doesn't just turn off.
+
+231
+00:16:42,630 --> 00:16:43,220
+Okay.
+
+232
+00:16:43,870 --> 00:16:44,370
+Wait a minute.
+
+233
+00:16:45,130 --> 00:16:46,680
+Oh, wait just a second here, folks.
+
+234
+00:16:48,390 --> 00:16:48,890
+I got it.
+
+235
+00:16:51,150 --> 00:16:51,774
+That's a little bit better.
+
+236
+00:16:54,570 --> 00:16:55,070
+I would say.
+
+237
+00:16:58,050 --> 00:16:58,966
+Because that's where it was.
+
+238
+00:16:59,190 --> 00:16:59,726
+This is it now.
+
+239
+00:16:59,850 --> 00:17:00,535
+Okay, that's better.
+
+240
+00:17:02,450 --> 00:17:03,928
+Hey, look at you guys.
+
+241
+00:17:04,090 --> 00:17:04,651
+Can't you see?
+
+242
+00:17:08,240 --> 00:17:08,985
+Nice and happy.
+
+243
+00:17:11,520 --> 00:17:13,210
+Still really ugly.
+
+244
+00:17:15,040 --> 00:17:17,479
+That's very ugly, but it's okay.
+
+245
+00:17:17,600 --> 00:17:19,639
+Alright, light attacks are fast but weak.
+
+246
+00:17:19,740 --> 00:17:20,944
+Press X for light attack.
+
+247
+00:17:26,100 --> 00:17:27,727
+That seems not, that seems very strong.
+
+248
+00:17:28,530 --> 00:17:29,648
+And we're dropping frames again.
+
+249
+00:17:29,750 --> 00:17:31,679
+I'm about to fucking punch the screen.
+
+250
+00:17:34,270 --> 00:17:34,884
+Progressive scan?
+
+251
+00:17:35,170 --> 00:17:40,281
+I cannot do progressive scan because I'm capping my PlayStation through, through a separate device and it does not, it can't work.
+
+252
+00:17:44,310 --> 00:17:45,939
+If I try, I tried that before the screen started.
+
+253
+00:17:46,120 --> 00:17:46,620
+Okay.
+
+254
+00:17:49,540 --> 00:17:50,000
+Heavy attacks.
+
+255
+00:17:50,000 --> 00:17:50,557
+The slope is strong.
+
+256
+00:17:50,640 --> 00:17:52,035
+Press square for a strong attack.
+
+257
+00:17:52,520 --> 00:17:53,020
+Nice.
+
+258
+00:17:58,280 --> 00:18:00,077
+Perform radial attack together.
+
+259
+00:18:00,340 --> 00:18:03,368
+Oh wow, that is such a haymaker.
+
+260
+00:18:07,520 --> 00:18:09,506
+I can't wait to do that to somebody just in the face.
+
+261
+00:18:13,980 --> 00:18:15,659
+This is one of the best games ever.
+
+262
+00:18:15,740 --> 00:18:17,397
+There's a haymaker.
+
+263
+00:18:17,660 --> 00:18:20,425
+I wish I could do that more than once.
+
+264
+00:18:29,240 --> 00:18:29,740
+Okay.
+
+265
+00:18:32,490 --> 00:18:33,427
+Perform ground attack.
+
+266
+00:18:33,570 --> 00:18:34,782
+Dude, this haymakers are the best.
+
+267
+00:18:35,670 --> 00:18:36,170
+Next area.
+
+268
+00:18:36,930 --> 00:18:38,350
+This way.
+
+269
+00:18:38,350 --> 00:18:39,227
+Punch the car.
+
+270
+00:18:39,390 --> 00:18:40,071
+Mm-hmm.
+
+271
+00:18:59,510 --> 00:19:00,256
+Perform grapple.
+
+272
+00:19:01,930 --> 00:19:06,521
+Press X or square for takedown or again to shove.
+
+273
+00:19:10,070 --> 00:19:11,219
+There's a lot of material here.
+
+274
+00:19:12,750 --> 00:19:14,561
+You know this game is going to have a lot of material.
+
+275
+00:19:16,050 --> 00:19:17,618
+It's going to be great.
+
+276
+00:19:19,870 --> 00:19:20,537
+Sneak grapple.
+
+277
+00:19:20,820 --> 00:19:21,638
+Okay, the stealth.
+
+278
+00:19:21,740 --> 00:19:22,240
+Okay.
+
+279
+00:19:29,470 --> 00:19:30,562
+Bad cop or good cop?
+
+280
+00:19:31,330 --> 00:19:32,894
+Wait, this is just a guy in the training area.
+
+281
+00:19:35,220 --> 00:19:43,250
+That was just a guy dressed up in one of those dog outfits to get bit by the training dog.
+
+282
+00:19:43,470 --> 00:19:44,260
+I just killed him.
+
+283
+00:19:45,010 --> 00:19:45,510
+Okay.
+
+284
+00:19:53,580 --> 00:19:54,659
+We're dropping frames again.
+
+285
+00:19:54,700 --> 00:19:56,578
+I really don't want to start this.
+
+286
+00:19:56,840 --> 00:19:57,940
+There's a lot going on here.
+
+287
+00:19:57,960 --> 00:19:59,436
+There's a lot of material in this game.
+
+288
+00:19:59,860 --> 00:20:10,197
+I don't want it to be a... Yeah, and we waited like an hour.
+
+289
+00:20:12,180 --> 00:20:12,768
+God damn it.
+
+290
+00:20:13,720 --> 00:20:14,596
+Back to Akinator.
+
+291
+00:20:14,840 --> 00:20:15,581
+Fuck you, bitch!
+
+292
+00:20:23,410 --> 00:20:25,187
+Do you see how good this game is going to be?
+
+293
+00:20:25,510 --> 00:20:26,400
+This needs to be at 100% frames.
+
+294
+00:20:27,310 --> 00:20:27,810
+It just does.
+
+295
+00:20:30,090 --> 00:20:30,992
+And you can spear people.
+
+296
+00:20:34,320 --> 00:20:36,224
+Oh, there's going to be so much fun shit to do here.
+
+297
+00:20:44,540 --> 00:20:45,121
+I like it already.
+
+298
+00:20:50,750 --> 00:20:52,212
+Grab and then I'm going to just go like this.
+
+299
+00:21:00,400 --> 00:21:00,780
+Block.
+
+300
+00:21:00,780 --> 00:21:02,424
+I like the fighting in this one better than the last one.
+
+301
+00:21:05,450 --> 00:21:08,249
+The last one, you went like weird 3D, 2D plane.
+
+302
+00:21:08,350 --> 00:21:08,850
+It was odd.
+
+303
+00:21:18,230 --> 00:21:20,749
+Okay, I killed somebody in the training.
+
+304
+00:21:20,890 --> 00:21:21,491
+Okay, that's fine.
+
+305
+00:21:30,010 --> 00:21:30,510
+Mm-hmm.
+
+306
+00:21:30,650 --> 00:21:31,150
+Gun mode.
+
+307
+00:21:31,230 --> 00:21:31,931
+R1 to fire.
+
+308
+00:21:48,600 --> 00:21:49,926
+I'm dropping more frames, aren't I?
+
+309
+00:21:50,970 --> 00:21:51,470
+Damn it!
+
+310
+00:21:51,710 --> 00:21:52,110
+Why?
+
+311
+00:21:52,110 --> 00:21:54,129
+I thought we had it.
+
+312
+00:21:54,230 --> 00:21:56,947
+I really do.
+
+313
+00:21:57,450 --> 00:21:57,950
+Wall hug.
+
+314
+00:21:58,390 --> 00:21:59,570
+How do you hug the wall?
+
+315
+00:21:59,590 --> 00:22:00,090
+That's rude.
+
+316
+00:22:20,250 --> 00:22:23,593
+Yeah, it's just not, it's just not looking, it's just not looking good.
+
+317
+00:22:31,960 --> 00:22:33,078
+Oh, this gun dives?
+
+318
+00:22:33,220 --> 00:22:35,828
+Are you kidding me?
+
+319
+00:22:36,290 --> 00:22:40,750
+Oh my god, there's so much, look at the fun this is gonna be.
+
+320
+00:22:40,750 --> 00:22:41,250
+Um.
+
+321
+00:22:51,120 --> 00:22:52,623
+I'm going to make an executive decision here.
+
+322
+00:22:56,490 --> 00:22:58,797
+We're going to do this again.
+
+323
+00:23:02,690 --> 00:23:04,099
+Unfortunately, I can't.
+
+324
+00:23:05,770 --> 00:23:06,609
+I don't want to play it like this.
+
+325
+00:23:06,670 --> 00:23:13,236
+I feel like this is going to be one of those games that's going to be a lot of fun, and I would not want it to be subpar quality.
+
+326
+00:23:17,240 --> 00:23:17,740
+So...
+
+327
+00:23:19,540 --> 00:23:20,220
+Here's what's gonna happen.
+
+328
+00:23:20,220 --> 00:23:20,886
+There's grenades.
+
+329
+00:23:22,340 --> 00:23:24,276
+Those grenades are live, son.
+
+330
+00:23:24,820 --> 00:23:26,335
+You know what to do with them.
+
+331
+00:23:26,840 --> 00:23:29,580
+There's so much in the game and we haven't even got outside yet.
+
+332
+00:23:29,640 --> 00:23:39,108
+This is gonna be awesome.
+
+333
+00:23:41,110 --> 00:23:42,565
+Just like back in NAMM.
+
+334
+00:23:43,070 --> 00:23:44,875
+I can almost smell the napalm.
+
+335
+00:23:50,070 --> 00:23:51,365
+Precise aim is R3.
+
+336
+00:23:51,850 --> 00:23:52,350
+Oh wow, that's cool.
+
+337
+00:23:53,350 --> 00:23:56,557
+Hold on, I'm going to shoot the civilian first.
+
+338
+00:23:57,660 --> 00:23:58,231
+Hydration?
+
+339
+00:23:58,680 --> 00:23:59,781
+No, more like scream.
+
+340
+00:24:16,400 --> 00:24:17,509
+Sensitivity is really odd, too.
+
+341
+00:24:18,860 --> 00:24:20,399
+Like, I can't just do a small movement.
+
+342
+00:24:20,440 --> 00:24:21,792
+I have to change that.
+
+343
+00:24:22,680 --> 00:24:28,220
+Because, like, literally just... I'm pressing it as gently as I can, and it goes that far.
+
+344
+00:24:28,320 --> 00:24:30,903
+That's got to be...
+
+345
+00:24:51,350 --> 00:24:52,275
+Unnecessary, but fun.
+
+346
+00:24:54,730 --> 00:24:56,235
+Every time you miss, you hit the frames.
+
+347
+00:25:00,370 --> 00:25:01,088
+In fact, you know what?
+
+348
+00:25:01,170 --> 00:25:02,520
+I'm going to go a step further on this one.
+
+349
+00:25:03,830 --> 00:25:05,566
+I'm going to try... I'm going to get this on PC.
+
+350
+00:25:06,050 --> 00:25:06,759
+Is this one on PC?
+
+351
+00:25:07,710 --> 00:25:14,957
+I had trouble trying to get the last one to work on PC, but I think I'm willing to make an actual massive effort here.
+
+352
+00:25:17,960 --> 00:25:19,275
+Nice shooting, officer.
+
+353
+00:25:19,720 --> 00:25:22,156
+You pass with flying fucking colors.
+
+354
+00:25:22,820 --> 00:25:23,320
+Happy?
+
+355
+00:25:26,160 --> 00:25:27,571
+Yeah, it's not getting better.
+
+356
+00:25:28,760 --> 00:25:29,552
+We've been sitting here for an hour.
+
+357
+00:25:30,060 --> 00:25:31,493
+I don't want to waste anybody's time.
+
+358
+00:25:32,300 --> 00:25:33,975
+There's a car.
+
+359
+00:25:34,580 --> 00:25:36,099
+We can't do this fun stuff yet.
+
+360
+00:25:36,160 --> 00:25:39,508
+Okay, step on the gas and get rolling.
+
+361
+00:25:40,410 --> 00:25:44,178
+God damn it, this is going to be so much fun.
+
+362
+00:25:49,910 --> 00:25:50,534
+Yeah, that's it.
+
+363
+00:25:53,070 --> 00:25:54,923
+Massive effort by buying it for $15 on Steam.
+
+364
+00:25:55,910 --> 00:25:56,733
+It's on Steam?
+
+365
+00:25:58,620 --> 00:25:59,148
+No, it's not.
+
+366
+00:25:59,940 --> 00:26:00,662
+This is on Steam?
+
+367
+00:26:07,160 --> 00:26:07,781
+No, it is not.
+
+368
+00:26:15,510 --> 00:26:16,103
+It's not on Steam.
+
+369
+00:26:16,390 --> 00:26:17,214
+I'm looking it up right now.
+
+370
+00:26:20,950 --> 00:26:21,954
+This game's not on Steam.
+
+371
+00:26:25,990 --> 00:26:27,822
+Sleeping Dogs is the sequel to this game.
+
+372
+00:26:28,970 --> 00:26:29,787
+Oh, I just got bejaded.
+
+373
+00:26:29,950 --> 00:26:30,450
+Okay, whatever.
+
+374
+00:26:31,650 --> 00:26:32,643
+Um, yeah.
+
+375
+00:26:33,130 --> 00:26:37,600
+Unfortunately, I'm not gonna... I'm not gonna continue to play this.
+
+376
+00:26:37,740 --> 00:26:40,479
+This is a great, fun game we can play.
+
+377
+00:26:40,560 --> 00:26:44,389
+Ugh.
+
+378
+00:26:48,780 --> 00:26:51,044
+Yeah, I have to actually buy it on Amazon and get it to work.
+
+379
+00:26:59,200 --> 00:27:00,761
+Back in the red on frames here.
+
+380
+00:27:12,630 --> 00:27:13,498
+Well, I'm sorry, guys.
+
+381
+00:27:14,750 --> 00:27:15,250
+Tried.
+
+382
+00:27:15,370 --> 00:27:17,024
+Spending more time in the menu than playing it.
+
+383
+00:27:17,670 --> 00:27:18,320
+There's nothing I can do.
+
+384
+00:27:18,970 --> 00:27:21,390
+Well, I'm almost at 40,000 frames dropped.
+
+385
+00:27:21,430 --> 00:27:24,800
+Let me do another... I want to do another test here.
+
+386
+00:27:24,900 --> 00:27:25,400
+Hold on.
+
+387
+00:27:27,240 --> 00:27:30,395
+Hopefully I get this figured out by tomorrow because tomorrow is... I'm playing with Kryken.
+
+388
+00:27:31,320 --> 00:27:34,370
+Me and Kryken and his group of friends and everybody.
+
+389
+00:27:34,450 --> 00:27:37,169
+We're going to be playing Sub Rosa.
+
+390
+00:27:37,310 --> 00:27:40,345
+So I'm going to do everything in my power to make sure this fucking works tomorrow.
+
+391
+00:27:41,230 --> 00:27:42,326
+Because that's going to be a lot of fun.
+
+392
+00:27:42,610 --> 00:27:43,664
+This was supposed to be a lot of fun too.
+
+393
+00:27:44,110 --> 00:27:56,487
+God damn it.
+
+394
+00:28:01,830 --> 00:28:03,308
+I'm testing something else here.
+
+395
+00:28:03,430 --> 00:28:16,928
+We talked about moving and why I need to move to a different state.
+
+396
+00:28:19,320 --> 00:28:21,970
+This shit is, I don't know why this is even happening.
+
+397
+00:28:24,660 --> 00:28:26,284
+It seems to be way worse than it was before.
+
+398
+00:28:31,940 --> 00:28:34,272
+I'm almost down to... I'm down to 800 frames right now.
+
+399
+00:28:35,880 --> 00:28:36,380
+I mean 800 up.
+
+400
+00:28:38,520 --> 00:28:39,026
+800 KB up.
+
+401
+00:28:40,200 --> 00:28:41,001
+That's so terrible.
+
+402
+00:28:51,170 --> 00:28:56,320
+It doesn't even seem... I feel like this is a Twitch problem.
+
+403
+00:28:56,460 --> 00:28:56,960
+I really do.
+
+404
+00:28:57,860 --> 00:29:00,237
+Because this is like the second server.
+
+405
+00:29:00,600 --> 00:29:02,732
+It looks like my internet's not really even having a problem.
+
+406
+00:29:04,300 --> 00:29:09,326
+I keep trying new servers and it's not working.
+
+407
+00:29:12,670 --> 00:29:13,170
+I don't know.
+
+408
+00:29:14,950 --> 00:29:16,509
+You want me to make a PowerPoint presentation?
+
+409
+00:29:16,590 --> 00:29:21,010
+Well, at least I tried to play this.
+
+410
+00:29:21,090 --> 00:29:24,177
+I'm going to hold on.

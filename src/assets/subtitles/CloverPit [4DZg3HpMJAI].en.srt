@@ -1,0 +1,3163 @@
+1
+00:00:03,840 --> 00:00:04,340
+OK.
+
+2
+00:00:06,530 --> 00:00:07,067
+Here we go.
+
+3
+00:00:07,170 --> 00:00:15,741
+Alright, this is a slot machine kind of weird, scary kind of game.
+
+4
+00:00:29,170 --> 00:00:29,670
+Hello, player.
+
+5
+00:00:29,690 --> 00:00:31,584
+You're about to play a small demo version of Cloverpit.
+
+6
+00:00:32,470 --> 00:00:34,886
+The game is an active development, and making games is hard.
+
+7
+00:00:35,450 --> 00:00:38,010
+So if you encounter bugs, balancing issues, etc., please let us know.
+
+8
+00:00:38,030 --> 00:00:40,280
+Alright, it's a demo.
+
+9
+00:00:42,470 --> 00:00:44,349
+It's Balatro, but a slot machine instead of cards.
+
+10
+00:00:44,410 --> 00:00:45,670
+That sounds kind of amazing.
+
+11
+00:00:45,690 --> 00:00:52,679
+Uh, I did not start a run.
+
+12
+00:00:53,120 --> 00:00:54,900
+I just opened it to make sure I could capture it correctly.
+
+13
+00:00:54,920 --> 00:00:56,344
+These are new.
+
+14
+00:00:58,730 --> 00:00:59,130
+Welcome.
+
+15
+00:00:59,130 --> 00:01:00,138
+I hear you like to gamble.
+
+16
+00:01:01,530 --> 00:01:02,030
+No need to panic.
+
+17
+00:01:02,070 --> 00:01:04,204
+Here you can play and forget about the world outside.
+
+18
+00:01:05,230 --> 00:01:06,607
+Now, do you need me to explain how things work?
+
+19
+00:01:06,830 --> 00:01:07,330
+Yes, I do.
+
+20
+00:01:07,350 --> 00:01:07,850
+Alright.
+
+21
+00:01:08,950 --> 00:01:09,467
+Listen carefully.
+
+22
+00:01:09,570 --> 00:01:10,657
+I won't repeat myself.
+
+23
+00:01:12,510 --> 00:01:14,509
+This is where you must deposit the coins you earn.
+
+24
+00:01:14,590 --> 00:01:16,190
+Okay.
+
+25
+00:01:16,210 --> 00:01:21,444
+If you're not able to deposit enough coins in a certain amount of rounds, well, you'll find out.
+
+26
+00:01:23,830 --> 00:01:27,446
+At the end of every round, you'll get back interest based on your current deposit of coins, right?
+
+27
+00:01:28,490 --> 00:01:28,990
+Cool.
+
+28
+00:01:30,090 --> 00:01:35,237
+If you deposit all the debt early, I'll reward you four clover tickets for every round left.
+
+29
+00:01:37,200 --> 00:01:37,979
+I'll deposit coins.
+
+30
+00:01:38,000 --> 00:01:39,128
+If you do it early, you get tickets.
+
+31
+00:01:40,880 --> 00:01:43,394
+You'll decide how many spins to do for each round.
+
+32
+00:01:44,560 --> 00:01:48,480
+At the end of each round, you will also receive one clover ticket, even more in certain conditions.
+
+33
+00:01:48,520 --> 00:01:50,043
+Okay, so clover tickets are what I want to try to get.
+
+34
+00:01:53,350 --> 00:01:55,485
+Spend your Clover tickets to buy Lucky Charms.
+
+35
+00:01:56,170 --> 00:01:57,740
+It'll improve your odds of surviving.
+
+36
+00:01:59,410 --> 00:02:03,390
+Store restocks for free whenever you manage to deposit the requested coins at the ATM.
+
+37
+00:02:03,430 --> 00:02:05,850
+Alright.
+
+38
+00:02:05,870 --> 00:02:08,143
+You're not going to remember all this anyways.
+
+39
+00:02:09,470 --> 00:02:09,970
+True.
+
+40
+00:02:12,740 --> 00:02:13,240
+W-A-S-D.
+
+41
+00:02:13,560 --> 00:02:14,060
+Hold on, let me...
+
+42
+00:02:18,400 --> 00:02:19,225
+Screen, that's fine.
+
+43
+00:02:21,680 --> 00:02:22,180
+Other.
+
+44
+00:02:23,100 --> 00:02:23,806
+Screen shake off.
+
+45
+00:02:25,320 --> 00:02:26,987
+Camera sensitivity, let's make this... 60.
+
+46
+00:02:30,380 --> 00:02:36,545
+That's a little bit more.
+
+47
+00:02:43,610 --> 00:02:44,799
+What if the screen shake is immersive?
+
+48
+00:02:46,210 --> 00:02:48,655
+Unfortunately, it usually doesn't matter, unfortunately.
+
+49
+00:02:51,380 --> 00:02:52,250
+In some cases, it's fine.
+
+50
+00:02:53,100 --> 00:02:54,928
+But we usually have to turn it off.
+
+51
+00:02:57,460 --> 00:03:00,360
+I know that it can actually add some stuff to games, but sometimes it doesn't.
+
+52
+00:03:00,380 --> 00:03:02,487
+I don't know what exact screen shake it is.
+
+53
+00:03:03,250 --> 00:03:06,186
+If it's the whole entire screen, then it kind of hurts.
+
+54
+00:03:06,850 --> 00:03:09,310
+But if it's just like a little bit on some stuff in the camera.
+
+55
+00:03:09,310 --> 00:03:11,555
+Alright, alright, let's go.
+
+56
+00:03:14,200 --> 00:03:14,700
+What is this?
+
+57
+00:03:16,980 --> 00:03:21,196
+Alright, uh, let's just start it.
+
+58
+00:03:22,360 --> 00:03:22,991
+How many spins?
+
+59
+00:03:23,460 --> 00:03:31,369
+Seven spins is plus one ticket and seven, or three spins, which gets you two tickets and three, minus three coins.
+
+60
+00:03:31,950 --> 00:03:32,976
+We're gonna go with three spins.
+
+61
+00:03:35,250 --> 00:03:37,498
+Okay, let's go.
+
+62
+00:03:40,570 --> 00:03:41,070
+Big.
+
+63
+00:03:43,830 --> 00:03:44,555
+Was that, that wasn't big?
+
+64
+00:03:46,610 --> 00:03:47,110
+What's a trigger?
+
+65
+00:03:51,190 --> 00:03:51,690
++2.
+
+66
+00:03:51,810 --> 00:03:52,489
+How many coins do I need?
+
+67
+00:03:52,530 --> 00:04:01,742
+I need six coins and eight tickets.
+
+68
+00:04:08,060 --> 00:04:08,560
+Shit.
+
+69
+00:04:09,500 --> 00:04:10,000
+Okay.
+
+70
+00:04:11,280 --> 00:04:12,045
+No spins left.
+
+71
+00:04:14,080 --> 00:04:15,020
+Okay, I got my two tickets.
+
+72
+00:04:15,020 --> 00:04:15,765
+I got two coins.
+
+73
+00:04:18,120 --> 00:04:18,622
+My interest.
+
+74
+00:04:21,090 --> 00:04:23,430
+Alright, I got 20 coins and I need four more tickets.
+
+75
+00:04:23,450 --> 00:04:23,950
+We can get it.
+
+76
+00:04:26,830 --> 00:04:27,534
+Two rounds left.
+
+77
+00:04:30,210 --> 00:04:33,596
+I need... I need 75 coins in two rounds?
+
+78
+00:04:36,240 --> 00:04:36,600
+Shit.
+
+79
+00:04:36,600 --> 00:04:37,100
+Okay, well.
+
+80
+00:04:37,100 --> 00:04:39,260
+How about depositing some coins?
+
+81
+00:04:39,300 --> 00:04:39,857
+Oh, I need interest.
+
+82
+00:04:39,940 --> 00:04:40,440
+Right, alright.
+
+83
+00:04:50,730 --> 00:04:51,230
+Again.
+
+84
+00:04:57,290 --> 00:04:57,847
+Six total.
+
+85
+00:04:57,930 --> 00:04:58,330
+Hell yeah.
+
+86
+00:04:58,330 --> 00:04:58,830
+Alright, cool.
+
+87
+00:05:03,230 --> 00:05:03,490
+Three?
+
+88
+00:05:03,490 --> 00:05:04,495
+One more.
+
+89
+00:05:07,870 --> 00:05:08,370
+That's fine.
+
+90
+00:05:08,410 --> 00:05:09,549
+Okay, I've got one round left.
+
+91
+00:05:09,590 --> 00:05:10,450
+I've got my two interests.
+
+92
+00:05:10,450 --> 00:05:11,199
+I've got four tickets.
+
+93
+00:05:12,130 --> 00:05:13,790
+You have one round left to deposit your coins.
+
+94
+00:05:13,810 --> 00:05:14,705
+You have been warned.
+
+95
+00:05:15,030 --> 00:05:15,510
+Wait, what?
+
+96
+00:05:15,510 --> 00:05:16,011
+It's almost over.
+
+97
+00:05:21,000 --> 00:05:23,665
+20% chance for coins to have the golden modifier.
+
+98
+00:05:26,630 --> 00:05:27,206
+Oh, shit.
+
+99
+00:05:27,370 --> 00:05:27,870
+Okay.
+
+100
+00:05:29,850 --> 00:05:30,602
+Diamonds will have it.
+
+101
+00:05:31,110 --> 00:05:31,838
+Coins will have it.
+
+102
+00:05:32,850 --> 00:05:36,675
+Plus five luck on next spin if the previous two had no reward.
+
+103
+00:05:40,420 --> 00:05:40,950
+Restock.
+
+104
+00:05:41,440 --> 00:05:42,789
+Um... Okay.
+
+105
+00:05:44,520 --> 00:05:44,860
+I need 70.
+
+106
+00:05:44,860 --> 00:05:45,240
+I'm dead.
+
+107
+00:05:45,240 --> 00:05:45,740
+I'm dead.
+
+108
+00:05:47,200 --> 00:05:47,700
+I'm dead.
+
+109
+00:05:51,010 --> 00:05:52,494
+I guess I have to try one of these, right?
+
+110
+00:05:59,150 --> 00:06:01,615
+I'll do seven spins and I'll do diamonds.
+
+111
+00:06:04,080 --> 00:06:04,779
+Diamonds and coins?
+
+112
+00:06:04,820 --> 00:06:05,570
+I kind of have to, don't I?
+
+113
+00:06:06,320 --> 00:06:06,820
+I'm screwed.
+
+114
+00:06:14,550 --> 00:06:15,050
+Seven spins.
+
+115
+00:06:15,070 --> 00:06:16,329
+Alright, come on.
+
+116
+00:06:16,390 --> 00:06:17,092
+Something huge.
+
+117
+00:06:20,740 --> 00:06:21,240
+Nothing.
+
+118
+00:06:25,920 --> 00:06:29,646
+That's a lot of cherries.
+
+119
+00:06:32,270 --> 00:06:32,796
+Not enough though.
+
+120
+00:06:34,130 --> 00:06:34,997
+I can get something big right here.
+
+121
+00:06:36,470 --> 00:06:36,970
+Give me a diamond.
+
+122
+00:06:39,730 --> 00:06:40,230
+Shit.
+
+123
+00:06:43,680 --> 00:06:44,180
+Okay.
+
+124
+00:06:46,940 --> 00:06:47,495
+That's GG.
+
+125
+00:06:47,700 --> 00:06:48,200
+That's game over.
+
+126
+00:06:51,150 --> 00:06:51,650
+Cool.
+
+127
+00:06:52,010 --> 00:06:52,510
+Alright.
+
+128
+00:06:52,610 --> 00:06:52,970
+I get it.
+
+129
+00:06:52,970 --> 00:06:54,396
+I did the math and not enough coins.
+
+130
+00:06:58,130 --> 00:06:58,822
+No!
+
+131
+00:06:59,270 --> 00:06:59,849
+I can still do it.
+
+132
+00:06:59,890 --> 00:07:01,295
+I can still do it.
+
+133
+00:07:05,690 --> 00:07:06,551
+Cool.
+
+134
+00:07:12,700 --> 00:07:13,302
+Alright.
+
+135
+00:07:17,900 --> 00:07:21,979
+150 plus lucky charms, endless mode, multiple endings, run modifiers, more, only in the full version.
+
+136
+00:07:22,120 --> 00:07:22,620
+Cool.
+
+137
+00:07:23,040 --> 00:07:23,460
+Alright, I get it.
+
+138
+00:07:23,460 --> 00:07:30,430
+Alright, I need to make money.
+
+139
+00:07:30,470 --> 00:07:33,330
+I did too many of... Okay, we're going to do... Again, this one.
+
+140
+00:07:33,350 --> 00:07:34,709
+I want to do this one again.
+
+141
+00:07:34,750 --> 00:07:35,252
+I want tickets.
+
+142
+00:07:38,770 --> 00:07:39,411
+Not a great start.
+
+143
+00:07:47,460 --> 00:07:47,840
+That's fine.
+
+144
+00:07:47,840 --> 00:07:48,340
+Alright, that's fine.
+
+145
+00:07:56,040 --> 00:07:57,038
+Triggers randomly.
+
+146
+00:07:57,120 --> 00:07:57,620
+20% chance.
+
+147
+00:07:58,820 --> 00:08:00,634
+Luck plus 5 for the current spin.
+
+148
+00:08:01,380 --> 00:08:03,200
+Discard after 12 activations.
+
+149
+00:08:03,240 --> 00:08:07,415
+Boy, the 7s have a chance to be lucky.
+
+150
+00:08:08,740 --> 00:08:11,025
+Interest increased by 15%, but decreased by 3% after every round.
+
+151
+00:08:13,630 --> 00:08:14,273
+I'm going to go for this one.
+
+152
+00:08:17,990 --> 00:08:19,030
+I'm going for both of these.
+
+153
+00:08:19,050 --> 00:08:21,735
+And we're doing seven spins.
+
+154
+00:08:29,650 --> 00:08:31,034
+Why is there a shit mechanic in this game?
+
+155
+00:08:32,740 --> 00:08:34,447
+You got a new lucky charm.
+
+156
+00:08:37,320 --> 00:08:37,820
+What?
+
+157
+00:08:38,640 --> 00:08:39,504
+Check the terminal?
+
+158
+00:08:43,040 --> 00:08:44,345
+You unlocked number two.
+
+159
+00:08:45,810 --> 00:08:47,047
+Triggered by red button.
+
+160
+00:08:47,250 --> 00:08:51,296
+During this round, all patterns with non-yellow symbols will trigger an additional time.
+
+161
+00:08:54,360 --> 00:09:06,489
+Okay, so if I press the red button... All patterns with non-yellow symbols... So I can do this?
+
+162
+00:09:07,390 --> 00:09:08,817
+I just have to press this button and I can do it?
+
+163
+00:09:11,470 --> 00:09:12,149
+Alright, seven spins.
+
+164
+00:09:12,170 --> 00:09:12,670
+Let's go.
+
+165
+00:09:14,660 --> 00:09:15,560
+Oh, it's an item you have to get.
+
+166
+00:09:15,580 --> 00:09:16,080
+Alright.
+
+167
+00:09:19,060 --> 00:09:19,460
+Alright.
+
+168
+00:09:19,460 --> 00:09:19,960
+This is big.
+
+169
+00:09:20,200 --> 00:09:21,984
+There's a 20% chance that anything good could happen here.
+
+170
+00:09:24,850 --> 00:09:26,297
+Come on.
+
+171
+00:09:28,810 --> 00:09:29,310
+Bullshit.
+
+172
+00:09:31,550 --> 00:09:32,050
+Ooh!
+
+173
+00:09:33,430 --> 00:09:34,561
+Oh, yeah!
+
+174
+00:09:35,530 --> 00:09:35,610
+15.
+
+175
+00:09:35,610 --> 00:09:36,189
+Get outta here.
+
+176
+00:09:36,210 --> 00:09:36,952
+What a shit payout.
+
+177
+00:09:43,590 --> 00:09:44,254
+Is that the war symbol?
+
+178
+00:09:46,790 --> 00:09:47,295
+Come on, man.
+
+179
+00:09:48,830 --> 00:09:49,330
+Oh!
+
+180
+00:09:51,770 --> 00:09:52,270
+It activated.
+
+181
+00:09:52,290 --> 00:09:57,720
+That was a good run.
+
+182
+00:09:57,780 --> 00:10:05,039
+Okay, what do I have to add?
+
+183
+00:10:05,540 --> 00:10:07,675
+Do I need 75 coins or can I deposit?
+
+184
+00:10:08,400 --> 00:10:09,162
+How many can I deposit?
+
+185
+00:10:15,060 --> 00:10:16,303
+I need 15 coins.
+
+186
+00:10:19,930 --> 00:10:21,750
+Oh wait, I already had 30 in there?
+
+187
+00:10:21,790 --> 00:10:27,225
+Oh, I didn't know that I already had 30 coins in there.
+
+188
+00:10:28,970 --> 00:10:31,000
+I thought that's like how many I had to deposit for the round.
+
+189
+00:10:31,100 --> 00:10:31,600
+Okay, I get it.
+
+190
+00:10:31,620 --> 00:10:32,120
+So I need 15 coins.
+
+191
+00:10:33,340 --> 00:10:34,079
+Start with 30 coins.
+
+192
+00:10:34,120 --> 00:10:34,400
+Alright.
+
+193
+00:10:34,400 --> 00:10:34,900
+What is this?
+
+194
+00:10:36,860 --> 00:10:37,497
+Final reward.
+
+195
+00:10:37,620 --> 00:10:41,580
+Alright.
+
+196
+00:10:41,640 --> 00:10:42,523
+I need 15 coins.
+
+197
+00:10:48,040 --> 00:10:48,825
+Should get it.
+
+198
+00:10:50,920 --> 00:10:51,484
+Yeah, done.
+
+199
+00:10:54,000 --> 00:10:54,500
+Eight.
+
+200
+00:10:58,580 --> 00:10:59,080
+Come on.
+
+201
+00:11:04,210 --> 00:11:04,915
+No, come on.
+
+202
+00:11:07,230 --> 00:11:07,650
+There we go.
+
+203
+00:11:07,650 --> 00:11:08,150
+Alright.
+
+204
+00:11:08,490 --> 00:11:08,990
+Round is one.
+
+205
+00:11:13,290 --> 00:11:13,790
+Four.
+
+206
+00:11:17,490 --> 00:11:18,794
+Good.
+
+207
+00:11:23,350 --> 00:11:23,850
+Good.
+
+208
+00:11:25,930 --> 00:11:26,430
+Deposit.
+
+209
+00:11:34,640 --> 00:11:35,100
+Hey, I did it.
+
+210
+00:11:35,100 --> 00:11:36,979
+How about another deadline?
+
+211
+00:11:37,080 --> 00:11:37,420
+Cool.
+
+212
+00:11:37,420 --> 00:11:37,920
+What is it?
+
+213
+00:11:38,900 --> 00:11:39,860
+Now you need to reach the amount of 200.
+
+214
+00:11:39,860 --> 00:11:43,439
+And here's your deadline bonus.
+
+215
+00:11:43,540 --> 00:11:44,750
+Don't say I didn't treat you.
+
+216
+00:11:45,860 --> 00:11:49,295
+By the way, the cost to play the slot machine increases after every deadline.
+
+217
+00:11:50,420 --> 00:11:51,158
+Of course it does.
+
+218
+00:11:51,240 --> 00:11:51,740
+Okay.
+
+219
+00:11:54,300 --> 00:11:54,926
+The phone just ring?
+
+220
+00:11:56,300 --> 00:11:57,228
+Don't trust everyone.
+
+221
+00:11:58,620 --> 00:11:59,120
+What's going on?
+
+222
+00:11:59,120 --> 00:11:59,620
+Where are you?
+
+223
+00:12:00,300 --> 00:12:01,174
+Can I eat something?
+
+224
+00:12:01,580 --> 00:12:02,480
+Next time I'll be there.
+
+225
+00:12:02,500 --> 00:12:03,889
+I found a winning strategy.
+
+226
+00:12:05,720 --> 00:12:08,194
+Lucky charms at the store are discounted by one ticket.
+
+227
+00:12:09,380 --> 00:12:09,880
+Cool.
+
+228
+00:12:10,930 --> 00:12:12,429
+Bells manifest more often.
+
+229
+00:12:12,470 --> 00:12:14,690
+I think I'm always going to take that.
+
+230
+00:12:14,710 --> 00:12:18,905
+Increase the value of pattern with four plus symbols.
+
+231
+00:12:20,410 --> 00:12:21,093
+I want more bells.
+
+232
+00:12:25,030 --> 00:12:25,634
+I'm taking more bells.
+
+233
+00:12:28,310 --> 00:12:29,129
+You always say that.
+
+234
+00:12:29,170 --> 00:12:32,830
+Alright, we'll get anything that has bell on it.
+
+235
+00:12:32,850 --> 00:12:38,296
+Fake coin.
+
+236
+00:12:42,240 --> 00:12:43,019
+Third option was better.
+
+237
+00:12:43,060 --> 00:12:44,484
+It's alright.
+
+238
+00:12:47,110 --> 00:12:48,689
+Seven luck for the last spin of the round.
+
+239
+00:12:48,750 --> 00:12:51,470
+Plus 5% to my interest.
+
+240
+00:12:51,510 --> 00:12:52,010
+Um...
+
+241
+00:12:56,960 --> 00:13:01,107
+Whenever three plus patterns trigger during a spin times two to all symbols.
+
+242
+00:13:08,440 --> 00:13:08,940
+Oh shit, OK.
+
+243
+00:13:12,160 --> 00:13:13,359
+I'm gonna go three spins.
+
+244
+00:13:13,420 --> 00:13:14,143
+I want the tickets.
+
+245
+00:13:17,920 --> 00:13:18,420
+Good.
+
+246
+00:13:19,960 --> 00:13:21,344
+Oh boy, that's big.
+
+247
+00:13:23,170 --> 00:13:23,670
+It's huge.
+
+248
+00:13:33,820 --> 00:13:34,679
+Get that seven in there.
+
+249
+00:13:34,720 --> 00:13:35,080
+Alright.
+
+250
+00:13:35,080 --> 00:13:35,990
+I got 41 now.
+
+251
+00:13:36,980 --> 00:13:37,804
+I need a hundred coins.
+
+252
+00:13:41,420 --> 00:13:42,152
+This game is good.
+
+253
+00:13:42,660 --> 00:13:43,759
+When does this game actually come out?
+
+254
+00:13:43,800 --> 00:13:45,061
+Cause I'm going to be obsessed with it.
+
+255
+00:13:53,370 --> 00:13:54,111
+Should I do more interest?
+
+256
+00:14:03,730 --> 00:14:04,702
+It's, uh, okay.
+
+257
+00:14:05,290 --> 00:14:13,989
+14 coins, so I can go... Okay, what does the luck stat do?
+
+258
+00:14:14,570 --> 00:14:15,236
+Luck plus one.
+
+259
+00:14:15,660 --> 00:14:16,307
+What does luck do?
+
+260
+00:14:17,420 --> 00:14:19,310
+What is the tangible thing that it gives me?
+
+261
+00:14:21,100 --> 00:14:21,817
+Is it a multiplier?
+
+262
+00:14:21,960 --> 00:14:23,107
+Is it a... What does it mean?
+
+263
+00:14:25,380 --> 00:14:26,187
+Just better winnings?
+
+264
+00:14:27,780 --> 00:14:28,420
+Is each one 10%?
+
+265
+00:14:28,420 --> 00:14:30,744
+Is there an actual tangible...
+
+266
+00:14:34,970 --> 00:14:38,027
+So this is plus 7 luck for the last round.
+
+267
+00:14:38,590 --> 00:14:39,374
+That's all my tickets.
+
+268
+00:14:42,890 --> 00:14:46,240
+Alright, I'm going... 7 spins.
+
+269
+00:14:46,360 --> 00:14:46,680
+Good.
+
+270
+00:14:46,680 --> 00:14:50,425
+I gotta hit something huge.
+
+271
+00:15:26,550 --> 00:15:27,129
+It wasn't worth it.
+
+272
+00:15:27,170 --> 00:15:29,355
+That sucked!
+
+273
+00:15:32,000 --> 00:15:34,420
+A 40-year-old man playing slots while 20 million people watch?
+
+274
+00:15:34,480 --> 00:15:36,440
+There's like nine people here.
+
+275
+00:15:36,460 --> 00:15:41,000
+Uh, I'm in trouble.
+
+276
+00:15:41,040 --> 00:15:51,033
+I need 60 coins?
+
+277
+00:15:56,650 --> 00:15:57,371
+Press the red button?
+
+278
+00:16:05,960 --> 00:16:06,460
+What does this do?
+
+279
+00:16:11,020 --> 00:16:11,759
+Doubt is a sellback.
+
+280
+00:16:11,780 --> 00:16:12,605
+There's no way you're going to win this.
+
+281
+00:16:14,940 --> 00:16:15,959
+It triggers an active item.
+
+282
+00:16:16,000 --> 00:16:17,063
+I don't think I have any items, right?
+
+283
+00:16:19,470 --> 00:16:20,049
+Oh, I don't have any.
+
+284
+00:16:20,090 --> 00:16:20,230
+Okay.
+
+285
+00:16:20,230 --> 00:16:23,757
+Alright.
+
+286
+00:16:25,180 --> 00:16:26,070
+Need way better than that.
+
+287
+00:16:26,920 --> 00:16:27,420
+There we go.
+
+288
+00:16:29,840 --> 00:16:30,080
+What?
+
+289
+00:16:30,080 --> 00:16:30,580
+How?
+
+290
+00:16:33,200 --> 00:16:33,700
+Come on.
+
+291
+00:16:33,840 --> 00:16:35,600
+I need the last rounds gotta be massive.
+
+292
+00:16:35,640 --> 00:16:40,248
+I think this is it.
+
+293
+00:16:41,190 --> 00:16:41,716
+This game over.
+
+294
+00:16:42,990 --> 00:16:43,910
+I did get a double though.
+
+295
+00:16:43,910 --> 00:16:47,380
+Is that worth enough?
+
+296
+00:16:50,710 --> 00:16:51,279
+No, it's not.
+
+297
+00:16:51,970 --> 00:16:52,470
+Damn it!
+
+298
+00:16:53,720 --> 00:16:53,940
+Cool.
+
+299
+00:16:53,940 --> 00:16:55,228
+Alright, this game's really fun.
+
+300
+00:16:57,140 --> 00:16:57,985
+I'm gonna try to beat it.
+
+301
+00:17:00,220 --> 00:17:10,514
+Let me just get that little bit of relief before I die.
+
+302
+00:17:21,170 --> 00:17:22,115
+Alright, let's get to the end of this one.
+
+303
+00:17:25,150 --> 00:17:26,530
+Definitely wishlisting this for sure.
+
+304
+00:17:26,550 --> 00:17:27,772
+Alright.
+
+305
+00:17:32,840 --> 00:17:33,686
+I like this.
+
+306
+00:17:35,460 --> 00:17:35,960
+What's the cat?
+
+307
+00:17:40,040 --> 00:17:40,722
+Current interest.
+
+308
+00:17:45,680 --> 00:17:47,303
+I think the chili pepper is good.
+
+309
+00:17:50,930 --> 00:17:51,469
+I can get them both.
+
+310
+00:17:51,490 --> 00:17:52,869
+I can get them both.
+
+311
+00:17:52,910 --> 00:17:53,830
+Okay, I'm going for that one after.
+
+312
+00:17:53,850 --> 00:17:54,070
+Oh wait.
+
+313
+00:17:54,070 --> 00:17:54,931
+Let's go for money.
+
+314
+00:18:39,040 --> 00:18:39,744
+That could have been way better.
+
+315
+00:18:42,880 --> 00:18:43,619
+It's got great sounds.
+
+316
+00:18:43,660 --> 00:18:44,186
+Yeah, it really does.
+
+317
+00:18:45,280 --> 00:18:45,660
+Ooh!
+
+318
+00:18:45,660 --> 00:18:48,616
+Alright, we're good.
+
+319
+00:18:49,280 --> 00:18:49,984
+I got two rounds left.
+
+320
+00:18:53,260 --> 00:18:53,760
+Thank you, cat.
+
+321
+00:18:56,550 --> 00:18:57,479
+Alright, so here's the question, right?
+
+322
+00:18:58,730 --> 00:19:04,826
+I'm... I only have one ticket.
+
+323
+00:19:06,250 --> 00:19:09,250
+Should I always deposit everything up until how many spins I want to do?
+
+324
+00:19:09,270 --> 00:19:12,354
+I don't see why I wouldn't.
+
+325
+00:19:16,640 --> 00:19:19,089
+How many, is this, uh, I got one more round or is this the last round?
+
+326
+00:19:21,820 --> 00:19:22,320
+I'll get it.
+
+327
+00:19:25,490 --> 00:19:26,075
+Two more rounds?
+
+328
+00:19:27,770 --> 00:19:32,603
+Okay, then I definitely want... What is it, three?
+
+329
+00:19:35,050 --> 00:19:35,602
+Two spins.
+
+330
+00:19:35,950 --> 00:19:36,450
+Oh, okay.
+
+331
+00:19:36,470 --> 00:19:37,668
+So it keeps going down.
+
+332
+00:19:37,770 --> 00:19:38,270
+I get it.
+
+333
+00:19:39,490 --> 00:19:41,656
+Two spins, you get two tickets, and it's two coins.
+
+334
+00:19:46,930 --> 00:19:47,511
+That's good.
+
+335
+00:19:53,340 --> 00:19:58,175
+I want the interest.
+
+336
+00:19:59,620 --> 00:20:00,120
+I already have it.
+
+337
+00:20:05,080 --> 00:20:05,697
+Yeah, I already got it.
+
+338
+00:20:05,800 --> 00:20:07,676
+So... Three.
+
+339
+00:20:08,140 --> 00:20:09,139
+Should I wait till it restocks?
+
+340
+00:20:09,180 --> 00:20:09,788
+Or what are these?
+
+341
+00:20:10,660 --> 00:20:11,244
+This is a trigger.
+
+342
+00:20:13,420 --> 00:20:15,123
+More diamonds or more clovers?
+
+343
+00:20:19,750 --> 00:20:20,471
+Probably the diamonds, right?
+
+344
+00:20:32,690 --> 00:20:33,190
+Now...
+
+345
+00:20:37,650 --> 00:20:38,152
+Yeah, I'm good.
+
+346
+00:20:42,810 --> 00:20:43,451
+Just go for tickets.
+
+347
+00:20:47,600 --> 00:20:48,491
+Just pay everything?
+
+348
+00:20:49,160 --> 00:20:49,660
+Wait, okay.
+
+349
+00:20:49,880 --> 00:20:51,419
+If I do it right now, do I get a bonus?
+
+350
+00:20:51,520 --> 00:20:52,346
+Oh, I do get a bonus.
+
+351
+00:20:54,180 --> 00:20:54,680
+Yeah, I'm doing that.
+
+352
+00:20:58,480 --> 00:20:58,980
+That's huge.
+
+353
+00:21:00,730 --> 00:21:01,230
+That's huge.
+
+354
+00:21:02,190 --> 00:21:02,690
+That's huge.
+
+355
+00:21:07,100 --> 00:21:08,787
+Alright, now I'm looking for diamond stuff.
+
+356
+00:21:12,040 --> 00:21:14,410
+Charms with triggers randomly activate double more often.
+
+357
+00:21:14,510 --> 00:21:15,252
+Don't I have a couple of those?
+
+358
+00:21:23,410 --> 00:21:24,481
+Cherries manifest more.
+
+359
+00:21:25,370 --> 00:21:26,382
+Lemons manifest more.
+
+360
+00:21:27,090 --> 00:21:28,710
+Double the value of diamonds and coins.
+
+361
+00:21:28,750 --> 00:21:29,301
+Holy shit.
+
+362
+00:21:29,790 --> 00:21:30,290
+Oh yeah.
+
+363
+00:21:32,370 --> 00:21:33,632
+I got the diamond activator.
+
+364
+00:21:40,280 --> 00:21:42,617
+And this would be... Where can I see my items here?
+
+365
+00:21:43,020 --> 00:21:43,726
+These are random, right?
+
+366
+00:21:45,300 --> 00:21:46,023
+No, this one's random.
+
+367
+00:21:50,620 --> 00:21:51,446
+So that would be... 40%?
+
+368
+00:21:53,340 --> 00:21:56,767
+I kind of want to do that.
+
+369
+00:21:58,470 --> 00:21:58,972
+You got mail?
+
+370
+00:22:03,910 --> 00:22:04,410
+Where's my mail?
+
+371
+00:22:10,780 --> 00:22:11,280
+Voicemail.
+
+372
+00:22:18,980 --> 00:22:19,480
+Where's my mail?
+
+373
+00:22:19,520 --> 00:22:20,020
+I got mail?
+
+374
+00:22:21,780 --> 00:22:22,343
+On the computer?
+
+375
+00:22:23,810 --> 00:22:24,310
+Oh, okay.
+
+376
+00:22:26,730 --> 00:22:27,540
+So this is the one I just got.
+
+377
+00:22:28,390 --> 00:22:32,249
+During this round, all patterns with yellow symbols will trigger additional time.
+
+378
+00:22:32,370 --> 00:22:32,870
+Cool.
+
+379
+00:22:35,130 --> 00:22:36,035
+I'm going to do the horseshoe.
+
+380
+00:22:38,850 --> 00:22:40,928
+Then the chili pepper will happen twice as often.
+
+381
+00:22:41,170 --> 00:22:41,550
+Cool.
+
+382
+00:22:41,550 --> 00:22:42,050
+Alright.
+
+383
+00:22:42,730 --> 00:22:43,417
+What can I do now?
+
+384
+00:22:44,790 --> 00:22:46,214
+I'm gonna go with the four spins.
+
+385
+00:22:48,260 --> 00:22:49,405
+And we're gonna activate the button.
+
+386
+00:22:52,660 --> 00:22:53,254
+Activate button.
+
+387
+00:22:53,500 --> 00:22:54,109
+Four spins.
+
+388
+00:22:54,920 --> 00:22:55,649
+Huge diamonds.
+
+389
+00:22:56,620 --> 00:22:57,120
+We good?
+
+390
+00:23:02,530 --> 00:23:03,030
+Cool.
+
+391
+00:23:04,330 --> 00:23:04,830
+Big money.
+
+392
+00:23:07,660 --> 00:23:08,944
+That's absolutely massive.
+
+393
+00:23:14,000 --> 00:23:14,962
+Oh, that's gigantic.
+
+394
+00:23:20,310 --> 00:23:20,889
+More diamonds.
+
+395
+00:23:20,930 --> 00:23:27,137
+I already beat it.
+
+396
+00:23:30,220 --> 00:23:30,822
+Not quite actually.
+
+397
+00:23:33,990 --> 00:23:34,760
+Alright, what does it cost?
+
+398
+00:23:35,590 --> 00:23:36,569
+Seven spins is 14.
+
+399
+00:23:36,610 --> 00:23:38,057
+So let me get to 14.
+
+400
+00:23:38,660 --> 00:23:48,734
+That's 11 in interest.
+
+401
+00:23:53,500 --> 00:23:54,477
+I feel like I should get this too.
+
+402
+00:23:54,620 --> 00:23:58,011
+Because that will get doubled up from the, uh, from the other one.
+
+403
+00:24:00,680 --> 00:24:01,307
+What do these ones do?
+
+404
+00:24:02,500 --> 00:24:04,788
+Car Battery and Red Shiny Ruck.
+
+405
+00:24:08,120 --> 00:24:09,324
+Luck plus four for next spin.
+
+406
+00:24:11,370 --> 00:24:12,204
+Doesn't take space.
+
+407
+00:24:12,530 --> 00:24:15,163
+Restores all charges on all equipped Lucky Charms.
+
+408
+00:24:16,530 --> 00:24:16,950
+Cool.
+
+409
+00:24:16,950 --> 00:24:17,799
+Alright, let's do it.
+
+410
+00:24:18,930 --> 00:24:19,647
+By the way, we're doing this.
+
+411
+00:24:19,770 --> 00:24:20,377
+We're doing it right now.
+
+412
+00:24:21,610 --> 00:24:22,416
+Another activation.
+
+413
+00:24:24,530 --> 00:24:25,030
+Diamonds.
+
+414
+00:24:26,190 --> 00:24:26,690
+Big.
+
+415
+00:24:33,550 --> 00:24:33,870
+Diamonds.
+
+416
+00:24:33,870 --> 00:24:36,977
+We're not... This is bad.
+
+417
+00:24:43,150 --> 00:24:43,650
+That's alright.
+
+418
+00:24:46,330 --> 00:24:46,895
+That's better.
+
+419
+00:24:48,450 --> 00:24:49,411
+Why am I talking like this?
+
+420
+00:24:55,080 --> 00:24:55,580
+Level up.
+
+421
+00:24:57,120 --> 00:24:57,964
+Oh, it's diamonds!
+
+422
+00:25:01,760 --> 00:25:02,260
+And then...
+
+423
+00:25:12,580 --> 00:25:13,080
+That's it?
+
+424
+00:25:13,320 --> 00:25:13,820
+Okay.
+
+425
+00:25:14,060 --> 00:25:14,560
+Cool.
+
+426
+00:25:18,060 --> 00:25:21,185
+Now I get 4 tickets and 12 coins if I put it all in.
+
+427
+00:25:23,970 --> 00:25:26,729
+But I think if I just do another round I can get even more.
+
+428
+00:25:26,850 --> 00:25:28,368
+Do you keep the money going forward or is it only 200?
+
+429
+00:25:28,570 --> 00:25:29,070
+That's it.
+
+430
+00:25:33,110 --> 00:25:33,935
+Definitely go for the bonus.
+
+431
+00:25:34,800 --> 00:25:35,545
+Always deposit early.
+
+432
+00:25:37,900 --> 00:25:38,519
+Tickets are worth more.
+
+433
+00:25:38,560 --> 00:25:39,412
+You always want the tickets.
+
+434
+00:25:39,980 --> 00:25:40,998
+You will keep the leftover.
+
+435
+00:25:41,100 --> 00:25:41,600
+Okay.
+
+436
+00:25:47,180 --> 00:25:48,392
+You can now encounter the pattern 666.
+
+437
+00:25:49,160 --> 00:25:52,334
+If you score it at the slot machine, you'll lose all money earned.
+
+438
+00:25:53,560 --> 00:25:54,060
+What?
+
+439
+00:25:55,660 --> 00:25:56,620
+You need to reach the amount of 666.
+
+440
+00:25:56,620 --> 00:25:56,720
+Oh.
+
+441
+00:25:56,720 --> 00:25:57,220
+Hello!
+
+442
+00:26:04,300 --> 00:26:05,591
+Why not enjoy yourself a little bit?
+
+443
+00:26:06,680 --> 00:26:07,199
+I don't care about it.
+
+444
+00:26:07,220 --> 00:26:09,269
+Make two random Lucky Charms in the store free.
+
+445
+00:26:11,860 --> 00:26:16,749
+Uh... Have the chances to manifest lemons and cherries permanently.
+
+446
+00:26:17,470 --> 00:26:17,970
+Yep.
+
+447
+00:26:20,510 --> 00:26:21,135
+Absolutely this one.
+
+448
+00:26:23,130 --> 00:26:23,895
+That means more diamonds.
+
+449
+00:26:26,330 --> 00:26:27,351
+Get rid of these other symbols, yeah.
+
+450
+00:26:35,320 --> 00:26:37,985
+Okay, coins and diamonds are going to show up way more, so it's going to be this one.
+
+451
+00:26:45,620 --> 00:26:48,448
+Okay, what happens if I replace my active?
+
+452
+00:26:52,400 --> 00:26:53,288
+I can do this two more times.
+
+453
+00:26:54,600 --> 00:26:55,512
+Maybe just reroll the shop.
+
+454
+00:26:56,160 --> 00:26:56,811
+33 coins.
+
+455
+00:26:57,340 --> 00:26:57,840
+I need 666.
+
+456
+00:27:02,240 --> 00:27:03,588
+You can add more than one active.
+
+457
+00:27:03,990 --> 00:27:05,072
+Oh, they don't get replaced.
+
+458
+00:27:09,440 --> 00:27:11,779
+So wouldn't I be able to just do it active every single turn?
+
+459
+00:27:11,840 --> 00:27:16,890
+I feel like I want this one.
+
+460
+00:27:16,930 --> 00:27:23,138
+Because there's going to be more coins in the machine now.
+
+461
+00:27:32,340 --> 00:27:33,176
+What is it to do a spin?
+
+462
+00:27:33,400 --> 00:27:34,161
+Alright, I need 28 coins to do 7.
+
+463
+00:27:48,150 --> 00:27:48,653
+Let's go.
+
+464
+00:27:51,930 --> 00:27:52,430
+Do it.
+
+465
+00:27:56,710 --> 00:27:57,210
+Full screen.
+
+466
+00:27:58,700 --> 00:28:00,479
+Oh, it's a full screen.
+
+467
+00:28:00,600 --> 00:28:03,148
+Damn.
+
+468
+00:28:06,800 --> 00:28:08,183
+I wish they were diamonds, but that's good.
+
+469
+00:28:15,160 --> 00:28:16,162
+Why are we getting so many bells?
+
+470
+00:28:24,960 --> 00:28:26,220
+I'd love to have it be diamonds.
+
+471
+00:28:26,220 --> 00:28:26,763
+That'd be so much better.
+
+472
+00:28:29,720 --> 00:28:30,220
+Like that.
+
+473
+00:28:36,080 --> 00:28:36,801
+I might have already beat it.
+
+474
+00:28:43,750 --> 00:28:46,158
+Removing symbols, that's the best thing you can possibly do in this whole game.
+
+475
+00:28:49,750 --> 00:28:51,176
+That's almost another full screen of seven.
+
+476
+00:28:52,160 --> 00:28:52,660
+GG.
+
+477
+00:28:58,600 --> 00:28:59,181
+I can beat it right now.
+
+478
+00:29:07,050 --> 00:29:07,891
+Okay, but I'm not gonna do that.
+
+479
+00:29:12,880 --> 00:29:14,158
+I'm gonna deposit up until 665.
+
+480
+00:29:14,300 --> 00:29:15,381
+It's eight tickets?
+
+481
+00:29:22,670 --> 00:29:23,354
+Do it, do it, do it.
+
+482
+00:29:25,830 --> 00:29:26,771
+I mean, it is eight tickets.
+
+483
+00:29:36,640 --> 00:29:37,784
+I could do another round, though.
+
+484
+00:29:39,530 --> 00:29:40,568
+Two rounds early?
+
+485
+00:29:40,690 --> 00:29:42,978
+I guess eight tickets two rounds early is crazy.
+
+486
+00:29:46,470 --> 00:29:47,052
+Buy the battery.
+
+487
+00:29:51,250 --> 00:29:53,870
+You could get 666 and lose all your money.
+
+488
+00:29:53,930 --> 00:29:56,050
+Yeah, there's only a 1.5% chance.
+
+489
+00:29:56,070 --> 00:30:02,920
+Give me the battery.
+
+490
+00:30:02,980 --> 00:30:07,057
+Alright, let's do it.
+
+491
+00:30:07,920 --> 00:30:10,240
+Congratulations again, but you'd never have enough, am I right?
+
+492
+00:30:10,260 --> 00:30:12,058
+I need to reach 2,222.
+
+493
+00:30:12,220 --> 00:30:12,640
+Okay.
+
+494
+00:30:12,640 --> 00:30:19,845
+I have a ton of tickets.
+
+495
+00:30:26,050 --> 00:30:31,666
+Add the Florid modifier plus one ticket when deadline ends to a random Lucky Charm you have equipped.
+
+496
+00:30:33,110 --> 00:30:36,270
+Lucky Charms at the store are discounted by one until the next restock.
+
+497
+00:30:36,350 --> 00:30:36,850
+That's huge.
+
+498
+00:30:38,460 --> 00:30:44,890
+Double the va- Okay.
+
+499
+00:30:51,680 --> 00:30:52,202
+More interest?
+
+500
+00:30:57,860 --> 00:31:00,524
+Symbols plus one for every five you own.
+
+501
+00:31:04,930 --> 00:31:05,492
+Should I do this?
+
+502
+00:31:08,640 --> 00:31:10,039
+The interest is going to be kind of crazy.
+
+503
+00:31:10,120 --> 00:31:10,929
+I could roll it.
+
+504
+00:31:12,000 --> 00:31:12,594
+That's a ton.
+
+505
+00:31:12,840 --> 00:31:13,583
+That's too much to roll.
+
+506
+00:31:17,900 --> 00:31:18,400
+Re-roll it?
+
+507
+00:31:18,400 --> 00:31:18,900
+100 coins?
+
+508
+00:31:19,350 --> 00:31:20,580
+How much is it to do it?
+
+509
+00:31:21,930 --> 00:31:22,430
+Okay, it's 42.
+
+510
+00:31:25,710 --> 00:31:26,210
+To roll.
+
+511
+00:31:31,190 --> 00:31:31,854
+Nuclear button.
+
+512
+00:31:34,410 --> 00:31:35,784
+All charms triggered by the red button.
+
+513
+00:31:36,350 --> 00:31:37,657
+Trigger one more time.
+
+514
+00:31:38,340 --> 00:31:38,840
+Damn.
+
+515
+00:31:44,580 --> 00:31:45,279
+Oh, what did I just get?
+
+516
+00:31:45,320 --> 00:31:46,806
+Okay.
+
+517
+00:31:50,700 --> 00:31:51,623
+Well, that's just the same one.
+
+518
+00:31:56,680 --> 00:31:57,806
+Florid red crystal.
+
+519
+00:32:00,660 --> 00:32:01,160
+Stain.
+
+520
+00:32:02,600 --> 00:32:06,509
+Whatever three plus patterns trigger during a spin increase all patterns by their base value.
+
+521
+00:32:07,030 --> 00:32:07,530
+Oh my God.
+
+522
+00:32:10,270 --> 00:32:10,770
+More interest.
+
+523
+00:32:12,850 --> 00:32:13,473
+Seems amazing.
+
+524
+00:32:17,810 --> 00:32:18,513
+Maybe just more luck.
+
+525
+00:32:22,490 --> 00:32:23,072
+Or more interest?
+
+526
+00:32:27,610 --> 00:32:29,636
+Because I can have more than one active, right?
+
+527
+00:32:34,870 --> 00:32:36,336
+You've reached the Lucky Charms limit.
+
+528
+00:32:37,380 --> 00:32:37,520
+What?
+
+529
+00:32:37,520 --> 00:32:39,530
+What?
+
+530
+00:32:41,400 --> 00:32:42,200
+Honestly, though, how many can I have?
+
+531
+00:32:42,200 --> 00:32:43,201
+People didn't like that one, apparently.
+
+532
+00:33:18,720 --> 00:33:20,133
+My luck is maxed regardless?
+
+533
+00:33:20,900 --> 00:33:21,666
+I'll take the interest then.
+
+534
+00:33:23,420 --> 00:33:23,920
+No!
+
+535
+00:33:25,960 --> 00:33:26,651
+This one's cool.
+
+536
+00:33:27,200 --> 00:33:27,904
+Put it in his draw?
+
+537
+00:33:30,820 --> 00:33:31,320
+Coins.
+
+538
+00:33:40,300 --> 00:33:40,979
+This one's good.
+
+539
+00:33:41,000 --> 00:33:45,440
+Should I just go?
+
+540
+00:33:45,500 --> 00:33:46,041
+Should I just spin?
+
+541
+00:33:57,620 --> 00:34:00,119
+Diamonds are... the diamonds are worth a ton, by the way.
+
+542
+00:34:00,220 --> 00:34:00,720
+Remember that.
+
+543
+00:34:02,140 --> 00:34:02,705
+It's so much.
+
+544
+00:34:04,400 --> 00:34:05,108
+Come on, diamond.
+
+545
+00:34:06,280 --> 00:34:06,780
+No!
+
+546
+00:34:07,920 --> 00:34:08,746
+Get that shit out of the way.
+
+547
+00:34:10,800 --> 00:34:11,686
+Although that was pretty huge.
+
+548
+00:34:13,540 --> 00:34:14,040
+Diamond!
+
+549
+00:34:16,300 --> 00:34:16,800
+Meh.
+
+550
+00:34:20,490 --> 00:34:21,191
+Nobody wants lemons.
+
+551
+00:34:25,760 --> 00:34:26,260
+Diamond!
+
+552
+00:34:31,040 --> 00:34:31,540
+Ooh!
+
+553
+00:34:37,110 --> 00:34:37,610
+Kind of big.
+
+554
+00:34:38,950 --> 00:34:39,512
+What just happened to that?
+
+555
+00:34:44,070 --> 00:34:44,570
+Did I just eat it?
+
+556
+00:34:48,370 --> 00:34:48,870
+It's limited.
+
+557
+00:34:50,030 --> 00:34:50,180
+Ah!
+
+558
+00:34:50,180 --> 00:34:53,445
+Okay, so that was the... That was the luck one.
+
+559
+00:34:56,670 --> 00:34:58,650
+So I should get the shiny red rock now, right?
+
+560
+00:34:58,670 --> 00:35:02,320
+Because that's guaranteed luck.
+
+561
+00:35:06,130 --> 00:35:06,630
+Hell yeah.
+
+562
+00:35:06,790 --> 00:35:07,290
+Okay.
+
+563
+00:35:07,750 --> 00:35:08,210
+And interest.
+
+564
+00:35:08,210 --> 00:35:12,058
+Alright, speaking of interest.
+
+565
+00:35:12,880 --> 00:35:13,429
+I need 42, 42.
+
+566
+00:35:14,040 --> 00:35:19,277
+I have two rounds left, right?
+
+567
+00:35:20,340 --> 00:35:23,419
+Let's go.
+
+568
+00:35:23,660 --> 00:35:24,884
+Let's go, Gatling.
+
+569
+00:35:29,140 --> 00:35:32,831
+When Poke played this, he said it's the most Jerma-coded game of all time.
+
+570
+00:35:35,660 --> 00:35:36,501
+That thing's gone now, too.
+
+571
+00:35:42,630 --> 00:35:44,089
+I mean, I love it so far.
+
+572
+00:35:44,150 --> 00:35:44,953
+I think it's great.
+
+573
+00:35:50,410 --> 00:35:50,910
+Should I hit it again?
+
+574
+00:35:50,930 --> 00:35:53,193
+Hit it again?
+
+575
+00:36:06,450 --> 00:36:07,094
+Don't do this to me.
+
+576
+00:36:09,850 --> 00:36:10,554
+Don't do this to me.
+
+577
+00:36:13,470 --> 00:36:14,271
+Don't do this to me!
+
+578
+00:36:20,700 --> 00:36:21,160
+What do I need?
+
+579
+00:36:21,160 --> 00:36:31,859
+Okay, I need like 500 coins?
+
+580
+00:36:32,660 --> 00:36:33,946
+This is gonna be fucking impossible.
+
+581
+00:36:37,300 --> 00:36:38,278
+I don't have any room for anything.
+
+582
+00:36:38,360 --> 00:36:43,492
+Uh, I'm gonna have to reroll, I think.
+
+583
+00:36:47,120 --> 00:36:48,064
+Need room for one item.
+
+584
+00:36:52,440 --> 00:36:55,535
+I mean, I could do the interest, but will that be enough?
+
+585
+00:36:56,500 --> 00:36:57,000
+15% more interest?
+
+586
+00:36:59,680 --> 00:37:00,180
+Buy them both?
+
+587
+00:37:02,660 --> 00:37:03,642
+I might be able to do it with interest.
+
+588
+00:37:12,480 --> 00:37:13,387
+I'm going to get 363 coins with interest.
+
+589
+00:37:15,200 --> 00:37:15,700
+I'm good.
+
+590
+00:37:15,740 --> 00:37:16,220
+No, I'm good.
+
+591
+00:37:16,220 --> 00:37:16,841
+I'm absolutely fine.
+
+592
+00:37:25,450 --> 00:37:26,815
+I actually have a break coming up here too.
+
+593
+00:37:28,260 --> 00:37:31,555
+So after this spin here, after these spins, we'll take a break.
+
+594
+00:37:32,700 --> 00:37:33,200
+Yeah, I got it.
+
+595
+00:37:43,230 --> 00:37:43,730
+Fuck.
+
+596
+00:37:44,650 --> 00:37:45,150
+This is bad.
+
+597
+00:37:52,190 --> 00:37:52,690
+This is bad.
+
+598
+00:37:57,420 --> 00:37:57,920
+Is it enough?
+
+599
+00:37:59,640 --> 00:38:00,390
+Yeah, it's enough.
+
+600
+00:38:01,180 --> 00:38:01,703
+Yeah!
+
+601
+00:38:04,380 --> 00:38:04,880
+We're good.
+
+602
+00:38:09,500 --> 00:38:10,000
+Cool.
+
+603
+00:38:10,080 --> 00:38:10,580
+Okay.
+
+604
+00:38:12,120 --> 00:38:13,564
+Let's do this and then I'm going to take a break.
+
+605
+00:38:19,620 --> 00:38:20,750
+12,500 is the next deadline.
+
+606
+00:38:20,790 --> 00:38:21,489
+That's going to be insane.
+
+607
+00:38:21,530 --> 00:38:23,930
+Oh my God.
+
+608
+00:38:23,950 --> 00:38:26,250
+What the hell was that?
+
+609
+00:38:26,270 --> 00:38:26,770
+Oh, okay.
+
+610
+00:38:26,770 --> 00:38:28,169
+Alright.
+
+611
+00:38:28,250 --> 00:38:28,797
+Ads are going to start.
+
+612
+00:38:29,910 --> 00:38:30,496
+See you in a few minutes.
+
+613
+00:38:31,970 --> 00:38:32,370
+Holy shit.
+
+614
+00:38:32,370 --> 00:38:35,244
+I'll be right back.
+
+615
+00:38:36,590 --> 00:38:37,593
+Get up and move around if you need to.
+
+616
+00:38:39,960 --> 00:38:40,845
+Will I actually beat it?
+
+617
+00:38:43,700 --> 00:38:44,200
+I might beat it.
+
+618
+00:42:10,610 --> 00:42:11,864
+About 15 seconds.
+
+619
+00:42:12,410 --> 00:42:12,910
+How are you?
+
+620
+00:42:14,850 --> 00:42:15,350
+This game's good.
+
+621
+00:42:15,510 --> 00:42:16,052
+I like it a lot.
+
+622
+00:42:17,740 --> 00:42:21,779
+I thought you finished Chrono.
+
+623
+00:42:22,080 --> 00:42:22,846
+I did not.
+
+624
+00:42:24,820 --> 00:42:30,648
+I didn't want to rush the finale because the last 30, 40 minutes of the game is actually really, really cool.
+
+625
+00:42:32,130 --> 00:42:39,926
+So I'd like to, I want to go through it at a slower pace rather than run through it at 3 o'clock in the morning Eastern.
+
+626
+00:42:42,150 --> 00:42:42,650
+Alright, let's go.
+
+627
+00:42:42,730 --> 00:42:43,030
+Final.
+
+628
+00:42:43,030 --> 00:42:44,952
+Let's see if I can do it.
+
+629
+00:42:51,780 --> 00:42:52,284
+15,000 coins.
+
+630
+00:42:54,220 --> 00:42:54,744
+One more phone.
+
+631
+00:42:56,960 --> 00:42:58,087
+Alright, straight up five tickets.
+
+632
+00:43:00,240 --> 00:43:04,747
+Add the ambitious modifier to a random lucky charm you have.
+
+633
+00:43:06,710 --> 00:43:07,749
+It's got to be diamond, right?
+
+634
+00:43:07,790 --> 00:43:08,331
+It has to be.
+
+635
+00:43:17,570 --> 00:43:18,570
+How many uses does this have?
+
+636
+00:43:18,590 --> 00:43:19,335
+One more use.
+
+637
+00:43:21,610 --> 00:43:22,778
+Shit, I kind of need to refill it.
+
+638
+00:43:24,370 --> 00:43:24,870
+Oh, there we go.
+
+639
+00:43:26,890 --> 00:43:27,392
+That's a big deal.
+
+640
+00:43:32,210 --> 00:43:35,974
+If a 666 is going to trigger, transform it into normal symbols.
+
+641
+00:43:40,680 --> 00:43:42,287
+Oh, wait a minute.
+
+642
+00:43:45,380 --> 00:43:46,745
+Uh, I gotta replace something.
+
+643
+00:43:50,560 --> 00:43:52,742
+But that interest could save the whole run, though.
+
+644
+00:44:03,110 --> 00:44:04,019
+Yeah, who cares about the coin?
+
+645
+00:44:05,110 --> 00:44:06,230
+What happens if I put it in the drawers?
+
+646
+00:44:06,250 --> 00:44:09,390
+Is it that I can just use it later?
+
+647
+00:44:09,410 --> 00:44:10,570
+Just throw it away?
+
+648
+00:44:10,570 --> 00:44:15,054
+I'll just throw it away.
+
+649
+00:44:22,340 --> 00:44:23,247
+Alright, this is a big deal.
+
+650
+00:44:25,060 --> 00:44:27,585
+20% chance for diamonds to be golden diamonds.
+
+651
+00:44:30,210 --> 00:44:31,166
+And that's what we're gonna do.
+
+652
+00:44:31,410 --> 00:44:31,910
+Okay.
+
+653
+00:44:31,930 --> 00:44:32,430
+How much do I need?
+
+654
+00:44:32,470 --> 00:44:35,202
+56 coins to do seven spins.
+
+655
+00:44:37,010 --> 00:44:37,510
+Ah!
+
+656
+00:44:39,610 --> 00:44:40,136
+Can I take it out?
+
+657
+00:44:41,250 --> 00:44:41,931
+Can I take the coins out?
+
+658
+00:44:48,440 --> 00:44:48,940
+Ah!
+
+659
+00:44:51,120 --> 00:44:51,620
+Damn it.
+
+660
+00:44:51,840 --> 00:44:52,340
+It's okay.
+
+661
+00:44:55,090 --> 00:44:55,683
+It's alright.
+
+662
+00:44:56,010 --> 00:44:56,510
+Here we go.
+
+663
+00:45:02,030 --> 00:45:02,530
+Massive.
+
+664
+00:45:02,970 --> 00:45:04,371
+Absolutely destructively huge.
+
+665
+00:45:12,940 --> 00:45:13,440
+Come on.
+
+666
+00:45:14,780 --> 00:45:15,280
+Do it again.
+
+667
+00:45:19,040 --> 00:45:23,285
+Uh-oh.
+
+668
+00:45:26,850 --> 00:45:37,124
+this shit out of me oh no do I lose 1.6% chance for that to happen well that sucks that just took all the momentum away
+
+669
+00:46:06,780 --> 00:46:08,724
+No, I gotta get really lucky now.
+
+670
+00:46:15,640 --> 00:46:16,140
+Shit.
+
+671
+00:46:33,760 --> 00:46:34,607
+Bible would have saved you?
+
+672
+00:46:34,910 --> 00:46:35,410
+I know!
+
+673
+00:46:36,530 --> 00:46:37,327
+That's a disaster.
+
+674
+00:46:37,470 --> 00:46:38,249
+Actually a disaster.
+
+675
+00:46:38,270 --> 00:46:46,487
+I need a full screen of diamonds right here.
+
+676
+00:46:47,990 --> 00:46:50,414
+That's... good, but not great.
+
+677
+00:46:54,340 --> 00:46:55,558
+Ah, what a pain in the ass.
+
+678
+00:46:55,720 --> 00:46:56,523
+I still might be able to do it.
+
+679
+00:47:00,900 --> 00:47:02,056
+That's actually a big deal.
+
+680
+00:47:02,360 --> 00:47:03,422
+That actually may have saved everything.
+
+681
+00:47:11,360 --> 00:47:12,284
+Alright, hold on.
+
+682
+00:47:13,710 --> 00:47:14,517
+That's a big deal.
+
+683
+00:47:16,170 --> 00:47:16,841
+That's a big deal.
+
+684
+00:47:17,430 --> 00:47:18,148
+See, that's a big deal.
+
+685
+00:47:18,250 --> 00:47:19,496
+I'm just like every person in Vegas.
+
+686
+00:47:22,150 --> 00:47:27,138
+Now, can you imagine if those top two, if the top left and then one right next to it were a diamond?
+
+687
+00:47:28,360 --> 00:47:28,700
+That's $400,000.
+
+688
+00:47:28,700 --> 00:47:29,277
+I mean, that's huge.
+
+689
+00:47:29,380 --> 00:47:32,264
+That would be big.
+
+690
+00:47:47,080 --> 00:47:47,776
+Holy shit.
+
+691
+00:47:47,960 --> 00:47:48,644
+I actually might do it.
+
+692
+00:47:51,400 --> 00:47:52,219
+I got a couple more rounds.
+
+693
+00:47:52,280 --> 00:47:52,839
+No, I'm gonna beat it.
+
+694
+00:47:52,860 --> 00:47:57,524
+The machine is hot right now.
+
+695
+00:48:04,050 --> 00:48:06,214
+I think with the interest for next round, I think I actually got it.
+
+696
+00:48:15,370 --> 00:48:16,373
+Yeah, there's no way I lose.
+
+697
+00:48:21,430 --> 00:48:22,259
+There's no way I lose this.
+
+698
+00:48:22,340 --> 00:48:22,760
+I need 56.
+
+699
+00:48:22,760 --> 00:48:34,516
+I'm gonna keep what I got.
+
+700
+00:48:41,830 --> 00:48:43,454
+Okay, I get 1194 from interest.
+
+701
+00:48:46,140 --> 00:48:46,640
+I won!
+
+702
+00:48:46,720 --> 00:48:47,232
+The game over!
+
+703
+00:48:47,560 --> 00:48:48,362
+That was a win, right?
+
+704
+00:48:54,600 --> 00:48:55,742
+I need to get 500 coins.
+
+705
+00:49:01,110 --> 00:49:01,617
+Can't count?
+
+706
+00:49:02,610 --> 00:49:04,108
+Yeah, but I need like a thousand coins.
+
+707
+00:49:04,310 --> 00:49:04,810
+I've got it.
+
+708
+00:49:05,990 --> 00:49:06,500
+What if you get 666?
+
+709
+00:49:06,970 --> 00:49:08,062
+That's not gonna happen twice in a row.
+
+710
+00:49:08,750 --> 00:49:10,112
+All my shit's charged up again.
+
+711
+00:49:14,380 --> 00:49:16,228
+I got at least one super diamond spin.
+
+712
+00:49:19,120 --> 00:49:19,620
+Let's go.
+
+713
+00:49:21,120 --> 00:49:22,271
+Ride or die.
+
+714
+00:49:23,280 --> 00:49:23,861
+Ride or die!
+
+715
+00:49:38,730 --> 00:49:39,935
+I need more diamonds than that.
+
+716
+00:49:43,410 --> 00:49:44,765
+No, it's alright.
+
+717
+00:49:45,250 --> 00:49:45,750
+I think I won.
+
+718
+00:49:45,990 --> 00:49:46,524
+I think that's a win.
+
+719
+00:49:46,750 --> 00:49:47,889
+I need like a thousand more coins.
+
+720
+00:49:47,970 --> 00:49:48,555
+Come on, diamonds.
+
+721
+00:49:50,210 --> 00:49:50,710
+That's big.
+
+722
+00:49:52,130 --> 00:49:53,075
+Stop saying that.
+
+723
+00:49:55,930 --> 00:49:57,739
+Stop saying, I need a thousand coins.
+
+724
+00:49:59,910 --> 00:50:01,527
+This is, it's all on this right now.
+
+725
+00:50:01,850 --> 00:50:02,471
+One, two, three, go.
+
+726
+00:50:06,000 --> 00:50:06,770
+That actually might be it.
+
+727
+00:50:07,560 --> 00:50:08,060
+I think I just did it.
+
+728
+00:50:11,950 --> 00:50:12,290
+Is that it?
+
+729
+00:50:12,290 --> 00:50:12,790
+Did I win?
+
+730
+00:50:22,250 --> 00:50:22,750
+Yes!
+
+731
+00:50:24,880 --> 00:50:25,240
+I did it!
+
+732
+00:50:25,240 --> 00:50:29,840
+Hooray!
+
+733
+00:50:29,900 --> 00:50:32,479
+I get my golden coin.
+
+734
+00:50:32,600 --> 00:50:34,893
+My ticket.
+
+735
+00:50:36,240 --> 00:50:36,860
+Here's a voucher.
+
+736
+00:50:36,860 --> 00:50:39,015
+In the full version, you'll start with a draw unlocked.
+
+737
+00:50:39,820 --> 00:50:41,259
+Now I guess it's time to say goodbye.
+
+738
+00:50:41,320 --> 00:50:43,526
+Remember to wishlist.
+
+739
+00:50:48,580 --> 00:50:49,987
+Wait, does that carry over into the game?
+
+740
+00:50:52,640 --> 00:50:55,660
+That's a big, uh... That's a big payout to the believers.
+
+741
+00:50:55,700 --> 00:50:57,340
+Only 35% said I was gonna do it.
+
+742
+00:50:57,340 --> 00:50:57,840
+65% of you said no.
+
+743
+00:51:05,000 --> 00:51:07,475
+3.5 million channel points were on the line there.
+
+744
+00:51:08,320 --> 00:51:08,820
+On the nose.
+
+745
+00:51:13,480 --> 00:51:13,980
+Very cool.
+
+746
+00:51:16,330 --> 00:51:16,710
+I loved it.
+
+747
+00:51:16,710 --> 00:51:17,355
+I thought it was great.
+
+748
+00:51:19,130 --> 00:51:19,657
+Clover Pit.
+
+749
+00:51:20,730 --> 00:51:22,023
+Game is called Clover Pit.
+
+750
+00:51:22,790 --> 00:51:23,317
+It's on Steam.
+
+751
+00:51:24,290 --> 00:51:25,629
+You can play the demo I just played right now.
+
+752
+00:51:25,670 --> 00:51:26,233
+That was great.
+
+753
+00:51:29,390 --> 00:51:29,987
+Go on.
+
+754
+00:51:30,090 --> 00:51:30,857
+Alright, cool.
+
+755
+00:51:32,350 --> 00:51:33,059
+Oh, here are the symbols.
+
+756
+00:51:33,180 --> 00:51:33,680
+Alright.
+
+757
+00:51:35,670 --> 00:51:36,070
+7's the best.
+
+758
+00:51:36,070 --> 00:51:37,493
+Diamond actually was one of the best symbols you get.
+
+759
+00:51:44,670 --> 00:51:45,170
+Cool.
+
+760
+00:51:45,970 --> 00:51:46,470
+Okay.
+
+761
+00:51:50,050 --> 00:51:51,277
+Patterns are on the other wall, too.
+
+762
+00:51:53,490 --> 00:51:53,810
+Oh.
+
+763
+00:51:53,810 --> 00:51:54,476
+Yeah, that's times 10.
+
+764
+00:51:56,210 --> 00:51:56,737
+10x, 8x.
+
+765
+00:51:57,750 --> 00:51:58,250
+I is 8x.
+
+766
+00:51:58,450 --> 00:52:00,115
+I feel like I got this at one point.
+
+767
+00:52:05,790 --> 00:52:07,654
+Don't ever doubt the God Gambler.
+
+768
+00:52:10,560 --> 00:52:13,334
+Uh... I would, yeah, I would doubt gambling every time.
+
+769
+00:52:14,560 --> 00:52:17,027
+And it's very nature you should doubt that it's possible.
+
+770
+00:52:17,990 --> 00:52:19,149
+Permanently, period, ever.
+
+771
+00:52:19,210 --> 00:52:23,477
+Oh, I hate that noise.
+
+772
+00:52:25,220 --> 00:52:29,876
+Alright, I think I want to give a solid couple of hours for Chrono Trigger.
+
+773
+00:52:31,000 --> 00:52:31,500
+At least here.
+
+774
+00:52:32,820 --> 00:52:34,420
+So those were the couple of demos I wanted to do.
+
+775
+00:52:34,460 --> 00:52:36,240
+I had my eye on them for a while.
+
+776
+00:52:36,240 --> 00:52:36,764
+They were very fun.
+
+777
+00:52:38,720 --> 00:52:40,520
+It's time to get to the end of Chrono Trigger.
+
+778
+00:52:40,560 --> 00:52:42,330
+This is the last time you're going to see Chrono Trigger.
+
+779
+00:52:44,160 --> 00:52:52,293
+After this, the kind of next playthrough, the next thing I'm going to play play, will be Dracula 3.
+
+780
+00:52:56,840 --> 00:52:58,189
+If you'd like to continue to hang out with us.
+
+781
+00:52:59,840 --> 00:53:00,800
+Hang out with us for a little while.
+
+782
+00:53:00,800 --> 00:53:01,870
+We're going to be playing Chrono Trigger.
+
+783
+00:53:03,000 --> 00:53:03,502
+Getting to the end.
+
+784
+00:53:05,070 --> 00:53:05,915
+That's what's going to happen right now.
+
+785
+00:53:08,790 --> 00:53:10,467
+If not, maybe we'll see you again next time.
+
+786
+00:53:10,790 --> 00:53:12,194
+The next stream will probably be at some point this weekend.
+
+787
+00:53:17,450 --> 00:53:19,399
+Do some weekend streams.
+
+788
+00:53:21,570 --> 00:53:22,429
+I like streaming on the weekend.
+
+789
+00:53:22,470 --> 00:53:22,970
+It's fun.
+
+790
+00:53:25,790 --> 00:53:29,319
+I mean, it could be a, it might be a bush light Sunday.
+
+791
+00:53:29,760 --> 00:53:30,260
+Who knows?

@@ -1,0 +1,4203 @@
+1
+00:00:00,030 --> 00:00:01,429
+Stick around, the full schedule is below.
+
+2
+00:00:01,510 --> 00:00:04,836
+We've got the big uncrating event with Mr. Lang, Mr. Truck Truck.
+
+3
+00:00:06,980 --> 00:00:09,993
+Tons to come and lots of prizes to be given away, so stick around guys.
+
+4
+00:00:11,700 --> 00:00:13,255
+But now it's going to be Jump Volcanic.
+
+5
+00:00:13,800 --> 00:00:14,763
+Who can tell us about this one?
+
+6
+00:00:16,650 --> 00:00:17,790
+Uh, yeah.
+
+7
+00:00:17,790 --> 00:00:19,905
+It's a map made by Drexen.
+
+8
+00:00:20,650 --> 00:00:21,701
+It's a pretty easy demo map.
+
+9
+00:00:22,610 --> 00:00:27,927
+And I'm playing this because it's generally considered to be the best looking jump map.
+
+10
+00:00:28,750 --> 00:00:34,838
+He spent around 300 hours just into this map, and you'll see, it looks really nice.
+
+11
+00:00:36,680 --> 00:00:44,629
+The problem with this map though is, since it's detailed so well, there's some problem with it that people who play in DX level 8 can't play the map.
+
+12
+00:00:45,350 --> 00:00:46,153
+They just won't connect.
+
+13
+00:00:48,240 --> 00:00:52,506
+So all the people who are in DX level 8 are probably not on the server right now.
+
+14
+00:00:55,230 --> 00:00:56,988
+So we have a question here from the chat.
+
+15
+00:00:57,190 --> 00:01:00,116
+Does FPS play a role in jumping whatsoever?
+
+16
+00:01:02,220 --> 00:01:03,058
+Yes, it does.
+
+17
+00:01:03,160 --> 00:01:03,956
+I think it does, yeah.
+
+18
+00:01:04,140 --> 00:01:04,807
+With airstriking.
+
+19
+00:01:05,940 --> 00:01:10,108
+Of course it's more comfortable to jump with a higher FPS, but in theory it doesn't really matter.
+
+20
+00:01:11,490 --> 00:01:16,258
+Exile used to jump with like, what, 20 FPS or 30?
+
+21
+00:01:17,440 --> 00:01:18,026
+If at all.
+
+22
+00:01:18,470 --> 00:01:25,599
+I mean, it's way harder to jump with that, but in theory you can actually jump as well as someone with 300 FPS on like 10 FPS.
+
+23
+00:01:26,460 --> 00:01:27,455
+I don't think so.
+
+24
+00:01:27,800 --> 00:01:40,738
+No, in theory, not like that it's gonna happen, but... It's harder to jump with it, but... It's not like a... It's not a deciding factor, it doesn't change the game physics or whatever.
+
+25
+00:01:42,500 --> 00:01:44,754
+Oh, you remember that one level on Jump Remember?
+
+26
+00:01:45,620 --> 00:01:49,145
+I just want to shout out really quick that we have a $150 donation from Blue.
+
+27
+00:01:52,050 --> 00:01:53,865
+That is Matthew McNamara.
+
+28
+00:01:54,470 --> 00:01:56,223
+Very, very good friend of mine.
+
+29
+00:01:57,090 --> 00:02:02,300
+If you watch any competitive TF2, you'll know him as the developer of our Advanced Spectator plugin.
+
+30
+00:02:02,420 --> 00:02:05,748
+That's the plugin that gives us outlines when we're doing our casts.
+
+31
+00:02:06,750 --> 00:02:08,390
+Blue is a dear, dear friend of mine.
+
+32
+00:02:08,410 --> 00:02:09,749
+We work together on a lot of projects.
+
+33
+00:02:09,810 --> 00:02:12,107
+Hope to work with him on many, many more.
+
+34
+00:02:12,570 --> 00:02:15,158
+I just want to thank him for that very generous $150 donation.
+
+35
+00:02:15,760 --> 00:02:16,260
+Thanks, Blue.
+
+36
+00:02:19,260 --> 00:02:20,999
+Remember, guys, lots of prizes are going to be given out.
+
+37
+00:02:21,100 --> 00:02:22,499
+We sell the silent auctions.
+
+38
+00:02:22,540 --> 00:02:24,409
+You're going to want to go to our Steam group for that.
+
+39
+00:02:24,570 --> 00:02:25,728
+You can see the link below.
+
+40
+00:02:25,830 --> 00:02:28,429
+That's the star items.
+
+41
+00:02:28,550 --> 00:02:29,797
+We've got the self-made key.
+
+42
+00:02:30,440 --> 00:02:37,189
+tons of stuff to give away, plus all the unusuals in the regular raffles, but right now we're making our way through this volcanic level here.
+
+43
+00:02:45,480 --> 00:02:47,559
+We had a comment in chat, actually, which I find interesting.
+
+44
+00:02:47,640 --> 00:02:52,667
+I'm wondering if this idea has been thrown around a version of the rocket jumper, except for the original.
+
+45
+00:02:54,570 --> 00:02:55,383
+That's an interesting idea.
+
+46
+00:02:55,810 --> 00:02:57,898
+I didn't ever think of that, actually.
+
+47
+00:02:58,320 --> 00:02:58,820
+That's true.
+
+48
+00:03:01,810 --> 00:03:10,209
+It's a bit of a learning curve to learn the original and maybe a little easier for newer users who want to get into that if there was a Rocket Jumper version.
+
+49
+00:03:10,630 --> 00:03:22,530
+I would think it would be easier, but a lot of people see all of the current jump tutorials all being done with the rocket launcher, and since because of that they just think that, oh I should probably be using the rocket launcher.
+
+50
+00:03:22,790 --> 00:03:38,399
+So while it's common to see higher up jumpers using the standard one, just because they've been at it for so long that they're just completely used to it, it is completely viable and almost recommended that you would start out jumping using the original if you're a newer player.
+
+51
+00:03:39,360 --> 00:03:39,860
+Yeah.
+
+52
+00:03:40,100 --> 00:03:46,389
+Do you think that it's mostly older players that use the original who are used to jumping, say, in other games, for example?
+
+53
+00:03:47,390 --> 00:03:51,900
+If you have a Quake background, you're definitely going to be a little bit used to the original.
+
+54
+00:03:52,060 --> 00:03:54,787
+Definitely more so than the standard launcher.
+
+55
+00:04:00,420 --> 00:04:01,850
+So I'm getting a question in chat.
+
+56
+00:04:03,240 --> 00:04:05,569
+What are the frogs we see all over the maps?
+
+57
+00:04:05,970 --> 00:04:06,724
+I have no idea.
+
+58
+00:04:07,050 --> 00:04:08,156
+It's something related to the server.
+
+59
+00:04:08,900 --> 00:04:11,989
+That's not the actual map.
+
+60
+00:04:12,170 --> 00:04:13,282
+Those aren't the timers, are they?
+
+61
+00:04:13,990 --> 00:04:14,514
+I don't know what they are.
+
+62
+00:04:16,410 --> 00:04:17,735
+It might be different checkpoints.
+
+63
+00:04:19,280 --> 00:04:22,256
+I think it's checkpoints.
+
+64
+00:04:22,960 --> 00:04:29,475
+People usually put checkpoints on every jump when you can cheat by going into a teleport room that is at the start.
+
+65
+00:04:31,520 --> 00:04:33,111
+But I'm not sure if there's a teleport room or not.
+
+66
+00:04:34,300 --> 00:04:38,728
+Yeah, there's certain maps that have secret teleport rooms where you can choose which level.
+
+67
+00:04:39,750 --> 00:04:44,059
+Yeah, the frogs are basically checkpoints, so you can't finish your speedrun if you don't touch the frog.
+
+68
+00:04:44,580 --> 00:04:46,319
+Okay, so the frogs are not part of the map.
+
+69
+00:04:46,380 --> 00:04:48,049
+They're put there by the timer plugin.
+
+70
+00:04:48,190 --> 00:04:48,630
+Yeah.
+
+71
+00:04:48,630 --> 00:04:49,130
+Yes.
+
+72
+00:04:50,970 --> 00:04:51,613
+And they look great.
+
+73
+00:04:53,180 --> 00:04:54,023
+Shoutouts to frogs.
+
+74
+00:04:55,610 --> 00:04:56,634
+Who came up with that idea?
+
+75
+00:04:57,940 --> 00:05:06,830
+It's Crank, I think, because it was a default texture, so people didn't have to re-download it or download a custom one when they connected to the servers with the timer on it.
+
+76
+00:05:21,750 --> 00:05:27,060
+There's a question that was from earlier actually for maybe for some of you guys who have worked on making some maps.
+
+77
+00:05:27,180 --> 00:05:31,530
+How long on average would you say it takes to make one of these maps?
+
+78
+00:05:31,630 --> 00:05:32,850
+How many man hours go into it?
+
+79
+00:05:32,850 --> 00:05:38,879
+Because I don't think the map makers get a whole lot of, maybe not as much credit as they need for the work they do.
+
+80
+00:05:39,540 --> 00:05:40,040
+It takes a while.
+
+81
+00:05:41,400 --> 00:05:43,506
+It only differs on the amount of detailing that you put into it.
+
+82
+00:05:44,990 --> 00:05:49,278
+I guess some giant part of the time is thinking about what kind of jump you're going to do.
+
+83
+00:05:50,240 --> 00:06:03,979
+After that, making the jump is probably not going to take up that much time, but detailing it, making the jump look pretty, can take up to, like, this, I don't know how long Drexen took for this map, but someone said like 300 hours or something?
+
+84
+00:06:04,400 --> 00:06:05,085
+Yeah.
+
+85
+00:06:07,340 --> 00:06:09,928
+But you can also make a map in one day, if you really hurry.
+
+86
+00:06:10,510 --> 00:06:11,010
+Yeah, you can.
+
+87
+00:06:11,870 --> 00:06:12,554
+If you don't detail it.
+
+88
+00:06:13,540 --> 00:06:20,865
+It can be quite difficult to come up with original jump concepts just because there are so many maps now that nearly everything has been done.
+
+89
+00:06:27,050 --> 00:06:27,550
+Oof, this level.
+
+90
+00:06:28,090 --> 00:06:28,590
+Last level.
+
+91
+00:06:34,380 --> 00:06:38,887
+We had a donation here I want to mention from user rnc1839.
+
+92
+00:06:40,690 --> 00:06:43,120
+And they said they were going to donate an extra.
+
+93
+00:06:43,220 --> 00:06:51,427
+They donated $100 up front and then said they were going to do an extra $25 for every place above last that Remaxed places in the jump soar rates.
+
+94
+00:06:54,830 --> 00:06:58,058
+So even though Remaxed didn't take first, they still just went and did the maximum of $100.
+
+95
+00:06:58,820 --> 00:07:01,456
+So it's another $100 donation from rnc1839.
+
+96
+00:07:02,140 --> 00:07:03,009
+Thank you so much for that.
+
+97
+00:07:04,000 --> 00:07:04,500
+Amazing.
+
+98
+00:07:05,280 --> 00:07:05,780
+That's it.
+
+99
+00:07:05,780 --> 00:07:09,657
+Yeah, if you didn't catch that, RNC made one of the jumps in the Jump It map.
+
+100
+00:07:10,320 --> 00:07:10,820
+Yeah.
+
+101
+00:07:16,830 --> 00:07:24,877
+Oh yeah, like you see here, there are doors that lead to the jumps, so you could cheat if there wouldn't be the checkpoints in the timer.
+
+102
+00:07:27,940 --> 00:07:28,658
+That's pretty upfront.
+
+103
+00:07:28,720 --> 00:07:33,798
+Some of the maps have sort of way more secretive secret rooms where you can
+
+104
+00:07:34,440 --> 00:08:02,110
+pick the jumps correct it's really at the end of the map like jump pagoda or tholos yeah but once you once you figure out a secret everybody knows it well those teleports actually unlock after you beat the jump the first time so I believe we're gonna be moving on now uh to bomb well yeah we're gonna do jump bomb now you're just doing that?
+
+105
+00:08:03,230 --> 00:08:03,811
+joint census
+
+106
+00:08:14,400 --> 00:08:17,078
+This is going to be our final map and it's going to be with JoinSenses.
+
+107
+00:08:17,340 --> 00:08:20,567
+And so thanks again for everyone that has stuck around and for all the donations.
+
+108
+00:08:21,810 --> 00:08:26,859
+And again, just a reminder, all kinds of silent auctions on our Steam group and all the raffles.
+
+109
+00:08:27,540 --> 00:08:31,678
+All those running until, I believe the silent auction is running at 11 o'clock p.m.
+
+110
+00:08:32,040 --> 00:08:32,540
+Eastern.
+
+111
+00:08:32,880 --> 00:08:34,090
+So still a few hours for those.
+
+112
+00:08:35,180 --> 00:08:37,829
+And we've gotten tons of donations all the way through.
+
+113
+00:08:37,990 --> 00:08:39,564
+We're almost at $76,500.
+
+114
+00:08:40,210 --> 00:08:41,375
+That's thousands.
+
+115
+00:08:44,790 --> 00:08:47,455
+And it's just really fantastic, so keep it up guys.
+
+116
+00:08:55,970 --> 00:08:57,278
+Was this played in the last tip of the huts?
+
+117
+00:08:59,130 --> 00:08:59,310
+Yeah.
+
+118
+00:08:59,310 --> 00:09:00,576
+Yeah, it was raised, I think.
+
+119
+00:09:01,380 --> 00:09:03,052
+Is this the new starting point on the map now?
+
+120
+00:09:04,080 --> 00:09:05,014
+There was a different area.
+
+121
+00:09:05,400 --> 00:09:06,103
+It might have been updated.
+
+122
+00:09:07,410 --> 00:09:08,698
+Maybe your save is there.
+
+123
+00:09:10,590 --> 00:09:11,090
+Let me see.
+
+124
+00:09:11,190 --> 00:09:12,041
+That looks like what it is.
+
+125
+00:09:12,810 --> 00:09:13,849
+Yeah, there's the starting point.
+
+126
+00:09:13,910 --> 00:09:14,410
+There we go.
+
+127
+00:09:18,590 --> 00:09:23,718
+So, yeah, I mean, whenever you're ready, join census, you get to end us off.
+
+128
+00:09:24,660 --> 00:09:26,042
+Finish off with a banger here at the end.
+
+129
+00:09:30,630 --> 00:09:33,597
+I think we still have the blue rocket trail.
+
+130
+00:09:35,100 --> 00:09:37,150
+Which is another gimmick from Gem Volcanic.
+
+131
+00:09:39,200 --> 00:09:43,289
+It's not a gimmick, no, that was a joke.
+
+132
+00:09:43,590 --> 00:09:47,819
+It's probably not intended that you keep the blue rocket trail.
+
+133
+00:09:48,140 --> 00:09:49,547
+It's stylish though, it looks good.
+
+134
+00:09:50,090 --> 00:09:50,610
+Style points.
+
+135
+00:09:50,610 --> 00:09:51,110
+It really does.
+
+136
+00:10:00,160 --> 00:10:02,896
+Oh yeah, but someone asked if there's pyro jumping with a Scorch Shot.
+
+137
+00:10:03,620 --> 00:10:09,549
+There's one map that is really big that actually uses the Scorch Shot jump.
+
+138
+00:10:10,250 --> 00:10:11,854
+If anybody knows the name, because I forgot it.
+
+139
+00:10:13,980 --> 00:10:14,946
+Jump detonator, I think.
+
+140
+00:10:15,630 --> 00:10:17,899
+Oh yeah, Jump Deader, I think.
+
+141
+00:10:18,260 --> 00:10:28,169
+Yeah, Dead R. Dead R. Yeah, if you look for Dead R on the jump.tf forums, or you just ask around there, you're gonna find them.
+
+142
+00:10:28,870 --> 00:10:30,083
+It's the only map, sadly.
+
+143
+00:10:30,710 --> 00:10:31,753
+But I guess it's not that popular.
+
+144
+00:10:34,020 --> 00:10:36,233
+There's not that much that Pyro can do, honestly.
+
+145
+00:10:37,540 --> 00:10:38,509
+How about Scout Jumping?
+
+146
+00:10:38,610 --> 00:10:44,439
+I know there was at least one map that was made with a section for Scout Jumping before the Atomizer came out.
+
+147
+00:10:45,180 --> 00:10:47,239
+I think it's a map that has all three, right?
+
+148
+00:10:47,340 --> 00:10:49,386
+Demo, Soldier, Scout, I believe.
+
+149
+00:10:50,770 --> 00:10:51,916
+Jump Synth, I think it's called?
+
+150
+00:10:52,680 --> 00:10:53,180
+Yes.
+
+151
+00:10:55,160 --> 00:10:58,369
+There's a lot of other Scout Jump maps out there.
+
+152
+00:10:58,570 --> 00:11:00,950
+Yeah, there are.
+
+153
+00:11:00,950 --> 00:11:02,305
+They get pretty stale pretty quick, though.
+
+154
+00:11:02,730 --> 00:11:06,366
+A lot of them were made that were really old before any of the unlocks came out.
+
+155
+00:11:07,350 --> 00:11:13,117
+So people misplay them by using the Atomizer, the Boston Basher, and the Fan.
+
+156
+00:11:15,160 --> 00:11:18,326
+While only a few of them intend those weapons to be used.
+
+157
+00:11:20,610 --> 00:11:25,567
+A Super Cult Jump Hal has a lot of, like, Scout Jump maps on it.
+
+158
+00:11:26,570 --> 00:11:28,816
+Jump King, I think, is on Scout Jump.
+
+159
+00:11:30,260 --> 00:11:30,760
+Not sure.
+
+160
+00:11:33,860 --> 00:11:38,689
+Remember guys, after this jump section, we've got pop times coming up with your buddy Star and some videos.
+
+161
+00:11:38,950 --> 00:11:40,028
+So stick around.
+
+162
+00:11:40,130 --> 00:11:41,255
+I know there's people waiting for those.
+
+163
+00:11:42,400 --> 00:11:43,590
+Lots more donations coming in.
+
+164
+00:11:44,720 --> 00:11:47,165
+We're up to about 4,136 donations.
+
+165
+00:11:49,830 --> 00:11:50,611
+Still blowing my mind.
+
+166
+00:11:59,180 --> 00:12:01,576
+I don't know if we addressed this, who created this map?
+
+167
+00:12:02,240 --> 00:12:04,925
+And can you tell us a bit about this map, we already touched on that.
+
+168
+00:12:07,790 --> 00:12:08,554
+Uh, BombsDude.
+
+169
+00:12:11,550 --> 00:12:13,562
+Yeah, he named the map after himself.
+
+170
+00:12:15,030 --> 00:12:15,698
+Which a lot of people do.
+
+171
+00:12:16,630 --> 00:12:17,040
+Wow.
+
+172
+00:12:17,040 --> 00:12:18,007
+No one in this bubble up.
+
+173
+00:12:19,860 --> 00:12:21,618
+Jump Kuba, jump Glover.
+
+174
+00:12:21,800 --> 00:12:23,173
+Jump Baku, jump Abuk.
+
+175
+00:12:23,980 --> 00:12:24,803
+What else is there, Keeva?
+
+176
+00:12:26,870 --> 00:12:27,391
+Oh, my maps.
+
+177
+00:12:32,100 --> 00:12:56,700
+jump Aurora not being made by Aurora just a coincidence this was maybe one of the maps last year on our jump event that impressed me the most just some of the things are just uh this section here like I can never see myself doing this oh I missed
+
+178
+00:13:07,710 --> 00:13:24,127
+When you're creating a jump, I mean, do you try to put together all of these different skills, like put together, you know, wall climbing and pogos and, you know, any of you guys who have created maps, do you try to throw in whatever you can on a jump, or what's kind of the mindset, or what goes through your mind when you're trying to design and build a jump?
+
+179
+00:13:26,850 --> 00:13:27,901
+Depends what kind of map you're making.
+
+180
+00:13:28,830 --> 00:13:30,957
+I know for some of mine, like Jump Legion...
+
+181
+00:13:31,820 --> 00:13:36,557
+Like, personally I hate wall pogo, but I felt the need to just put a few wall pogo jumps in.
+
+182
+00:13:37,540 --> 00:13:40,564
+So, yeah, it just depends what kind of map you want to make.
+
+183
+00:14:02,480 --> 00:14:14,476
+Transcends is the strong silent type.
+
+184
+00:14:24,670 --> 00:14:27,544
+Which would you say, what number is the hardest jump on this map?
+
+185
+00:14:28,750 --> 00:14:29,253
+Open to anybody.
+
+186
+00:14:30,580 --> 00:14:54,399
+uh... twenty probably which is the final level coming up on it yeah still pretty easy though yeah that's hard to judge for most of the people in here because this map is relatively easy you can actually shoot one button three times since this oh he's doing a long jet zombie yeah I guess he looks more impressive no uh no shortcuts here
+
+187
+00:14:56,160 --> 00:14:56,798
+It's just easier.
+
+188
+00:14:56,880 --> 00:14:59,407
+Some people who have a high sensitivity can't turn that fast.
+
+189
+00:15:00,370 --> 00:15:00,690
+Easily.
+
+190
+00:15:00,690 --> 00:15:01,519
+20 inches.
+
+191
+00:15:02,630 --> 00:15:03,130
+Yeah.
+
+192
+00:15:07,390 --> 00:15:08,220
+Oh, this is the final level.
+
+193
+00:15:09,010 --> 00:15:13,838
+Yeah, this jump requires to get on the skip platform after three wall jumps.
+
+194
+00:15:14,700 --> 00:15:16,013
+And it's kind of hard to get the height for that.
+
+195
+00:15:16,720 --> 00:15:17,551
+It's gotta be just right.
+
+196
+00:15:18,280 --> 00:15:20,946
+Yeah, if you go too high, you just won't be able to shoot the platform.
+
+197
+00:15:22,550 --> 00:15:24,105
+Oh, you just C-tap and go way over.
+
+198
+00:15:24,670 --> 00:15:25,170
+Yeah, that's...
+
+199
+00:15:35,720 --> 00:15:36,690
+The blue rocket right there?
+
+200
+00:15:37,700 --> 00:15:38,100
+Yeah.
+
+201
+00:15:38,100 --> 00:15:43,193
+And that's Jump Bomb.
+
+202
+00:15:46,060 --> 00:15:46,560
+Jump Bomb!
+
+203
+00:15:46,580 --> 00:15:47,422
+And we've got the Taunt!
+
+204
+00:15:51,190 --> 00:15:55,276
+So I think that... I think that that might be all of our jump maps.
+
+205
+00:15:58,240 --> 00:15:58,928
+How do you guys feel?
+
+206
+00:15:59,090 --> 00:16:01,647
+Did you have a good bunch of runs?
+
+207
+00:16:02,130 --> 00:16:08,938
+I'm embarrassed that the NA race was won by Demu and that the EU race was won by an NA soldier.
+
+208
+00:16:10,300 --> 00:16:10,971
+Brock logged out.
+
+209
+00:16:11,540 --> 00:16:13,966
+Cody was doing... I don't know what Cody was doing.
+
+210
+00:16:15,890 --> 00:16:16,560
+It was pretty funny though.
+
+211
+00:16:17,190 --> 00:16:18,460
+I won fair and square.
+
+212
+00:16:19,850 --> 00:16:20,442
+Sorry, go for it.
+
+213
+00:16:20,810 --> 00:16:21,310
+Go for it.
+
+214
+00:16:21,750 --> 00:16:22,447
+He earned it.
+
+215
+00:16:22,550 --> 00:16:23,699
+He won it fair and square, I think.
+
+216
+00:16:23,800 --> 00:16:24,703
+That's how it works.
+
+217
+00:16:26,710 --> 00:16:29,398
+I was going to say, we want to thank all of you guys that came and did all this.
+
+218
+00:16:29,880 --> 00:16:32,079
+Some of the best jumpers, obviously, in the world here.
+
+219
+00:16:32,140 --> 00:16:35,217
+Give you a little chance here for shout-outs.
+
+220
+00:16:35,720 --> 00:16:39,229
+Are there any websites or things you want to shout-out?
+
+221
+00:16:39,670 --> 00:16:42,641
+Don't get too crazy with it, but what do you guys want to call out to?
+
+222
+00:16:44,890 --> 00:16:50,998
+Shout-out to my main man, Ancient Grandpa, for always bringing the laughs in the mumble.
+
+223
+00:16:52,940 --> 00:16:53,544
+I have a few people.
+
+224
+00:16:54,570 --> 00:17:01,447
+Wolski, Chiaki, Alliol, Grandpa, 2Nuts, Whisker, Biscuit, Cody, and Reaper.
+
+225
+00:17:02,770 --> 00:17:07,399
+Shoutout to y'all.
+
+226
+00:17:07,800 --> 00:17:08,584
+Shoutout to Nixie?
+
+227
+00:17:09,930 --> 00:17:10,573
+Shoutout to Nixie, yeah.
+
+228
+00:17:13,710 --> 00:17:20,219
+I'd like to give a shoutout to all of you at JumpTF who are keeping the jumping community alive and strong for all this time.
+
+229
+00:17:21,060 --> 00:17:30,269
+And all of you who started all of the jumps, such as all of the old players like Wonderland and Mike, who developed jumping as much as it is today.
+
+230
+00:17:31,390 --> 00:17:36,917
+Another shoutout to Stimpak for being so helpful in making all the connectors for the JumpIt map.
+
+231
+00:17:39,480 --> 00:17:41,266
+I wouldn't have finished it in time without him.
+
+232
+00:17:42,230 --> 00:17:45,036
+Shoutout to my Zero Open team, Big Pappas.
+
+233
+00:17:46,640 --> 00:17:48,162
+Shoutout to CaptainMap for watching this.
+
+234
+00:17:53,570 --> 00:17:55,493
+Shoutout to Terminal Velocity, obviously.
+
+235
+00:17:59,680 --> 00:18:00,180
+I guess we're done.
+
+236
+00:18:00,520 --> 00:18:02,915
+I guess we need a shoutout to Top Time now.
+
+237
+00:18:03,740 --> 00:18:04,240
+That's true.
+
+238
+00:18:04,460 --> 00:18:04,960
+No you don't.
+
+239
+00:18:05,840 --> 00:18:11,970
+If you guys want to see some entertaining speedruns, go check out Top Time on YouTube.
+
+240
+00:18:12,050 --> 00:18:18,098
+You can probably find it by just searching... The URL is youtube.com slash tftt.
+
+241
+00:18:19,480 --> 00:18:19,980
+TFTT?
+
+242
+00:18:20,060 --> 00:18:20,769
+Or tf2tft.
+
+243
+00:18:21,660 --> 00:18:22,673
+So tf2tft.
+
+244
+00:18:23,180 --> 00:18:24,030
+Okay.
+
+245
+00:18:24,030 --> 00:18:24,470
+Yeah.
+
+246
+00:18:24,470 --> 00:18:25,803
+Just making sure, you know.
+
+247
+00:18:26,590 --> 00:18:27,130
+Fantastic.
+
+248
+00:18:27,130 --> 00:18:30,660
+Again, you guys can check out some more runs by a lot of these guys.
+
+249
+00:18:30,780 --> 00:18:32,833
+They've all been doing it for years and years.
+
+250
+00:18:33,880 --> 00:18:34,417
+Just a blast.
+
+251
+00:18:34,500 --> 00:18:35,725
+It's my favorite part of this event.
+
+252
+00:18:36,830 --> 00:18:38,539
+Second year in a row, the jump section.
+
+253
+00:18:40,430 --> 00:18:44,358
+Hopefully we'll have some more people getting into this jump stuff and logging on some of those servers.
+
+254
+00:18:45,360 --> 00:18:47,520
+Maybe we'll see some of these people here next year.
+
+255
+00:18:47,560 --> 00:18:48,366
+We'll see some new faces.
+
+256
+00:18:50,300 --> 00:19:11,569
+Yeah, the Jumping community is definitely moving along faster than it has for quite a while now, and it's definitely picking up some speed in terms of speedrunning and all of these new players and all of these new names popping up, telling the rest of the Jumping community that, yeah, it's not just a few players who can be good who have been around forever, that there's a lot of new talent coming along.
+
+257
+00:19:13,010 --> 00:19:14,256
+Yeah, definitely I want to say, like...
+
+258
+00:19:14,940 --> 00:19:24,089
+What excites me most about jumping is watching high caliber jumpers, and especially watching underdogs, like people who aren't really known.
+
+259
+00:19:25,570 --> 00:19:27,053
+It's definitely nice to see.
+
+260
+00:19:29,860 --> 00:19:31,713
+Cody and Brock have gone really good.
+
+261
+00:19:32,760 --> 00:19:34,709
+Just a year ago they were completely unknown.
+
+262
+00:19:34,990 --> 00:19:36,149
+Cody came out of nowhere.
+
+263
+00:19:36,230 --> 00:19:36,948
+He surprised me.
+
+264
+00:19:37,010 --> 00:19:40,469
+He used to play on my jump server all the time, and I had no idea who he was.
+
+265
+00:19:40,670 --> 00:19:45,040
+I always played the guessing game until he finally came out and told everyone who he was.
+
+266
+00:19:45,260 --> 00:19:47,448
+Just some random nobody, basically.
+
+267
+00:19:48,130 --> 00:19:49,294
+It's going really good now.
+
+268
+00:19:50,940 --> 00:19:52,795
+So definitely I'll let you guys get into that.
+
+269
+00:19:53,380 --> 00:19:55,213
+We're going to move on now to the next section.
+
+270
+00:19:56,180 --> 00:19:58,098
+We have a video now that we're going to show you guys.
+
+271
+00:19:58,320 --> 00:20:02,350
+And this is a video created by Musilk, who created a video.
+
+272
+00:20:02,510 --> 00:20:04,256
+He's a guy who donated $790 yesterday, which is amazing.
+
+273
+00:20:08,130 --> 00:20:10,159
+And let's toss it right over to the video right now.
+
+274
+00:20:10,360 --> 00:20:10,860
+Hit it.
+
+275
+00:23:29,140 --> 00:23:29,701
+Thank you.
+
+276
+00:23:52,630 --> 00:24:01,902
+My wings are like his, all my words on his lips.
+
+277
+00:24:16,650 --> 00:24:24,500
+is on edge I'm next to the bed where I saw
+
+278
+00:25:12,450 --> 00:25:13,053
+Nothing right now.
+
+279
+00:25:14,800 --> 00:25:15,280
+What's up?
+
+280
+00:25:15,280 --> 00:25:15,788
+We're back.
+
+281
+00:25:16,560 --> 00:25:20,717
+And we've got a full house here now in the mumble for some pub times.
+
+282
+00:25:21,520 --> 00:25:26,210
+I know some people are looking forward to another video, but we've got some more pubbing.
+
+283
+00:25:26,270 --> 00:25:27,448
+We've got Jerma.
+
+284
+00:25:27,610 --> 00:25:28,365
+We've got Mela.
+
+285
+00:25:28,630 --> 00:25:33,220
+We've got Stabby Stabby joining us for the first time today.
+
+286
+00:25:33,320 --> 00:25:35,212
+And we've got Mr. Star as well.
+
+287
+00:25:36,400 --> 00:25:36,900
+Hello.
+
+288
+00:25:37,360 --> 00:25:38,519
+Very hello, everyone.
+
+289
+00:25:38,580 --> 00:25:39,378
+How is it going?
+
+290
+00:25:39,460 --> 00:25:46,816
+I know a lot of people in the chat still want to see Stand Tall for Wrecking Ball, but I've been told that's at the end of this session.
+
+291
+00:25:48,400 --> 00:25:51,576
+So, they're gonna have to put up with us.
+
+292
+00:25:52,460 --> 00:25:54,209
+Yeah, you're gonna have to put up with us for a full hour.
+
+293
+00:25:54,350 --> 00:25:54,850
+Is it an hour?
+
+294
+00:25:56,730 --> 00:25:57,230
+Uh, I think so.
+
+295
+00:25:57,330 --> 00:26:01,178
+I think we're looking at, uh, yeah, half hour to an hour.
+
+296
+00:26:02,020 --> 00:26:05,360
+Yeah, the jump session did go on a little bit over, but that's fine.
+
+297
+00:26:05,420 --> 00:26:07,858
+I actually wasn't here until like two minutes ago.
+
+298
+00:26:08,060 --> 00:26:12,208
+I was out for a little while, but just a nice coincidence that I got back now.
+
+299
+00:26:13,530 --> 00:26:14,173
+So much kush.
+
+300
+00:26:15,860 --> 00:26:20,856
+So much embezzling and various other things that I didn't do.
+
+301
+00:26:21,980 --> 00:26:22,480
+Wow.
+
+302
+00:26:24,650 --> 00:26:25,989
+Yeah, so we got Mail and Jerm as well.
+
+303
+00:26:26,030 --> 00:26:26,567
+How are you guys doing?
+
+304
+00:26:26,650 --> 00:26:28,255
+Did you watch any of the jump section?
+
+305
+00:26:29,840 --> 00:26:30,260
+I was.
+
+306
+00:26:30,260 --> 00:26:30,839
+I was watching.
+
+307
+00:26:30,880 --> 00:26:33,827
+I was in the mumbles just chilling out watching it.
+
+308
+00:26:35,230 --> 00:26:37,015
+I wish I could do like one of those jumps.
+
+309
+00:26:38,860 --> 00:26:38,980
+Ever.
+
+310
+00:26:38,980 --> 00:26:39,320
+Me too.
+
+311
+00:26:39,320 --> 00:26:44,269
+It's like if you want to feel inferior all you have to do is sit down for an hour of jumps watching the best in the world.
+
+312
+00:26:45,110 --> 00:26:45,610
+I used to do it.
+
+313
+00:26:46,300 --> 00:26:49,616
+I'd go on with a couple of buddies and just play it.
+
+314
+00:26:50,460 --> 00:26:51,765
+What's the easy one?
+
+315
+00:26:52,930 --> 00:26:54,122
+Cough for starters.
+
+316
+00:26:54,930 --> 00:26:57,307
+No, jump for starters is the one we were doing.
+
+317
+00:26:57,690 --> 00:26:59,159
+That's the one.
+
+318
+00:26:59,320 --> 00:27:00,028
+You were there too?
+
+319
+00:27:01,100 --> 00:27:03,819
+You were telling me the story and we were on it for some reason.
+
+320
+00:27:03,920 --> 00:27:05,352
+I don't remember why we were on it.
+
+321
+00:27:06,360 --> 00:27:08,232
+Yeah, I couldn't get past, like, stage two.
+
+322
+00:27:09,440 --> 00:27:10,249
+And I, like, gave up.
+
+323
+00:27:10,370 --> 00:27:12,364
+I just got frustrated, and I was like, I can't do this.
+
+324
+00:27:13,250 --> 00:27:13,799
+Hold on, are we live?
+
+325
+00:27:14,530 --> 00:27:15,233
+Are the cameras rolling?
+
+326
+00:27:17,020 --> 00:27:17,636
+This is real!
+
+327
+00:27:17,780 --> 00:27:18,451
+This is real life!
+
+328
+00:27:18,980 --> 00:27:19,530
+Jump in here!
+
+329
+00:27:20,100 --> 00:27:21,875
+Are the cameras on?
+
+330
+00:27:22,400 --> 00:27:23,125
+We all had no idea.
+
+331
+00:27:23,850 --> 00:27:24,922
+Just thinking we were just shooting it.
+
+332
+00:27:25,710 --> 00:27:27,342
+I had to wash my hands.
+
+333
+00:27:28,450 --> 00:27:29,769
+Because I can't game without washing my hands.
+
+334
+00:27:29,870 --> 00:27:32,998
+And I had, like, several potato chips.
+
+335
+00:27:33,760 --> 00:27:35,407
+The bane of gamers everywhere.
+
+336
+00:27:36,130 --> 00:27:36,989
+Did you have anything on them?
+
+337
+00:27:37,050 --> 00:27:41,779
+Because our understanding is you don't put anything on anything, even bagels, you just have by themselves.
+
+338
+00:27:42,380 --> 00:27:43,511
+Wait, you just eat plain bagels?
+
+339
+00:27:44,440 --> 00:27:46,331
+You eat a box of Cheerios with no milk over there?
+
+340
+00:27:47,960 --> 00:27:49,107
+Wait, wait, wait, wait, hold on.
+
+341
+00:27:49,590 --> 00:27:51,863
+No, no, no, I like bagels with cream cheese.
+
+342
+00:27:53,190 --> 00:27:54,847
+But I, I don't know, I like plain bagels.
+
+343
+00:27:55,150 --> 00:27:56,228
+Couldn't find the cream cheese.
+
+344
+00:27:56,350 --> 00:28:00,906
+You're calling me crazy for this, probably, Jerma, but my favorite kind of donut is just plain donuts.
+
+345
+00:28:01,910 --> 00:28:02,563
+What is that?
+
+346
+00:28:02,950 --> 00:28:03,660
+What even is that?
+
+347
+00:28:04,410 --> 00:28:05,880
+No, no, it's just a plain donut.
+
+348
+00:28:05,880 --> 00:28:07,154
+I think they call that a bagel.
+
+349
+00:28:07,660 --> 00:28:08,938
+I love the taste.
+
+350
+00:28:09,100 --> 00:28:10,672
+Don't they call that a bagel?
+
+351
+00:28:11,760 --> 00:28:12,557
+That's just a bagel.
+
+352
+00:28:12,700 --> 00:28:14,648
+No, a bagel is like... Roasted!
+
+353
+00:28:15,190 --> 00:28:22,609
+No, no, no, that's not... No, because plain donuts have that great taste of donut.
+
+354
+00:28:22,870 --> 00:28:24,449
+Like, the donut taste is prime.
+
+355
+00:28:24,570 --> 00:28:25,980
+I guess they are like softer in nature.
+
+356
+00:28:26,040 --> 00:28:30,288
+The bagels are, I guess, traditionally harder on the edges.
+
+357
+00:28:31,490 --> 00:28:32,020
+I'll give you that.
+
+358
+00:28:32,550 --> 00:28:33,595
+You don't butter a donut.
+
+359
+00:28:34,840 --> 00:28:35,571
+Is that the secret?
+
+360
+00:28:36,220 --> 00:28:37,598
+I mean, Nela, do you butter a donut?
+
+361
+00:28:37,720 --> 00:28:38,856
+Let's just get your input on that.
+
+362
+00:28:39,120 --> 00:28:40,409
+That's just weird.
+
+363
+00:28:42,100 --> 00:28:43,888
+I hope people don't do that.
+
+364
+00:28:44,290 --> 00:28:46,100
+Think of all the things you could do to potatoes.
+
+365
+00:28:47,890 --> 00:28:49,969
+No, potatoes were made for experimenting.
+
+366
+00:28:50,030 --> 00:28:52,445
+That's why there's like 20 different kinds of potatoes.
+
+367
+00:28:53,190 --> 00:28:55,555
+That's a totally different story from donuts.
+
+368
+00:28:57,680 --> 00:28:58,200
+I don't know, man.
+
+369
+00:28:58,200 --> 00:29:01,049
+Eating a plain donut to me is like eating cake without a glass of milk.
+
+370
+00:29:01,530 --> 00:29:02,627
+Like, no frosting?
+
+371
+00:29:02,810 --> 00:29:04,655
+No, like, jalapeños?
+
+372
+00:29:06,360 --> 00:29:08,092
+No, uh, Trinidad squawkin'?
+
+373
+00:29:09,220 --> 00:29:10,097
+You don't put nothin' on that?
+
+374
+00:29:10,260 --> 00:29:13,445
+That's... That's just... Otherworldly scuffles.
+
+375
+00:29:16,110 --> 00:29:21,459
+Yeah, I feel like a plain donut, I would just be chewing it for ten minutes, like, you'd never... You'd never be able to eat it.
+
+376
+00:29:21,820 --> 00:29:22,200
+That's a big one.
+
+377
+00:29:22,200 --> 00:29:22,731
+It's so... Oh, man.
+
+378
+00:29:23,200 --> 00:29:24,024
+Whatever, whatever.
+
+379
+00:29:25,070 --> 00:29:26,970
+Take your stupid food preference somewhere else.
+
+380
+00:29:27,010 --> 00:29:28,040
+This is a charity stream.
+
+381
+00:29:28,040 --> 00:29:28,652
+We don't want to hear it.
+
+382
+00:29:29,040 --> 00:29:34,120
+If you guys want to know what to get Mila if you're at an upcoming LAN or something like that, it's plain donuts.
+
+383
+00:29:34,200 --> 00:29:34,700
+That's what you do.
+
+384
+00:29:35,800 --> 00:29:38,768
+Tim Hortons, a large double-double, and a plain donut.
+
+385
+00:29:39,690 --> 00:29:40,945
+You guys have Tim Hortons up there?
+
+386
+00:29:41,350 --> 00:29:41,850
+No way.
+
+387
+00:29:42,190 --> 00:29:44,165
+You have Tim Hortons in New York?
+
+388
+00:29:44,790 --> 00:29:45,290
+Yeah, in Buffalo.
+
+389
+00:29:45,440 --> 00:29:46,169
+That's crazy.
+
+390
+00:29:47,080 --> 00:29:47,797
+I did not know that.
+
+391
+00:29:47,920 --> 00:29:51,198
+Tim Hortons, of course, the religion of Canadians everywhere.
+
+392
+00:29:51,580 --> 00:29:52,646
+Oh, yeah.
+
+393
+00:29:53,350 --> 00:30:00,060
+Kinda like Dunkin' Donuts, but... Yeah, it's so much more than Dunkin' Donuts.
+
+394
+00:30:00,160 --> 00:30:00,950
+It's part of the culture.
+
+395
+00:30:01,820 --> 00:30:04,108
+I know Canadians out there in the Twitch chat can shout it out.
+
+396
+00:30:04,670 --> 00:30:06,663
+Are you a Dunkin' Donuts kind of man, Jerma?
+
+397
+00:30:07,830 --> 00:30:11,719
+I like Dunkin' Donuts because it's quick, it's easy, and their coffee is pretty good.
+
+398
+00:30:11,980 --> 00:30:16,940
+I don't go there for the donuts or the sandwiches, I go there for their easy coffee.
+
+399
+00:30:16,980 --> 00:30:18,287
+What a double kill.
+
+400
+00:30:18,830 --> 00:30:19,907
+I go there for the dunks.
+
+401
+00:30:20,110 --> 00:30:21,241
+Get dunked?
+
+402
+00:30:22,230 --> 00:30:22,927
+Is that their slogan?
+
+403
+00:30:23,070 --> 00:30:23,570
+Get dunked?
+
+404
+00:30:25,430 --> 00:30:25,890
+I wish.
+
+405
+00:30:25,890 --> 00:30:35,959
+I honestly, I've gotten so good with the Huntsman over the past day because this is all I've been doing, just pubbing every hour for two hours with the Huntsman.
+
+406
+00:30:36,940 --> 00:30:41,450
+Yeah, I mean, this is like the most TF2 pubbing I've done in a while in the last two days.
+
+407
+00:30:41,530 --> 00:30:43,944
+This is the most TF2 I've ever played in like a year.
+
+408
+00:30:44,930 --> 00:30:46,678
+Wow, maybe it'd be better if you did this more often.
+
+409
+00:30:47,020 --> 00:30:47,737
+Was that Mirage?
+
+410
+00:30:47,860 --> 00:30:56,549
+Honestly, I think I got 500 times better because I've just been... Like, this is what it's like to bootcamp, if I was a professional gamer, is what it feels like.
+
+411
+00:30:57,290 --> 00:30:58,414
+I've just not stopped playing it.
+
+412
+00:30:59,960 --> 00:31:01,937
+What you're saying, Jerm, is something about a Mirage?
+
+413
+00:31:02,320 --> 00:31:24,467
+no movement mirasmus to screen also one and they don't know when uh... turned on Halloween last night this is today works we're doing it picture trick-or-treaters can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can you can
+
+414
+00:31:33,190 --> 00:31:34,768
+Those guys are going so hard.
+
+415
+00:31:34,930 --> 00:31:38,238
+Even if I bid on it, I just... Just buy another one.
+
+416
+00:31:39,080 --> 00:31:41,452
+I don't think I... It would be too expensive.
+
+417
+00:31:42,960 --> 00:31:43,584
+How much are they?
+
+418
+00:31:44,690 --> 00:31:50,178
+Well, Strange, the lowest one on the market right now, if we're going by market inflated stupid prices, is like $130.
+
+419
+00:31:51,240 --> 00:31:52,395
+And then Professional gets like $100.
+
+420
+00:31:52,740 --> 00:31:54,274
+Okay.
+
+421
+00:31:54,860 --> 00:31:57,954
+So, I mean, it's still a high class item.
+
+422
+00:31:59,260 --> 00:32:03,749
+And so if you guys have no idea what we're talking about with these signed items and these auctions... There you go, Lang.
+
+423
+00:32:04,350 --> 00:32:04,850
+What a segue.
+
+424
+00:32:05,010 --> 00:32:05,628
+Look at this segue.
+
+425
+00:32:05,690 --> 00:32:06,857
+It's like I'm a professional or something.
+
+426
+00:32:07,300 --> 00:32:09,139
+You can head on over to our Steam Community page.
+
+427
+00:32:09,220 --> 00:32:12,710
+That is steamcommunity.com slash group slash tipofthehats.
+
+428
+00:32:12,790 --> 00:32:14,185
+I've got it up on StreamView right now.
+
+429
+00:32:14,670 --> 00:32:16,958
+And what we are doing is we're running a whole mess...
+
+430
+00:32:17,620 --> 00:32:26,129
+of auctions for signed items from celebrities such as Star, Jerma, DJ Wheat, DJ Mini Wheat, Stabby Stabby, and Banny.
+
+431
+00:32:26,630 --> 00:32:28,718
+You can enter into these auctions to win signed items from them.
+
+432
+00:32:29,220 --> 00:32:32,936
+And if you're any kind of collector, if you like these players, it's definitely something you want to get in on.
+
+433
+00:32:33,860 --> 00:32:35,106
+These auctions are vicious.
+
+434
+00:32:36,010 --> 00:32:40,129
+The bids are climbing pretty quickly, but you can still get in there and get your bids in.
+
+435
+00:32:40,430 --> 00:32:42,438
+And they are closing tonight, too.
+
+436
+00:32:42,800 --> 00:32:46,408
+So if you had any consideration in doing it, I believe it's as soon as the stream ends, or 11 p.m.
+
+437
+00:32:47,130 --> 00:32:47,280
+East?
+
+438
+00:32:47,280 --> 00:32:48,600
+I don't know exactly what time it is.
+
+439
+00:32:48,600 --> 00:32:48,760
+11 p.m.
+
+440
+00:32:48,760 --> 00:32:49,685
+Eastern, that's the one, yep.
+
+441
+00:32:50,810 --> 00:32:56,839
+So even before the stream ends... Yeah, so the last hour of the stream is when we're going to be announcing the winners of these.
+
+442
+00:32:57,300 --> 00:33:01,778
+So you guys want to get to the Steam groups and get your bids in now and keep an eye on it as we get to 11 p.m.
+
+443
+00:33:02,220 --> 00:33:06,148
+Eastern, which is, what, we're looking at two, about two and a half hours from now.
+
+444
+00:33:06,970 --> 00:33:08,481
+So stick around until then.
+
+445
+00:33:09,810 --> 00:33:11,342
+Some crazy auctions in there.
+
+446
+00:33:12,290 --> 00:33:13,478
+And they're definitely climbing up.
+
+447
+00:33:15,270 --> 00:33:17,659
+Even if I don't get that sniper, I've hyped it up so much.
+
+448
+00:33:17,800 --> 00:33:19,651
+Whoever wins it, you're a champion.
+
+449
+00:33:21,240 --> 00:33:27,457
+I think the reason it's going for so much is solely based on the fact that you're trying to outbid people for it.
+
+450
+00:33:28,480 --> 00:33:28,860
+possible.
+
+451
+00:33:28,860 --> 00:33:40,410
+I haven't closely looked at the other auctions, but your conjurer's cow, which I signed for some reason, because you sold it to me to be able to get a cabit land or whatever you needed.
+
+452
+00:33:40,530 --> 00:33:43,539
+That's not as hot of an item.
+
+453
+00:33:43,760 --> 00:33:45,234
+I think it was pretty low, around like $200.
+
+454
+00:33:45,860 --> 00:33:48,806
+It's not just the item, it's the legacy.
+
+455
+00:33:50,810 --> 00:33:52,777
+The legacy of that item is that
+
+456
+00:33:53,760 --> 00:33:54,638
+You sold it to me.
+
+457
+00:33:54,720 --> 00:33:55,874
+That's a pretty big legacy.
+
+458
+00:33:56,340 --> 00:34:00,680
+I'm not... No, I was talking about the... I know, I know what you mean, but this one has a legacy as well.
+
+459
+00:34:00,720 --> 00:34:05,710
+Because if you beat... If you beat Star bidding for his own item, that's a story to tell your kids.
+
+460
+00:34:05,770 --> 00:34:07,089
+That's what they're paying for.
+
+461
+00:34:07,170 --> 00:34:07,941
+Pass it on down.
+
+462
+00:34:08,550 --> 00:34:09,050
+I'm on a 15er.
+
+463
+00:34:09,330 --> 00:34:11,030
+Oh, I just said it.
+
+464
+00:34:11,070 --> 00:34:11,984
+I'm gonna die right now.
+
+465
+00:34:12,410 --> 00:34:13,162
+God, he's gonna snipe me.
+
+466
+00:34:13,710 --> 00:34:14,448
+Spy behind me.
+
+467
+00:34:14,510 --> 00:34:19,820
+I don't know.
+
+468
+00:34:19,840 --> 00:34:21,548
+I might give it one or two more shots, but I...
+
+469
+00:34:23,980 --> 00:34:25,099
+It's crazy out there.
+
+470
+00:34:25,140 --> 00:34:25,925
+It's a dark world.
+
+471
+00:34:28,160 --> 00:34:33,730
+We had a donation from a user named Kun Pal that said, I'm so happy to be part of such a wonderful community.
+
+472
+00:34:33,770 --> 00:34:38,200
+And even though I don't have a lot of money, I still wanted to make a donation to such a wonderful cause.
+
+473
+00:34:38,300 --> 00:34:38,812
+And it's $5.
+
+474
+00:34:39,120 --> 00:34:39,620
+And you know what?
+
+475
+00:34:39,920 --> 00:34:42,176
+Those $5 donations, they add up like crazy.
+
+476
+00:34:42,660 --> 00:34:43,728
+You shouldn't be afraid.
+
+477
+00:34:44,030 --> 00:35:03,490
+you don't have a lot of money to donate a small amount it all counts and it all adds up and we're coming up now on uh we're over 77 000 that's thousand more than a lot of people make in a year that is all going to one step camp no single cent so huge shout outs to all our donators absolutely
+
+478
+00:35:03,970 --> 00:35:12,202
+And while we're on these donation comments, I have a $54 donation from LandBeaver, and he says, And that's actually... There you go.
+
+479
+00:35:17,350 --> 00:35:20,340
+That's actually TruckTruck's brother, so it's very nice of him.
+
+480
+00:35:20,340 --> 00:35:23,358
+He actually stopped by yesterday, dropped off a monitor for us to use.
+
+481
+00:35:23,660 --> 00:35:24,357
+Super, super nice guy.
+
+482
+00:35:24,460 --> 00:35:27,130
+He actually watches our streams every now and then, so shoutout to him.
+
+483
+00:35:27,270 --> 00:35:27,841
+Thanks, LandBeaver.
+
+484
+00:35:28,290 --> 00:35:31,029
+KurtSenpai?
+
+485
+00:35:31,250 --> 00:35:31,750
+Sure.
+
+486
+00:35:34,450 --> 00:35:35,698
+It means best brother.
+
+487
+00:35:37,430 --> 00:35:37,995
+That's sweet.
+
+488
+00:35:39,630 --> 00:35:41,953
+Very accurate is also what it means.
+
+489
+00:35:48,840 --> 00:35:49,453
+Is this you, Jerma?
+
+490
+00:35:49,820 --> 00:35:51,131
+The only person who wears a stupid hat.
+
+491
+00:35:52,140 --> 00:35:52,757
+You in here.
+
+492
+00:35:52,860 --> 00:35:55,109
+That's gotta be you with your stupid hat.
+
+493
+00:35:55,490 --> 00:35:57,528
+The, like, bowl on your head.
+
+494
+00:35:57,770 --> 00:35:58,841
+The cannon hat.
+
+495
+00:35:59,710 --> 00:36:01,202
+Who have you ever seen wear that?
+
+496
+00:36:02,150 --> 00:36:04,036
+Hey, I'm wearing the cannonball head.
+
+497
+00:36:05,400 --> 00:36:07,307
+I've never seen another person use that item.
+
+498
+00:36:08,110 --> 00:36:09,814
+You got a problem with Gonzo the Great?
+
+499
+00:36:12,320 --> 00:36:13,237
+You got a problem with Gonzo?
+
+500
+00:36:13,420 --> 00:36:14,103
+Gonzo the Great?
+
+501
+00:36:16,050 --> 00:36:17,484
+I don't know where this is leading.
+
+502
+00:36:18,030 --> 00:36:19,028
+Oh, yeah, we got Halloween on.
+
+503
+00:36:19,110 --> 00:36:22,640
+Let me see if I got some, uh... Oh, yeah, I can get some... Some chirpy Halloween stuff.
+
+504
+00:36:22,700 --> 00:36:24,050
+I can get some kooky items.
+
+505
+00:36:25,300 --> 00:36:25,540
+Hold on.
+
+506
+00:36:25,540 --> 00:36:26,110
+Hold on, hold on, hold on.
+
+507
+00:36:26,130 --> 00:36:27,148
+That's a Muppets reference.
+
+508
+00:36:27,270 --> 00:36:28,990
+Hold on, hold on, hold on, hold on.
+
+509
+00:36:29,030 --> 00:36:32,159
+Gonzo used to get blown out of a cannon, and he would wear... Come on, it's Gonzo the Great.
+
+510
+00:36:32,640 --> 00:36:34,452
+I know, because you've told me this, like, four times.
+
+511
+00:36:35,760 --> 00:36:37,243
+Ha ha ha.
+
+512
+00:36:41,070 --> 00:36:44,157
+We also have a few more donation comments that we missed during the jump segment.
+
+513
+00:36:45,260 --> 00:36:47,348
+We have a $123.45 donation.
+
+514
+00:36:50,480 --> 00:36:51,625
+That's the classic 1, 2, 3, 4, 5.
+
+515
+00:36:52,570 --> 00:36:53,384
+You keep and score at home.
+
+516
+00:36:53,730 --> 00:36:54,230
+Of course.
+
+517
+00:36:54,570 --> 00:36:57,548
+From Shadow Matter, whose comment is just a heart.
+
+518
+00:36:57,930 --> 00:36:58,430
+Just a heart.
+
+519
+00:36:58,590 --> 00:36:59,775
+Sometimes that's all you need to say.
+
+520
+00:37:01,080 --> 00:37:05,168
+We also have a $500 donation from Mexicano Zaibatsu.
+
+521
+00:37:06,110 --> 00:37:08,920
+who not only has a fantastic alias, he also has a fantastic comment.
+
+522
+00:37:08,980 --> 00:37:13,129
+He says, First donation of any kind that I've made to the gaming community, and I hope it counts.
+
+523
+00:37:13,510 --> 00:37:14,010
+Cheers, mates.
+
+524
+00:37:14,430 --> 00:37:15,188
+It certainly does count.
+
+525
+00:37:15,270 --> 00:37:17,777
+Thank you very much for your generous donation, Mexicano Zaibatsu.
+
+526
+00:37:18,660 --> 00:37:19,306
+Absolutely.
+
+527
+00:37:20,720 --> 00:37:26,678
+A lot of people are asking in chat, and I feel like you've got to let the people know, because they're asking, where did it all begin?
+
+528
+00:37:27,260 --> 00:37:28,298
+Where did it all begin?
+
+529
+00:37:28,440 --> 00:37:29,356
+Where do you see it?
+
+530
+00:37:29,580 --> 00:37:32,299
+It was many years ago in the Ukraine.
+
+531
+00:37:32,500 --> 00:37:33,524
+It was super time.
+
+532
+00:37:34,830 --> 00:37:37,624
+And I have nothing but signpost.
+
+533
+00:37:38,710 --> 00:37:42,696
+And I think to myself, how I defend country with signpost.
+
+534
+00:37:45,000 --> 00:37:51,176
+But in these times of hardship, I could only think one thing.
+
+535
+00:37:52,600 --> 00:37:53,589
+My justice will be swift.
+
+536
+00:37:54,700 --> 00:37:55,411
+You're what?
+
+537
+00:37:55,940 --> 00:37:56,440
+He's Justus.
+
+538
+00:37:56,640 --> 00:37:57,632
+He's Ostrich.
+
+539
+00:37:58,280 --> 00:37:58,884
+Oh, he's Justus.
+
+540
+00:38:01,200 --> 00:38:01,700
+Got it.
+
+541
+00:38:03,300 --> 00:38:04,705
+Stabby Stabby jumped back in here.
+
+542
+00:38:06,110 --> 00:38:06,610
+What's up?
+
+543
+00:38:07,090 --> 00:38:07,590
+Boo.
+
+544
+00:38:08,150 --> 00:38:08,530
+Hi.
+
+545
+00:38:08,530 --> 00:38:09,030
+You're back.
+
+546
+00:38:09,430 --> 00:38:09,930
+Yeah.
+
+547
+00:38:11,230 --> 00:38:11,730
+Hey.
+
+548
+00:38:12,250 --> 00:38:12,897
+I'm on the water.
+
+549
+00:38:14,110 --> 00:38:15,556
+I'm coming to you live from the ocean.
+
+550
+00:38:16,380 --> 00:38:17,493
+So, let me get this straight.
+
+551
+00:38:18,060 --> 00:38:18,766
+You live on a boat.
+
+552
+00:38:20,260 --> 00:38:21,129
+No way you live on a boat.
+
+553
+00:38:22,200 --> 00:38:23,196
+A lot of people do, man.
+
+554
+00:38:23,460 --> 00:38:23,960
+A lot of people do.
+
+555
+00:38:24,820 --> 00:38:25,365
+I'm not alone.
+
+556
+00:38:26,840 --> 00:38:27,619
+Okay, hang on.
+
+557
+00:38:27,680 --> 00:38:28,987
+Let me find a seagull real quick.
+
+558
+00:38:29,650 --> 00:38:30,768
+Anyone in chat live in a boat?
+
+559
+00:38:30,890 --> 00:38:33,166
+Can we get some verification that people live on boats?
+
+560
+00:38:33,670 --> 00:38:34,456
+Represent, chat.
+
+561
+00:38:34,960 --> 00:38:36,414
+Do you have a name for your group?
+
+562
+00:38:37,060 --> 00:38:37,800
+Do you have meetings?
+
+563
+00:38:37,800 --> 00:38:38,443
+Aquadungus.
+
+564
+00:38:39,830 --> 00:38:44,456
+That's inappropriate.
+
+565
+00:38:47,580 --> 00:38:48,568
+The Aquadunguses.
+
+566
+00:38:49,980 --> 00:38:52,497
+You guys see my pumpkin beanie hat?
+
+567
+00:38:52,980 --> 00:38:57,290
+Ah, okay, you know, you see, that was my boat internet cutting out for a good 20 seconds.
+
+568
+00:38:57,410 --> 00:38:58,076
+I went back though.
+
+569
+00:38:59,770 --> 00:39:01,058
+Stabby, will you ever live on land?
+
+570
+00:39:02,850 --> 00:39:03,805
+Ah, I used to.
+
+571
+00:39:04,150 --> 00:39:04,659
+It was alright.
+
+572
+00:39:05,270 --> 00:39:05,779
+Overrated.
+
+573
+00:39:06,370 --> 00:39:06,946
+Overrated.
+
+574
+00:39:07,070 --> 00:39:08,097
+Let's go and let you get it, you owl.
+
+575
+00:39:08,640 --> 00:39:09,140
+Dumb owl.
+
+576
+00:39:10,000 --> 00:39:11,914
+So Stabby, were you in that Captain Phillips movie?
+
+577
+00:39:12,820 --> 00:39:13,320
+The what?
+
+578
+00:39:14,180 --> 00:39:16,136
+That Captain Phillips movie that came out lately?
+
+579
+00:39:16,600 --> 00:39:17,100
+Tom Hanks one?
+
+580
+00:39:18,340 --> 00:39:19,380
+Mm-mm, haven't seen it.
+
+581
+00:39:19,380 --> 00:39:21,232
+I'm guessing there's a boat in it, if you're mentioning it.
+
+582
+00:39:22,540 --> 00:39:23,214
+It's about pirates.
+
+583
+00:39:23,500 --> 00:39:24,433
+It's about real-life pirates.
+
+584
+00:39:24,960 --> 00:39:27,529
+I just... destroyed myself.
+
+585
+00:39:27,670 --> 00:39:30,146
+What a foolish move from a zombie.
+
+586
+00:39:30,810 --> 00:39:31,485
+Oh, I just started to turn.
+
+587
+00:39:31,730 --> 00:39:33,505
+See you guys later.
+
+588
+00:39:34,030 --> 00:39:39,578
+That's, like, the 12th time I've killed you in the last, like... maybe, like, 10 minutes.
+
+589
+00:39:40,920 --> 00:39:46,177
+We have a $25 donation from Rupert, who says, and I quote...
+
+590
+00:39:47,220 --> 00:39:48,228
+I love you, Mela!
+
+591
+00:39:49,900 --> 00:39:51,567
+Cat face.
+
+592
+00:39:52,250 --> 00:39:52,960
+Thank you, Rupert.
+
+593
+00:39:53,650 --> 00:39:55,857
+It's the cat face that lets you know he really cares.
+
+594
+00:39:56,660 --> 00:39:57,534
+Yeah, true facts.
+
+595
+00:39:57,900 --> 00:40:01,208
+And now, just coming in, this is fresh, this is hot off the press.
+
+596
+00:40:02,150 --> 00:40:06,800
+We have a $150 donation from Clopez, who says, great stream, keep up the good work.
+
+597
+00:40:06,960 --> 00:40:07,834
+Thank you for that, Clopez.
+
+598
+00:40:08,180 --> 00:40:09,010
+We certainly appreciate it.
+
+599
+00:40:09,920 --> 00:40:11,299
+I want to unplug our auctions real quick.
+
+600
+00:40:11,360 --> 00:40:16,209
+I'm going to spam the chat here after I stall it by entering subscribers-only mode.
+
+601
+00:40:16,930 --> 00:40:23,960
+If you guys want to check out the links we're spamming here for the auctions, some of them are reaching some pretty cool numbers.
+
+602
+00:40:24,320 --> 00:40:29,528
+The Star Australian Sniper Rifle, signed by Star, is up to $1,400 now, the top bid in that one.
+
+603
+00:40:30,490 --> 00:40:30,650
+What?
+
+604
+00:40:30,650 --> 00:40:32,728
+It was not that the last time people said things.
+
+605
+00:40:32,950 --> 00:40:40,840
+There is a lot of, we have the self-made key that was donated by Bapal, who was in one of our events earlier today.
+
+606
+00:40:40,940 --> 00:40:45,509
+There's some stuff signed by Banny, who's one of the top competitive two players.
+
+607
+00:40:46,190 --> 00:40:47,127
+There's a Jerma auction.
+
+608
+00:40:47,290 --> 00:40:49,466
+There's actually, okay, there's five star auctions.
+
+609
+00:40:49,990 --> 00:40:51,059
+There's a Stabby Stabby one.
+
+610
+00:40:52,490 --> 00:40:54,599
+You can go bid to get some stuff signed by Stabby.
+
+611
+00:40:54,860 --> 00:40:56,939
+So it's basically a set of spy strangers.
+
+612
+00:40:57,100 --> 00:40:58,254
+It's a little bit weird, too.
+
+613
+00:40:58,760 --> 00:41:03,910
+Like, the first time I looked at it, I've never looked at a Steam group discussion, so some of them are a little bit weird to find.
+
+614
+00:41:03,950 --> 00:41:05,269
+Like you said, there are five of mine.
+
+615
+00:41:05,310 --> 00:41:09,837
+There's a longer list now, so it's a little bit... I don't even know exactly how to navigate the thing, Steam.
+
+616
+00:41:12,020 --> 00:41:12,957
+Sorry, that's new to Steam.
+
+617
+00:41:13,120 --> 00:41:13,885
+You heard it here first.
+
+618
+00:41:14,550 --> 00:41:17,002
+Have you been to a Steam group discussion?
+
+619
+00:41:18,510 --> 00:41:20,522
+Looking right at it right now, right on our Steam group.
+
+620
+00:41:21,850 --> 00:41:25,165
+Yeah, well, apparently I'm just not good at internetting.
+
+621
+00:41:26,130 --> 00:41:27,700
+We've got five star auctions.
+
+622
+00:41:27,780 --> 00:41:32,207
+We've got Banny, we've got Jerma, we've got Stabby Stabby, DJ Wheat, DJ Mini Wheat,
+
+623
+00:41:33,850 --> 00:41:34,648
+So much good stuff.
+
+624
+00:41:34,730 --> 00:41:36,333
+It's kind of... We also just put up a timed raffle.
+
+625
+00:41:41,100 --> 00:41:46,600
+Anybody that goes to our donate page right now, if you donate, I guess I'll find out when it expires.
+
+626
+00:41:46,660 --> 00:41:53,870
+But right now, if you donate, you'll be entered in a... The timed raffle prize right now is an Australian Force of Nature.
+
+627
+00:41:53,970 --> 00:41:57,028
+So gold Force of Nature and a collector's flare gun.
+
+628
+00:41:57,310 --> 00:41:58,376
+And there will be two winners for that.
+
+629
+00:41:59,080 --> 00:42:02,119
+To donate a minimum of $5, I believe, to get eligible for that one.
+
+630
+00:42:02,280 --> 00:42:03,516
+I'm going to get in on that right now.
+
+631
+00:42:03,840 --> 00:42:14,050
+I had a thing, but I don't think I have a thing anymore.
+
+632
+00:42:14,410 --> 00:42:18,196
+I have a new hit sound, and I'm so hyped about it, but no one can hear it, so I'm not even gonna talk about it.
+
+633
+00:42:20,540 --> 00:42:21,170
+Solid.
+
+634
+00:42:21,760 --> 00:42:22,322
+Oh my god.
+
+635
+00:42:24,770 --> 00:42:26,221
+What a great conversational piece.
+
+636
+00:42:27,350 --> 00:42:28,401
+That's chill, that is chill.
+
+637
+00:42:29,270 --> 00:42:30,133
+That hit sound's a cowgirl.
+
+638
+00:42:31,840 --> 00:42:33,291
+I like the ear horn, even though it's dumb.
+
+639
+00:42:34,480 --> 00:42:54,678
+could you step that really there where every time you're over were all I get your money I'm going to leave the game is I'm not going to be a good loaded air some I hit me there's some I'm in the country's more all my god
+
+640
+00:43:06,730 --> 00:43:12,920
+There are these people that I've seen in these pubs, with how hard it is to get in here, that are just always around.
+
+641
+00:43:13,160 --> 00:43:17,468
+Like, can we give a quick shoutout to, like, the pub heroes?
+
+642
+00:43:18,590 --> 00:43:20,115
+Level 52 Hat Inspector.
+
+643
+00:43:21,500 --> 00:43:22,195
+Sizer, of course.
+
+644
+00:43:22,420 --> 00:43:23,218
+Sizer's a pub hero.
+
+645
+00:43:23,300 --> 00:43:24,934
+But he has a thing.
+
+646
+00:43:25,640 --> 00:43:26,188
+He has a thing.
+
+647
+00:43:27,000 --> 00:43:27,867
+The reserve slot.
+
+648
+00:43:28,270 --> 00:43:28,770
+Right?
+
+649
+00:43:29,460 --> 00:43:29,960
+I don't know.
+
+650
+00:43:30,100 --> 00:43:30,664
+That doesn't count.
+
+651
+00:43:31,370 --> 00:43:33,127
+I want to shout out to vclocks also as well.
+
+652
+00:43:33,390 --> 00:43:33,870
+Oh yeah, he's here.
+
+653
+00:43:33,870 --> 00:43:35,810
+He's been trying to get in and hasn't been able to.
+
+654
+00:43:35,850 --> 00:43:37,729
+So I'm going to assume he does not have a reserve slot.
+
+655
+00:43:37,870 --> 00:43:40,518
+This is like the first time I think I've actually seen him get in the server.
+
+656
+00:43:41,040 --> 00:43:43,353
+So if anyone wants to kick him, now would be the time.
+
+657
+00:43:44,640 --> 00:43:45,140
+Do it!
+
+658
+00:43:45,500 --> 00:43:48,786
+I've seen car underscore in the server a lot.
+
+659
+00:43:50,610 --> 00:43:51,421
+I interview you as well.
+
+660
+00:43:52,030 --> 00:43:53,218
+He probably has the thing though.
+
+661
+00:43:55,030 --> 00:43:55,530
+I've seen...
+
+662
+00:43:59,160 --> 00:44:02,047
+Register, Gibbous has been on a lot all night.
+
+663
+00:44:03,410 --> 00:44:04,163
+Stabby was on a boat?
+
+664
+00:44:04,610 --> 00:44:06,014
+I don't know.
+
+665
+00:44:08,220 --> 00:44:09,434
+All I know is Stabby was on a boat.
+
+666
+00:44:10,000 --> 00:44:10,710
+60 seconds.
+
+667
+00:44:11,360 --> 00:44:12,604
+I've got to make a final push, Jerma.
+
+668
+00:44:14,910 --> 00:44:19,518
+Now, for the record, I don't normally stream or play competitively from the boat.
+
+669
+00:44:20,760 --> 00:44:22,156
+This is a special thing I'm doing.
+
+670
+00:44:22,480 --> 00:44:23,439
+You're doing both right now.
+
+671
+00:44:23,500 --> 00:44:26,215
+Usually I go to land, but I couldn't do that today.
+
+672
+00:44:27,100 --> 00:44:28,812
+So I'm using my boat setup.
+
+673
+00:44:29,840 --> 00:44:31,565
+You stream from, like, a LAN center?
+
+674
+00:44:33,270 --> 00:44:36,769
+Yes, I have a, you know, a little estate.
+
+675
+00:44:36,950 --> 00:44:39,029
+I heard Sesko tell me all about LAN centers last night.
+
+676
+00:44:39,110 --> 00:44:44,619
+Yeah, Sesko is going to start his own talk show, I think, we were deciding last night.
+
+677
+00:44:45,560 --> 00:44:46,060
+Alright.
+
+678
+00:44:46,420 --> 00:44:47,088
+He's an interesting dude.
+
+679
+00:44:48,020 --> 00:44:49,398
+Does he have a funny man yet?
+
+680
+00:44:49,520 --> 00:44:52,436
+You know, like, the guy that sits next to him and laughs at the things he says?
+
+681
+00:44:53,140 --> 00:44:53,640
+Ray's, I think.
+
+682
+00:44:54,030 --> 00:44:54,948
+Ray's and Sesko, I think.
+
+683
+00:44:55,070 --> 00:44:55,923
+Oh, okay.
+
+684
+00:44:56,390 --> 00:44:57,301
+Well, darn.
+
+685
+00:44:57,990 --> 00:45:01,806
+Sesko's life is just a magical story.
+
+686
+00:45:02,750 --> 00:45:04,916
+It'll take you away to see, and you'll get lost.
+
+687
+00:45:06,440 --> 00:45:07,286
+It's really astounding.
+
+688
+00:45:09,400 --> 00:45:14,269
+We have a $40 donation from Define Prog, who says, I donated $60 yesterday.
+
+689
+00:45:14,770 --> 00:45:16,182
+Might as well make it an even Benjamin.
+
+690
+00:45:17,070 --> 00:45:19,337
+Thank you very much for that, Define Prog.
+
+691
+00:45:23,670 --> 00:45:28,140
+That was funny.
+
+692
+00:45:28,260 --> 00:45:54,830
+there's only like half a bend you before there's a limp on one side he'd be finished but if he's good to put two baby benji's together that's one full bench that's what he did if I had a panda I'd named it benji seems like a good panda name I remember benji that's that that's that dog I remember it was a TV show and he had movies and stuff he was like he was like the new lassie for a little while just didn't have the staying power
+
+693
+00:45:55,770 --> 00:45:56,582
+Thanks.
+
+694
+00:45:57,090 --> 00:45:58,509
+Why can't I not high-five you?
+
+695
+00:45:58,610 --> 00:46:00,936
+I'm trying to high-five this guy, it doesn't work.
+
+696
+00:46:02,620 --> 00:46:03,660
+Oh, he's like sliding around.
+
+697
+00:46:03,660 --> 00:46:04,870
+Oh, he's in like the slide glitch.
+
+698
+00:46:06,140 --> 00:46:06,657
+Oh, I hate that.
+
+699
+00:46:06,760 --> 00:46:08,058
+They said they fixed that too.
+
+700
+00:46:08,200 --> 00:46:08,916
+They did once.
+
+701
+00:46:09,100 --> 00:46:09,605
+They did once.
+
+702
+00:46:11,040 --> 00:46:12,950
+It definitely was fixed for a few months period.
+
+703
+00:46:13,030 --> 00:46:16,788
+I was actually sad about it, but in retrospect, it's pretty annoying.
+
+704
+00:46:17,150 --> 00:46:18,384
+I'm going to have to agree with you.
+
+705
+00:46:18,910 --> 00:46:24,219
+Well, I'll say it's annoying, but for like pre-game, they should enable it for setup phase.
+
+706
+00:46:24,700 --> 00:46:25,405
+Agreed, agreed.
+
+707
+00:46:27,360 --> 00:46:31,016
+I have a perma-high-five script if anyone wants it.
+
+708
+00:46:31,940 --> 00:46:34,047
+You just hit a button and it leaves you in the high-five pose.
+
+709
+00:46:35,070 --> 00:46:35,844
+So you don't have to hold it down.
+
+710
+00:46:36,150 --> 00:46:37,662
+You can just be in high-five as long as you want.
+
+711
+00:46:38,590 --> 00:46:40,266
+The best script ever made for TSM.
+
+712
+00:46:40,730 --> 00:46:42,472
+It's probably the best script ever made.
+
+713
+00:46:47,960 --> 00:46:51,087
+I think I actually did ask you for that once, but it was never received.
+
+714
+00:46:52,370 --> 00:46:53,376
+Okay, I'll do that right now.
+
+715
+00:46:54,160 --> 00:47:16,398
+I don't actually want to I killed you like we're doing it new right for me I'll have them and I'm going to give you a class you start I'm not not like well I don't know why we just passed a thousand roasted in the church at congrats on that new clap your little clapper
+
+716
+00:47:18,340 --> 00:47:44,599
+taking people people subscribe jump to the markets all of them is going to be a different affair credit with the Quick-Fix medic popping for you because snap demo at the sword trapped in the corner with no pills loaded going after this guy one market got my medic and doing that
+
+717
+00:47:46,320 --> 00:47:56,829
+wonder what gibbous stands for gibbouslexa we have a one hundred dollar donation here uh... by user fenoxo is that you Jerma?
+
+718
+00:47:58,370 --> 00:48:11,748
+no it's not you have a nice rocket launcher fenoxo wants you guys to keep at it especially star and Jerma I'm gonna keep doing it you know what
+
+719
+00:48:13,600 --> 00:48:15,088
+I'm gonna do it for the boys back home, even.
+
+720
+00:48:15,490 --> 00:48:16,292
+Keep killing things.
+
+721
+00:48:18,760 --> 00:48:19,848
+I'm gonna do it for the boys back home.
+
+722
+00:48:21,580 --> 00:48:22,452
+Why am I not using a ham?
+
+723
+00:48:22,980 --> 00:48:23,585
+Sorry, medic.
+
+724
+00:48:24,190 --> 00:48:24,737
+I didn't save you.
+
+725
+00:48:25,730 --> 00:48:26,612
+Whoop was just healing me.
+
+726
+00:48:30,560 --> 00:48:39,499
+Uh, I'm gonna give a quick shoutout to PETA, because he donated $20, and his message was that Mela is bad at Counter-Strike, but they didn't read it.
+
+727
+00:48:40,040 --> 00:48:43,380
+And he's crying, so... I'm gonna put an end to that.
+
+728
+00:48:43,420 --> 00:48:45,070
+So many people have followed me back to the spawn.
+
+729
+00:48:45,070 --> 00:48:46,090
+We need to get out of here for the boys back home.
+
+730
+00:48:46,090 --> 00:48:46,530
+We need some DEFENCE.
+
+731
+00:48:46,530 --> 00:48:46,970
+We need some DEFENCE.
+
+732
+00:48:46,970 --> 00:48:47,470
+We need some DEFENCE.
+
+733
+00:48:47,470 --> 00:48:47,970
+We need some DEFENCE.
+
+734
+00:48:47,970 --> 00:48:48,470
+We need some DEFENCE.
+
+735
+00:48:48,470 --> 00:48:49,062
+We need some DEFENCE.
+
+736
+00:48:49,470 --> 00:48:49,930
+We need some DEFENCE.
+
+737
+00:48:49,930 --> 00:48:50,430
+We need some DEFENCE.
+
+738
+00:48:52,480 --> 00:48:52,920
+We need some DEFENCE.
+
+739
+00:48:52,920 --> 00:48:53,360
+We need some DEFENCE.
+
+740
+00:48:53,360 --> 00:48:53,800
+We need some DEFENCE.
+
+741
+00:48:53,800 --> 00:48:54,280
+We need some DEFENCE.
+
+742
+00:48:54,280 --> 00:48:54,760
+We need some DEFENCE.
+
+743
+00:48:54,760 --> 00:48:55,200
+We need some DEFENCE.
+
+744
+00:48:55,200 --> 00:48:55,640
+We need some DEFENCE.
+
+745
+00:48:55,640 --> 00:48:56,080
+We need some DEFENCE.
+
+746
+00:48:56,080 --> 00:48:56,520
+We need some DEFENCE.
+
+747
+00:48:56,520 --> 00:48:56,960
+We need some DEFENCE.
+
+748
+00:48:56,960 --> 00:48:57,420
+We need some DEFENCE.
+
+749
+00:48:57,420 --> 00:48:57,870
+We need some DEFENCE.
+
+750
+00:48:57,870 --> 00:49:03,949
+We need
+
+751
+00:49:04,430 --> 00:49:09,877
+Oh my god, I need to give you this hit sound later, Jerma.
+
+752
+00:49:12,760 --> 00:49:13,448
+You don't understand.
+
+753
+00:49:14,560 --> 00:49:15,223
+What hit sound?
+
+754
+00:49:16,870 --> 00:49:18,018
+Get your camera ready.
+
+755
+00:49:19,930 --> 00:49:23,017
+I have a hit sound of you, actually, that I've still never shown you.
+
+756
+00:49:24,180 --> 00:49:24,680
+Me?
+
+757
+00:49:24,900 --> 00:49:25,810
+No, of Jerma.
+
+758
+00:49:26,640 --> 00:49:28,473
+It's very, very inappropriate.
+
+759
+00:49:29,440 --> 00:49:33,548
+It's an exclamation you yelled when I shot you with a Huntsman in one particular Mad video.
+
+760
+00:49:34,810 --> 00:49:37,762
+It's very good, but not appropriate.
+
+761
+00:49:39,670 --> 00:49:42,194
+I was hoping to trick you into using it, but I've lost motivation.
+
+762
+00:49:46,820 --> 00:49:47,347
+Sure thing!
+
+763
+00:49:48,240 --> 00:49:48,783
+Alright boss!
+
+764
+00:49:51,900 --> 00:49:53,244
+Hey chief, your car is the truth.
+
+765
+00:49:55,670 --> 00:49:58,038
+Oh man, only I get your stupid jokes.
+
+766
+00:50:01,390 --> 00:50:02,325
+No, why am I chasing you?
+
+767
+00:50:02,630 --> 00:50:03,551
+Wait, I know, I have a medic.
+
+768
+00:50:10,460 --> 00:50:12,229
+Somebody get that sniper in the window!
+
+769
+00:50:12,330 --> 00:50:16,769
+Who is that sniper in the window?
+
+770
+00:50:16,890 --> 00:50:17,628
+I'm so scared.
+
+771
+00:50:17,710 --> 00:50:18,253
+Oh, you're the NG?
+
+772
+00:50:19,320 --> 00:50:20,185
+Oh, got the medic!
+
+773
+00:50:22,740 --> 00:50:23,240
+No!
+
+774
+00:50:23,620 --> 00:50:24,507
+He was such a good medic.
+
+775
+00:50:24,830 --> 00:50:25,781
+Gonna heal your dispenser.
+
+776
+00:50:26,510 --> 00:50:27,628
+I'm coming in hot!
+
+777
+00:50:27,770 --> 00:50:28,275
+What the hell?
+
+778
+00:50:29,790 --> 00:50:31,899
+Oh, wow.
+
+779
+00:50:32,220 --> 00:50:33,017
+What a play.
+
+780
+00:50:33,160 --> 00:50:33,660
+That was total.
+
+781
+00:50:33,700 --> 00:50:33,860
+What?
+
+782
+00:50:33,860 --> 00:50:36,872
+The crib went off me for .1 second when I hit this guy.
+
+783
+00:50:38,800 --> 00:50:39,737
+Very disappointed.
+
+784
+00:50:39,880 --> 00:50:40,565
+Very disappointed.
+
+785
+00:50:42,500 --> 00:50:43,386
+At least I got Jerma985.
+
+786
+00:50:43,950 --> 00:50:46,865
+985 of the YouTube channel, Jerma985.
+
+787
+00:50:47,950 --> 00:50:48,993
+Check him out sometime!
+
+788
+00:50:51,320 --> 00:50:52,456
+Join the germs.
+
+789
+00:50:52,780 --> 00:50:54,259
+Did I ever actually use that in the video?
+
+790
+00:50:54,320 --> 00:50:54,820
+I don't remember.
+
+791
+00:50:56,180 --> 00:50:58,946
+But I do remember you saying that and thinking it was very dumb.
+
+792
+00:51:01,110 --> 00:51:01,610
+Check him out!
+
+793
+00:51:05,930 --> 00:51:07,978
+Oh no, I think that might be something else.
+
+794
+00:51:08,360 --> 00:51:09,378
+Mela, I swear.
+
+795
+00:51:09,480 --> 00:51:12,075
+Is that you again in the window?
+
+796
+00:51:12,880 --> 00:51:13,380
+No.
+
+797
+00:51:15,850 --> 00:51:17,907
+Alright, that's it.
+
+798
+00:51:18,210 --> 00:51:18,330
+Okay.
+
+799
+00:51:18,330 --> 00:51:18,864
+Don't listen to him.
+
+800
+00:51:19,070 --> 00:51:19,570
+It is him.
+
+801
+00:51:19,970 --> 00:51:23,278
+I just hear Kurt, like, crying in the other room when I hit you with that.
+
+802
+00:51:24,040 --> 00:51:24,706
+It was a good laugh.
+
+803
+00:51:26,160 --> 00:51:27,258
+I still see your body.
+
+804
+00:51:27,400 --> 00:51:28,953
+I was about to shoot your body again.
+
+805
+00:51:29,740 --> 00:51:30,774
+You pinned me to the wall.
+
+806
+00:51:31,220 --> 00:51:33,069
+Yeah, you were just pinned up to the wall there.
+
+807
+00:51:33,350 --> 00:51:34,836
+Ew.
+
+808
+00:51:36,020 --> 00:51:40,387
+It's time to serve up a little bit of bacon here.
+
+809
+00:51:42,710 --> 00:51:44,648
+Or we're gonna lose right now.
+
+810
+00:51:44,830 --> 00:51:45,929
+No, no, no, no, no, no!
+
+811
+00:51:45,970 --> 00:51:47,909
+Someone else had to draw the fire, you don't understand.
+
+812
+00:51:47,970 --> 00:51:49,976
+It was teamwork, you gotta follow up on the deeps.
+
+813
+00:51:51,540 --> 00:51:52,065
+It wasn't even you.
+
+814
+00:51:53,560 --> 00:51:55,813
+It's the dude wearing this stupid cannonball hat!
+
+815
+00:51:56,960 --> 00:51:57,960
+What just happened?
+
+816
+00:51:57,960 --> 00:52:01,236
+Everyone's coordinating with this cannonball hat and it's throwing off my game.
+
+817
+00:52:02,040 --> 00:52:03,867
+Are you still going back there, Turbo?
+
+818
+00:52:04,810 --> 00:52:05,210
+I'm gone.
+
+819
+00:52:05,210 --> 00:52:06,985
+I'm changing up my game plan a little bit.
+
+820
+00:52:07,570 --> 00:52:08,070
+Uh, you sure?
+
+821
+00:52:08,930 --> 00:52:09,050
+Yeah.
+
+822
+00:52:09,050 --> 00:52:10,974
+You, uh, you sure about- Oh my god!
+
+823
+00:52:13,800 --> 00:52:16,446
+And that is my side as a LAN champion, ladies and gentlemen.
+
+824
+00:52:18,010 --> 00:52:18,510
+What happened?
+
+825
+00:52:19,540 --> 00:52:22,285
+Just, like, jumped past the window and, like, one-directed me.
+
+826
+00:52:24,570 --> 00:52:31,978
+I don't think I've seen him a single time, which is surprising because he's going to kill me and message me on Steam and say, like, link me with pictures of brown sugar.
+
+827
+00:52:33,820 --> 00:52:35,119
+Pictures of roasted brown sugar.
+
+828
+00:52:35,220 --> 00:52:37,599
+All different types.
+
+829
+00:52:37,760 --> 00:52:39,467
+It doesn't... It's different every time.
+
+830
+00:52:40,150 --> 00:52:42,046
+This is weird.
+
+831
+00:52:42,590 --> 00:52:44,169
+Alright, alright, alright, alright, alright.
+
+832
+00:52:44,230 --> 00:52:45,145
+Bump the Jerma miracle shot.
+
+833
+00:52:45,470 --> 00:52:47,397
+He's not even down there.
+
+834
+00:52:48,340 --> 00:52:48,840
+Is that you, Jerma?
+
+835
+00:52:50,410 --> 00:52:51,424
+Ready to serve up some bacon?
+
+836
+00:52:51,870 --> 00:52:53,124
+Hey, get your cameras ready, everybody.
+
+837
+00:52:53,610 --> 00:52:54,561
+Get your cameras ready!
+
+838
+00:52:55,370 --> 00:52:56,485
+Oh my god.
+
+839
+00:52:56,850 --> 00:52:57,519
+Wasn't even you.
+
+840
+00:52:58,290 --> 00:52:58,882
+Wasn't even you.
+
+841
+00:52:59,310 --> 00:52:59,982
+I thought it was you.
+
+842
+00:53:00,430 --> 00:53:01,019
+I just took it.
+
+843
+00:53:01,060 --> 00:53:01,716
+It was Melo, wasn't it?
+
+844
+00:53:01,880 --> 00:53:04,640
+Because he kind of... Oh, I was about to charge you.
+
+845
+00:53:04,700 --> 00:53:05,950
+At least that guy pried.
+
+846
+00:53:07,240 --> 00:53:07,881
+They both hunts me.
+
+847
+00:53:12,550 --> 00:53:14,562
+Why does this guy have such a deep voice?
+
+848
+00:53:15,770 --> 00:53:16,653
+What does that?
+
+849
+00:53:19,080 --> 00:53:24,719
+Oh, the Halloween thing is on, so he could have the Halloween voice changer, something of that effect.
+
+850
+00:53:25,060 --> 00:53:28,668
+Ooh, you like that arrow to the chest, Jerma?
+
+851
+00:53:29,870 --> 00:53:30,497
+Yeah, I'm okay.
+
+852
+00:53:31,790 --> 00:53:32,378
+I'm okay.
+
+853
+00:53:33,210 --> 00:53:34,812
+Oh, you like that dead soldier thing?
+
+854
+00:53:40,120 --> 00:53:41,287
+Which engineer is Jerma?
+
+855
+00:53:41,850 --> 00:53:42,350
+Oh, that one.
+
+856
+00:53:42,690 --> 00:53:44,668
+The not-perky pineapple one.
+
+857
+00:53:44,930 --> 00:53:45,613
+Oh, he's dealt with.
+
+858
+00:53:49,470 --> 00:54:01,385
+which teams are oh my god like I'm gonna play this game a hundred thousand more hours it sound like you don't understand I'm sorry I know you don't understand
+
+859
+00:54:12,110 --> 00:54:13,170
+I want to read a comment here.
+
+860
+00:54:13,190 --> 00:54:18,919
+There's a donation from user Leaf who has donated $150 over the weekend in total over six donations.
+
+861
+00:54:19,440 --> 00:54:20,875
+They love the work Tip of the Hats does.
+
+862
+00:54:21,300 --> 00:54:29,469
+They say it melts my heart to see how the TF2 community loves and cares about the people who suffer from diseases such as cancer and want to have them have fun and normal childhood.
+
+863
+00:54:30,170 --> 00:54:31,777
+Thanks to people, it gives hope for children.
+
+864
+00:54:32,440 --> 00:54:35,415
+Thank you, friend, for the donation.
+
+865
+00:54:36,380 --> 00:54:40,147
+Remember, guys, there's still about two hours left before we start giving away these silent...
+
+866
+00:54:41,930 --> 00:54:42,727
+the steam group fee.
+
+867
+00:54:42,890 --> 00:54:43,839
+Link is below.
+
+868
+00:54:43,900 --> 00:54:46,588
+And some items signed by some of these guys.
+
+869
+00:54:47,250 --> 00:54:52,400
+If I'm not mistaken, hopefully I'm not forgetting anything after this should be the Dota Fortress segment?
+
+870
+00:54:52,580 --> 00:54:53,934
+Correct me if I'm wrong, please.
+
+871
+00:54:54,520 --> 00:54:56,639
+Dota Fortress coming up in about an hour.
+
+872
+00:54:56,700 --> 00:54:59,690
+I believe there's a crate opening in five minutes.
+
+873
+00:54:59,690 --> 00:55:00,730
+Oh yes, the Uncrating.
+
+874
+00:55:00,730 --> 00:55:01,803
+I forgot about the Uncrating.
+
+875
+00:55:02,370 --> 00:55:03,588
+Can't forget about the Uncrating.
+
+876
+00:55:03,730 --> 00:55:04,819
+Then Dota Fortress after that.
+
+877
+00:55:04,940 --> 00:55:05,550
+Looking forward to that.
+
+878
+00:55:06,180 --> 00:55:08,439
+The Uncrating is going to be a big deal.
+
+879
+00:55:08,540 --> 00:55:13,189
+We're going to have some live footage of Mr. Lang and Mr. Truck Truck.
+
+880
+00:55:13,850 --> 00:55:14,467
+How many did they open?
+
+881
+00:55:14,570 --> 00:55:15,070
+200?
+
+882
+00:55:15,090 --> 00:55:18,598
+I don't know about that.
+
+883
+00:55:19,440 --> 00:55:19,940
+Maybe not.
+
+884
+00:55:19,960 --> 00:55:20,624
+Yeah, we'll see.
+
+885
+00:55:22,920 --> 00:55:26,626
+If you guys want to see Lang and TrekTrek live on camera, make sure you just shout it out in Twitch chat.
+
+886
+00:55:28,930 --> 00:55:29,575
+How many blocks is it?
+
+887
+00:55:30,300 --> 00:55:34,909
+Did you guys go over this donation we just received from... I believe a gentleman named Lang?
+
+888
+00:55:35,610 --> 00:55:36,110
+Donated $1,000?
+
+889
+00:55:36,410 --> 00:55:39,998
+Is that the Lang that I know?
+
+890
+00:55:40,880 --> 00:55:43,058
+Is this the Lang right next to me?
+
+891
+00:55:43,320 --> 00:55:43,800
+It was.
+
+892
+00:55:43,800 --> 00:55:44,560
+Look how modest he is.
+
+893
+00:55:44,560 --> 00:55:46,766
+Am I going to hug this Lang man next to me?
+
+894
+00:55:48,550 --> 00:55:49,305
+Donation comments.
+
+895
+00:55:49,550 --> 00:55:53,419
+I am so proud of the entire Tip of the Hats team and the Team Fortress 2 community.
+
+896
+00:55:53,880 --> 00:55:55,455
+We are truly capable of anything.
+
+897
+00:55:55,980 --> 00:55:57,439
+I wouldn't trade this weekend for anything.
+
+898
+00:55:57,540 --> 00:55:58,256
+I love you guys.
+
+899
+00:55:58,420 --> 00:56:00,048
+Let's get to 100k tonight.
+
+900
+00:56:00,490 --> 00:56:02,826
+I just had a beautiful hug with Lang.
+
+901
+00:56:03,410 --> 00:56:06,074
+$1,000 about 20 seconds ago, and back on March 21st at 11.32pm, he donated $5 as well.
+
+902
+00:56:10,980 --> 00:56:11,687
+Can't forget that one.
+
+903
+00:56:12,880 --> 00:56:15,250
+Comment for that donation, this is the first donation.
+
+904
+00:56:15,370 --> 00:56:15,913
+Woohoo.
+
+905
+00:56:19,690 --> 00:56:20,190
+Test.
+
+906
+00:56:20,960 --> 00:56:22,696
+Thank you so much, buddy.
+
+907
+00:56:23,080 --> 00:56:23,869
+I donated $10, guys.
+
+908
+00:56:24,760 --> 00:56:25,525
+I'm poor.
+
+909
+00:56:26,290 --> 00:56:27,634
+I'm down with that $100,000 goal.
+
+910
+00:56:29,820 --> 00:56:30,503
+Let's get there, guys.
+
+911
+00:56:32,230 --> 00:56:32,730
+I believe.
+
+912
+00:56:33,460 --> 00:56:34,264
+Do we have any more of those...
+
+913
+00:56:35,330 --> 00:56:36,638
+Any more Langs out there?
+
+914
+00:56:36,880 --> 00:56:39,459
+Any more of those small, hour-long auctions?
+
+915
+00:56:39,540 --> 00:56:41,025
+There's still a timed raffle going on.
+
+916
+00:56:42,470 --> 00:56:44,746
+The Australian Force of Nature and Collector's Flare Gun.
+
+917
+00:56:45,390 --> 00:56:49,479
+Still, right now, if you donate at least $5, you're going to be in for those.
+
+918
+00:56:49,880 --> 00:56:50,670
+I might get on.
+
+919
+00:56:51,480 --> 00:56:51,980
+Jump right in.
+
+920
+00:56:52,870 --> 00:56:56,647
+I'm a fan of the Force of Nature, so I might...
+
+921
+00:56:57,290 --> 00:57:03,458
+That wasn't a joke, Savvy, and I knew it was going to be you who pointed out the not-joke.
+
+922
+00:57:04,700 --> 00:57:05,881
+Who appreciated the brilliance.
+
+923
+00:57:17,230 --> 00:57:18,906
+Oh no!
+
+924
+00:57:19,330 --> 00:57:20,061
+Thank you, Tag.
+
+925
+00:57:20,690 --> 00:57:22,677
+Thank you for shooting me in the back, Tag.
+
+926
+00:57:23,660 --> 00:57:24,763
+Did someone just appreciate Tag?
+
+927
+00:57:27,830 --> 00:57:42,979
+stemming out of the Texas is uh... you're popping sir uh... yeah right it's kind of cutting out every five seconds I'm just gonna try to kill things in the in-between phase safely in the farm
+
+928
+00:57:44,840 --> 00:57:46,697
+I'll be really happy if someone moves Hag in here.
+
+929
+00:57:47,020 --> 00:57:47,577
+Just for a second.
+
+930
+00:57:47,680 --> 00:57:48,528
+I just need to call him bad.
+
+931
+00:57:48,710 --> 00:57:49,810
+I need to get it out of my system.
+
+932
+00:57:49,810 --> 00:57:50,963
+Yeah, call him bad to remove him.
+
+933
+00:57:51,530 --> 00:57:52,066
+That's all we need.
+
+934
+00:57:52,190 --> 00:57:53,680
+Oh my god, he's so lucky!
+
+935
+00:57:55,190 --> 00:57:57,359
+And he's in here at the perfect time.
+
+936
+00:57:57,660 --> 00:57:58,520
+Alright, it's late.
+
+937
+00:57:58,520 --> 00:57:59,327
+You're so lucky.
+
+938
+00:58:00,900 --> 00:58:01,562
+It's all luck.
+
+939
+00:58:05,070 --> 00:58:07,202
+What do you eat in the morning that makes you so lucky?
+
+940
+00:58:08,670 --> 00:58:09,170
+What do you have?
+
+941
+00:58:09,510 --> 00:58:10,850
+What's a typical tag breakfast?
+
+942
+00:58:10,850 --> 00:58:11,547
+Cinnamon Toast Crunch.
+
+943
+00:58:11,650 --> 00:58:12,050
+Look at you!
+
+944
+00:58:12,050 --> 00:58:14,528
+It's such a good... I had Cinnamon Toast Crunch this morning.
+
+945
+00:58:14,770 --> 00:58:15,574
+Oh my god, I love it.
+
+946
+00:58:16,640 --> 00:58:17,294
+High five right here.
+
+947
+00:58:17,600 --> 00:58:18,198
+It's amazing.
+
+948
+00:58:18,260 --> 00:58:21,297
+The best part is the milk afterwards.
+
+949
+00:58:21,860 --> 00:58:26,568
+No, Star and I had a discussion about Cinnamon Toast Crunch and how it's like a low-mid cereal.
+
+950
+00:58:27,550 --> 00:58:29,222
+Who was talking about Captain Crunch?
+
+951
+00:58:30,290 --> 00:58:30,730
+Mid-tier.
+
+952
+00:58:30,730 --> 00:58:32,335
+It's a mid-tier effect.
+
+953
+00:58:33,840 --> 00:58:34,340
+Low-mid app-esque.
+
+954
+00:58:35,080 --> 00:58:35,580
+What's a high?
+
+955
+00:58:37,340 --> 00:59:06,659
+high cereal I'm not sure I can't remember what exactly you were saying but cinnamon touch crunches love me because it's like after one minute it gets like soggy and disgusting and you're just gonna eat it fast well yeah I'm not a animal what's a hustle in the morning you need your little bit of breakfast before you hustle I mean Malo's a Cheerios guy we all know that we've been through this what we've not what don't put words in my mouth you seem really offended I'm not a Cheerios man
+
+956
+00:59:07,560 --> 00:59:08,283
+What is it?
+
+957
+00:59:13,200 --> 00:59:13,700
+Give us a name.
+
+958
+00:59:16,410 --> 00:59:17,136
+Normally I'm on Star.
+
+959
+00:59:18,710 --> 00:59:19,961
+I know Star can get down with this.
+
+960
+00:59:20,930 --> 00:59:22,206
+I got your back, I'll back your play.
+
+961
+00:59:22,550 --> 00:59:23,768
+Apple Jacks, dude, I bought some today.
+
+962
+00:59:23,890 --> 00:59:24,566
+You're back to my point.
+
+963
+00:59:24,750 --> 00:59:25,968
+Apple Jacks are top tier.
+
+964
+00:59:26,070 --> 00:59:27,080
+They are top tier.
+
+965
+00:59:28,130 --> 00:59:30,137
+Is there any Apple-ness to Apple Jacks at all?
+
+966
+00:59:30,940 --> 00:59:31,380
+Shut up.
+
+967
+00:59:31,380 --> 00:59:37,319
+Or is that just like... Apple Jacks are high tier versions of Fruit Loops.
+
+968
+00:59:37,640 --> 00:59:39,367
+How many buds would you pay for a box of Apple Jacks?
+
+969
+00:59:40,150 --> 00:59:40,760
+That's not even true.
+
+970
+00:59:41,370 --> 00:59:43,490
+That's not even true.
+
+971
+00:59:43,510 --> 00:59:44,010
+Yeah, dude.
+
+972
+00:59:44,050 --> 00:59:44,740
+Fruit Loops are tier one.
+
+973
+00:59:45,430 --> 00:59:47,500
+Jerma probably likes something really stupid.
+
+974
+00:59:47,600 --> 00:59:48,728
+Jerma, what's your favorite cereal?
+
+975
+00:59:50,260 --> 00:59:51,398
+My favorite cereal?
+
+976
+00:59:51,500 --> 00:59:53,378
+No, I don't need any pressure.
+
+977
+00:59:53,580 --> 00:59:54,206
+There's a couple.
+
+978
+00:59:54,630 --> 00:59:55,818
+First of all, Count Chocula.
+
+979
+00:59:57,450 --> 00:59:58,096
+What?
+
+980
+00:59:58,460 --> 00:59:59,194
+Count Chocula.
+
+981
+00:59:59,520 --> 01:00:00,490
+You can stop there.
+
+982
+01:00:01,400 --> 01:00:02,084
+You're fired.
+
+983
+01:00:02,990 --> 01:00:04,365
+Who doesn't like Count Chocula?
+
+984
+01:00:04,770 --> 01:00:06,039
+Apparently all of us.
+
+985
+01:00:06,200 --> 01:00:06,708
+Normal people.
+
+986
+01:00:07,500 --> 01:00:16,150
+Alright, buds, as much as I enjoy this cereal debate conversation summit, I, uh, I could talk about cereal for hours with you.
+
+987
+01:00:16,250 --> 01:00:17,248
+I have one quick announcement.
+
+988
+01:00:17,350 --> 01:00:24,220
+We just put up another auction for a, uh, it's an unusual, exquisite rack, the antlers, I believe, with, uh, sunbeams.
+
+989
+01:00:24,460 --> 01:00:25,236
+Signed by Tag.
+
+990
+01:00:25,440 --> 01:00:26,134
+Oh, I'm getting on that.
+
+991
+01:00:26,460 --> 01:00:27,045
+Say hello, Tag.
+
+992
+01:00:27,590 --> 01:00:29,380
+Wait, signed by Tag?
+
+993
+01:00:31,070 --> 01:00:31,550
+Hello!
+
+994
+01:00:31,550 --> 01:00:32,050
+Hi!
+
+995
+01:00:32,390 --> 01:00:34,535
+The saltiest backup!
+
+996
+01:00:36,860 --> 01:00:41,789
+the saltiest, unsigned, not even legally on my team backup.
+
+997
+01:00:42,370 --> 01:00:44,126
+Hello, I'm a professional backup.
+
+998
+01:00:44,630 --> 01:00:46,230
+Known Cinnamon Toast Crunch eater.
+
+999
+01:00:46,270 --> 01:00:47,819
+Hold up, how long is this going on for?
+
+1000
+01:00:48,040 --> 01:00:50,716
+What, the cereal conversation?
+
+1001
+01:00:51,320 --> 01:00:51,820
+No!
+
+1002
+01:00:55,220 --> 01:00:57,627
+All of our auctions and raffles are going to end at 11 p.m.
+
+1003
+01:00:58,610 --> 01:01:00,182
+Eastern, one hour before the stream ends.
+
+1004
+01:01:01,330 --> 01:01:02,769
+And the winners will be announced in the last hour.
+
+1005
+01:01:02,870 --> 01:01:04,706
+That's a silent auction for the Exquisite Wrap?
+
+1006
+01:01:05,210 --> 01:01:05,894
+Yeah, pyroed.
+
+1007
+01:01:08,390 --> 01:01:08,975
+Sneap, bud.
+
+1008
+01:01:10,590 --> 01:01:12,109
+Exquisite Rack is a silent auction?
+
+1009
+01:01:12,190 --> 01:01:13,570
+Yes, yes, that's a silent auction, yes.
+
+1010
+01:01:13,570 --> 01:01:16,678
+Uh, the time grapple is separate, and that is going also until 11.
+
+1011
+01:01:17,520 --> 01:01:18,914
+Why do you want this so much?
+
+1012
+01:01:19,500 --> 01:01:27,589
+Okay, I've been saying this on my stream for, like, weeks, that I want an Exquisite Rack with an unusual effect from a Black Max hat.
+
+1013
+01:01:28,970 --> 01:01:29,470
+Yeah, I know.
+
+1014
+01:01:29,530 --> 01:01:35,179
+I'll automatically become the worst rumor and invite the second I put it on, but that's the price I'm gonna pay for looking cool.
+
+1015
+01:01:35,660 --> 01:01:36,160
+Wow.
+
+1016
+01:01:36,380 --> 01:01:37,968
+Should I say the obvious thing here, or...
+
+1017
+01:01:40,200 --> 01:01:51,088
+process it was a mean it there's a lot of feeling off for a reason that that's just uh... this entire steamy that's just we're gonna have nightmares but it's for a good cause
+
+1018
+01:01:53,810 --> 01:01:55,258
+That's for the kids.
+
+1019
+01:01:55,640 --> 01:01:57,919
+So our next hour is going to be the uncrating.
+
+1020
+01:01:58,040 --> 01:02:00,259
+Make sure you guys get your entries into the uncrating raffle.
+
+1021
+01:02:00,340 --> 01:02:02,908
+That one will actually close at the end of the uncrating hour.
+
+1022
+01:02:03,630 --> 01:02:06,969
+That is going to be our next event, but I think we have a video to introduce.
+
+1023
+01:02:07,230 --> 01:02:07,959
+I'll let you guys do that.
+
+1024
+01:02:08,930 --> 01:02:10,398
+The video introduces itself.
+
+1025
+01:02:10,780 --> 01:02:11,851
+Please tell me this disk cuts off.
+
+1026
+01:02:12,780 --> 01:02:13,335
+No, it doesn't.
+
+1027
+01:02:13,520 --> 01:02:15,132
+It shows me falling down to my death.
+
+1028
+01:02:16,100 --> 01:02:16,600
+Oh, good.
+
+1029
+01:02:17,410 --> 01:02:18,104
+Look at how good I am.
+
+1030
+01:02:18,370 --> 01:02:19,348
+30 seconds ago.
+
+1031
+01:02:19,450 --> 01:02:22,077
+Now, the video, it's the Wrecking Ball video.
+
+1032
+01:02:23,220 --> 01:02:24,514
+Jerma instigated the bet.
+
+1033
+01:02:25,020 --> 01:02:33,150
+He said, I will donate $500 to the charity if you do a full production of Miley Cyrus' Wrecking Ball.
+
+1034
+01:02:33,290 --> 01:02:37,879
+So, I made a full production dedicated to the memory of Jerma.
+
+1035
+01:02:38,660 --> 01:02:41,435
+985, 985, check him out sometime!
+
+1036
+01:02:42,300 --> 01:02:43,062
+Join the germs!
+
+1037
+01:02:50,780 --> 01:02:54,952
+If you have any idea, any idea who I am, bang, it's Jerma with a V-Log.
+
+1038
+01:02:57,840 --> 01:03:16,316
+Jerma chat everybody wants me to sing one of the worst songs released in 2013 or 2014 tip of the hats says he'll donate five hundred dollars let's go let's get it let's do this what's going on everybody what's that alf what'd you say alf
+
+1039
+01:03:26,460 --> 01:03:28,239
+Jerma's on the respawn army now?
+
+1040
+01:03:28,380 --> 01:03:29,050
+Is that what you said?
+
+1041
+01:03:29,720 --> 01:03:35,067
+T-Pain livin' alive, runnin' for my life, I will always want you.
+
+1042
+01:03:37,330 --> 01:03:39,034
+Pull up a chair by the hearth.
+
+1043
+01:03:45,970 --> 01:03:50,230
+The devil came in like a wrecking ball, never hit so hard in long.
+
+1044
+01:03:50,230 --> 01:03:51,850
+All I want is brick and wall, brick and wall, brick and wall.
+
+1045
+01:03:51,870 --> 01:03:53,000
+All you ever did was wreck me, re-re-re-re-re-wreck me.
+
+1046
+01:03:53,000 --> 01:03:54,100
+All you did is wreck me, came in like a wrecking ball.
+
+1047
+01:03:54,100 --> 01:03:56,905
+Put you up high in the sky.
+
+1048
+01:03:59,210 --> 01:04:00,694
+These are bicep curls, baby.
+
+1049
+01:04:02,740 --> 01:04:03,240
+There's one.
+
+1050
+01:04:05,450 --> 01:04:05,950
+There's two.
+
+1051
+01:04:07,710 --> 01:04:10,773
+I need like... It's like from like the Bible, right?

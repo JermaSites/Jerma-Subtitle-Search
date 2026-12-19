@@ -1,0 +1,1499 @@
+1
+00:00:08,720 --> 00:00:09,956
+Hey, what is going on everybody?
+
+2
+00:00:10,260 --> 00:00:13,296
+Jeremiah here with Theme Hospital.
+
+3
+00:00:14,000 --> 00:00:23,118
+Now, this is kind of going to be in the Enlightened series, I guess you could say, even though it's been a million years since you've last seen Enlightened, but can you even read this text?
+
+4
+00:00:24,080 --> 00:00:25,355
+I don't know, whatever, you can't rig it.
+
+5
+00:00:25,780 --> 00:00:26,376
+I know how to play.
+
+6
+00:00:26,520 --> 00:00:30,930
+This used to be one of my favorite games on the PlayStation 1, if you could believe it.
+
+7
+00:00:30,970 --> 00:00:32,388
+And you run your own hospital.
+
+8
+00:00:32,510 --> 00:00:38,970
+It's one of the first... I can't really say first, but it's one of the original hospital Sims.
+
+9
+00:00:39,050 --> 00:00:40,729
+It might even be the only hospital sim.
+
+10
+00:00:40,810 --> 00:00:42,786
+I have absolutely no idea what I'm talking about.
+
+11
+00:00:43,210 --> 00:00:44,256
+But we're going to get right into this here.
+
+12
+00:00:45,000 --> 00:00:47,500
+I'm just going to play until I don't care anymore.
+
+13
+00:00:47,520 --> 00:00:48,775
+Maybe like 10, 15 minutes.
+
+14
+00:00:49,200 --> 00:00:51,296
+If you want to see more of Theme Hospital...
+
+15
+00:00:51,860 --> 00:00:52,534
+Then let me know.
+
+16
+00:00:52,840 --> 00:00:56,495
+But I should probably get going because the hospital opens in like 35 seconds.
+
+17
+00:00:57,760 --> 00:00:58,439
+So let's go.
+
+18
+00:00:58,480 --> 00:01:00,607
+I know I need a GP's office.
+
+19
+00:01:01,590 --> 00:01:02,764
+And it works just like The Sims.
+
+20
+00:01:03,250 --> 00:01:04,329
+Where you kind of build rooms.
+
+21
+00:01:04,370 --> 00:01:05,979
+You build individual walls.
+
+22
+00:01:07,790 --> 00:01:09,281
+I don't want the GP's office that huge.
+
+23
+00:01:10,610 --> 00:01:11,196
+That looks good.
+
+24
+00:01:12,650 --> 00:01:13,767
+That's not a valid blueprint.
+
+25
+00:01:13,970 --> 00:01:14,680
+Well, screw you.
+
+26
+00:01:15,350 --> 00:01:15,770
+Now it is.
+
+27
+00:01:15,770 --> 00:01:16,370
+Check.
+
+28
+00:01:16,370 --> 00:01:16,870
+Check.
+
+29
+00:01:17,910 --> 00:01:18,809
+Got to put the door on.
+
+30
+00:01:18,870 --> 00:01:20,022
+A couple of windows.
+
+31
+00:01:20,730 --> 00:01:21,230
+Alright.
+
+32
+00:01:21,860 --> 00:01:23,760
+So this is where people come into the hospital.
+
+33
+00:01:23,800 --> 00:01:25,339
+The whole point of this... Oh, damn it.
+
+34
+00:01:25,400 --> 00:01:25,680
+Hold on.
+
+35
+00:01:25,680 --> 00:01:26,650
+I didn't mean to do that.
+
+36
+00:01:27,560 --> 00:01:28,060
+Pick that up.
+
+37
+00:01:29,000 --> 00:01:30,595
+Pick up the... Whatever.
+
+38
+00:01:31,120 --> 00:01:33,319
+My doctor doesn't even need to face his patients.
+
+39
+00:01:33,380 --> 00:01:33,950
+I really don't care.
+
+40
+00:01:34,520 --> 00:01:36,789
+But this guy's going to give me tips and tricks as we go.
+
+41
+00:01:36,930 --> 00:01:37,430
+But whatever.
+
+42
+00:01:38,390 --> 00:01:42,349
+So when people walk in the door with an illness, let's say, I have a cough.
+
+43
+00:01:42,490 --> 00:01:43,422
+My chest hurts.
+
+44
+00:01:44,090 --> 00:01:47,780
+Then they go to the receptionist, who is not currently here yet, but I'm going to make her.
+
+45
+00:01:51,690 --> 00:01:57,608
+Uh, where is... facilities, clinics, treatment... Where the hell is the reception?
+
+46
+00:01:58,310 --> 00:01:58,810
+Oh, there it is.
+
+47
+00:01:59,090 --> 00:02:00,081
+Reception desk.
+
+48
+00:02:00,950 --> 00:02:01,918
+And that's the build button.
+
+49
+00:02:03,330 --> 00:02:07,058
+So people come right... should we make it like right here so they don't have to wait in line at all?
+
+50
+00:02:07,800 --> 00:02:08,300
+Yeah, we will.
+
+51
+00:02:09,760 --> 00:02:10,947
+Gotta hire a receptionist.
+
+52
+00:02:13,100 --> 00:02:14,178
+Alright, who can we hire?
+
+53
+00:02:14,280 --> 00:02:16,036
+Kay Kingsmith.
+
+54
+00:02:16,420 --> 00:02:17,293
+She seems like a bitch.
+
+55
+00:02:17,740 --> 00:02:18,467
+I don't think we want her.
+
+56
+00:02:19,900 --> 00:02:27,089
+F. Petcliffe enjoys river widening, poorly trained and... I thought that said reckless.
+
+57
+00:02:28,090 --> 00:02:28,590
+Feckless.
+
+58
+00:02:30,090 --> 00:02:30,290
+What?
+
+59
+00:02:30,290 --> 00:02:30,790
+Is that an F?
+
+60
+00:02:32,550 --> 00:02:33,218
+Am I crazy?
+
+61
+00:02:33,420 --> 00:02:33,928
+Why is that an F?
+
+62
+00:02:34,760 --> 00:02:36,285
+Poorly trained and feckless.
+
+63
+00:02:37,690 --> 00:02:39,120
+Alright, well, anyways, she's reckless.
+
+64
+00:02:39,160 --> 00:02:39,660
+I don't want her.
+
+65
+00:02:40,540 --> 00:02:43,319
+Drinks wine dedicated to helping people with a smile.
+
+66
+00:02:43,420 --> 00:02:47,457
+You know, she might be drunk, but she's gonna take the job seriously.
+
+67
+00:02:48,160 --> 00:02:49,655
+Except she's, like, walking the wrong way.
+
+68
+00:02:50,100 --> 00:02:50,600
+Honey.
+
+69
+00:02:50,880 --> 00:02:52,515
+Honey, you're the recep- Oh, no, that's a nurse!
+
+70
+00:02:53,080 --> 00:02:53,580
+Shit.
+
+71
+00:02:55,260 --> 00:02:56,355
+It's okay, we'll need her later.
+
+72
+00:02:56,760 --> 00:02:57,530
+Here's the receptionist.
+
+73
+00:02:57,550 --> 00:02:58,050
+Here we go.
+
+74
+00:02:59,760 --> 00:03:00,316
+Very friendly.
+
+75
+00:03:00,460 --> 00:03:00,960
+Very friendly.
+
+76
+00:03:01,020 --> 00:03:01,520
+Yeah.
+
+77
+00:03:01,780 --> 00:03:04,510
+I accidentally made a stupid nurse that's not gonna do anything till we meet her later.
+
+78
+00:03:04,530 --> 00:03:05,030
+Okay, whatever.
+
+79
+00:03:05,470 --> 00:03:06,048
+I need a doctor.
+
+80
+00:03:06,110 --> 00:03:07,589
+This hospital's gonna open soon.
+
+81
+00:03:07,670 --> 00:03:09,261
+Gotta get a doctor to in the doctor's office.
+
+82
+00:03:10,550 --> 00:03:12,182
+Alright, we could do this guy.
+
+83
+00:03:13,210 --> 00:03:14,223
+An expert at DIY.
+
+84
+00:03:14,790 --> 00:03:15,983
+Rude and abrasive.
+
+85
+00:03:16,630 --> 00:03:18,086
+Gets people's backs up.
+
+86
+00:03:18,490 --> 00:03:19,573
+Gets people's backs up.
+
+87
+00:03:21,960 --> 00:03:23,131
+What kind of an explanation?
+
+88
+00:03:24,060 --> 00:03:24,893
+Tickles Trout?
+
+89
+00:03:25,320 --> 00:03:26,152
+No, stop it.
+
+90
+00:03:26,740 --> 00:03:28,533
+Enjoys French arthouse films?
+
+91
+00:03:29,400 --> 00:03:30,270
+Alright, well this guy's alright.
+
+92
+00:03:30,270 --> 00:03:31,081
+He likes, like, films.
+
+93
+00:03:31,690 --> 00:03:33,521
+Go work there, you son of a bitch.
+
+94
+00:03:34,950 --> 00:03:41,029
+Alright, we've got our doctor that sees the patients, we've got our nurse wandering aimlessly, and we have our reception right at the front door.
+
+95
+00:03:41,490 --> 00:03:46,430
+So, we need... We need general diagnostics.
+
+96
+00:03:46,450 --> 00:03:47,693
+We'll put that right next to...
+
+97
+00:03:50,500 --> 00:03:51,934
+You are so loud, lady.
+
+98
+00:03:52,620 --> 00:03:54,271
+I wish you didn't just scream in my ear.
+
+99
+00:03:55,560 --> 00:03:56,806
+I'm gonna put a couple benches over here.
+
+100
+00:03:57,770 --> 00:03:59,561
+Don't worry, this is where people get diagnosed.
+
+101
+00:04:01,030 --> 00:04:04,870
+The changing screen will go... Right next to the window.
+
+102
+00:04:04,930 --> 00:04:06,419
+I want people to get, like, seen naked.
+
+103
+00:04:08,290 --> 00:04:10,020
+This, like, weird machine can go over here.
+
+104
+00:04:10,060 --> 00:04:11,646
+And here we go.
+
+105
+00:04:12,930 --> 00:04:15,605
+I believe we need a doctor to actually be in here.
+
+106
+00:04:16,570 --> 00:04:17,947
+To, like, take care of people.
+
+107
+00:04:18,190 --> 00:04:19,760
+And this guy's gonna have to, like, do two things at once.
+
+108
+00:04:19,780 --> 00:04:20,498
+Do we have any patients yet?
+
+109
+00:04:20,560 --> 00:04:21,751
+No, the door of the hospital's not even open.
+
+110
+00:04:22,680 --> 00:04:25,480
+Wandering nurse is okay for the time being.
+
+111
+00:04:25,520 --> 00:04:28,000
+I need a janitor, I know that.
+
+112
+00:04:28,060 --> 00:04:33,337
+Alright, Grandpa collects World War II shrapnel and, uh... Go back.
+
+113
+00:04:34,120 --> 00:04:35,011
+Well, he already got fired.
+
+114
+00:04:35,800 --> 00:04:37,037
+Smuggles fake watches.
+
+115
+00:04:37,260 --> 00:04:38,239
+Superb stamina.
+
+116
+00:04:38,300 --> 00:04:39,396
+You know, he just keeps going.
+
+117
+00:04:39,660 --> 00:04:40,457
+You know, it's Grandpa.
+
+118
+00:04:40,600 --> 00:04:41,638
+Alright, well, just go over there.
+
+119
+00:04:41,760 --> 00:04:42,260
+Screw you.
+
+120
+00:04:44,100 --> 00:04:44,651
+Hospital's open.
+
+121
+00:04:45,060 --> 00:04:46,340
+The hospital is officially open.
+
+122
+00:04:46,340 --> 00:04:52,016
+We're gonna get some people with some weird diseases to walk up this... weird, like, Tetris hallway.
+
+123
+00:04:53,420 --> 00:04:53,920
+Okay.
+
+124
+00:04:56,600 --> 00:04:57,100
+Look at this guy!
+
+125
+00:04:57,120 --> 00:04:57,749
+He's freaking out!
+
+126
+00:04:58,460 --> 00:05:00,911
+Hey, dude, somebody gave, like, Grandpa too much coffee.
+
+127
+00:05:03,040 --> 00:05:03,520
+I gotta go!
+
+128
+00:05:03,520 --> 00:05:03,780
+I gotta go!
+
+129
+00:05:03,780 --> 00:05:04,260
+Where's your stuff?
+
+130
+00:05:04,260 --> 00:05:04,760
+Where's your trash?
+
+131
+00:05:05,600 --> 00:05:06,289
+What a psycho!
+
+132
+00:05:07,120 --> 00:05:08,251
+Somebody needs to slow him down.
+
+133
+00:05:09,260 --> 00:05:10,099
+Do we have any patients yet?
+
+134
+00:05:10,140 --> 00:05:10,749
+Uh-oh.
+
+135
+00:05:11,520 --> 00:05:12,946
+Ladies and gentlemen, we got a live one.
+
+136
+00:05:13,910 --> 00:05:14,998
+Okay, he's going to go over here.
+
+137
+00:05:15,280 --> 00:05:16,119
+Actually, I want benches.
+
+138
+00:05:16,160 --> 00:05:16,660
+I want benches.
+
+139
+00:05:17,740 --> 00:05:20,773
+Bench to go right here.
+
+140
+00:05:22,500 --> 00:05:23,000
+Come in.
+
+141
+00:05:23,240 --> 00:05:23,807
+I'm taking a dump.
+
+142
+00:05:24,900 --> 00:05:26,579
+See, this guy diagnoses the problem.
+
+143
+00:05:26,700 --> 00:05:30,200
+He sends him over to the other doctor that does not exist yet, but he will very shortly.
+
+144
+00:05:30,260 --> 00:05:30,760
+Doctor.
+
+145
+00:05:33,180 --> 00:05:33,895
+I'm working on it.
+
+146
+00:05:34,120 --> 00:05:34,771
+I'm working on it.
+
+147
+00:05:35,340 --> 00:05:35,680
+Whatever.
+
+148
+00:05:35,680 --> 00:05:36,100
+You can do it.
+
+149
+00:05:36,100 --> 00:05:36,600
+It doesn't matter.
+
+150
+00:05:37,510 --> 00:05:39,736
+Hey, I just got this job five seconds ago.
+
+151
+00:05:41,000 --> 00:05:43,019
+You've satisfied the financial criteria for this level.
+
+152
+00:05:43,080 --> 00:05:46,770
+Now keep your balance above a thousand while making sure your hospital is running efficiently.
+
+153
+00:05:46,870 --> 00:05:47,930
+Where are people going?
+
+154
+00:05:47,950 --> 00:05:50,643
+Alright, just diagnose this guy.
+
+155
+00:05:52,150 --> 00:05:53,266
+Grandpa's still on crack.
+
+156
+00:05:53,550 --> 00:05:54,050
+That's fine.
+
+157
+00:05:55,630 --> 00:05:58,296
+Okay, we need... We got diagnosis.
+
+158
+00:06:00,100 --> 00:06:02,019
+We could go for a psychiatric ward, I think.
+
+159
+00:06:02,080 --> 00:06:05,656
+In case any people come in that need to get their mental health in check.
+
+160
+00:06:06,560 --> 00:06:09,699
+I know I need a pharmacy, and that gives a place for the nurse to go who's wandering around.
+
+161
+00:06:09,860 --> 00:06:10,528
+Let's see.
+
+162
+00:06:11,620 --> 00:06:12,459
+Yeah, he's going.
+
+163
+00:06:12,520 --> 00:06:13,020
+Don't worry.
+
+164
+00:06:14,000 --> 00:06:14,940
+Pharmacy will be over here.
+
+165
+00:06:14,960 --> 00:06:17,236
+A little bit bigger.
+
+166
+00:06:17,760 --> 00:06:18,260
+That's good.
+
+167
+00:06:19,620 --> 00:06:20,939
+Gonna put you to work, nurse.
+
+168
+00:06:21,020 --> 00:06:22,520
+Because you're kind of just doing nothing.
+
+169
+00:06:22,540 --> 00:06:24,767
+You're just wasting like $100 an hour for me.
+
+170
+00:06:25,710 --> 00:06:28,367
+Alright, get in there.
+
+171
+00:06:28,790 --> 00:06:29,290
+You.
+
+172
+00:06:29,970 --> 00:06:30,470
+Get.
+
+173
+00:06:31,830 --> 00:06:32,509
+Get in there.
+
+174
+00:06:32,550 --> 00:06:33,237
+I just put her in.
+
+175
+00:06:34,590 --> 00:06:36,670
+British lady, that's yelling at me, I understand.
+
+176
+00:06:36,710 --> 00:06:38,367
+Okay, we got another one.
+
+177
+00:06:38,650 --> 00:06:39,370
+Where'd that patient go?
+
+178
+00:06:39,370 --> 00:06:40,229
+Where'd that first patient go?
+
+179
+00:06:40,270 --> 00:06:41,198
+Oh, he's gonna go get, like, a drink.
+
+180
+00:06:42,570 --> 00:06:43,070
+Alright.
+
+181
+00:06:43,330 --> 00:06:44,974
+Let's see if we can cure our first patient.
+
+182
+00:06:47,580 --> 00:06:48,106
+How do you feel?
+
+183
+00:06:49,240 --> 00:06:49,926
+You paid me $400.
+
+184
+00:06:51,660 --> 00:06:52,160
+Sick.
+
+185
+00:06:53,040 --> 00:06:54,538
+Thank you for coming to the hospital, sir.
+
+186
+00:06:54,700 --> 00:06:55,899
+I'm glad you enjoyed your stay.
+
+187
+00:06:55,960 --> 00:06:57,798
+Hopefully you don't go home and insta-puke.
+
+188
+00:06:57,980 --> 00:06:59,419
+Well, thanks for the high rating, too.
+
+189
+00:06:59,500 --> 00:07:00,156
+I appreciate that.
+
+190
+00:07:00,300 --> 00:07:00,680
+Thank you.
+
+191
+00:07:00,680 --> 00:07:01,946
+Doctor required in general...
+
+192
+00:07:02,810 --> 00:07:03,608
+Oh, shit.
+
+193
+00:07:03,710 --> 00:07:04,210
+Where is he?
+
+194
+00:07:04,990 --> 00:07:05,780
+Yeah, get over there!
+
+195
+00:07:06,550 --> 00:07:07,065
+You chump!
+
+196
+00:07:07,250 --> 00:07:08,390
+Yeah, he's knocking on the door.
+
+197
+00:07:08,410 --> 00:07:09,321
+He's standing in front of him.
+
+198
+00:07:10,110 --> 00:07:14,478
+Okay, I gotta make another, um... Ah, facilities.
+
+199
+00:07:15,520 --> 00:07:16,912
+Need some... I need some bathrooms.
+
+200
+00:07:17,800 --> 00:07:18,603
+Bathrooms will go up here.
+
+201
+00:07:20,630 --> 00:07:21,130
+Yeah!
+
+202
+00:07:21,830 --> 00:07:23,180
+That's a pretty huge bathroom.
+
+203
+00:07:24,610 --> 00:07:26,082
+Yeah, uh, there's one... Oh, man.
+
+204
+00:07:26,970 --> 00:07:28,100
+This bathroom's way too big.
+
+205
+00:07:29,270 --> 00:07:41,360
+You know, just because I'm a cynical dick, I'm gonna put the staff room next to the toilets, because I'm just a jerk, I'm a bad boss, and you should feel bad working for me.
+
+206
+00:07:41,440 --> 00:07:42,511
+Grandpa, get out of the way!
+
+207
+00:07:43,460 --> 00:07:45,168
+I can't build this if you're standing on it!
+
+208
+00:07:47,580 --> 00:07:48,407
+Has he done any work?
+
+209
+00:07:49,840 --> 00:07:51,955
+He's just been running a marathon around this whole damn place.
+
+210
+00:07:52,680 --> 00:07:53,180
+Okay.
+
+211
+00:07:53,940 --> 00:07:54,566
+There's the sofa.
+
+212
+00:07:55,900 --> 00:07:56,439
+That's okay.
+
+213
+00:07:56,460 --> 00:07:58,579
+Got the staff room now in case somebody wants to chill out.
+
+214
+00:07:58,680 --> 00:07:59,569
+No, there's no trash.
+
+215
+00:08:00,600 --> 00:08:01,224
+Where's this guy going?
+
+216
+00:08:03,960 --> 00:08:05,871
+He's going to get a potion, I think, to the pharmacy?
+
+217
+00:08:07,420 --> 00:08:08,277
+Yeah, pay me my money.
+
+218
+00:08:08,440 --> 00:08:09,737
+I'm the goddamn hospital owner.
+
+219
+00:08:09,960 --> 00:08:11,660
+I'll inject you with this syringe I got.
+
+220
+00:08:11,700 --> 00:08:15,766
+We're going to cure our second patient.
+
+221
+00:08:18,730 --> 00:08:19,298
+Oh, yeah.
+
+222
+00:08:20,130 --> 00:08:20,630
+Okay.
+
+223
+00:08:21,470 --> 00:08:21,870
+How we doing?
+
+224
+00:08:21,870 --> 00:08:22,290
+How we doing?
+
+225
+00:08:22,290 --> 00:08:23,583
+We got our consistency?
+
+226
+00:08:24,250 --> 00:08:25,016
+What is this guy?
+
+227
+00:08:26,910 --> 00:08:27,541
+Oh my god!
+
+228
+00:08:28,090 --> 00:08:29,801
+Who let, like, Uncle Fester in here?
+
+229
+00:08:31,290 --> 00:08:33,102
+Well, I gotta get, like, a- He's a baby!
+
+230
+00:08:34,250 --> 00:08:35,112
+It's a baby!
+
+231
+00:08:37,940 --> 00:08:39,638
+This guy has a baby face.
+
+232
+00:08:39,800 --> 00:08:40,608
+That's his disease.
+
+233
+00:08:41,880 --> 00:08:47,738
+Uh, yeah, doctor, I, you know, I'm not sure if you can realize this or not, but I have a friggin' baby face.
+
+234
+00:08:48,560 --> 00:08:49,292
+How do you cure this?
+
+235
+00:08:49,740 --> 00:08:51,208
+This guy needs to go into, like, surgery.
+
+236
+00:08:53,500 --> 00:08:58,300
+Apparently, apparently the baby face disease is an epidemic in this city.
+
+237
+00:08:58,340 --> 00:08:58,913
+Look at this guy.
+
+238
+00:08:59,200 --> 00:09:00,205
+Except he's, like, blonde.
+
+239
+00:09:01,430 --> 00:09:02,370
+Oh, wait, no, I remember.
+
+240
+00:09:02,370 --> 00:09:03,521
+I gotta make an inflation station.
+
+241
+00:09:04,410 --> 00:09:04,910
+That rhymed.
+
+242
+00:09:04,970 --> 00:09:07,775
+Uh, clinics, inflation, there it is.
+
+243
+00:09:10,200 --> 00:09:11,220
+This will go down here.
+
+244
+00:09:11,240 --> 00:09:12,389
+There's no space over here.
+
+245
+00:09:13,680 --> 00:09:16,114
+But yeah, you can get this game right now on Good Old Games.
+
+246
+00:09:17,280 --> 00:09:18,088
+It's a doozy.
+
+247
+00:09:19,220 --> 00:09:20,228
+Let's go with this.
+
+248
+00:09:21,640 --> 00:09:22,349
+It's a doozy.
+
+249
+00:09:22,430 --> 00:09:24,930
+I believe... I don't want to say an incorrect amount of money.
+
+250
+00:09:24,990 --> 00:09:25,490
+I forget.
+
+251
+00:09:25,630 --> 00:09:26,604
+It's like less than $10.
+
+252
+00:09:27,030 --> 00:09:30,767
+It's like... I think it's like $6 or $7 for this game on GOG.com.
+
+253
+00:09:31,330 --> 00:09:32,730
+Theme Hospital is the name again.
+
+254
+00:09:32,750 --> 00:09:33,623
+You probably saw the title.
+
+255
+00:09:34,130 --> 00:09:35,126
+So, I mean, whatever.
+
+256
+00:09:35,410 --> 00:09:36,026
+Do we need another nurse?
+
+257
+00:09:36,190 --> 00:09:36,690
+I think we do.
+
+258
+00:09:37,240 --> 00:09:38,183
+Or does a doctor have to do this?
+
+259
+00:09:40,770 --> 00:09:41,286
+I'm not sure.
+
+260
+00:09:41,410 --> 00:09:43,260
+I'm sure the lady will yell at me once I find out what.
+
+261
+00:09:45,110 --> 00:09:46,066
+No, we got the invisible man.
+
+262
+00:09:46,270 --> 00:09:47,389
+He's like the invisible disease.
+
+263
+00:09:47,430 --> 00:09:48,396
+Alright, now I need another doctor.
+
+264
+00:09:49,120 --> 00:09:50,099
+Gotta hire another doctor.
+
+265
+00:09:50,160 --> 00:09:51,359
+How are my resources doing?
+
+266
+00:09:51,400 --> 00:09:51,760
+Pretty good.
+
+267
+00:09:51,760 --> 00:09:55,255
+Alright, I'm gonna find a good doctor.
+
+268
+00:09:56,500 --> 00:09:57,554
+Ex-quiz show host.
+
+269
+00:09:58,000 --> 00:09:59,512
+Rash and easily distracted.
+
+270
+00:10:00,480 --> 00:10:01,613
+Sings in a rock and roll band?
+
+271
+00:10:02,220 --> 00:10:02,818
+Absolutely.
+
+272
+00:10:02,900 --> 00:10:04,092
+You are the new hiree.
+
+273
+00:10:04,860 --> 00:10:07,131
+Now let's, like, take some of that air out of your face.
+
+274
+00:10:08,960 --> 00:10:09,701
+Oh!
+
+275
+00:10:16,350 --> 00:10:22,268
+Keep in mind, guys, that guy just paid me $850 to stick a needle in his face and blow his head up.
+
+276
+00:10:22,830 --> 00:10:24,478
+That probably was very painful.
+
+277
+00:10:26,830 --> 00:10:27,933
+Okay, okay, okay.
+
+278
+00:10:31,060 --> 00:10:37,738
+This guy... We have exhausted all of our diagnosis machines on this patient and we are still not sure what is wrong.
+
+279
+00:10:38,540 --> 00:10:39,579
+What shall we do with the patient?
+
+280
+00:10:39,640 --> 00:10:44,256
+There's a 72% chance that we have identified what type of invisibility the patient has.
+
+281
+00:10:45,320 --> 00:10:52,436
+Do I send him home, take a chance on a cure, or should I get him to wait while I build more diagnostic rooms?
+
+282
+00:10:54,100 --> 00:10:55,459
+That 72% is pretty high.
+
+283
+00:10:55,520 --> 00:10:56,988
+I'm going to go ahead and say go for it.
+
+284
+00:10:59,160 --> 00:10:59,660
+Go for it.
+
+285
+00:11:01,060 --> 00:11:01,725
+This is the guy, right?
+
+286
+00:11:03,880 --> 00:11:04,546
+Let's see if it works.
+
+287
+00:11:05,980 --> 00:11:08,600
+I got one of the best nurses in the city working for me, dude.
+
+288
+00:11:08,640 --> 00:11:09,163
+You'll be fine.
+
+289
+00:11:11,940 --> 00:11:12,440
+There you go.
+
+290
+00:11:12,440 --> 00:11:12,940
+Good as new.
+
+291
+00:11:13,560 --> 00:11:14,060
+Good as new.
+
+292
+00:11:16,650 --> 00:11:18,377
+And... Hey, it worked!
+
+293
+00:11:21,910 --> 00:11:22,484
+Thanks for the money.
+
+294
+00:11:22,730 --> 00:11:23,230
+VIP?
+
+295
+00:11:23,830 --> 00:11:27,909
+The mayor of... Crater... What?
+
+296
+00:11:28,230 --> 00:11:28,730
+He's dead!
+
+297
+00:11:30,780 --> 00:11:32,118
+You just killed your first patient!
+
+298
+00:11:32,240 --> 00:11:34,860
+No, it said there was a 72% chance that was... Wait, he's alive.
+
+299
+00:11:34,900 --> 00:11:37,754
+No, no, never mind.
+
+300
+00:11:38,980 --> 00:11:39,527
+See you later, death.
+
+301
+00:11:40,520 --> 00:11:42,475
+That was a 72% chance that it was gonna work.
+
+302
+00:11:43,140 --> 00:11:43,902
+I don't want to do that again.
+
+303
+00:11:46,270 --> 00:11:47,319
+This is an even less chance.
+
+304
+00:11:47,420 --> 00:11:47,977
+What the f- what?
+
+305
+00:11:48,060 --> 00:11:50,300
+Alright, hold on.
+
+306
+00:11:50,320 --> 00:11:51,500
+Let me get another diagnostic room.
+
+307
+00:11:51,520 --> 00:11:52,688
+Let's see if we can, like, make this right.
+
+308
+00:11:54,340 --> 00:11:54,840
+Ward.
+
+309
+00:11:55,660 --> 00:11:56,186
+Pharmacy.
+
+310
+00:11:57,320 --> 00:11:57,908
+Inflation.
+
+311
+00:11:58,090 --> 00:11:58,729
+Diagnostic.
+
+312
+00:11:58,770 --> 00:11:59,417
+Psychiatric.
+
+313
+00:12:00,570 --> 00:12:01,529
+Maybe it's, like, all in their head.
+
+314
+00:12:01,570 --> 00:12:03,565
+Hey, we're gonna get a ward up here.
+
+315
+00:12:04,150 --> 00:12:05,799
+Because maybe we gotta send these guys to the ward?
+
+316
+00:12:07,870 --> 00:12:08,600
+That was ridiculous.
+
+317
+00:12:08,600 --> 00:12:09,599
+I can't believe that guy died.
+
+318
+00:12:09,660 --> 00:12:10,879
+No, I can't go there.
+
+319
+00:12:10,960 --> 00:12:11,460
+Can't go there.
+
+320
+00:12:12,750 --> 00:12:16,983
+Where am I gonna put this goddamn... I did really pretty poor planning.
+
+321
+00:12:19,030 --> 00:12:21,164
+Um... It's gonna have to go, like, over here.
+
+322
+00:12:22,150 --> 00:12:22,530
+Damn it!
+
+323
+00:12:22,530 --> 00:12:23,610
+No, that's a terrible spot.
+
+324
+00:12:23,610 --> 00:12:24,439
+What about right here?
+
+325
+00:12:25,490 --> 00:12:26,472
+It'll be next to the reception desk.
+
+326
+00:12:30,020 --> 00:12:31,874
+Holy hell, that's a terrible spot for this.
+
+327
+00:12:32,760 --> 00:12:33,664
+Hey, welcome to the hospital!
+
+328
+00:12:37,520 --> 00:12:38,336
+Place more benches?
+
+329
+00:12:38,520 --> 00:12:41,607
+People are... being forced to stand up!
+
+330
+00:12:43,190 --> 00:12:44,735
+What is Mayor McCheese doing?
+
+331
+00:12:46,080 --> 00:12:47,307
+Is he like... Oh, shut up.
+
+332
+00:12:49,380 --> 00:12:49,880
+Shut up.
+
+333
+00:12:51,260 --> 00:12:51,811
+We're good.
+
+334
+00:12:52,260 --> 00:12:53,751
+Send the invisible guy over here.
+
+335
+00:12:55,040 --> 00:12:56,160
+Let's go... No, no, no.
+
+336
+00:12:56,160 --> 00:12:56,825
+I don't want to do that.
+
+337
+00:12:58,780 --> 00:12:59,933
+I need another nurse, right?
+
+338
+00:13:00,580 --> 00:13:01,080
+I do.
+
+339
+00:13:01,940 --> 00:13:02,448
+Oh, there she is.
+
+340
+00:13:03,200 --> 00:13:04,648
+But that means the nurse from over here just left.
+
+341
+00:13:06,660 --> 00:13:07,336
+Where's the nurse now?
+
+342
+00:13:07,480 --> 00:13:08,040
+I'll pay for it.
+
+343
+00:13:08,040 --> 00:13:08,676
+I'll pay for it.
+
+344
+00:13:08,860 --> 00:13:09,380
+I got the money.
+
+345
+00:13:09,380 --> 00:13:09,880
+Why not?
+
+346
+00:13:11,930 --> 00:13:13,169
+Need more benches, that's what she said?
+
+347
+00:13:13,210 --> 00:13:15,567
+Need a drink machine, too.
+
+348
+00:13:15,930 --> 00:13:16,459
+Dr. Pepper.
+
+349
+00:13:17,090 --> 00:13:19,717
+Gotta have like a Dr. Pepper machine, like right next to the doctor's office.
+
+350
+00:13:20,840 --> 00:13:22,030
+Look at how popular this thing are.
+
+351
+00:13:23,240 --> 00:13:24,214
+$20?!
+
+352
+00:13:24,660 --> 00:13:26,132
+Did you just see how much money that was?
+
+353
+00:13:27,080 --> 00:13:29,494
+That was 20 bucks for a Coke.
+
+354
+00:13:30,460 --> 00:13:30,960
+20 bucks.
+
+355
+00:13:32,210 --> 00:13:37,177
+I don't know what kind of weird, screwed up dimension these people are living in, where a soda is $20.
+
+356
+00:13:39,580 --> 00:13:42,009
+I'm a bad man for running this kind of organization.
+
+357
+00:13:44,720 --> 00:13:45,224
+Get out of here.
+
+358
+00:13:47,220 --> 00:13:47,720
+Okay.
+
+359
+00:13:48,240 --> 00:13:49,202
+Hall of Shame?
+
+360
+00:13:52,250 --> 00:13:53,569
+Did I just lose the game?
+
+361
+00:13:53,610 --> 00:14:00,123
+I... Did I... Did I lose the game?
+
+362
+00:14:03,990 --> 00:14:04,490
+What?
+
+363
+00:14:05,690 --> 00:14:06,480
+I would absolutely take that.
+
+364
+00:14:06,480 --> 00:14:07,201
+Thank you so much.
+
+365
+00:14:25,070 --> 00:14:25,570
+I did it.
+
+366
+00:14:25,990 --> 00:14:26,561
+I beat the level.
+
+367
+00:14:27,010 --> 00:14:27,679
+What do you know about that?
+
+368
+00:14:28,530 --> 00:14:30,818
+But anyways, guys, that's probably going to wrap up this episode.
+
+369
+00:14:31,380 --> 00:14:38,179
+If you want to see more Theme Hospital, I mean, I'm not sure how much of a series I'm going to do with this because it's pretty self-explanatory, but it's a very, very fun game.
+
+370
+00:14:38,580 --> 00:14:41,598
+Live Enlightened today, if you enjoyed it, then let me know.
+
+371
+00:14:41,980 --> 00:14:43,067
+And I'll see you guys all next time.
+
+372
+00:14:43,490 --> 00:14:44,469
+Take care, everybody.
+
+373
+00:14:44,530 --> 00:14:45,206
+See you all soon.
+
+374
+00:14:45,370 --> 00:14:46,693
+Inject the needle in his face.
+
+375
+00:14:49,880 --> 00:14:50,380
+you

@@ -1,0 +1,647 @@
+1
+00:00:05,180 --> 00:00:05,680
+Hey!
+
+2
+00:00:05,760 --> 00:00:06,634
+What is going on, everybody?
+
+3
+00:00:07,000 --> 00:00:10,088
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+4
+00:00:10,750 --> 00:00:14,240
+And tonight, I'm gonna be playing as the Soldier and a couple other things.
+
+5
+00:00:14,360 --> 00:00:16,007
+It's just random clips of TF2 in the background.
+
+6
+00:00:16,690 --> 00:00:17,581
+Playing TF2 again.
+
+7
+00:00:18,270 --> 00:00:18,770
+Yep.
+
+8
+00:00:18,970 --> 00:00:19,662
+It's been a couple months.
+
+9
+00:00:20,170 --> 00:00:21,629
+And then before that, it was a couple months.
+
+10
+00:00:21,730 --> 00:00:23,606
+And then before that, it was a couple months.
+
+11
+00:00:24,110 --> 00:00:28,679
+But I got back into the game recently because of this most recent update, the Gun Metal update.
+
+12
+00:00:29,160 --> 00:00:30,339
+And it's what we're going to talk about in this video.
+
+13
+00:00:30,420 --> 00:00:32,614
+We're also going to talk about some other stuff, too, in the end.
+
+14
+00:00:33,560 --> 00:00:36,738
+So this might be a little bit longer of a commentary than I typically do.
+
+15
+00:00:37,100 --> 00:00:38,296
+But let's talk about Gun Metal.
+
+16
+00:00:38,560 --> 00:00:39,075
+It just came out.
+
+17
+00:00:39,240 --> 00:00:40,311
+Brand new update yesterday.
+
+18
+00:00:41,200 --> 00:00:41,976
+I think it's really awesome.
+
+19
+00:00:42,160 --> 00:00:43,428
+There's a lot of great things about it.
+
+20
+00:00:43,670 --> 00:00:46,770
+I do have, like, one or two little reserves.
+
+21
+00:00:46,830 --> 00:00:49,886
+Well, not reserves, but there are just some things I wish they did differently.
+
+22
+00:00:50,710 --> 00:00:51,923
+First of all, four new maps.
+
+23
+00:00:52,530 --> 00:00:53,683
+That is something we are not used to.
+
+24
+00:00:54,350 --> 00:00:57,926
+Especially one map that Valve made that's not in a beta.
+
+25
+00:00:58,830 --> 00:01:00,002
+Why is this map not in beta?
+
+26
+00:01:00,810 --> 00:01:02,810
+And why are the other two maps still in beta?
+
+27
+00:01:02,830 --> 00:01:03,710
+You know what I mean?
+
+28
+00:01:03,730 --> 00:01:04,504
+Like, the Cactus Canyon.
+
+29
+00:01:04,870 --> 00:01:06,376
+The Cactus Canyon's still in beta.
+
+30
+00:01:07,580 --> 00:01:08,080
+Who made this?
+
+31
+00:01:09,230 --> 00:01:09,881
+Something's going on there.
+
+32
+00:01:10,370 --> 00:01:14,639
+I don't know, I'm not going to pretend to know the inside and outside of it, but it's a finished, done, Valve-made map.
+
+33
+00:01:15,260 --> 00:01:18,199
+It's called Powerhouse, and it's three control points.
+
+34
+00:01:18,420 --> 00:01:20,717
+The first time they've ever really done that, so that's pretty cool.
+
+35
+00:01:21,180 --> 00:01:25,820
+And also, there's a new map for each popular game mode, right?
+
+36
+00:01:25,920 --> 00:01:29,710
+You've got a new King of the Hill map, a new Payload map, and a new control point map.
+
+37
+00:01:29,870 --> 00:01:30,370
+Snowplow!
+
+38
+00:01:31,170 --> 00:01:33,626
+They came out with Snowplow, too, out of Left Field.
+
+39
+00:01:34,210 --> 00:01:35,503
+They just decided to release this.
+
+40
+00:01:36,130 --> 00:01:36,848
+That's so odd.
+
+41
+00:01:36,930 --> 00:01:39,730
+Like, I thought they didn't want to put Snowplow in this game.
+
+42
+00:01:39,750 --> 00:01:40,724
+There's a lot of questions.
+
+43
+00:01:41,150 --> 00:01:44,459
+There's a lot of questions to ask about this update.
+
+44
+00:01:44,780 --> 00:01:46,173
+And why they did certain things.
+
+45
+00:01:46,900 --> 00:01:50,388
+Because if Snowplow is now an official supported Valve map...
+
+46
+00:01:51,350 --> 00:01:53,809
+Why didn't they just make End of the Line the Smithmas update?
+
+47
+00:01:53,990 --> 00:01:55,608
+Why didn't they make those two coincide?
+
+48
+00:01:55,830 --> 00:02:00,730
+If they were just going to put it in the game anyways, they probably could have saved a lot of face by doing that.
+
+49
+00:02:00,810 --> 00:02:03,939
+And I don't know what the reasoning behind putting it in the game now is.
+
+50
+00:02:04,260 --> 00:02:08,518
+It just seems like, oh, by the way, I guess it's not so complicated after all.
+
+51
+00:02:09,040 --> 00:02:09,770
+You can play it.
+
+52
+00:02:10,440 --> 00:02:11,569
+Okay, thanks.
+
+53
+00:02:12,880 --> 00:02:14,556
+Whatever though, it's in the game now, and it's fun.
+
+54
+00:02:14,960 --> 00:02:15,610
+Snowplow is fun.
+
+55
+00:02:16,220 --> 00:02:19,209
+It might be different, it might be totally weird, but it's fun.
+
+56
+00:02:19,710 --> 00:02:22,288
+It's a gigantic map, it's a huge open playing field, whatever.
+
+57
+00:02:22,630 --> 00:02:25,508
+You might hate it, you might love it, it's in the game now, and it's official.
+
+58
+00:02:25,790 --> 00:02:33,199
+So there we go, we can move on from the maps, we can talk about the items, well not the items per se, the item skins, and how I feel about the contracts.
+
+59
+00:02:34,060 --> 00:02:35,515
+I really like the contracts.
+
+60
+00:02:36,040 --> 00:02:38,460
+The contracts are probably the coolest part of this entire update, really.
+
+61
+00:02:38,520 --> 00:02:39,433
+I love the contracts.
+
+62
+00:02:39,920 --> 00:02:40,590
+One problem, though.
+
+63
+00:02:41,200 --> 00:02:45,258
+After you do your two contracts, there's not a whole lot left to do for the update.
+
+64
+00:02:45,760 --> 00:02:47,715
+Because we only get two contracts a week.
+
+65
+00:02:48,320 --> 00:02:52,858
+And each one of these contracts takes like 25 minutes to do each one.
+
+66
+00:02:53,360 --> 00:02:55,458
+So you end up doing all your contracts... Oh, I can't wait!
+
+67
+00:02:55,680 --> 00:02:56,356
+Gonna play Spy!
+
+68
+00:02:56,520 --> 00:02:57,033
+Contract!
+
+69
+00:02:57,300 --> 00:02:58,698
+Let's let it take... I just did it.
+
+70
+00:02:58,880 --> 00:02:59,380
+It's over.
+
+71
+00:02:59,980 --> 00:03:00,529
+I got my item.
+
+72
+00:03:01,160 --> 00:03:02,486
+Okay, see you in seven days.
+
+73
+00:03:03,470 --> 00:03:06,767
+Now you contrast that to when Man vs. Machine came out.
+
+74
+00:03:07,330 --> 00:03:10,665
+Imagine if Valve only let us do one tour a week.
+
+75
+00:03:11,830 --> 00:03:13,025
+I would have lost my fucking mind.
+
+76
+00:03:13,470 --> 00:03:16,407
+Because when Man vs. Machine first came out, that's like all I wanted to do.
+
+77
+00:03:16,970 --> 00:03:18,806
+I just wanted to do tour after tour after tour.
+
+78
+00:03:19,230 --> 00:03:20,646
+Go to Valve, take my fucking money.
+
+79
+00:03:20,950 --> 00:03:22,249
+Take my $1 ticket.
+
+80
+00:03:22,310 --> 00:03:22,908
+I don't give a shit.
+
+81
+00:03:22,970 --> 00:03:23,470
+I want to play.
+
+82
+00:03:23,490 --> 00:03:24,249
+I want to do the update.
+
+83
+00:03:24,290 --> 00:03:25,842
+I want to get involved and I want to do it.
+
+84
+00:03:26,930 --> 00:03:42,720
+can't really do that in this update you spend six bucks and it's just dragged out over the next three months which if that's cool but in my personal opinion if you're gonna have two contracts a week those contracts should probably take a little bit more time to complete
+
+85
+00:03:43,540 --> 00:03:53,830
+And even if they don't want you to keep getting items, maybe they want to limit the amount of items people can get, then at least let us still be able to do contracts and level up that coin after we get our first two items.
+
+86
+00:03:54,050 --> 00:03:54,550
+I don't know.
+
+87
+00:03:54,670 --> 00:03:55,170
+We'll see.
+
+88
+00:03:55,350 --> 00:03:56,061
+This is very early.
+
+89
+00:03:56,610 --> 00:03:57,827
+It's a pretty interesting concept.
+
+90
+00:03:58,070 --> 00:03:59,666
+I just really want to see more of it.
+
+91
+00:04:00,010 --> 00:04:02,429
+I was starving to do more, not less.
+
+92
+00:04:02,510 --> 00:04:04,242
+And we're going to move on.
+
+93
+00:04:05,290 --> 00:04:09,668
+They did a bunch of balance changes in this update, a ton of them, and they're getting ready for competitive.
+
+94
+00:04:10,130 --> 00:04:12,327
+It's pretty obvious based around some of the changes they have.
+
+95
+00:04:12,670 --> 00:04:18,939
+And there are a bunch, there are a million changes, so I really don't want to go over them all, because that would take another, like, 15 straight minutes for me to talk about it.
+
+96
+00:04:19,300 --> 00:04:20,974
+But I will bring up two things in particular.
+
+97
+00:04:21,660 --> 00:04:23,147
+One, the big earner change.
+
+98
+00:04:23,850 --> 00:04:26,029
+There are now Spy Scouts that are gonna be all over the place.
+
+99
+00:04:26,190 --> 00:04:31,308
+I don't even wanna know what some of you comp-level guys that play Spy are gonna do with that item now.
+
+100
+00:04:31,870 --> 00:04:33,946
+And the other thing is what they did to Heavy.
+
+101
+00:04:34,530 --> 00:04:40,659
+They made the Natascha and the Brass Beast have a 20% damage mitigation while you have the gun spun down.
+
+102
+00:04:41,240 --> 00:04:45,819
+So, you can no longer insta-kill headshot a heavy that's overhealed anymore.
+
+103
+00:04:46,040 --> 00:04:46,380
+You can't.
+
+104
+00:04:46,380 --> 00:04:47,794
+You're gonna have to shoot the dude twice.
+
+105
+00:04:48,460 --> 00:04:49,357
+That's a huge deal.
+
+106
+00:04:49,500 --> 00:04:55,029
+I used to hate playing heavy, because you'd turn the corner and be a fucking sandbag and insta-die.
+
+107
+00:04:55,610 --> 00:04:59,990
+Now, as long as you have the overheal, you can at least react when you get that crit in the face.
+
+108
+00:05:00,050 --> 00:05:01,920
+You can try to move or get into cover or something.
+
+109
+00:05:01,980 --> 00:05:05,696
+You're not just going to be target practice for every sniper on the other team.
+
+110
+00:05:06,560 --> 00:05:12,020
+But besides those two things, I mean, everything else is really awesome and cool, I just, it's so overwhelming.
+
+111
+00:05:12,140 --> 00:05:14,576
+When they do, Valve likes to do this thing, right?
+
+112
+00:05:15,260 --> 00:05:21,149
+Where instead of giving one or two balance changes every couple weeks or something like that, or every week they do like a tweak,
+
+113
+00:05:21,630 --> 00:05:25,625
+They give us this giant dump list of fucking like 500 changes.
+
+114
+00:05:26,950 --> 00:05:28,769
+And it's like, alright, here you go.
+
+115
+00:05:28,870 --> 00:05:33,630
+Here's every change we've wanted to make to Team Fortress 2 over the last like three years.
+
+116
+00:05:33,750 --> 00:05:36,078
+Okay, guys, take it and go tell us what you think.
+
+117
+00:05:36,680 --> 00:05:37,894
+it's a little overwhelming sometimes.
+
+118
+00:05:38,360 --> 00:05:48,699
+So, I'm doing it, I'm taking it as much as everybody else is, and I'm trying to get as much information as I can to myself, so when competitive rolls around, maybe I'll start playing competitive, matchmaking, of course I will.
+
+119
+00:05:49,460 --> 00:05:51,495
+I've been looking for reasons to get back into this game.
+
+120
+00:05:52,260 --> 00:05:57,738
+And with competitive looming and the recent contract stuff, I have reasons to play.
+
+121
+00:05:58,220 --> 00:06:00,155
+That's been the big deal for me in Team Fortress 2.
+
+122
+00:06:00,880 --> 00:06:02,914
+I haven't had reasons to want to play.
+
+123
+00:06:03,740 --> 00:06:04,874
+I don't know how they're gonna flesh out.
+
+124
+00:06:05,320 --> 00:06:06,427
+We'll just have to wait and see.
+
+125
+00:06:07,010 --> 00:06:11,468
+But that's gonna wrap up the update portion of the video and my thoughts and all that jazz.
+
+126
+00:06:12,030 --> 00:06:13,685
+Now we're gonna talk about a life update.
+
+127
+00:06:14,170 --> 00:06:17,688
+So the next, like, two or three minutes is gonna be me talking about a life update.
+
+128
+00:06:18,150 --> 00:06:19,000
+How exciting!
+
+129
+00:06:19,770 --> 00:06:21,069
+So what's this big life update?
+
+130
+00:06:21,150 --> 00:06:21,789
+What's happening here?
+
+131
+00:06:21,810 --> 00:06:23,169
+What do you mean, oh, there's a life update?
+
+132
+00:06:23,210 --> 00:06:24,269
+Would you stub your toe again?
+
+133
+00:06:24,310 --> 00:06:24,829
+No.
+
+134
+00:06:24,850 --> 00:06:27,446
+Uh, I bought a place, and I'm moving.
+
+135
+00:06:28,150 --> 00:06:35,960
+In the last couple of months, at least the last, like, two or three months, has been extremely hectic trying to juggle everything that's going on.
+
+136
+00:06:36,060 --> 00:06:41,918
+Getting financing for this place, finding it in the first place, and moving everything in, because it's empty.
+
+137
+00:06:42,560 --> 00:07:07,339
+and it's been taking a rack on my brain it hasn't been all that smooth of an experience but it really never is is it anytime you move out of a place you buy something new it's just you all the you have in your old house and all the stuff you have to bring to the new one are you gonna get new furniture are you gonna buy a new fridge are you tearing up a couple floors are you painting walls it what what is the place on fire right now is the place on fire right now
+
+138
+00:07:08,080 --> 00:07:08,580
+I don't know.
+
+139
+00:07:08,580 --> 00:07:09,080
+I'm not there.
+
+140
+00:07:09,460 --> 00:07:15,109
+There is no discernible way for me to say or not say the place is or is not on fire right now.
+
+141
+00:07:15,910 --> 00:07:26,200
+These are the things that go through my head when I'm sitting here, not at the place, because I obviously haven't moved in yet, but you just, you just, you stress out over random shit that you don't need to stress out over.
+
+142
+00:07:26,620 --> 00:07:27,457
+You just gotta take it slow.
+
+143
+00:07:27,600 --> 00:07:30,216
+I gotta, everybody I've talked to has said, anytime you buy a place,
+
+144
+00:07:30,800 --> 00:07:31,853
+Do one thing at a time.
+
+145
+00:07:32,380 --> 00:07:36,080
+You don't gotta go bring a cot in and live there immediately.
+
+146
+00:07:36,120 --> 00:07:39,509
+You just get things situated, get ready, and then live, baby.
+
+147
+00:07:40,090 --> 00:07:40,590
+Live.
+
+148
+00:07:41,310 --> 00:07:49,589
+And we transition, talking about how I'm moving, into the fact that now I want to stream pretty much every single day.
+
+149
+00:07:50,110 --> 00:07:57,539
+Once I actually get all moved in somewhere in the middle of August, I want to stream at least four or five times a week.
+
+150
+00:07:58,400 --> 00:08:06,990
+This is something that I've wanted to do for a long time, but I've never been able to get my ducks in a row and my brain and my body in the right position to be able to do this thing.
+
+151
+00:08:07,130 --> 00:08:09,447
+And it's, I love the idea of streaming.
+
+152
+00:08:09,930 --> 00:08:13,488
+I love just hanging out and playing games with whoever shows up, whatever game I happen to be playing.
+
+153
+00:08:13,970 --> 00:08:15,237
+It's something that I really want to do.
+
+154
+00:08:15,740 --> 00:08:22,439
+And I'm going to try it at my fullest ability the second that I moved into this place and everything's ready to go.
+
+155
+00:08:22,980 --> 00:08:27,797
+So this is like update video and hey, I'm moving and stream announcement video all in one.
+
+156
+00:08:28,640 --> 00:08:29,468
+So, that's going to wrap it up.
+
+157
+00:08:29,730 --> 00:08:30,545
+Take care, everybody.
+
+158
+00:08:30,850 --> 00:08:31,406
+See you all soon.
+
+159
+00:08:31,530 --> 00:08:33,406
+Enjoy the new Team Fortress 2 update.
+
+160
+00:08:33,930 --> 00:08:34,788
+It's going to be so much fun.
+
+161
+00:08:34,890 --> 00:08:35,390
+I can't wait.
+
+162
+00:08:35,390 --> 00:08:37,352
+Now, this is the part of the video where it goes...

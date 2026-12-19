@@ -1,0 +1,467 @@
+1
+00:00:08,840 --> 00:00:10,035
+Hey, what is going on everybody?
+
+2
+00:00:10,420 --> 00:00:14,380
+Jirba here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,460 --> 00:00:23,219
+And tonight, I'm going to be playing as the... So, what I want to talk about in this video is a couple of important things.
+
+4
+00:00:23,840 --> 00:00:25,426
+The first one is going to talk about Team Fortress 2.
+
+5
+00:00:26,410 --> 00:00:29,010
+And the second thing is going to talk about a new computer I'm getting.
+
+6
+00:00:29,070 --> 00:00:31,290
+And I'm wicked excited because I'm building a new computer.
+
+7
+00:00:31,290 --> 00:00:32,306
+We're going to talk about the patch.
+
+8
+00:00:32,550 --> 00:00:33,767
+We're going to talk about, like, the service.
+
+9
+00:00:33,970 --> 00:00:35,287
+We're going to talk about how much I can use the internet.
+
+10
+00:00:35,550 --> 00:00:37,109
+And if you can't tell, I've already had a few cups of coffee.
+
+11
+00:00:37,190 --> 00:00:40,146
+And this is going to kind of be like a coffee commentary in a little bit of a sense.
+
+12
+00:00:40,790 --> 00:00:42,679
+Where, you know, I'm just talking about nothing.
+
+13
+00:00:42,780 --> 00:00:43,678
+Talking about, you know, whatever.
+
+14
+00:00:43,780 --> 00:00:44,514
+We're going to talk about this.
+
+15
+00:00:44,860 --> 00:00:50,897
+So, the first thing, TF2 is... We're going to slow it down a little bit and get kind of serious.
+
+16
+00:00:51,800 --> 00:01:04,349
+TF2 hasn't really had anything going on in a long time, and I really, truly hope, I have incredibly high hopes for not only the Halloween update coming out soon here, but the Christmas update.
+
+17
+00:01:05,030 --> 00:01:11,459
+Because if the Christmas update comes along, or the Halloween update comes along, and nothing really is added to the game...
+
+18
+00:01:12,400 --> 00:01:13,518
+That's gonna be pretty sad.
+
+19
+00:01:13,620 --> 00:01:18,510
+That's gonna be a sad day for the core community in Team Fortress 2.
+
+20
+00:01:18,670 --> 00:01:20,408
+But I highly doubt that's gonna happen.
+
+21
+00:01:20,550 --> 00:01:24,089
+I really don't think we're gonna get that overlooked by Valve.
+
+22
+00:01:24,230 --> 00:01:25,074
+But the thing is...
+
+23
+00:01:26,320 --> 00:01:42,499
+Valve, at the moment, has so many things they're working on, so many projects, so many secret things they don't want anybody to know about, potential new games, they're getting into the hardware market with the Steam machine, SteamOS, they're doing a ton of stuff right now.
+
+24
+00:01:43,420 --> 00:01:45,046
+And I guess the question at hand is...
+
+25
+00:01:46,230 --> 00:01:50,269
+Is Team Fortress 2 just like an afterthought for them at this point?
+
+26
+00:01:50,470 --> 00:01:56,750
+Is Team Fortress 2 Valve's grandmother that they only see every so often?
+
+27
+00:01:56,870 --> 00:02:00,248
+All of us have grandparents that we see every so often.
+
+28
+00:02:00,650 --> 00:02:05,970
+We love them, we respect them, but we don't, you know, we have our things that we're doing on a day-to-day basis.
+
+29
+00:02:06,030 --> 00:02:13,709
+You know, we don't go see Grandma every day, but when we do see her, she's gonna plant this big wet kiss on our face, and we're gonna be like, ah,
+
+30
+00:02:13,950 --> 00:02:14,507
+Hi, Grandma.
+
+31
+00:02:14,590 --> 00:02:15,458
+Yeah, it's good to see you.
+
+32
+00:02:15,660 --> 00:02:16,431
+God, like, I love you.
+
+33
+00:02:17,120 --> 00:02:19,559
+And she's always like, oh, it's such a great thing to see you.
+
+34
+00:02:19,660 --> 00:02:20,836
+How is your school going?
+
+35
+00:02:21,100 --> 00:02:22,718
+Oh, how are you, dear?
+
+36
+00:02:22,860 --> 00:02:24,193
+Please tell me everything.
+
+37
+00:02:24,940 --> 00:02:29,477
+Like, are we Valve's, like, overzealous grandmother?
+
+38
+00:02:30,340 --> 00:02:31,649
+Is that what we're turning into?
+
+39
+00:02:31,750 --> 00:02:37,290
+Because, you know, Valve loves the TF2 community, but I feel like they're just like, hi, TF2, how you doing?
+
+40
+00:02:37,350 --> 00:02:38,201
+Here's, like, a few hats.
+
+41
+00:02:38,870 --> 00:02:39,687
+Okay, we gotta go now.
+
+42
+00:02:39,810 --> 00:02:40,947
+We gotta go, like, back to work.
+
+43
+00:02:41,150 --> 00:02:42,443
+We'll talk to you later, Grandma.
+
+44
+00:02:43,110 --> 00:02:45,248
+And Grandma always gets really sad when you leave.
+
+45
+00:02:45,550 --> 00:02:48,709
+Like, when you leave your grandparents' house, they always get really sad that you leave.
+
+46
+00:02:48,890 --> 00:02:52,440
+And when Valve gives us something, and then they just leave, we get really sad.
+
+47
+00:02:52,520 --> 00:02:55,619
+You know, it's, oh, please come back and visit me soon, Valve.
+
+48
+00:02:55,820 --> 00:02:56,320
+I love you.
+
+49
+00:02:56,460 --> 00:02:57,726
+I'm your grandmother.
+
+50
+00:02:58,410 --> 00:03:00,497
+I'm your grandmother for Christ's sake!
+
+51
+00:03:01,440 --> 00:03:03,458
+And I feel like that's the road we're going down.
+
+52
+00:03:03,680 --> 00:03:05,379
+And Valve doesn't really give a shit.
+
+53
+00:03:05,500 --> 00:03:06,410
+And they're just like, you know what?
+
+54
+00:03:07,340 --> 00:03:07,956
+Just deal with it.
+
+55
+00:03:08,100 --> 00:03:12,430
+Open up the fucking community workshop and have them make items for themselves.
+
+56
+00:03:12,530 --> 00:03:14,485
+And I really, I said this a long time ago.
+
+57
+00:03:15,190 --> 00:03:16,083
+And I hope it does happen.
+
+58
+00:03:16,610 --> 00:03:19,388
+That Valve turns this game over to the community.
+
+59
+00:03:19,730 --> 00:03:21,049
+So we can make our own shit.
+
+60
+00:03:21,150 --> 00:03:22,308
+We can decide what goes in.
+
+61
+00:03:22,430 --> 00:03:23,789
+We can decide what doesn't go in.
+
+62
+00:03:23,890 --> 00:03:24,726
+We can take it over.
+
+63
+00:03:24,910 --> 00:03:26,276
+I want that to happen because...
+
+64
+00:03:27,200 --> 00:03:49,590
+when you're an old grandmother there's tons of other old grandmothers just like you that'll come over your house and play bridge or play cards or something like we can do that so if all y'all ever want to play bridge as an old grandmother like you know I'm I'm down you know that now but regardless of that I really truly do have high hopes like I said in the beginning I have high hopes that they'll give us some cool stuff for Halloween and for Christmas
+
+65
+00:03:50,570 --> 00:03:56,008
+I really don't want to be the old grandma that's nagging them all the time, but we really do need some new content in TF2.
+
+66
+00:03:56,710 --> 00:04:10,320
+It's been long overdue, and I'm not talking about content that has already been here, and Valve just decided to release it, like the CP Process map, and the other stand-in, those already existed for a long time, and Valve just was like, you know what?
+
+67
+00:04:10,780 --> 00:04:11,280
+Stamp.
+
+68
+00:04:11,620 --> 00:04:12,766
+This is now a map.
+
+69
+00:04:13,650 --> 00:04:16,088
+And this is by no means an attack on Valve.
+
+70
+00:04:16,370 --> 00:04:17,889
+Valve is my favorite gaming company.
+
+71
+00:04:18,010 --> 00:04:19,729
+I love everything they ever do.
+
+72
+00:04:19,850 --> 00:04:20,869
+They've been so good to us.
+
+73
+00:04:20,950 --> 00:04:27,128
+They've supported this game for free for so long, and that's truly something that a game company never does.
+
+74
+00:04:27,750 --> 00:04:31,880
+But it's very evident that TF2 is not their top priority right now.
+
+75
+00:04:32,040 --> 00:04:35,139
+It's not even in the top three for priority lists.
+
+76
+00:04:35,240 --> 00:04:37,596
+They're working on so many things right now as a company,
+
+77
+00:04:38,200 --> 00:04:41,817
+TF2 is kind of on the back burner, and that's completely understandable.
+
+78
+00:04:42,380 --> 00:04:46,100
+And I guess we'll just see what happens in the coming months and the coming years.
+
+79
+00:04:46,160 --> 00:04:48,037
+We'll see where this game goes.
+
+80
+00:04:48,360 --> 00:04:48,860
+Nobody knows.
+
+81
+00:04:49,660 --> 00:04:51,539
+But we'll move away from that.
+
+82
+00:04:51,600 --> 00:04:54,416
+We're going to talk now about my new computer that I'm working on.
+
+83
+00:04:55,040 --> 00:04:56,154
+It's going to be a beast.
+
+84
+00:04:56,620 --> 00:05:01,278
+For those of you that are computer junkies like me, this thing is going to be an absolute mammoth machine.
+
+85
+00:05:01,820 --> 00:05:02,713
+Chrono Trigger reference.
+
+86
+00:05:03,200 --> 00:05:03,929
+It's going to be insane.
+
+87
+00:05:04,780 --> 00:05:05,898
+I'm going to make it an i7.
+
+88
+00:05:06,020 --> 00:05:07,209
+I'm going to get the 7-core i7.
+
+89
+00:05:08,660 --> 00:05:11,358
+They don't even make those, but I'm going to make them make it for me.
+
+90
+00:05:11,720 --> 00:05:12,803
+No, I'm getting the i7-4930K.
+
+91
+00:05:15,230 --> 00:05:19,008
+which is their new six-core processor for video rendering, video editing.
+
+92
+00:05:19,450 --> 00:05:21,586
+It should make things a lot more smoother than it is now.
+
+93
+00:05:22,130 --> 00:05:23,561
+Also going to be getting a GTX 780.
+
+94
+00:05:24,830 --> 00:05:35,270
+I was going to get a Titan, but looking at the benchmarks between the Titan and the 780, it seems like it's not really that huge of a deal to spend like an extra like 600 bucks or whatever it is.
+
+95
+00:05:35,470 --> 00:05:36,640
+A Titan's like $1,000, isn't it?
+
+96
+00:05:37,770 --> 00:05:38,644
+That's a little too much for me.
+
+97
+00:05:39,030 --> 00:05:40,103
+I can't spend that much money.
+
+98
+00:05:40,690 --> 00:05:42,110
+But it's also going to have all solid state.
+
+99
+00:05:42,110 --> 00:05:44,520
+I'm going to make sure I don't have any moving parts in there.
+
+100
+00:05:44,640 --> 00:05:49,739
+I want all solid state drives for keeping video footage, for editing video footage.
+
+101
+00:05:50,040 --> 00:05:52,639
+It's going to be a machine worth talking about.
+
+102
+00:05:52,720 --> 00:06:04,190
+And I promise, the day this thing comes in, the day that I get it all custom built and it's all here on the shelf, I will make a vlog showcasing it, go over the specs again, and that sort of thing.
+
+103
+00:06:04,270 --> 00:06:05,034
+But...
+
+104
+00:06:06,080 --> 00:06:07,136
+Uh, that's gonna wrap up the video.
+
+105
+00:06:07,440 --> 00:06:08,840
+That's just all I really wanted to talk about.
+
+106
+00:06:08,860 --> 00:06:14,377
+I'm gonna go off on like kind of a coffee-caffeine-induced rant about the Team Fortress 2 state of the game.
+
+107
+00:06:15,180 --> 00:06:16,538
+And please, let me know your thoughts, guys.
+
+108
+00:06:16,660 --> 00:06:17,979
+Let me know what you have to say about this.
+
+109
+00:06:18,060 --> 00:06:19,052
+Let me know how you feel.
+
+110
+00:06:19,680 --> 00:06:21,316
+I always like to hear about what you guys have to say.
+
+111
+00:06:21,780 --> 00:06:24,856
+Keep it simple, keep it respectful, and keep it clean.
+
+112
+00:06:25,540 --> 00:06:26,795
+Like a boxer's fight.
+
+113
+00:06:27,220 --> 00:06:28,400
+Anyways, guys, thank you so much for watching.
+
+114
+00:06:28,420 --> 00:06:29,034
+Really do appreciate it.
+
+115
+00:06:29,320 --> 00:06:30,399
+And I'll see you guys all next time.
+
+116
+00:06:30,440 --> 00:06:32,355
+And of course, you know what to do.
+
+117
+00:06:33,080 --> 00:06:33,921
+Take care, everybody.

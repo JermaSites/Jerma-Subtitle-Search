@@ -1,0 +1,311 @@
+1
+00:00:08,720 --> 00:00:09,995
+Hey, what is going on everybody?
+
+2
+00:00:10,460 --> 00:00:14,057
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,760 --> 00:00:21,549
+And tonight, I'm going to be playing as the Huntsman Sniper with the Huntsman, the Jurati, and the Bushwhacker.
+
+4
+00:00:22,210 --> 00:00:24,827
+So before the video gets started, I want to make this pretty clear.
+
+5
+00:00:25,210 --> 00:00:27,327
+My backpack giveaway is officially over.
+
+6
+00:00:27,750 --> 00:00:29,666
+I have all the people selected, all the people that have been picked.
+
+7
+00:00:30,150 --> 00:00:35,640
+And if you have not responded to my YouTube PM yet, please go and check right now.
+
+8
+00:00:35,740 --> 00:00:40,899
+Your YouTube PM is your inbox, and it's private message or personal message, I think, actually, is what it is under.
+
+9
+00:00:41,260 --> 00:00:43,968
+But if you have not responded to me, I'm going to have to re-roll you again.
+
+10
+00:00:44,470 --> 00:00:53,248
+So just keep your eyes, all of you guys, on your YouTube private messages within the next day or two, because I might have to re-roll another one, maybe two people.
+
+11
+00:00:54,190 --> 00:00:59,429
+Also, I want to bring up something about YouTube and how things are changing around here on the site.
+
+12
+00:00:59,770 --> 00:01:01,229
+And it can be pretty frustrating.
+
+13
+00:01:01,270 --> 00:01:06,879
+I know, guys, a lot of us are in the experimental phase with this new homepage and channel designs and all that stuff.
+
+14
+00:01:07,400 --> 00:01:12,800
+And I want to ask you guys, first off the bat, have you guys been even seeing a lot of my videos in your subscription feed?
+
+15
+00:01:12,840 --> 00:01:18,129
+And if you have not, then I do apologize about that, but there is really nothing I can do about that at this point.
+
+16
+00:01:18,530 --> 00:01:21,847
+And the only thing you can really do to make sure you do not miss any of my videos
+
+17
+00:01:22,390 --> 00:01:37,800
+is really just go to my channel page, and the same thing can be said if you have other subscriptions that you enjoy, just head to their channel page, because until we get through this YouTube experimental phase like they do sometimes, it's really the only way to see new content if you're not getting videos in your feed.
+
+18
+00:01:38,580 --> 00:01:45,299
+Also, another way to do it is if you just check the description of this video, there's gonna be two links there to my last two recent uploads.
+
+19
+00:01:45,600 --> 00:01:51,449
+So that is another way, that's gonna be there for every single video, so that's another way you can check and see if you've missed an upload.
+
+20
+00:01:52,230 --> 00:01:53,529
+But we will get off of that topic now.
+
+21
+00:01:53,610 --> 00:01:58,779
+Just wanted to throw that out there and tell you guys that we're all in this together with YouTube's crazy changes that they do.
+
+22
+00:01:59,300 --> 00:02:01,217
+And we will see how it goes from here.
+
+23
+00:02:01,600 --> 00:02:04,898
+But now let's talk about the video, talk about the topic at hand.
+
+24
+00:02:05,260 --> 00:02:06,760
+And it's going to have to do with the Huntsman Sniper.
+
+25
+00:02:06,780 --> 00:02:13,089
+It's going to have to do with how to go against a Huntsman Sniper and how to avoid getting hit in the face by a Huntsman Sniper.
+
+26
+00:02:13,490 --> 00:02:15,490
+And it's being unpredictable.
+
+27
+00:02:15,530 --> 00:02:16,644
+It's unpredictability.
+
+28
+00:02:17,070 --> 00:02:18,948
+That's not even a word, but I'm going to make it up right now.
+
+29
+00:02:19,110 --> 00:02:21,605
+Unpredictability is the topic of this video.
+
+30
+00:02:22,550 --> 00:02:30,140
+And more so a general tip for Team Fortress 2, it's never stand still or never move in a straight line.
+
+31
+00:02:30,480 --> 00:02:36,939
+Those are the two most important things to not get your head blown off by any of the projectile classes in this game.
+
+32
+00:02:37,340 --> 00:02:47,319
+I'm talking about Soldier, I'm talking about Demoman, Huntsman Sniper, Medic with the syringe gun, anybody that has a projectile, a living, breathing projectile in the server,
+
+33
+00:02:47,960 --> 00:02:51,636
+is banking on the fact that they can predict where you are going to go.
+
+34
+00:02:52,420 --> 00:02:54,949
+And if they are correct, you're dead.
+
+35
+00:02:55,390 --> 00:02:56,629
+And that's the way it goes.
+
+36
+00:02:56,690 --> 00:03:07,360
+So trying to fight other classes that have projectiles, especially the Huntsman, is really the whole fight you're going to have in this game, especially going up against people that know what they're doing.
+
+37
+00:03:07,840 --> 00:03:11,660
+So number one, most important, this is the most important thing, do not stand still.
+
+38
+00:03:11,720 --> 00:03:14,156
+I mentioned it earlier, we're going to talk about specifics here.
+
+39
+00:03:14,760 --> 00:03:16,435
+If you stand still in this game,
+
+40
+00:03:16,980 --> 00:03:21,818
+In a fight, let's say you're in, like, the middle of, like, Badwater, and there's the carts turning the corner, and there's a bunch of crap going on.
+
+41
+00:03:22,300 --> 00:03:26,969
+If you stand still for more than, like, three seconds, you're probably going to die.
+
+42
+00:03:27,270 --> 00:03:35,929
+You're gonna get headshot from a sniper, you're gonna get backstabbed by a spy, you're just free meat for a spy, you're gonna get a projectile coming over the corner, you're gonna get a Demoman hitting you in the face.
+
+43
+00:03:36,390 --> 00:03:38,207
+If you stand still, you're dead.
+
+44
+00:03:38,510 --> 00:03:43,828
+So make sure, if you, let's say, unless you're, like, answering a phone call from somebody, or you're, like, typing to somebody,
+
+45
+00:03:44,390 --> 00:03:45,485
+Try not to stand still.
+
+46
+00:03:45,850 --> 00:03:49,418
+It's gonna be detrimental to your health if you stand still.
+
+47
+00:03:50,220 --> 00:03:53,456
+So secondly, let's talk about something else that's very, very important.
+
+48
+00:03:54,220 --> 00:04:00,629
+And that is being unpredictable and going from point A to point B. How do you fool somebody so you don't just walk right into a rocket?
+
+49
+00:04:01,010 --> 00:04:02,245
+Because guys, something you gotta remember.
+
+50
+00:04:02,710 --> 00:04:04,546
+This game's been out for a very, very long time.
+
+51
+00:04:04,970 --> 00:04:17,940
+So if you are new to the game or you're not good at the game or you're trying to get better at it, there are people that have been playing since 2007 that know every calculation of how fast you're going and how fast their weapon moves to be able to destroy you.
+
+52
+00:04:18,400 --> 00:04:19,787
+So how you go about doing this
+
+53
+00:04:20,330 --> 00:04:24,188
+is actually quite simple, and it has to do with the A and the D key.
+
+54
+00:04:24,570 --> 00:04:33,329
+Your A-D key, not W, not S, A and D. So what happens here is, let's say you're up in a fight against a soldier, and you're looking straight at him, and he's shooting at you.
+
+55
+00:04:33,890 --> 00:04:36,025
+If you walk straight at him, you're dead.
+
+56
+00:04:36,690 --> 00:04:40,588
+If you hold down A, he's gonna try and shoot over where you're moving.
+
+57
+00:04:40,990 --> 00:04:46,508
+Right when you think he's gonna shoot, hold down D instead and he's going to completely miss you.
+
+58
+00:04:46,970 --> 00:05:03,020
+That's the one thing about projectiles, you can miss by a lot and potentially do no damage to your target, especially with something like the syringe gun or something like the Huntsman, especially the Huntsman, because it takes a few seconds for a Huntsman sniper to get another shot ready.
+
+59
+00:05:03,340 --> 00:05:06,037
+So when they cock back their arms like that and they slow down,
+
+60
+00:05:06,580 --> 00:05:07,495
+You need to be ready to move.
+
+61
+00:05:07,840 --> 00:05:10,697
+You can't be moving in the same spot because they will predict where you're going.
+
+62
+00:05:11,140 --> 00:05:17,850
+And just kind of slightly hitting the A, D, D, A, D. Try to make them think that you're going one direction when you really are not going to go that way.
+
+63
+00:05:17,890 --> 00:05:19,242
+You're going to go the other direction.
+
+64
+00:05:20,070 --> 00:05:26,549
+Now, this does not mean that every single encounter you get into, you should be mashing A and D as hard as you can, as fast as you can.
+
+65
+00:05:26,990 --> 00:05:28,049
+You probably shouldn't do that.
+
+66
+00:05:28,090 --> 00:05:29,520
+You'd look pretty weird if you did.
+
+67
+00:05:29,560 --> 00:05:32,660
+It would look like your computer's glitching out, so don't do that.
+
+68
+00:05:32,700 --> 00:05:40,220
+But the purpose of this video is to get you into the thought process of playing mind tricks on people, and it doesn't happen overnight.
+
+69
+00:05:40,400 --> 00:05:42,719
+These are things that take a while to learn.
+
+70
+00:05:42,820 --> 00:05:48,428
+I mentioned earlier that a lot of people have been playing Team Fortress 2 for almost five or six years.
+
+71
+00:05:49,450 --> 00:05:52,688
+I still learn stuff about this game and I've been playing since the beta.
+
+72
+00:05:53,050 --> 00:05:58,450
+So every day when I play Team Fortress, I figure something else out that I didn't know before.
+
+73
+00:05:58,510 --> 00:06:01,258
+And it's all about trial and error and just learning, guys.
+
+74
+00:06:02,140 --> 00:06:03,855
+So that's going to wrap up the video.
+
+75
+00:06:04,460 --> 00:06:05,619
+Thank you all so much for watching.
+
+76
+00:06:05,660 --> 00:06:06,554
+I really do appreciate it.
+
+77
+00:06:06,960 --> 00:06:08,319
+And I'll see you guys all next time.
+
+78
+00:06:08,380 --> 00:06:10,703
+And of course, take care, everybody.

@@ -1,0 +1,407 @@
+1
+00:00:09,250 --> 00:00:10,486
+Hey, what is going on, everybody?
+
+2
+00:00:10,810 --> 00:00:14,287
+Drew Maher with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,010 --> 00:00:20,490
+And tonight, I'm going to be playing as the Scout in the first clip, and then the Demoman in the second one.
+
+4
+00:00:20,530 --> 00:00:22,840
+I actually don't remember the loadout.
+
+5
+00:00:22,900 --> 00:00:26,159
+I think it's the Scattergun, the Mad Milk, and I don't remember the melee, so...
+
+6
+00:00:26,360 --> 00:00:26,920
+I apologize.
+
+7
+00:00:26,920 --> 00:00:31,100
+What I'm probably going to end up doing from now on is just showing the screen, the loadout screen.
+
+8
+00:00:31,160 --> 00:00:35,889
+And, you know, just to save myself an extra three or four seconds from saying it.
+
+9
+00:00:36,350 --> 00:00:39,509
+But anyways, I was playing with Boo and Etalyx in this gameplay.
+
+10
+00:00:39,730 --> 00:00:42,147
+AgniOP, that's Boo, just shooting me in the face.
+
+11
+00:00:42,590 --> 00:00:48,209
+And this is going to be just a kind of casual laid-back commentary, not going to be too focused on one particular topic.
+
+12
+00:00:48,470 --> 00:00:51,219
+But there are a couple things that I do want to talk about in this video.
+
+13
+00:00:51,680 --> 00:00:52,452
+And the first being this.
+
+14
+00:00:53,000 --> 00:00:56,320
+The Steam Pipe is coming out today, I believe.
+
+15
+00:00:56,340 --> 00:00:56,680
+What's today?
+
+16
+00:00:56,680 --> 00:00:57,180
+April 30th?
+
+17
+00:00:58,420 --> 00:00:58,920
+April 30th, yes.
+
+18
+00:00:59,680 --> 00:01:00,980
+Today, Steam Pipe is coming out.
+
+19
+00:01:00,980 --> 00:01:04,738
+If you don't know what this is, I'm going to give you guys sort of a heads up on this.
+
+20
+00:01:05,100 --> 00:01:09,060
+It's Steam's new file management system, apparently.
+
+21
+00:01:09,100 --> 00:01:10,890
+And it's coming to Team Fortress 2 today.
+
+22
+00:01:10,950 --> 00:01:15,568
+And what it's going to do, don't freak out, don't worry, it's just going to make TF2 load faster.
+
+23
+00:01:15,970 --> 00:01:17,464
+It's going to make maps load faster.
+
+24
+00:01:18,150 --> 00:01:21,487
+Everything's just going to be a little bit less buggy when it comes to file management now.
+
+25
+00:01:21,970 --> 00:01:23,424
+But you're going to lose...
+
+26
+00:01:24,090 --> 00:01:30,539
+all your custom HUDs, all your custom maps, all the stuff that you load into, like, your custom folder, you're gonna have to do it again.
+
+27
+00:01:31,360 --> 00:01:42,510
+Well, the custom maps, I think, are already taken care of, it's just they're moving a bunch of folders and they're changing a bunch of directories and stuff like that, but I'm gonna leave a link in the description for you to go check out the FAQ for this whole thing.
+
+28
+00:01:42,890 --> 00:01:47,230
+Because if you do have a bunch of custom files, you're probably going to want to take a look at this fact.
+
+29
+00:01:47,310 --> 00:01:50,450
+Because, I mean, I don't have very much custom stuff, so I don't really care.
+
+30
+00:01:50,470 --> 00:01:51,183
+It's like, oh, whatever.
+
+31
+00:01:51,570 --> 00:01:52,070
+Steam pipe.
+
+32
+00:01:52,330 --> 00:01:52,830
+Cool.
+
+33
+00:01:52,930 --> 00:01:56,540
+But apparently, like I said, it's going to make things load faster, and it's happening today.
+
+34
+00:01:56,720 --> 00:01:58,619
+So just keep your eye on that.
+
+35
+00:01:58,680 --> 00:02:03,617
+If your TF2 starts to do a bunch of weird stuff and you don't know what the hell is going on, that's what's happening today.
+
+36
+00:02:04,660 --> 00:02:16,210
+Also, on the topic of Team Fortress 2, TF2 updates more specifically, we haven't gotten anything new added to this game in a pretty long time, and I'm starting to get worried.
+
+37
+00:02:16,530 --> 00:02:27,500
+You know that TF2 update down period where you start to get concerned because the game hasn't had anything really update or anything given to it besides, of course, the Oculus Rift thing.
+
+38
+00:02:27,540 --> 00:02:30,013
+But I really don't count stuff like that because those are more...
+
+39
+00:02:31,320 --> 00:02:34,329
+implementations than they are of content patches.
+
+40
+00:02:34,730 --> 00:02:42,340
+We haven't gotten a content patch for Team Fortress since the Vaccinator and the Rescue Ranger and the Man vs. Machine stuff came out.
+
+41
+00:02:42,400 --> 00:02:44,614
+Well, the Man vs. Machine new maps.
+
+42
+00:02:45,540 --> 00:02:45,640
+I'm
+
+43
+00:02:45,640 --> 00:02:46,369
+starting to get antsy.
+
+44
+00:02:47,340 --> 00:02:50,897
+Hats and miscellaneous items, those are cool, but they're purely cosmetic.
+
+45
+00:02:51,580 --> 00:02:52,753
+You know what I'm looking for, guys?
+
+46
+00:02:53,360 --> 00:02:59,960
+I'm looking for Valve to give us a new, good payload map or a really good new control point map.
+
+47
+00:02:59,980 --> 00:03:03,178
+We haven't had one of those in such a long damn time.
+
+48
+00:03:03,620 --> 00:03:08,429
+I can't remember the last map that came out that was like a good upward style map.
+
+49
+00:03:09,090 --> 00:03:10,245
+Come on, we need more of those.
+
+50
+00:03:10,610 --> 00:03:13,086
+I know there's custom ones and those are very good,
+
+51
+00:03:13,790 --> 00:03:20,768
+But I'm talking more either official Valve maps or community maps that were pulled in by Valve and made official.
+
+52
+00:03:21,390 --> 00:03:29,869
+And I'm trying to think right now, besides Koth King and then Doomsday, what was the last official Valve map or community official map?
+
+53
+00:03:30,270 --> 00:03:34,639
+Do we have to go back to like Barn Blitz to get that map or Nightfall?
+
+54
+00:03:35,100 --> 00:03:35,859
+Really, I'm trying to think.
+
+55
+00:03:35,900 --> 00:03:38,908
+I have no idea what the last real official map was.
+
+56
+00:03:39,790 --> 00:03:40,290
+But whatever.
+
+57
+00:03:40,410 --> 00:03:41,379
+I mean, I'm looking for a new map.
+
+58
+00:03:41,460 --> 00:03:42,478
+I'm looking for some new items.
+
+59
+00:03:42,600 --> 00:03:44,214
+And we're actually talking about items.
+
+60
+00:03:44,980 --> 00:03:46,819
+We might actually get something fairly soon.
+
+61
+00:03:46,900 --> 00:03:48,699
+Because... I don't know if you guys noticed this.
+
+62
+00:03:48,760 --> 00:03:52,729
+Those robot crates that are appearing every now and then when you're just playing the game.
+
+63
+00:03:52,990 --> 00:03:53,702
+What the hell are those?
+
+64
+00:03:54,190 --> 00:03:56,009
+Are we going to get some more man versus machine stuff?
+
+65
+00:03:56,130 --> 00:03:58,469
+I assume that's what those things are.
+
+66
+00:03:58,530 --> 00:03:59,047
+But they might not.
+
+67
+00:03:59,130 --> 00:03:59,999
+We might get another big...
+
+68
+00:04:01,070 --> 00:04:01,930
+robot update.
+
+69
+00:04:01,930 --> 00:04:02,549
+I really don't know.
+
+70
+00:04:02,590 --> 00:04:04,320
+But you cannot open those crates at the moment.
+
+71
+00:04:04,360 --> 00:04:07,099
+Those blue robot crates cannot be opened.
+
+72
+00:04:07,260 --> 00:04:13,130
+So let's cross our fingers here and hope that very, very soon here, Valve comes out with some new content.
+
+73
+00:04:13,170 --> 00:04:14,608
+Because that's what we're always hankering for.
+
+74
+00:04:14,730 --> 00:04:16,123
+We always want new content for TF2.
+
+75
+00:04:16,810 --> 00:04:17,313
+Let's hope we get it!
+
+76
+00:04:18,720 --> 00:04:23,660
+And while this video wraps up in the next minute or so here, I want to bring this up because I get this a lot.
+
+77
+00:04:23,680 --> 00:04:24,873
+A bunch of people have been asking me this.
+
+78
+00:04:25,460 --> 00:04:28,519
+Are you still doing your schedule or have you dropped that?
+
+79
+00:04:28,600 --> 00:04:36,038
+Now, if you don't know what I'm talking about, I... A couple months ago, I made a video with a video schedule where every Tuesday and Saturday was going to be TF2.
+
+80
+00:04:36,920 --> 00:04:38,680
+It was going to be Smite every Sunday.
+
+81
+00:04:38,720 --> 00:04:44,439
+It was going to be Little Gems or... I had a whole schedule planned out and I wanted to do it for a month or two.
+
+82
+00:04:44,860 --> 00:04:52,359
+And I did it for about five or six weeks, and then it kind of went to hell after my hard drive died and I got hit in the face at PAX East.
+
+83
+00:04:52,680 --> 00:04:53,879
+That screwed up the whole schedule.
+
+84
+00:04:53,940 --> 00:04:57,820
+So as of right now, I am not going to be following my schedule.
+
+85
+00:04:57,900 --> 00:04:59,948
+And I'm probably not going to be following the schedule...
+
+86
+00:05:00,570 --> 00:05:01,607
+For a long time.
+
+87
+00:05:01,790 --> 00:05:02,729
+I'll probably make a new one.
+
+88
+00:05:02,770 --> 00:05:06,199
+Once the summertime really drops and a lot of you guys are out of school.
+
+89
+00:05:06,640 --> 00:05:08,359
+Maybe I'll make the schedule again.
+
+90
+00:05:08,460 --> 00:05:09,579
+Or I'll try a different schedule.
+
+91
+00:05:09,620 --> 00:05:10,335
+But as of right now, no.
+
+92
+00:05:10,600 --> 00:05:14,836
+I am no longer following that schedule I made a couple months ago.
+
+93
+00:05:15,900 --> 00:05:18,300
+But that is going to wrap up the video, guys.
+
+94
+00:05:18,340 --> 00:05:19,870
+So thank you all so much for watching.
+
+95
+00:05:19,870 --> 00:05:20,685
+I really do appreciate it.
+
+96
+00:05:20,930 --> 00:05:23,387
+Just want to throw this little casual commentary together.
+
+97
+00:05:23,830 --> 00:05:25,146
+Give you a heads up about the steam pipe.
+
+98
+00:05:25,510 --> 00:05:27,566
+Talk about the update lull, I guess you could say.
+
+99
+00:05:28,010 --> 00:05:28,768
+And that's going to wrap it up.
+
+100
+00:05:28,850 --> 00:05:30,089
+So thank you guys so much for watching again.
+
+101
+00:05:30,130 --> 00:05:31,309
+See you all next time.
+
+102
+00:05:31,350 --> 00:05:33,593
+And of course, take care, everybody.

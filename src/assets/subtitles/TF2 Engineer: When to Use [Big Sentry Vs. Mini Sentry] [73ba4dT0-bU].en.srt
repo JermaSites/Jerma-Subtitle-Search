@@ -1,0 +1,251 @@
+1
+00:00:08,620 --> 00:00:09,855
+Hey what is going on everybody?
+
+2
+00:00:10,300 --> 00:00:20,030
+Jerma here with a Team Fortress 2 gameplay commentary and tonight I'm gonna be playing as the engineer, the combat engineer and that's really what I want to talk about.
+
+3
+00:00:20,110 --> 00:00:24,230
+I want to talk about the combat engineer and the big sentry engineer.
+
+4
+00:00:24,270 --> 00:00:32,149
+This is going to be kind of a tip video, not a tip video in the sense of place sentry in A position or place your sentry in B position.
+
+5
+00:00:32,710 --> 00:00:37,459
+What I want to talk about is when and where you should be choosing the different types of engineers.
+
+6
+00:00:38,140 --> 00:00:40,993
+Now, you don't have to follow this guide or this tip video in 100% strictness.
+
+7
+00:00:42,680 --> 00:00:43,715
+This is just a guideline.
+
+8
+00:00:44,080 --> 00:00:46,679
+You can play whatever engineer you feel like playing on any map.
+
+9
+00:00:46,780 --> 00:00:52,810
+It really doesn't matter whether you're playing on Gravelpit, which I'm playing on right here, or you're gonna play on Two-Ford or Badwater or Nightfall.
+
+10
+00:00:53,010 --> 00:00:54,302
+The map doesn't really matter.
+
+11
+00:00:55,110 --> 00:01:05,719
+What does matter are two, I'd say two very, very simple things that are incredibly important that a lot of people just look over and they don't really take into consideration when they choose Engineer as a class.
+
+12
+00:01:06,360 --> 00:01:06,977
+So we'll get into those.
+
+13
+00:01:07,100 --> 00:01:08,679
+I'll talk about those in a little bit more detail.
+
+14
+00:01:08,780 --> 00:01:14,609
+Let's talk about the loadout first, though, using the Widowmaker, the Strange Pistol, and the Gunslinger.
+
+15
+00:01:15,310 --> 00:01:18,008
+I actually want to talk about the pistol for a second, just a second.
+
+16
+00:01:18,390 --> 00:01:22,318
+So in the comments section, if you could leave me a comment, either agreeing with me or disagreeing with me.
+
+17
+00:01:23,080 --> 00:01:26,458
+I don't like the pistol at all, whether that's with the scout or the engineer.
+
+18
+00:01:26,920 --> 00:01:30,790
+I feel like the hit registry on the pistol is really, really bad.
+
+19
+00:01:30,910 --> 00:01:39,709
+I'll pull the pistol out and go bang, bang, bang, bang, bang, bang, bang, bang, and nothing will happen, even if my crosshair is right on their body, and I know I'm landing my shots.
+
+20
+00:01:40,050 --> 00:01:42,880
+And I feel like it's like that with the SMG too, but I don't know why.
+
+21
+00:01:42,980 --> 00:01:53,530
+I don't know if there's a different algorithm with these two items, but it's... It can be very, very frustrating, especially when you know it takes one or two little pistol pellets to kill somebody, and you're just missing every single shot.
+
+22
+00:01:53,910 --> 00:02:02,089
+So let me know in the comments, let me know if you agree with that or disagree with that, and let's now move on to what I was going to talk about in this video, which is Combat Engineer versus Big Central Engineer on whatever map you're going to be playing on.
+
+23
+00:02:02,550 --> 00:02:03,050
+So...
+
+24
+00:02:03,570 --> 00:02:10,340
+The number one thing you need to remember when you're going to pick either combat or basic engineer is when you join the game.
+
+25
+00:02:10,440 --> 00:02:12,736
+That is the number one most important thing.
+
+26
+00:02:13,320 --> 00:02:26,289
+So if you join a game and you look at the engineer slots and there's nobody playing engineer, or maybe there's one person playing engineer, and you go, I kind of feel like playing engineer right now, so you click it, and then you look at where the cart is or how many control points they have captured, etc.
+
+27
+00:02:27,270 --> 00:02:31,744
+If the enemy team is more than 30 to 40% of the way through the game,
+
+28
+00:02:33,550 --> 00:02:48,429
+That means if there's one or two points capped on Payload, or one or two points capped on CP like you're seeing here on Gravelpit, it's gonna be incredibly difficult for you to build up a level 3 Sentry somewhere, especially if the enemy team is moving swiftly to the next point.
+
+29
+00:02:48,970 --> 00:02:51,265
+So in that situation, you kind of have to tell yourself,
+
+30
+00:02:51,950 --> 00:02:53,749
+I don't have really time to build a Sentry.
+
+31
+00:02:53,870 --> 00:02:59,648
+I'm going to have to go Combat Engie to support the team that way, with Dispensers, with Mini-Sentries, some Area Denial.
+
+32
+00:03:00,310 --> 00:03:10,299
+And don't get me wrong, I mean, you can still use the Big Sentry in these situations, but it has to fall into point number two I'm about to make, or category number two is, what is your makeup of your team?
+
+33
+00:03:10,860 --> 00:03:11,874
+Is your team doing well?
+
+34
+00:03:12,340 --> 00:03:13,595
+Are they holding the point well?
+
+35
+00:03:14,000 --> 00:03:18,318
+Those are things that have to go through your mind, because then, yes, it's okay for you to pick Big Sentry.
+
+36
+00:03:18,680 --> 00:03:28,950
+So if somebody's coming around the corner, let's say the blue team is capped the first point on payload, and they're moving very swiftly, and then you see that your team is starting to really push them back, and they're not really going anywhere for a few minutes.
+
+37
+00:03:29,450 --> 00:03:39,388
+That is an ideal situation for you to say, now it's time to switch from combat engineer to big sentry, or vice versa, because you have plenty of time to build up a sentry, at least to level 2.
+
+38
+00:03:40,630 --> 00:03:53,389
+but it's still very, very important to play it very cautious, because let's say you pick that class, you go to Big Sentry, you say, I got some time, I can do this, and then all of a sudden, they start to move forward very, very fast, and you have a level 1, and the thing just gets destroyed, and you get instantly killed.
+
+39
+00:03:53,990 --> 00:03:58,920
+That is a very bad situation to be in, and that's when you really need to pick Combat Engineer.
+
+40
+00:03:59,060 --> 00:04:03,258
+If you are getting rolled, if you are getting absolutely rolled on defense...
+
+41
+00:04:03,740 --> 00:04:05,299
+You have to play Combat Engineer.
+
+42
+00:04:05,380 --> 00:04:11,209
+It's really impossible to play Big Sentry Engineer because of just the amount of time it takes to build things up to level 3.
+
+43
+00:04:11,970 --> 00:04:14,307
+That's not a concern you have to have when you have Mini-Sentry.
+
+44
+00:04:14,670 --> 00:04:17,289
+You just place it down and rely on your shots to kill people.
+
+45
+00:04:17,470 --> 00:04:24,979
+And of course, the Sentry kills people too, but not nearly as much as you'll be killing people with your Widowmaker or your shotguns or whatever you happen to be using.
+
+46
+00:04:25,800 --> 00:04:31,899
+and talking about offense, the exact same tips here totally translate to playing Offensive Engineer.
+
+47
+00:04:32,340 --> 00:04:33,159
+How is your team doing?
+
+48
+00:04:33,220 --> 00:04:34,595
+Is your team pushing up really, really far?
+
+49
+00:04:35,000 --> 00:04:36,215
+Are you rolling the other team?
+
+50
+00:04:36,620 --> 00:04:44,570
+Then you should be playing Combat Engineer, because you're wasting the time building up a level 3 Sentry if you are just rolling the other team, and vice versa.
+
+51
+00:04:44,690 --> 00:04:52,639
+If you're getting really pushed back on Blue Team, Big Sentry is a better option for much more area denial for your team to have the confidence to push forward.
+
+52
+00:04:53,060 --> 00:04:54,339
+So it really goes back and forth.
+
+53
+00:04:54,420 --> 00:04:55,230
+It goes both ways.
+
+54
+00:04:56,060 --> 00:05:05,059
+But again, all this is very, very subjective, and it just counts on how you are playing the field, how you are seeing the action, because that's really what the Engineer's main goal is.
+
+55
+00:05:05,460 --> 00:05:07,796
+It's to control the action of the field.
+
+56
+00:05:08,320 --> 00:05:20,490
+So once you get the map knowledge down, you get the areas down, you will find yourself saying, time to play Combat Engineer, I know the situation I'm going to be in, or time to put on the big tools, put on the big sentry, and I know the situations for here as well.
+
+57
+00:05:21,050 --> 00:05:24,808
+It really just comes down to knowing the maps and knowing the structure and the flow of
+
+58
+00:05:25,210 --> 00:05:26,203
+of a particular game.
+
+59
+00:05:26,790 --> 00:05:28,105
+But that's going to wrap it up here, guys.
+
+60
+00:05:28,530 --> 00:05:29,630
+Thank you so much for watching.
+
+61
+00:05:29,650 --> 00:05:30,556
+I really do appreciate it.
+
+62
+00:05:31,180 --> 00:05:32,618
+And I will see you guys all next time.
+
+63
+00:05:32,800 --> 00:05:34,837
+And of course, take care, everybody.

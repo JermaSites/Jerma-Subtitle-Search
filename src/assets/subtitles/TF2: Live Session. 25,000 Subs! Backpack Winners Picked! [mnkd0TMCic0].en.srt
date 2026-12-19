@@ -1,0 +1,891 @@
+1
+00:00:08,550 --> 00:00:10,306
+Hey, what is going on everybody?
+
+2
+00:00:10,690 --> 00:00:14,949
+Jeremiah here with a live TF2 gameplay commentary.
+
+3
+00:00:15,090 --> 00:00:21,387
+But before the live commentary kicks in, as you see by the title of this video, 25,000 subscribers.
+
+4
+00:00:22,590 --> 00:00:24,309
+Thank you all so, so much.
+
+5
+00:00:24,370 --> 00:00:27,166
+You guys all rock and freaking roll, dude.
+
+6
+00:00:27,830 --> 00:00:28,609
+So what does that mean?
+
+7
+00:00:28,650 --> 00:00:34,999
+That means now I have to pick three people from my Twitter to get 33% of my entire backpack.
+
+8
+00:00:35,600 --> 00:00:36,874
+I have just done that.
+
+9
+00:00:37,360 --> 00:00:44,349
+So please, please go check your Twitter mentions right now because I just mentioned three people.
+
+10
+00:00:44,950 --> 00:00:50,748
+And if that's you, if you're one of those people, please direct message me on Twitter.
+
+11
+00:00:51,570 --> 00:00:53,638
+Not on Facebook, not on YouTube.
+
+12
+00:00:54,080 --> 00:00:56,577
+Only send me a direct message on Twitter.
+
+13
+00:00:57,100 --> 00:01:00,208
+And in that message, please include your Steam ID.
+
+14
+00:01:00,970 --> 00:01:01,570
+I need that.
+
+15
+00:01:01,570 --> 00:01:03,776
+That's like the most important thing in this whole thing.
+
+16
+00:01:05,340 --> 00:01:07,078
+But yeah, congratulations to the winners, guys.
+
+17
+00:01:07,300 --> 00:01:14,540
+And my other announcement for 25,000 subs is, guys, I'm finally going to get a TF2 server.
+
+18
+00:01:14,640 --> 00:01:15,935
+And it's going to actually work.
+
+19
+00:01:16,320 --> 00:01:18,516
+There's going to be people behind it that know what they're doing.
+
+20
+00:01:19,080 --> 00:01:20,839
+So look forward to that.
+
+21
+00:01:20,920 --> 00:01:22,560
+Hopefully we can have some good times on there.
+
+22
+00:01:22,580 --> 00:01:24,795
+Because I know the last server I had was a real...
+
+23
+00:01:25,500 --> 00:01:28,397
+A real mess, and hopefully this time around that will not happen.
+
+24
+00:01:28,880 --> 00:01:30,730
+But yeah, thank you so much, everybody.
+
+25
+00:01:30,770 --> 00:01:31,869
+You guys are all amazing.
+
+26
+00:01:31,930 --> 00:01:33,746
+I love every single one of you guys.
+
+27
+00:01:34,250 --> 00:01:35,325
+Thank you for subscribing.
+
+28
+00:01:35,650 --> 00:01:36,844
+Thank you for supporting the channel.
+
+29
+00:01:37,370 --> 00:01:41,303
+And yeah, those of you that won, enjoy my goddamn backpack.
+
+30
+00:01:43,430 --> 00:01:44,758
+So here comes the live commentary, guys.
+
+31
+00:01:45,000 --> 00:01:48,777
+I had some fun with Etalyx, BoomMan61, and of course, MLC_St3alth.
+
+32
+00:01:49,380 --> 00:01:51,379
+So I hope you enjoy the video, guys.
+
+33
+00:01:51,520 --> 00:01:59,149
+And as data trickles in on this new TF2 server I'm getting, I will absolutely let you guys know the second I get new info.
+
+34
+00:01:59,690 --> 00:02:01,646
+So yeah, I'll see you guys all next time.
+
+35
+00:02:02,070 --> 00:02:04,155
+And take care, everybody.
+
+36
+00:02:05,960 --> 00:02:14,287
+Alright dudes, Team Fortress 2 Skype sexy time party with Etalyx, Jerma, MLC_St3alth, and Xbox Ahoy.
+
+37
+00:02:18,470 --> 00:02:19,443
+No, you're meant to say Boo.
+
+38
+00:02:19,970 --> 00:02:20,703
+Boo, that's the one.
+
+39
+00:02:21,110 --> 00:02:21,610
+BooMan61.
+
+40
+00:02:23,410 --> 00:02:24,521
+I hear he's much cooler.
+
+41
+00:02:25,470 --> 00:02:26,192
+Aw, would you hear that?
+
+42
+00:02:28,360 --> 00:02:29,108
+Are you on blue?
+
+43
+00:02:30,220 --> 00:02:30,787
+I'm on blue, yeah.
+
+44
+00:02:31,880 --> 00:02:32,380
+Are you really?
+
+45
+00:02:32,700 --> 00:02:33,140
+Oh, no.
+
+46
+00:02:33,140 --> 00:02:37,130
+I don't know what everyone's special Steam name is on here.
+
+47
+00:02:37,170 --> 00:02:39,059
+Alright, so right now I'm Jerma.
+
+48
+00:02:41,430 --> 00:02:43,965
+Yeah, that's going to confuse so many people.
+
+49
+00:02:44,790 --> 00:02:49,659
+Like, wait, why is this guy listed as... So, okay, which one am I?
+
+50
+00:02:50,020 --> 00:02:51,660
+That's like the real... Oh, mine's already highlighted.
+
+51
+00:02:51,700 --> 00:02:52,200
+Never mind.
+
+52
+00:02:54,780 --> 00:02:55,200
+Who is this?
+
+53
+00:02:55,200 --> 00:02:57,784
+Demo Nightwar, interrupted by a scout.
+
+54
+00:03:01,490 --> 00:03:02,821
+So, Boo, who are you on Blue?
+
+55
+00:03:03,830 --> 00:03:04,703
+Oh, I'm Flump 2012.
+
+56
+00:03:05,170 --> 00:03:08,257
+I feel like I'm making a Dr. Seuss poem right there.
+
+57
+00:03:09,740 --> 00:03:10,930
+Boo, who are you on Blue?
+
+58
+00:03:12,240 --> 00:03:12,945
+Oh, I'm Flump.
+
+59
+00:03:14,840 --> 00:03:17,197
+See, to me that sounds like a Disney movie.
+
+60
+00:03:17,640 --> 00:03:18,919
+Like, see Flump and his friends.
+
+61
+00:03:18,980 --> 00:03:21,608
+The new Disney Pixar.
+
+62
+00:03:22,390 --> 00:03:22,790
+Flump 2012.
+
+63
+00:03:22,790 --> 00:03:26,021
+Coming soon to HD DVD.
+
+64
+00:03:28,690 --> 00:03:29,190
+Oh, God.
+
+65
+00:03:30,350 --> 00:03:31,442
+I'm just getting... Oh, that was you.
+
+66
+00:03:32,150 --> 00:03:33,749
+Pixar presents Flump & Co.
+
+67
+00:03:33,810 --> 00:03:45,859
+Alright, can I just tell you... It just said Jerma and Bungo killed somebody, but it was lit up right on my screen, so I really just thought... That's confusing the hell out of me.
+
+68
+00:03:47,940 --> 00:03:48,642
+Oh, look, there I am.
+
+69
+00:03:51,890 --> 00:03:53,087
+Oh, jeez, that's so funny.
+
+70
+00:03:53,310 --> 00:03:53,810
+God.
+
+71
+00:04:00,200 --> 00:04:01,725
+Let's just switch all of our names around.
+
+72
+00:04:06,280 --> 00:04:06,801
+Oh, here we go.
+
+73
+00:04:09,790 --> 00:04:11,204
+Or maybe Demoknight not the best.
+
+74
+00:04:11,750 --> 00:04:15,241
+I'm doing horrible, too.
+
+75
+00:04:18,130 --> 00:04:18,877
+Oh, don't let him get the health.
+
+76
+00:04:20,190 --> 00:04:21,238
+Hey, Jerma, don't let him get the health.
+
+77
+00:04:22,810 --> 00:04:23,743
+Wait, what team is everyone on?
+
+78
+00:04:24,210 --> 00:04:25,960
+Jerma, are you on my team?
+
+79
+00:04:27,830 --> 00:04:29,265
+Me and you are on the same team.
+
+80
+00:04:29,750 --> 00:04:30,677
+And then me and Boo.
+
+81
+00:04:32,290 --> 00:04:33,724
+We're both demo men.
+
+82
+00:04:34,290 --> 00:04:35,381
+Oh god, I have no air bombs.
+
+83
+00:04:36,210 --> 00:04:39,907
+You guys have like four sentries and we need to blow them the fuck up.
+
+84
+00:04:40,670 --> 00:04:43,345
+Hey, I think we're all demo men.
+
+85
+00:04:44,290 --> 00:04:46,840
+We're just different forms of demo men.
+
+86
+00:04:49,410 --> 00:04:50,192
+What is this guy doing?
+
+87
+00:04:52,860 --> 00:04:53,360
+Oh god.
+
+88
+00:04:54,380 --> 00:04:55,765
+Oh, get destroyed.
+
+89
+00:04:57,330 --> 00:04:58,800
+I'm so scared of that Huntsman sniper.
+
+90
+00:04:58,860 --> 00:04:59,360
+I really am.
+
+91
+00:05:01,800 --> 00:05:02,300
+Whoa.
+
+92
+00:05:02,360 --> 00:05:03,331
+There goes the teleporter.
+
+93
+00:05:04,060 --> 00:05:04,560
+Hi, Bongo.
+
+94
+00:05:05,960 --> 00:05:06,460
+Oh, hey, Jerma.
+
+95
+00:05:06,760 --> 00:05:07,326
+Oh, jeez.
+
+96
+00:05:08,640 --> 00:05:09,829
+I just charged right in.
+
+97
+00:05:09,990 --> 00:05:11,279
+And there goes the sentry gun.
+
+98
+00:05:12,950 --> 00:05:14,581
+Don't worry, there's only, like, another two.
+
+99
+00:05:15,930 --> 00:05:17,928
+Yeah, oh, my God, we really do have so many sentry guns.
+
+100
+00:05:18,170 --> 00:05:18,670
+It's a joke.
+
+101
+00:05:21,640 --> 00:05:24,013
+Even worse news is that I've managed to switch team to red.
+
+102
+00:05:25,240 --> 00:05:25,971
+Oh, come on.
+
+103
+00:05:26,600 --> 00:05:27,668
+Everyone versus Etalyx.
+
+104
+00:05:29,320 --> 00:05:30,348
+Hey, I found another crate.
+
+105
+00:05:31,760 --> 00:05:32,260
+Ooh.
+
+106
+00:05:32,300 --> 00:05:32,809
+Oh, God.
+
+107
+00:05:33,380 --> 00:05:36,857
+Ooh, I need to open mine live on television.
+
+108
+00:05:37,400 --> 00:05:38,013
+Okay, here we go.
+
+109
+00:05:38,320 --> 00:05:39,708
+Oh, that scout's just dead.
+
+110
+00:05:41,700 --> 00:05:42,409
+Oh, come on.
+
+111
+00:05:43,260 --> 00:05:45,796
+Yes, I do have 20 crates now for anyone interested.
+
+112
+00:05:46,460 --> 00:05:46,960
+Hell yeah.
+
+113
+00:05:47,880 --> 00:05:48,647
+I'm gonna open mine now.
+
+114
+00:05:49,940 --> 00:05:52,103
+Hey, will you stop talking in the chat as me?
+
+115
+00:05:56,970 --> 00:05:57,521
+Alright, fine.
+
+116
+00:05:57,950 --> 00:05:59,096
+I'm jumping on the bandwagon.
+
+117
+00:06:01,910 --> 00:06:03,240
+What is this heavy doing?
+
+118
+00:06:03,280 --> 00:06:04,270
+Oh my gosh, hold on.
+
+119
+00:06:05,280 --> 00:06:06,840
+I'm lagging super duper good right now.
+
+120
+00:06:06,840 --> 00:06:09,105
+I'm about to critz-krieg both of you snipers over here.
+
+121
+00:06:11,170 --> 00:06:12,589
+Oh my god, you got the uber'd.
+
+122
+00:06:12,630 --> 00:06:15,229
+Oh wait, this is the regular one.
+
+123
+00:06:15,390 --> 00:06:16,457
+I thought I had Kris Krieg out.
+
+124
+00:06:16,920 --> 00:06:18,433
+Oh my god, I have the Huntsman right now.
+
+125
+00:06:19,320 --> 00:06:21,679
+You pretty much just uber'd like a stack of hay.
+
+126
+00:06:21,760 --> 00:06:27,120
+There was a heavy back there, but he was just standing around, not doing anything.
+
+127
+00:06:27,140 --> 00:06:30,049
+So I was like, forget them, I'm going to uber this sniper out here.
+
+128
+00:06:30,550 --> 00:06:31,255
+Watch out for the scout.
+
+129
+00:06:33,410 --> 00:06:35,194
+No, you scout bastard.
+
+130
+00:06:38,120 --> 00:06:40,590
+There's like a floating... What is this?
+
+131
+00:06:42,940 --> 00:06:44,225
+Come on, push the cart, Jerma.
+
+132
+00:06:48,000 --> 00:06:49,127
+Peep is helping push the cart.
+
+133
+00:06:49,630 --> 00:06:50,446
+Oh, look who's on our team.
+
+134
+00:06:50,630 --> 00:06:51,130
+Shibby2012.
+
+135
+00:06:51,150 --> 00:06:56,268
+Shibby, if you're watching, I'm so sorry about this.
+
+136
+00:06:56,810 --> 00:06:57,310
+Shibby2012.
+
+137
+00:06:57,350 --> 00:06:59,620
+I can't even say it.
+
+138
+00:07:01,910 --> 00:07:02,612
+My brain doesn't work.
+
+139
+00:07:05,620 --> 00:07:06,364
+Aw, I just hit the cart.
+
+140
+00:07:07,410 --> 00:07:08,842
+Alright, maybe we can make a roll out of this, huh?
+
+141
+00:07:09,750 --> 00:07:10,250
+Oh yeah.
+
+142
+00:07:10,890 --> 00:07:11,390
+Maybe.
+
+143
+00:07:11,690 --> 00:07:12,548
+Watch out for spies.
+
+144
+00:07:12,630 --> 00:07:14,350
+We got two heavies out here and two medics.
+
+145
+00:07:14,350 --> 00:07:15,776
+Jerma chibis just got a kill plus assist!
+
+146
+00:07:18,870 --> 00:07:19,898
+What's up in that chocolate sauce?
+
+147
+00:07:21,490 --> 00:07:22,834
+Watch out, watch out on the right, watch out on the right.
+
+148
+00:07:24,540 --> 00:07:26,173
+I can't even hit this guy, I'm always dead.
+
+149
+00:07:27,040 --> 00:07:27,540
+Sentry!
+
+150
+00:07:29,460 --> 00:07:30,225
+Oh no, I missed, no.
+
+151
+00:07:32,680 --> 00:07:33,438
+Oh, I didn't kill that sentry.
+
+152
+00:07:33,540 --> 00:07:34,673
+Come on, heavies, take him down.
+
+153
+00:07:35,300 --> 00:07:36,771
+Oh my god, look how many people we have on this sentry.
+
+154
+00:07:38,040 --> 00:07:38,540
+There's a lot.
+
+155
+00:07:41,700 --> 00:07:42,913
+Oh my god, I'm killing everyone.
+
+156
+00:07:43,540 --> 00:07:44,040
+Good lord.
+
+157
+00:07:45,360 --> 00:07:48,597
+And we managed to take them down steamrolling the competition.
+
+158
+00:07:49,200 --> 00:07:49,700
+Yeah!
+
+159
+00:07:50,220 --> 00:07:51,411
+That was unbelievable, dude.
+
+160
+00:07:52,380 --> 00:07:53,619
+Brad, did you guys do something amazing?
+
+161
+00:07:53,700 --> 00:07:54,767
+Good job, Chibs.
+
+162
+00:07:56,660 --> 00:07:58,033
+Oh, you're gonna get smashed!
+
+163
+00:07:58,780 --> 00:07:59,462
+Oh, he's got the... Oh, Spencer.
+
+164
+00:08:01,550 --> 00:08:02,050
+No.
+
+165
+00:08:02,150 --> 00:08:02,650
+Oh.
+
+166
+00:08:02,850 --> 00:08:04,123
+Jerma stole the kill.
+
+167
+00:08:04,830 --> 00:08:05,424
+Jerma.
+
+168
+00:08:05,650 --> 00:08:06,290
+I stole everything.
+
+169
+00:08:06,290 --> 00:08:10,150
+I'm trying to give you guys, like, healing preference, but I can't keep track of who's who.
+
+170
+00:08:10,230 --> 00:08:13,044
+Oh, how did I miss him?
+
+171
+00:08:14,290 --> 00:08:15,141
+Wait, heal Jerma right now.
+
+172
+00:08:15,810 --> 00:08:18,190
+Here we go.
+
+173
+00:08:18,190 --> 00:08:19,139
+Oh, crit rocket.
+
+174
+00:08:19,260 --> 00:08:19,930
+Come on.
+
+175
+00:08:20,600 --> 00:08:21,229
+Come on.
+
+176
+00:08:22,040 --> 00:08:22,540
+Oh, no.
+
+177
+00:08:22,560 --> 00:08:23,378
+I had, like, six heads.
+
+178
+00:08:23,480 --> 00:08:25,536
+Oh, and spied in the back.
+
+179
+00:08:26,060 --> 00:08:27,465
+Oh, he's trying to spawn me, too.
+
+180
+00:08:29,110 --> 00:08:29,639
+That's fine.
+
+181
+00:08:30,330 --> 00:08:30,960
+I got switched.
+
+182
+00:08:31,610 --> 00:08:33,200
+Oh, that was damn.
+
+183
+00:08:33,220 --> 00:08:33,720
+Oh, no.
+
+184
+00:08:34,600 --> 00:08:35,492
+Shibby's on the other team.
+
+185
+00:08:36,040 --> 00:08:38,153
+Auto balance servers for the loss.
+
+186
+00:08:39,200 --> 00:08:46,027
+In the title of this video, it should be like, oh, like, TF2 with MLC_St3alth, Etalyx, Boo Man, and Shibby 2012.
+
+187
+00:08:49,070 --> 00:08:51,382
+Can I just tell you right now, dude, I keep thinking you're a spy.
+
+188
+00:08:52,790 --> 00:08:54,796
+I keep checking you, and oh, my God.
+
+189
+00:08:56,040 --> 00:08:59,087
+Like, every time I see you, I'm guaranteeing myself that you are a spy.
+
+190
+00:09:00,410 --> 00:09:01,067
+Oh, wait, that's not me.
+
+191
+00:09:01,170 --> 00:09:02,607
+Oh, wait, that's... Oh, no.
+
+192
+00:09:02,890 --> 00:09:03,390
+Oh, hold on.
+
+193
+00:09:05,110 --> 00:09:05,610
+So funny.
+
+194
+00:09:06,810 --> 00:09:07,396
+I think we're gonna win.
+
+195
+00:09:08,650 --> 00:09:09,150
+Are we gonna win?
+
+196
+00:09:09,310 --> 00:09:09,810
+Oh, no.
+
+197
+00:09:10,670 --> 00:09:11,326
+Is this gonna happen?
+
+198
+00:09:11,510 --> 00:09:15,290
+I'm jumping around like a prof. Flying out of nowhere.
+
+199
+00:09:15,290 --> 00:09:18,210
+Oh, that medic.
+
+200
+00:09:18,270 --> 00:09:18,976
+Gotta get that medic.
+
+201
+00:09:19,360 --> 00:09:21,473
+Yeah, yeah, I'm on blue.
+
+202
+00:09:22,500 --> 00:09:23,000
+Oh, fool.
+
+203
+00:09:23,620 --> 00:09:24,327
+Are you on our team now?
+
+204
+00:09:25,600 --> 00:09:26,720
+Could this be the end of the story?
+
+205
+00:09:26,720 --> 00:09:27,297
+Coming down the stairs!
+
+206
+00:09:27,400 --> 00:09:27,999
+Coming down the stairs!
+
+207
+00:09:28,020 --> 00:09:28,520
+Pyro!
+
+208
+00:09:29,460 --> 00:09:30,070
+Oh, shit, mate.
+
+209
+00:09:30,720 --> 00:09:31,220
+No!
+
+210
+00:09:33,080 --> 00:09:33,580
+Push it!
+
+211
+00:09:34,000 --> 00:09:34,500
+Push it!
+
+212
+00:09:36,180 --> 00:09:36,713
+Oh, no!
+
+213
+00:09:37,000 --> 00:09:37,911
+I don't wanna be here when it blows up!
+
+214
+00:09:38,600 --> 00:09:38,880
+No!
+
+215
+00:09:38,880 --> 00:09:39,380
+Yes!
+
+216
+00:09:40,220 --> 00:09:41,345
+I fell down the pipe.
+
+217
+00:09:42,490 --> 00:09:42,990
+Oh, yeah.
+
+218
+00:09:43,110 --> 00:09:45,022
+That should not even count as a kill for you, Boo.
+
+219
+00:09:46,290 --> 00:09:46,965
+You didn't kill me.
+
+220
+00:09:47,210 --> 00:09:47,570
+Oh, look!
+
+221
+00:09:47,570 --> 00:09:50,185
+You threw Jurati on me, and I committed suicide.
+
+222
+00:09:51,070 --> 00:09:53,416
+Hey, at least I made it onto the top of the scoreboard twice.
+
+223
+00:09:54,940 --> 00:09:55,981
+As two different accounts.

@@ -1,0 +1,335 @@
+1
+00:00:08,770 --> 00:00:10,005
+Hey, what is going on, everybody?
+
+2
+00:00:10,410 --> 00:00:13,406
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,130 --> 00:00:19,430
+And tonight, I'm gonna be playing as the Huntsman Sniper, and this is gonna be a ranty video.
+
+4
+00:00:19,450 --> 00:00:28,210
+We're gonna have a little discussion here about something that's been on my mind for the last couple of weeks, probably, and I just wanted to collect my thoughts and just yell into the microphone.
+
+5
+00:00:28,210 --> 00:00:29,844
+I'm not gonna yell, but I wanted to talk about it.
+
+6
+00:00:30,630 --> 00:00:31,486
+And we're gonna get right into it.
+
+7
+00:00:31,710 --> 00:00:35,138
+So, I've been getting older, as some of you are aware.
+
+8
+00:00:35,800 --> 00:00:42,457
+And as I've been getting older, I've been seeing games in a kind of a different light than I did when I was in my late teens and early twenties.
+
+9
+00:00:43,460 --> 00:00:54,489
+And what I mean by this is, I'm starting to really get interested in how people perceive games, how much they enjoy them, and how they feel about how they're playing a game.
+
+10
+00:00:55,410 --> 00:00:58,707
+More so than I do a lot of times of actually playing the game.
+
+11
+00:00:59,390 --> 00:01:05,119
+Now, maybe that's the community manager in me, or like the would-be or want-be community manager in me.
+
+12
+00:01:05,780 --> 00:01:07,155
+I like what people have to say.
+
+13
+00:01:07,640 --> 00:01:09,975
+I like knowing that people have passion.
+
+14
+00:01:10,780 --> 00:01:14,280
+I'm gonna say gamer passion for the remainder of this video, so you know what I'm talking about.
+
+15
+00:01:14,300 --> 00:01:20,109
+When people play a game a lot, they love it, or they hate it, and they really want to tell people about it.
+
+16
+00:01:20,990 --> 00:01:22,704
+A lot of it goes on unheard ears.
+
+17
+00:01:23,510 --> 00:01:25,807
+Especially with some of the bigger companies.
+
+18
+00:01:26,150 --> 00:01:28,625
+Some of the big top five gaming companies.
+
+19
+00:01:29,450 --> 00:01:31,459
+They... You bought the... You bought it.
+
+20
+00:01:31,700 --> 00:01:33,599
+You bought their product, and whatever.
+
+21
+00:01:33,720 --> 00:01:34,505
+You'll buy the next one.
+
+22
+00:01:35,230 --> 00:01:36,376
+Product A will sell.
+
+23
+00:01:37,120 --> 00:01:45,589
+I don't care about Product A. It's time to move on to Product B, and then people will buy Product B, and we forget all about Product A.
+
+24
+00:01:46,770 --> 00:01:50,400
+But because we now have, in the 21st century, in the year 2012... Did I just say 2012?
+
+25
+00:01:53,810 --> 00:01:54,310
+What?
+
+26
+00:01:54,840 --> 00:01:58,791
+In the year 2014... What the fuck am I... In the year 2014, we have so many options.
+
+27
+00:02:01,980 --> 00:02:02,692
+We have forums.
+
+28
+00:02:03,140 --> 00:02:04,013
+We have subreddits.
+
+29
+00:02:04,520 --> 00:02:08,669
+We have whole entire communities based around player feedback.
+
+30
+00:02:08,990 --> 00:02:10,706
+Real-time player feedback.
+
+31
+00:02:11,190 --> 00:02:11,690
+That...
+
+32
+00:02:12,190 --> 00:02:14,426
+a lot of these developers don't take a hold of.
+
+33
+00:02:15,010 --> 00:02:24,059
+And they just let them, it just goes right over their head in a lot of cases, especially when it's a big outcry of things that a lot of people want or a lot of people have a problem with.
+
+34
+00:02:25,040 --> 00:02:28,217
+I'm going to give you two very specific examples of what I'm talking about here.
+
+35
+00:02:28,760 --> 00:02:30,974
+First of all, GTA V on PC.
+
+36
+00:02:31,860 --> 00:02:35,339
+GTA V came out a very long time ago, it seems now.
+
+37
+00:02:35,500 --> 00:02:38,708
+Almost eight months ago, GTA V was released on consoles.
+
+38
+00:02:39,290 --> 00:02:46,009
+There has been no indication from anybody at Rockstar that they're going to do anything with a PC release.
+
+39
+00:02:46,450 --> 00:02:56,909
+All they would have to do, and the amount of people... There is a petition right now with like 700,000 signatures to try to get Rockstar to say anything about a PC release.
+
+40
+00:02:57,650 --> 00:02:58,280
+And they just won't.
+
+41
+00:02:58,870 --> 00:03:06,900
+And I'm not exactly sure why, and I'm sure there has to be a reason why they would just completely abandon the PC audience without saying a single word.
+
+42
+00:03:07,300 --> 00:03:09,374
+I really can't be the one to say it.
+
+43
+00:03:10,300 --> 00:03:13,916
+Also, another thing that I had a big problem with was Diablo 3.
+
+44
+00:03:14,780 --> 00:03:15,707
+Blizzard and Diablo 3.
+
+45
+00:03:16,150 --> 00:03:19,966
+Not the game, I'm not going to go into Diablo 3, is it a good game, bad game.
+
+46
+00:03:20,910 --> 00:03:22,243
+Diablo 3 promised PvP.
+
+47
+00:03:22,970 --> 00:03:28,589
+They told us a long time ago we were going to get PvP into the game, and they just kind of didn't do it.
+
+48
+00:03:28,750 --> 00:03:36,499
+They kind of just said, it's probably not going to work, we told you a bunch of times we're going to put it in, but it's not going to say anything about it ever again.
+
+49
+00:03:36,940 --> 00:03:37,440
+I mean...
+
+50
+00:03:38,020 --> 00:03:49,720
+They ended up adding this thing called Brawling Mode, which is just kind of like a jump into an arena and just kill each other type thing, but it wasn't like a fleshed out PvP experience like a lot of people were expecting, but they didn't really get.
+
+51
+00:03:49,880 --> 00:04:01,498
+And this is not a dog on Rockstar, this is not a dog on Blizzard, these are just two specific examples about player feedback and expectations and company transparency that I think we need.
+
+52
+00:04:02,540 --> 00:04:09,989
+And also keep in mind that some of the big guys have upwards of like a hundred people working on these projects.
+
+53
+00:04:10,430 --> 00:04:19,908
+And you're telling me that one guy or two guys can't go and talk to the community members or try to focus on some of the stuff that they're trying to say like the indie guys do?
+
+54
+00:04:20,830 --> 00:04:25,499
+and they do this with sometimes less than 10 people on their development team.
+
+55
+00:04:25,980 --> 00:04:34,589
+So not only are they making the game, they're developing the game, making art assets, doing public relations, doing community involvement, and they spend a lot of time doing it.
+
+56
+00:04:35,330 --> 00:04:49,739
+It's really not a shock at all to see these indie developers post on their forums or on their blogs or on their Steam page every week addressing player feedback, player concerns, addressing things that people have to say about their company.
+
+57
+00:04:50,580 --> 00:04:53,447
+And there is that we do have to address this, though.
+
+58
+00:04:54,630 --> 00:04:55,882
+I can write feedback on anything.
+
+59
+00:04:56,690 --> 00:04:59,306
+That's the problem with feedback, just general feedback.
+
+60
+00:04:59,990 --> 00:05:07,119
+I can write on, like, let's say, like, Blizzard's forums and just say, Hey, uh, Captain Crunch is my favorite cereal.
+
+61
+00:05:07,960 --> 00:05:12,198
+And if that's feedback, that might be feedback for the wrong fucking company, but it's still feedback.
+
+62
+00:05:12,760 --> 00:05:21,558
+I can also say, I can post in a forum, This game sucks because I think the spy should have wings, and he should be able to fly around the map and take zero damage.
+
+63
+00:05:22,420 --> 00:05:25,556
+That's also feedback, but it's not really good feedback, is it?
+
+64
+00:05:26,400 --> 00:05:50,430
+And I think because of the large amount of people that play some of the big box games, and all the noise that comes with it, that trying to sift through the things that people want, and just the massive amount of complaint threads, and things that people really shouldn't be complaining about, and people that want, but what they don't want, what they want, this thread has a bunch of people screaming at each other, hold on, back up everybody, get in your corner.
+
+65
+00:05:50,930 --> 00:05:54,705
+It must be hard to deal with a multi-million unit selling game.
+
+66
+00:05:55,810 --> 00:05:59,587
+And no company has any obligation to do any of these things.
+
+67
+00:06:00,170 --> 00:06:04,748
+No company has to fulfill this, like, moral ground as long as they make a product.
+
+68
+00:06:05,230 --> 00:06:10,429
+If it's good, and you liked it, or you didn't, they gave you a product or a service, and you paid for it, and that's it.
+
+69
+00:06:10,790 --> 00:06:11,487
+I understand that.
+
+70
+00:06:11,590 --> 00:06:14,538
+I understand that these companies don't have to do this, and maybe they don't want to do this, but...
+
+71
+00:06:15,480 --> 00:06:24,418
+A lot of these games now are deliberate, strict online experiences that require our participation for them to work.
+
+72
+00:06:25,160 --> 00:06:34,658
+So just getting blown off by some of these people and some of these companies really is annoying sometimes because we are part of the ecosystem, we are part of their constantly evolving worlds.
+
+73
+00:06:35,600 --> 00:06:38,072
+We shouldn't just be totally left out in the cold or ignored.
+
+74
+00:06:39,840 --> 00:06:44,088
+And to wrap this video up and bring it full circle, what I said in the beginning of the video is
+
+75
+00:06:45,030 --> 00:06:46,284
+I want to do that.
+
+76
+00:06:46,770 --> 00:06:50,068
+I want to be that guy in a gaming company or a gaming community.
+
+77
+00:06:50,390 --> 00:06:51,510
+I feel like I could do it.
+
+78
+00:06:51,530 --> 00:06:55,768
+I feel like I would want to do it and really want to tell people what's going on and how things are going.
+
+79
+00:06:56,130 --> 00:07:01,399
+I don't know how much you'd have to fight with the upper hand people and the people that are at the very top to do stuff like that.
+
+80
+00:07:01,900 --> 00:07:07,240
+And I guess that's just something that we will never know what some of these community managers and developers have to deal with.
+
+81
+00:07:07,360 --> 00:07:09,836
+But it's just something that was on my chest and...
+
+82
+00:07:10,420 --> 00:07:14,990
+If you have anything you want to write in the comments, if you have anything you want to make the discussion go further, then please write it.
+
+83
+00:07:15,230 --> 00:07:16,289
+And I'll see you guys all next time.
+
+84
+00:07:16,350 --> 00:07:18,953
+And of course, take care, everybody.

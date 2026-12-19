@@ -1,8 +1,10 @@
+import os
 import re
 import json
 import argparse
 from datetime import datetime
 from argparse import ArgumentDefaultsHelpFormatter
+from subtitle_utils import parse_subtitle_filename, read_srt
 
 def parse_duration(duration_str: str) -> int:
 	"""Parse a duration string from 'HH:MM:SS', 'MM:SS', or 'SS' formats into total seconds."""
@@ -21,7 +23,7 @@ def parse_duration(duration_str: str) -> int:
 
 	return hours * 3600 + minutes * 60 + seconds
 
-def update_readme_stats(readme_path: str, json_path: str):
+def update_readme_stats(readme_path: str, json_path: str, subs_path: str):
 	with open(json_path, 'r', encoding='utf-8') as f:
 		subtitles_data = json.load(f)
 
@@ -29,11 +31,9 @@ def update_readme_stats(readme_path: str, json_path: str):
 
 	word_count = 0
 
-	for entry in subtitles_data:
-		subtitles = entry['subtitles']
-		cleaned_subtitles = re.sub(r'\[\d{2}:\d{2}\.\d{2}\]', ' ', subtitles)
-		words = cleaned_subtitles.split()
-		word_count += len(words)
+	for filename in os.listdir(subs_path):
+		if parse_subtitle_filename(filename):
+			word_count += sum(len(cue.text.split()) for cue in read_srt(os.path.join(subs_path, filename)))
 
 	total_duration_seconds = sum(parse_duration(entry['duration']) for entry in subtitles_data)
 	total_hours = total_duration_seconds // 3600
@@ -83,8 +83,9 @@ def update_readme_stats(readme_path: str, json_path: str):
 if __name__ == '__main__':
 	parser = argparse.ArgumentParser(formatter_class=ArgumentDefaultsHelpFormatter, description='')
 	parser.add_argument('--readme-path', type=str, default='../../README.md', help='Path to README.')
-	parser.add_argument('--json-path', type=str, default='../assets/Subtitles.json', help='Path to Subtitles.json')
+	parser.add_argument('--json-path', type=str, default='../assets/videos.json', help='Path to videos.json')
+	parser.add_argument('--subs-path', type=str, default='../assets/subtitles', help='Path to subtitle files.')
 	args = parser.parse_args()
 
 	print('Updating README...')
-	update_readme_stats(args.readme_path, args.json_path)
+	update_readme_stats(args.readme_path, args.json_path, args.subs_path)

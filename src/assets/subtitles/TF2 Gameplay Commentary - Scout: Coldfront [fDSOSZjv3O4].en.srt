@@ -1,0 +1,935 @@
+1
+00:00:00,290 --> 00:00:01,708
+What is happening, guys?
+
+2
+00:00:01,830 --> 00:00:06,447
+It is Jerma, bringing you a gameplay commentary of the Scout on Cold Front.
+
+3
+00:00:07,190 --> 00:00:14,328
+And when I say gameplay commentary, I don't really mean commentary, because I kind of want to talk about some things that I'm doing for tomorrow.
+
+4
+00:00:15,150 --> 00:00:24,319
+And hopefully it's good for you guys, hopefully it's informative for you guys, because I've never seen somebody do it before, and I think it's something that would be helpful to a lot of people.
+
+5
+00:00:25,680 --> 00:00:29,398
+I have a lot of refined metal, as you guys are aware, I've shown it to you before.
+
+6
+00:00:29,720 --> 00:00:37,069
+I used to have a lot more, but I'm going to be able to craft every single item tomorrow, potentially, for the Uber update.
+
+7
+00:00:37,590 --> 00:00:50,228
+If you play Team Fortress 2 and you don't know what the Uber update is, hello, I just found you under a rock, and the sun is up there, and the ground is right below you, so welcome to Earth.
+
+8
+00:00:51,390 --> 00:00:54,350
+But seriously, the Uber update is launching tomorrow.
+
+9
+00:00:54,410 --> 00:00:55,583
+I'm recording this as of right now.
+
+10
+00:00:56,170 --> 00:00:57,857
+It's Wednesday night, so if this video...
+
+11
+00:00:58,520 --> 00:01:05,029
+isn't uploaded, or if you don't see this until tomorrow, which would be Thursday, I'm sorry, but there's nothing I can do about that.
+
+12
+00:01:05,970 --> 00:01:17,699
+What I'm doing is I'm going to craft every single item, and I'm going to put every single item, a demonstration of every single item, into one video.
+
+13
+00:01:19,060 --> 00:01:26,629
+Now, when I said I haven't seen anybody do that before, what I meant by that is usually when you want to see a demonstration of a new item, like, oh, the
+
+14
+00:01:27,350 --> 00:01:28,802
+what the hell is a Brass Beast?
+
+15
+00:01:29,770 --> 00:01:39,499
+And you look up, oh, like, Team Fortress 2, new update, new item, Brass Beast, or you look up for, you know, a new item, or new items in update, you know, the war update or something.
+
+16
+00:01:40,180 --> 00:01:53,690
+Usually you'll get a convoluted mess of videos where there's a gameplay here, there's, like, a demonstration here, but you never get to see everything in one video and, you know, skip to a point that you want to see, oh, I just want to see the heavy items.
+
+17
+00:01:54,030 --> 00:01:56,185
+Oh, they're right here, all of them, and I can see them alright here.
+
+18
+00:01:56,870 --> 00:01:58,058
+That's what I'm doing tomorrow.
+
+19
+00:01:58,320 --> 00:02:02,637
+I'm going to craft every item, and then once... Oh, that was a nice quick scope.
+
+20
+00:02:03,340 --> 00:02:04,039
+Well, I'm sorry.
+
+21
+00:02:04,080 --> 00:02:05,554
+I was watching the television here.
+
+22
+00:02:06,220 --> 00:02:20,000
+I'm going to craft every item, and you'll see... I'm going to do a gameplay where I spend maybe 30 seconds, 20 or 30 seconds on each item in a real game situation.
+
+23
+00:02:20,160 --> 00:02:22,368
+I'm not just going to go into a server and put a bot up and go,
+
+24
+00:02:22,970 --> 00:02:25,607
+This is how you shoot him in the face with nothing happening.
+
+25
+00:02:26,150 --> 00:02:47,460
+I want to see... Personally, I want to see real gameplay with this stuff, like I'm sure a lot of you guys want to see, because those of you that obviously are not as well off in Team Fortress, like you don't have a lot of refined metal or a lot of hats to be able to trade, it's hard to tell what items you actually want and what items you don't want, because...
+
+26
+00:02:48,560 --> 00:02:52,950
+There's so many of them, you go, oh, well, do I really want the new heavy minigun?
+
+27
+00:02:53,010 --> 00:02:53,784
+I mean, I don't know.
+
+28
+00:02:54,110 --> 00:02:54,610
+How is it?
+
+29
+00:02:55,270 --> 00:02:57,808
+I'm going to be able to tell you how it is, and you'll be able to see me play with it.
+
+30
+00:02:58,050 --> 00:03:15,769
+So I hope the video is no longer than 10 minutes or 12, 15 minutes because that's the time limit, but I'm going to try and crunch everything down into like a 10-minute, like I said, 20, 30 seconds for each class or each weapon, and hopefully it's informative for you guys, and that's what I plan on doing tomorrow all day.
+
+31
+00:03:16,430 --> 00:03:17,563
+Because I'm a real dork.
+
+32
+00:03:18,130 --> 00:03:18,960
+A real dork.
+
+33
+00:03:19,730 --> 00:03:20,950
+Not one of these fake dorks.
+
+34
+00:03:20,970 --> 00:03:23,185
+I didn't see him.
+
+35
+00:03:23,950 --> 00:03:26,565
+But anyway, let's get to the commentary of the video.
+
+36
+00:03:27,370 --> 00:03:28,462
+I'm playing as a scout.
+
+37
+00:03:29,210 --> 00:03:30,004
+This is Cold Front.
+
+38
+00:03:30,350 --> 00:03:31,541
+It's a five control point map.
+
+39
+00:03:32,570 --> 00:03:37,778
+Five control point maps are a little impossible to play with a pub group.
+
+40
+00:03:38,740 --> 00:03:45,398
+And I love Five Gorge, but like every single five control point map on a public server,
+
+41
+00:03:46,240 --> 00:03:51,079
+It's just a complete mess, and nobody works together, and it just, it's a complete stalemate.
+
+42
+00:03:51,340 --> 00:04:05,609
+At least what I've seen 90% of the time when I play in a public server that does five control point maps, you're in there for 45 minutes playing in the same game, and it's just like, alright, can we get this, can we end this now?
+
+43
+00:04:06,730 --> 00:04:12,548
+But, see, like right here, we got the point, but now it's like coming back, and then we go forward, and it comes back, and it goes forward, and it comes back.
+
+44
+00:04:13,330 --> 00:04:20,530
+And a lot of times, admins just hit the friggin' blow-up button and just go stalemate and start it over.
+
+45
+00:04:20,550 --> 00:04:23,565
+Which I don't blame them for doing that, you know.
+
+46
+00:04:24,670 --> 00:04:27,124
+If it's in the rotation, you gotta use it, you know, whatever.
+
+47
+00:04:28,070 --> 00:04:39,209
+So for the remainder of this gameplay commentary, well, not for the remainder of it, but for a lot of it, you're gonna see me trying to avoid a sentry gun that's in their second-to-last control point room,
+
+48
+00:04:39,990 --> 00:04:45,317
+And it gets to a point where I just get so fed up that I switch to heavy in another minute or so here.
+
+49
+00:04:47,420 --> 00:04:48,439
+Because nobody would take it out.
+
+50
+00:04:48,480 --> 00:04:49,190
+You'll see where it is.
+
+51
+00:04:49,860 --> 00:04:50,760
+It's coming up here in a second.
+
+52
+00:04:50,760 --> 00:04:52,053
+You'll see where the sentry gun is.
+
+53
+00:04:52,740 --> 00:05:01,490
+And it baffles me to think that somebody can't just turn this corner and shoot like three or four stickies in here.
+
+54
+00:05:01,870 --> 00:05:02,664
+See, look, it's right here.
+
+55
+00:05:02,970 --> 00:05:03,390
+Look at this.
+
+56
+00:05:03,390 --> 00:05:06,530
+Okay, I can't do it because obviously it was a level three.
+
+57
+00:05:06,570 --> 00:05:08,204
+So I take a trip over here.
+
+58
+00:05:08,990 --> 00:05:12,867
+And I just think, okay, can like a heavy just turn that corner and take it out?
+
+59
+00:05:13,510 --> 00:05:16,018
+Or can a Demoman, you know, throw a couple pipes or something?
+
+60
+00:05:16,800 --> 00:05:19,795
+And then I realized something very, very important.
+
+61
+00:05:20,720 --> 00:05:23,995
+We are in the middle of a free week in Team Fortress 2.
+
+62
+00:05:25,040 --> 00:05:31,418
+So it makes complete sense as to number one, why an engineer would build a sentry gun right there.
+
+63
+00:05:31,940 --> 00:05:34,412
+And number two, why nobody would be able to kill it.
+
+64
+00:05:35,940 --> 00:05:37,985
+Because everybody is like brand new.
+
+65
+00:05:40,210 --> 00:05:45,828
+So for the remainder of this scout part of the gameplay, I just try to avoid the sentry gun.
+
+66
+00:05:46,590 --> 00:05:53,568
+And I figured maybe at some point I would be able to see a teammate get in there and take it out and I could just rush for the last point.
+
+67
+00:05:54,330 --> 00:05:55,642
+But it just doesn't happen.
+
+68
+00:05:56,530 --> 00:06:05,609
+And I stick with scout to try... At this point I'm really just trying to get behind people and pick off some medics or some snipers or something like that.
+
+69
+00:06:05,970 --> 00:06:07,237
+Because I can't go through the front door
+
+70
+00:06:07,760 --> 00:06:08,838
+Because the sentry is there.
+
+71
+00:06:08,940 --> 00:06:11,079
+So I kind of have to go all over the place here.
+
+72
+00:06:11,140 --> 00:06:12,800
+I get three or four kills in a row right here.
+
+73
+00:06:12,800 --> 00:06:13,398
+I get this scout.
+
+74
+00:06:13,460 --> 00:06:14,672
+Me and him go kind of one-on-one.
+
+75
+00:06:15,400 --> 00:06:17,216
+And put him six feet under.
+
+76
+00:06:17,700 --> 00:06:18,120
+Come around here.
+
+77
+00:06:18,120 --> 00:06:20,288
+This heavy is using the bear claws.
+
+78
+00:06:20,730 --> 00:06:21,749
+He stops to eat a sandwich.
+
+79
+00:06:21,830 --> 00:06:22,481
+I take him out.
+
+80
+00:06:23,030 --> 00:06:23,569
+Spin around.
+
+81
+00:06:23,610 --> 00:06:24,110
+There's a spy.
+
+82
+00:06:24,210 --> 00:06:27,909
+I can tell because he's running my direction with a sniper rifle out.
+
+83
+00:06:28,010 --> 00:06:28,510
+He dies.
+
+84
+00:06:29,150 --> 00:06:30,649
+And that was a good little streak there.
+
+85
+00:06:30,690 --> 00:06:32,197
+I come around this corner again.
+
+86
+00:06:32,880 --> 00:06:35,455
+And, like I said, I have to go, like, this kind of strange route.
+
+87
+00:06:36,300 --> 00:06:37,417
+And a soldier comes in here.
+
+88
+00:06:37,620 --> 00:06:38,673
+I kill him with a crit.
+
+89
+00:06:39,240 --> 00:06:40,206
+Lucky crit, I know.
+
+90
+00:06:40,910 --> 00:06:46,767
+But the sentry's still here, and I'm like, come on, there's got to be somebody who has to be able to take that out.
+
+91
+00:06:47,690 --> 00:06:49,444
+I come over here, I kill this spy.
+
+92
+00:06:50,190 --> 00:06:59,460
+I'm at the spawn room, and I'm just wishing right now that somebody would just cap that point so I could just steal this win and finally be done with this cold front gameplay.
+
+93
+00:06:59,500 --> 00:07:00,000
+Okay.
+
+94
+00:07:01,160 --> 00:07:04,894
+But see, right here, I'm just kind of like, okay, so what do I do now?
+
+95
+00:07:06,460 --> 00:07:07,699
+I'm just going to run back to the spawn.
+
+96
+00:07:07,760 --> 00:07:09,775
+Hopefully I can get behind somebody and pick somebody off.
+
+97
+00:07:10,420 --> 00:07:14,390
+But that's what I try and do, and as you can see, there's nobody here.
+
+98
+00:07:14,550 --> 00:07:16,563
+So I see this scout.
+
+99
+00:07:17,650 --> 00:07:18,388
+I start to lose.
+
+100
+00:07:18,450 --> 00:07:21,427
+He gets a nice shot on me, and that life is over.
+
+101
+00:07:21,990 --> 00:07:22,942
+And guess what I died from?
+
+102
+00:07:23,590 --> 00:07:26,297
+Yeah, the sentry gun that's sitting in the middle of the point.
+
+103
+00:07:27,360 --> 00:07:34,209
+So I think it's pretty clear now that I'm not going to be able to play Scout for that much longer.
+
+104
+00:07:34,990 --> 00:07:39,368
+I'm stuck kind of in a, I'm doing really good as the Scout.
+
+105
+00:07:39,850 --> 00:07:43,907
+I have this kind of mentality where I'm saying, oh, but I'm doing so well as the Scout.
+
+106
+00:07:44,490 --> 00:07:45,427
+I can't stop now.
+
+107
+00:07:45,570 --> 00:07:46,199
+Like, come on.
+
+108
+00:07:47,010 --> 00:07:48,909
+I don't want to go play like heavy or Demoman.
+
+109
+00:07:48,990 --> 00:07:51,747
+I'm doing the Scout gameplay and I'm doing pretty good.
+
+110
+00:07:52,290 --> 00:07:53,589
+I never do good with the Scout.
+
+111
+00:07:53,670 --> 00:07:55,139
+That's what was going through my head at this point.
+
+112
+00:07:55,320 --> 00:07:57,052
+So I didn't really want to change.
+
+113
+00:07:58,100 --> 00:08:05,010
+but you have to do sacrifices to better the team, and eventually that's what I say.
+
+114
+00:08:05,090 --> 00:08:15,619
+I wasn't that nice about it, though, because in my head, it was, God damn it, these motherfuckers, I swear to God, that was going through my head.
+
+115
+00:08:16,360 --> 00:08:17,297
+I'm a real idiot right here.
+
+116
+00:08:17,440 --> 00:08:27,209
+I come over here shooting this sentry over and over again, rather than shooting the engineer, but it was enough of a distraction, I guess, to have my teammates shoot a few missiles over there and take it out.
+
+117
+00:08:28,070 --> 00:08:41,459
+So at least that was going good for our team, and I really thought right here, because I think that was the sentry that was sitting on the point, I really thought that we were going to just push forward, and the sentry's gone, let's take it, let's take the point now.
+
+118
+00:08:42,360 --> 00:08:51,618
+But the curse of the five control point public server is still here, and we actually don't push any further.
+
+119
+00:08:52,600 --> 00:08:58,497
+I kill this soldier, I turn around, I smoke this spy, which is probably a Dead Ringer, so whatevs.
+
+120
+00:08:59,460 --> 00:09:07,010
+But what I'm not realizing at this point, I kill a couple more people and I distract myself a little bit here.
+
+121
+00:09:07,070 --> 00:09:09,369
+I kill one or two more people.
+
+122
+00:09:09,490 --> 00:09:11,538
+I get a fish kill right here on this guy, which is great.
+
+123
+00:09:12,100 --> 00:09:14,827
+But they're building a sentry up right now, again.
+
+124
+00:09:15,990 --> 00:09:20,508
+This is me just being an idiot and not realizing the fact that they're building a sentry.
+
+125
+00:09:21,030 --> 00:09:27,270
+The whole reason why we haven't been able to go in there is because they had a sentry in there, and I didn't do anything about it.
+
+126
+00:09:27,330 --> 00:09:29,710
+And right here, I run past it, and look at this.
+
+127
+00:09:29,750 --> 00:09:30,324
+Boom, boom.
+
+128
+00:09:30,590 --> 00:09:31,493
+There's a sentry there now.
+
+129
+00:09:33,520 --> 00:09:42,878
+So at this point, it's getting really, really difficult for me to want to play scout anymore, even though I'm doing very, very well as a scout right now.
+
+130
+00:09:44,060 --> 00:09:49,959
+I know as well as you know at this point that I need to change classes.
+
+131
+00:09:50,300 --> 00:09:52,031
+I need to change this up a little bit.
+
+132
+00:09:53,400 --> 00:09:54,993
+But I'd stay with the scout still.
+
+133
+00:09:55,820 --> 00:09:57,860
+I think this is the last thing I do with the scout.
+
+134
+00:09:57,900 --> 00:09:58,240
+I try.
+
+135
+00:09:58,240 --> 00:09:59,495
+I think I said I'm going to do one more.
+
+136
+00:09:59,900 --> 00:10:02,828
+And if we don't get it when I do one more, then I will change.
+
+137
+00:10:03,610 --> 00:10:06,290
+And this is a rage moment right here.
+
+138
+00:10:06,350 --> 00:10:08,705
+This is actually what makes me change classes for real.
+
+139
+00:10:09,490 --> 00:10:12,278
+I come around this corner and I'm like, alright, who am I going to pick off here?
+
+140
+00:10:12,960 --> 00:10:13,460
+Oh, you.
+
+141
+00:10:13,720 --> 00:10:14,794
+Yo, bang, got you.
+
+142
+00:10:15,280 --> 00:10:16,939
+Oh, Demoman, hey, what's going on, my friend?
+
+143
+00:10:17,000 --> 00:10:17,620
+How are you?
+
+144
+00:10:17,620 --> 00:10:21,019
+Let me just get one shot in the air by the lock and load, I believe it was.
+
+145
+00:10:21,200 --> 00:10:21,711
+Yes, it was.
+
+146
+00:10:22,140 --> 00:10:22,832
+And look at his health.
+
+147
+00:10:23,260 --> 00:10:23,844
+Look at his health.
+
+148
+00:10:25,980 --> 00:10:28,876
+So right now I go Super Saiyan 4 and I go heavy.
+
+149
+00:10:29,640 --> 00:10:36,019
+And this is where things start to turn for the much better at this point.
+
+150
+00:10:36,500 --> 00:10:40,356
+I'm using the Gloves of Running Urgently, the default minigun, and the sandwich.
+
+151
+00:10:41,220 --> 00:10:42,540
+And you'll see what happens.
+
+152
+00:10:42,560 --> 00:10:44,435
+Well, look what happens right when I go heavy.
+
+153
+00:10:45,100 --> 00:10:46,812
+We start rolling past everything.
+
+154
+00:10:47,860 --> 00:10:50,777
+And the sentry in this room is gone for some reason.
+
+155
+00:10:51,220 --> 00:10:55,029
+Apparently, when I decide to switch classes, it just disappears into thin air.
+
+156
+00:10:55,670 --> 00:10:56,606
+So I kill this scout.
+
+157
+00:10:56,870 --> 00:10:57,549
+I come into here.
+
+158
+00:10:57,590 --> 00:10:58,681
+I eat a sandwich real quick.
+
+159
+00:10:59,610 --> 00:11:00,921
+Take out this demoman.
+
+160
+00:11:01,930 --> 00:11:02,430
+And look at this.
+
+161
+00:11:02,780 --> 00:11:05,615
+There's no sentry here now, which is what I was prepared for.
+
+162
+00:11:06,660 --> 00:11:07,819
+Two spies try to get me.
+
+163
+00:11:07,860 --> 00:11:08,360
+That's one.
+
+164
+00:11:09,580 --> 00:11:10,238
+Here comes another one.
+
+165
+00:11:10,300 --> 00:11:12,133
+See, I'm freaking out and running around in a circle right here.
+
+166
+00:11:13,080 --> 00:11:14,155
+I think that's the same one.
+
+167
+00:11:14,500 --> 00:11:15,419
+Another one comes over.
+
+168
+00:11:15,460 --> 00:11:15,880
+Here he is.
+
+169
+00:11:15,880 --> 00:11:16,429
+Boom, get him.
+
+170
+00:11:17,120 --> 00:11:23,130
+Take out the scout, but obviously this is just... That's pure rage energy was coming out.
+
+171
+00:11:23,430 --> 00:11:24,422
+That was not bullets.
+
+172
+00:11:25,110 --> 00:11:26,119
+that was coming out of that gun.
+
+173
+00:11:26,200 --> 00:11:27,677
+That was pure rage.
+
+174
+00:11:27,920 --> 00:11:29,154
+And I almost did it.
+
+175
+00:11:29,740 --> 00:11:32,419
+And right here, I think I say, like, we almost got it.
+
+176
+00:11:32,560 --> 00:11:34,032
+Please, please push.
+
+177
+00:11:35,020 --> 00:11:36,409
+And eventually, we get it.
+
+178
+00:11:36,510 --> 00:11:38,544
+We get this second to last point.
+
+179
+00:11:39,410 --> 00:11:42,407
+And you'll see how horrible this is.
+
+180
+00:11:42,990 --> 00:11:46,387
+My brain was literally about to explode when this happened.
+
+181
+00:11:46,990 --> 00:11:47,940
+See, we got this medic here.
+
+182
+00:11:47,940 --> 00:11:49,054
+It's like, alright, let's go, buddy.
+
+183
+00:11:49,480 --> 00:11:50,817
+Go, go, go, go, go, boom, you're dead.
+
+184
+00:11:51,040 --> 00:11:51,619
+Let's keep going.
+
+185
+00:11:51,660 --> 00:11:53,135
+Oh, I got two medics here, you're telling me?
+
+186
+00:11:53,680 --> 00:11:55,399
+Oh, let's go, let's go, let's do it, let's do it.
+
+187
+00:11:55,480 --> 00:11:56,270
+So we get up here.
+
+188
+00:11:57,100 --> 00:11:57,789
+We push through.
+
+189
+00:11:57,830 --> 00:11:59,968
+And we actually get this point.
+
+190
+00:12:00,170 --> 00:12:01,289
+They try to build a sentry gun.
+
+191
+00:12:01,350 --> 00:12:01,887
+It goes down.
+
+192
+00:12:01,990 --> 00:12:04,263
+The engineer, I think, goes down, too, by this pyro.
+
+193
+00:12:05,490 --> 00:12:06,958
+So there's two medics behind me right now.
+
+194
+00:12:07,360 --> 00:12:07,930
+Charge maneuver.
+
+195
+00:12:08,500 --> 00:12:09,249
+Get rid of the engineer.
+
+196
+00:12:10,200 --> 00:12:11,379
+And look at what happens right here.
+
+197
+00:12:11,460 --> 00:12:11,820
+Look at this.
+
+198
+00:12:11,820 --> 00:12:12,996
+Look at the control points.
+
+199
+00:12:13,300 --> 00:12:14,369
+This is like neck and neck.
+
+200
+00:12:14,470 --> 00:12:15,826
+And bang, we get it.
+
+201
+00:12:16,190 --> 00:12:16,901
+And it's like, alright.
+
+202
+00:12:17,470 --> 00:12:20,689
+Like, finally, finally, we can end this.
+
+203
+00:12:20,910 --> 00:12:21,410
+Let's go.
+
+204
+00:12:22,410 --> 00:12:24,788
+So Pyro comes up behind us, tries to ruin our day.
+
+205
+00:12:25,050 --> 00:12:25,550
+Doesn't work.
+
+206
+00:12:26,010 --> 00:12:27,538
+I am in no mood right now.
+
+207
+00:12:28,000 --> 00:12:29,095
+This guy's almost got an Uber.
+
+208
+00:12:29,440 --> 00:12:29,940
+Let's go.
+
+209
+00:12:30,220 --> 00:12:31,419
+The game is over, baby.
+
+210
+00:12:31,480 --> 00:12:32,053
+We got this.
+
+211
+00:12:32,380 --> 00:12:32,880
+You ain't got...
+
+212
+00:12:33,310 --> 00:12:34,341
+Where's my medic?
+
+213
+00:12:35,210 --> 00:12:37,404
+Where's... What happened to my medic?
+
+214
+00:12:38,410 --> 00:12:40,105
+What happened to my medic?
+
+215
+00:12:40,670 --> 00:12:42,318
+So, this is a cut right here.
+
+216
+00:12:42,620 --> 00:12:43,210
+This is a cut.
+
+217
+00:12:43,820 --> 00:12:44,858
+I changed to spy.
+
+218
+00:12:44,980 --> 00:12:47,452
+This is about 15 minutes later.
+
+219
+00:12:48,940 --> 00:12:51,936
+My head exploded and I said, you know what, I'm just going to go spy.
+
+220
+00:12:52,720 --> 00:12:56,456
+Whatever is back here on this last point, I am going to kill it.
+
+221
+00:12:57,280 --> 00:12:58,793
+And then I'm going to pee on it.
+
+222
+00:12:59,680 --> 00:13:10,930
+So I was so bad at this point because after that happened, after we got killed, after we, after I got killed at that last point, it came back to the middle again.
+
+223
+00:13:11,270 --> 00:13:16,710
+And if that medic had just hit the button at the right time, it would have been fine.
+
+224
+00:13:16,770 --> 00:13:17,281
+But you know what?
+
+225
+00:13:17,670 --> 00:13:19,106
+Doesn't matter because guess what?
+
+226
+00:13:19,470 --> 00:13:20,308
+We went right here.
+
+227
+00:13:20,390 --> 00:13:21,465
+I don't care about my own life.
+
+228
+00:13:21,810 --> 00:13:22,925
+Get rid of the damn sentry.
+
+229
+00:13:23,330 --> 00:13:24,668
+Let's get on the point and let's win it.
+
+230
+00:13:24,790 --> 00:13:26,022
+And we end up winning it right here.
+
+231
+00:13:26,870 --> 00:13:27,375
+Yeah, we win it.
+
+232
+00:13:28,790 --> 00:13:33,899
+But anyways, stay tuned for tomorrow because tomorrow's going to be a big day, guys.
+
+233
+00:13:34,760 --> 00:13:40,809
+If you're watching this tomorrow, then hello, welcome to today, and I hope you enjoy my new video that's coming out.
+
+234
+00:13:41,250 --> 00:13:41,977
+Take care, guys.

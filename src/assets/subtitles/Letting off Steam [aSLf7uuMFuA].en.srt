@@ -1,0 +1,6739 @@
+1
+00:00:57,250 --> 00:00:57,751
+Okay, I'm back.
+
+2
+00:01:08,690 --> 00:01:09,190
+Oh.
+
+3
+00:01:12,510 --> 00:01:18,548
+I wanted to scream while, uh... Oh, I'm not... Oh, they can hear me?
+
+4
+00:01:19,190 --> 00:01:19,690
+Oh, no!
+
+5
+00:01:19,770 --> 00:01:20,889
+The magic is over!
+
+6
+00:01:20,930 --> 00:01:21,330
+It's ruined!
+
+7
+00:01:21,330 --> 00:01:22,509
+Alright, whatever, whatever.
+
+8
+00:01:22,570 --> 00:01:23,375
+It doesn't work.
+
+9
+00:01:25,870 --> 00:01:26,596
+Hey, everybody.
+
+10
+00:01:27,180 --> 00:01:27,867
+I'll just do it.
+
+11
+00:01:29,080 --> 00:01:32,259
+I have to announce this on Twitter, but hi, everybody.
+
+12
+00:01:32,380 --> 00:01:33,580
+It's Tyler from Valve News Network.
+
+13
+00:01:33,600 --> 00:01:34,451
+How you guys doing today?
+
+14
+00:01:35,100 --> 00:01:40,480
+Today, I am joined by a very, I can't say very good friend of mine.
+
+15
+00:01:40,500 --> 00:01:41,212
+I just met the guy.
+
+16
+00:01:41,700 --> 00:01:47,094
+I'm joined by a very popular live streamer that I've been a fan of since I was 13, I think.
+
+17
+00:01:49,280 --> 00:01:49,780
+Jerma985.
+
+18
+00:01:50,910 --> 00:01:52,169
+Hello, hello, Mr. Jerma.
+
+19
+00:01:52,230 --> 00:01:53,009
+How you doing today?
+
+20
+00:01:53,070 --> 00:01:55,026
+Hello, I'm doing well.
+
+21
+00:01:55,450 --> 00:02:00,370
+Thank you very much for taking time out of your day and your busy schedule to speak with us today.
+
+22
+00:02:00,390 --> 00:02:05,377
+Not so busy lately.
+
+23
+00:02:07,820 --> 00:02:08,815
+I stream three days a week.
+
+24
+00:02:09,120 --> 00:02:12,053
+I spend most of the time sitting there eating potato chips on the couch.
+
+25
+00:02:13,500 --> 00:02:14,000
+Oh, okay.
+
+26
+00:02:15,100 --> 00:02:19,449
+Is there a specific type of potato chip that you tend to gravitate towards?
+
+27
+00:02:19,810 --> 00:02:21,349
+Baked Lay's easiest question of the day.
+
+28
+00:02:21,390 --> 00:02:22,034
+Why baked?
+
+29
+00:02:24,750 --> 00:02:25,514
+because they're the crunchiest.
+
+30
+00:02:28,190 --> 00:02:28,550
+Are they?
+
+31
+00:02:28,550 --> 00:02:29,977
+Yeah.
+
+32
+00:02:32,470 --> 00:02:35,416
+You've got Bake Lazy, you've got Muncho's, and Muncho's are too salty.
+
+33
+00:02:37,080 --> 00:02:37,440
+Oh, okay.
+
+34
+00:02:37,440 --> 00:02:39,454
+So you can't handle too much salt in your potato chips.
+
+35
+00:02:40,360 --> 00:02:40,993
+Oh, no, no, no.
+
+36
+00:02:41,360 --> 00:02:41,860
+Okay.
+
+37
+00:02:42,240 --> 00:02:43,489
+That'd be ridiculous.
+
+38
+00:02:44,920 --> 00:02:46,980
+Yeah, too much salt in your life.
+
+39
+00:02:47,020 --> 00:02:48,752
+You've got to get rid of your sodium.
+
+40
+00:02:50,020 --> 00:02:50,550
+Oh.
+
+41
+00:02:51,060 --> 00:02:52,930
+We have too much salt in our diets anyways.
+
+42
+00:02:54,840 --> 00:02:55,340
+Okay.
+
+43
+00:02:55,380 --> 00:02:56,680
+We have too much salt in our diet.
+
+44
+00:02:56,700 --> 00:02:58,551
+Do you have any dietary tips for people?
+
+45
+00:02:59,960 --> 00:03:01,327
+Eat more salmon and eat more garlic.
+
+46
+00:03:02,010 --> 00:03:02,510
+How?
+
+47
+00:03:03,350 --> 00:03:05,566
+Completely in agreement on you on that.
+
+48
+00:03:06,130 --> 00:03:07,842
+You mentioned good friend.
+
+49
+00:03:08,950 --> 00:03:09,873
+I think you just made one.
+
+50
+00:03:12,560 --> 00:03:14,699
+Alright, let's do a legitimate introduction here.
+
+51
+00:03:14,760 --> 00:03:15,347
+Hey, everybody.
+
+52
+00:03:16,460 --> 00:03:17,452
+This is Letting Off Steam.
+
+53
+00:03:18,080 --> 00:03:23,058
+This is the usually Valve and video game podcast hosted by me, Tyler McVicker, on Valve News Network.
+
+54
+00:03:23,760 --> 00:03:26,565
+Usually we have a guest, and today's guest is Jerma985, aka Jeremy.
+
+55
+00:03:29,490 --> 00:03:31,387
+longtime live streamer, YouTube creator.
+
+56
+00:03:31,730 --> 00:03:37,729
+You might know him from his older Team Fortress 2 videos from a couple of years ago, Drimmer versus Star.
+
+57
+00:03:37,890 --> 00:03:39,001
+Everybody wants to see that happen.
+
+58
+00:03:39,870 --> 00:03:49,969
+And nowadays he is, in my opinion, one of the most high effort production value live streamers on the platform.
+
+59
+00:03:50,710 --> 00:03:56,658
+And if you don't believe me, go check out the Cardival stream, which apparently cost tens of thousands of dollars to create.
+
+60
+00:03:58,040 --> 00:03:58,540
+Jerma985.
+
+61
+00:04:01,940 --> 00:04:03,970
+Or you could have just said the Shpee guy, too.
+
+62
+00:04:04,030 --> 00:04:05,517
+I think a lot of people would have known what that was.
+
+63
+00:04:08,570 --> 00:04:09,829
+Is that what you want to be known as?
+
+64
+00:04:09,890 --> 00:04:13,143
+Like, after the career in live streaming is over, do you want to be known as the Shpee guy?
+
+65
+00:04:14,950 --> 00:04:17,329
+I don't think it matters what I want from that.
+
+66
+00:04:17,450 --> 00:04:18,957
+I think that just is what it is.
+
+67
+00:04:19,480 --> 00:04:19,880
+OK.
+
+68
+00:04:19,880 --> 00:04:21,559
+You don't get to decide, is what you're saying.
+
+69
+00:04:21,660 --> 00:04:22,934
+Yeah, I can't decide on that one.
+
+70
+00:04:23,500 --> 00:04:24,076
+OK, that's fair.
+
+71
+00:04:24,200 --> 00:04:24,700
+That's fair.
+
+72
+00:04:25,900 --> 00:04:30,289
+So we're going to get started just talking a little bit about you, the individual.
+
+73
+00:04:30,810 --> 00:04:33,065
+It seems as if, even though you stream so much,
+
+74
+00:04:33,750 --> 00:04:38,819
+You are incredibly active on the streams that you do.
+
+75
+00:04:39,360 --> 00:04:45,156
+It doesn't seem like you talk much about yourself on a personal level much at all.
+
+76
+00:04:46,600 --> 00:04:50,595
+And I'm sure there are a lot of people that would like to know a little bit more about Jeremy, the individual.
+
+77
+00:04:51,840 --> 00:04:55,689
+So before you started live streaming, what were you doing?
+
+78
+00:04:56,310 --> 00:04:57,563
+What were you attempting to be?
+
+79
+00:04:58,230 --> 00:05:00,883
+What were you trying to be before you landed on what you're doing today?
+
+80
+00:05:02,330 --> 00:05:05,010
+Essentially, I didn't know.
+
+81
+00:05:05,070 --> 00:05:12,579
+I was one of those people that had a lot of ideas and had a lot of things they wanted to be, but didn't know the avenue how to do them.
+
+82
+00:05:13,440 --> 00:05:14,279
+I wanted to be an actor.
+
+83
+00:05:14,320 --> 00:05:15,399
+I wanted to be a director.
+
+84
+00:05:15,480 --> 00:05:16,519
+I wanted to be a film editor.
+
+85
+00:05:16,580 --> 00:05:17,391
+I wanted to be a writer.
+
+86
+00:05:18,000 --> 00:05:20,674
+But I just had no idea how to do any of those things.
+
+87
+00:05:21,800 --> 00:05:23,959
+I tried to do production assistant work.
+
+88
+00:05:24,080 --> 00:05:25,639
+I was a wedding videographer.
+
+89
+00:05:25,760 --> 00:05:29,256
+I tried to do as many things in the industry as possible.
+
+90
+00:05:30,160 --> 00:05:32,254
+But nothing really stuck.
+
+91
+00:05:33,180 --> 00:05:41,540
+So I kind of really floated around in my early 20s, well into my late 20s, before I really found out that I kind of just fell into the YouTube thing.
+
+92
+00:05:41,660 --> 00:05:43,253
+I loved making videos.
+
+93
+00:05:44,120 --> 00:05:44,890
+Even before YouTube.
+
+94
+00:05:45,700 --> 00:05:48,798
+I loved just acting and performing.
+
+95
+00:05:49,220 --> 00:05:49,791
+And look at me!
+
+96
+00:05:50,280 --> 00:05:51,600
+I loved doing stuff like that.
+
+97
+00:05:51,620 --> 00:05:53,007
+It was a huge passion of mine.
+
+98
+00:05:53,690 --> 00:05:54,190
+So...
+
+99
+00:05:55,320 --> 00:06:02,650
+Going back to like my kind of late teens into my early 20s, that's what I cared about.
+
+100
+00:06:02,710 --> 00:06:04,706
+I wanted to be like a performer or an actor.
+
+101
+00:06:05,270 --> 00:06:09,863
+And I sort of accidentally fell into the whole YouTube thing just because I decided to make videos one day.
+
+102
+00:06:12,190 --> 00:06:13,480
+And you decided to make videos.
+
+103
+00:06:14,670 --> 00:06:16,094
+You opened your first channel in 2011.
+
+104
+00:06:18,360 --> 00:06:43,239
+um and you grew fairly quickly because of your connection to people like Ster um and also just the style that you were producing at the time was a bit I was I was actually I was a big fan of star like star was the really the first channel that I watched and I remember watching his he did a Diablo II playthrough like 10 years ago and I've gone oh I love Diablo II.
+
+105
+00:06:45,020 --> 00:06:45,993
+I can fucking do this.
+
+106
+00:06:46,560 --> 00:06:47,819
+I can play Diablo II and do this.
+
+107
+00:06:47,860 --> 00:06:48,667
+I'm going to do it right now.
+
+108
+00:06:50,060 --> 00:06:53,628
+And I started to try to make my first couple of videos.
+
+109
+00:06:54,310 --> 00:06:55,102
+Oh, I'm going to do TF2.
+
+110
+00:06:55,630 --> 00:06:56,163
+He does TF2?
+
+111
+00:06:56,470 --> 00:06:56,970
+I'll do that.
+
+112
+00:06:57,090 --> 00:06:59,249
+I'm going to do it a little bit better than he does too.
+
+113
+00:06:59,310 --> 00:07:00,039
+What do you think about that?
+
+114
+00:07:00,970 --> 00:07:01,830
+Like everybody does, right?
+
+115
+00:07:01,830 --> 00:07:13,679
+And I think that's part of the... Anytime you watch something or you get into like a creative field and you see somebody doing something, you kind of have that thing in the back of your head where you're like, I think I can do that too.
+
+116
+00:07:14,340 --> 00:07:15,531
+I'm going to try to do that too.
+
+117
+00:07:16,420 --> 00:07:19,326
+And hey, maybe I'll be just as good.
+
+118
+00:07:21,050 --> 00:07:24,650
+You want to be as good or better than the things that inspire you, right?
+
+119
+00:07:24,690 --> 00:07:29,858
+You want to like really, really try to reach over some of the things that inspire you to do things.
+
+120
+00:07:30,900 --> 00:07:32,268
+And that was kind of how it happened with me.
+
+121
+00:07:34,180 --> 00:07:41,028
+Not that I wanted to be like a better YouTuber than Star, but you see yourself trying to be as good, I guess.
+
+122
+00:07:42,490 --> 00:07:43,342
+I mean, that's how I started.
+
+123
+00:07:43,950 --> 00:07:46,788
+Shibby2142, I don't know if anyone remembers that name.
+
+124
+00:07:47,050 --> 00:07:47,881
+Rocketman, yeah.
+
+125
+00:07:48,550 --> 00:07:49,997
+Rocketman they talk about.
+
+126
+00:07:52,650 --> 00:07:55,745
+There was only, like, four people making TF2 videos back in the day.
+
+127
+00:07:56,870 --> 00:08:07,019
+And you mentioned people like Star, where a lot of the reasons why I had, you know, got into it or anything, and maybe had some, you know, cross-viewership and stuff, and he gave me a lot of viewers.
+
+128
+00:08:07,580 --> 00:08:13,858
+But the Uber update for TF2 was really where I started to see an uptick in viewers.
+
+129
+00:08:14,720 --> 00:08:15,220
+Oh, really?
+
+130
+00:08:15,580 --> 00:08:18,855
+It was doing those weapon videos, talking about new items and...
+
+131
+00:08:19,840 --> 00:08:23,508
+Anytime a major, major update, tons of new players were coming in, tons of new people were coming in.
+
+132
+00:08:24,210 --> 00:08:35,619
+So that was a big, big deal to... I think I... One of the biggest, most elaborate highs of my entire life are when I was on the front page of the TF2 subreddit.
+
+133
+00:08:36,460 --> 00:08:38,659
+I remember it was like, there's my video.
+
+134
+00:08:38,820 --> 00:08:40,817
+It's like, it's six rungs down.
+
+135
+00:08:41,200 --> 00:08:43,396
+Oh, it's not like number one, it's like number eight.
+
+136
+00:08:44,020 --> 00:08:45,347
+But, oh, that's my video.
+
+137
+00:08:45,990 --> 00:08:46,975
+Holy shit.
+
+138
+00:08:47,860 --> 00:08:49,060
+I'm the big deal now!"
+
+139
+00:08:49,080 --> 00:08:50,075
+And I freaked out.
+
+140
+00:08:50,400 --> 00:08:51,476
+I was so happy about it.
+
+141
+00:08:51,780 --> 00:08:56,760
+That video got maybe 3 or 4 thousand views or something over the course of a week or something.
+
+142
+00:08:56,800 --> 00:08:59,092
+I was like, holy shit, I was on cloud nine.
+
+143
+00:09:00,760 --> 00:09:01,647
+But that's where it started.
+
+144
+00:09:03,300 --> 00:09:09,280
+That's kind of where I got the major uptick in interest and video views and interest.
+
+145
+00:09:09,380 --> 00:09:16,529
+It was all tied back to that first free-to-play update in TF2 and obviously watching Star as well.
+
+146
+00:09:17,690 --> 00:09:18,519
+The Uber update.
+
+147
+00:09:18,620 --> 00:09:19,302
+Damn, that was...
+
+148
+00:09:21,390 --> 00:09:23,186
+2011 that was June 23rd 2011.
+
+149
+00:09:23,670 --> 00:09:25,380
+That was the big medic update.
+
+150
+00:09:25,440 --> 00:09:30,499
+Yeah That was that was a fun time for I was around at that point as well.
+
+151
+00:09:30,640 --> 00:09:33,120
+I remember Just I don't know.
+
+152
+00:09:33,180 --> 00:09:48,430
+I guess I'd been watching you since you had started Team Fortress 2 videos all together because I was just so religiously obsessed with TF2 and any of the content creators that were out there making what you would call TF tubers nowadays and
+
+153
+00:09:48,470 --> 00:09:49,770
+I think all of us were.
+
+154
+00:09:49,770 --> 00:09:59,879
+I think that that was the period of time where Team Fortress 2 was and is, I would say, one of the greatest games ever made.
+
+155
+00:10:00,860 --> 00:10:01,877
+Nobody could get enough of it.
+
+156
+00:10:02,040 --> 00:10:05,015
+It was seriously the most fun I've ever had sitting down at a computer.
+
+157
+00:10:05,960 --> 00:10:11,716
+It's arguably in the top five of most just incredible experiences I've ever had.
+
+158
+00:10:13,060 --> 00:10:13,560
+Wow.
+
+159
+00:10:14,080 --> 00:10:15,557
+And we all were in that space.
+
+160
+00:10:15,800 --> 00:10:17,655
+All of us felt the exact same way.
+
+161
+00:10:18,200 --> 00:10:21,260
+So that's why I was just like making them.
+
+162
+00:10:21,320 --> 00:10:22,018
+I was making them.
+
+163
+00:10:22,080 --> 00:10:23,192
+I was also watching them too.
+
+164
+00:10:23,980 --> 00:10:27,619
+I was watching TF2 videos as much as I was making them at that exact time.
+
+165
+00:10:27,720 --> 00:10:29,519
+So I think everybody cared.
+
+166
+00:10:29,640 --> 00:10:31,634
+We were all super obsessed with this space.
+
+167
+00:10:32,440 --> 00:10:33,779
+That's why the community was so huge.
+
+168
+00:10:33,820 --> 00:10:37,973
+It was so many of us that all thought the same way, that all thought the same stuff was cool.
+
+169
+00:10:40,260 --> 00:10:46,569
+It's nice being able to look back in hindsight on that community and how things were and get very nostalgic for it.
+
+170
+00:10:46,950 --> 00:10:51,578
+There are in the community now quite a few people that seem to be a little unwilling to let it go.
+
+171
+00:10:53,080 --> 00:10:56,974
+And I'm sure you deal with that as much as I do.
+
+172
+00:10:58,580 --> 00:11:02,194
+Would you say nowadays that Team Fortress 2 gameplay is your most requested thing?
+
+173
+00:11:03,900 --> 00:11:20,649
+no actually I would not at all oh really I think maybe the first couple of years of not making a TF2 video every you know a couple of weeks or something but I think like TF2 is sort of the the foundation from which my online sort of real online presence really started but
+
+174
+00:11:22,590 --> 00:11:46,409
+Nowadays, you see a comment maybe once in a while, but that's understandable, because here's another thing about the internet that I think a lot of people don't understand, is somebody may have watched, like, the ShpeeNest video three days ago for the first time, and then they come into the chat on a Twitch stream or a livestream or a new video, and that's, hey, you're gonna do that Shpee video again?
+
+175
+00:11:47,330 --> 00:11:50,069
+Because, like, literally three days ago, that's the first time that I've ever seen it.
+
+176
+00:11:50,210 --> 00:11:55,400
+And, like, they're not really necessarily aware of the extreme amount of time that may have passed.
+
+177
+00:11:55,460 --> 00:11:56,473
+They just saw the video.
+
+178
+00:11:57,000 --> 00:11:59,028
+And that's the video that they want to see next.
+
+179
+00:11:59,450 --> 00:12:00,387
+Because, like, oh, I liked that.
+
+180
+00:12:00,550 --> 00:12:01,718
+You're going to do that again?
+
+181
+00:12:03,570 --> 00:12:18,409
+so I think the time the passage of time uh especially in like a video on demand format I think a lot of people don't realize that people come in they watch a video that you made maybe years ago and they want to bring up like as if you did it last weekend sure
+
+182
+00:12:19,550 --> 00:12:20,499
+Okay, definitely.
+
+183
+00:12:21,570 --> 00:12:23,224
+It's funny how you bring up Shpi.
+
+184
+00:12:23,910 --> 00:12:29,545
+In my mind, you've always been the pirate spy, but... It's the same voice, don't matter.
+
+185
+00:12:31,250 --> 00:12:32,719
+They're all the same character, isn't it?
+
+186
+00:12:34,350 --> 00:12:35,864
+Oh, the pirate spy, yeah, the Shpi.
+
+187
+00:12:36,490 --> 00:12:39,018
+Literally, I've got four voices, they're all the same character.
+
+188
+00:12:39,540 --> 00:12:41,587
+There's the old man, there's that guy.
+
+189
+00:12:42,590 --> 00:12:43,090
+Yeah.
+
+190
+00:12:43,790 --> 00:12:44,562
+What were the other ones?
+
+191
+00:12:45,090 --> 00:12:48,380
+You just change the octave a little and then you make it a new character.
+
+192
+00:12:51,430 --> 00:13:00,126
+So you're a little bit older than me and I very much look up to you as like a person, as a creator, as a professional or whatever.
+
+193
+00:13:01,990 --> 00:13:06,659
+on a very... Just not to completely cut you off, but I still can't believe that.
+
+194
+00:13:07,400 --> 00:13:09,034
+That's shocking to hear that.
+
+195
+00:13:09,780 --> 00:13:12,118
+Anytime I hear somebody say something like that, I'm just like, holy shit.
+
+196
+00:13:12,380 --> 00:13:15,536
+And I kind of sit up a little bit like, my tie-on, I gotta... My tie-on's great.
+
+197
+00:13:16,420 --> 00:13:17,517
+I gotta be like a good presence.
+
+198
+00:13:17,740 --> 00:13:18,339
+I gotta be careful.
+
+199
+00:13:18,360 --> 00:13:19,737
+I don't wanna be... Oh, it's okay.
+
+200
+00:13:20,020 --> 00:13:21,258
+How am I influencing you?
+
+201
+00:13:21,360 --> 00:13:22,349
+Hopefully it's not for bad.
+
+202
+00:13:23,680 --> 00:13:28,369
+No, I've been a fan for years, and it's been amazing to watch...
+
+203
+00:13:29,170 --> 00:13:41,249
+the transition between YouTuber to Twitch streamer to variety Twitch streamer and just how you've taken the platform and kind of turned it on its head, how you interject these insane goofs through everything you do.
+
+204
+00:13:41,970 --> 00:13:48,119
+Like, even the real small ones, like, oh, I'm gonna build a computer and I've got this real expensive glass plating.
+
+205
+00:13:48,660 --> 00:13:49,451
+Oh, I broke it.
+
+206
+00:13:50,040 --> 00:13:51,193
+Oh, I killed Santa Claus.
+
+207
+00:13:51,780 --> 00:13:52,813
+All the way over to, like...
+
+208
+00:13:53,400 --> 00:13:57,100
+you know, the tens of thousands of dollars for a friggin' carnival live.
+
+209
+00:13:57,160 --> 00:14:01,970
+Like, I remember I was live streaming when you were streaming the carnival stream, and I had to stop.
+
+210
+00:14:02,030 --> 00:14:03,459
+I'm like, I cannot compete with this.
+
+211
+00:14:03,540 --> 00:14:04,519
+Everybody go watch that.
+
+212
+00:14:04,580 --> 00:14:07,328
+That's, like, I have, magic is happening on Twitch today.
+
+213
+00:14:11,720 --> 00:14:20,030
+Always make sure that you're... One thing I will say is regardless of what somebody else is doing, your content is important too.
+
+214
+00:14:20,350 --> 00:14:23,128
+And you should always, always... Oh, sorry.
+
+215
+00:14:23,390 --> 00:14:25,069
+I just punched you in the face.
+
+216
+00:14:25,170 --> 00:14:27,484
+You should always, always care about what you're doing too.
+
+217
+00:14:28,470 --> 00:14:28,970
+And...
+
+218
+00:14:29,790 --> 00:14:35,979
+I've heard people say things like that, like, oh, wow, I can't believe, like, you did that, like, you spent all that money and you did that carnival.
+
+219
+00:14:36,700 --> 00:14:38,499
+I could never compete with that.
+
+220
+00:14:38,620 --> 00:14:39,591
+Well, you're not supposed to be.
+
+221
+00:14:40,380 --> 00:14:42,559
+You know, you're supposed to be doing your own thing.
+
+222
+00:14:42,660 --> 00:14:43,907
+You're supposed to do the stuff that you're doing.
+
+223
+00:14:44,470 --> 00:14:45,709
+It's never a competition.
+
+224
+00:14:45,790 --> 00:14:46,498
+It's never supposed to be.
+
+225
+00:14:47,490 --> 00:14:50,307
+We all exist in this same kind of space doing our own thing.
+
+226
+00:14:50,730 --> 00:14:54,940
+And there's so many different people, so many different things that people are trying to do.
+
+227
+00:14:55,060 --> 00:14:56,839
+So some people are trying to do stuff that's funny.
+
+228
+00:14:56,940 --> 00:14:58,456
+Some people do high gameplay.
+
+229
+00:14:58,800 --> 00:15:01,918
+Some people are trying to do, you know, like just hanging out and talking.
+
+230
+00:15:02,300 --> 00:15:03,639
+There is no direct competition.
+
+231
+00:15:03,680 --> 00:15:04,249
+There really isn't.
+
+232
+00:15:04,940 --> 00:15:14,469
+And I try to make that really clear, too, is just because I'm like the psycho that spent a bunch of money on a carnival doesn't mean anybody else should need to feel like they have to do that.
+
+233
+00:15:15,170 --> 00:15:16,870
+You have your own strengths.
+
+234
+00:15:16,890 --> 00:15:17,706
+You have your own space.
+
+235
+00:15:17,930 --> 00:15:20,065
+And that's that's really important to know.
+
+236
+00:15:20,790 --> 00:15:21,260
+Sure.
+
+237
+00:15:21,260 --> 00:15:21,760
+OK.
+
+238
+00:15:22,200 --> 00:15:23,311
+I mean, like still.
+
+239
+00:15:24,220 --> 00:15:30,819
+So I won't look at it as like, oh, I need to compete, but I will definitely look at it like this is hugely inspirational as a creator.
+
+240
+00:15:31,260 --> 00:15:33,487
+The amount of effort that's going into this stuff.
+
+241
+00:15:34,490 --> 00:15:41,210
+Um, even stuff like the clown, like I know that was forever ago, but the, whoa, what is this?
+
+242
+00:15:41,230 --> 00:15:52,229
+Like a currency thing has stuck with me for so long where you just turn on your facecam and you're in full clown makeup for like 20 seconds.
+
+243
+00:15:52,950 --> 00:15:54,380
+And then we just go back to normal.
+
+244
+00:15:54,440 --> 00:15:55,474
+Like nothing happened.
+
+245
+00:15:55,940 --> 00:15:57,906
+That is so genius to me.
+
+246
+00:15:59,450 --> 00:16:05,487
+Well, the currency thing is just please, for the love of God, fill airtime and dead air.
+
+247
+00:16:06,470 --> 00:16:09,098
+Because the makeup wasn't done yet.
+
+248
+00:16:09,920 --> 00:16:10,793
+It was being finished.
+
+249
+00:16:11,260 --> 00:16:13,659
+So I had to try to find a way.
+
+250
+00:16:13,800 --> 00:16:18,637
+And my brain just kind of broken records itself anyways all the time without even me realizing it.
+
+251
+00:16:19,620 --> 00:16:22,049
+So that was just please fill air.
+
+252
+00:16:22,290 --> 00:16:26,028
+I cannot pay attention to anything that's going on besides the makeup being put on my face.
+
+253
+00:16:26,530 --> 00:16:28,089
+The words have to come out of my mouth.
+
+254
+00:16:28,170 --> 00:16:29,549
+It doesn't matter what they are.
+
+255
+00:16:29,650 --> 00:16:30,540
+They just have to come out.
+
+256
+00:16:31,450 --> 00:16:31,950
+Okay.
+
+257
+00:16:35,020 --> 00:16:39,560
+Yeah, it's just like it's you, it's Joel, and it's SimpleFlips.
+
+258
+00:16:39,580 --> 00:16:40,912
+Are you familiar with SimpleFlips?
+
+259
+00:16:41,860 --> 00:17:06,919
+I am very very vaguely but I don't know them personally or anything but I do know of them and the things they do you Joel and eddie whose simple flips are like my the only streamers that I watch I find it very difficult to watch a lot of live streamers because I don't have as a creator and I'm sure you understand this a whole lot of extra time to be able to just sit down and watch a live stream but it's completely different when I see somebody like yourself putting
+
+260
+00:17:08,380 --> 00:17:11,050
+You're like... It's completely... You're like putting on a show.
+
+261
+00:17:11,130 --> 00:17:16,279
+And I understand that you're not necessarily changing your personality very much or at all.
+
+262
+00:17:17,140 --> 00:17:17,640
+But...
+
+263
+00:17:18,350 --> 00:17:24,150
+I just, as a live streamer myself, I seem to like run out of steam after about two hours.
+
+264
+00:17:24,310 --> 00:17:27,584
+And even then I could run out of steam way quicker, letting off steam.
+
+265
+00:17:28,890 --> 00:17:35,550
+But someone like yourself, I could see that you stream for like seven, eight hours and you're still being yourself.
+
+266
+00:17:35,630 --> 00:17:40,699
+You're still being an entertaining person to watch for that amount of time.
+
+267
+00:17:41,580 --> 00:17:45,775
+I've watched you play frigging Binding of Isaac for hours.
+
+268
+00:17:47,160 --> 00:17:49,756
+and it's like a very repetitive kind of game.
+
+269
+00:17:50,420 --> 00:17:52,737
+And so obviously it's you that's carrying it along.
+
+270
+00:17:53,160 --> 00:17:57,034
+So I guess I'm asking as a creator myself, how do you do that?
+
+271
+00:17:58,860 --> 00:18:03,789
+Um, to be honest, that's just, that's what I do in the shower anyways.
+
+272
+00:18:04,490 --> 00:18:05,120
+What do you mean?
+
+273
+00:18:05,710 --> 00:18:08,069
+I like, I'm like, I never shut up.
+
+274
+00:18:08,230 --> 00:18:15,980
+Like, even when, okay, you know when you get put on hold, like you call, you know, you're on hold with a customer service or the doctor or something.
+
+275
+00:18:16,000 --> 00:18:17,780
+It's like, oh, please, please, I'm going to transfer you.
+
+276
+00:18:17,820 --> 00:18:18,932
+Please stay on hold for five minutes.
+
+277
+00:18:19,640 --> 00:18:21,966
+I just talk, I just talk like I'm talking to the person on the phone.
+
+278
+00:18:23,650 --> 00:18:24,150
+Okay.
+
+279
+00:18:24,290 --> 00:18:28,326
+I'm probably such a fucked up case study for a lot of these companies that they're just like, who's this guy talking to?
+
+280
+00:18:29,470 --> 00:18:31,409
+Why is this person speaking into the phone right now?
+
+281
+00:18:31,490 --> 00:18:32,709
+Like, nobody's even here.
+
+282
+00:18:32,750 --> 00:18:35,657
+Like, you know the call will be recorded?
+
+283
+00:18:37,120 --> 00:18:43,616
+I probably have some, I'm probably in a thousand different folders for, like, the guy that was weird on the phone that was just talking.
+
+284
+00:18:45,140 --> 00:18:46,740
+But yeah, like I talk in the shower.
+
+285
+00:18:46,780 --> 00:18:47,918
+I talk into the mirror.
+
+286
+00:18:48,020 --> 00:18:51,269
+I just... It's an outlet for me.
+
+287
+00:18:51,770 --> 00:18:52,110
+Okay.
+
+288
+00:18:52,110 --> 00:18:55,826
+If I wasn't doing it on stream, I would be doing it in my living room.
+
+289
+00:18:56,790 --> 00:18:58,769
+Like I would literally be just by myself.
+
+290
+00:18:58,830 --> 00:18:59,657
+I would just be talking.
+
+291
+00:19:01,330 --> 00:19:04,760
+Even when I'm lying down, I'm not... Let me just put it this way.
+
+292
+00:19:04,860 --> 00:19:06,714
+I don't talk when I'm lying down.
+
+293
+00:19:07,420 --> 00:19:14,619
+I'm not lying down with my eyes closed, with my hands on my head, sleeping on a pillow, going like, and that's when he opened up the door, and here comes Dick Van Dyke.
+
+294
+00:19:15,200 --> 00:19:16,372
+And he trips over the thing.
+
+295
+00:19:17,120 --> 00:19:23,490
+I mean, I'm not completely unhinged in that sense, but I just like talking.
+
+296
+00:19:23,590 --> 00:19:24,320
+I like hanging out.
+
+297
+00:19:25,010 --> 00:19:27,550
+This is the stuff that I used to do with my friends, just personal friends of mine.
+
+298
+00:19:27,570 --> 00:19:30,847
+We would just sit around in front of a TV and just talk at it.
+
+299
+00:19:31,330 --> 00:19:32,123
+We would play games.
+
+300
+00:19:32,570 --> 00:19:40,059
+We used to make our fathers in No Mercy in N64, and our fathers would fight CPU.
+
+301
+00:19:40,800 --> 00:19:42,291
+And we would just sit there and talk shit to each other.
+
+302
+00:19:43,400 --> 00:19:44,104
+Okay.
+
+303
+00:19:45,130 --> 00:19:46,249
+We would make all of it.
+
+304
+00:19:46,310 --> 00:19:51,309
+It would be like a four-man tornado tag match, and it would be our fathers fighting.
+
+305
+00:19:51,530 --> 00:19:53,110
+It'd be like, oh, whose dad's going to win today?
+
+306
+00:19:53,130 --> 00:19:55,216
+We would just be just laughing and talking.
+
+307
+00:19:56,440 --> 00:19:58,698
+So it's like it's in my entire nature.
+
+308
+00:19:58,960 --> 00:19:59,731
+I can't turn it off.
+
+309
+00:20:00,320 --> 00:20:04,653
+So I might as well if it's going to be on, might as well be on the camera doing it right.
+
+310
+00:20:06,800 --> 00:20:07,558
+Make money doing it.
+
+311
+00:20:07,640 --> 00:20:08,919
+Turn it into a career.
+
+312
+00:20:09,000 --> 00:20:09,508
+Yeah.
+
+313
+00:20:10,240 --> 00:20:12,118
+And that's and that's bizarre to me, too.
+
+314
+00:20:12,280 --> 00:20:14,778
+Like, I still can't believe that that is a possibility.
+
+315
+00:20:15,000 --> 00:20:15,500
+Sure.
+
+316
+00:20:16,990 --> 00:20:26,080
+But I mean, in my opinion, people like you deserve it because they make like, it's way better than a lot of the people that are on the platform because there's effort put into it.
+
+317
+00:20:26,120 --> 00:20:27,419
+There's extra stuff put into it.
+
+318
+00:20:27,480 --> 00:20:28,933
+There are layers to what you're doing.
+
+319
+00:20:29,700 --> 00:20:36,420
+And I understand that sometimes if you're just going to play a game like, you know, like a Mario game or something real simple, you're just going to be like legit streaming.
+
+320
+00:20:36,480 --> 00:20:39,018
+But a lot of the time it always seems like you have something up your sleeve.
+
+321
+00:20:39,360 --> 00:20:43,691
+And that's part of the reason why I like watching so much because I don't know what the hell's going to happen.
+
+322
+00:20:46,960 --> 00:20:49,499
+So what is he going to do?
+
+323
+00:20:49,580 --> 00:21:02,709
+That's funny to me in a way, because I have to stay interested and this is I've talked about this with my stream before, too, is if I do not stay interested and engaged, I'm not going to do it.
+
+324
+00:21:03,850 --> 00:21:04,825
+I would leave tomorrow.
+
+325
+00:21:05,130 --> 00:21:08,700
+I would not stream ever again if I couldn't be interested in what I was doing.
+
+326
+00:21:08,740 --> 00:21:09,579
+I can't pretend.
+
+327
+00:21:09,620 --> 00:21:10,358
+I can't force it.
+
+328
+00:21:10,460 --> 00:21:11,199
+It's something I can't do.
+
+329
+00:21:11,220 --> 00:21:11,908
+I physically can't do it.
+
+330
+00:21:12,840 --> 00:21:25,028
+So if I cannot find ways to make myself interested, engaged and oh, yeah, I want to find a way with me and check and like have a thing for an hour, I wouldn't do it.
+
+331
+00:21:28,090 --> 00:21:35,558
+Okay, so I'm going to circle back to this, but you brought up specifically playing video games with your friends when you were like a teenager or whatever on N64.
+
+332
+00:21:37,140 --> 00:21:43,000
+I would like to know a little bit more about you and video games and creative stuff while you were growing up.
+
+333
+00:21:43,120 --> 00:21:44,995
+I always find that incredibly interesting.
+
+334
+00:21:45,620 --> 00:21:49,492
+So according to your Wikipedia page, you were born in the 80s.
+
+335
+00:21:52,300 --> 00:21:53,335
+An 80s baby, yeah.
+
+336
+00:21:53,660 --> 00:21:54,584
+You're an 80s baby.
+
+337
+00:21:55,810 --> 00:21:58,685
+So, do you remember the first video game you ever played?
+
+338
+00:21:59,670 --> 00:22:00,796
+Yeah, it was my dad playing it.
+
+339
+00:22:01,480 --> 00:22:01,980
+Oh, really?
+
+340
+00:22:02,560 --> 00:22:06,507
+Yeah, I remember it was Super Mario Brothers for the just NES.
+
+341
+00:22:07,890 --> 00:22:12,850
+And we used to have this thing where we would, me and my brother and my sister, we would play it so frequently.
+
+342
+00:22:12,950 --> 00:22:13,929
+We'd play it all the time.
+
+343
+00:22:13,990 --> 00:22:16,070
+And we were terrible at it.
+
+344
+00:22:16,090 --> 00:22:17,162
+We were not very good at it at all.
+
+345
+00:22:17,930 --> 00:22:25,190
+So my father used to, we used to bug him so often about like, because he knew how to play really well.
+
+346
+00:22:25,230 --> 00:22:26,890
+We were really, really, really little kids.
+
+347
+00:22:26,910 --> 00:22:28,204
+So we weren't really good at it at all.
+
+348
+00:22:28,710 --> 00:22:33,399
+So he would tell us, hey, he didn't want to like keep having to play the game for us.
+
+349
+00:22:34,220 --> 00:22:39,377
+So he would just tell us to get get to Koopa with three lives and he would beat the game for us.
+
+350
+00:22:40,300 --> 00:22:40,720
+And he did.
+
+351
+00:22:40,720 --> 00:22:42,140
+And we'd be like, oh, we just got to get to the end.
+
+352
+00:22:42,160 --> 00:22:44,586
+We got to get to Koopa with three lives and dad's going to beat it.
+
+353
+00:22:45,930 --> 00:22:54,429
+So, and that was his way to kind of be like, okay, like, close the door and, like, kind of leave us alone for a while.
+
+354
+00:22:54,710 --> 00:22:55,210
+Yeah.
+
+355
+00:22:55,710 --> 00:22:59,009
+But we would eventually do it, and it would be, you know, it would be like a Pog moment.
+
+356
+00:22:59,170 --> 00:23:01,038
+I know, I'm using Twitch lingo here.
+
+357
+00:23:01,420 --> 00:23:02,395
+Pog in the 80s, sure.
+
+358
+00:23:02,720 --> 00:23:05,996
+Yeah, when we got to the last level, we got to that area, it was like...
+
+359
+00:23:06,860 --> 00:23:10,916
+Alright, like, dad, you gotta come beat the game because we can't, his three lives.
+
+360
+00:23:11,800 --> 00:23:21,749
+And I think somewhere internally in his mind, whenever that happened, because he knew we weren't very good at it, so if we ever got there, now he's like, oh shit, I gotta beat this game now for these kids.
+
+361
+00:23:22,950 --> 00:23:27,060
+I told him I would do it, and I don't have very many memories of him not doing it.
+
+362
+00:23:27,120 --> 00:23:28,079
+Oh, really?
+
+363
+00:23:28,120 --> 00:23:28,620
+Yeah.
+
+364
+00:23:28,730 --> 00:23:31,666
+No, and I don't have very many memories of him doing it either, though.
+
+365
+00:23:32,410 --> 00:23:33,778
+I just remember he did.
+
+366
+00:23:34,080 --> 00:23:38,076
+Like, he just had the controller in his hand and that's all that mattered is watching him do it.
+
+367
+00:23:39,000 --> 00:23:39,966
+Oh, watching him play.
+
+368
+00:23:42,040 --> 00:23:50,410
+And a lot of the future of just video games and why Twitch and YouTube got so popular with gaming is everybody loves that.
+
+369
+00:23:50,490 --> 00:23:52,401
+Everybody loves watching somebody else play a game.
+
+370
+00:23:54,050 --> 00:23:56,910
+You go back to the times that I told you, but we play N64 with friends.
+
+371
+00:23:56,930 --> 00:23:58,345
+It'd be like, oh, I want I want to watch you.
+
+372
+00:23:58,870 --> 00:23:59,647
+I want to watch you do that.
+
+373
+00:23:59,770 --> 00:24:00,509
+I'm going to sit on the couch.
+
+374
+00:24:00,550 --> 00:24:00,990
+I don't care.
+
+375
+00:24:00,990 --> 00:24:02,676
+I'm going to watch you play this whole game.
+
+376
+00:24:03,940 --> 00:24:05,391
+I used to Metal Gear Solid.
+
+377
+00:24:06,480 --> 00:24:12,880
+I used to be invited over friends houses because they knew that I was going to hang out and watch.
+
+378
+00:24:12,920 --> 00:24:18,567
+And when they got to the spam, the circle button during the torture sequence, I would be able to destroy it every time.
+
+379
+00:24:20,930 --> 00:24:21,988
+So it'd be like, alright, man.
+
+380
+00:24:22,130 --> 00:24:23,519
+Hey, I'm going to play Metal Gear Solid.
+
+381
+00:24:23,760 --> 00:24:25,700
+You take the controller, though, during the spam part.
+
+382
+00:24:25,720 --> 00:24:26,938
+Yeah, I got you.
+
+383
+00:24:27,100 --> 00:24:27,600
+And it'd be like.
+
+384
+00:24:27,620 --> 00:24:30,637
+Alright.
+
+385
+00:24:31,080 --> 00:24:31,870
+I would kill it every time.
+
+386
+00:24:32,640 --> 00:24:38,090
+So growing up in the 80s and 90s, you mentioned that you have a brother and a sister.
+
+387
+00:24:38,150 --> 00:24:39,086
+I have two brothers.
+
+388
+00:24:39,350 --> 00:24:40,057
+I'm the oldest.
+
+389
+00:24:41,430 --> 00:24:43,804
+Where do you sit in that?
+
+390
+00:24:44,790 --> 00:24:45,290
+I'm the youngest.
+
+391
+00:24:45,450 --> 00:24:46,066
+You're the youngest.
+
+392
+00:24:46,210 --> 00:24:46,755
+Okay, cool.
+
+393
+00:24:48,470 --> 00:24:51,409
+So you grew up with some older kids around you.
+
+394
+00:24:51,590 --> 00:24:53,559
+You likely just had video games in the house then.
+
+395
+00:24:55,750 --> 00:25:06,539
+Growing up in the 80s and 90s without really the internet, were you like wholeheartedly like into video games or was it just one of many things that you were finding yourself being attracted to growing up?
+
+396
+00:25:07,880 --> 00:25:12,359
+I think video games were a big part of it, but also acting, too.
+
+397
+00:25:12,520 --> 00:25:13,729
+I really wanted to be an actor.
+
+398
+00:25:13,890 --> 00:25:17,366
+I wanted to be at least something to do in the entertainment industry.
+
+399
+00:25:18,110 --> 00:25:20,581
+I didn't know exactly what that was, but I knew I wanted to be there.
+
+400
+00:25:22,510 --> 00:25:29,680
+I knew that watching guys like Jim Carrey in The Mask and stuff, just being like, wow, I want to be that guy.
+
+401
+00:25:29,880 --> 00:25:30,989
+I want to be the guy in The Mask.
+
+402
+00:25:32,460 --> 00:25:34,565
+So acting, video games, and...
+
+403
+00:25:36,530 --> 00:25:41,688
+I don't want to say really directing, although I really tried to pivot in my later kind of young life.
+
+404
+00:25:42,130 --> 00:25:47,670
+I really kind of wanted to get into camera work and but I just didn't have the mental capacity for it.
+
+405
+00:25:47,770 --> 00:25:53,459
+So yeah, it's acting in video games really carried me all the way through into my mid into my late 20s.
+
+406
+00:25:53,840 --> 00:25:56,180
+And here we are now still and still something I care about.
+
+407
+00:25:56,200 --> 00:25:56,700
+Yeah.
+
+408
+00:25:57,860 --> 00:25:59,359
+So were you, like, in theater club?
+
+409
+00:25:59,420 --> 00:26:02,279
+Did you do, uh, plays and stuff as a kid?
+
+410
+00:26:02,460 --> 00:26:04,059
+Yeah, like, very early on.
+
+411
+00:26:04,120 --> 00:26:05,074
+No, I didn't.
+
+412
+00:26:05,440 --> 00:26:13,938
+Once we, once high school became, um, into the focal point of my life, I really stopped doing, like, theater stuff or trying to do, like, theater club.
+
+413
+00:26:14,920 --> 00:26:21,070
+But when I was really young, yeah, I did plays and stuff in some of the old, uh, like, middle schools and all that.
+
+414
+00:26:21,130 --> 00:26:25,599
+But once I got into high school, it wasn't anything I really, I didn't really like theater anymore.
+
+415
+00:26:26,180 --> 00:26:34,229
+Mmm, I got I started to get more involved into Digital media more than actual physical standing on a stage media.
+
+416
+00:26:34,910 --> 00:26:35,410
+Okay.
+
+417
+00:26:35,970 --> 00:26:37,375
+Alright so
+
+418
+00:26:38,980 --> 00:26:46,490
+I find even myself with a lot of content creators out there that the need to create was always there.
+
+419
+00:26:46,830 --> 00:26:50,130
+YouTube and Twitch just kind of became an outlet for that creativity.
+
+420
+00:26:50,170 --> 00:26:50,929
+Do you know what I mean?
+
+421
+00:26:50,970 --> 00:26:52,256
+Yeah.
+
+422
+00:26:53,200 --> 00:27:01,737
+And so like in my case, I remember I used to steal my parents' camcorder and like shoot little movies with my brothers outside or in the basement or something.
+
+423
+00:27:03,160 --> 00:27:05,265
+Were you making things growing up?
+
+424
+00:27:07,010 --> 00:27:17,370
+Yeah, I mean, like what you described, it was, you know, friends and siblings and, you know, like you said, get the camcorder and do, like, a little play in the living room or do, like, a little skit outside.
+
+425
+00:27:17,430 --> 00:27:18,849
+And then you watch it back.
+
+426
+00:27:18,930 --> 00:27:19,656
+There's no editing.
+
+427
+00:27:20,200 --> 00:27:21,599
+You just watch the whole thing back.
+
+428
+00:27:21,680 --> 00:27:23,920
+And it sucks, but you just laugh at it.
+
+429
+00:27:23,940 --> 00:27:25,690
+Like, oh, yeah, it was funny when you did that.
+
+430
+00:27:27,500 --> 00:27:29,035
+You do like eight takes in a row.
+
+431
+00:27:29,500 --> 00:27:30,238
+All of them are left in.
+
+432
+00:27:30,320 --> 00:27:30,965
+It doesn't even matter.
+
+433
+00:27:32,800 --> 00:27:33,300
+Yeah.
+
+434
+00:27:33,990 --> 00:27:34,490
+Yeah.
+
+435
+00:27:34,990 --> 00:27:35,844
+I lived that life too.
+
+436
+00:27:36,190 --> 00:27:37,609
+I had a brother, a sister.
+
+437
+00:27:37,690 --> 00:27:39,409
+I had friends in the neighborhood.
+
+438
+00:27:39,490 --> 00:27:42,468
+We used to do just little dumb things when we were in middle school.
+
+439
+00:27:42,870 --> 00:27:43,110
+Yeah.
+
+440
+00:27:43,110 --> 00:27:45,005
+That's awesome.
+
+441
+00:27:45,670 --> 00:27:46,413
+I lived that life too.
+
+442
+00:27:48,260 --> 00:27:52,790
+And then I remember you were telling me before the stream you wanted to get into specifically voice acting.
+
+443
+00:27:52,830 --> 00:27:54,046
+Right.
+
+444
+00:27:54,370 --> 00:27:57,979
+At what point did that take over, the voice acting in particular?
+
+445
+00:28:02,410 --> 00:28:06,378
+Realistically speaking, I probably always wanted to do that.
+
+446
+00:28:07,320 --> 00:28:09,071
+But, you know, with the...
+
+447
+00:28:10,520 --> 00:28:15,889
+I'm not sure if there's a saying for it, but there's things that you know that you're good at, but you don't necessarily want to do them.
+
+448
+00:28:16,610 --> 00:28:20,510
+You'd rather try to do something that you might not be very good at, but you want to try.
+
+449
+00:28:20,570 --> 00:28:25,790
+And I was always good at doing voices and stuff.
+
+450
+00:28:25,810 --> 00:28:27,037
+I would make my friends laugh.
+
+451
+00:28:27,540 --> 00:28:29,857
+I was doing that for years at the lunch table.
+
+452
+00:28:30,340 --> 00:28:31,433
+But I was like, yeah, I do that.
+
+453
+00:28:31,980 --> 00:28:33,880
+I don't really... I want to do something else, though.
+
+454
+00:28:33,880 --> 00:28:34,402
+I don't want to do that.
+
+455
+00:28:36,390 --> 00:28:44,587
+So, I mean, it really probably into my mid-20s, early 20s, is when I really wanted to be more involved with microphone stuff.
+
+456
+00:28:45,890 --> 00:28:46,390
+Okay.
+
+457
+00:28:46,870 --> 00:28:48,902
+Late teens into early 20s, I'd say.
+
+458
+00:28:50,390 --> 00:28:54,466
+And through this whole time, you were still finding yourself attracted to video games?
+
+459
+00:28:55,430 --> 00:28:55,590
+Yeah.
+
+460
+00:28:55,590 --> 00:28:56,090
+Oh, yeah.
+
+461
+00:28:56,210 --> 00:28:56,889
+I played them every day.
+
+462
+00:28:56,910 --> 00:28:57,904
+Oh, really?
+
+463
+00:28:58,310 --> 00:28:58,810
+Every day.
+
+464
+00:28:58,870 --> 00:29:03,280
+This is, I mean, if you talk about like back in the World of Warcraft launch, that was like 2004?
+
+465
+00:29:03,300 --> 00:29:03,800
+Yep.
+
+466
+00:29:05,740 --> 00:29:06,998
+I was obsessed with that game.
+
+467
+00:29:07,120 --> 00:29:08,960
+I literally, that's all I did.
+
+468
+00:29:09,000 --> 00:29:13,570
+I played World of Warcraft and Team Fortress 2 like 2004 to 2008.
+
+469
+00:29:13,570 --> 00:29:15,057
+And then like 2008 plus was like TF2.
+
+470
+00:29:17,830 --> 00:29:21,270
+Before 2004 was just anything I could get my hands on, right?
+
+471
+00:29:21,330 --> 00:29:23,460
+Like anything that you could play that was on a console or anything.
+
+472
+00:29:23,520 --> 00:29:25,111
+I didn't get into PC gaming really until...
+
+473
+00:29:26,500 --> 00:29:35,690
+It was like TF Classic and the original Counter-Strike 1.6 was like my first real kind of dip into PC gaming.
+
+474
+00:29:35,730 --> 00:29:36,238
+Okay.
+
+475
+00:29:37,030 --> 00:29:38,268
+But I didn't play that.
+
+476
+00:29:38,430 --> 00:29:38,890
+I did.
+
+477
+00:29:38,890 --> 00:29:47,309
+I played PC games, but I mean, when you have a console in front of you in your living room, I mean, I wasn't doing it for any career or anything like that.
+
+478
+00:29:47,830 --> 00:29:52,236
+But before like the early 2000s, I wasn't really on the PC except for like Diablo II.
+
+479
+00:29:54,860 --> 00:29:57,750
+I played Diablo II on an old HP computer with, like, the monitor.
+
+480
+00:29:57,790 --> 00:30:03,426
+I had to, like, hit it all the time because the thing was just, like, had, like, a little, like, scan line up top.
+
+481
+00:30:05,010 --> 00:30:09,210
+I didn't know that, like, wait a minute, PC games can be, like, better than console games?
+
+482
+00:30:09,230 --> 00:30:11,110
+I didn't know that until, like, somewhere in the early 2000s.
+
+483
+00:30:11,110 --> 00:30:11,610
+Okay.
+
+484
+00:30:14,840 --> 00:30:17,955
+So, a lot of console games in the late 80s through the 90s.
+
+485
+00:30:18,960 --> 00:30:23,856
+Late 90s, early 2000s, you started playing what sounds like Blizzard and Valve titles.
+
+486
+00:30:25,140 --> 00:30:25,640
+Absolutely.
+
+487
+00:30:25,920 --> 00:30:26,516
+That's awesome.
+
+488
+00:30:26,680 --> 00:30:27,253
+That's awesome.
+
+489
+00:30:27,560 --> 00:30:32,348
+Yeah, I wish I could have been around late 90s PC stuff.
+
+490
+00:30:33,230 --> 00:30:36,930
+I was born in 97, so I didn't really get to start doing any of this until, like, 08, 2007, 2008.
+
+491
+00:30:36,930 --> 00:30:37,430
+So...
+
+492
+00:30:39,790 --> 00:31:04,869
+um but that's yeah that that was my I would say that's that was probably my my favorite video gaming era and I know I'm old I know people look people are gonna say it I know they are but that like late 90s into early 2000s into the somewhere into the mid 2000s I know hey here we go here we go I know I already I already see the comments I can already see them they were in my head but Diablo II was like the was
+
+493
+00:31:06,570 --> 00:31:07,902
+Nothing can ever compare to it.
+
+494
+00:31:08,730 --> 00:31:16,180
+They made Diablo 3 and they essentially just... Diablo 3 was... They didn't even have like any original people on the original team.
+
+495
+00:31:16,280 --> 00:31:18,487
+It was just sort of like they had a franchise and then Diablo 4.
+
+496
+00:31:19,550 --> 00:31:21,049
+I don't even know if that's going to be any good.
+
+497
+00:31:21,130 --> 00:31:27,629
+Even less people that are... It's like a... It's a never-endingly kind of diluted project in my opinion.
+
+498
+00:31:27,870 --> 00:31:28,370
+Yeah.
+
+499
+00:31:28,890 --> 00:31:36,858
+that started as, like, Diablo 1, and, like, you're on the roller coaster, and the roller coaster just goes straight down, and then you end up hitting the brakes at, like, Diablo 4.
+
+500
+00:31:38,660 --> 00:31:39,956
+It's just a franchise at this point.
+
+501
+00:31:40,280 --> 00:31:42,039
+It's like opening up a McDonald's down the street.
+
+502
+00:31:42,140 --> 00:31:42,784
+It's just a franchise.
+
+503
+00:31:45,780 --> 00:31:49,208
+That's how I feel about kind of how PC gaming for me has evolved a little bit.
+
+504
+00:31:49,970 --> 00:31:50,370
+Oh, really?
+
+505
+00:31:50,370 --> 00:31:51,639
+Deluded across the board even now?
+
+506
+00:31:53,290 --> 00:31:53,790
+Um...
+
+507
+00:31:54,620 --> 00:32:01,429
+I think the problem, like, you mentioned Blizzard and Valve were the two companies that I... That's kind of what I mean by that.
+
+508
+00:32:01,810 --> 00:32:05,928
+Blizzard and Valve were making these insane experiences all the time.
+
+509
+00:32:06,430 --> 00:32:08,004
+For a stretch there.
+
+510
+00:32:08,670 --> 00:32:10,409
+And then, look, I haven't played Half-Life Alyx.
+
+511
+00:32:10,510 --> 00:32:11,602
+I know it's supposed to be really good.
+
+512
+00:32:12,370 --> 00:32:18,318
+But it feels like those two juggernauts of this space sort of went away.
+
+513
+00:32:19,700 --> 00:32:28,389
+They sort of decided that they were going to be more... After the Activision Blizzard merger, it was really clear that that was going to be kind of, I don't know if I like that.
+
+514
+00:32:29,130 --> 00:32:31,703
+And turns out that was probably an accurate thing to say.
+
+515
+00:32:33,010 --> 00:32:36,738
+And then Valve really got more involved in the business side of stuff, you know, with operating Steam and...
+
+516
+00:32:37,480 --> 00:32:42,298
+They were acquiring teams and companies over the years to try to bring it and make some new things.
+
+517
+00:32:42,800 --> 00:32:43,592
+Dota came out.
+
+518
+00:32:44,160 --> 00:32:46,000
+I don't play MOBAs.
+
+519
+00:32:46,000 --> 00:32:47,389
+I don't really care about MOBAs at all.
+
+520
+00:32:47,630 --> 00:32:48,130
+Me neither.
+
+521
+00:32:48,150 --> 00:32:51,465
+I played Smite for a little while, but that didn't really stick.
+
+522
+00:32:52,710 --> 00:32:55,616
+But yeah, they became a lot more business oriented and hardware oriented.
+
+523
+00:32:57,260 --> 00:32:58,860
+Um, yeah, complete.
+
+524
+00:32:58,900 --> 00:33:00,319
+I mean, I am valve news network.
+
+525
+00:33:00,420 --> 00:33:02,900
+I have all the insider information.
+
+526
+00:33:02,940 --> 00:33:06,130
+If you ever want to know about what's going on at valve, feel free to ask.
+
+527
+00:33:06,170 --> 00:33:06,670
+really?
+
+528
+00:33:06,770 --> 00:33:07,707
+Yeah, I probably know.
+
+529
+00:33:07,890 --> 00:33:09,087
+No, I'm not even joking.
+
+530
+00:33:09,310 --> 00:33:10,209
+I'm not even joking.
+
+531
+00:33:10,270 --> 00:33:13,407
+Um, uh, but I really do.
+
+532
+00:33:13,870 --> 00:33:14,543
+I know you have VR.
+
+533
+00:33:14,910 --> 00:33:16,689
+I really do recommend Half-Life: Alyx.
+
+534
+00:33:16,830 --> 00:33:21,000
+If you ever get a chance, um, that game made me weep like a baby.
+
+535
+00:33:21,040 --> 00:33:24,778
+Uh, it's huge return to form for them.
+
+536
+00:33:25,260 --> 00:33:25,760
+And, uh,
+
+537
+00:33:27,960 --> 00:33:33,330
+That's really good to hear, actually, because I haven't heard somebody say something like that in at least the last five years.
+
+538
+00:33:33,490 --> 00:33:34,158
+Yeah.
+
+539
+00:33:35,070 --> 00:33:47,420
+I mean, there's some stuff that you'd probably like to hear that I'd rather say off stream so that I don't get anybody sued, but just know that Half-Life Alyx is the beginning of something quite amazing, at least from Valve's perspective.
+
+540
+00:33:47,720 --> 00:33:48,220
+And again...
+
+541
+00:33:49,180 --> 00:34:15,979
+I I would really recommend you play Half-Life: Alyx I don't know if you'd stream it or not I mean why not that's free money but really you should really try and play it have you been spoiled wait did you just say free money yeah no I I look I haven't been spoiled at all because I haven't looked into it at all okay um as soon as I say this your people are going to try to do it so you may want to play it as soon as possible uh oh god what do you know about Half-Life: Alyx
+
+542
+00:34:17,400 --> 00:34:46,499
+um okay here's what I know about Half-Life: Alyx yes don't look at the chat on this youtube stream anymore they made the knuckles controllers that you can move your fingers independently yes okay that's it oh wait really that's all you know I said I don't I don't know anything else anything okay um well it's a prequel you play as Alex vance from Half-Life 2 uh five-ish years before Half-Life 2 takes place oh cool
+
+543
+00:34:47,340 --> 00:34:49,671
+They recast Alex Vance, which is bullshit.
+
+544
+00:34:51,700 --> 00:34:57,908
+And I'm good friends with Merle Dandridge, the old Alex Vance from Half-Life 2 and all that, and that was a nightmare.
+
+545
+00:34:59,070 --> 00:35:00,064
+Yeah, play it.
+
+546
+00:35:00,510 --> 00:35:02,001
+Like, please play it.
+
+547
+00:35:03,330 --> 00:35:11,930
+It's... VR was going to be one of the things I was doing when I came back from sort of the medical things that I had going on.
+
+548
+00:35:12,050 --> 00:35:14,208
+Would that hurt you to play VR for long periods of time?
+
+549
+00:35:14,430 --> 00:35:14,998
+I'm sorry for...
+
+550
+00:35:15,870 --> 00:35:16,370
+No, no, that's it.
+
+551
+00:35:17,030 --> 00:35:17,530
+It's all good.
+
+552
+00:35:17,880 --> 00:35:19,739
+It's something I've been dealing with for years now.
+
+553
+00:35:19,860 --> 00:35:23,460
+So but yeah, VR was like, oh, OK, I got it.
+
+554
+00:35:23,520 --> 00:35:24,800
+Can I stand for that long?
+
+555
+00:35:24,820 --> 00:35:25,896
+Can I move around that much?
+
+556
+00:35:26,140 --> 00:35:29,457
+And I'm getting close to the point where, yes, I'll be able to do that.
+
+557
+00:35:30,040 --> 00:35:30,657
+OK, that's good.
+
+558
+00:35:30,780 --> 00:35:31,280
+That's good.
+
+559
+00:35:31,400 --> 00:35:34,820
+Somewhere into probably October is I'm going to get way back into VR.
+
+560
+00:35:34,900 --> 00:35:35,464
+So that'll be fine.
+
+561
+00:35:36,330 --> 00:35:42,520
+I'd love to do a, and I don't know if this is asking too much, but I'd love to be able to play a multiplayer VR game with you sometime on stream.
+
+562
+00:35:42,600 --> 00:35:44,052
+That'd be fun as hell.
+
+563
+00:35:44,960 --> 00:35:48,699
+Yeah, I did a multiplayer VR with Star, and it was just a fucking disaster.
+
+564
+00:35:49,000 --> 00:35:50,556
+It's so hard to do.
+
+565
+00:35:50,940 --> 00:35:51,440
+Yeah, it is.
+
+566
+00:35:52,460 --> 00:35:53,185
+It's such a mess.
+
+567
+00:35:53,950 --> 00:35:54,450
+It really is.
+
+568
+00:35:55,390 --> 00:35:59,730
+But I'm a bit of a VR enthusiast and I have all the connections.
+
+569
+00:35:59,750 --> 00:36:05,920
+So if you ever need help with setting like real cool, I know how to do all this stuff to make it like perfectly work with streams and stuff.
+
+570
+00:36:06,020 --> 00:36:10,619
+So yeah, I'm going to get back into VR probably in the next three or four weeks.
+
+571
+00:36:10,800 --> 00:36:11,345
+Hell yeah.
+
+572
+00:36:13,000 --> 00:36:20,868
+So I'm going to start taking community questions here in a minute, but I do want to talk about something a bit more personal on my end, just to like, you know, as like a thank you to you.
+
+573
+00:36:23,050 --> 00:36:29,177
+You've talked about in the past weight loss, specifically in your life.
+
+574
+00:36:31,660 --> 00:36:40,949
+I don't remember what it was, but you talked about making smoothies as like a means of getting yourself healthier.
+
+575
+00:36:42,530 --> 00:36:43,906
+in a YouTube video or something.
+
+576
+00:36:44,230 --> 00:36:45,415
+I was living at my parents' house.
+
+577
+00:36:46,420 --> 00:36:48,460
+You inspired me to take care of myself.
+
+578
+00:36:48,500 --> 00:36:50,543
+I was 265 pounds at my heaviest.
+
+579
+00:36:56,170 --> 00:37:05,469
+And it was a combination of people like you talking about struggles in the past with weight and things like that that kind of got me on the right track.
+
+580
+00:37:05,850 --> 00:37:07,716
+I've since lost like 40 pounds.
+
+581
+00:37:08,820 --> 00:37:10,680
+Holy shit, that's really good.
+
+582
+00:37:10,720 --> 00:37:11,856
+That's really fucking good.
+
+583
+00:37:12,100 --> 00:37:14,451
+I'm like, you know, hugely thankful for...
+
+584
+00:37:16,420 --> 00:37:28,530
+people like you, especially you, like, being at least a little bit open about stuff like that because I'm sure a lot of us, especially in the PC gaming community, have, you know, health issues or things like that.
+
+585
+00:37:28,710 --> 00:37:34,610
+And, yeah, I just wanted to say thank you for, you know, doing that.
+
+586
+00:37:34,750 --> 00:37:35,667
+I really appreciate that.
+
+587
+00:37:35,810 --> 00:37:36,310
+So...
+
+588
+00:37:36,990 --> 00:37:57,489
+yeah uh but you gotta remember you gotta you gotta take a you gotta take some credit here that's uh you you watched a video or watched a series of videos or you just you decided that you were gonna do that yeah but still you know thank you for reminding me that I had fat and that I needed to take care of it so yeah by all means yeah that's
+
+589
+00:37:58,550 --> 00:38:01,310
+You got healthier because of something that I said.
+
+590
+00:38:01,370 --> 00:38:04,190
+But remember, you you're the one that decided, you know what?
+
+591
+00:38:04,190 --> 00:38:06,149
+I'm going to go I'm going to go buy the fucking bananas.
+
+592
+00:38:06,210 --> 00:38:06,988
+You know what I mean?
+
+593
+00:38:07,090 --> 00:38:10,195
+I didn't I didn't deposit the bananas into your in your pantry.
+
+594
+00:38:13,240 --> 00:38:17,753
+You mentioned salmon and garlic as your favorite health foods.
+
+595
+00:38:20,440 --> 00:38:21,392
+I eat a lot of salmon.
+
+596
+00:38:22,000 --> 00:38:27,548
+I'm actually personally pescatarian, so I eat a hell of hell, a lot of salmon, mayo, pescatarian.
+
+597
+00:38:28,630 --> 00:38:41,659
+uh yes oh alright I've people I've no people in this chat are spamming it right now it's pescatarian um do you not eat like meat you eat fish
+
+598
+00:38:42,680 --> 00:38:44,348
+No, I eat a lot of turkey.
+
+599
+00:38:44,670 --> 00:38:47,067
+Poultry and fish are like my main proteins.
+
+600
+00:38:47,570 --> 00:38:48,116
+No red meat.
+
+601
+00:38:49,430 --> 00:38:52,519
+No, sometimes, but it messes me all up.
+
+602
+00:38:52,720 --> 00:38:53,220
+It really does.
+
+603
+00:38:53,500 --> 00:38:54,000
+Okay.
+
+604
+00:38:54,200 --> 00:38:54,700
+Alright.
+
+605
+00:38:55,800 --> 00:38:58,058
+I have digestion issues anyways.
+
+606
+00:38:58,360 --> 00:38:58,860
+Oh, do you?
+
+607
+00:38:59,260 --> 00:38:59,700
+Okay.
+
+608
+00:38:59,700 --> 00:39:00,200
+Oh, yeah.
+
+609
+00:39:01,600 --> 00:39:04,390
+I've had diagnosed IBD since I was 24 or something.
+
+610
+00:39:04,510 --> 00:39:05,010
+Oh, screw that.
+
+611
+00:39:06,010 --> 00:39:06,962
+My wife has that.
+
+612
+00:39:07,630 --> 00:39:09,005
+Yeah, it's not fun.
+
+613
+00:39:09,470 --> 00:39:09,970
+Okay.
+
+614
+00:39:10,390 --> 00:39:10,950
+No, it is not.
+
+615
+00:39:10,950 --> 00:39:11,961
+Dairy, red meat.
+
+616
+00:39:12,870 --> 00:39:15,005
+I can't drink milk anymore.
+
+617
+00:39:15,630 --> 00:39:16,130
+Okay.
+
+618
+00:39:16,150 --> 00:39:17,545
+Lots of cheese, lots of cream.
+
+619
+00:39:18,070 --> 00:39:19,730
+I don't put cream in my coffee anymore.
+
+620
+00:39:19,770 --> 00:39:20,230
+I just can't.
+
+621
+00:39:20,230 --> 00:39:21,190
+You do mayonnaise, though.
+
+622
+00:39:21,190 --> 00:39:22,089
+That's a lot of dairy.
+
+623
+00:39:22,130 --> 00:39:23,724
+Whoa, whoa, whoa.
+
+624
+00:39:24,350 --> 00:39:25,127
+Hey, hold on a second.
+
+625
+00:39:25,270 --> 00:39:26,649
+Mayo is not dairy.
+
+626
+00:39:26,730 --> 00:39:27,290
+Oh, it's eggs.
+
+627
+00:39:27,290 --> 00:39:27,810
+Who told you that?
+
+628
+00:39:27,810 --> 00:39:28,769
+Yeah, I'm sorry.
+
+629
+00:39:28,810 --> 00:39:29,250
+Excuse me.
+
+630
+00:39:29,250 --> 00:39:29,750
+It's eggs.
+
+631
+00:39:29,900 --> 00:39:30,400
+Sorry.
+
+632
+00:39:31,080 --> 00:39:32,616
+It's eggs and it's oil.
+
+633
+00:39:33,040 --> 00:39:33,540
+Alright.
+
+634
+00:39:33,980 --> 00:39:34,480
+You know what?
+
+635
+00:39:34,660 --> 00:39:38,329
+I don't want to turn this into a mayo podcast because it will very, very quickly.
+
+636
+00:39:38,610 --> 00:39:39,110
+Yeah.
+
+637
+00:39:39,190 --> 00:39:39,984
+I hate mayonnaise.
+
+638
+00:39:40,330 --> 00:39:40,936
+I'm sorry.
+
+639
+00:39:42,210 --> 00:39:42,710
+Okay.
+
+640
+00:39:42,990 --> 00:39:43,250
+Alright.
+
+641
+00:39:43,250 --> 00:39:44,279
+It was nice talking to you, though.
+
+642
+00:39:44,340 --> 00:39:44,840
+You get this.
+
+643
+00:39:45,160 --> 00:39:45,884
+It's been fun.
+
+644
+00:39:48,960 --> 00:39:51,850
+So I'm going to just start taking some community questions here.
+
+645
+00:39:51,970 --> 00:39:55,510
+By the way, if you want to send your own questions in, feel free.
+
+646
+00:39:55,590 --> 00:39:58,644
+We have an email for that, tylernewsnetwork at gmail.com.
+
+647
+00:40:00,070 --> 00:40:02,729
+I'm just going to start plowing through these.
+
+648
+00:40:02,890 --> 00:40:04,588
+I do want to apologize beforehand.
+
+649
+00:40:04,830 --> 00:40:14,850
+I will try and skip over the real shit ones, but I'm sure we're going to get some... The real shit ones?
+
+650
+00:40:14,870 --> 00:40:16,527
+Yeah.
+
+651
+00:40:16,870 --> 00:40:23,420
+When I hear that, I think of like a sentence that's so broken up that has a bunch of misspellings that it doesn't even ask a question.
+
+652
+00:40:23,540 --> 00:40:27,057
+It's just like, cars are fast with a question mark.
+
+653
+00:40:27,780 --> 00:40:29,515
+Well, I mean, I guess we can start with that.
+
+654
+00:40:30,060 --> 00:40:31,365
+Jerma, cars are fast?
+
+655
+00:40:32,550 --> 00:40:33,030
+They can be.
+
+656
+00:40:33,030 --> 00:40:34,970
+Okay.
+
+657
+00:40:34,990 --> 00:40:35,490
+Okay.
+
+658
+00:40:37,310 --> 00:40:38,775
+Alright, this one is from Joey.
+
+659
+00:40:40,400 --> 00:40:41,615
+Quote, a forward to Jerma.
+
+660
+00:40:42,060 --> 00:40:44,099
+Thank you for being such a pivotal part of my childhood.
+
+661
+00:40:44,180 --> 00:40:49,739
+Me and my brother tried to be him and Star consistently repeating their jokes and their back and forth.
+
+662
+00:40:50,040 --> 00:40:54,218
+Such an inspiration and a childhood hero, especially because it wasn't always easy.
+
+663
+00:40:54,620 --> 00:40:56,689
+Thanks for all the laughs from the early days to now.
+
+664
+00:40:57,050 --> 00:40:57,660
+Now for the question.
+
+665
+00:40:58,250 --> 00:41:01,367
+What has been the best time period of your career as our favorite E-clown?
+
+666
+00:41:01,870 --> 00:41:04,846
+Some moments that were just enjoyable or that you see as your best days?
+
+667
+00:41:05,570 --> 00:41:07,128
+What were your favorite videos to edit?
+
+668
+00:41:07,350 --> 00:41:10,924
+Again, thanks for being my childhood hero from your adoring teenage fan, Cooper.
+
+669
+00:41:12,450 --> 00:41:15,459
+Well, Cooper, thanks for the incredibly nice message.
+
+670
+00:41:15,780 --> 00:41:18,879
+I don't even know what to say half the time people say stuff like that.
+
+671
+00:41:19,040 --> 00:41:21,111
+I can't believe I even have that kind of effect on anybody.
+
+672
+00:41:22,980 --> 00:41:29,549
+But for what my favorite videos or favorite time periods, I think there's been a couple of different arcs.
+
+673
+00:41:30,630 --> 00:41:33,767
+You know, there's been the Boston basement arc.
+
+674
+00:41:34,290 --> 00:41:36,635
+There's been the Vegas arc.
+
+675
+00:41:39,420 --> 00:41:41,894
+I don't think there's one that stands out that's better than the others.
+
+676
+00:41:42,880 --> 00:41:45,378
+Because they all had a very specific thing that was happening.
+
+677
+00:41:45,640 --> 00:41:46,886
+I had the original...
+
+678
+00:41:47,850 --> 00:41:52,268
+being in my bedroom and doing TF2 videos, but that was an important time period.
+
+679
+00:41:52,890 --> 00:41:54,527
+That was a period that was really important.
+
+680
+00:41:54,850 --> 00:41:57,268
+Was the funniest shit in the world in those videos?
+
+681
+00:41:57,590 --> 00:41:58,090
+No.
+
+682
+00:41:58,150 --> 00:42:06,010
+And you could actually probably look back on a lot of those videos that are almost 10 plus years old now and say, okay, he was really starting out here.
+
+683
+00:42:06,170 --> 00:42:09,064
+This is really not that funny.
+
+684
+00:42:10,250 --> 00:42:10,940
+And I agree with you.
+
+685
+00:42:11,630 --> 00:42:13,090
+But it was an important period.
+
+686
+00:42:13,110 --> 00:42:15,837
+If you're talking about what's an important period that I look back on,
+
+687
+00:42:17,080 --> 00:42:24,170
+I had to make those videos to get the experience and be more knowledgeable in how to make the future ones.
+
+688
+00:42:24,210 --> 00:42:29,586
+I had to make a hundred of those bad videos so one of those good videos became a reality.
+
+689
+00:42:30,750 --> 00:42:31,250
+Okay.
+
+690
+00:42:32,900 --> 00:42:34,098
+Bad is the wrong word, by the way.
+
+691
+00:42:34,240 --> 00:42:35,892
+I don't want to say the word bad because it's not true.
+
+692
+00:42:37,060 --> 00:42:37,560
+Okay.
+
+693
+00:42:38,140 --> 00:42:46,097
+A question for me then is, after having created all this stuff for so long, do you have any like specific advice to creators?
+
+694
+00:42:47,580 --> 00:42:48,447
+Like just generally?
+
+695
+00:42:50,180 --> 00:42:54,616
+The real best general advice I can give is make sure you're doing something that you want to do.
+
+696
+00:42:55,820 --> 00:42:57,585
+Not because you feel like you need to do it.
+
+697
+00:42:59,130 --> 00:43:01,684
+Always be doing something that you actually want to do.
+
+698
+00:43:02,690 --> 00:43:08,044
+Don't compare yourself to anybody and do something that you want to do and not feel like you need to do.
+
+699
+00:43:10,450 --> 00:43:10,950
+Hell yeah.
+
+700
+00:43:12,780 --> 00:43:13,633
+This one is from Chris.
+
+701
+00:43:14,140 --> 00:43:18,140
+Who do you think is the best content creator on Twitch or YouTube today and why?
+
+702
+00:43:18,220 --> 00:43:21,918
+Hmm.
+
+703
+00:43:22,300 --> 00:43:22,824
+Today.
+
+704
+00:43:24,780 --> 00:43:27,608
+Well, Twitch, I would say pretty much anybody in the Vinesauce crew.
+
+705
+00:43:28,250 --> 00:43:31,438
+I think they do a lot of, like, Vinny and Joel and those guys.
+
+706
+00:43:32,140 --> 00:43:33,747
+They do a lot of interesting shit.
+
+707
+00:43:36,540 --> 00:43:38,740
+They don't just do the normal kind of regular stuff.
+
+708
+00:43:38,740 --> 00:43:41,688
+I mean, they do, but they're always trying to do something interesting.
+
+709
+00:43:42,370 --> 00:43:49,525
+Whether it's the corruption streams or Joel's downloading viruses on an emulated PC and stuff.
+
+710
+00:43:51,730 --> 00:43:52,268
+That's good shit.
+
+711
+00:43:52,330 --> 00:43:53,309
+That's really funny stuff.
+
+712
+00:43:53,370 --> 00:43:55,420
+It takes a lot of work to do that.
+
+713
+00:43:57,370 --> 00:43:59,622
+But yeah, I'd say Vinesauce as a whole.
+
+714
+00:44:01,210 --> 00:44:01,710
+Hell yeah.
+
+715
+00:44:02,290 --> 00:44:03,579
+And this is this other guy named Jerma985.
+
+716
+00:44:03,720 --> 00:44:04,828
+He's pretty good.
+
+717
+00:44:06,360 --> 00:44:09,134
+Joel, if you're listening, I want to be your friend.
+
+718
+00:44:10,300 --> 00:44:13,357
+Jerma, what's it like knowing that Valve named the Scout after you?
+
+719
+00:44:13,880 --> 00:44:15,452
+By the way, I can confirm that they did that.
+
+720
+00:44:16,480 --> 00:44:16,980
+Wait, what?
+
+721
+00:44:19,040 --> 00:44:20,652
+Scout's name's Jeremy and it's because of you.
+
+722
+00:44:21,800 --> 00:44:23,019
+Wait, that wasn't just a coincidence?
+
+723
+00:44:23,100 --> 00:44:26,358
+No, I know for a fact it's because of you.
+
+724
+00:44:26,760 --> 00:44:27,100
+Yeah.
+
+725
+00:44:27,100 --> 00:44:27,720
+Holy shit.
+
+726
+00:44:27,720 --> 00:44:28,954
+That's the first time I've ever heard that.
+
+727
+00:44:29,440 --> 00:44:30,659
+So do you know Nathan Vitterline?
+
+728
+00:44:30,720 --> 00:44:31,894
+I do.
+
+729
+00:44:32,400 --> 00:44:33,295
+Yeah, the voice actor.
+
+730
+00:44:33,620 --> 00:44:41,049
+So back in the day when they were working on the Adult Swim show, which got canceled, and it so pisses me off because that would have been amazing.
+
+731
+00:44:41,470 --> 00:44:47,067
+It was him and Ashley Birch writing this 12-episode Adult Swim episode.
+
+732
+00:44:48,030 --> 00:45:09,709
+series um where they like came they fleshed out stuff a bit more and someone in the process it might have been the valve employee that wrote the original movie scripts that turned into the show named it Jeremy because of the Jerma versus star stuff because of you no way I can't even believe that that's I can't believe that's real yeah
+
+733
+00:45:10,910 --> 00:45:11,987
+You are the Scout, my man.
+
+734
+00:45:12,210 --> 00:45:13,309
+I mean, you're from Boston.
+
+735
+00:45:13,350 --> 00:45:14,505
+You look just like him.
+
+736
+00:45:14,890 --> 00:45:15,569
+Why not?
+
+737
+00:45:15,590 --> 00:45:23,048
+I mean, you mentioned Nathan, and I think a lot of... I get told that all the time, you know, like, oh, you're the Scout.
+
+738
+00:45:23,710 --> 00:45:24,557
+Whoa, you're the Scout.
+
+739
+00:45:26,230 --> 00:45:32,828
+But something that's really important is Nathan gave that character all the personality.
+
+740
+00:45:33,410 --> 00:45:35,054
+Nathan brought that character to life.
+
+741
+00:45:37,160 --> 00:45:45,630
+Sure, it might be me in this kind of lore, retconned kind of canon lore, I guess is what we're describing.
+
+742
+00:45:45,730 --> 00:45:46,230
+Sure.
+
+743
+00:45:46,510 --> 00:45:48,697
+But Nathan actually put that character to life.
+
+744
+00:45:49,500 --> 00:45:50,492
+Nathan did that.
+
+745
+00:45:51,220 --> 00:45:52,218
+That's Nathan's character.
+
+746
+00:45:52,300 --> 00:45:53,166
+The Scout is Nathan.
+
+747
+00:45:55,060 --> 00:45:59,838
+Well, I guess the Scout is a baby between you and Nathan now, so...
+
+748
+00:46:00,500 --> 00:46:07,429
+Yeah, because look, I remember listening to some of the lines that the scouts said, and they made me laugh my ass off, just like everybody else.
+
+749
+00:46:08,430 --> 00:46:11,499
+So I never would want that to be like, oh, that's me.
+
+750
+00:46:11,940 --> 00:46:15,154
+Remember when I said that funny thing in TF2?
+
+751
+00:46:16,680 --> 00:46:22,096
+No, that's a very talented, funny, comedic voice actor that did that.
+
+752
+00:46:23,500 --> 00:46:31,276
+I am incredibly grateful and humbled into the ground knowing that that is apparently supposed to be based on a Boston...
+
+753
+00:46:33,160 --> 00:46:38,820
+young Boston kid and a young guy grew up there and oh, well, maybe we're going to name the character Jeremy.
+
+754
+00:46:38,880 --> 00:46:39,879
+But that's Nathan.
+
+755
+00:46:39,920 --> 00:46:40,727
+That's Nathan's character.
+
+756
+00:46:41,090 --> 00:46:41,230
+Sure.
+
+757
+00:46:41,230 --> 00:46:41,799
+Nathan's comedy.
+
+758
+00:46:42,530 --> 00:46:42,830
+Alright.
+
+759
+00:46:42,830 --> 00:46:46,089
+Well, just know that the name Jeremy is because your name Jeremy.
+
+760
+00:46:46,190 --> 00:46:47,110
+So hello, Jeremy.
+
+761
+00:46:47,130 --> 00:46:48,429
+I cannot fucking believe that.
+
+762
+00:46:48,490 --> 00:46:48,990
+I really can't.
+
+763
+00:46:49,030 --> 00:46:49,740
+That's unbelievable.
+
+764
+00:46:50,470 --> 00:46:51,003
+Well, there you go.
+
+765
+00:46:51,310 --> 00:46:52,301
+I can't believe it.
+
+766
+00:46:53,130 --> 00:46:54,810
+Because that was always like a rumor.
+
+767
+00:46:54,810 --> 00:46:55,590
+That was like a rumor.
+
+768
+00:46:55,590 --> 00:46:56,588
+And I was like, you know, that's cool.
+
+769
+00:46:56,670 --> 00:46:57,750
+But it's probably not even.
+
+770
+00:46:57,750 --> 00:46:58,503
+It's probably just a coincidence.
+
+771
+00:46:58,910 --> 00:46:59,210
+Yeah.
+
+772
+00:46:59,210 --> 00:47:05,209
+Well, I've had the opportunity to talk to people on the Team Fortress team at least quite a bit a few years ago.
+
+773
+00:47:05,550 --> 00:47:08,129
+And that was one of the questions I did ask over the years.
+
+774
+00:47:08,230 --> 00:47:08,730
+Yeah.
+
+775
+00:47:08,810 --> 00:47:11,925
+And I've always been saving that until I got the chance to talk to you.
+
+776
+00:47:12,930 --> 00:47:14,590
+Yeah, it's unbelievable.
+
+777
+00:47:14,610 --> 00:47:16,219
+Well, it's cool.
+
+778
+00:47:16,440 --> 00:47:26,550
+I'm gonna call my mother after this Okay, also shoutouts to Nathan let's get you on letting off steam one of these days love you Alright, this one big fan of Jerma.
+
+779
+00:47:26,610 --> 00:47:31,330
+Here's my question for him Does the e-fame ever bother you like having so many eyes on you?
+
+780
+00:47:31,410 --> 00:47:37,580
+Do you ever feel like it gets to be too much are the jokes or memes that people make on you ever genuinely upsetting?
+
+781
+00:47:37,620 --> 00:47:38,120
+I
+
+782
+00:47:39,920 --> 00:48:00,719
+no okay uh there's a really important reason why I do a lot of separating of my kind of personal life and my public kind of life and when I'm on stream it's we're having fun I'm messing around it's like it's it's just Jerma right and like Jerma and Jeremy are pretty close
+
+783
+00:48:01,780 --> 00:48:03,933
+But I separate the spaces.
+
+784
+00:48:05,000 --> 00:48:13,949
+So it's not like I can take something that happened on stream and bring it into my personal life or I'm getting too much attention or something and it's going to bleed into my personal life.
+
+785
+00:48:15,030 --> 00:48:15,530
+No.
+
+786
+00:48:16,250 --> 00:48:17,119
+How do you do that?
+
+787
+00:48:18,230 --> 00:48:21,555
+Because I find myself having a really difficult time properly doing that.
+
+788
+00:48:25,180 --> 00:48:26,263
+Honestly, I think it's because...
+
+789
+00:48:28,630 --> 00:48:34,346
+I think I'm just able to, I don't know, for some reason, I think I'm able just to kind of turn it off when I turn off the stream.
+
+790
+00:48:35,730 --> 00:48:42,166
+I'm able to sort of just be like, alright, I'm going to go and I'm going to do my regular life now off stream.
+
+791
+00:48:43,830 --> 00:48:53,620
+I've been able to kind of make it so it's when I'm on stream or when I'm engaging with the community, that's all I care about at that given time.
+
+792
+00:48:53,820 --> 00:48:55,096
+And then when it's off, it's off.
+
+793
+00:48:55,380 --> 00:48:57,186
+And I care about my personal life now.
+
+794
+00:48:58,390 --> 00:49:00,567
+People always ask me, dude, why don't you, like, go on Twitter more?
+
+795
+00:49:00,930 --> 00:49:05,299
+Write on Twitter, be a part, like, no, dude, I'm off.
+
+796
+00:49:05,840 --> 00:49:06,557
+I'm not doing it.
+
+797
+00:49:06,680 --> 00:49:08,799
+I'm in, I'm doing something in my personal life.
+
+798
+00:49:08,900 --> 00:49:10,133
+I'm taking care of myself.
+
+799
+00:49:10,740 --> 00:49:11,668
+I'm disconnecting a little.
+
+800
+00:49:13,020 --> 00:49:14,198
+I find that really hard.
+
+801
+00:49:14,340 --> 00:49:17,252
+I hope that with age, it becomes easier for me to disconnect.
+
+802
+00:49:19,360 --> 00:49:20,500
+But, yeah, thanks.
+
+803
+00:49:20,500 --> 00:49:21,373
+I have to chime in really quickly.
+
+804
+00:49:21,820 --> 00:49:23,668
+Somebody just said it's because he has no friends.
+
+805
+00:49:26,680 --> 00:49:28,112
+I mean, I don't know if that's true or not.
+
+806
+00:49:28,980 --> 00:49:29,320
+Come on.
+
+807
+00:49:29,320 --> 00:49:32,278
+I'm trying to look like a professional here.
+
+808
+00:49:32,520 --> 00:49:33,935
+I don't have any friends either.
+
+809
+00:49:34,380 --> 00:49:35,605
+All my friends are online.
+
+810
+00:49:36,990 --> 00:49:40,523
+There's no one that lives in a near vicinity of me that I could hang out with.
+
+811
+00:49:42,390 --> 00:49:44,542
+I think we're all kind of in that boat, especially right now.
+
+812
+00:49:45,970 --> 00:49:46,470
+Yeah.
+
+813
+00:49:47,650 --> 00:49:51,897
+We're in very, very interesting times with the pandemic and everything.
+
+814
+00:49:53,500 --> 00:49:55,652
+But speaking to just
+
+815
+00:49:57,220 --> 00:49:58,320
+Talking to people online.
+
+816
+00:49:58,340 --> 00:50:07,029
+It's I'm really glad that it exists, I'm really glad that it's possible because in the middle of a pandemic like this, if this didn't exist.
+
+817
+00:50:08,510 --> 00:50:17,219
+It would be it would be so much worse if you couldn't communicate with anybody, if you weren't able to do FaceTime calls with your family and stuff, even that stuff like that.
+
+818
+00:50:17,780 --> 00:50:19,907
+I'm really happy that it is available.
+
+819
+00:50:24,220 --> 00:50:24,759
+What was the question?
+
+820
+00:50:24,800 --> 00:50:25,397
+No, you answered it.
+
+821
+00:50:25,520 --> 00:50:26,878
+I just started rambling.
+
+822
+00:50:27,020 --> 00:50:27,558
+You answered it.
+
+823
+00:50:27,620 --> 00:50:28,120
+You're good.
+
+824
+00:50:30,260 --> 00:50:31,379
+Jerma, what's your favorite dinosaur?
+
+825
+00:50:31,460 --> 00:50:36,470
+T-Rex?
+
+826
+00:50:36,650 --> 00:50:37,150
+No.
+
+827
+00:50:37,850 --> 00:50:38,515
+That's easy.
+
+828
+00:50:40,630 --> 00:50:41,641
+Probably Brontosaurus.
+
+829
+00:50:42,530 --> 00:50:44,419
+Kind of like the giraffe of the dinosaur kingdom.
+
+830
+00:50:44,580 --> 00:50:45,383
+Giraffe's a cool animal.
+
+831
+00:50:47,150 --> 00:50:48,865
+So the giraffe is your favorite dinosaur?
+
+832
+00:50:49,370 --> 00:50:50,868
+Yeah, the giraffe is my favorite dinosaur.
+
+833
+00:50:51,070 --> 00:50:51,570
+Okay.
+
+834
+00:50:52,950 --> 00:50:54,289
+How did you get so good at beatboxing?
+
+835
+00:50:54,350 --> 00:51:00,199
+Remember how we talked about just never shutting up and doing this kind of stuff in the shower?
+
+836
+00:51:01,040 --> 00:51:01,540
+Okay.
+
+837
+00:51:02,160 --> 00:51:04,030
+It was a way I just, I passed time.
+
+838
+00:51:04,110 --> 00:51:05,736
+I did it in class.
+
+839
+00:51:07,000 --> 00:51:08,334
+You beatbox during lectures?
+
+840
+00:51:08,860 --> 00:51:10,479
+I was an unbearable student.
+
+841
+00:51:10,560 --> 00:51:11,739
+Like, can I just be clear about that?
+
+842
+00:51:11,820 --> 00:51:12,300
+Hey, me too.
+
+843
+00:51:12,300 --> 00:51:12,888
+Don't worry about it.
+
+844
+00:51:13,800 --> 00:51:26,548
+In high school, in, like, intermediate school, middle school kind of age, I had so many parent-teacher meetings between my parents and my teachers because I just wouldn't stop.
+
+845
+00:51:29,270 --> 00:51:29,786
+That's crazy.
+
+846
+00:51:29,910 --> 00:51:30,410
+Me too.
+
+847
+00:51:32,700 --> 00:51:38,040
+He's like, oh, your son's really, like, nice, but can he stop fucking beatboxing during my lecture?
+
+848
+00:51:38,100 --> 00:51:39,102
+That would be fantastic.
+
+849
+00:51:43,370 --> 00:51:47,810
+He took off, like, both of his shoes and was, like, using his shoes on his hands, like, standing on the desk.
+
+850
+00:51:47,910 --> 00:51:50,261
+Can we, like, not have him do that anymore, please?
+
+851
+00:51:52,010 --> 00:51:52,510
+Man.
+
+852
+00:51:54,920 --> 00:51:56,200
+Yeah, I was an unbearable student.
+
+853
+00:51:56,220 --> 00:52:08,149
+I had a speech class in high school where I would try and stretch the assignments as far as they could possibly go to, like, do the craziest things for a quote-unquote speech.
+
+854
+00:52:09,350 --> 00:52:10,042
+Like, yeah.
+
+855
+00:52:10,550 --> 00:52:16,378
+I remember I kicked a teacher's trash can across the room and then started screaming at her as performance art.
+
+856
+00:52:17,620 --> 00:52:18,227
+Oh, my God.
+
+857
+00:52:19,480 --> 00:52:21,912
+Got an A because it fit the criteria.
+
+858
+00:52:23,580 --> 00:52:24,630
+Holy shit.
+
+859
+00:52:25,680 --> 00:52:30,780
+Um, somebody is asking me to read your Wikipedia page and see if it's actually true.
+
+860
+00:52:30,780 --> 00:52:33,939
+Uh, and that's actually true.
+
+861
+00:52:34,180 --> 00:52:34,500
+Yeah.
+
+862
+00:52:34,500 --> 00:52:37,530
+If the stuff on your Wikipedia page is actually like legitimately true.
+
+863
+00:52:37,550 --> 00:52:37,710
+Yeah.
+
+864
+00:52:37,710 --> 00:52:38,210
+Alright.
+
+865
+00:52:38,890 --> 00:52:44,889
+I'm going to, I'm going to step in front here and tell you somebody just edited it like two seconds ago and said, Hey, check out the first line.
+
+866
+00:52:45,090 --> 00:52:49,470
+Uh, I should probably not go to the Jerma lore wiki.
+
+867
+00:52:49,570 --> 00:52:50,760
+I should go to the tube wiki.
+
+868
+00:52:52,030 --> 00:52:52,530
+Um,
+
+869
+00:52:54,700 --> 00:52:56,716
+Oh, but this Jerma Lorwick... Oh, whatever.
+
+870
+00:52:57,180 --> 00:52:59,435
+Were you really a middle school substitute teacher?
+
+871
+00:53:00,180 --> 00:53:00,680
+Yes.
+
+872
+00:53:01,280 --> 00:53:02,046
+What was that like?
+
+873
+00:53:03,720 --> 00:53:04,793
+Exactly how you think it was.
+
+874
+00:53:05,420 --> 00:53:06,504
+How long did you do that?
+
+875
+00:53:07,910 --> 00:53:09,082
+A couple years, maybe?
+
+876
+00:53:09,850 --> 00:53:10,350
+Really?
+
+877
+00:53:11,090 --> 00:53:16,230
+The worst part about being a substitute teacher was knowing that the students knew more than you did.
+
+878
+00:53:16,290 --> 00:53:18,950
+That was horrible to know that.
+
+879
+00:53:18,950 --> 00:53:19,665
+How do you mean?
+
+880
+00:53:19,890 --> 00:53:20,620
+What do you mean by that?
+
+881
+00:53:21,290 --> 00:53:21,987
+I don't know anything.
+
+882
+00:53:22,130 --> 00:53:31,126
+Like, I don't know shit about math or, like, science, and kids would come up to the desk and ask me questions about algebra, and I would have no idea what to do.
+
+883
+00:53:33,670 --> 00:53:36,140
+Um, excuse me, can you tell me how to do this?
+
+884
+00:53:36,240 --> 00:53:39,738
+And I'd be like, oh, sweat would be pouring down my head.
+
+885
+00:53:40,120 --> 00:53:46,740
+I would be desperately trying to pull from two or three decades long memories of how to do like long division.
+
+886
+00:53:46,800 --> 00:53:50,140
+And I'd be like, you know, your teacher will be in on Tuesday.
+
+887
+00:53:50,200 --> 00:53:50,905
+You can ask her.
+
+888
+00:53:53,140 --> 00:53:57,436
+Let me just put on a British accent for a little while and they'll start laughing and they'll forget that they have to ask me questions.
+
+889
+00:53:58,400 --> 00:54:00,913
+So you were the substitute that tried to make the students laugh?
+
+890
+00:54:02,320 --> 00:54:02,820
+Yeah.
+
+891
+00:54:03,250 --> 00:54:03,750
+Okay.
+
+892
+00:54:04,490 --> 00:54:12,120
+I would at least try to make it, and look, this might be selfish to say, but I was entertaining myself at the same time.
+
+893
+00:54:12,200 --> 00:54:12,707
+Oh, sure.
+
+894
+00:54:13,720 --> 00:54:14,730
+Like, what did I know how to do?
+
+895
+00:54:15,720 --> 00:54:23,997
+I just knew how to hand out worksheets, but if I handed out worksheets and spoke in, like, an Australian accent, oh, here we go.
+
+896
+00:54:25,400 --> 00:54:26,459
+I'm getting what I'm looking for.
+
+897
+00:54:26,540 --> 00:54:27,432
+I'm getting, like, an audience.
+
+898
+00:54:28,080 --> 00:54:28,580
+Okay.
+
+899
+00:54:30,400 --> 00:54:32,609
+So let's read this Wikipedia page.
+
+900
+00:54:32,790 --> 00:54:33,875
+Jeremy Harrington...
+
+901
+00:54:34,820 --> 00:54:36,807
+born September 22nd, 1985, age 34, known online as Jeremy Elbertson.
+
+902
+00:54:40,920 --> 00:54:42,412
+Why different last names?
+
+903
+00:54:43,340 --> 00:54:43,840
+What's with that?
+
+904
+00:54:44,840 --> 00:54:45,340
+You got it wrong.
+
+905
+00:54:45,360 --> 00:54:45,950
+It's the other way around.
+
+906
+00:54:46,580 --> 00:54:48,315
+Your real name is Elberton.
+
+907
+00:54:48,920 --> 00:54:50,133
+Elbert, how do you pronounce that?
+
+908
+00:54:50,800 --> 00:54:51,300
+Elbertson.
+
+909
+00:54:51,440 --> 00:54:52,437
+I'm sorry, I have dyslexia.
+
+910
+00:54:52,600 --> 00:54:53,835
+It's kind of hard sometimes.
+
+911
+00:54:54,280 --> 00:54:54,780
+Elbertson.
+
+912
+00:54:55,020 --> 00:54:55,440
+Elbertson.
+
+913
+00:54:55,440 --> 00:54:56,393
+Elbertson family line.
+
+914
+00:54:56,940 --> 00:54:58,119
+So that's your real last name.
+
+915
+00:54:58,180 --> 00:54:59,996
+Harrington is not your real last name.
+
+916
+00:55:00,480 --> 00:55:00,999
+Fake last name.
+
+917
+00:55:01,040 --> 00:55:03,889
+Somebody made it up years ago and I'm just like, what the fuck are you talking about?
+
+918
+00:55:04,250 --> 00:55:06,645
+Okay, whoever edits the wiki, get on this.
+
+919
+00:55:07,450 --> 00:55:12,586
+Better known as Jerma985 was a YouTube gaming commentator who currently resides in Las Vegas, Nevada.
+
+920
+00:55:13,750 --> 00:55:14,250
+Me?
+
+921
+00:55:14,710 --> 00:55:15,210
+What?
+
+922
+00:55:16,150 --> 00:55:16,650
+Sorry.
+
+923
+00:55:16,790 --> 00:55:18,734
+I'm like in the audience going like, yeah, that's me.
+
+924
+00:55:21,300 --> 00:55:23,160
+I'm just like yelling you like assurances.
+
+925
+00:55:23,200 --> 00:55:23,420
+Yep.
+
+926
+00:55:23,420 --> 00:55:24,314
+Keep going.
+
+927
+00:55:24,680 --> 00:55:31,989
+He was first known for numerous Team Fortress 2 video commentaries, but has since produced many videos featuring a variety of games and comedy sketches.
+
+928
+00:55:32,630 --> 00:55:39,209
+As of 2016, Jerma has pretty much abandoned his original channel, Jerma985, keeping it alive as an archive.
+
+929
+00:55:39,430 --> 00:55:40,929
+Why did you do that?
+
+930
+00:55:41,030 --> 00:55:45,487
+I've never actually heard what caused you to just end the first YouTube channel.
+
+931
+00:55:46,230 --> 00:55:47,242
+It's a very long story.
+
+932
+00:55:47,950 --> 00:55:53,067
+That's a super long story, but I can squish it as best I can.
+
+933
+00:55:53,950 --> 00:56:01,179
+So, I had this grand idea that I was going to make a second channel.
+
+934
+00:56:01,720 --> 00:56:05,348
+The second channel was going to be for much lower effort stuff.
+
+935
+00:56:06,470 --> 00:56:35,969
+mm-hmm right because the main channel the Jerma985 YouTube channel for the last six months of its existence of me actually actively uploading to it I was putting potentially weeks into videos and I didn't want to have a scenario where I put out like higher caliber higher effort videos and then like a 3000 K bitrate stream highlight that was just me messing around on a live stream hmm
+
+936
+00:56:37,230 --> 00:56:41,668
+So I decided, like, OK, this is going to be the channel that has the big projects.
+
+937
+00:56:42,150 --> 00:56:44,690
+And then I'll have a second channel for just whatever the hell I want.
+
+938
+00:56:44,730 --> 00:56:45,764
+It could be anything.
+
+939
+00:56:46,190 --> 00:56:47,348
+It could be stream highlights.
+
+940
+00:56:47,450 --> 00:56:50,650
+It could be just me, you know, putting up a five second image of my face.
+
+941
+00:56:50,690 --> 00:56:53,298
+Like I had all these stupid ideas of what how what the channel could be.
+
+942
+00:56:54,020 --> 00:57:00,336
+And then at the live stream, which could feed the second channel while I worked on stuff on the first channel.
+
+943
+00:57:02,040 --> 00:57:06,097
+And it didn't work out that way because it's impossible to do all that stuff.
+
+944
+00:57:06,760 --> 00:57:07,260
+Yeah.
+
+945
+00:57:07,620 --> 00:57:10,255
+I started to really like streaming.
+
+946
+00:57:11,100 --> 00:57:15,218
+It started to become way more interesting to me than making a YouTube video.
+
+947
+00:57:15,660 --> 00:57:18,357
+And I found myself spending way more time streaming.
+
+948
+00:57:18,920 --> 00:57:21,879
+And then it was time for me to start working on a main channel video.
+
+949
+00:57:21,960 --> 00:57:24,705
+And it was just like, I'm not going to do that.
+
+950
+00:57:26,990 --> 00:57:27,490
+I don't know.
+
+951
+00:57:27,590 --> 00:57:28,390
+I'm like tired.
+
+952
+00:57:28,390 --> 00:57:33,348
+I'm like, I don't have the mental energy to sit down and then put together something that I think would be worth uploading.
+
+953
+00:57:33,850 --> 00:57:35,169
+And then you start getting in your own head.
+
+954
+00:57:35,210 --> 00:57:37,809
+It's like, no, I got to focus on one thing.
+
+955
+00:57:37,890 --> 00:57:41,729
+I kind of want to spread myself out and have like shitty videos go up that I'm not like proud of.
+
+956
+00:57:41,830 --> 00:57:43,249
+But I do it because I have to.
+
+957
+00:57:43,290 --> 00:57:47,478
+And then I stream for like 10 hours or I didn't want that to have to be a reality.
+
+958
+00:57:48,520 --> 00:57:49,020
+OK.
+
+959
+00:57:49,640 --> 00:57:56,032
+So over time, that main channel just started to become this museum that just existed and like an archive.
+
+960
+00:58:00,340 --> 00:58:03,979
+Mainly because I didn't have time for it to work on it anymore.
+
+961
+00:58:04,220 --> 00:58:06,076
+Sure, sure, sure.
+
+962
+00:58:06,600 --> 00:58:12,268
+He primarily streams on Twitch, though he has a YouTube channel for stream highlights called Second Jerma, which is regularly updated.
+
+963
+00:58:13,470 --> 00:58:15,446
+All good, other than they mixed up your name.
+
+964
+00:58:15,970 --> 00:58:18,648
+Jerma was born and raised in Boston, Massachusetts.
+
+965
+00:58:18,950 --> 00:58:22,103
+In his older videos, he has a thick Boston accent.
+
+966
+00:58:23,690 --> 00:58:27,410
+He went to college where he majored in... Did you?
+
+967
+00:58:27,490 --> 00:58:28,649
+I don't remember that.
+
+968
+00:58:28,710 --> 00:58:33,838
+I mean... Look, I think I did.
+
+969
+00:58:34,900 --> 00:58:38,080
+What happened?
+
+970
+00:58:38,080 --> 00:58:39,958
+Did you, like, try and lose it?
+
+971
+00:58:40,200 --> 00:58:40,869
+Like, on purpose?
+
+972
+00:58:41,660 --> 00:58:42,379
+I don't know.
+
+973
+00:58:42,420 --> 00:58:44,072
+I think that's still there, but...
+
+974
+00:58:45,100 --> 00:58:54,449
+Friends of mine at the time, and friends that I still talk to, we always used to do this thing where we would just start talking like people that we knew in sort of a satirical way.
+
+975
+00:58:55,310 --> 00:59:00,083
+We would always end sentences like, you know, oh yeah, go to the store and get me a cup of fucking milk when you're at it, dude.
+
+976
+00:59:02,590 --> 00:59:11,410
+Like we would just add a Boston accent to it, even though we had a Boston accent, but we were just sort of like satirically poking fun at our own accents and over-announcing them or something.
+
+977
+00:59:11,410 --> 00:59:12,996
+It was weird, but we did it all the time.
+
+978
+00:59:13,940 --> 00:59:18,460
+So that's why I did that in my videos, just because that's what I did in my normal life.
+
+979
+00:59:18,520 --> 00:59:24,180
+Anyways, I would end sentences with like a like a Boston A.H., you know what I mean?
+
+980
+00:59:24,240 --> 00:59:24,832
+Like a car.
+
+981
+00:59:25,260 --> 00:59:26,350
+Hey, come on, bring the car over here.
+
+982
+00:59:27,440 --> 00:59:32,235
+Even though I didn't have that thick of an accent, I just did it because we used to do that just friends in a circle.
+
+983
+00:59:33,740 --> 00:59:35,060
+Huh?
+
+984
+00:59:35,060 --> 00:59:35,560
+OK.
+
+985
+00:59:36,960 --> 00:59:40,989
+He went to college where he majored in communications and minored in art.
+
+986
+00:59:41,270 --> 00:59:42,496
+You have a degree in communications.
+
+987
+00:59:43,240 --> 00:59:43,740
+I do.
+
+988
+00:59:44,000 --> 00:59:44,500
+Me too.
+
+989
+00:59:44,660 --> 00:59:47,975
+I do a major journalism communications and hated the whole experience.
+
+990
+00:59:48,940 --> 00:59:51,407
+And how much did you learn on your own and how much did you learn in school?
+
+991
+00:59:52,370 --> 00:59:53,489
+I think you know the answer to that.
+
+992
+00:59:53,550 --> 00:59:53,930
+You're asking.
+
+993
+00:59:53,930 --> 00:59:54,449
+Probably 90-10.
+
+994
+00:59:54,490 --> 00:59:54,990
+Yeah.
+
+995
+00:59:57,510 --> 01:00:05,279
+You probably taught yourself how to use the editing software and then you went to college and the teacher looked at you and was like, good.
+
+996
+01:00:05,740 --> 01:00:06,942
+Yeah.
+
+997
+01:00:11,490 --> 01:00:16,440
+I had to take a social media class with like 250,000 YouTube subscribers.
+
+998
+01:00:16,500 --> 01:00:20,138
+The guy passed me because I showed him the subscriber count.
+
+999
+01:00:20,540 --> 01:00:23,218
+This guy was supposed to be like some social media guru.
+
+1000
+01:00:23,580 --> 01:00:28,278
+He had like 9,000 Twitter followers and he was like holding seminars and stuff.
+
+1001
+01:00:28,700 --> 01:00:30,158
+I show up with my YouTube channel.
+
+1002
+01:00:30,280 --> 01:00:34,020
+He gives me an A and then tries to recruit me and then I never see him again.
+
+1003
+01:00:34,040 --> 01:00:35,253
+Oh, damn.
+
+1004
+01:00:35,960 --> 01:00:38,837
+Yeah.
+
+1005
+01:00:39,400 --> 01:00:41,709
+After this, he had various jobs, such as being a waiter.
+
+1006
+01:00:41,890 --> 01:00:42,390
+Is that true?
+
+1007
+01:00:46,950 --> 01:00:47,450
+No.
+
+1008
+01:00:48,010 --> 01:00:49,662
+I don't know where people got this from.
+
+1009
+01:00:50,790 --> 01:00:51,921
+Working at a call center.
+
+1010
+01:00:52,770 --> 01:00:53,685
+Wait, wait, wait, hold on.
+
+1011
+01:00:53,970 --> 01:00:54,470
+Yeah.
+
+1012
+01:00:54,530 --> 01:00:56,047
+Who said I was a waiter?
+
+1013
+01:00:56,310 --> 01:00:57,099
+You've never been a waiter?
+
+1014
+01:00:58,010 --> 01:01:00,055
+No, I've never been a waiter before.
+
+1015
+01:01:02,220 --> 01:01:02,893
+Well, okay then.
+
+1016
+01:01:03,260 --> 01:01:04,224
+It just says waiter.
+
+1017
+01:01:05,590 --> 01:01:06,444
+I have a waiter?
+
+1018
+01:01:06,770 --> 01:01:08,070
+Probably Olive Garden or something.
+
+1019
+01:01:08,070 --> 01:01:08,570
+I don't know.
+
+1020
+01:01:08,650 --> 01:01:12,080
+Was I like shit-faced one day and just said, yeah, I used to be a waiter.
+
+1021
+01:01:12,200 --> 01:01:13,272
+Where did this come from?
+
+1022
+01:01:13,980 --> 01:01:15,275
+I don't know where this came from.
+
+1023
+01:01:15,680 --> 01:01:16,345
+Well, there you go.
+
+1024
+01:01:18,600 --> 01:01:19,160
+Not a waiter.
+
+1025
+01:01:19,160 --> 01:01:22,167
+And in fact, it seems like he's upset with the idea.
+
+1026
+01:01:23,330 --> 01:01:24,729
+I'm just confused.
+
+1027
+01:01:24,770 --> 01:01:26,120
+Let's never bring it up again.
+
+1028
+01:01:27,590 --> 01:01:28,661
+Working at a call center.
+
+1029
+01:01:29,610 --> 01:01:30,760
+Yeah, that's true.
+
+1030
+01:01:31,970 --> 01:01:32,589
+What were you selling?
+
+1031
+01:01:32,630 --> 01:01:33,130
+Do you remember?
+
+1032
+01:01:35,140 --> 01:01:37,957
+I don't even fucking remember if I'm completely honest with you.
+
+1033
+01:01:38,420 --> 01:01:45,590
+I think we were trying to do deals for... It was almost like a Groupon kind of thing.
+
+1034
+01:01:45,670 --> 01:01:48,726
+Not like I didn't work for Groupon, but it was like in that same realm of like, we got these deals.
+
+1035
+01:01:49,550 --> 01:01:50,340
+We got coupons.
+
+1036
+01:01:51,170 --> 01:01:52,770
+You want to get half off on staying here?
+
+1037
+01:01:52,810 --> 01:01:55,160
+It was dog shit.
+
+1038
+01:01:57,610 --> 01:02:04,099
+And by the way, like, it's funny that that's on the list, because I literally worked at this place for maybe three weeks.
+
+1039
+01:02:05,120 --> 01:02:07,319
+Oh, like, I don't even know why that's on that list.
+
+1040
+01:02:07,420 --> 01:02:09,956
+It was like, just a dumb job that I was like, I did it one day.
+
+1041
+01:02:10,500 --> 01:02:11,000
+I don't know.
+
+1042
+01:02:12,580 --> 01:02:16,709
+I did it for like, three weeks filming weddings, which you said yes.
+
+1043
+01:02:17,270 --> 01:02:23,137
+And being a substitute teacher at a middle school, which you also said, so are they missing any jobs?
+
+1044
+01:02:26,180 --> 01:02:46,229
+no that's pretty that's pretty much all my experience okay there you go um you know leave later on there just in case I ever need to do anything else I'll just put that on my resume which thing doesn't work out you know I'll just I'll leave that there I'll just link them to my wikipedia do you have any crazy stories filming weddings like what's the do you have like one story
+
+1045
+01:02:48,190 --> 01:02:50,270
+No, people, you know, I've been asked that before.
+
+1046
+01:02:50,290 --> 01:02:51,489
+It's like, oh, man, you film weddings.
+
+1047
+01:02:51,530 --> 01:02:53,283
+You must have seen some crazy shit.
+
+1048
+01:02:54,170 --> 01:02:56,569
+No, it was all pretty boring, actually.
+
+1049
+01:02:56,670 --> 01:02:58,687
+Just kind of people just dancing.
+
+1050
+01:02:59,070 --> 01:03:04,680
+You know, it's the same drunk uncle that has his tie undone that's awkwardly dancing in the same spot all night.
+
+1051
+01:03:04,820 --> 01:03:08,496
+And then, you know, like all the old people leave at 10 o'clock.
+
+1052
+01:03:09,380 --> 01:03:11,273
+And that's pretty much how every single one goes.
+
+1053
+01:03:12,300 --> 01:03:12,924
+Well, there you go.
+
+1054
+01:03:15,420 --> 01:03:18,358
+Um, we know a lot of this stuff, so I'm going to skip ahead a bit.
+
+1055
+01:03:18,640 --> 01:03:20,913
+Jerma has also had his hand at animation.
+
+1056
+01:03:22,160 --> 01:03:24,580
+There are two movies Jerma has worked on.
+
+1057
+01:03:24,640 --> 01:03:26,056
+Movies.
+
+1058
+01:03:26,360 --> 01:03:26,860
+Movies.
+
+1059
+01:03:27,160 --> 01:03:31,048
+The Rat Movie, Mystery of the Mayan Treasure, and the Rat Movie 2, The Movie.
+
+1060
+01:03:32,230 --> 01:03:34,306
+Both were made in Microsoft 3D Movie Maker.
+
+1061
+01:03:34,790 --> 01:03:35,290
+Yeah, okay.
+
+1062
+01:03:35,610 --> 01:03:36,819
+A couple questions about those.
+
+1063
+01:03:38,230 --> 01:03:38,815
+What are those?
+
+1064
+01:03:40,790 --> 01:03:41,997
+That's 3D Movie Maker.
+
+1065
+01:03:44,110 --> 01:03:47,390
+You want to talk about creative outlets that you had when you were a kid or younger?
+
+1066
+01:03:47,390 --> 01:03:47,942
+Yeah, sure.
+
+1067
+01:03:48,330 --> 01:03:50,236
+Actually, you touched upon it a little bit before.
+
+1068
+01:03:51,580 --> 01:03:56,048
+3D Movie Maker was that program for me because nothing like it existed.
+
+1069
+01:03:57,170 --> 01:04:12,009
+You could just go in there and it was one of the first programs that I remember, at least in my mind, where you could record voices in the game and you could make whole stories in the game because there was a recording feature.
+
+1070
+01:04:12,850 --> 01:04:13,517
+That alone
+
+1071
+01:04:14,890 --> 01:04:23,059
+Was that just that only having a recording feature is what caused like a hundred 3D Movie Maker movies when I was a teenager.
+
+1072
+01:04:24,440 --> 01:04:25,005
+A hundred?
+
+1073
+01:04:26,500 --> 01:04:27,000
+At least.
+
+1074
+01:04:27,820 --> 01:04:28,588
+I did it all the time.
+
+1075
+01:04:29,860 --> 01:04:36,917
+I would sit there for hours and hours and hours and hours every day and just make dumb little skits in 3D Movie Maker.
+
+1076
+01:04:38,160 --> 01:04:38,660
+Well then.
+
+1077
+01:04:39,740 --> 01:04:41,608
+Do you have any of these old movies still?
+
+1078
+01:04:42,010 --> 01:04:44,127
+Oh, God, no, no, no.
+
+1079
+01:04:44,470 --> 01:04:45,981
+These are I mean, OK, you know, sure.
+
+1080
+01:04:47,110 --> 01:04:48,019
+Do they still exist?
+
+1081
+01:04:49,050 --> 01:04:49,490
+I don't know.
+
+1082
+01:04:49,490 --> 01:04:55,189
+Maybe like in the bottom of the landfill somewhere from like a computer I had like 20 years ago.
+
+1083
+01:04:55,410 --> 01:04:55,910
+Sure.
+
+1084
+01:04:56,570 --> 01:04:57,482
+I have no idea.
+
+1085
+01:04:58,110 --> 01:04:59,638
+How long did the rap movies take you?
+
+1086
+01:05:01,930 --> 01:05:04,717
+Probably maybe a couple of weeks.
+
+1087
+01:05:05,760 --> 01:05:06,260
+Okay.
+
+1088
+01:05:06,700 --> 01:05:08,156
+Maybe a little bit more, maybe a little bit less.
+
+1089
+01:05:08,520 --> 01:05:10,149
+Did you know you were writing bangers?
+
+1090
+01:05:12,120 --> 01:05:12,620
+No.
+
+1091
+01:05:15,890 --> 01:05:21,789
+You know, it's funny because I did not know what people were going to say about that, especially the first one.
+
+1092
+01:05:22,030 --> 01:05:22,530
+Yeah.
+
+1093
+01:05:23,060 --> 01:05:29,408
+Because it was just so... I don't think anybody I've ever even seen or heard that I even used that program before in the past.
+
+1094
+01:05:30,570 --> 01:05:37,040
+I thought it was just going to be a small couple minute long just diarrhea video that nobody gives a shit about.
+
+1095
+01:05:37,100 --> 01:05:40,740
+And it was like, okay, Jeremy, that was kind of weird, but what's the next video?
+
+1096
+01:05:40,820 --> 01:05:41,320
+That sucked.
+
+1097
+01:05:43,420 --> 01:05:45,172
+It's actually kind of funny because people tell me...
+
+1098
+01:05:46,380 --> 01:05:53,390
+Hey, you know that, like, the rats have become their own, like, completely transcended meme that has nothing to do with me now.
+
+1099
+01:05:53,530 --> 01:05:54,030
+Yeah.
+
+1100
+01:05:54,230 --> 01:05:54,730
+That's true.
+
+1101
+01:05:55,850 --> 01:05:57,419
+And I'm... Oh, that's fine.
+
+1102
+01:05:57,560 --> 01:05:58,064
+That's fine with me.
+
+1103
+01:06:00,020 --> 01:06:03,100
+There are people that have like rat t-shirts on and they don't even know where it came from.
+
+1104
+01:06:03,140 --> 01:06:05,970
+There's like TikTok videos of people singing the rats song.
+
+1105
+01:06:06,070 --> 01:06:07,509
+That's pretty much where it's at right now.
+
+1106
+01:06:07,610 --> 01:06:08,110
+Yeah.
+
+1107
+01:06:08,370 --> 01:06:08,870
+I've seen that.
+
+1108
+01:06:09,550 --> 01:06:10,406
+That's fine with me.
+
+1109
+01:06:10,610 --> 01:06:13,227
+I'd actually prefer if I stayed not involved.
+
+1110
+01:06:13,730 --> 01:06:17,219
+It's the rat song and then the birthday song that I always see.
+
+1111
+01:06:17,800 --> 01:06:19,630
+Yeah.
+
+1112
+01:06:19,670 --> 01:06:21,338
+I prefer it that way.
+
+1113
+01:06:21,820 --> 01:06:26,413
+The genius of recording Michael separately, I just, oh my god.
+
+1114
+01:06:28,820 --> 01:06:30,060
+You know, that's based on reality.
+
+1115
+01:06:30,080 --> 01:06:30,580
+How so?
+
+1116
+01:06:33,740 --> 01:06:35,535
+So do you remember those tapes?
+
+1117
+01:06:36,180 --> 01:06:37,599
+You might not be old enough.
+
+1118
+01:06:37,640 --> 01:06:38,140
+Oh, yeah.
+
+1119
+01:06:38,300 --> 01:06:38,800
+Yeah, I do.
+
+1120
+01:06:38,820 --> 01:06:39,454
+Yeah, it would sing.
+
+1121
+01:06:39,700 --> 01:06:42,659
+You would go into the store, and there'd be a list of these.
+
+1122
+01:06:42,740 --> 01:06:46,358
+There'd be a long just cassette tapes with names on them.
+
+1123
+01:06:46,660 --> 01:06:51,129
+You know, like Dave, Kevin, Michael, Stephen, Jeremy.
+
+1124
+01:06:51,630 --> 01:06:56,030
+And you would pick up the cassette, and it was fucking magic, dude.
+
+1125
+01:06:56,070 --> 01:07:00,407
+You would put this thing in, and it would sing a song that would have your name on it.
+
+1126
+01:07:01,150 --> 01:07:01,370
+Wow.
+
+1127
+01:07:01,370 --> 01:07:07,790
+And when you were a little kid, when you were five, six, seven years old, this song is about you.
+
+1128
+01:07:07,890 --> 01:07:09,108
+They just said your name.
+
+1129
+01:07:09,270 --> 01:07:10,500
+This is a magic act.
+
+1130
+01:07:11,850 --> 01:07:13,160
+And that's kind of what that was based on.
+
+1131
+01:07:13,220 --> 01:07:16,760
+It's based on the fact that I remember those tapes.
+
+1132
+01:07:16,820 --> 01:07:25,369
+I remember my cousin screaming because, and all in the back of my mind, it was, you know, like that kind of scenario that plays out in that fucking video.
+
+1133
+01:07:25,910 --> 01:07:28,848
+Like, hey, like Michael, it's your birthday.
+
+1134
+01:07:29,230 --> 01:07:30,127
+Hey, Michael.
+
+1135
+01:07:30,310 --> 01:07:35,415
+And I remember my cousin was screaming, crying because a clown came in while that song was being played.
+
+1136
+01:07:41,640 --> 01:07:42,979
+He's like, hey, it's me, the clown.
+
+1137
+01:07:43,080 --> 01:07:45,520
+Like, hey, Michael, it's your birthday.
+
+1138
+01:07:45,560 --> 01:07:48,450
+And he's just like, get the clown out of here.
+
+1139
+01:07:48,470 --> 01:07:49,437
+Just screaming and crying.
+
+1140
+01:07:51,150 --> 01:07:51,694
+Okay.
+
+1141
+01:07:54,010 --> 01:07:55,360
+So we're going to do your trivia now.
+
+1142
+01:07:56,770 --> 01:07:58,360
+That's based on reality, man.
+
+1143
+01:07:58,400 --> 01:07:59,434
+I think I've told that story.
+
+1144
+01:07:59,900 --> 01:08:00,400
+Lore.
+
+1145
+01:08:01,700 --> 01:08:02,200
+Lore.
+
+1146
+01:08:02,640 --> 01:08:05,527
+Jerma's first job was cleaning tables at an event hall when he was 15.
+
+1147
+01:08:10,900 --> 01:08:38,140
+okay yeah okay that that is that is yes that's true okay but that's not a waiter no it's not that's a bus boy I like I like cleaned up tables at like a like an event hall I wasn't like walking around Applebee's with taking orders yeah okay uh Jerma has a niece and a nephew
+
+1148
+01:08:39,340 --> 01:09:00,759
+do and that has been increased by the way how many nieces and nephews you got five at this point it was two but that better update it oh there's a new member of your family five yeah five did I know did I not come through I thought I said there's some triplets or something
+
+1149
+01:09:01,640 --> 01:09:02,537
+No, no, just over the years.
+
+1150
+01:09:02,700 --> 01:09:03,200
+Oh, okay.
+
+1151
+01:09:04,100 --> 01:09:05,926
+I mean, I think it was 2013?
+
+1152
+01:09:10,320 --> 01:09:10,520
+2014?
+
+1153
+01:09:10,520 --> 01:09:13,448
+Maybe 15 was the first kid that came in.
+
+1154
+01:09:14,270 --> 01:09:17,330
+And your brother and sister have been having kids for a while.
+
+1155
+01:09:17,370 --> 01:09:18,699
+Yeah, I mean, they just had a few.
+
+1156
+01:09:20,190 --> 01:09:21,542
+Do you like your nieces and nephews?
+
+1157
+01:09:22,490 --> 01:09:23,425
+Love them more than anything.
+
+1158
+01:09:23,730 --> 01:09:24,230
+Hell yeah.
+
+1159
+01:09:24,530 --> 01:09:25,030
+That's cute.
+
+1160
+01:09:25,860 --> 01:09:30,336
+Jerma loves Pac-Man and thinks Pac-Man is the best video game character ever.
+
+1161
+01:09:31,320 --> 01:09:31,820
+I do.
+
+1162
+01:09:32,040 --> 01:09:32,540
+Okay.
+
+1163
+01:09:32,680 --> 01:09:34,654
+Jerma's favorite color is blue or teal.
+
+1164
+01:09:35,480 --> 01:09:35,980
+It's true.
+
+1165
+01:09:36,220 --> 01:09:36,720
+Alright.
+
+1166
+01:09:36,920 --> 01:09:41,628
+When Jerma was in college, he ate an entire sleeve of Oreos and threw up in his mother's bed.
+
+1167
+01:09:42,870 --> 01:09:44,389
+Don't know why that's on there, but that's true.
+
+1168
+01:09:44,430 --> 01:09:47,269
+Don't know what... Who needs that information for anything, but sure.
+
+1169
+01:09:47,430 --> 01:09:47,930
+It's true.
+
+1170
+01:09:49,390 --> 01:09:50,499
+Jerma isn't religious.
+
+1171
+01:09:51,970 --> 01:09:52,662
+Not particularly, no.
+
+1172
+01:09:53,130 --> 01:09:53,630
+Me neither.
+
+1173
+01:09:53,930 --> 01:09:54,876
+I was raised religious.
+
+1174
+01:09:55,580 --> 01:09:57,593
+Very religious, but no, I'm not.
+
+1175
+01:09:58,580 --> 01:10:00,751
+Jerma uses a safety razor to shave.
+
+1176
+01:10:02,520 --> 01:10:03,289
+Yeah, yes.
+
+1177
+01:10:04,260 --> 01:10:05,466
+What is a safety razor?
+
+1178
+01:10:08,360 --> 01:10:13,599
+That seems like such... I almost wish that... Okay, so that seems like really boring information.
+
+1179
+01:10:13,900 --> 01:10:16,359
+Yeah, well, we're almost done, so... You know what I mean?
+
+1180
+01:10:16,480 --> 01:10:16,980
+Yeah, it is.
+
+1181
+01:10:17,100 --> 01:10:23,809
+I feel like, wow, Jerma, like, one time skydove out of an airplane and had, like, a parachute and he, like, flew up.
+
+1182
+01:10:24,290 --> 01:10:25,830
+No, no, no, Jerma uses a safety razor.
+
+1183
+01:10:25,850 --> 01:10:26,518
+You skydived?
+
+1184
+01:10:27,510 --> 01:10:29,708
+No, I'm saying, like, I don't have any of that, apparently.
+
+1185
+01:10:29,890 --> 01:10:30,390
+Oh, okay.
+
+1186
+01:10:30,890 --> 01:10:32,337
+Jerma and Star used to live together.
+
+1187
+01:10:34,850 --> 01:10:35,350
+No.
+
+1188
+01:10:36,290 --> 01:10:36,845
+Oh, okay.
+
+1189
+01:10:37,030 --> 01:10:37,710
+That's not on here.
+
+1190
+01:10:37,710 --> 01:10:39,876
+We started out to live together.
+
+1191
+01:10:41,100 --> 01:10:43,419
+Jerma does not know what the Omega symbol is.
+
+1192
+01:10:43,480 --> 01:10:44,738
+I do now, yeah.
+
+1193
+01:10:44,860 --> 01:10:45,732
+Alright, that's fine.
+
+1194
+01:10:46,320 --> 01:10:49,166
+These are very recent updates, I'm becoming aware.
+
+1195
+01:10:50,730 --> 01:10:51,130
+There you go.
+
+1196
+01:10:51,130 --> 01:10:54,265
+There's five nieces and nephews whom he loves more than anything.
+
+1197
+01:10:55,390 --> 01:10:57,407
+And he knows what the Omega symbol is now.
+
+1198
+01:10:57,750 --> 01:10:59,256
+So there you go.
+
+1199
+01:11:00,180 --> 01:11:02,660
+Incredibly important stuff to know about me, apparently.
+
+1200
+01:11:02,680 --> 01:11:04,019
+That's your Wikipedia page, man.
+
+1201
+01:11:04,080 --> 01:11:07,460
+I don't know the Omega symbol and I use a safety razor.
+
+1202
+01:11:07,520 --> 01:11:08,020
+Yeah.
+
+1203
+01:11:08,300 --> 01:11:11,760
+Well, I think I've lived such a, you know, I think I've lived such an interesting life.
+
+1204
+01:11:11,820 --> 01:11:12,756
+Apparently not.
+
+1205
+01:11:12,980 --> 01:11:13,480
+Okay, okay.
+
+1206
+01:11:13,500 --> 01:11:21,638
+How about you give, like, one or two pieces of trivia that you think trump those other pieces of trivia to make you sound a little more representative.
+
+1207
+01:11:22,340 --> 01:11:22,840
+Okay.
+
+1208
+01:11:23,480 --> 01:11:23,980
+Alright.
+
+1209
+01:11:27,140 --> 01:11:28,218
+I use a safety razor.
+
+1210
+01:11:28,320 --> 01:11:29,423
+That's one thing that's pretty cool.
+
+1211
+01:11:31,730 --> 01:11:33,169
+I don't know what that omega symbol is.
+
+1212
+01:11:33,250 --> 01:11:33,670
+What else?
+
+1213
+01:11:33,670 --> 01:11:34,511
+I've got a... I can...
+
+1214
+01:11:40,500 --> 01:11:47,559
+Okay, you know the thing that the kids used to do at the lunch table where they'd smash their hand down on the table and they'd bend their elbow weirdly, like cock it sideways?
+
+1215
+01:11:47,880 --> 01:11:48,300
+Yeah.
+
+1216
+01:11:48,300 --> 01:11:49,334
+I can do that shit, can't I?
+
+1217
+01:11:49,820 --> 01:11:51,114
+You're double-jointed in the elbow.
+
+1218
+01:11:51,720 --> 01:11:53,499
+I can go like that and everyone goes, whoa!
+
+1219
+01:11:53,560 --> 01:11:55,274
+There you go.
+
+1220
+01:11:55,940 --> 01:11:56,300
+There you go.
+
+1221
+01:11:56,300 --> 01:11:57,612
+That's better than the safety razor, I think.
+
+1222
+01:11:58,520 --> 01:12:00,319
+Jerma has double-jointed elbows.
+
+1223
+01:12:00,400 --> 01:12:01,679
+You've heard it here first, folks.
+
+1224
+01:12:01,720 --> 01:12:03,631
+This is Valve News Network reporting on the scene.
+
+1225
+01:12:05,220 --> 01:12:07,193
+Um... Alright.
+
+1226
+01:12:08,240 --> 01:12:09,472
+I guess... Oh, and I also have 135 IQ.
+
+1227
+01:12:10,240 --> 01:12:12,086
+That probably should be on there, too.
+
+1228
+01:12:13,230 --> 01:12:13,730
+Okay.
+
+1229
+01:12:14,830 --> 01:12:16,410
+Is that, like, is that legitimately true?
+
+1230
+01:12:16,410 --> 01:12:17,666
+I don't know why that's not on.
+
+1231
+01:12:17,950 --> 01:12:18,450
+124.
+
+1232
+01:12:18,890 --> 01:12:19,669
+You just went down 10.
+
+1233
+01:12:19,730 --> 01:12:23,026
+Yeah, I added a little bit just to seem, like, cool.
+
+1234
+01:12:23,810 --> 01:12:24,310
+Okay.
+
+1235
+01:12:25,580 --> 01:12:26,080
+124 IQ.
+
+1236
+01:12:26,400 --> 01:12:27,431
+That's the legitimate number.
+
+1237
+01:12:28,200 --> 01:12:29,160
+Yeah, it's been tested.
+
+1238
+01:12:29,160 --> 01:12:31,560
+I think that deserves to be on there besides safety.
+
+1239
+01:12:31,620 --> 01:12:33,080
+How long ago were you tested though?
+
+1240
+01:12:33,080 --> 01:12:34,330
+Because it can change in your life.
+
+1241
+01:12:35,640 --> 01:12:36,140
+Twice.
+
+1242
+01:12:36,680 --> 01:12:37,180
+Twice?
+
+1243
+01:12:37,240 --> 01:12:38,547
+That doesn't answer the question.
+
+1244
+01:12:39,210 --> 01:12:39,734
+Once when I was 15.
+
+1245
+01:12:41,730 --> 01:12:42,260
+Once when I was 15.
+
+1246
+01:12:42,790 --> 01:12:43,930
+Once again when I was like 22.
+
+1247
+01:12:43,930 --> 01:12:43,990
+22?
+
+1248
+01:12:43,990 --> 01:12:48,043
+So you went out of your way to get that done then.
+
+1249
+01:12:50,450 --> 01:12:50,950
+Yeah.
+
+1250
+01:12:51,230 --> 01:12:51,550
+Okay.
+
+1251
+01:12:51,550 --> 01:12:52,169
+That's not a lie.
+
+1252
+01:12:52,190 --> 01:12:53,050
+Everyone's saying it's a lie.
+
+1253
+01:12:53,050 --> 01:12:53,649
+That's not a lie.
+
+1254
+01:12:53,690 --> 01:12:54,939
+Alright.
+
+1255
+01:12:56,350 --> 01:12:57,629
+I got to ask my mom what mine is.
+
+1256
+01:12:57,690 --> 01:12:59,810
+I remember she used to tell me it was high.
+
+1257
+01:12:59,850 --> 01:13:00,780
+I don't remember what it is.
+
+1258
+01:13:00,800 --> 01:13:01,880
+Alright.
+
+1259
+01:13:01,900 --> 01:13:07,949
+So I guess to learn a few things, let's do rapid fire, easy, real generic type questions.
+
+1260
+01:13:08,330 --> 01:13:10,610
+I do need to clarify one thing really quickly, though.
+
+1261
+01:13:10,630 --> 01:13:11,130
+OK.
+
+1262
+01:13:11,270 --> 01:13:13,859
+It is definitely at least 20 points lower now.
+
+1263
+01:13:16,990 --> 01:13:19,487
+I've definitely dropped a few IQ pounds over the last decade or two.
+
+1264
+01:13:19,910 --> 01:13:21,488
+I bet you it's like 102.
+
+1265
+01:13:21,690 --> 01:13:21,950
+102.
+
+1266
+01:13:21,950 --> 01:13:23,550
+Yeah, that's what I would say.
+
+1267
+01:13:23,550 --> 01:13:26,430
+So the trivia entry should be, Jerma claims to have 124, but believes over time it is now 102.
+
+1268
+01:13:26,430 --> 01:13:27,351
+You should get it tested on stream.
+
+1269
+01:13:40,800 --> 01:13:42,378
+No, all those are such bullshit.
+
+1270
+01:13:42,520 --> 01:13:44,340
+You've got to get it done by a real professional.
+
+1271
+01:13:44,360 --> 01:13:48,060
+No, yeah, get a perfec- You've got a lot of- You've done so much- You can get someone to test your IQ.
+
+1272
+01:13:48,140 --> 01:13:50,270
+All those websites, they're all just data miners.
+
+1273
+01:13:50,330 --> 01:13:52,069
+They're just trying to get, like, your fucking data.
+
+1274
+01:13:52,130 --> 01:13:52,490
+Yeah, that's true.
+
+1275
+01:13:52,490 --> 01:13:53,940
+They're not trying to give you a real answer.
+
+1276
+01:13:55,410 --> 01:13:55,910
+Alright.
+
+1277
+01:13:56,090 --> 01:13:59,460
+Uh, let's do some, like, real basic questions then to, like, fill out the trivia.
+
+1278
+01:13:59,580 --> 01:14:00,545
+What's your favorite candy?
+
+1279
+01:14:03,260 --> 01:14:04,652
+That's probably the hardest question today.
+
+1280
+01:14:05,600 --> 01:14:06,124
+Are you serious?
+
+1281
+01:14:08,400 --> 01:14:10,679
+Yeah, it's Reese's, but... Hell yeah!
+
+1282
+01:14:10,860 --> 01:14:11,653
+That's mine too!
+
+1283
+01:14:12,060 --> 01:14:12,691
+Hell yeah!
+
+1284
+01:14:13,220 --> 01:14:14,251
+Salmon and Reese's.
+
+1285
+01:14:15,060 --> 01:14:20,578
+If you put a Charleston Chew in the freezer and you give it to me, I would probably accept that instead of the Reese's.
+
+1286
+01:14:21,300 --> 01:14:22,560
+Oh, I've never had one of those.
+
+1287
+01:14:22,580 --> 01:14:23,080
+Are those good?
+
+1288
+01:14:23,960 --> 01:14:26,540
+Put a Charleston Chew in the freezer and then see how you feel.
+
+1289
+01:14:26,560 --> 01:14:27,535
+Alright.
+
+1290
+01:14:27,840 --> 01:14:28,745
+Favorite restaurant?
+
+1291
+01:14:31,560 --> 01:14:32,220
+A chain restaurant?
+
+1292
+01:14:32,220 --> 01:14:33,113
+Yeah, favorite, like, chain.
+
+1293
+01:14:33,560 --> 01:14:34,060
+Yeah.
+
+1294
+01:14:37,280 --> 01:14:37,780
+I don't know.
+
+1295
+01:14:38,840 --> 01:14:40,139
+Favorite chain restaurant.
+
+1296
+01:14:40,180 --> 01:14:41,351
+Favorite, like, restaurant.
+
+1297
+01:14:42,320 --> 01:14:45,008
+These are supposed to be rapid fire, but they're the hardest questions all day.
+
+1298
+01:14:45,810 --> 01:14:46,407
+Rapid fire.
+
+1299
+01:14:46,530 --> 01:14:47,030
+Alright.
+
+1300
+01:14:47,470 --> 01:14:49,547
+I don't want to say McDonald's because that's stupid.
+
+1301
+01:14:49,910 --> 01:14:50,410
+Yeah.
+
+1302
+01:14:52,610 --> 01:14:53,030
+I don't.
+
+1303
+01:14:53,030 --> 01:14:53,450
+Okay.
+
+1304
+01:14:53,450 --> 01:14:53,950
+Is this weird?
+
+1305
+01:14:54,050 --> 01:14:55,704
+I don't eat at chain restaurants, really.
+
+1306
+01:14:56,350 --> 01:14:57,376
+I mean, that's probably good.
+
+1307
+01:14:58,020 --> 01:14:58,520
+Yeah.
+
+1308
+01:14:58,720 --> 01:14:59,220
+Okay.
+
+1309
+01:14:59,560 --> 01:15:00,353
+Plus it's fast food.
+
+1310
+01:15:00,740 --> 01:15:03,120
+My favorite fast food restaurant is probably McDonald's.
+
+1311
+01:15:03,160 --> 01:15:03,660
+It just is.
+
+1312
+01:15:04,180 --> 01:15:04,680
+Okay.
+
+1313
+01:15:06,120 --> 01:15:07,446
+Favorite television show?
+
+1314
+01:15:10,880 --> 01:15:11,715
+Currently or ever?
+
+1315
+01:15:12,020 --> 01:15:12,520
+Ever.
+
+1316
+01:15:15,110 --> 01:15:17,490
+Curb Your Enthusiasm is probably up there at number one.
+
+1317
+01:15:17,530 --> 01:15:18,886
+Okay.
+
+1318
+01:15:19,270 --> 01:15:21,329
+Always Sunny Philadelphia is pretty close as well.
+
+1319
+01:15:21,490 --> 01:15:22,307
+I love Dr. House.
+
+1320
+01:15:22,450 --> 01:15:23,367
+That was another great one.
+
+1321
+01:15:23,530 --> 01:15:24,030
+Hell yeah.
+
+1322
+01:15:25,470 --> 01:15:28,005
+Currently, I'm currently watching The Boys.
+
+1323
+01:15:28,790 --> 01:15:29,299
+That's pretty good.
+
+1324
+01:15:29,910 --> 01:15:31,139
+Which I find to be pretty good.
+
+1325
+01:15:32,670 --> 01:15:33,573
+Have you seen Barry?
+
+1326
+01:15:35,680 --> 01:15:36,895
+I have seen Barry, yes.
+
+1327
+01:15:37,320 --> 01:15:38,374
+At least the first full season.
+
+1328
+01:15:38,840 --> 01:15:39,340
+It was very good.
+
+1329
+01:15:39,560 --> 01:15:40,090
+I like that one.
+
+1330
+01:15:40,660 --> 01:15:41,408
+Do you like Tim and Eric?
+
+1331
+01:15:42,460 --> 01:15:43,478
+I do love Tim and Eric.
+
+1332
+01:15:43,600 --> 01:15:44,100
+Me too.
+
+1333
+01:15:45,500 --> 01:15:48,025
+Dr. Steve Ruhl is another one that deserves to be up there somewhere.
+
+1334
+01:15:50,870 --> 01:15:52,756
+Okay, favorite band?
+
+1335
+01:15:54,140 --> 01:16:22,278
+uh the gorillas oh okay you can write only band because uh that's really the only band I've had the pleasure of listening to their music recently yeah I don't really listen to music I'm a weirdo man okay okay that's fine I listen to like I listen to the same portion of like an anime soundtrack or like a video game soundtrack like 30 times and then I close youtube okay what's your favorite video game soundtrack then
+
+1336
+01:16:25,400 --> 01:16:25,938
+Oh, damn.
+
+1337
+01:16:26,000 --> 01:16:26,500
+This is hard.
+
+1338
+01:16:26,520 --> 01:16:30,070
+Okay, top five in no particular order.
+
+1339
+01:16:30,150 --> 01:16:30,889
+Just name some off.
+
+1340
+01:16:30,910 --> 01:16:31,927
+Favorite video game soundtrack.
+
+1341
+01:16:32,130 --> 01:16:32,671
+Oh, my God.
+
+1342
+01:16:37,880 --> 01:16:40,478
+I love Team Fortress' soundtrack, it's like one of the best ones.
+
+1343
+01:16:40,720 --> 01:16:41,180
+Shoutouts.
+
+1344
+01:16:41,180 --> 01:16:49,410
+They've had so many good music, they have so many good songs on, all the things they've ever come out with, um... We might be getting the guy who wrote all the music on Letting Off Steam soon.
+
+1345
+01:16:49,670 --> 01:16:50,070
+Shoutouts.
+
+1346
+01:16:50,070 --> 01:16:50,550
+Really?
+
+1347
+01:16:50,550 --> 01:16:51,010
+Yeah.
+
+1348
+01:16:51,010 --> 01:16:51,604
+Oh, shit.
+
+1349
+01:16:51,870 --> 01:16:53,708
+Um, is it weird for me to say Smash Bros.
+
+1350
+01:16:53,870 --> 01:16:55,588
+because of all the awesome remixes that they've made?
+
+1351
+01:16:55,790 --> 01:16:59,390
+I mean, that's kind of just like, you love Nintendo music, but I mean, I guess it counts.
+
+1352
+01:16:59,390 --> 01:17:00,528
+Yeah, I'd say like Nintendo music.
+
+1353
+01:17:00,690 --> 01:17:01,190
+Yeah, yeah, yeah.
+
+1354
+01:17:01,620 --> 01:17:02,740
+Okay.
+
+1355
+01:17:02,740 --> 01:17:06,007
+Um, okay, and then in no particular order, just five favorite games.
+
+1356
+01:17:07,610 --> 01:17:17,784
+Oh, Bloodborne, Neverhood, Diablo II, Team Fortress 2, and then 2004 to 2008 World of Warcraft belongs up there.
+
+1357
+01:17:23,590 --> 01:17:25,643
+Super Mario RPG and Chrono Trigger.
+
+1358
+01:17:26,850 --> 01:17:27,959
+Oh, you're an SNES kid.
+
+1359
+01:17:28,060 --> 01:17:28,560
+Hell yeah.
+
+1360
+01:17:29,160 --> 01:17:30,223
+That's absolutely, yes.
+
+1361
+01:17:33,230 --> 01:17:37,350
+People are literally sending emails asking if you know when the next TF2 update is going to be out.
+
+1362
+01:17:37,430 --> 01:17:38,238
+Like, come on, guys.
+
+1363
+01:17:39,470 --> 01:17:39,970
+Like I do?
+
+1364
+01:17:40,210 --> 01:17:40,710
+Yeah.
+
+1365
+01:17:41,720 --> 01:17:42,574
+I just have this info?
+
+1366
+01:17:42,900 --> 01:17:46,759
+Yeah, it's because you're the scout, so they need to contact you for mocap or something.
+
+1367
+01:17:46,920 --> 01:17:49,060
+I've been sitting on this for the last eight years.
+
+1368
+01:17:49,100 --> 01:17:52,833
+Oh, man.
+
+1369
+01:17:54,740 --> 01:17:55,716
+That's the same question.
+
+1370
+01:17:55,940 --> 01:17:56,743
+How is the McChicken?
+
+1371
+01:17:58,390 --> 01:17:59,268
+It's the best fast food item.
+
+1372
+01:17:59,350 --> 01:18:00,481
+That's what you should be ordering.
+
+1373
+01:18:01,430 --> 01:18:02,844
+The best fast food item?
+
+1374
+01:18:03,490 --> 01:18:03,790
+Yeah.
+
+1375
+01:18:03,790 --> 01:18:06,090
+Just get a McChicken with a little bit of mayonnaise on it and done.
+
+1376
+01:18:06,110 --> 01:18:06,610
+You're done.
+
+1377
+01:18:07,110 --> 01:18:08,320
+Oh, and you and the mayonnaise.
+
+1378
+01:18:08,380 --> 01:18:08,880
+That's right.
+
+1379
+01:18:08,940 --> 01:18:09,440
+Yeah.
+
+1380
+01:18:10,500 --> 01:18:11,377
+Mayonnaise and poultry.
+
+1381
+01:18:11,520 --> 01:18:13,159
+Seriously, it's great.
+
+1382
+01:18:13,260 --> 01:18:13,700
+It's the best.
+
+1383
+01:18:13,700 --> 01:18:14,508
+Okay.
+
+1384
+01:18:15,820 --> 01:18:17,049
+Do you play games in your free time?
+
+1385
+01:18:18,560 --> 01:18:20,639
+Not as much as I used to, but sometimes, yes.
+
+1386
+01:18:20,740 --> 01:18:22,919
+And I'm going to get made fun of for this, but people already know it.
+
+1387
+01:18:23,000 --> 01:18:24,171
+I do a lot of stuff on iPad.
+
+1388
+01:18:25,180 --> 01:18:25,680
+Oh, me too.
+
+1389
+01:18:26,000 --> 01:18:26,500
+Yeah.
+
+1390
+01:18:26,580 --> 01:18:36,089
+Just because it's relaxing to lie in bed with an iPad and just play whatever is the some of the junk that's on the iOS store or some of the interesting stuff that they poured over.
+
+1391
+01:18:37,110 --> 01:18:38,596
+What have you been playing lately on the iPad?
+
+1392
+01:18:39,800 --> 01:18:42,899
+Um, like, they've recently ported over stuff like Hearthstone, you know?
+
+1393
+01:18:43,060 --> 01:18:43,789
+Oh, yeah, yeah, yeah.
+
+1394
+01:18:44,740 --> 01:18:50,660
+I play just shitty, terrible, low-IQ-ranked Hearthstone.
+
+1395
+01:18:50,700 --> 01:18:51,200
+I do.
+
+1396
+01:18:52,000 --> 01:18:54,959
+I don't understand half the things I'm doing, but it's okay because nobody's watching me.
+
+1397
+01:18:55,140 --> 01:18:56,020
+Nobody can make fun of me.
+
+1398
+01:18:56,040 --> 01:18:58,131
+I can just lose and be like, okay, let's do the next one.
+
+1399
+01:18:59,820 --> 01:19:01,443
+Have you tried any of those Nintendo games?
+
+1400
+01:19:04,690 --> 01:19:05,190
+Um...
+
+1401
+01:19:06,550 --> 01:19:08,069
+Oh, there are like three or four thousand of them.
+
+1402
+01:19:08,110 --> 01:19:08,590
+Which one?
+
+1403
+01:19:08,590 --> 01:19:09,760
+No, no, no, no, on the iPad, on iOS.
+
+1404
+01:19:10,890 --> 01:19:12,430
+Like, have you ever played a Nintendo game?
+
+1405
+01:19:12,430 --> 01:19:13,490
+You've played any of those Nintendo games?
+
+1406
+01:19:13,490 --> 01:19:16,547
+Like Super Mario Run, Fire Emblem Heroes, Animal Crossing?
+
+1407
+01:19:17,050 --> 01:19:17,777
+Yeah, I hated them.
+
+1408
+01:19:18,100 --> 01:19:18,600
+Oh, really?
+
+1409
+01:19:18,700 --> 01:19:20,999
+Yeah, the iOS Mario Kart was bullshit.
+
+1410
+01:19:21,060 --> 01:19:24,240
+They gaslit me into thinking I was playing against other players.
+
+1411
+01:19:24,240 --> 01:19:25,396
+Yeah, that's true.
+
+1412
+01:19:25,700 --> 01:19:26,883
+So I immediately deleted it.
+
+1413
+01:19:29,330 --> 01:19:29,830
+Okay.
+
+1414
+01:19:31,730 --> 01:19:33,637
+I know that it's probably not so much anymore.
+
+1415
+01:19:34,420 --> 01:19:38,180
+Do you ever find yourself wanting to play Team Fortress 2 nowadays?
+
+1416
+01:19:38,220 --> 01:19:39,625
+Yeah.
+
+1417
+01:19:43,660 --> 01:19:49,330
+I think back all the time of just random moments that I had playing that game that I wish I could play again.
+
+1418
+01:19:49,390 --> 01:19:50,357
+Oh, sure.
+
+1419
+01:19:51,990 --> 01:19:55,164
+It would take something really, really significant for me to want to get back into it.
+
+1420
+01:19:56,530 --> 01:20:02,540
+And nothing significant enough to catch my attention has happened in at least the last probably three or four years.
+
+1421
+01:20:02,800 --> 01:20:04,009
+Have you been paying much attention?
+
+1422
+01:20:05,500 --> 01:20:10,699
+I've paid a little bit of attention, but not enough to... Let me just put it this way.
+
+1423
+01:20:10,880 --> 01:20:11,380
+Sure.
+
+1424
+01:20:11,400 --> 01:20:16,689
+Nothing like front page worthy to be like, whoa, that's a bunch... I want to get back into it, you know what I mean?
+
+1425
+01:20:17,290 --> 01:20:17,790
+Okay.
+
+1426
+01:20:18,270 --> 01:20:26,527
+Well, there's... Are you aware of like TF2C or Open Fortress or Jabroni Brawl or any of that kind of stuff?
+
+1427
+01:20:27,770 --> 01:20:29,066
+Very, very vaguely.
+
+1428
+01:20:29,390 --> 01:20:38,630
+I've heard about the... It's sort of that full kind of... It's like a full remake, I guess, of TF Classic that somebody was doing back in the day, too, like a few years ago, a couple years ago.
+
+1429
+01:20:38,770 --> 01:20:39,270
+Sure, yeah.
+
+1430
+01:20:39,850 --> 01:20:40,449
+It's evolved.
+
+1431
+01:20:40,470 --> 01:20:42,288
+What, Fortress Forever or whatever it was called?
+
+1432
+01:20:42,510 --> 01:20:51,839
+Oh, well, Fortress Forever is completely different, but in the last few years, large community teams have been taking up the helm to fill the void that Valve left.
+
+1433
+01:20:52,860 --> 01:21:03,720
+And so you have like old school style mods of Team Fortress 2 that essentially completely redo the game, make new game modes, create new identities to the game itself.
+
+1434
+01:21:03,880 --> 01:21:11,767
+And that's probably the most asked question that I'm getting here from the community is if you would be interested in ever trying any of that kind of stuff out.
+
+1435
+01:21:14,970 --> 01:21:16,019
+The answer is probably no.
+
+1436
+01:21:17,350 --> 01:21:20,797
+And here's my one reasoning for saying no to something like that is...
+
+1437
+01:21:22,520 --> 01:21:37,640
+I had such a great time with TF2, and I have such incredible memories of that game for almost a full decade, that for me to come back and play... And I have before, I have... I haven't really told anybody about it, because why talk about it?
+
+1438
+01:21:37,700 --> 01:21:40,156
+Like, every game I've ever played, I gotta tell you everybody about it.
+
+1439
+01:21:40,840 --> 01:21:44,597
+I've played TF2 within the last 24 months.
+
+1440
+01:21:45,180 --> 01:21:45,680
+I have.
+
+1441
+01:21:46,800 --> 01:21:53,380
+It's not like I gave up on it completely, but every time I've gone back, the spark is not there anymore.
+
+1442
+01:21:53,400 --> 01:21:53,948
+You know what I mean?
+
+1443
+01:21:54,110 --> 01:21:54,856
+It's just not.
+
+1444
+01:21:56,710 --> 01:21:59,848
+I can't get into it like I used to anymore.
+
+1445
+01:22:00,110 --> 01:22:00,330
+Sure.
+
+1446
+01:22:00,330 --> 01:22:04,270
+Because I would play and say, oh, this is kind of fun.
+
+1447
+01:22:04,310 --> 01:22:08,340
+Yeah, I remember this is fun, but it's not grabbing me like it did back in 2010, 2008, 2012.
+
+1448
+01:22:08,340 --> 01:22:08,840
+Sure, sure, sure.
+
+1449
+01:22:12,800 --> 01:22:13,260
+That makes sense.
+
+1450
+01:22:13,260 --> 01:22:16,914
+So, unfortunately, it's not something that I can see getting into again.
+
+1451
+01:22:18,380 --> 01:22:21,479
+I peek out the blinds, you know, I see, like, oh, what's going on?
+
+1452
+01:22:21,560 --> 01:22:23,800
+Let me look at what's going on in, like, the TF2 neighborhood.
+
+1453
+01:22:23,840 --> 01:22:27,254
+I pay attention sometimes, and obviously it was a huge part of my life, so.
+
+1454
+01:22:28,720 --> 01:22:32,417
+Everybody's yelling at me for advertising to you, but I didn't even mention my thing.
+
+1455
+01:22:32,980 --> 01:22:33,723
+Screw off, guys.
+
+1456
+01:22:35,630 --> 01:22:37,310
+Oh, he's shilling to you.
+
+1457
+01:22:37,350 --> 01:22:41,889
+No, I have my own thing that I didn't mention because I knew if I mentioned it, people would be like, oh, okay, that's what we're doing.
+
+1458
+01:22:42,010 --> 01:22:42,510
+Bye.
+
+1459
+01:22:43,950 --> 01:22:44,986
+Let me ask you, what's that thing?
+
+1460
+01:22:45,250 --> 01:22:46,003
+I'm asking you now.
+
+1461
+01:22:46,410 --> 01:22:47,281
+It's called creators.tf.
+
+1462
+01:22:48,030 --> 01:22:50,047
+It's community servers.
+
+1463
+01:22:50,410 --> 01:22:51,469
+It's really cool.
+
+1464
+01:22:51,510 --> 01:22:54,095
+We do custom weapons and events.
+
+1465
+01:22:56,940 --> 01:22:57,526
+It's no big deal.
+
+1466
+01:22:58,780 --> 01:23:04,080
+What's your opinion on some of the creations transcending your videos and streams into becoming real memes?
+
+1467
+01:23:04,180 --> 01:23:05,891
+Not necessarily just the rats, but all together.
+
+1468
+01:23:07,380 --> 01:23:07,908
+I think it's great.
+
+1469
+01:23:08,780 --> 01:23:22,600
+I think if somebody can take something that I've said or done or something that was on the channel and they can make their own little fun thing over it and it gives them their own outlet to be creative and to have fun and to explore their own, you know, shit that they want to do, that's awesome.
+
+1470
+01:23:22,640 --> 01:23:25,798
+That was a huge amount of the reasons to do like the green screen stuff in the first place.
+
+1471
+01:23:26,060 --> 01:23:26,560
+Oh, sure.
+
+1472
+01:23:27,100 --> 01:23:32,939
+It's just, hey, just take it, do whatever the fuck you want with it as long as you don't do anything horrible with it, right?
+
+1473
+01:23:33,380 --> 01:23:33,880
+Yeah.
+
+1474
+01:23:35,180 --> 01:23:36,399
+So yeah, that makes me happy.
+
+1475
+01:23:36,440 --> 01:23:39,590
+The green screen stuff in particular, I remember hearing something.
+
+1476
+01:23:39,670 --> 01:23:43,967
+Did all of your health problems really come from the break dancing?
+
+1477
+01:23:44,670 --> 01:23:45,170
+No.
+
+1478
+01:23:45,470 --> 01:23:45,970
+Oh, okay.
+
+1479
+01:23:47,640 --> 01:23:49,984
+That would have been actually kind of funny if it was, though.
+
+1480
+01:23:52,930 --> 01:23:57,920
+Years ago, I started to get this weird back and chest pain and I'm still trying to figure out what the hell is wrong with me.
+
+1481
+01:23:57,980 --> 01:23:59,792
+So it's been an ongoing issue.
+
+1482
+01:24:01,120 --> 01:24:08,118
+I just made it way worse by ignoring it enough to do that green screen stream and just being like, I'll be fine.
+
+1483
+01:24:08,780 --> 01:24:14,256
+And then the next day and three or four days later, it was really clear that I had to really figure out what the hell was going on.
+
+1484
+01:24:15,640 --> 01:24:16,411
+That's kind of scary.
+
+1485
+01:24:17,000 --> 01:24:21,068
+Well, I mean, you told me that they've pretty much ruled out all the bad stuff it could be, right?
+
+1486
+01:24:21,890 --> 01:24:25,088
+Yeah, it's getting really close to being narrowed down completely.
+
+1487
+01:24:25,470 --> 01:24:25,970
+Okay.
+
+1488
+01:24:26,670 --> 01:24:27,713
+Well, I hope you're alright.
+
+1489
+01:24:30,020 --> 01:24:30,999
+Appreciate it.
+
+1490
+01:24:31,040 --> 01:24:33,147
+Over the years, you've been remarkably interactive.
+
+1491
+01:24:34,030 --> 01:24:42,148
+You've developed a remarkably interactive relationship with your viewers, but it's also no secret that your chat has a bit of fondness for somewhat rude and demeaning jokes at your expense.
+
+1492
+01:24:42,890 --> 01:24:51,687
+I do genuinely believe that practically everything is said with good intentions, but even then, does it ever bother you when the chat starts to rag on you on things related to your personal life?
+
+1493
+01:24:53,550 --> 01:24:56,345
+No, because I'd rather that happen than it be somebody else.
+
+1494
+01:24:57,170 --> 01:24:58,159
+Oh, wow.
+
+1495
+01:24:59,470 --> 01:25:14,830
+I'd rather us have a fun community around just... If somebody wants to talk about me or make a joke about me, I'd rather they do that than talk shit about somebody else or make fun of somebody or make fun of a certain group of people.
+
+1496
+01:25:14,910 --> 01:25:15,919
+I would rather be... Sure.
+
+1497
+01:25:17,130 --> 01:25:25,089
+I'd rather be the focal point of somebody's jokey criticism because we're all in on the joke and it's more fun that way.
+
+1498
+01:25:25,470 --> 01:25:25,970
+Okay.
+
+1499
+01:25:28,910 --> 01:25:31,759
+I'd rather it be me than at the expense of somebody else.
+
+1500
+01:25:31,940 --> 01:25:35,266
+That's like the best response to that question I could possibly imagine.
+
+1501
+01:25:37,270 --> 01:25:39,480
+What's the funniest thing the chat has ever done?
+
+1502
+01:25:41,710 --> 01:25:42,526
+Oh, man.
+
+1503
+01:25:42,710 --> 01:25:43,327
+There's too many.
+
+1504
+01:25:43,450 --> 01:25:44,206
+There's way too many.
+
+1505
+01:25:44,410 --> 01:25:45,604
+Just the first thing comes to mind.
+
+1506
+01:25:46,130 --> 01:25:47,860
+The Dreamcast sucks laughing my ass off.
+
+1507
+01:25:47,920 --> 01:25:49,364
+That's like one of my favorite comments ever.
+
+1508
+01:25:55,000 --> 01:26:02,096
+It's just so... Anytime the chat collectively will be able to jump on board and do the same thing at the same time, I find remarkable.
+
+1509
+01:26:03,940 --> 01:26:08,953
+People trying to convince me that a picture that was doctored was my real face and I believed them.
+
+1510
+01:26:11,520 --> 01:26:13,418
+It was... That's so funny.
+
+1511
+01:26:13,580 --> 01:26:16,248
+Like, that's... It's hysterical.
+
+1512
+01:26:16,970 --> 01:26:26,109
+Stuff like that, they just kind of... Yeah, one-guy moments are so much more fun to me than half the stuff that I even do on the stream.
+
+1513
+01:26:26,830 --> 01:26:27,330
+Oh.
+
+1514
+01:26:28,630 --> 01:26:29,436
+Well, that's crazy.
+
+1515
+01:26:31,410 --> 01:26:33,566
+How long does it take to set up Jerma Rumbles?
+
+1516
+01:26:34,130 --> 01:26:37,596
+And were there ever any ideas or characters that got left on the cutting room floor?
+
+1517
+01:26:40,160 --> 01:26:40,660
+Um...
+
+1518
+01:26:42,020 --> 01:26:53,860
+Not necessarily characters that got left on the cutting room floor, but there's definitely been a handful of events that I wanted to do that I just said, nah, that's kind of, I don't, I think that will be boring.
+
+1519
+01:26:54,060 --> 01:26:55,995
+Not necessarily characters, but extra matches.
+
+1520
+01:26:56,600 --> 01:26:57,100
+Oh, okay.
+
+1521
+01:26:59,710 --> 01:27:05,168
+Rumble takes, one character takes about 40 minutes to an hour to make the way that I want it because I'm a meticulous weirdo.
+
+1522
+01:27:05,690 --> 01:27:18,608
+So, like 30 minutes to like 45 plus minutes per character and if there's 20 to 30 characters in a Rumble, you just do the math on how long it takes to make the characters and then to put the event together, it takes about maybe a couple weeks.
+
+1523
+01:27:20,310 --> 01:27:20,888
+Maybe a week or two.
+
+1524
+01:27:20,950 --> 01:27:21,676
+Okay.
+
+1525
+01:27:23,210 --> 01:27:30,420
+Um, were there ever any, I guess as a more general question, were there ever any bits that you had to be like, Oh no, can't do that.
+
+1526
+01:27:30,620 --> 01:27:34,926
+Didn't work out just generally for any of your live streams that you can remember?
+
+1527
+01:27:37,830 --> 01:27:45,418
+I mean, a lot of ideas get dropped on the floor just because they just either won't work or they're too, maybe too weird.
+
+1528
+01:27:46,840 --> 01:27:55,429
+One that comes, that speaks out to mind is very recently, I have a business manager that I bounce ideas off of and then he goes and he tries to figure out if he can do them.
+
+1529
+01:27:56,430 --> 01:27:57,727
+Like, oh yeah, can you do this?
+
+1530
+01:27:57,990 --> 01:27:59,646
+Can you reach out to people that might be able to do this?
+
+1531
+01:28:00,090 --> 01:28:00,470
+Yeah, yeah, yeah.
+
+1532
+01:28:00,470 --> 01:28:04,049
+And he produces, he hits people up and we go back and forth.
+
+1533
+01:28:04,170 --> 01:28:13,225
+And one of the things I told him one time was, hey, I want to do a stream where I run a daycare and we have a bunch of those health class babies that are behind me and I have to like feed them and like take care of them.
+
+1534
+01:28:16,470 --> 01:28:19,706
+But we got pretty close to starting to do that.
+
+1535
+01:28:20,430 --> 01:28:25,338
+But then it got to a point where he's like, yeah, we probably shouldn't do this.
+
+1536
+01:28:26,500 --> 01:28:30,700
+Like, I wanted to, like, feed the babies behind me and have it be, like, a daycare.
+
+1537
+01:28:30,740 --> 01:28:34,235
+I wanted to, like, defend them from alien attacks and shit.
+
+1538
+01:28:35,460 --> 01:28:40,529
+But it got to a point where I didn't want to, like, cross any lines that you could cross.
+
+1539
+01:28:40,950 --> 01:28:42,167
+What lines would you cross?
+
+1540
+01:28:42,370 --> 01:28:43,463
+They're baby dolls.
+
+1541
+01:28:44,030 --> 01:28:49,770
+I know, but, like, having, like, a bear attack and I, like, have to defend the babies from the bear.
+
+1542
+01:28:49,910 --> 01:28:52,133
+That might not be a good idea.
+
+1543
+01:28:56,600 --> 01:29:24,309
+alright man I can't wait to be successful to have a business manager my goodness that sounds awesome I don't even have a I do my own taxes um well that that's also very that was since the carnival oh that wasn't that long ago yeah so since the carnival it really became clear that I want someone to like help me do a lot of this stuff at least the business side of stuff okay
+
+1544
+01:29:28,830 --> 01:29:29,330
+I'm sorry.
+
+1545
+01:29:30,550 --> 01:29:31,422
+Oh, a lot of these.
+
+1546
+01:29:31,970 --> 01:29:39,059
+And look, there are other ideas that I just maybe come up with and then I bounce them off of somebody and they say, that's stupid.
+
+1547
+01:29:39,820 --> 01:29:41,193
+And I go, yeah, I know.
+
+1548
+01:29:41,980 --> 01:29:42,514
+That's the point.
+
+1549
+01:29:42,720 --> 01:29:45,047
+Anyways, you got time in October?
+
+1550
+01:29:49,040 --> 01:29:53,988
+One of the things I think that a lot, I've talked about this before, but it has to be brought up again, is the family dinner stream.
+
+1551
+01:29:54,870 --> 01:29:55,370
+Oh, yeah.
+
+1552
+01:29:56,710 --> 01:29:58,115
+I wanted to do another one.
+
+1553
+01:29:59,280 --> 01:30:03,040
+There was going to be, there was going to be, okay, here we are at the family dinner.
+
+1554
+01:30:03,040 --> 01:30:05,554
+There was going to be, like, another family dinner bit.
+
+1555
+01:30:06,540 --> 01:30:06,820
+Okay.
+
+1556
+01:30:06,820 --> 01:30:09,078
+But that was a really polarizing stream.
+
+1557
+01:30:09,320 --> 01:30:10,734
+People, like, were really uncomfortable.
+
+1558
+01:30:11,340 --> 01:30:11,840
+Yeah.
+
+1559
+01:30:12,220 --> 01:30:14,799
+I got comments saying, like, hey, man, like, that was, like, fucked up.
+
+1560
+01:30:14,880 --> 01:30:15,920
+I didn't think that was very funny.
+
+1561
+01:30:15,940 --> 01:30:18,650
+I thought that was just kind of awkward and strange and it made me feel awful.
+
+1562
+01:30:18,690 --> 01:30:20,286
+And I was like, oh, well.
+
+1563
+01:30:20,630 --> 01:30:21,570
+That was the point, though.
+
+1564
+01:30:21,590 --> 01:30:22,149
+That was the point.
+
+1565
+01:30:22,170 --> 01:30:25,304
+That felt like kind of like a cringe comedy Tim and Eric kind of thing.
+
+1566
+01:30:26,750 --> 01:30:50,839
+alright I I met those people 30 minutes before the stream started by the way people I've said that recently people know that by now but just for you if you did not know that that was uh that was real wow okay uh what advice would you give to a younger Jeremy a Jeremy that's just starting to feel like an adult oh uh
+
+1567
+01:30:53,060 --> 01:30:53,500
+You know what?
+
+1568
+01:30:53,500 --> 01:30:55,695
+I probably would just... How much time do I have?
+
+1569
+01:30:56,420 --> 01:30:57,671
+That's up to you, dude.
+
+1570
+01:30:58,600 --> 01:31:01,410
+Do I jump through a portal and I have 10 seconds before I disintegrate?
+
+1571
+01:31:01,530 --> 01:31:03,688
+Or is it like I have an hour to sit down and go to bed?
+
+1572
+01:31:03,930 --> 01:31:05,647
+I think it could be just as much as you want.
+
+1573
+01:31:05,970 --> 01:31:06,470
+Yeah.
+
+1574
+01:31:06,510 --> 01:31:07,010
+Okay.
+
+1575
+01:31:07,350 --> 01:31:13,085
+So I would probably... If it was like I could go to dinner and sit down with myself, I would probably just go over like
+
+1576
+01:31:15,130 --> 01:31:16,666
+Keep doing what you're doing.
+
+1577
+01:31:17,010 --> 01:31:18,348
+Keep doing what you like to do.
+
+1578
+01:31:18,530 --> 01:31:23,738
+And keep doing the things that you know... That you know in your heart will work out if you do them.
+
+1579
+01:31:24,720 --> 01:31:27,376
+Because there was a lot of second guessing early on.
+
+1580
+01:31:28,080 --> 01:31:32,290
+Where... Maybe... No, I don't think... Everyone's going to think this is fucking shitty.
+
+1581
+01:31:32,370 --> 01:31:32,966
+No one's going to like this.
+
+1582
+01:31:33,110 --> 01:31:36,523
+I deleted the first three or four videos I made on YouTube.
+
+1583
+01:31:38,390 --> 01:31:39,520
+I made them and I deleted them.
+
+1584
+01:31:40,670 --> 01:31:44,998
+And I think I would have just kind of sat down and been like, just do what you know you like to do.
+
+1585
+01:31:46,180 --> 01:31:50,679
+And then I would flash the gold ring and be like, see?
+
+1586
+01:31:50,900 --> 01:31:52,159
+Like, this is what I'm talking about.
+
+1587
+01:31:52,220 --> 01:31:52,883
+Like, keep doing it.
+
+1588
+01:31:54,210 --> 01:31:56,389
+And then younger me would probably be like, no, fuck that guy.
+
+1589
+01:31:56,470 --> 01:31:57,030
+That guy sucks.
+
+1590
+01:31:57,030 --> 01:31:57,743
+I'm going to do something else.
+
+1591
+01:31:58,090 --> 01:31:58,829
+I would ruin the whole thing.
+
+1592
+01:31:58,870 --> 01:31:59,730
+I don't think I'd want to go back.
+
+1593
+01:31:59,750 --> 01:32:01,294
+Well, that's a good point.
+
+1594
+01:32:03,380 --> 01:32:04,098
+Well, alright.
+
+1595
+01:32:04,200 --> 01:32:08,954
+Well, winding up here, because I know that you've got something in like 20 minutes.
+
+1596
+01:32:11,180 --> 01:32:13,468
+Jeremy, you used to be working on a Choose Your Own Adventure book.
+
+1597
+01:32:14,050 --> 01:32:14,835
+Are you still working on it?
+
+1598
+01:32:16,930 --> 01:32:17,430
+No.
+
+1599
+01:32:18,390 --> 01:32:18,870
+No.
+
+1600
+01:32:18,870 --> 01:32:19,370
+Not at all.
+
+1601
+01:32:21,030 --> 01:32:24,640
+That sort of evolved into a project that we talked about Star earlier.
+
+1602
+01:32:24,800 --> 01:32:27,906
+Star is making a Choose Your Own Adventure game board.
+
+1603
+01:32:29,710 --> 01:32:30,210
+Okay.
+
+1604
+01:32:30,670 --> 01:32:37,198
+He's making like a D&D inspired game board that's based sort of on the sorcery and choose your own adventure model.
+
+1605
+01:32:39,000 --> 01:32:40,289
+And he's making the whole thing.
+
+1606
+01:32:40,450 --> 01:32:45,566
+I gave him an outline of stuff, things that I would like to see, and he's going to just go absolutely nuts.
+
+1607
+01:32:46,690 --> 01:32:48,519
+And that's going to be on stream probably in the next few months.
+
+1608
+01:32:50,910 --> 01:32:51,410
+That sounds a lot.
+
+1609
+01:32:51,450 --> 01:32:52,400
+Are you going to be a part of that?
+
+1610
+01:32:52,420 --> 01:32:54,155
+Because it sounds like a group activity.
+
+1611
+01:32:54,660 --> 01:32:55,289
+Yeah, I'm going to.
+
+1612
+01:32:56,120 --> 01:33:00,550
+It's essentially I wanted to be blind for it so I could have genuine reaction.
+
+1613
+01:33:00,690 --> 01:33:01,362
+Sure, sure, sure.
+
+1614
+01:33:01,830 --> 01:33:02,330
+Yeah.
+
+1615
+01:33:02,950 --> 01:33:04,649
+But yeah, he's going to be running the whole thing.
+
+1616
+01:33:04,710 --> 01:33:07,310
+We're going to do a whole stream, maybe even more than a few of them about it.
+
+1617
+01:33:07,370 --> 01:33:07,870
+So.
+
+1618
+01:33:10,290 --> 01:33:11,884
+That's what I'm really looking forward to recently.
+
+1619
+01:33:12,590 --> 01:33:14,748
+And the baseball stream too, but that got canceled.
+
+1620
+01:33:15,030 --> 01:33:16,199
+I paid deposits for that.
+
+1621
+01:33:17,530 --> 01:33:26,580
+If anyone knows what I'm talking about, I've talked about it quite a few times, but I had... I'm making my own baseball league where it's like cartoon baseball.
+
+1622
+01:33:26,620 --> 01:33:29,416
+You know, like the clowns versus the magicians.
+
+1623
+01:33:30,120 --> 01:33:30,943
+And I'm the umpire.
+
+1624
+01:33:33,110 --> 01:33:33,902
+And it was ready to go.
+
+1625
+01:33:34,450 --> 01:33:35,283
+But we didn't want to.
+
+1626
+01:33:35,770 --> 01:33:37,650
+We saw some COVID numbers spike and it got.
+
+1627
+01:33:37,670 --> 01:33:38,170
+Yeah.
+
+1628
+01:33:38,490 --> 01:33:44,130
+We just didn't want to take the risk and put potentially 30, 40, 50 people in the same area at the same time.
+
+1629
+01:33:44,190 --> 01:33:45,053
+It just wasn't going to happen.
+
+1630
+01:33:46,740 --> 01:33:48,056
+So is that still going to happen?
+
+1631
+01:33:48,340 --> 01:33:48,840
+Oh, OK.
+
+1632
+01:33:49,160 --> 01:33:49,620
+Oh, no, no, no.
+
+1633
+01:33:49,620 --> 01:33:51,193
+That is absolutely still going to happen.
+
+1634
+01:33:52,060 --> 01:33:53,543
+That seems bigger than the carnival stream.
+
+1635
+01:33:56,770 --> 01:33:57,295
+In a way, it is.
+
+1636
+01:33:57,800 --> 01:33:59,893
+And maybe in a personnel way, yes.
+
+1637
+01:34:01,080 --> 01:34:01,240
+Okay.
+
+1638
+01:34:01,240 --> 01:34:03,912
+There'll be more people involved in that one than there were the carnival, for sure.
+
+1639
+01:34:05,840 --> 01:34:08,499
+I mean, if it's a whole league, how long of a stream is that going to be?
+
+1640
+01:34:08,620 --> 01:34:10,538
+I don't know.
+
+1641
+01:34:10,800 --> 01:34:11,300
+One?
+
+1642
+01:34:14,150 --> 01:34:15,028
+It's hard to explain.
+
+1643
+01:34:15,110 --> 01:34:15,610
+Okay.
+
+1644
+01:34:16,810 --> 01:34:26,630
+Without giving anything really away, it's a... Let's just say that one stream would be sufficient, but more than one is possible.
+
+1645
+01:34:26,810 --> 01:34:27,378
+We'll just say that.
+
+1646
+01:34:28,150 --> 01:34:28,650
+Okay.
+
+1647
+01:34:29,440 --> 01:34:29,940
+Alright.
+
+1648
+01:34:30,660 --> 01:34:35,660
+Well, that's been a really great conversation.
+
+1649
+01:34:35,700 --> 01:34:40,019
+I really appreciate you taking the time, hanging out with me for a little bit.
+
+1650
+01:34:40,260 --> 01:34:41,322
+It's been great talking to you.
+
+1651
+01:34:44,590 --> 01:34:52,598
+So I guess to end it out so that everybody, you know, just like a nice one more thing kind of question here.
+
+1652
+01:34:55,100 --> 01:34:59,547
+Let's think about, you know, Jerma over the next five years.
+
+1653
+01:35:01,230 --> 01:35:05,701
+What do you think Jerma will look like in five years?
+
+1654
+01:35:09,350 --> 01:35:10,237
+Balder, older.
+
+1655
+01:35:11,970 --> 01:35:13,235
+Maybe a little saggy around the cheeks.
+
+1656
+01:35:14,600 --> 01:35:16,398
+But still doing the same things that I'm doing now.
+
+1657
+01:35:16,560 --> 01:35:21,777
+I haven't really changed the way that I look at things, the way that I look at the world really, the way that I see the channel.
+
+1658
+01:35:22,600 --> 01:35:24,653
+I'm just kind of doing it in a different spot.
+
+1659
+01:35:25,700 --> 01:35:31,496
+And the next five years are going to be... I designed a lot of projects that I want to do.
+
+1660
+01:35:33,000 --> 01:35:36,360
+Stuff that I've been really sitting on that I've really wanted to do for the last five years.
+
+1661
+01:35:36,420 --> 01:35:37,007
+But I'll be honest.
+
+1662
+01:35:38,180 --> 01:35:46,550
+Only up until pretty recently have I been seeing such insane monetary support on the streams.
+
+1663
+01:35:46,710 --> 01:35:48,483
+It's been fucking crazy.
+
+1664
+01:35:49,470 --> 01:35:56,690
+But with that monetary involvement from all the people that watch the streams, I'm now able to do some of those things.
+
+1665
+01:35:56,790 --> 01:36:02,629
+I'm able to do a lot of those bigger projects that I dreamed of doing two, three, four, five years ago.
+
+1666
+01:36:02,990 --> 01:36:03,490
+Hell yeah.
+
+1667
+01:36:04,550 --> 01:36:08,460
+So a lot more of those and just still trying to stay interested.
+
+1668
+01:36:08,520 --> 01:36:09,379
+That's all I can really do.
+
+1669
+01:36:09,420 --> 01:36:12,173
+That's awesome.
+
+1670
+01:36:13,720 --> 01:36:15,500
+Well, I mean, it's great talking to you.
+
+1671
+01:36:15,500 --> 01:36:23,216
+I'm glad that you're seeing such large monetary support in order to be able to do things like the Carnival Stream and such.
+
+1672
+01:36:25,240 --> 01:36:27,917
+Anyways, this has been Letting Off Steam.
+
+1673
+01:36:28,360 --> 01:36:29,749
+Thank you, everybody, for coming out today.
+
+1674
+01:36:29,970 --> 01:36:32,930
+Thank you very much, Jeremy, for talking with me today.
+
+1675
+01:36:32,990 --> 01:36:34,370
+I really, really appreciate it.
+
+1676
+01:36:34,390 --> 01:36:35,521
+Hell yeah.
+
+1677
+01:36:36,410 --> 01:36:39,167
+And if you're new to the channel, maybe toss a subscribe.
+
+1678
+01:36:39,750 --> 01:36:41,042
+We do a lot of Valve news here.
+
+1679
+01:36:41,930 --> 01:36:42,475
+And, yeah.
+
+1680
+01:36:43,950 --> 01:36:46,279
+Anyways, peace and hair grease, everybody.
+
+1681
+01:36:46,480 --> 01:36:47,239
+I'll talk to you all later.
+
+1682
+01:36:47,260 --> 01:36:49,054
+This has been Letting Off Steam.
+
+1683
+01:36:49,740 --> 01:36:50,240
+Have a good day.
+
+1684
+01:36:51,090 --> 01:36:51,830
+See you later.
+
+1685
+01:36:51,830 --> 01:36:52,330
+Adios.

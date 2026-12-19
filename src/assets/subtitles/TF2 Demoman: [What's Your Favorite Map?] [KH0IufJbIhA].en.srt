@@ -1,0 +1,359 @@
+1
+00:00:08,760 --> 00:00:10,047
+Hey, what is going on, everybody?
+
+2
+00:00:10,510 --> 00:00:13,966
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,770 --> 00:00:19,490
+And today, today, not tonight, it's the first time I've said today probably in like six months.
+
+4
+00:00:19,550 --> 00:00:30,360
+But anyways, today I'm going to be playing as the Demoman with the Lock and Load, the Sticky Bomb Launcher, and the Half Satoichi, pretty much my default setup for the Demoman.
+
+5
+00:00:30,920 --> 00:00:36,709
+So this is going to be a casual commentary, not going to really go too in-depth in a certain topic, but I am going to talk about one thing.
+
+6
+00:00:37,030 --> 00:00:39,809
+I'm sorry there hasn't been a video in the last couple of days.
+
+7
+00:00:39,990 --> 00:00:48,720
+I've been anxiously anticipating PAX East, getting ready for it, booking hotels, making sure me and Orb are on the same page.
+
+8
+00:00:48,820 --> 00:00:51,296
+I'm rooming with IncredibleOrb, by the way, if you didn't know that.
+
+9
+00:00:51,860 --> 00:01:03,558
+trying to get on the same page with everybody, trying to get everything all set, and make videos that I'm not going to be uploading to get in kind of a queue to be ready to go up when I'm not... to go up, to go up, to go up when I'm not here.
+
+10
+00:01:04,620 --> 00:01:06,539
+But that is coming very quickly.
+
+11
+00:01:06,660 --> 00:01:10,409
+PAX East is just around the corner, less than a week away now.
+
+12
+00:01:11,010 --> 00:01:12,288
+And I'm starting to feel it.
+
+13
+00:01:12,430 --> 00:01:13,269
+I'm getting into that mode.
+
+14
+00:01:13,310 --> 00:01:13,790
+I want to go.
+
+15
+00:01:13,790 --> 00:01:14,290
+I want to go now.
+
+16
+00:01:14,390 --> 00:01:15,619
+I want to get in the hotel.
+
+17
+00:01:15,740 --> 00:01:16,875
+I want to take a shower.
+
+18
+00:01:17,220 --> 00:01:18,539
+I want to shave in the hotel.
+
+19
+00:01:18,640 --> 00:01:23,889
+I've never done that before, but this time, this time I really think I'm going to shave.
+
+20
+00:01:24,550 --> 00:01:25,158
+in the hotel.
+
+21
+00:01:25,990 --> 00:01:28,969
+They got good shaving creams, they got good lotions, I'm gonna do it.
+
+22
+00:01:29,050 --> 00:01:29,390
+So you ready?
+
+23
+00:01:29,390 --> 00:01:36,330
+Because there's gonna be a picture, I'm gonna tweet it out, of shaving cream all over my face, and me ready to shave at the goddamn hotel.
+
+24
+00:01:36,430 --> 00:01:39,270
+The hotel we're staying at is the Back Bay Hotel in Boston.
+
+25
+00:01:39,270 --> 00:01:41,249
+It's supposed to be pretty nice, so I'm looking forward to it.
+
+26
+00:01:41,390 --> 00:01:42,448
+I'm excited.
+
+27
+00:01:42,590 --> 00:01:43,090
+I can't wait.
+
+28
+00:01:43,210 --> 00:01:43,876
+It's gonna be so much fun.
+
+29
+00:01:44,300 --> 00:01:45,856
+But anyways, we're gonna talk about some stuff in the game.
+
+30
+00:01:46,260 --> 00:01:48,299
+Just casually talk about it, maybe talk about your day.
+
+31
+00:01:48,380 --> 00:01:48,914
+How was your day?
+
+32
+00:01:49,120 --> 00:01:49,813
+You have a good day today?
+
+33
+00:01:50,200 --> 00:01:50,700
+Sick.
+
+34
+00:01:51,440 --> 00:01:53,956
+Anyways, I want to bring up Nucleus.
+
+35
+00:01:54,540 --> 00:02:02,100
+I want to get opinions on this, because a lot of you guys have a lot more knowledge of this game than I do, and I really want to get your opinions on this, and answer me this question.
+
+36
+00:02:02,300 --> 00:02:03,240
+Here we go.
+
+37
+00:02:03,240 --> 00:02:07,058
+Why is it that I can get gameplays on Nucleus?
+
+38
+00:02:07,460 --> 00:02:10,340
+Nucleus, I do very well on, with any class.
+
+39
+00:02:10,400 --> 00:02:12,996
+It doesn't matter if I'm playing Demoman, Sniper, Scout.
+
+40
+00:02:13,560 --> 00:02:17,370
+Nucleus seems to be the map where I can play the best on.
+
+41
+00:02:17,490 --> 00:02:19,145
+Now, is that because of the way the map is set up?
+
+42
+00:02:19,630 --> 00:02:23,488
+the multiple routes you can go, it's not just a big choke point, one straight line.
+
+43
+00:02:23,990 --> 00:02:36,989
+If any of you guys have any idea, because I'll jump onto Badwater, I'll jump onto Gold Rush, I'll jump onto really any map, and I can't consistently, consecutively get gameplays in a row like I can on Nucleus.
+
+44
+00:02:37,790 --> 00:02:43,299
+And to more broadly bring up this topic, King of the Hill maps in general, I think, are my favorite thing in this game.
+
+45
+00:02:43,820 --> 00:02:45,159
+I love playing on Koth.
+
+46
+00:02:45,240 --> 00:02:53,898
+The reason why you see so much Koth on this channel is not because I don't know how to read the server browser, it's because it is my favorite game type, and
+
+47
+00:02:55,120 --> 00:03:04,070
+When they brought into play Doomsday, I thought they were going to take that into a more crazy, different-oriented King of the Hill, but they really didn't.
+
+48
+00:03:04,510 --> 00:03:07,766
+There's only one Doomsday map, and it's not really that good.
+
+49
+00:03:08,630 --> 00:03:12,068
+I'm going to frankly say, if you like Doomsday, then more power to you.
+
+50
+00:03:12,510 --> 00:03:20,239
+I liked it a little bit when it first came out, but I wish they would take that idea, like that King of the Hill idea, and expand on it a little more than just one
+
+51
+00:03:21,140 --> 00:03:27,950
+special update kind of map, but I do understand why, because when it came out, a lot of people didn't really enjoy it.
+
+52
+00:03:27,990 --> 00:03:35,689
+They thought it was a little dull, they thought it was weird and stupid, and maybe Valve looked at that and they said, oh, I guess people don't really like Doomsday.
+
+53
+00:03:36,150 --> 00:03:37,726
+Oh, whatever, we will just leave it at that.
+
+54
+00:03:38,090 --> 00:03:45,279
+But I'd like to see them go try more things, try more experiments with the King of the Hill one point, everyone fighting over the same point idea.
+
+55
+00:03:46,280 --> 00:03:53,579
+And a lot of you guys are going to say in the comment section, Jerma, there's a ton of really good community custom-made King of the Hill maps.
+
+56
+00:03:54,020 --> 00:04:05,590
+So what I want you to do right now is, on top of talking about maps and talking about your favorite places to play on, leave me a couple IPS that have some really good custom King of the Hill rotations.
+
+57
+00:04:05,650 --> 00:04:08,025
+Because I really want to try to get into those custom maps, because I don't...
+
+58
+00:04:08,850 --> 00:04:10,369
+I never play custom maps.
+
+59
+00:04:10,470 --> 00:04:10,970
+I don't know why.
+
+60
+00:04:11,180 --> 00:04:12,198
+I really don't know why.
+
+61
+00:04:12,300 --> 00:04:17,539
+I think because I like knowing that, oh, like, Valve made this map, so it must be, like, balanced.
+
+62
+00:04:17,880 --> 00:04:19,259
+But let's be completely honest.
+
+63
+00:04:19,320 --> 00:04:26,050
+Some of the custom community maps are probably the same, if not more balanced, than a lot of the Valve maps.
+
+64
+00:04:26,110 --> 00:04:27,524
+So I'm not going to use that excuse.
+
+65
+00:04:28,070 --> 00:04:29,605
+I just... I can never really find a server.
+
+66
+00:04:30,070 --> 00:04:31,036
+The only server that I know...
+
+67
+00:04:31,640 --> 00:04:42,100
+that I play on sometimes, that has a lot of Community Custom King of the Hill maps, is Star's server, and I really want to get those kind of into my server at some point as well.
+
+68
+00:04:42,220 --> 00:04:45,500
+Find the good ones, find the ones that I like the most, and so on and so forth.
+
+69
+00:04:45,560 --> 00:04:54,178
+But please, if you have any good places where not a bunch of people are like assholes, then leave it in the, I almost said description, leave it in the comment section, and I will check it out.
+
+70
+00:04:55,060 --> 00:04:58,310
+I also think Shibby has a good rotation with custom maps.
+
+71
+00:04:58,370 --> 00:05:02,530
+So leave Shibby and Star's IPS out of the equation.
+
+72
+00:05:02,590 --> 00:05:04,326
+That would be fantastic-dude.
+
+73
+00:05:04,810 --> 00:05:05,688
+But anyways, let's move on here.
+
+74
+00:05:05,770 --> 00:05:07,885
+I want to bring up one more thing before the video is over.
+
+75
+00:05:08,630 --> 00:05:09,258
+And that is the...
+
+76
+00:05:10,130 --> 00:05:26,589
+video schedule that is going to be here for the next week and a half or so, because I'm going to PAX East, I want to get you guys in the loop, let you guys know what's happening, and I will make a vlog probably on Wednesday afternoon to reiterate this one more time, but my video schedule that you guys have been used to the last few weeks
+
+77
+00:05:27,190 --> 00:05:30,899
+Throw that out the window for the next, like I said, week and a half.
+
+78
+00:05:31,220 --> 00:05:38,959
+Because I'm not going to have time to sit down and make these different content videos that I want to make, these different Enlightens, these different little gems, TF2 videos.
+
+79
+00:05:39,340 --> 00:05:44,229
+Throw kind of my schedule out the window for a little while, and we'll get back into that in the next couple weeks.
+
+80
+00:05:44,770 --> 00:05:49,810
+I also plan on making a bunch of vlogs at PAX, and you will see those day up.
+
+81
+00:05:49,930 --> 00:06:03,260
+I'm actually gonna bring my powerful laptop into the hotel room to be able to edit videos on the fly, so you will see a lot of those crazy, just, like, goofy vlog moments, as well as the videos I have scheduled for this next coming week.
+
+82
+00:06:03,660 --> 00:06:04,867
+But anyways, guys, that's my time.
+
+83
+00:06:05,330 --> 00:06:06,328
+I'll see you guys all next time.
+
+84
+00:06:06,430 --> 00:06:07,789
+Thank you all so much for watching.
+
+85
+00:06:07,830 --> 00:06:08,684
+I really do appreciate it.
+
+86
+00:06:09,050 --> 00:06:10,889
+And I'll see you guys all next time.
+
+87
+00:06:11,010 --> 00:06:11,648
+I said that already.
+
+88
+00:06:11,730 --> 00:06:13,469
+But anyways, take care, everybody, guys.
+
+89
+00:06:13,550 --> 00:06:15,864
+I'll see you all soon.
+
+90
+00:06:16,850 --> 00:06:17,411
+you

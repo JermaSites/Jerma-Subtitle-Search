@@ -1,0 +1,1051 @@
+1
+00:00:08,780 --> 00:00:10,008
+Hey, what is going on everybody?
+
+2
+00:00:10,410 --> 00:00:17,550
+Jerma here with a Team Fortress 2 gameplay commentary, and tonight we got the update to discuss.
+
+3
+00:00:17,730 --> 00:00:28,460
+This brand new update, this huge freaking update that, frankly, it's going to be very hard to talk about because there are so many changes that Valve has made to this game.
+
+4
+00:00:28,900 --> 00:00:35,038
+So for the purposes of not confusing people and rambling on and on, I'm just going to cover, in this video at least,
+
+5
+00:00:35,740 --> 00:00:45,350
+the new item changes, the new stat changes on all the items, because there were a lot of them, and I'm going to try to go through them as fast as I can in a small condensed video.
+
+6
+00:00:45,510 --> 00:00:47,230
+So, without further ado, we're going to get started here.
+
+7
+00:00:47,230 --> 00:00:48,209
+We're going to start with the Scout.
+
+8
+00:00:48,270 --> 00:00:50,839
+We're going to go over the weapon changes that got for him.
+
+9
+00:00:51,220 --> 00:00:52,270
+So let's go, baby speed!
+
+10
+00:00:53,380 --> 00:01:00,820
+So first up on the list is the Crit-a-Cola, and this item's change was actually given to a couple other items as well in this update.
+
+11
+00:01:00,860 --> 00:01:05,050
+And what it is, is you no longer take mini-crits while it is active.
+
+12
+00:01:05,150 --> 00:01:06,920
+You just take a static 25% extra damage.
+
+13
+00:01:08,810 --> 00:01:11,843
+And how this can be explained, I guess, mini-crits is 35% damage.
+
+14
+00:01:13,470 --> 00:01:16,619
+or 35% extra damage on top of what you normally would do.
+
+15
+00:01:17,160 --> 00:01:20,198
+So this is really just a 10% buff to this item.
+
+16
+00:01:20,560 --> 00:01:25,214
+You just take 10% less than a mini crit, if that makes any sense, because obviously 25 is 10% less than 35.
+
+17
+00:01:27,160 --> 00:01:29,339
+And the second thing that they changed is the Shortstop.
+
+18
+00:01:29,460 --> 00:01:35,520
+This actually got a very weird change, and I really don't understand why this is, because it kind of like broke the game a little bit.
+
+19
+00:01:35,580 --> 00:01:36,385
+Well, let's go over it.
+
+20
+00:01:37,270 --> 00:01:41,030
+While it's active, you get 20% more healing from all sources.
+
+21
+00:01:41,110 --> 00:01:46,358
+That includes Medibeams, that includes going over health kits, that includes anything that heals you, you get a 20% bonus too.
+
+22
+00:01:47,860 --> 00:01:53,000
+But, they added an 80% push vulnerability, which is very, very odd.
+
+23
+00:01:53,100 --> 00:02:00,109
+Essentially, what happens here is when you get shot by a force of nature now, or when you get hit by a sentry shooting you back, or a soldier launching you in the air,
+
+24
+00:02:00,550 --> 00:02:02,387
+You go friggin' flying.
+
+25
+00:02:02,750 --> 00:02:04,849
+It is outrageous how far you go.
+
+26
+00:02:04,930 --> 00:02:12,480
+And I'm sure a lot of you guys have seen the gif on the TF2 Reddit of the Scout getting shot from behind by the Force of Nature, and he goes across the whole map in bad water.
+
+27
+00:02:12,620 --> 00:02:15,133
+So, I don't know why this was added to this.
+
+28
+00:02:16,380 --> 00:02:17,499
+I have no explanation for this.
+
+29
+00:02:17,540 --> 00:02:18,176
+It's just crazy.
+
+30
+00:02:18,340 --> 00:02:23,830
+So, that's there now, and enjoy flying across maps as Superman, as the Scout now.
+
+31
+00:02:23,950 --> 00:02:24,501
+So, that's a thing.
+
+32
+00:02:24,950 --> 00:02:25,822
+Go have fun doing it.
+
+33
+00:02:26,350 --> 00:02:29,349
+Now, we're going to talk about the Winger, which is the last thing that they did.
+
+34
+00:02:29,490 --> 00:02:33,328
+Well, not the last thing, but the last static item thing that they changed.
+
+35
+00:02:33,710 --> 00:02:36,536
+And what they added, the Winger now gives you a 25% jump height increase.
+
+36
+00:02:38,760 --> 00:02:41,698
+So that means you jump 25% higher when it's active.
+
+37
+00:02:42,080 --> 00:02:43,098
+It's showing on the screen right now.
+
+38
+00:02:43,200 --> 00:02:45,576
+You can see the difference between having it and not having it.
+
+39
+00:02:46,140 --> 00:02:46,732
+I really like this.
+
+40
+00:02:47,160 --> 00:02:51,990
+It makes this weapon not completely and almost totally useless like it was before.
+
+41
+00:02:52,070 --> 00:02:52,570
+Because now...
+
+42
+00:02:53,130 --> 00:03:00,800
+If you equip this, the Atomizer, and the Force of Nature, you're gonna be probably finding some pretty cool jump routes that were not available before.
+
+43
+00:03:00,920 --> 00:03:05,530
+So, a lot of you great scouts out there, go have fun with this and go show me some fucking cool stuff, dude.
+
+44
+00:03:05,630 --> 00:03:06,869
+Alright, let's move on to the next one.
+
+45
+00:03:06,950 --> 00:03:07,450
+Soldier!
+
+46
+00:03:08,050 --> 00:03:13,100
+So the soldier got a couple of new changes, he got some pretty good changes, and those go as follows.
+
+47
+00:03:13,200 --> 00:03:17,779
+The Battalion's Backup and the conqueror are now really, really good and useful.
+
+48
+00:03:18,080 --> 00:03:19,619
+And I'll go over the Battalion's Backup first.
+
+49
+00:03:19,680 --> 00:03:23,880
+So what they did is made it charge on damage only.
+
+50
+00:03:23,980 --> 00:03:31,389
+You do not have to take damage anymore, because that was so difficult to have that happen, unless you had a medic on the team or a good engineer with a dispenser right next to you.
+
+51
+00:03:31,810 --> 00:03:35,946
+It's now damage only, just like the Buff Banner, and they added an additional...
+
+52
+00:03:36,950 --> 00:03:39,789
+15% sentry damage resistance to all teammates around you.
+
+53
+00:03:39,890 --> 00:03:43,170
+So it blocks a bunch of damage and it blocks a lot of sentry damage.
+
+54
+00:03:43,250 --> 00:03:44,484
+Now, it's actually really good.
+
+55
+00:03:45,030 --> 00:03:48,460
+The Conqueror is now one of my favorite items in the game.
+
+56
+00:03:48,600 --> 00:03:50,679
+I can safely say I love this item.
+
+57
+00:03:50,800 --> 00:03:59,389
+I'm probably going to keep this on rather than the Buff Banner because same deal, it generates from damage dealt, not from being damage taken.
+
+58
+00:04:00,050 --> 00:04:01,806
+And when this thing is active,
+
+59
+00:04:02,290 --> 00:04:09,370
+Your entire team that is around you, they have to be around you in a radius, is going to run incredibly fast.
+
+60
+00:04:09,470 --> 00:04:13,080
+It's as if you hit them with the disciplinary action, and it's amazing.
+
+61
+00:04:13,240 --> 00:04:14,539
+I love this new change of this item.
+
+62
+00:04:14,600 --> 00:04:15,956
+I think it makes it so much more useful.
+
+63
+00:04:16,300 --> 00:04:18,800
+Pushing points now, and blocking people back.
+
+64
+00:04:18,860 --> 00:04:25,020
+You're watching on the screen, everybody is running so fast out to their sort of spawn area, that they can't even keep up.
+
+65
+00:04:25,080 --> 00:04:30,449
+It's just overwhelming having heavies, Demomans, all like the slower classes, soldiers, all running at the same time.
+
+66
+00:04:31,370 --> 00:04:32,387
+And getting healed.
+
+67
+00:04:32,570 --> 00:04:36,299
+They did not remove the heal that you give to you and your teammates.
+
+68
+00:04:36,660 --> 00:04:37,598
+So this thing is amazing now.
+
+69
+00:04:37,720 --> 00:04:41,588
+I highly recommend you put this on because it's so hard to deal with.
+
+70
+00:04:42,810 --> 00:04:45,280
+The escape plan got a change as well.
+
+71
+00:04:45,400 --> 00:04:46,018
+It's pretty small.
+
+72
+00:04:46,100 --> 00:04:46,695
+It's pretty minor.
+
+73
+00:04:46,880 --> 00:04:51,740
+All it really does is make it so you should take it off because you shouldn't wear it anymore.
+
+74
+00:04:51,860 --> 00:04:52,613
+And that's really it.
+
+75
+00:04:53,020 --> 00:04:55,639
+It makes it so you're marked for death while it's active.
+
+76
+00:04:55,840 --> 00:05:02,530
+And as a lot of you guys know, when you pull the escape plan out, you're trying to escape because you don't have very much health.
+
+77
+00:05:02,810 --> 00:05:04,764
+And being marked for death when you do that...
+
+78
+00:05:05,590 --> 00:05:07,479
+means you're just going to die in one second.
+
+79
+00:05:07,580 --> 00:05:17,950
+So I think Valve wanted to say, hey, take the escape plan off and do some of the other melees because it's so overused by everybody that I like this change.
+
+80
+00:05:18,090 --> 00:05:19,735
+It makes it so you can't use it anymore.
+
+81
+00:05:21,140 --> 00:05:23,428
+And so moving on to the rocket launcher changes.
+
+82
+00:05:24,190 --> 00:05:25,048
+I love the Cow Mangler.
+
+83
+00:05:25,150 --> 00:05:26,487
+Can we talk about the Cow Mangler real quick?
+
+84
+00:05:26,690 --> 00:05:28,369
+Oh my god, I love this thing now.
+
+85
+00:05:28,450 --> 00:05:31,226
+They completely changed everything you know about the Cow Mangler.
+
+86
+00:05:32,010 --> 00:05:32,863
+Not really, but sort of.
+
+87
+00:05:33,310 --> 00:05:34,788
+It's now an actual rocket launcher.
+
+88
+00:05:34,990 --> 00:05:35,587
+Rocket launcher?
+
+89
+00:05:35,690 --> 00:05:40,068
+It's now an actual rocket launcher, which means it actually looks like a rocket now.
+
+90
+00:05:40,450 --> 00:05:43,229
+it actually looks like you're shooting rockets not like laser penises.
+
+91
+00:05:43,450 --> 00:05:47,329
+Like I'm so happy about this, it looks much better, it sounds much better.
+
+92
+00:05:47,450 --> 00:05:53,450
+And they took the five rockets down to four, they removed the damage penalty and they removed the reload penalty.
+
+93
+00:05:53,450 --> 00:06:02,000
+So all they really did is say: Hey, here's the default rocket launcher that you don't ever have to reload and does a lot less damage to buildings.
+
+94
+00:06:02,000 --> 00:06:04,000
+And you can still do the right click, that thing still exists.
+
+95
+00:06:04,000 --> 00:06:09,017
+I love it, I'm so happy. I'm glad it's- it's there. I'm glad it's in the game. I'm glad they made it worth equipping now.
+
+96
+00:06:09,940 --> 00:06:13,639
+Which, sadly, I cannot really say that about the Liberty Launcher.
+
+97
+00:06:13,740 --> 00:06:15,496
+The Liberty Launcher got a massive change.
+
+98
+00:06:15,940 --> 00:06:21,167
+They took away the three rockets, it now has four rockets, but they added a 25% damage penalty to it.
+
+99
+00:06:23,570 --> 00:06:25,587
+So, it kind of sucks.
+
+100
+00:06:25,970 --> 00:06:30,790
+It's not that good at all, because why wouldn't you just put on the default at this point?
+
+101
+00:06:30,870 --> 00:06:39,289
+I know the rockets travel faster, but just because the rockets travel faster, if you want to shoot faster rockets, I would put on the direct hit and try to shoot people in the face and do way more damage.
+
+102
+00:06:39,630 --> 00:06:41,617
+This thing does, like, no damage now.
+
+103
+00:06:42,400 --> 00:06:48,599
+you're gonna have to shoot a heavy like four times at point-blank range to kill him if he has full health.
+
+104
+00:06:48,980 --> 00:06:54,140
+And that really sucks, because with the default, it's only like two and a half to three of a heavy near full health.
+
+105
+00:06:54,240 --> 00:06:56,259
+So that, I don't know if I would ever want to put this on.
+
+106
+00:06:56,360 --> 00:06:58,115
+I think the 25% is a little too much.
+
+107
+00:06:58,640 --> 00:07:01,799
+I think they should tweak it in a different way, or change it altogether.
+
+108
+00:07:01,960 --> 00:07:03,245
+I don't think this really works that well.
+
+109
+00:07:04,350 --> 00:07:09,220
+And now we're gonna talk about the Pyro, who really only got one stat change on his items.
+
+110
+00:07:09,300 --> 00:07:12,217
+Of course, they removed the gas jockey, so that doesn't exist anymore.
+
+111
+00:07:12,720 --> 00:07:16,839
+They fixed a bug with the Phlogistinator, so it doesn't reset when you go to a resupply cabinet.
+
+112
+00:07:17,120 --> 00:07:19,299
+But the major change is the Powerjack.
+
+113
+00:07:19,420 --> 00:07:30,849
+The Powerjack now gives you 15% increased movement speed while you have it out, but you also take 20% more damage from all sources just for having the thing on.
+
+114
+00:07:31,990 --> 00:07:39,248
+That's a little ridiculous, if you ask me, because the gas jockey set was 10% damage vulnerability only on bullets.
+
+115
+00:07:40,110 --> 00:07:43,750
+I don't like the just let's add 20% damage vulnerability.
+
+116
+00:07:43,810 --> 00:07:49,900
+They did it to a few items, and I don't really agree with it, because it kind of makes this item not really worth it.
+
+117
+00:07:50,160 --> 00:07:55,679
+I mean, I would much rather have on the extinguisher or even the Homewrecker at this point.
+
+118
+00:07:55,920 --> 00:07:57,199
+I mean, that's just too much.
+
+119
+00:07:57,280 --> 00:08:00,897
+20% damage just to be able to run 15% faster when you have it out?
+
+120
+00:08:01,640 --> 00:08:02,537
+I don't know if I agree with that.
+
+121
+00:08:02,700 --> 00:08:03,356
+But it's there.
+
+122
+00:08:03,500 --> 00:08:04,026
+It's changed.
+
+123
+00:08:04,450 --> 00:08:05,330
+Let me know what you guys think about it.
+
+124
+00:08:05,330 --> 00:08:07,766
+Let me know what you guys think about all these changes as we're going along here.
+
+125
+00:08:08,370 --> 00:08:09,328
+And let's now move on.
+
+126
+00:08:09,410 --> 00:08:10,228
+That's all for the pyro.
+
+127
+00:08:10,330 --> 00:08:11,655
+Let's talk about the Demoman.
+
+128
+00:08:12,880 --> 00:08:19,149
+The major change to the Demoman comes to the Loose Cannon, which is a little bit redesigned.
+
+129
+00:08:19,650 --> 00:08:31,220
+The cannonballs don't last very long, they used to last like three seconds and then they would explode, but what it does now is it, in two seconds, those little balls are gonna explode, and they added a mechanic
+
+130
+00:08:31,780 --> 00:08:36,078
+Which was very confusing at first, and it took me a little while to actually understand what was happening.
+
+131
+00:08:36,440 --> 00:08:37,834
+But it's called the double dunk.
+
+132
+00:08:38,380 --> 00:08:47,030
+So when you hit somebody directly with a Loose Cannon, and they get hit with the explosion afterwards, you're gonna do a mini-crit with that explosion.
+
+133
+00:08:47,130 --> 00:08:50,779
+It has to happen a half second after you directly hit somebody.
+
+134
+00:08:51,260 --> 00:08:52,231
+And it does not stun them.
+
+135
+00:08:53,040 --> 00:08:55,319
+A lot of people probably thought that, like I did when I first saw it.
+
+136
+00:08:55,380 --> 00:08:56,074
+I was like, what, bonk?
+
+137
+00:08:56,340 --> 00:08:56,840
+Donk?
+
+138
+00:08:57,120 --> 00:08:57,620
+No.
+
+139
+00:08:57,760 --> 00:09:00,999
+All it means is that the blast did mini-crit damage.
+
+140
+00:09:01,100 --> 00:09:02,134
+That's all it means.
+
+141
+00:09:02,560 --> 00:09:03,469
+Doesn't mean anything else.
+
+142
+00:09:04,600 --> 00:09:10,118
+So the second and final thing that was added to the Demoman, or changed on the Demoman, is the Chargin' Targe.
+
+143
+00:09:10,820 --> 00:09:14,118
+They added a afterburn immunity to the Chargin' Targe.
+
+144
+00:09:14,520 --> 00:09:18,650
+If a pyro lights you on fire, it's as if you were another pyro.
+
+145
+00:09:18,770 --> 00:09:20,749
+You just do not light on fire at all.
+
+146
+00:09:20,830 --> 00:09:24,067
+You just take the flame damage if he's holding it on you.
+
+147
+00:09:24,570 --> 00:09:25,419
+So with this thing on,
+
+148
+00:09:26,470 --> 00:09:27,862
+You are, like, immune to pyros.
+
+149
+00:09:28,810 --> 00:09:29,723
+It's pretty ridiculous.
+
+150
+00:09:30,230 --> 00:09:33,668
+You can't, like, because you already have the reduction in damage from flames anyways.
+
+151
+00:09:34,070 --> 00:09:40,280
+So for a pyro to be able to really successfully kill you is airblasting them away and shooting them over and over again with a shotgun.
+
+152
+00:09:40,400 --> 00:09:46,197
+That's really the only thing I can think of because you can't crit them anymore with the flare guns because they don't light on fire.
+
+153
+00:09:47,360 --> 00:09:49,177
+Alright, now it's time to talk about Heavy.
+
+154
+00:09:49,440 --> 00:09:54,818
+So what happened to Heavy is he got a couple of changes specifically to his food.
+
+155
+00:09:55,460 --> 00:10:00,610
+Nothing was changed on the sandwich, but the Buffalo Steak Sandvich got a little interesting change.
+
+156
+00:10:00,770 --> 00:10:06,205
+Just like the Crit-a-Cola, they took away the mini-crits that you take and made it a 25% static damage taken.
+
+157
+00:10:08,030 --> 00:10:12,800
+So again, it's just like a 10% reduction in damage because mini-crits are 35%.
+
+158
+00:10:12,820 --> 00:10:14,308
+Now it's 25%, pretty self-explanatory.
+
+159
+00:10:16,720 --> 00:10:22,338
+And the Dalakos bar got a change as well, and it's really not that great.
+
+160
+00:10:22,840 --> 00:10:25,237
+All they did is they made it heal 10 more per bite.
+
+161
+00:10:25,640 --> 00:10:32,590
+So instead of 15 per bite, it's now 25 health per bite, but you still have to eat like three of these if you get to the bottom of your health pool there.
+
+162
+00:10:32,670 --> 00:10:37,348
+If you have like 20 or 30 health as a heavy, you're gonna have to eat a bunch of these to even get close to full health.
+
+163
+00:10:37,930 --> 00:10:40,206
+And it really sucks because I honestly thought...
+
+164
+00:10:40,850 --> 00:10:47,760
+that this was going to be, not only does it heal you a little more, but maybe it would add to your overheal, and that is not the case.
+
+165
+00:10:47,880 --> 00:10:56,729
+It's still capped out at 350, too bad that it didn't get to something like 400, because that would be pretty awesome, but no, it's still not the greatest item in the world.
+
+166
+00:10:58,190 --> 00:11:07,820
+And the Engineer got a bunch of changes, but the changes to the Engineer are really... They're hard to talk about because they're very, very minor changes.
+
+167
+00:11:08,320 --> 00:11:14,240
+For instance, the Gunslinger, the Mini-Sentry got a nerf, but it wasn't really even a nerf, it was just a bug removal.
+
+168
+00:11:14,320 --> 00:11:14,820
+They made it so...
+
+169
+00:11:15,320 --> 00:11:17,219
+it couldn't heal when it was being constructed.
+
+170
+00:11:17,320 --> 00:11:18,794
+Now that's great, that's a good thing.
+
+171
+00:11:19,380 --> 00:11:20,936
+It's good that they're removing bugs like that.
+
+172
+00:11:21,300 --> 00:11:23,657
+But stuff like the Rescue Ranger, the Rescue Ranger got changed.
+
+173
+00:11:24,100 --> 00:11:26,429
+A very minor increase in the damage per bolt.
+
+174
+00:11:26,830 --> 00:11:29,283
+They made it so it heals the building a little bit by 25 more per bolt.
+
+175
+00:11:30,750 --> 00:11:35,209
+It's very small things, but the Short Circuit got a pretty interesting change.
+
+176
+00:11:35,430 --> 00:11:39,267
+Now, what the Short Circuit does, the tooltip is kind of incorrect.
+
+177
+00:11:40,070 --> 00:11:44,680
+The tooltip says 18 ammo per shot, but that's not really the case.
+
+178
+00:11:44,860 --> 00:11:51,898
+It's still 36 per shot, but if you successfully remove a projectile with it, then it is 18.
+
+179
+00:11:52,720 --> 00:11:59,109
+So they reduced the amount of metal it takes to use this thing if you actually get a projectile removed.
+
+180
+00:11:59,510 --> 00:12:03,159
+So the tooltip can be a little confusing because it just says 18, but that's not the case.
+
+181
+00:12:03,720 --> 00:12:05,314
+And they also changed the Wrangler.
+
+182
+00:12:05,920 --> 00:12:08,977
+They made it so it's a little less accurate when you're manually controlling it.
+
+183
+00:12:09,620 --> 00:12:13,009
+And how the shield now fades after one second after you die.
+
+184
+00:12:13,370 --> 00:12:14,427
+Very, very minor changes.
+
+185
+00:12:14,590 --> 00:12:15,629
+But we'll move on from that.
+
+186
+00:12:15,690 --> 00:12:16,548
+We'll talk about the medic changes.
+
+187
+00:12:16,630 --> 00:12:20,760
+We'll talk about the big, huge medic change, which is really awesome, dude.
+
+188
+00:12:20,880 --> 00:12:22,305
+So stay tuned in like one second.
+
+189
+00:12:23,510 --> 00:12:27,027
+The big magic change is the change to the Quick-Fix.
+
+190
+00:12:27,630 --> 00:12:29,389
+The Quick-Fix can now overheal.
+
+191
+00:12:29,530 --> 00:12:35,680
+It's a 50% overheal, which everybody has kind of been asking for for a long time.
+
+192
+00:12:35,820 --> 00:12:38,099
+The Quick-Fix was a little underwhelming.
+
+193
+00:12:38,260 --> 00:12:39,038
+It was still a lot of fun.
+
+194
+00:12:39,120 --> 00:12:41,916
+Like, I loved using the Quick-Fix, but without the overheal,
+
+195
+00:12:42,660 --> 00:12:51,209
+It really just fell short in a lot of places, but now it actually has a small overheal, and when you ubercharge, if nobody's around, you can heal yourself at 400%.
+
+196
+00:12:52,530 --> 00:12:53,328
+It's really, really great.
+
+197
+00:12:53,410 --> 00:12:59,047
+I'm so glad that they added that to now make this Medi Gun on par, sort of, with the other ones.
+
+198
+00:13:00,050 --> 00:13:02,970
+So besides that, the Crusader's Crossbow got a change.
+
+199
+00:13:03,030 --> 00:13:04,144
+Well, not really even a change.
+
+200
+00:13:04,630 --> 00:13:06,510
+It's just they changed the effects on it.
+
+201
+00:13:06,550 --> 00:13:07,463
+They made it look a little better.
+
+202
+00:13:07,910 --> 00:13:09,210
+They fixed a little bug on it.
+
+203
+00:13:09,210 --> 00:13:11,007
+But not really anything to really talk about, really.
+
+204
+00:13:11,330 --> 00:13:12,123
+But the Vaccinator.
+
+205
+00:13:12,590 --> 00:13:14,309
+The Vaccinator got a pretty interesting buff.
+
+206
+00:13:14,430 --> 00:13:17,727
+Because now, when you Ubercharge somebody with the Vaccinator...
+
+207
+00:13:18,270 --> 00:13:29,640
+Not only does it give the 75% reduction to that, whatever you have selected for your resistance type, but whatever you have selected for the resistance type, you are now immune to crits from that type.
+
+208
+00:13:29,780 --> 00:13:33,037
+So now, you can counter crits kriegs with this weapon, which
+
+209
+00:13:33,660 --> 00:13:35,749
+is something that was very, very necessary.
+
+210
+00:13:35,970 --> 00:13:39,489
+And I know a lot of people are still going to say, well, who cares?
+
+211
+00:13:39,590 --> 00:13:43,168
+You can counter a Kritzkrieg with an Uber Charge as well, which is true.
+
+212
+00:13:43,670 --> 00:13:51,000
+But you also don't build the Uber Charge nearly as fast as you can build one of those little squares on the vaccinators.
+
+213
+00:13:51,080 --> 00:13:51,891
+So think of it like that.
+
+214
+00:13:52,500 --> 00:13:56,228
+It's a little mini Uber Charge that you can actually protect people from Krits now.
+
+215
+00:13:57,410 --> 00:14:00,189
+The Sniper got a few changes, we'll talk about them.
+
+216
+00:14:00,350 --> 00:14:02,887
+Mainly the Cozy Camper and the Darwin's Danger Shield.
+
+217
+00:14:03,390 --> 00:14:15,229
+I would talk about the Bizarre Bargain, but it's such a minor change that all they did with the Bizarre Bargain is they made the starting charge rate 40% instead of 20%, and they capped the max charge rate at 200%.
+
+218
+00:14:15,690 --> 00:14:18,418
+Pretty self-explanatory, but...
+
+219
+00:14:19,120 --> 00:14:22,040
+The Cozy Camper got a change, and the Darwin's Danger Shield, like I said.
+
+220
+00:14:22,100 --> 00:14:25,019
+The Cozy Camper now does not have a movement penalty.
+
+221
+00:14:25,120 --> 00:14:29,150
+You do not turn into a Brass Beast Heavy when you scope in anymore.
+
+222
+00:14:29,250 --> 00:14:30,083
+That does not happen.
+
+223
+00:14:30,570 --> 00:14:36,458
+What they did add to this, though, is a 20% damage vulnerability from all sources.
+
+224
+00:14:37,820 --> 00:14:40,809
+And the Darwin's Danger Shield also got a change.
+
+225
+00:14:41,170 --> 00:14:43,269
+Pretty significant one, actually, if you think about it.
+
+226
+00:14:43,370 --> 00:14:50,818
+What they did is on top of the 25 health that you get by equipping it, you just get to 150, they also added a 15% resistance
+
+227
+00:14:52,880 --> 00:15:10,879
+to all bullet damage now what that means is if you get headshot by a sniper that is quickscoping you let's say he zooms in doesn't get a charge and he headshots you it's not gonna kill you it's only gonna do a 143 damage to you and leave you with seven so it it kinda took
+
+228
+00:15:11,560 --> 00:15:24,910
+the Crocos-style kit, and they turned the set bonus into the Darwin's Danger Shield, they nerfed it a little bit, they tweaked it, and the Darwin's Danger Shield is now the Crocos-style kit, because that Crocos-style kit set bonus does not exist, no sets exist anymore.
+
+229
+00:15:25,490 --> 00:15:33,239
+I like it, I think it's cool, but it has, could you guess, a 20% damage vulnerability to explosions.
+
+230
+00:15:34,140 --> 00:15:34,934
+But that's it for the Sniper.
+
+231
+00:15:35,300 --> 00:15:39,717
+We are going to move on to the final class, the Spy, who got really one item change.
+
+232
+00:15:40,520 --> 00:15:45,269
+And... well, two item changes, because the Dead Ringer got changed as well as the Letrange.
+
+233
+00:15:45,930 --> 00:15:51,510
+But the way that they did it, they're trying to change the Spy meta a little bit, and we'll talk about that.
+
+234
+00:15:51,610 --> 00:16:00,849
+Because what the Letrange does now is adds 40% cloak duration to you, as well as the cloak per shot.
+
+235
+00:16:01,370 --> 00:16:08,199
+So as you're watching on the screen right now, you can walk around with the default invisibility watch for ages.
+
+236
+00:16:08,620 --> 00:16:09,879
+It lasts so long.
+
+237
+00:16:09,980 --> 00:16:14,857
+I feel like I'm using the Cloak and Dagger and standing still at some points, because it's so insanely long.
+
+238
+00:16:15,740 --> 00:16:26,970
+And this is effectively going to make a lot more people take off their ambassadors and hopefully put on this, because there's so many people using the ambassador now, it's almost like the default for a lot of people.
+
+239
+00:16:27,210 --> 00:16:27,710
+But...
+
+240
+00:16:27,930 --> 00:16:29,104
+The Dead Ringer nerf.
+
+241
+00:16:29,590 --> 00:16:38,700
+The big thing to the Dead Ringer now, guys, is if you feign death with it, it is no longer going to protect you for, like, six years while you are feigned.
+
+242
+00:16:38,820 --> 00:16:46,519
+If a pyro is chasing you, if, like, three or four people are chasing you, shooting you, every time you get hit by something, it drains your cloak.
+
+243
+00:16:46,900 --> 00:16:56,269
+So you can't just live forever as a Dead Ringer spy anymore, which is a huge welcome change, because now you'll see a lot more people running around with the default invisibility watch.
+
+244
+00:16:56,930 --> 00:16:59,658
+So I'm very happy about this, I'll be using the default a lot more.
+
+245
+00:17:00,160 --> 00:17:10,039
+It seemed forever now, since like 2009, that it was like 70-30% for people using the Dead Ringer to people using anything else, so it's a great change.
+
+246
+00:17:10,540 --> 00:17:17,450
+All these changes are pretty good, except I, like I said, I don't really like the, like, just straight up 20% damage penalty on a lot of these items.
+
+247
+00:17:17,790 --> 00:17:23,668
+But it's cool, they're balancing things, they're trying to get back into making the game a lot more balanced around the items now.
+
+248
+00:17:24,270 --> 00:17:25,929
+And that's where I'm going to wrap up the video, guys.
+
+249
+00:17:26,050 --> 00:17:28,358
+Wanted to get this done in like 15 to 20 minutes.
+
+250
+00:17:28,920 --> 00:17:29,898
+I hope I was successful.
+
+251
+00:17:30,020 --> 00:17:30,778
+I think I was.
+
+252
+00:17:30,880 --> 00:17:32,518
+We're less than 20, I believe.
+
+253
+00:17:32,660 --> 00:17:33,273
+We are right now.
+
+254
+00:17:33,580 --> 00:17:36,179
+So before this video hits 20 minutes, I'm going to say my goodbyes, guys.
+
+255
+00:17:36,300 --> 00:17:36,812
+Tell me what you think.
+
+256
+00:17:37,140 --> 00:17:40,329
+Let me know in the comment section what you think about all these changes, all these crazy things.
+
+257
+00:17:40,890 --> 00:17:42,170
+And maybe I will do another video.
+
+258
+00:17:42,190 --> 00:17:43,206
+I'm not sure if I'm going to do another one.
+
+259
+00:17:43,470 --> 00:17:43,970
+But it's 20 minutes.
+
+260
+00:17:44,030 --> 00:17:44,370
+I got to go.
+
+261
+00:17:44,370 --> 00:17:45,307
+So until next time, take care.
+
+262
+00:17:45,450 --> 00:17:46,408
+Everybody have a good time.
+
+263
+00:17:46,530 --> 00:17:47,030
+Bye.

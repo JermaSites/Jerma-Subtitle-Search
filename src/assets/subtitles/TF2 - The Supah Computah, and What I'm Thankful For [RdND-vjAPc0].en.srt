@@ -1,0 +1,447 @@
+1
+00:00:08,790 --> 00:00:10,104
+Hey, what is going on everybody?
+
+2
+00:00:10,650 --> 00:00:14,206
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,070 --> 00:00:21,120
+And tonight, I'm going to be playing as the Demoman with the half-Demoknight set up with the shield, the surf, and the turf.
+
+4
+00:00:21,180 --> 00:00:23,740
+And this is going to be a very casual commentary.
+
+5
+00:00:23,780 --> 00:00:26,317
+Just going to bring up a couple of topics like, you know, I do sometimes.
+
+6
+00:00:26,800 --> 00:00:28,216
+And first of all, there's a baby down the hall.
+
+7
+00:00:28,520 --> 00:00:29,848
+My sister and her husband are here.
+
+8
+00:00:30,210 --> 00:00:32,549
+for the holiday, so I can't really scream in this video.
+
+9
+00:00:32,610 --> 00:00:39,647
+As much as I want to scream, you know, I'm in a real screaming mood right now, but I can't do it because there's a baby down the hall, and if I wake it up, then I'm in big trouble.
+
+10
+00:00:40,810 --> 00:00:49,380
+Anyways, the first thing I want to go over, the first thing I want to talk about is the supercomputer that I'm building, the absolute beast, the mammoth, the monster.
+
+11
+00:00:49,620 --> 00:00:56,098
+I mentioned it, like, maybe a month or so ago, saying I was going to build it soon, I was going to try to get the parts.
+
+12
+00:00:56,980 --> 00:00:57,554
+And that's what I did.
+
+13
+00:00:57,780 --> 00:01:00,720
+I did that this afternoon, this morning, this evening.
+
+14
+00:01:00,740 --> 00:01:01,367
+I don't even know.
+
+15
+00:01:01,690 --> 00:01:04,526
+My brain is scrambled right now, guys, because it's Black Friday.
+
+16
+00:01:05,330 --> 00:01:07,389
+Recording this video, it's like 2 o'clock in the afternoon.
+
+17
+00:01:07,450 --> 00:01:08,021
+Just got back.
+
+18
+00:01:08,450 --> 00:01:09,845
+Just bought all this stuff.
+
+19
+00:01:10,350 --> 00:01:17,140
+And if you don't know what Black Friday is, let me just, for all you guys who may be in different countries that don't have Black Friday, I think it's starting to spread out even more.
+
+20
+00:01:17,200 --> 00:01:18,232
+But it's an American thing.
+
+21
+00:01:18,960 --> 00:01:32,169
+where all the stores, all the major outlet stores, all the electronic stores, pretty much every single store in the United States drops their prices on a bunch of different products by sometimes like 40 to 50% off.
+
+22
+00:01:33,210 --> 00:01:34,639
+And it gets like crazy.
+
+23
+00:01:34,720 --> 00:01:36,156
+There's like fights at the door.
+
+24
+00:01:36,560 --> 00:01:37,939
+There's people screaming at each other.
+
+25
+00:01:38,000 --> 00:01:42,940
+Burgah Boy this morning got in like three or four different arguments with people.
+
+26
+00:01:43,020 --> 00:01:44,279
+And it's like, dude, you got to chill out.
+
+27
+00:01:44,340 --> 00:01:47,048
+There's like 150 people standing around the side here.
+
+28
+00:01:47,630 --> 00:01:48,821
+And it was, like, really cold.
+
+29
+00:01:49,750 --> 00:01:50,569
+It was freezing.
+
+30
+00:01:50,630 --> 00:01:52,529
+It was below freezing today in Boston.
+
+31
+00:01:52,630 --> 00:01:54,126
+And we're sitting outside the Micro Center.
+
+32
+00:01:54,530 --> 00:01:56,589
+And there's, like, hundreds of people lined up at the door.
+
+33
+00:01:56,710 --> 00:01:59,968
+I don't even know why I decided to do my computer shopping today.
+
+34
+00:02:00,310 --> 00:02:01,046
+Well, I do know why.
+
+35
+00:02:01,210 --> 00:02:01,719
+I do know why.
+
+36
+00:02:01,780 --> 00:02:06,108
+Because I saved, like, $1,000 by buying all these parts right now.
+
+37
+00:02:07,110 --> 00:02:10,340
+And it can get kind of nerve-wracking, you know, when you're sitting outside the door like that.
+
+38
+00:02:10,480 --> 00:02:15,158
+You always hear these horror stories every year, every single year on Black Friday.
+
+39
+00:02:15,680 --> 00:02:17,289
+Like, somebody dies.
+
+40
+00:02:19,280 --> 00:02:23,430
+Maybe not somebody dies, but something horrible happens to somebody every year.
+
+41
+00:02:23,530 --> 00:02:27,206
+It's like, oh, in Montana, some guy got run over by a tractor.
+
+42
+00:02:28,090 --> 00:02:31,206
+This stuff does happen because of how crazy these stores get.
+
+43
+00:02:31,930 --> 00:02:34,620
+But regardless of all of that, I made it out alive.
+
+44
+00:02:34,660 --> 00:02:36,017
+You know, I'm still living.
+
+45
+00:02:36,220 --> 00:02:40,677
+I only got, like, two computer monitors smashed over my head, so I think I'll survive.
+
+46
+00:02:41,320 --> 00:02:44,360
+No, but the parts that I bought are gonna be on the screen right now.
+
+47
+00:02:44,420 --> 00:02:46,299
+If you're curious, if you're wondering, what did you get?
+
+48
+00:02:46,360 --> 00:02:50,799
+You know, what graphics card, what motherboard, how much memory, it's all gonna be listed right there.
+
+49
+00:02:50,920 --> 00:02:57,749
+So, if I made a mistake, which I probably did, because every time I try to build a computer, I always have to go back and exchange something...
+
+50
+00:02:58,330 --> 00:03:07,430
+because either I didn't like the purchase I made, or I messed up some compatibility thing, but I'm pretty sure all these things work together, and it should be a pretty beastie PC, and I'm gonna show it.
+
+51
+00:03:07,590 --> 00:03:19,999
+I will do a full anatomy of this computer in a vlog or something when I get a chance, so you can see, like, oh, like, that's the lungs, or there's the esophagus, that's the thyroid, like, I'll go over all the whole insides of this computer when it's done.
+
+52
+00:03:21,040 --> 00:03:28,059
+So the second part of this video is gonna take a little bit more of a serious tone, gonna slow it down a little bit, do sort of a real talk with you guys.
+
+53
+00:03:28,620 --> 00:03:33,629
+It's gonna cover Thanksgiving, and... Happy Thanksgiving, by the way, I don't think I've said it yet this whole video.
+
+54
+00:03:34,490 --> 00:03:44,706
+Black Friday obviously is today, so Thanksgiving was yesterday, and what we're gonna talk about is what you're thankful for, at least this year, for the 2013 season.
+
+55
+00:03:46,970 --> 00:03:48,077
+What is this, like a baseball team?
+
+56
+00:03:48,460 --> 00:03:50,220
+Oh, the 2013 season of living.
+
+57
+00:03:50,240 --> 00:03:51,780
+No, we're going to get serious, though.
+
+58
+00:03:51,800 --> 00:03:52,619
+We're going to get serious now.
+
+59
+00:03:52,660 --> 00:04:01,230
+I'm thankful for... And in the comment section, guys, please, if you want to share what you're thankful for this year, please do it, and I will get us started.
+
+60
+00:04:01,370 --> 00:04:08,779
+So this year, I'm definitely thankful for, most importantly, this YouTube channel and how much I've grown in the last year.
+
+61
+00:04:09,320 --> 00:04:11,494
+Those of you guys that have been part of this channel since...
+
+62
+00:04:12,460 --> 00:04:39,940
+its inception you'll know that I've done a lot of growth in the last year since the end of 2012 this channel has more than doubled in size I was at the same amount of view counts the same amount of sub counts for a while and then eventually something happened and my channel started to really take off and that's unbelievable you guys have made me financially independent you know I make money off of YouTube I don't make very much
+
+63
+00:04:40,620 --> 00:04:43,576
+But I do, and it's enough to keep me financially independent.
+
+64
+00:04:44,280 --> 00:04:45,839
+And that's something I have never been able to say.
+
+65
+00:04:45,900 --> 00:04:47,398
+That's something I've never been able to do.
+
+66
+00:04:47,540 --> 00:04:54,077
+Just recently, in this last year, have I been able to make enough money where I'm not like a bum.
+
+67
+00:04:55,180 --> 00:04:55,796
+It feels great.
+
+68
+00:04:55,960 --> 00:04:56,992
+It's a great feeling.
+
+69
+00:04:57,740 --> 00:04:59,739
+And I really gotta thank all you guys that are here.
+
+70
+00:04:59,900 --> 00:05:09,409
+I'm thankful for all you guys that are here that did this for me, that got me here, that supported me, that continue to support me, whether it's something stupid I do, whether it's something funny I do, or something serious like this.
+
+71
+00:05:10,390 --> 00:05:11,463
+Then I just gotta say thanks.
+
+72
+00:05:12,010 --> 00:05:12,727
+I gotta say thank you.
+
+73
+00:05:12,830 --> 00:05:13,829
+I mean, I might say it a lot.
+
+74
+00:05:13,890 --> 00:05:14,750
+I might say thanks.
+
+75
+00:05:14,750 --> 00:05:16,524
+I might address you guys a lot in these videos.
+
+76
+00:05:17,230 --> 00:05:19,549
+But it's because I really give a shit.
+
+77
+00:05:19,630 --> 00:05:20,169
+You know what I mean?
+
+78
+00:05:20,190 --> 00:05:21,665
+Like, I care that you guys are here.
+
+79
+00:05:22,170 --> 00:05:24,620
+If you guys weren't here, I'd be making videos to zero people.
+
+80
+00:05:24,680 --> 00:05:25,518
+Like, you know, think about it.
+
+81
+00:05:25,600 --> 00:05:26,189
+It makes... It's...
+
+82
+00:05:26,920 --> 00:05:27,448
+It's a big deal.
+
+83
+00:05:28,200 --> 00:05:33,039
+And especially in this last year, guys, the support has been overwhelming at times.
+
+84
+00:05:33,180 --> 00:05:35,098
+It's just... It's just great.
+
+85
+00:05:35,300 --> 00:05:39,598
+I wish there was more I could say, but I'm really thankful this year for that, for you guys, for all this.
+
+86
+00:05:40,120 --> 00:05:43,366
+Let's push on to 2014 so I can thank you again.
+
+87
+00:05:45,450 --> 00:05:51,088
+Uh, the second thing I'm thankful for is definitely the thing that's a couple doors down, this new baby in my life.
+
+88
+00:05:51,770 --> 00:05:58,560
+It's hard to even explain this, but there's a thing over there that has, like, blood in its bloodstream that's, like, part of my bloodstream.
+
+89
+00:05:58,680 --> 00:06:01,897
+Like, that's a very odd thing to say, and this is not like fucking aliens.
+
+90
+00:06:02,440 --> 00:06:03,239
+Don't take it like that.
+
+91
+00:06:03,300 --> 00:06:04,392
+I'm talking, it's not like Predator.
+
+92
+00:06:05,180 --> 00:06:06,319
+Baby's not predator, alright?
+
+93
+00:06:06,360 --> 00:06:07,830
+Confirmed baby, not predator.
+
+94
+00:06:07,830 --> 00:06:08,379
+But you know what I mean.
+
+95
+00:06:09,110 --> 00:06:23,659
+I'm thankful for my sister having a very healthy baby, and I'm thankful for my brother, who just, we just recently found out a month or so ago, his wife is pregnant, so there's gonna be another kid in this family now that's directly related to me.
+
+96
+00:06:24,800 --> 00:06:26,333
+And I'm thankful for that, too.
+
+97
+00:06:27,160 --> 00:06:28,619
+Thankful for all this stuff, man.
+
+98
+00:06:28,700 --> 00:06:30,456
+It's... it's... it's great.
+
+99
+00:06:30,940 --> 00:06:34,650
+And I just... before we go, I want to say a couple of final words here.
+
+100
+00:06:34,750 --> 00:06:36,726
+First of all, Happy Thanksgiving.
+
+101
+00:06:37,150 --> 00:06:38,005
+And Happy Hanukkah, too.
+
+102
+00:06:38,290 --> 00:06:41,690
+Hanukkah has fallen on the same day as Thanksgiving.
+
+103
+00:06:41,730 --> 00:06:44,029
+The day one of Hanukkah is Thanksgiving right now.
+
+104
+00:06:44,150 --> 00:06:47,787
+So that's... hasn't happened in, like, thousands of years or something, so that's pretty crazy.
+
+105
+00:06:48,550 --> 00:06:55,128
+And I wanna bring up, uh, before the video ends real quick, that there is gonna be a Christmas video, there is gonna be a holiday Jerma video.
+
+106
+00:06:55,850 --> 00:06:58,880
+It's gonna be animated, it's gonna be a full animated short.
+
+107
+00:06:58,960 --> 00:07:05,578
+I'm not gonna tell you what it is, but spending a bunch of time on it right now, with a really talented guy, really talented animator friend of mine.
+
+108
+00:07:06,240 --> 00:07:09,517
+And keep your eye on that, it's probably gonna come out sometime in December.
+
+109
+00:07:10,020 --> 00:07:13,217
+Just startin' the hype train now, so you know what to look for.
+
+110
+00:07:13,720 --> 00:07:15,396
+So, I'll see you guys all next time.
+
+111
+00:07:15,780 --> 00:07:17,668
+Happy Thanksgiving, Happy Hanukkah, Happy Holidays.
+
+112
+00:07:18,230 --> 00:07:19,711
+And take care, everybody.

@@ -1,0 +1,447 @@
+1
+00:00:08,710 --> 00:00:26,819
+hey what is going on everybody Jerma here with smite Sunday welcome to the first smite Sunday on this channel where I break down a god or I show you a good gameplay and talk about it potentially or I do a live commentary but today is going to be a god breakdown gonna talk about the god anubis the god of the dead
+
+2
+00:00:27,940 --> 00:00:46,880
+and the reason why I'm picking Anubis first to do sort of a god breakdown and sort of small tutorial video is because Anubis is one of those characters in this game that he's not a free god, he's not one of the free gods when you install the game, but he's the one that I feel like everybody unlocks first and then plays him completely incorrectly.
+
+3
+00:00:47,060 --> 00:00:48,174
+I was one of these people
+
+4
+00:00:48,620 --> 00:00:56,770
+that when I first downloaded this game, I said, oh my god, Anubis, the god of the dead, oh my god, I get this guy, I gotta play with him, he's so cool, and I would just get trashed on.
+
+5
+00:00:56,810 --> 00:01:05,259
+And that's because Anubis is one of the most damaging gods in the game, but he also dies incredibly easily and incredibly quickly.
+
+6
+00:01:05,840 --> 00:01:11,179
+So I figured because of my early struggles with Anubis, I figured it would be a good one to start with.
+
+7
+00:01:11,420 --> 00:01:12,334
+Anubis, the god of the dead?
+
+8
+00:01:12,720 --> 00:01:14,719
+The Egyptian lord of destruction.
+
+9
+00:01:14,780 --> 00:01:17,426
+That's not even true, but it's Anubis, the god of the dead.
+
+10
+00:01:19,110 --> 00:01:32,790
+So instead of reading off of the wiki page and telling you all the damage numbers, which are very, very easy to find on the internet, I'm just going to tell you what the moves do and when you should be utilizing them and when you should be not using them in different situations.
+
+11
+00:01:32,850 --> 00:01:35,830
+So we're going to talk about his number one, which is Plague of Locusts.
+
+12
+00:01:35,870 --> 00:01:37,586
+It's on the one key, skill key number one.
+
+13
+00:01:38,070 --> 00:01:43,829
+And upon activation, Anubis will stand still and launch out a bunch of bugs at people in a cone.
+
+14
+00:01:44,210 --> 00:01:44,917
+Kinda disgusting.
+
+15
+00:01:45,200 --> 00:01:48,194
+It lasts for 3 seconds and ticks for damage every .5 seconds.
+
+16
+00:01:49,400 --> 00:01:51,398
+So when should you use this move?
+
+17
+00:01:51,620 --> 00:01:55,999
+Now, I would typically say that this should be part of your non-ultimate combo.
+
+18
+00:01:56,280 --> 00:01:57,757
+I'll get into that in a few minutes.
+
+19
+00:01:58,040 --> 00:02:05,138
+But besides that, this move, although it does a ton of damage, you won't really be using this early game, and here's why.
+
+20
+00:02:05,740 --> 00:02:16,419
+Anubis does not have any escapes, and if you don't know what an escape is in this game, it's a jump, it's a dash, it's really any way to distance yourself from another god or from another player.
+
+21
+00:02:16,760 --> 00:02:23,139
+So trying to utilize a move like this when you have to stand completely still, you're just gonna get destroyed by the other lane.
+
+22
+00:02:23,580 --> 00:02:24,688
+Think of a situation like this.
+
+23
+00:02:24,990 --> 00:02:28,288
+You're level 1, level 2, whatever, like, really very, very early game.
+
+24
+00:02:28,630 --> 00:02:41,100
+You're up in the lane with a buddy of yours, you're in plan conquest, and you have this move, you go up and you use it on a minion wave, and you're standing still, the other team sees you, they know you're Anubis, they know you cannot get away, so they jump on top of you.
+
+25
+00:02:41,660 --> 00:02:58,330
+you gotta play it safe and standing still up at level two in a minion wave when there's two other guys about to kill you is really not playing safe you need to use your three early game for Anubis I would say but we'll get into that when we get to that also what kind of leads me to another point about some beginner tips for you guys
+
+26
+00:02:58,910 --> 00:03:00,266
+Standing still is bad.
+
+27
+00:03:00,590 --> 00:03:01,269
+It's very bad.
+
+28
+00:03:01,310 --> 00:03:14,060
+If you stand still in this game because everything is a skill shot, well, most of the things in this game are skill shots, there's so many stuns, there's so many slows, there's so many people that will be able to hit you with all of their moves, you don't want to be standing still.
+
+29
+00:03:14,180 --> 00:03:17,627
+So that's another reason why the number one is not the best choice early.
+
+30
+00:03:18,910 --> 00:03:25,349
+So moving on, let's talk about his 2, which is arguably his best move, and that move is called Mummify.
+
+31
+00:03:25,870 --> 00:03:32,659
+And basically, this is just a stun that you can do very, very frequently, and it wraps up anybody you hit with it for a maximum of 2 seconds.
+
+32
+00:03:33,080 --> 00:03:41,339
+This is an offensive and defensive move, because if you're trying to run away from somebody, landing one of these can literally save your life.
+
+33
+00:03:41,900 --> 00:03:50,069
+He doesn't have a dash, he doesn't have a jump, but landing a Mummify can really get you away, especially if you use something like Sprint, you can get yourself out of a lot of trouble.
+
+34
+00:03:50,570 --> 00:03:53,070
+And there's not very much else to say about this move just yet.
+
+35
+00:03:53,130 --> 00:03:59,158
+We're going to cover Anubis' 3 and 4, and then return to this bad boy and really talk about the best times to use it.
+
+36
+00:04:00,240 --> 00:04:03,079
+So Anubis' three is something called Grasping Hands.
+
+37
+00:04:03,200 --> 00:04:04,319
+It's an AoE ability.
+
+38
+00:04:04,400 --> 00:04:06,057
+It ticks for damage when you put it on the ground.
+
+39
+00:04:06,340 --> 00:04:13,670
+You just place it underneath people, whether it's a minion wave or an enemy god for harassment purposes, and it slows them as well, and it lasts for two seconds.
+
+40
+00:04:14,050 --> 00:04:15,496
+Now, this is probably...
+
+41
+00:04:16,440 --> 00:04:19,039
+one of the best wave clearing moves in the game.
+
+42
+00:04:19,200 --> 00:04:28,720
+I would say this, Ao Kuang's Tornadoes, Ra's number one, there's a lot of gods that have fantastic wave clearing abilities, and this is one of them.
+
+43
+00:04:28,740 --> 00:04:37,850
+It's also one of the reasons why I suggest putting points into this first, rather than Locust Swarm, because you can use this on the move, and it slows people.
+
+44
+00:04:37,950 --> 00:04:41,768
+You can get a lot more utility out of this, you don't have to stand still to use it, and
+
+45
+00:04:42,190 --> 00:04:49,899
+It's a little bit better in team composition situations where you put your three down on somebody and your teammate can potentially help out because of the slow.
+
+46
+00:04:50,540 --> 00:04:58,309
+So before I go on any further and talk about his number four, his ultimate, we're going to talk about what I said previously, and it is the non-ultimate combo.
+
+47
+00:04:58,930 --> 00:05:03,359
+This is really what you should be trying to accomplish when your ultimate ability is on cooldown.
+
+48
+00:05:04,060 --> 00:05:05,355
+What it entails is pretty much this.
+
+49
+00:05:05,840 --> 00:05:18,719
+You use your two, you wrap up an enemy with your Mummify, and you instantly place your Grasping Hands underneath them, and while they're still wrapped up, getting them in the cone of your Locust Swarm, you do your one instantly as well if you're close enough,
+
+50
+00:05:19,180 --> 00:05:20,634
+That's, I guess, assuming you're close enough.
+
+51
+00:05:21,200 --> 00:05:25,770
+It takes some practice, but late game, you can really instantly kill people with this combo.
+
+52
+00:05:25,830 --> 00:05:29,568
+You don't even need to use your ultimate late game in a lot of situations if you're fed.
+
+53
+00:05:29,970 --> 00:05:33,029
+You can just place your three, mummify, bang, the person is dead.
+
+54
+00:05:33,190 --> 00:05:35,430
+And that's one of the best things to do as Anubis.
+
+55
+00:05:35,450 --> 00:05:45,799
+And one of the bad things about this is if you do not kill the person, let's say you do this non-ultimate combo, you wrap the person up, bang, bang, do both those moves, and you don't kill them,
+
+56
+00:05:46,480 --> 00:05:51,779
+there ain't a whole lot left for you to do besides turn around and run away or try to auto-attack them to death.
+
+57
+00:05:52,140 --> 00:05:58,689
+So having a teammate nearby is a very good thing, because let's just say, for instance, you do this to somebody at level 20.
+
+58
+00:05:59,050 --> 00:06:03,869
+You're both max level, both of you are equally as fed, and you don't kill them.
+
+59
+00:06:04,170 --> 00:06:06,187
+This person knows you don't have any moves left.
+
+60
+00:06:06,590 --> 00:06:09,950
+You did every single move that Anubis had, and your ultimate's on cooldown.
+
+61
+00:06:09,990 --> 00:06:13,767
+They know your ultimate's on cooldown, because why wouldn't you have just ultimated them?
+
+62
+00:06:14,370 --> 00:06:18,779
+So they might just come after you and just smoke you with some of their moves because Anubis dies very quickly.
+
+63
+00:06:19,120 --> 00:06:23,780
+So it's gauging these situations and knowing, okay, is there somebody in the jungle?
+
+64
+00:06:23,860 --> 00:06:25,055
+Do I have a teammate nearby?
+
+65
+00:06:25,500 --> 00:06:27,959
+Can I just kill this guy instantly with all three of these moves?
+
+66
+00:06:28,080 --> 00:06:29,334
+Or am I going to have to wait for my ultimate?
+
+67
+00:06:29,820 --> 00:06:38,169
+These are things that you have to assess and it just comes from learning the maps and figuring out team compositions and the best time to go in and the best time to go out.
+
+68
+00:06:38,630 --> 00:06:44,026
+You'll get that over time, but this is the best thing to do as Anubis for sure.
+
+69
+00:06:45,390 --> 00:06:50,140
+And finally, we're gonna talk about his ultimate ability, which is very, very self-explanatory.
+
+70
+00:06:50,160 --> 00:06:55,969
+I'm not gonna spend that much time on his ultimate, because it is very, like I just said, it's just a line of death.
+
+71
+00:06:56,350 --> 00:06:56,850
+That's it.
+
+72
+00:06:57,050 --> 00:07:01,386
+When you use the ability, you stand completely still, and a line comes out of your face...
+
+73
+00:07:02,410 --> 00:07:12,660
+melting anybody that you aim it at, and it's kind of like his one, where you stand completely still and it does a lot of damage ticking over time, but again, it's in a straight line and you have to aim it at people.
+
+74
+00:07:12,720 --> 00:07:17,090
+It's very much a skill shot, and lag can really play a huge part in this.
+
+75
+00:07:17,250 --> 00:07:22,950
+I have aimed at people with this and they've ran around in a circle around me, and I hold it on them, and I don't hit them at all.
+
+76
+00:07:23,010 --> 00:07:29,159
+So it can be pretty tricky to hit moving targets with this and land it, because again, it's just a one straight line ahead.
+
+77
+00:07:29,560 --> 00:07:34,479
+But the ultimate combo, I talked about the non-ultimate combo, let's just briefly bring up the ultimate combo.
+
+78
+00:07:34,860 --> 00:07:46,010
+The ultimate combo is wrapping somebody up with your two, instantly placing your three underneath them, and instead of trying to hit them with your one, you just instantly do your ultimate and melt the person to death.
+
+79
+00:07:46,090 --> 00:07:53,639
+It usually kills anybody in the entire game at max level, unless they are building tank or unless they are very, very fed.
+
+80
+00:07:54,660 --> 00:08:08,150
+So before the video wraps up in the next couple minutes here, I want to talk about a very specific tactic with Anubis, and it's something that a lot of new players don't try, and it has to do without damaging somebody, rather than just running away.
+
+81
+00:08:08,630 --> 00:08:18,239
+So, as we all know, Anubis does a lot of damage, and he takes a lot of damage, but people underestimate, I think, how much damage he does late-game, and they will try to kill you.
+
+82
+00:08:18,840 --> 00:08:27,299
+So it can be sometimes in your best interest, instead of running around away from somebody, turning on them and using all of your abilities, even if you're at very low health.
+
+83
+00:08:27,880 --> 00:08:35,370
+So you can put people in a very, very large false sense of security when fighting you, if you are very confident in knowing you can land your moves.
+
+84
+00:08:35,410 --> 00:08:47,589
+This is another thing that takes a lot of practice, because if you turn around, let's say you use this strategy, you attack somebody, you try to kill them, you know you can kill them with your 1 and your 3 if you mummify them, or your 3 and your ultimate, but...
+
+85
+00:08:48,350 --> 00:08:49,161
+You miss your Mummify.
+
+86
+00:08:49,830 --> 00:08:50,807
+Oh dear lord, you're dead.
+
+87
+00:08:50,990 --> 00:08:51,708
+You are dead.
+
+88
+00:08:51,770 --> 00:08:58,529
+If you miss that Mummify late game and you have low health and you're trying to use the out DPS tactic, you're screwed.
+
+89
+00:08:58,830 --> 00:09:03,590
+I would say that in general, if you're playing as Anubis and you miss your Mummify, you're screwed.
+
+90
+00:09:03,650 --> 00:09:05,144
+So it's landing your two
+
+91
+00:09:05,750 --> 00:09:28,729
+becomes the most important thing to practice and the most important thing to land as anubis because if you do not let's just say you you land your two on somebody and you don't kill them one of your other teammates potentially will so if you wrap somebody up and you're in the jungle and you got like an aries behind you or you have a raw coming through the jungle that's on your team he might kill the guy because he's standing still in your mummify so your two
+
+92
+00:09:29,650 --> 00:09:37,700
+The reason why I said it's the most important thing for you to utilize as Anubis is because it does so much stuff for everybody else, not just you.
+
+93
+00:09:37,820 --> 00:09:39,113
+So learn to land your two.
+
+94
+00:09:39,840 --> 00:09:41,572
+It is insanely important.
+
+95
+00:09:42,800 --> 00:09:44,319
+So that about wraps it up here, guys.
+
+96
+00:09:44,360 --> 00:09:47,157
+I think I've covered most of the things I want to cover with Anubis.
+
+97
+00:09:47,660 --> 00:09:50,760
+And the next god will probably be Ares for Smite Sunday.
+
+98
+00:09:50,780 --> 00:09:51,733
+I'm going to break down Ares.
+
+99
+00:09:52,280 --> 00:09:54,619
+I'm going to talk about why he's my favorite god in the game.
+
+100
+00:09:54,720 --> 00:09:57,430
+Yes, Ares is my favorite god in the game at this point.
+
+101
+00:09:57,550 --> 00:09:58,447
+It used to be Anubis.
+
+102
+00:09:58,630 --> 00:09:59,364
+It used to be Loki.
+
+103
+00:09:59,690 --> 00:10:00,610
+But now it is Ares.
+
+104
+00:10:00,630 --> 00:10:01,766
+And we're going to talk about him next week.
+
+105
+00:10:02,070 --> 00:10:02,890
+Going to break down his moves.
+
+106
+00:10:02,910 --> 00:10:06,068
+Going to break down how I play him and some of the things you should be doing as Ares.
+
+107
+00:10:06,390 --> 00:10:08,107
+And that's going to be next Smite Sunday.
+
+108
+00:10:08,450 --> 00:10:09,408
+So thanks for tuning in, guys.
+
+109
+00:10:09,490 --> 00:10:10,317
+I really do appreciate it.
+
+110
+00:10:10,620 --> 00:10:11,899
+And I'll see you guys all next time.
+
+111
+00:10:11,980 --> 00:10:12,480
+And of course,
+
+112
+00:10:13,020 --> 00:10:14,262
+Take care, everybody.

@@ -1,0 +1,303 @@
+1
+00:00:08,990 --> 00:00:10,305
+Hey, what is going on, everybody?
+
+2
+00:00:10,710 --> 00:00:14,807
+Jirba here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,450 --> 00:00:17,979
+And tonight, I'm going to be playing as a class in the game.
+
+4
+00:00:18,420 --> 00:00:20,059
+It's a 9-class game.
+
+5
+00:00:20,120 --> 00:00:21,796
+The 10th class is the Swedish Chef.
+
+6
+00:00:22,260 --> 00:00:24,248
+That was confirmed by Grape Newell.
+
+7
+00:00:24,830 --> 00:00:29,239
+Anyways, this video is going to be kind of a rant video, and it's not going to talk about Team Fortress 2.
+
+8
+00:00:29,940 --> 00:00:31,259
+Team Fortress 2, get it out of your head.
+
+9
+00:00:31,320 --> 00:00:33,956
+It's just some gameplay I had lying around for the background.
+
+10
+00:00:34,700 --> 00:00:45,010
+And it's going to talk about betas, and how some games are in sort of an everlasting beta, and it's to the detriment of the game and the company.
+
+11
+00:00:45,030 --> 00:00:47,990
+It's going to be a discussion video slash casual commentary.
+
+12
+00:00:48,050 --> 00:00:48,654
+You know the idea.
+
+13
+00:00:49,740 --> 00:00:56,569
+So this theory of the everlasting beta has only really been a theory for like maybe five years.
+
+14
+00:00:57,450 --> 00:01:03,900
+Before that, if you go maybe ten years ago in the gaming industry, betas and alphas were never really a thing.
+
+15
+00:01:04,060 --> 00:01:09,457
+Companies wanted to keep their projects and their ideas closed because they were an unfinished product.
+
+16
+00:01:10,280 --> 00:01:14,230
+You don't want to make a sandwich for somebody and give them just the bread and the cheese.
+
+17
+00:01:14,270 --> 00:01:15,228
+You know, where's the bologna?
+
+18
+00:01:15,330 --> 00:01:15,962
+Where's the ham?
+
+19
+00:01:16,390 --> 00:01:17,028
+Where's the onion?
+
+20
+00:01:17,090 --> 00:01:17,750
+Where's the mustard?
+
+21
+00:01:17,750 --> 00:01:19,977
+You know, where's all the stuff that makes the sandwich the sandwich?
+
+22
+00:01:20,920 --> 00:01:22,054
+Companies didn't like doing that.
+
+23
+00:01:22,540 --> 00:01:24,334
+But now, companies do it...
+
+24
+00:01:25,180 --> 00:01:26,937
+Like, as if it's a standard practice.
+
+25
+00:01:27,200 --> 00:01:37,150
+You know, you get the Steam Greenlight, the Steam Early Access, where you pretty much pay to get into the alpha of a game, an unfinished game, and we're expected to be okay with that.
+
+26
+00:01:37,230 --> 00:01:37,920
+And we are.
+
+27
+00:01:38,550 --> 00:01:42,728
+I am okay with getting into alphas and getting into betas and supporting companies.
+
+28
+00:01:43,270 --> 00:01:51,348
+But I think this is kind of the conundrum that happens when you open up your game to an alpha or a beta, and it's in that state for a very long time.
+
+29
+00:01:52,250 --> 00:01:53,021
+Think about it like this.
+
+30
+00:01:53,650 --> 00:01:56,510
+You have a product that you want a lot of people to be excited for.
+
+31
+00:01:56,570 --> 00:01:59,948
+You have this great thing, this great idea, this new thing you're trying to work on.
+
+32
+00:02:00,350 --> 00:02:01,040
+It's a new game.
+
+33
+00:02:01,750 --> 00:02:03,029
+And you tell everybody about it.
+
+34
+00:02:03,070 --> 00:02:05,580
+You tell your friends, your family, everybody.
+
+35
+00:02:05,640 --> 00:02:10,539
+You yell it on the bus, you scream it on... You tell everybody to come and check out this game.
+
+36
+00:02:10,880 --> 00:02:12,120
+That's not quite done yet.
+
+37
+00:02:12,140 --> 00:02:12,998
+It could be broken.
+
+38
+00:02:13,080 --> 00:02:15,280
+There could be massive technical problems.
+
+39
+00:02:15,320 --> 00:02:17,174
+The game could have unfinished content.
+
+40
+00:02:17,940 --> 00:02:35,310
+And your peak of excitement, trying to get people involved in a project, ends up being a bad thing, because two or three years down the line, when the game actually releases, with all the bugs fixed, with all the stuff, all the new content, all the classes finished or whatever, people don't really care anymore.
+
+41
+00:02:35,930 --> 00:02:40,407
+They cared back when they really weren't supposed to, if that makes any sense.
+
+42
+00:02:41,190 --> 00:02:52,799
+And I think the game that really set this all in motion, and the game that started this whole check us out in alpha and be a part of the alpha through the beta until we actually, quote, released the game, is Minecraft.
+
+43
+00:02:53,600 --> 00:03:04,449
+Minecraft went on to be a massive success, a huge game, one of the most popular games really ever made is Minecraft, over the course of the last three or four years, when it first came out in, what, 2009?
+
+44
+00:03:05,850 --> 00:03:16,039
+That game, Minecraft, was a thing in 2009, and it took them, like, almost three years, two and a half years, I think, to actually say, the game is out.
+
+45
+00:03:16,880 --> 00:03:19,759
+And I feel like companies are trying to follow suit with that.
+
+46
+00:03:19,860 --> 00:03:25,099
+Companies saw that success and saw how cool that was, and they were like, Hey, we got a game that's in alpha.
+
+47
+00:03:25,460 --> 00:03:26,578
+Why don't we just release that?
+
+48
+00:03:26,700 --> 00:03:28,887
+And we'll be millionaires by next Tuesday.
+
+49
+00:03:29,650 --> 00:03:33,250
+That is a detriment to some of these companies because they have this great idea.
+
+50
+00:03:33,310 --> 00:03:34,283
+They have this cool thing.
+
+51
+00:03:34,810 --> 00:03:36,405
+Minecraft was Minecraft.
+
+52
+00:03:36,950 --> 00:03:41,308
+it's almost impossible to replicate the success that that game had in Alpha.
+
+53
+00:03:41,690 --> 00:03:47,350
+It was word of mouth, it was the first time anyone had really ever done something like that, opening the game up to Alpha.
+
+54
+00:03:47,390 --> 00:03:54,168
+Now, there are some games that were opened up as Alphas and Betas, but this was the first one that was really pushed by a lot of people in the community.
+
+55
+00:03:54,890 --> 00:03:59,247
+And trying to follow that, trying to say, hey, well, come check out our game in Alpha 2.
+
+56
+00:03:59,950 --> 00:04:04,057
+It's like a technical broken mess, but come on, we're Minecraft, right?
+
+57
+00:04:05,520 --> 00:04:21,919
+I think that needs to stop because I've played at least two or three games that were in early access alpha or early betas, closed closed betas, that I got really into and I thought were really interesting ideas.
+
+58
+00:04:22,620 --> 00:04:30,390
+And then a year or two down the line, when it's still in that testing quote phase, I'm not really into the game anymore.
+
+59
+00:04:30,730 --> 00:04:38,448
+And I can't pull myself back to want to be in that game anymore, because I already got my fill of it when it wasn't really a complete game.
+
+60
+00:04:39,330 --> 00:04:54,709
+And then fast forward another few months, or another six months, twelve months, another year, am I really going to be that excited when game XYZ comes out, when I already heard about it, already played it, when it was in open access, beta, open beta, like two years ago?
+
+61
+00:04:55,570 --> 00:04:56,200
+Probably not.
+
+62
+00:04:56,830 --> 00:05:07,599
+And I think companies need to still have that mindset where keeping stuff up your sleeve, keep that magician's trick up your sleeve, and tell people about it when it really should be told.
+
+63
+00:05:08,600 --> 00:05:19,789
+Now, this is absolutely not me making a video saying, Never be into an open access or early beta game because you will be disappointed, Harry.
+
+64
+00:05:20,410 --> 00:05:21,823
+Don't take this video like that.
+
+65
+00:05:22,550 --> 00:05:24,626
+Professor Snape asks you nicely.
+
+66
+00:05:25,090 --> 00:05:25,940
+All I'm saying is...
+
+67
+00:05:26,710 --> 00:05:32,080
+Before you put all your eggs into a basket, into an alpha or a beta, think about the future.
+
+68
+00:05:32,200 --> 00:05:44,590
+Think about if you're actually going to care if you put hundreds or even thousands of hours into an unfinished game, that when the everlasting beta ends and you get your hands on it again, you're kind of underwhelmed.
+
+69
+00:05:45,150 --> 00:05:47,617
+Don't let that happen to you, because it's happened to me.
+
+70
+00:05:48,680 --> 00:05:50,479
+But anyways, guys, that's gonna wrap up this video.
+
+71
+00:05:50,540 --> 00:05:51,799
+Thank you all so much for watching.
+
+72
+00:05:51,860 --> 00:05:53,156
+I really do appreciate it.
+
+73
+00:05:53,480 --> 00:05:54,816
+And I'll see you guys all next time.
+
+74
+00:05:55,100 --> 00:05:58,568
+And of course... Take care, everybody.
+
+75
+00:05:59,390 --> 00:06:01,765
+Especially you, Harry Potter.
+
+76
+00:06:02,630 --> 00:06:06,154
+Because you are disappointing all of your fellow students.

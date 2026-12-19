@@ -1,0 +1,995 @@
+1
+00:00:06,960 --> 00:00:09,629
+Hey, what's going on, guys?
+
+2
+00:00:10,030 --> 00:00:14,044
+Jerma here with Electronic Super Joy.
+
+3
+00:00:15,730 --> 00:00:19,810
+It's a game that was at PAX Prime 2013, and I got a chance to play it.
+
+4
+00:00:19,870 --> 00:00:24,589
+I don't know why I'm doing like Pee Wee Herman Kermit the Frog here, but Miss Piggy is going to be joining us soon.
+
+5
+00:00:24,730 --> 00:00:25,499
+She's going to be in the...
+
+6
+00:00:26,490 --> 00:00:29,920
+Okay, so first and foremost, we need to make a couple of warnings here.
+
+7
+00:00:30,020 --> 00:00:32,199
+This game is outrageous.
+
+8
+00:00:32,360 --> 00:00:33,247
+There's a lot of colors.
+
+9
+00:00:33,710 --> 00:00:34,723
+There's a lot of noise.
+
+10
+00:00:35,250 --> 00:00:39,328
+So if you can't handle the fire, then get out of the kitchen, ladies and gentlemen.
+
+11
+00:00:39,690 --> 00:00:40,375
+DJ, go!
+
+12
+00:00:42,310 --> 00:00:42,964
+Ay, jumps.
+
+13
+00:00:43,250 --> 00:00:43,837
+Ay, jumps.
+
+14
+00:00:44,120 --> 00:00:44,938
+Get to the checkpoint.
+
+15
+00:00:45,020 --> 00:00:45,838
+Get to the checkpoint.
+
+16
+00:00:45,940 --> 00:00:46,380
+Go.
+
+17
+00:00:46,380 --> 00:00:46,840
+Go.
+
+18
+00:00:46,840 --> 00:00:47,340
+Jump.
+
+19
+00:00:47,760 --> 00:00:48,260
+Welcome.
+
+20
+00:00:48,440 --> 00:00:48,991
+We've been waiting.
+
+21
+00:00:49,400 --> 00:00:51,319
+Flag forever for you.
+
+22
+00:00:51,440 --> 00:00:52,777
+Welcome to Super Meat Boy.
+
+23
+00:00:53,000 --> 00:00:54,009
+That's not Super Meat Boy.
+
+24
+00:00:54,130 --> 00:00:54,630
+Fuck you.
+
+25
+00:00:54,650 --> 00:00:55,150
+Go.
+
+26
+00:00:55,250 --> 00:00:56,007
+Oh, yeah.
+
+27
+00:00:56,150 --> 00:00:56,650
+Oh, yes.
+
+28
+00:00:57,030 --> 00:00:58,506
+Welcome to this huffing fest.
+
+29
+00:00:58,870 --> 00:01:00,819
+This is where we jump all over the place.
+
+30
+00:01:03,090 --> 00:01:05,084
+Alright, so, let me go back here.
+
+31
+00:01:05,930 --> 00:01:06,696
+It's a game about jumping.
+
+32
+00:01:07,320 --> 00:01:11,299
+It's a game about not jumping and finding your way over platforms.
+
+33
+00:01:11,500 --> 00:01:12,052
+What the fuck?
+
+34
+00:01:12,400 --> 00:01:13,455
+Oh, right, right.
+
+35
+00:01:13,800 --> 00:01:14,300
+Okay.
+
+36
+00:01:16,560 --> 00:01:19,165
+I'm going to blow through this whole game, by the way, just to let you know.
+
+37
+00:01:22,270 --> 00:01:25,329
+I have a feeling I'm going to get through this whole game in less than 10 minutes.
+
+38
+00:01:25,470 --> 00:01:25,970
+Are you ready?
+
+39
+00:01:26,190 --> 00:01:26,815
+Start counting.
+
+40
+00:01:28,630 --> 00:01:30,249
+This music is, like, pumping me up, man.
+
+41
+00:01:30,330 --> 00:01:30,830
+This is sick.
+
+42
+00:01:32,210 --> 00:01:32,690
+Alright, here we go.
+
+43
+00:01:32,690 --> 00:01:33,329
+This is the real game.
+
+44
+00:01:33,350 --> 00:01:33,690
+Here we go.
+
+45
+00:01:33,690 --> 00:01:34,190
+Let's do it, baby.
+
+46
+00:01:35,670 --> 00:01:36,170
+Boink.
+
+47
+00:01:38,280 --> 00:01:38,824
+Uh, dude.
+
+48
+00:01:40,800 --> 00:01:41,317
+Nice day.
+
+49
+00:01:41,400 --> 00:01:42,452
+Yeah, it is a pretty nice day out.
+
+50
+00:01:43,120 --> 00:01:45,223
+Except for, like, the weird trees that are growing instantly.
+
+51
+00:01:50,550 --> 00:01:53,209
+That's highly inappropriate, but you know what?
+
+52
+00:01:53,330 --> 00:01:53,830
+Let's just go.
+
+53
+00:01:53,950 --> 00:01:59,157
+Oh, I played this game at PAX, like I said.
+
+54
+00:02:01,240 --> 00:02:02,860
+It's a very in-your-face platformer.
+
+55
+00:02:02,880 --> 00:02:03,865
+I'm sure you're aware of that.
+
+56
+00:02:06,720 --> 00:02:07,778
+Boing, boing, boing.
+
+57
+00:02:07,880 --> 00:02:08,340
+I like it.
+
+58
+00:02:08,340 --> 00:02:09,498
+I like the checkpoint flags.
+
+59
+00:02:09,600 --> 00:02:10,545
+That's a very big deal.
+
+60
+00:02:11,450 --> 00:02:13,999
+Because that means if I die, I can go right back to right there.
+
+61
+00:02:17,050 --> 00:02:18,298
+Am I... Is this gonna kill me if I touch this?
+
+62
+00:02:20,010 --> 00:02:20,510
+No, it's not.
+
+63
+00:02:20,790 --> 00:02:22,339
+It's just there to, like, give you a seizure.
+
+64
+00:02:24,070 --> 00:02:24,570
+Okay.
+
+65
+00:02:25,000 --> 00:02:25,500
+Cool.
+
+66
+00:02:27,970 --> 00:02:31,289
+Oh, okay, the world's moving now, we get a procedurally moving level.
+
+67
+00:02:31,390 --> 00:02:34,060
+Those bouncy around... Okay!
+
+68
+00:02:36,610 --> 00:02:37,374
+Whoa, look out!
+
+69
+00:02:38,780 --> 00:02:39,080
+Look out!
+
+70
+00:02:39,080 --> 00:02:41,452
+There we go.
+
+71
+00:02:43,020 --> 00:02:45,069
+Just gotta feel the music, feel the beat, and you'll be all set.
+
+72
+00:02:47,440 --> 00:02:48,205
+Damn it!
+
+73
+00:02:50,760 --> 00:02:52,720
+Okay, okay, I know what to do.
+
+74
+00:02:52,720 --> 00:02:53,220
+No, I don't.
+
+75
+00:02:53,220 --> 00:02:55,424
+Shit.
+
+76
+00:02:58,750 --> 00:02:59,360
+Gotta go fast.
+
+77
+00:02:59,990 --> 00:03:01,303
+That's the most important thing.
+
+78
+00:03:01,990 --> 00:03:03,769
+Stay on top of it just like Super Meat Boy.
+
+79
+00:03:03,850 --> 00:03:08,690
+Oh my god, I keep hitting the top of that stupid thing.
+
+80
+00:03:08,770 --> 00:03:14,658
+I feel like I've had a rave.
+
+81
+00:03:16,100 --> 00:03:18,050
+Alright, be careful, careful, careful.
+
+82
+00:03:19,820 --> 00:03:20,320
+Where am I?
+
+83
+00:03:24,160 --> 00:03:25,938
+Oh, press Y to quick respawn.
+
+84
+00:03:26,080 --> 00:03:26,744
+Alright, I got you.
+
+85
+00:03:29,200 --> 00:03:30,243
+Oh, I'm losing pace here.
+
+86
+00:03:35,440 --> 00:03:36,344
+Here we go, I can catch up now.
+
+87
+00:03:39,840 --> 00:03:40,789
+This is like level two.
+
+88
+00:03:41,980 --> 00:03:42,624
+Oh, shit.
+
+89
+00:03:43,770 --> 00:03:44,270
+I'm good.
+
+90
+00:03:45,790 --> 00:03:46,290
+I'm good.
+
+91
+00:03:47,590 --> 00:03:48,090
+Oh, jeez.
+
+92
+00:03:49,770 --> 00:03:50,467
+Quick respawn, go.
+
+93
+00:03:50,590 --> 00:03:54,755
+Mm, mm, mm, mm, mm, mm, mm.
+
+94
+00:03:58,680 --> 00:03:59,190
+God damn it.
+
+95
+00:03:59,680 --> 00:04:00,120
+Can I make it?
+
+96
+00:04:00,120 --> 00:04:00,620
+Can I make it?
+
+97
+00:04:02,420 --> 00:04:04,575
+Uh-oh.
+
+98
+00:04:05,380 --> 00:04:06,693
+Is this gonna be a rage game?
+
+99
+00:04:07,380 --> 00:04:07,922
+I think so.
+
+100
+00:04:12,740 --> 00:04:15,459
+So you keep your forward momentum when you go through those things.
+
+101
+00:04:15,560 --> 00:04:16,060
+Good to know.
+
+102
+00:04:16,640 --> 00:04:17,140
+Good.
+
+103
+00:04:17,340 --> 00:04:17,840
+To.
+
+104
+00:04:18,020 --> 00:04:18,520
+Know.
+
+105
+00:04:18,720 --> 00:04:19,220
+That.
+
+106
+00:04:21,950 --> 00:04:23,476
+I shouldn't have done that because I don't know what's ahead of me.
+
+107
+00:04:26,730 --> 00:04:27,235
+There it is, alright.
+
+108
+00:04:28,650 --> 00:04:29,655
+These walls are all sticky.
+
+109
+00:04:30,500 --> 00:04:31,000
+Gross.
+
+110
+00:04:33,120 --> 00:04:34,866
+Here comes the Super Meat Boy platforming.
+
+111
+00:04:39,200 --> 00:04:39,847
+I didn't even need to do that.
+
+112
+00:04:41,060 --> 00:04:42,569
+Whoa, whoa, whoa, whoa, whoa.
+
+113
+00:04:42,710 --> 00:04:43,748
+Okay, slow it down here.
+
+114
+00:04:43,870 --> 00:04:45,689
+I can't even breathe right now.
+
+115
+00:04:45,810 --> 00:04:46,414
+This is horrible.
+
+116
+00:04:49,050 --> 00:04:50,527
+I can't... I can't do it.
+
+117
+00:04:50,790 --> 00:04:52,360
+I need to squint my eyes to do this.
+
+118
+00:04:53,930 --> 00:04:54,452
+Jeez.
+
+119
+00:04:58,790 --> 00:04:59,290
+Where am I?
+
+120
+00:05:01,370 --> 00:05:02,268
+Stick on the sticky walls.
+
+121
+00:05:02,390 --> 00:05:03,298
+Get on like the cream cheese.
+
+122
+00:05:04,570 --> 00:05:06,021
+Come on, stick to like the cream cheese!
+
+123
+00:05:07,290 --> 00:05:07,790
+Ugh!
+
+124
+00:05:10,070 --> 00:05:10,640
+Alright, I got this.
+
+125
+00:05:11,190 --> 00:05:12,882
+Would I say I was going to beat this game in ten minutes?
+
+126
+00:05:13,950 --> 00:05:16,056
+I would like to formally retract that statement.
+
+127
+00:05:17,220 --> 00:05:18,709
+Because this game is a lot more difficult.
+
+128
+00:05:20,720 --> 00:05:21,525
+That's a bouncy thing.
+
+129
+00:05:23,820 --> 00:05:24,802
+Bounce, checkpoint.
+
+130
+00:05:28,290 --> 00:05:32,795
+Oh my god, I don't think I can get used to that lady going like, oh yeah!
+
+131
+00:05:37,300 --> 00:05:38,331
+There it is, there's the exit.
+
+132
+00:05:39,160 --> 00:05:40,447
+Holy shit, that's not the exit!
+
+133
+00:05:42,800 --> 00:05:43,801
+That was not the exit.
+
+134
+00:05:49,850 --> 00:05:51,890
+Okay, there we go.
+
+135
+00:05:51,930 --> 00:05:53,395
+Oh my god, give me a break.
+
+136
+00:05:57,830 --> 00:05:59,952
+I can't even tell if I'm stuck on this thing right now.
+
+137
+00:06:08,120 --> 00:06:21,938
+I just can't even... I can't even like... I can't... This fucking level with like the spinning like windmill behind the background is really gonna make me start to throw up, so I can't even... Hold on.
+
+138
+00:06:23,140 --> 00:06:23,876
+I'm being quiet.
+
+139
+00:06:24,040 --> 00:06:24,701
+Let's get this done.
+
+140
+00:06:36,850 --> 00:06:37,432
+How do I get up there?
+
+141
+00:06:39,720 --> 00:06:42,493
+You tell me I gotta pick one of these and it's gonna... Okay.
+
+142
+00:06:44,080 --> 00:06:50,795
+This game... This game... I can't... What the hell, man?
+
+143
+00:06:53,240 --> 00:06:53,885
+The music's great.
+
+144
+00:06:55,880 --> 00:06:58,526
+I have to... Yep, I'm gonna hit these... What?
+
+145
+00:07:04,860 --> 00:07:05,945
+Stop sending me back here!
+
+146
+00:07:09,660 --> 00:07:10,539
+That's how you kill the enemies.
+
+147
+00:07:10,580 --> 00:07:12,179
+You gotta, like, do, like, the jump smash on them.
+
+148
+00:07:12,280 --> 00:07:16,180
+You gotta do, like... ...the Donkey Kong ground pound thing, where you jump in the air.
+
+149
+00:07:16,240 --> 00:07:16,836
+Or is that Yoshi?
+
+150
+00:07:17,000 --> 00:07:17,400
+I forget.
+
+151
+00:07:17,400 --> 00:07:20,010
+One of those, like... ...dumbass Nintendo characters.
+
+152
+00:07:20,110 --> 00:07:20,876
+I don't remember which one.
+
+153
+00:07:22,690 --> 00:07:23,408
+I did it, thank God.
+
+154
+00:07:23,470 --> 00:07:34,125
+Alright, at least we're back to, like... ...having color in our lives, and not, like, this spinning... ...dumbass shit.
+
+155
+00:07:37,830 --> 00:07:40,426
+So this is really bringing me back to memories of Super Meat Boy.
+
+156
+00:07:41,030 --> 00:07:43,022
+When I would, you know, oh.
+
+157
+00:07:44,270 --> 00:07:44,770
+Yes.
+
+158
+00:07:48,180 --> 00:07:48,987
+Did you hear that?
+
+159
+00:07:50,360 --> 00:07:51,118
+Did you hear that?
+
+160
+00:07:51,220 --> 00:07:57,058
+I can't concentrate.
+
+161
+00:07:57,560 --> 00:07:58,894
+Yes.
+
+162
+00:07:59,420 --> 00:07:59,920
+Yes.
+
+163
+00:08:08,940 --> 00:08:09,440
+Dammit.
+
+164
+00:08:15,820 --> 00:08:18,006
+We got like Hannibal Lecter in the game, apparently.
+
+165
+00:08:19,510 --> 00:08:20,010
+Yes.
+
+166
+00:08:20,110 --> 00:08:22,444
+Holy shit!
+
+167
+00:08:23,450 --> 00:08:29,498
+I didn't even know... These are stickies, right?
+
+168
+00:08:31,260 --> 00:08:33,725
+No, no, they just make you move really fast and you can't stop.
+
+169
+00:08:36,150 --> 00:08:36,650
+It's like ice.
+
+170
+00:08:38,030 --> 00:08:38,757
+Thanks for telling me there was ice.
+
+171
+00:08:40,050 --> 00:08:40,858
+You son of a bitch.
+
+172
+00:08:42,010 --> 00:08:43,119
+I didn't even pay attention to that.
+
+173
+00:08:43,220 --> 00:08:43,822
+I just fell right down.
+
+174
+00:08:48,200 --> 00:08:48,700
+Oh, boy.
+
+175
+00:08:49,940 --> 00:08:50,440
+Oh, boy.
+
+176
+00:08:52,540 --> 00:08:53,040
+Oh!
+
+177
+00:08:54,620 --> 00:08:56,819
+See, I'm, like, all, like, hyped up right now.
+
+178
+00:08:56,960 --> 00:08:58,268
+Like, I'm just pissed.
+
+179
+00:09:00,400 --> 00:09:00,900
+Pissed!
+
+180
+00:09:04,930 --> 00:09:14,130
+So, those of you that remembered the Super Meat Boy series, where, like, I would play Super Meat Boy, you probably will get a kick out of this series as well, because the same shit's gonna happen.
+
+181
+00:09:14,330 --> 00:09:14,830
+Oh, no!
+
+182
+00:09:15,370 --> 00:09:15,870
+Missiles.
+
+183
+00:09:16,530 --> 00:09:19,028
+You can smash missiles with B. Yeah, you jump and you hit them.
+
+184
+00:09:19,290 --> 00:09:19,790
+I get you.
+
+185
+00:09:19,810 --> 00:09:22,796
+Okay.. So, as long as they don't hit you... What?
+
+186
+00:09:24,820 --> 00:09:31,458
+Okay.
+
+187
+00:09:32,000 --> 00:09:33,243
+Oh, my God!
+
+188
+00:09:35,850 --> 00:09:39,045
+I gotta be patient, stop being such a psycho, and just wait a second.
+
+189
+00:09:40,010 --> 00:09:40,510
+Damn.
+
+190
+00:09:43,030 --> 00:09:43,530
+No!
+
+191
+00:09:44,590 --> 00:09:45,090
+No!
+
+192
+00:09:46,150 --> 00:09:51,508
+Alright, waiting patiently has like really done nothing for me, just go.
+
+193
+00:09:52,150 --> 00:09:52,650
+There it is.
+
+194
+00:09:54,300 --> 00:09:55,326
+That was a skill shot.
+
+195
+00:09:57,920 --> 00:09:58,899
+Where the hell are we?
+
+196
+00:09:58,940 --> 00:10:01,865
+Oh, okay, it's a procedurally, another procedurally moving level.
+
+197
+00:10:04,930 --> 00:10:06,555
+Fell too far behind on this one.
+
+198
+00:10:08,300 --> 00:10:09,550
+How was I supposed to know what that thing even did?
+
+199
+00:10:10,840 --> 00:10:12,385
+There was no indication what that was even gonna do.
+
+200
+00:10:16,900 --> 00:10:19,086
+Where's like my tutorial for that bullshit, huh?
+
+201
+00:10:20,830 --> 00:10:21,330
+Can I touch him?
+
+202
+00:10:21,990 --> 00:10:22,470
+No, I can't.
+
+203
+00:10:22,470 --> 00:10:22,970
+He's an enemy.
+
+204
+00:10:23,130 --> 00:10:23,881
+Okay, cool.
+
+205
+00:10:24,510 --> 00:10:25,010
+Very cool.
+
+206
+00:10:25,130 --> 00:10:32,198
+No- Motherfucker!
+
+207
+00:10:33,700 --> 00:10:35,526
+Oh, there's so many swears in this video.
+
+208
+00:10:36,930 --> 00:10:39,944
+This, like, series is just a whole one big giant swear.
+
+209
+00:10:41,110 --> 00:10:41,815
+I'm sorry.
+
+210
+00:10:43,790 --> 00:10:44,541
+Don't go down there.
+
+211
+00:10:45,150 --> 00:10:46,252
+Yeah, no kidding, huh?
+
+212
+00:10:50,020 --> 00:10:50,520
+Whoa.
+
+213
+00:10:52,040 --> 00:10:52,540
+Whoa.
+
+214
+00:10:53,600 --> 00:10:54,100
+Oh, okay.
+
+215
+00:10:55,100 --> 00:10:56,070
+He told me not to go down there.
+
+216
+00:10:57,000 --> 00:10:57,500
+I want it.
+
+217
+00:10:57,940 --> 00:10:58,360
+I can't get it.
+
+218
+00:10:58,360 --> 00:10:58,840
+Never mind.
+
+219
+00:10:58,840 --> 00:10:59,340
+Turn back.
+
+220
+00:10:59,560 --> 00:11:00,060
+Right away.
+
+221
+00:11:02,730 --> 00:11:03,230
+Watch out.
+
+222
+00:11:08,700 --> 00:11:11,991
+This, like, tilted world thing is really not cool.
+
+223
+00:11:14,500 --> 00:11:17,194
+Oh, bring on, oh yeah, bring on the dubstep.
+
+224
+00:11:18,480 --> 00:11:18,940
+No!
+
+225
+00:11:18,940 --> 00:11:19,120
+Yes.
+
+226
+00:11:19,120 --> 00:11:19,761
+Yeah, yeah, yeah.
+
+227
+00:11:34,930 --> 00:11:35,577
+Yeah, yeah, yeah, yeah.
+
+228
+00:11:36,850 --> 00:11:37,350
+Yeah.
+
+229
+00:11:38,790 --> 00:11:39,985
+Maybe I should move to, like, the beat.
+
+230
+00:11:40,410 --> 00:11:41,088
+Will that help, you think?
+
+231
+00:11:41,150 --> 00:11:43,400
+Here we go, I'm gonna move to the beat.
+
+232
+00:11:43,500 --> 00:11:47,412
+That didn't help at all.
+
+233
+00:11:50,020 --> 00:11:51,171
+No more messing around.
+
+234
+00:11:52,060 --> 00:11:52,668
+No more jokes.
+
+235
+00:11:53,540 --> 00:11:54,844
+Just do it.
+
+236
+00:11:56,490 --> 00:11:57,889
+I gotta make, like, Burgah Boy proud.
+
+237
+00:11:57,990 --> 00:12:00,495
+Me and Burgah Boy like no-lifed Super Meat Boy, so...
+
+238
+00:12:08,510 --> 00:12:09,010
+That was risky.
+
+239
+00:12:10,530 --> 00:12:11,472
+How am I going to get through this?
+
+240
+00:12:20,270 --> 00:12:21,854
+You got to make it up here before that comes out.
+
+241
+00:12:27,510 --> 00:12:28,010
+There we go.
+
+242
+00:12:29,490 --> 00:12:30,956
+Get rid of these before I go any further.
+
+243
+00:12:34,410 --> 00:12:35,191
+I thought I was going to miss it.
+
+244
+00:12:40,260 --> 00:12:43,578
+To the developer that made this game, seriously, thank you for the checkpoints.
+
+245
+00:12:44,040 --> 00:12:45,126
+Thank you for making the checkpoints.
+
+246
+00:12:45,990 --> 00:12:51,250
+If this game had no checkpoints, my controller would have already been through the wall, and this video would have ended.
+
+247
+00:12:51,330 --> 00:12:53,249
+Well, these videos would have ended.
+
+248
+00:12:53,310 --> 00:12:54,432
+I'm not even sure how many there are going to be.
+
+249
+00:13:00,560 --> 00:13:01,060
+What?

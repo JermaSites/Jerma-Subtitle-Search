@@ -3,7 +3,7 @@ name: Update subtitles
 on:
   push:
     branches: [main]
-    paths: [src/assets/subtitles/**]
+    paths: [src/assets/subtitles/**, src/assets/videos.json]
   workflow_dispatch:
   workflow_run:
     workflows: [Run get_subtitles.py]
@@ -30,34 +30,6 @@ jobs:
           version: latest
           python-version: 3.13
 
-      - name: Install Python packages
-        run: |
-          uv venv
-          source .venv/bin/activate
-          uv pip install b2[full]
-          deactivate
-
-          cd src/scripts/get_subtitles
-          uv venv
-          source .venv/bin/activate
-          uv pip install python-dateutil
-
-      - name: Authenticate B2 CLI
-        run: |
-          source .venv/bin/activate
-          b2 account authorize "${{ secrets.B2_APP_KEY_ID }}" "${{ secrets.B2_APP_KEY }}" &> /dev/null
-
-      - name: Download Subtitles.json
-        run: |
-          source .venv/bin/activate
-          b2 file download b2://jerma-subtitles/Subtitles.json src/assets/Subtitles.json
-
-      - name: Run write_subtitles_json.py
-        run: |
-          cd src/scripts/get_subtitles
-          source .venv/bin/activate
-          python write_subtitles_json.py
-
       - name: Run update_stats.py
         run: |
           cd src/scripts
@@ -70,16 +42,12 @@ jobs:
           message: 'docs: update statistics'
         continue-on-error: true
 
+      # TODO: index subtitles with Cloudflare AI Search
+
       - name: Setup Vite+
         uses: voidzero-dev/setup-vp@v1.22.0
         with:
           cache: true
-
-      - name: Update subtitle index
-        run: |
-          vp run index:subtitles
-          source .venv/bin/activate
-          b2 file upload jerma-subtitles public/assets/SubtitleIndex.json.gzip SubtitleIndex.json.gzip &> /dev/null
 
       - name: Bump package.json patch version
         id: bump_version

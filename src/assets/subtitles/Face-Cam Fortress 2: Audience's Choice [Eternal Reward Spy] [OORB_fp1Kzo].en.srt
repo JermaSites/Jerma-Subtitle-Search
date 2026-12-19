@@ -1,0 +1,855 @@
+1
+00:00:08,660 --> 00:00:10,217
+Hey, yo, what's going on, everybody?
+
+2
+00:00:10,540 --> 00:00:13,737
+Jerma here with Basecamp Fortress 2, Monday's edition.
+
+3
+00:00:14,280 --> 00:00:19,486
+See if I can't hop over and kill this scout from behind to get my first disguise with the Eternal Reward.
+
+4
+00:00:23,490 --> 00:00:25,429
+Oh my god, I'm burping and stabbing.
+
+5
+00:00:25,570 --> 00:00:26,070
+Stab!
+
+6
+00:00:26,370 --> 00:00:26,870
+Stab!
+
+7
+00:00:28,430 --> 00:00:29,856
+Playing as the spy, as you can tell.
+
+8
+00:00:30,640 --> 00:00:34,157
+With the... I'll show you the loadout, because the loadout's actually a pretty important thing to talk about.
+
+9
+00:00:34,760 --> 00:00:38,316
+The Diamondback, the Eternal Reward, and the Cloak and Dagger.
+
+10
+00:00:39,080 --> 00:00:48,470
+This was picked by the livestream last night during my Choose Your Own... Choose Your Own Adventure polling livestream, which was actually pretty fun.
+
+11
+00:00:48,870 --> 00:00:52,946
+I can't wait to do that again, because there's more interesting things that could be done.
+
+12
+00:00:53,850 --> 00:00:54,990
+Well, let's get right into this here.
+
+13
+00:00:55,010 --> 00:00:57,896
+Let's see if we can't... Give me another one.
+
+14
+00:00:59,900 --> 00:01:00,400
+Oh, what?
+
+15
+00:01:00,700 --> 00:01:01,259
+What?
+
+16
+00:01:01,300 --> 00:01:02,347
+He died before I could kill him!
+
+17
+00:01:04,140 --> 00:01:05,519
+Here's the good thing about the Cloak and Dagger.
+
+18
+00:01:05,600 --> 00:01:06,100
+Ready?
+
+19
+00:01:09,080 --> 00:01:10,879
+You can just sit here.
+
+20
+00:01:10,960 --> 00:01:11,280
+I love it.
+
+21
+00:01:11,280 --> 00:01:11,925
+I can make a sandwich.
+
+22
+00:01:12,550 --> 00:01:13,837
+I can drink some Dr. Pepper.
+
+23
+00:01:16,150 --> 00:01:18,669
+I had an opportunity to kill that pyro, but you know what?
+
+24
+00:01:18,810 --> 00:01:20,442
+Sometimes Dr. Pepper's more important.
+
+25
+00:01:21,470 --> 00:01:22,823
+How come I didn't... Oh, that's right.
+
+26
+00:01:23,630 --> 00:01:25,823
+You can't run over ammo and get refilled.
+
+27
+00:01:27,130 --> 00:01:27,677
+Yeah!
+
+28
+00:01:28,730 --> 00:01:29,230
+Give me the health.
+
+29
+00:01:29,990 --> 00:01:30,623
+Health, health, health.
+
+30
+00:01:30,970 --> 00:01:31,779
+Maybe the doctor can heal me.
+
+31
+00:01:32,690 --> 00:01:33,308
+Thank you, doctor.
+
+32
+00:01:33,370 --> 00:01:34,128
+Why did I pick up that health?
+
+33
+00:01:34,210 --> 00:01:34,938
+That was a bad move.
+
+34
+00:01:35,990 --> 00:01:39,146
+So I want to talk about Dr. Pepper for a second, because it's kind of a split.
+
+35
+00:01:39,890 --> 00:01:44,468
+It's a 50-50 split between people liking Dr. Pepper and people hating Dr. Pepper.
+
+36
+00:01:45,070 --> 00:01:48,930
+Now, I'm one of those people that, as you can tell, absolutely loves the soft drink.
+
+37
+00:01:48,970 --> 00:01:51,066
+And no, I'm not being paid by them.
+
+38
+00:01:51,650 --> 00:01:52,209
+I wish I was.
+
+39
+00:01:52,250 --> 00:01:52,980
+That would be pretty cool.
+
+40
+00:01:53,650 --> 00:01:55,939
+If it was like, hey, Jerma, we're Dr. Pepper.
+
+41
+00:01:56,300 --> 00:01:57,374
+We know you love our drinks.
+
+42
+00:01:57,800 --> 00:02:00,636
+We're going to give you a thousand cases of Dr. Pepper.
+
+43
+00:02:01,400 --> 00:02:03,275
+I'd be like, shine me up, dude.
+
+44
+00:02:03,980 --> 00:02:07,517
+But that's probably never going to happen, so that's wishful thinking.
+
+45
+00:02:08,060 --> 00:02:13,250
+But if you think, a couple people in the comments said, Jerma, I hate Dr. Pepper, and I hope you don't hate me.
+
+46
+00:02:13,470 --> 00:02:13,970
+No, no, no.
+
+47
+00:02:14,250 --> 00:02:16,360
+I know that it's a very polarizing soda.
+
+48
+00:02:18,570 --> 00:02:20,386
+And I've just been walking around in circles.
+
+49
+00:02:20,810 --> 00:02:21,310
+No, I'm real.
+
+50
+00:02:21,370 --> 00:02:22,088
+Look, see, I'm real.
+
+51
+00:02:22,190 --> 00:02:27,410
+Nice job, Scout.
+
+52
+00:02:27,530 --> 00:02:27,950
+Nice job.
+
+53
+00:02:27,950 --> 00:02:28,450
+High five.
+
+54
+00:02:29,250 --> 00:02:31,181
+If I had the high-five taunt, I would just use it right there.
+
+55
+00:02:32,830 --> 00:02:33,642
+But, Dr. Pepper.
+
+56
+00:02:34,170 --> 00:02:35,643
+Best drink ever, in my opinion.
+
+57
+00:02:36,470 --> 00:02:37,199
+And we're gonna win this.
+
+58
+00:02:37,300 --> 00:02:38,178
+They can't even get on the point.
+
+59
+00:02:38,260 --> 00:02:38,760
+Damn.
+
+60
+00:02:39,400 --> 00:02:40,548
+Maybe I should switch teams.
+
+61
+00:02:42,260 --> 00:02:44,258
+No, I'll stay here for now.
+
+62
+00:02:44,440 --> 00:02:47,536
+That's a... I just knocked this guy off.
+
+63
+00:02:48,240 --> 00:02:48,740
+Gotcha!
+
+64
+00:02:50,120 --> 00:02:51,147
+Come on, come on, come on.
+
+65
+00:02:51,590 --> 00:02:52,922
+Come on, come on, come on.
+
+66
+00:02:53,730 --> 00:02:54,456
+Are you seeing this?! !
+
+67
+00:02:56,050 --> 00:02:57,365
+Heavy, heavy, heavy.
+
+68
+00:02:57,830 --> 00:02:58,330
+Look at you!
+
+69
+00:02:59,350 --> 00:02:59,851
+Face stab.
+
+70
+00:03:05,040 --> 00:03:08,234
+Diamondback is not a great option here because there's no engineers really on the other team.
+
+71
+00:03:09,500 --> 00:03:10,236
+I'll take that though.
+
+72
+00:03:10,400 --> 00:03:11,018
+I'll take that.
+
+73
+00:03:11,100 --> 00:03:13,736
+Let's try and hide somewhere.
+
+74
+00:03:14,500 --> 00:03:15,510
+Whoa, is that real?
+
+75
+00:03:16,460 --> 00:03:17,979
+Did I make it to my own spawn?
+
+76
+00:03:18,080 --> 00:03:19,235
+I'm like, oh, I'm at their spawn.
+
+77
+00:03:19,580 --> 00:03:21,775
+I'm not even... Yeah, I made it to my own spawn.
+
+78
+00:03:22,540 --> 00:03:23,216
+Hey, look at that.
+
+79
+00:03:23,360 --> 00:03:24,088
+My own spawn.
+
+80
+00:03:24,230 --> 00:03:24,873
+Hey, spawn.
+
+81
+00:03:26,200 --> 00:03:26,700
+One.
+
+82
+00:03:26,920 --> 00:03:27,780
+Two.
+
+83
+00:03:27,780 --> 00:03:28,280
+Three.
+
+84
+00:03:29,060 --> 00:03:29,971
+So let's do another round.
+
+85
+00:03:30,660 --> 00:03:31,951
+Alright, so we change maps.
+
+86
+00:03:33,040 --> 00:03:34,131
+We end up on Nucleus.
+
+87
+00:03:34,940 --> 00:03:35,646
+That's okay with me.
+
+88
+00:03:37,480 --> 00:03:38,673
+I thought that guy was gonna jump down.
+
+89
+00:03:39,280 --> 00:03:40,051
+I got him regardless.
+
+90
+00:03:40,640 --> 00:03:41,060
+No!
+
+91
+00:03:41,060 --> 00:03:41,400
+No!
+
+92
+00:03:41,400 --> 00:03:42,332
+I just got a disguise!
+
+93
+00:03:43,000 --> 00:03:43,500
+Oh!
+
+94
+00:03:44,160 --> 00:03:45,008
+Bot and Buddy.
+
+95
+00:03:46,400 --> 00:03:47,238
+Bonzi Buddy.
+
+96
+00:03:47,320 --> 00:03:48,793
+Does anybody remember Bonzi Buddy?
+
+97
+00:03:49,580 --> 00:03:51,218
+That's a very old internet term.
+
+98
+00:03:51,400 --> 00:03:53,073
+I'm not sure if any of you guys might remember that.
+
+99
+00:03:54,020 --> 00:04:00,254
+Old school, like 56k, 28.8k dial-up users will know who Bonzi Buddy is.
+
+100
+00:04:02,880 --> 00:04:04,135
+Oh, there's a Mini-Sentry now.
+
+101
+00:04:04,520 --> 00:04:07,345
+Eternal Reward is gonna be not so good.
+
+102
+00:04:10,390 --> 00:04:13,485
+But if I can... Come here, you.
+
+103
+00:04:14,590 --> 00:04:15,133
+Oh, got him.
+
+104
+00:04:17,810 --> 00:04:18,528
+He had crits, too.
+
+105
+00:04:18,610 --> 00:04:19,419
+He's gonna be really mad.
+
+106
+00:04:19,520 --> 00:04:20,858
+That is definitely a spy.
+
+107
+00:04:20,980 --> 00:04:22,257
+I could probably guess.
+
+108
+00:04:22,500 --> 00:04:23,832
+No, he probably thinks I'm a spy.
+
+109
+00:04:24,680 --> 00:04:25,539
+Spies everywhere.
+
+110
+00:04:25,600 --> 00:04:26,265
+Spy-ception.
+
+111
+00:04:28,320 --> 00:04:29,506
+Alright, got my Gunslinger out.
+
+112
+00:04:30,390 --> 00:04:31,226
+Let's do this, boys.
+
+113
+00:04:31,410 --> 00:04:31,955
+Gunslinger.
+
+114
+00:04:33,530 --> 00:04:34,030
+Hey, Scout.
+
+115
+00:04:34,450 --> 00:04:34,950
+Come back here.
+
+116
+00:04:35,010 --> 00:04:35,959
+I want to talk to you for a sec.
+
+117
+00:04:37,110 --> 00:04:37,570
+Hey, Scout.
+
+118
+00:04:37,570 --> 00:04:38,358
+I want to talk to you, too.
+
+119
+00:04:39,470 --> 00:04:40,196
+Oh, okay.
+
+120
+00:04:40,720 --> 00:04:42,328
+I was gonna say, that made a stabbing noise.
+
+121
+00:04:44,680 --> 00:04:47,954
+That guy... It's okay, run.
+
+122
+00:04:49,340 --> 00:04:50,437
+Everybody's chasing.
+
+123
+00:04:50,660 --> 00:04:51,467
+Everybody's chasing.
+
+124
+00:04:51,830 --> 00:04:52,330
+Jeez.
+
+125
+00:04:55,930 --> 00:04:56,938
+I have an opportunity here.
+
+126
+00:04:58,470 --> 00:04:59,053
+No, it's okay.
+
+127
+00:05:00,220 --> 00:05:01,131
+Now I have an opportunity.
+
+128
+00:05:01,920 --> 00:05:02,420
+Oh, this... No!
+
+129
+00:05:03,660 --> 00:05:04,605
+Get the hells... Get the...
+
+130
+00:05:05,470 --> 00:05:10,529
+Alright, both my fingers just almost went up my nose.
+
+131
+00:05:10,910 --> 00:05:11,809
+I almost just freaked out.
+
+132
+00:05:11,850 --> 00:05:14,363
+It almost went... That would have been bad.
+
+133
+00:05:15,710 --> 00:05:18,250
+That would have not made for a good facecam video.
+
+134
+00:05:18,310 --> 00:05:18,810
+Maybe it would have.
+
+135
+00:05:19,070 --> 00:05:19,573
+You know, who knows?
+
+136
+00:05:22,290 --> 00:05:24,687
+Alright, we're gonna get... That's a spy.
+
+137
+00:05:25,150 --> 00:05:26,889
+At least I got his disguise.
+
+138
+00:05:26,950 --> 00:05:29,286
+Let's go up.
+
+139
+00:05:29,810 --> 00:05:30,653
+Hey, how are you?
+
+140
+00:05:32,480 --> 00:05:33,764
+How's the wife and kids?
+
+141
+00:05:35,730 --> 00:05:37,954
+Now would be a pretty good time to utilize the Diamondback.
+
+142
+00:05:40,820 --> 00:05:41,140
+Never!
+
+143
+00:05:41,140 --> 00:05:42,218
+I will never get it!
+
+144
+00:05:42,340 --> 00:05:43,998
+I will never get a stair stab.
+
+145
+00:05:44,140 --> 00:05:46,343
+I probably should have waited a little longer.
+
+146
+00:05:50,530 --> 00:05:51,596
+The unwanted FX.
+
+147
+00:05:53,950 --> 00:05:55,117
+The X edition.
+
+148
+00:05:57,210 --> 00:05:58,657
+Let's go, let's respawn.
+
+149
+00:06:01,110 --> 00:06:06,501
+I'm going to go down here this time because the left area is giving me a little bit of trouble.
+
+150
+00:06:10,970 --> 00:06:12,901
+Nobody, nobody, nobody, nobody, nobody.
+
+151
+00:06:14,430 --> 00:06:15,094
+Lot of people here.
+
+152
+00:06:16,180 --> 00:06:17,319
+Here's the only chance I'm going to get.
+
+153
+00:06:17,400 --> 00:06:20,318
+I don't want to put another sentry down.
+
+154
+00:06:20,680 --> 00:06:22,153
+Wait till this pyro gets out of here.
+
+155
+00:06:23,020 --> 00:06:24,569
+I'm doing a whole lot of sitting still here.
+
+156
+00:06:26,300 --> 00:06:26,800
+Here it is.
+
+157
+00:06:27,360 --> 00:06:28,103
+Three in a row right here.
+
+158
+00:06:32,840 --> 00:06:33,340
+Three!
+
+159
+00:06:36,610 --> 00:06:37,508
+Now, here's the question.
+
+160
+00:06:37,590 --> 00:06:38,193
+Can I get... Oh!
+
+161
+00:06:41,410 --> 00:06:42,697
+I thought that was a sticky from the other team.
+
+162
+00:06:45,230 --> 00:06:46,883
+Let me get... Oh, I wanted to get that.
+
+163
+00:06:47,850 --> 00:06:48,728
+Hi, how are you?
+
+164
+00:06:48,830 --> 00:06:50,347
+Yeah, I'm probably disguised as you.
+
+165
+00:06:50,650 --> 00:06:51,380
+Totally, yeah, I am.
+
+166
+00:06:52,170 --> 00:06:53,104
+Nah, there's nothing I can do.
+
+167
+00:06:53,530 --> 00:06:54,030
+Nothing I can do.
+
+168
+00:06:54,390 --> 00:06:54,959
+Try and make the jump.
+
+169
+00:06:55,710 --> 00:06:56,210
+Make the jump!
+
+170
+00:06:56,990 --> 00:06:57,490
+Oh!
+
+171
+00:06:57,850 --> 00:06:58,350
+Did he follow me?
+
+172
+00:07:00,190 --> 00:07:00,919
+He did, he followed me.
+
+173
+00:07:01,870 --> 00:07:03,856
+Oh!
+
+174
+00:07:05,000 --> 00:07:08,900
+God, that was... A lot of luck in that came into play.
+
+175
+00:07:08,980 --> 00:07:10,183
+I need the health now.
+
+176
+00:07:13,650 --> 00:07:14,150
+Boy, oh boy.
+
+177
+00:07:14,310 --> 00:07:16,184
+That is a spy scout.
+
+178
+00:07:17,030 --> 00:07:18,817
+If I've ever seen one in my life.
+
+179
+00:07:21,910 --> 00:07:24,538
+No, it's... I thought he just jumped to his own death.
+
+180
+00:07:28,450 --> 00:07:32,118
+Does he have the... He might have the... No, he's not real.
+
+181
+00:07:33,160 --> 00:07:33,660
+I just...
+
+182
+00:07:36,310 --> 00:07:36,730
+You know what?
+
+183
+00:07:36,730 --> 00:07:39,924
+I will accept that death because I got killed by Marlon Brando 57.
+
+184
+00:07:41,370 --> 00:07:42,264
+Marlon Brando.
+
+185
+00:07:42,650 --> 00:07:43,150
+M. Brando.
+
+186
+00:07:46,530 --> 00:07:47,158
+I love that name.
+
+187
+00:07:48,170 --> 00:07:48,888
+Now here's the funny thing.
+
+188
+00:07:48,950 --> 00:07:55,686
+His name might be like Matt Brandio, not Marlon Brando, but that's what I saw.
+
+189
+00:07:57,470 --> 00:07:59,274
+We better get him off of this.
+
+190
+00:08:01,680 --> 00:08:02,080
+No!
+
+191
+00:08:02,080 --> 00:08:03,198
+I can't go over there, Mini-Sentry.
+
+192
+00:08:03,320 --> 00:08:03,820
+Curse you!
+
+193
+00:08:06,180 --> 00:08:07,347
+Curse you, Mini-Sentry.
+
+194
+00:08:09,720 --> 00:08:10,220
+They're gonna get it.
+
+195
+00:08:12,220 --> 00:08:13,505
+I do not approve of that!
+
+196
+00:08:17,300 --> 00:08:19,449
+Get this scout right here... No!
+
+197
+00:08:19,670 --> 00:08:20,170
+Get him!
+
+198
+00:08:23,890 --> 00:08:24,455
+Gonna get a crit.
+
+199
+00:08:26,090 --> 00:08:26,711
+I'll take a crit.
+
+200
+00:08:30,280 --> 00:08:32,291
+Somebody come out of the spawn!
+
+201
+00:08:33,940 --> 00:08:34,420
+Let's end this.
+
+202
+00:08:34,420 --> 00:08:35,229
+Oh, it's gonna end it right there.
+
+203
+00:08:36,240 --> 00:08:38,017
+Might as well just use it up, because I'm gonna die anyways.
+
+204
+00:08:38,380 --> 00:08:39,327
+And we got it anyways, right?
+
+205
+00:08:39,710 --> 00:08:40,210
+Right?
+
+206
+00:08:40,890 --> 00:08:41,390
+Right?
+
+207
+00:08:43,170 --> 00:08:43,816
+Oh, yeah.
+
+208
+00:08:45,330 --> 00:08:46,628
+Alright, that's gonna wrap it up.
+
+209
+00:08:46,810 --> 00:08:48,009
+Thank you so much for watching, guys.
+
+210
+00:08:48,090 --> 00:08:48,855
+I really appreciate it.
+
+211
+00:08:49,560 --> 00:08:51,034
+And, uh, cheers.
+
+212
+00:08:51,700 --> 00:08:52,203
+Cheers, mate.
+
+213
+00:08:54,580 --> 00:08:55,418
+And see you guys all next time.
+
+214
+00:08:55,500 --> 00:08:57,248
+And, of course, take care, everybody.

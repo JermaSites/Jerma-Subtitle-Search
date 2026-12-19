@@ -1,0 +1,527 @@
+1
+00:00:05,200 --> 00:00:06,089
+Is this really happening right now?
+
+2
+00:00:07,240 --> 00:00:09,707
+Am I about to record a Team Fortress 2 video?
+
+3
+00:00:10,610 --> 00:00:11,278
+On this channel?
+
+4
+00:00:12,330 --> 00:00:12,933
+Wow!
+
+5
+00:00:14,740 --> 00:00:16,034
+Hey, what's going on everybody?
+
+6
+00:00:16,540 --> 00:00:19,775
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+7
+00:00:20,800 --> 00:00:22,595
+It's been a while since you've seen TF2.
+
+8
+00:00:23,260 --> 00:00:24,130
+It's been a long time.
+
+9
+00:00:25,040 --> 00:00:26,955
+And why am I doing it now?
+
+10
+00:00:27,520 --> 00:00:31,128
+Why have I decided randomly right now to make this TF2 video?
+
+11
+00:00:32,210 --> 00:00:33,583
+It's because I just played Overwatch.
+
+12
+00:00:34,330 --> 00:00:38,207
+I just got back from the Blizzard event where they showcased Overwatch to a bunch of people.
+
+13
+00:00:38,810 --> 00:00:39,808
+I was one of the people that were there.
+
+14
+00:00:39,890 --> 00:00:40,822
+It was a pretty cool event.
+
+15
+00:00:41,510 --> 00:00:42,645
+Got to play the game for a few hours.
+
+16
+00:00:42,990 --> 00:00:43,509
+Sat down with it.
+
+17
+00:00:43,530 --> 00:00:44,030
+It's really fun.
+
+18
+00:00:45,240 --> 00:00:46,633
+And now I want to play TF2 again.
+
+19
+00:00:47,420 --> 00:00:56,029
+It's sort of the unintended consequences of going to the Blizzard event was there aren't very many games like this that are on the market right now.
+
+20
+00:00:56,530 --> 00:01:01,866
+And getting that initial taste of Overwatch got my juices going for TF2.
+
+21
+00:01:03,070 --> 00:01:04,266
+Which is a really good thing.
+
+22
+00:01:04,530 --> 00:01:12,208
+That means that Overwatch impressed me enough where it got me to want to play at least a similar game because I want to play more Overwatch.
+
+23
+00:01:13,110 --> 00:01:16,166
+So, we're gonna break this down very, very quickly, very easily.
+
+24
+00:01:16,950 --> 00:01:18,786
+I'm not gonna go over gameplay mechanics.
+
+25
+00:01:19,210 --> 00:01:22,868
+I'm not gonna talk about how many knots per second this character moves at sea level.
+
+26
+00:01:23,310 --> 00:01:25,515
+I'm just going to say one, one, one thing.
+
+27
+00:01:27,680 --> 00:01:36,189
+I keep getting this intermittent rash that I cannot ever get rid of, and I always try to use different products, and you know, you know, the type of rash I'm talking about, it's on your back.
+
+28
+00:01:36,790 --> 00:01:46,630
+It's in a really weird spot where your left hand has to come wrapping around your body and try to scratch it, your right hand then swoops around, and you, like, reach down, and you're, like, barely touching your Two Fingers, but you can't get it, and God did that.
+
+29
+00:01:46,650 --> 00:01:47,468
+I gotta go to the doctor now.
+
+30
+00:01:47,550 --> 00:01:49,818
+You go to the doctor, you walk in, the doctor prescribes you Team Fortress 2.
+
+31
+00:01:50,260 --> 00:01:52,277
+You go down, Team Fortress 2 clears up the rash.
+
+32
+00:01:52,640 --> 00:01:54,479
+You're smearing that TF2 all over the ration.
+
+33
+00:01:54,580 --> 00:01:55,080
+It's filling.
+
+34
+00:01:55,440 --> 00:01:58,709
+You're using a lot of the Team Fortress 2 tube and ant ointment, though.
+
+35
+00:01:59,050 --> 00:02:02,049
+And after, like, three or four years, you run out of the ointment.
+
+36
+00:02:02,130 --> 00:02:02,728
+You go to the doctor.
+
+37
+00:02:02,790 --> 00:02:04,290
+The doctor says, alright, geez, you got it.
+
+38
+00:02:04,290 --> 00:02:05,760
+I'm running out of that TF2 medicine.
+
+39
+00:02:05,820 --> 00:02:06,374
+Alright, take it.
+
+40
+00:02:06,640 --> 00:02:07,374
+This is all I got left.
+
+41
+00:02:07,680 --> 00:02:08,715
+It's another two year supply.
+
+42
+00:02:09,040 --> 00:02:09,959
+You take that two year supply.
+
+43
+00:02:10,020 --> 00:02:11,857
+You're like, yes, I'm so fucking glad you rub it more.
+
+44
+00:02:12,160 --> 00:02:13,135
+The rash is deceding.
+
+45
+00:02:13,420 --> 00:02:14,051
+It's going away.
+
+46
+00:02:14,520 --> 00:02:16,990
+And then the rash comes back up even worse after that.
+
+47
+00:02:17,070 --> 00:02:17,868
+And you go back to the doctor.
+
+48
+00:02:17,950 --> 00:02:20,109
+The doctor says, I don't have any more Team Fortress 2 medicine.
+
+49
+00:02:20,170 --> 00:02:21,927
+They just continued that shit in like 2014.
+
+50
+00:02:22,270 --> 00:02:24,267
+And you're like, oh, what do I do?
+
+51
+00:02:24,590 --> 00:02:26,206
+This rash is starting to take over my body.
+
+52
+00:02:26,550 --> 00:02:27,324
+It's itchy all over.
+
+53
+00:02:27,630 --> 00:02:29,738
+And then Overwatch comes out, and it's a new medicine.
+
+54
+00:02:30,200 --> 00:02:31,238
+And you've seen the ads on TV.
+
+55
+00:02:31,340 --> 00:02:32,379
+You're like, what is this new medicine?
+
+56
+00:02:32,440 --> 00:02:33,255
+I don't like the side effects.
+
+57
+00:02:33,500 --> 00:02:35,340
+Side effects may include stinging and burning initially.
+
+58
+00:02:35,380 --> 00:02:36,893
+And you're like, I don't want to be stinging and burning initially.
+
+59
+00:02:37,740 --> 00:02:38,180
+So you get it.
+
+60
+00:02:38,180 --> 00:02:41,449
+You don't even want it, but you get it because, okay, I'll just take it, I guess.
+
+61
+00:02:41,790 --> 00:02:42,290
+You put it on.
+
+62
+00:02:42,330 --> 00:02:43,100
+Ah, it stings.
+
+63
+00:02:43,910 --> 00:02:44,410
+Oh, God.
+
+64
+00:02:45,630 --> 00:02:46,809
+Ooh, ooh, ooh, ooh.
+
+65
+00:02:46,850 --> 00:02:50,966
+And then, like, a couple hours later, the rash is starting to feel a little better.
+
+66
+00:02:52,090 --> 00:02:52,768
+It's starting to go away.
+
+67
+00:02:52,830 --> 00:02:55,003
+It still hurts, but the rash is going away.
+
+68
+00:02:56,230 --> 00:02:59,786
+And look, I can't even tell you, dude, Overwatch might make the rash worse.
+
+69
+00:03:00,550 --> 00:03:04,850
+You know you get some medications where it makes the problem you're having worse, and you're like, what the fuck?
+
+70
+00:03:04,950 --> 00:03:06,220
+I got this because I had a rash.
+
+71
+00:03:06,280 --> 00:03:08,013
+I didn't get this because I wanted a bigger rash.
+
+72
+00:03:08,940 --> 00:03:10,452
+But then what's going to cure that rash?
+
+73
+00:03:11,460 --> 00:03:11,960
+Nobody knows.
+
+74
+00:03:12,740 --> 00:03:14,159
+And I'm not going to pretend like I do know.
+
+75
+00:03:14,260 --> 00:03:18,919
+I'm not going to pretend to sit here and tell you that Overwatch is going to be the best game ever, that when it releases it's going to be a 10 out of 10.
+
+76
+00:03:19,180 --> 00:03:19,753
+I don't know that.
+
+77
+00:03:20,080 --> 00:03:23,796
+All I know is it was really fun when I played it.
+
+78
+00:03:24,660 --> 00:03:25,694
+The characters all feel great.
+
+79
+00:03:26,120 --> 00:03:28,876
+Bastion is probably my favorite character out of all of them.
+
+80
+00:03:29,560 --> 00:03:36,058
+If you don't know what Bastion is or what the character is, he's this big, goofy robot guy that can turn himself into an immobile sentry.
+
+81
+00:03:36,840 --> 00:03:42,589
+And you find those places, you find those chokes where you know people are gonna come through, and you just turn into a sentry gun.
+
+82
+00:03:43,490 --> 00:03:48,349
+And you get this big shield in front of you to help protect you and teammates and laying down that suppressing fire.
+
+83
+00:03:48,710 --> 00:03:49,210
+It's great.
+
+84
+00:03:49,350 --> 00:03:52,559
+I love being the support characters in games like this.
+
+85
+00:03:53,080 --> 00:03:55,736
+It's one of the reasons why Engineer is my favorite class in Team Fortress 2.
+
+86
+00:03:56,460 --> 00:04:00,248
+It's because of the almost indirect help you're giving people.
+
+87
+00:04:00,950 --> 00:04:07,810
+When I build the teleporter, or when I build the dispenser as the engineer, I know people are using it, but I'm not making people use it.
+
+88
+00:04:07,870 --> 00:04:15,869
+Like, I'm not grabbing somebody by their pant legs and their shirt collar and tossing them over the point to go to B. Like, I'm not directly teleporting people.
+
+89
+00:04:16,310 --> 00:04:17,365
+My shit's doing it for me.
+
+90
+00:04:17,750 --> 00:04:23,380
+Same thing with a character like Zenyatta in Overwatch, who has this orb that you simply place on somebody.
+
+91
+00:04:23,460 --> 00:04:25,134
+It can only go on one person at a time.
+
+92
+00:04:25,860 --> 00:04:26,594
+And it just heals them.
+
+93
+00:04:26,920 --> 00:04:30,400
+You give somebody a personal pocket medic, and you don't even need to be near them.
+
+94
+00:04:30,480 --> 00:04:31,672
+You just have to place it on them.
+
+95
+00:04:32,500 --> 00:04:39,109
+But the characters in Overwatch, just like in Team Fortress, have the personalities behind them to make it so you want to play as a certain character.
+
+96
+00:04:39,510 --> 00:04:44,449
+You'll connect with one of these characters just like I did when I first started playing with the Spy.
+
+97
+00:04:44,630 --> 00:04:45,507
+I thought, like, oh, he's Spy.
+
+98
+00:04:45,690 --> 00:04:48,019
+I thought he was, like, the coolest thing ever, and I wanted to play Spy.
+
+99
+00:04:48,220 --> 00:04:51,427
+Even though I wasn't that good with Spy, I just wanted to hear him talk.
+
+100
+00:04:52,670 --> 00:04:54,200
+And that's so huge for me in a game like this.
+
+101
+00:04:54,280 --> 00:05:02,460
+Like, the reason why I continue to play TF2, why I like Team Fortress, why I've been playing for as long as I have, it has a lot to do with the personality of the characters.
+
+102
+00:05:02,540 --> 00:05:12,730
+It has a lot to do with the shorts, the Source Filmmaker videos, the Gmod videos, the comics, the whole world that has been realized around these characters.
+
+103
+00:05:13,170 --> 00:05:17,158
+They're each their own person, they're each their own hysterical, awesome character.
+
+104
+00:05:18,000 --> 00:05:19,856
+And I really hope that's what happens with Overwatch.
+
+105
+00:05:20,260 --> 00:05:31,278
+I hope Blizzard takes that seriously, because we love to see these characters play out situations, and be sort of these living, breathing people, when in fact they're just kind of mercenaries that are playing in a multiplayer shooter game.
+
+106
+00:05:32,220 --> 00:05:40,370
+Now, however you feel about Overwatch, if you think it's gonna be terrible, if you don't like it looks, if you think it's too much like TF2 or whatever, at least it's trying to do it.
+
+107
+00:05:40,450 --> 00:05:45,438
+At least it's trying to fill a potential void that TF2 will inevitably leave behind.
+
+108
+00:05:46,440 --> 00:05:47,378
+When is that going to happen?
+
+109
+00:05:47,460 --> 00:05:48,539
+I don't know.
+
+110
+00:05:48,600 --> 00:05:49,319
+I don't know.
+
+111
+00:05:49,340 --> 00:05:50,337
+It could happen tomorrow.
+
+112
+00:05:50,500 --> 00:05:51,458
+It could happen next year.
+
+113
+00:05:51,580 --> 00:05:53,147
+It could happen 10 years from now.
+
+114
+00:05:53,830 --> 00:05:56,426
+But that's the problem with the Team Fortress series.
+
+115
+00:05:57,130 --> 00:06:00,626
+It is covered in this gigantic shroud of the unknown.
+
+116
+00:06:01,530 --> 00:06:03,558
+We don't know where the direction of the series is going.
+
+117
+00:06:04,220 --> 00:06:05,959
+We don't know what they're going to be adding.
+
+118
+00:06:06,020 --> 00:06:08,996
+We don't even know if there's going to be another installment in this series.
+
+119
+00:06:09,640 --> 00:06:14,618
+We just get the stuff that Valve gives us whenever they deem it necessary to give it to us.
+
+120
+00:06:15,220 --> 00:06:15,720
+That's it.
+
+121
+00:06:15,880 --> 00:06:19,208
+That's just the way it's always been, and that's the way apparently it's going to be.
+
+122
+00:06:19,990 --> 00:06:29,808
+but it's just refreshing to see a company like Blizzard, that has the money and has the experience making games, stepping up to the plate and taking a swing.
+
+123
+00:06:30,950 --> 00:06:46,560
+And I'll parrot what I said in the beginning, I'll end this video simply by saying, the time that I spent with it was pretty damn fun, I'm starting to get more interested in it than I was before, and even if it's not the rash cure that I initially think it's going to be, I'll find another fucking prescription.
+
+124
+00:06:47,360 --> 00:06:48,897
+But we'll leave it at that.
+
+125
+00:06:49,120 --> 00:06:51,029
+Just know that I don't want to overhype it for myself.
+
+126
+00:06:51,170 --> 00:06:52,422
+I made the overhype video.
+
+127
+00:06:53,190 --> 00:06:54,008
+I'm getting excited.
+
+128
+00:06:54,110 --> 00:06:56,740
+I don't want to get this excited about it, but I'm starting to get excited.
+
+129
+00:06:56,840 --> 00:06:57,419
+I don't know what to do.
+
+130
+00:06:57,460 --> 00:06:58,098
+Somebody please help me.
+
+131
+00:06:58,180 --> 00:06:59,379
+I'm getting too excited for Overwatch.
+
+132
+00:06:59,460 --> 00:06:59,960
+Somebody come.

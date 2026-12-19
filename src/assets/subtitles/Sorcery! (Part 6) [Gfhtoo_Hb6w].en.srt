@@ -1,0 +1,5467 @@
+1
+00:01:49,650 --> 00:01:54,134
+Hi guys, hi, how are you?
+
+2
+00:02:00,280 --> 00:02:10,009
+So Internet problems not fixed it's still it's gonna happen So I'm gonna apologize in advance I
+
+3
+00:02:11,090 --> 00:02:19,000
+Yes, at some point tonight, in the middle of one of my sentences, in like two hours, the stream is just going to go.
+
+4
+00:02:19,060 --> 00:02:22,120
+There's nothing I can do about it.
+
+5
+00:02:22,120 --> 00:02:24,492
+I had a Comcast guy come out here.
+
+6
+00:02:25,940 --> 00:02:29,280
+And he kind of just said, yeah, I can't really do anything about this.
+
+7
+00:02:29,320 --> 00:02:30,088
+It's not your modem.
+
+8
+00:02:31,340 --> 00:02:33,013
+It's not your connection.
+
+9
+00:02:33,860 --> 00:02:37,135
+It's some server switching routing problem.
+
+10
+00:02:38,240 --> 00:02:40,413
+And apparently they're going to look into it.
+
+11
+00:02:41,600 --> 00:02:46,368
+So right now I have been escalated to tier two customer support.
+
+12
+00:02:47,410 --> 00:02:48,760
+I was tier one, tier two.
+
+13
+00:02:49,990 --> 00:02:50,626
+We upgraded.
+
+14
+00:02:50,810 --> 00:02:51,672
+We leveled up to tier two.
+
+15
+00:02:55,540 --> 00:03:03,460
+But unfortunately, for the meantime, streams are going to get zapped in probably two hours.
+
+16
+00:03:03,540 --> 00:03:07,040
+So expect somewhere around 9 to 10 p.m.
+
+17
+00:03:07,080 --> 00:03:08,847
+Eastern that this is just going to turn off.
+
+18
+00:03:12,160 --> 00:03:14,326
+But hi, hi, hi, hello, hello, hello.
+
+19
+00:03:15,810 --> 00:03:18,219
+Hopefully we can play a game for more than like an hour.
+
+20
+00:03:21,130 --> 00:03:22,409
+You're currently in the middle of the hurricane?
+
+21
+00:03:22,450 --> 00:03:22,950
+Holy shit.
+
+22
+00:03:25,890 --> 00:03:26,441
+That's not good.
+
+23
+00:03:26,890 --> 00:03:27,733
+That's the big one, right?
+
+24
+00:03:32,410 --> 00:03:33,270
+It's Matthew, isn't it?
+
+25
+00:03:33,290 --> 00:03:34,769
+Like Hurricane Matthew or Matt.
+
+26
+00:03:34,810 --> 00:03:36,950
+I don't know.
+
+27
+00:03:36,950 --> 00:03:37,556
+Whatever one it is.
+
+28
+00:03:38,970 --> 00:03:39,610
+You hear crickets?
+
+29
+00:03:39,610 --> 00:03:41,133
+Yeah, because the sorcery is currently open.
+
+30
+00:03:44,040 --> 00:03:46,231
+Did they tell you your node might be oversold?
+
+31
+00:03:48,000 --> 00:03:48,682
+He didn't say that.
+
+32
+00:03:51,710 --> 00:03:53,905
+All I know is this is a new problem for the last month.
+
+33
+00:03:54,630 --> 00:03:55,501
+Two to four weeks.
+
+34
+00:03:56,270 --> 00:03:58,396
+Because remember like a month ago when I streamed randomly?
+
+35
+00:03:59,940 --> 00:04:01,700
+Remember I streamed for like two hours.
+
+36
+00:04:01,740 --> 00:04:02,530
+We talked about the rumble.
+
+37
+00:04:03,300 --> 00:04:05,333
+Remember that stream died.
+
+38
+00:04:06,460 --> 00:04:07,128
+That was a month ago.
+
+39
+00:04:08,220 --> 00:04:13,048
+I distinctly remember like seeing red and having the frames drop all over the place.
+
+40
+00:04:14,330 --> 00:04:15,364
+It's been going on for a while now.
+
+41
+00:04:15,830 --> 00:04:18,600
+I just didn't really pay that much attention to it until recently.
+
+42
+00:04:21,210 --> 00:04:21,714
+But who cares?
+
+43
+00:04:23,790 --> 00:04:29,867
+So for game-wise, we're going to continue sorcery for the time being.
+
+44
+00:04:31,070 --> 00:04:36,536
+Next week or tomorrow, I might put up a poll to see if people are still interested in sorcery.
+
+45
+00:04:39,720 --> 00:04:40,618
+We shall find out.
+
+46
+00:04:40,740 --> 00:04:47,537
+Are some of my volumes too low?
+
+47
+00:04:48,560 --> 00:04:49,060
+Hold on.
+
+48
+00:05:15,390 --> 00:05:15,830
+How's that?
+
+49
+00:05:15,830 --> 00:05:16,417
+Is that a little bit better?
+
+50
+00:05:17,470 --> 00:05:17,970
+Should be.
+
+51
+00:05:18,630 --> 00:05:19,582
+That should be at least 10% better.
+
+52
+00:05:20,170 --> 00:05:20,894
+Maybe even 5% better.
+
+53
+00:05:24,150 --> 00:05:32,867
+But regardless, we're going to play Sorcery, and then tomorrow or the next day, well, not the next day, but on Tuesday, we'll do another, you know, do you want to see Sorcery still?
+
+54
+00:05:34,270 --> 00:05:35,079
+People are still liking it.
+
+55
+00:05:36,030 --> 00:05:36,530
+Then okay.
+
+56
+00:05:38,340 --> 00:05:39,042
+But we're going to go.
+
+57
+00:05:42,090 --> 00:05:43,005
+Sorry, my notifications.
+
+58
+00:05:43,330 --> 00:05:46,328
+Notifications for new subs are going to stay muted.
+
+59
+00:05:46,590 --> 00:05:47,622
+They'll still show up on the screen.
+
+60
+00:05:48,310 --> 00:05:53,284
+But because it takes a lot of talking... Now I'm too loud?
+
+61
+00:05:55,450 --> 00:05:56,543
+It's too loud now.
+
+62
+00:05:57,110 --> 00:05:57,610
+Shit.
+
+63
+00:05:58,210 --> 00:05:59,226
+I can't get it right.
+
+64
+00:05:59,470 --> 00:06:00,535
+I'll never get it right.
+
+65
+00:06:03,450 --> 00:06:03,950
+Let me listen to it.
+
+66
+00:06:04,620 --> 00:06:05,426
+You're going to hear me twice.
+
+67
+00:06:07,400 --> 00:06:08,187
+Let's see what I sound like.
+
+68
+00:06:09,540 --> 00:06:10,242
+Now I'm too loud?
+
+69
+00:06:12,390 --> 00:06:13,505
+He's too loud now.
+
+70
+00:06:13,850 --> 00:06:14,419
+I'm not too loud.
+
+71
+00:06:15,170 --> 00:06:16,186
+I can't get it right.
+
+72
+00:06:16,430 --> 00:06:17,499
+I'll never get it right.
+
+73
+00:06:18,790 --> 00:06:19,657
+He'll never get it right.
+
+74
+00:06:21,250 --> 00:06:21,812
+That sounds okay.
+
+75
+00:06:24,280 --> 00:06:25,063
+That sounds okay.
+
+76
+00:06:29,980 --> 00:06:30,480
+Anyways.
+
+77
+00:06:33,180 --> 00:06:35,330
+Let's play what we left off.
+
+78
+00:06:37,340 --> 00:06:38,900
+We're going to lose connection again.
+
+79
+00:06:38,900 --> 00:06:43,057
+For those of you that are just joining again right now, it's going to drop.
+
+80
+00:06:43,840 --> 00:06:44,720
+I didn't fix the problem.
+
+81
+00:06:44,720 --> 00:06:46,093
+The problem is still going to happen.
+
+82
+00:06:46,900 --> 00:06:47,400
+Sorry.
+
+83
+00:06:48,080 --> 00:06:48,992
+In advance.
+
+84
+00:06:49,580 --> 00:06:50,080
+Sorry.
+
+85
+00:06:52,920 --> 00:06:55,867
+So if you remember the last thing we did, I don't even, what the hell is the last thing we did here?
+
+86
+00:06:57,170 --> 00:06:57,709
+Anybody remember?
+
+87
+00:06:57,730 --> 00:06:58,710
+Because I don't.
+
+88
+00:06:58,710 --> 00:07:00,739
+Let me fix the screen.
+
+89
+00:07:03,390 --> 00:07:05,649
+It's a little screwed up.
+
+90
+00:07:05,790 --> 00:07:06,292
+There we go.
+
+91
+00:07:08,800 --> 00:07:09,442
+A little bit more.
+
+92
+00:07:12,910 --> 00:07:13,513
+How's that look?
+
+93
+00:07:16,370 --> 00:07:17,115
+That's alright.
+
+94
+00:07:19,130 --> 00:07:19,630
+Maybe like 10% bigger.
+
+95
+00:07:25,640 --> 00:07:26,140
+Okay.
+
+96
+00:07:28,320 --> 00:07:29,728
+13 stamina, 10 gold, 0 rations.
+
+97
+00:07:31,680 --> 00:07:32,439
+Something apparently.
+
+98
+00:07:32,460 --> 00:07:32,960
+Who knows?
+
+99
+00:07:34,740 --> 00:07:35,322
+Who knows?
+
+100
+00:07:38,210 --> 00:07:42,665
+Alright, ladies and gentlemen, we're going to continue our trek through the backlands.
+
+101
+00:07:44,150 --> 00:07:45,498
+The zap lands, for I like to call it.
+
+102
+00:07:47,690 --> 00:07:49,800
+But thank you to all these subscriptions that are coming in.
+
+103
+00:07:52,070 --> 00:07:55,224
+I didn't get a chance to say it because we lost connection two days ago.
+
+104
+00:07:56,410 --> 00:08:00,767
+But thank you so much for subscribing to this channel with your prime sub.
+
+105
+00:08:01,550 --> 00:08:06,605
+I think we got cut off and I got really irritated at the internet, so I couldn't really say anything, but...
+
+106
+00:08:08,310 --> 00:08:14,848
+I have to keep the notifications turned off audio-wise, because, you know, I'm just reiterating it again.
+
+107
+00:08:15,470 --> 00:08:20,980
+Except for the resubs, because resubs don't come in nearly as quick as these prime subs are coming in, which is awesome.
+
+108
+00:08:21,000 --> 00:08:21,500
+Thank you, guys.
+
+109
+00:08:22,660 --> 00:08:23,993
+But thank you to all of you guys.
+
+110
+00:08:24,780 --> 00:08:25,640
+Thank you, thank you, thank you.
+
+111
+00:08:25,640 --> 00:08:26,360
+The thank you stream.
+
+112
+00:08:26,360 --> 00:08:28,052
+We have to start every stream with a thank you stream.
+
+113
+00:08:29,100 --> 00:08:29,600
+You know?
+
+114
+00:08:30,700 --> 00:08:31,200
+But let's go.
+
+115
+00:08:32,620 --> 00:08:33,774
+We are on our way through the box office.
+
+116
+00:08:34,260 --> 00:08:34,760
+What?
+
+117
+00:08:35,060 --> 00:08:35,560
+What?
+
+118
+00:08:36,470 --> 00:08:39,148
+Thank you for continuing to supply me with the shittiest emotes on Twitch.
+
+119
+00:08:39,490 --> 00:08:41,150
+Well, there's going to be even more shitty emotes.
+
+120
+00:08:41,170 --> 00:08:41,670
+I hope you're ready.
+
+121
+00:08:42,850 --> 00:08:46,124
+I have a plan for like at least another two or three terrible shit emotes.
+
+122
+00:08:47,590 --> 00:08:48,437
+There's a plan in place.
+
+123
+00:08:49,930 --> 00:08:52,290
+And you're going to put these in different chats and people are not going to like you.
+
+124
+00:08:52,310 --> 00:08:54,693
+They're going to be like, well, get that shit out of here.
+
+125
+00:08:59,820 --> 00:09:01,405
+People are going to be pissed off that you have these.
+
+126
+00:09:06,040 --> 00:09:06,742
+No, they won't.
+
+127
+00:09:10,610 --> 00:09:11,189
+Paul Bearer.
+
+128
+00:09:11,230 --> 00:09:14,625
+Yeah, Paul Bearer is currently... I have Paul Bearer currently with a muzzle on.
+
+129
+00:09:15,690 --> 00:09:17,365
+He's sitting there like, Oh, yes, I get you.
+
+130
+00:09:17,870 --> 00:09:18,896
+Why can't I talk to you?
+
+131
+00:09:21,350 --> 00:09:22,616
+So what's the last thing that happened?
+
+132
+00:09:23,640 --> 00:09:24,625
+It's nighttime, apparently.
+
+133
+00:09:27,360 --> 00:09:28,206
+Zap my ass?
+
+134
+00:09:30,180 --> 00:09:32,159
+Well, I don't think I can reach you from here.
+
+135
+00:09:32,240 --> 00:09:33,543
+The zap only goes like 30 feet.
+
+136
+00:09:37,030 --> 00:09:37,530
+Let's go.
+
+137
+00:09:38,170 --> 00:09:39,406
+Seven o'clock has rolled around.
+
+138
+00:09:39,750 --> 00:09:40,476
+People have trickled in.
+
+139
+00:09:42,110 --> 00:09:42,723
+And here we go.
+
+140
+00:09:43,050 --> 00:09:44,154
+Thank you for the 500 bits, though.
+
+141
+00:09:45,520 --> 00:09:46,285
+Much appreciated, dude.
+
+142
+00:09:48,380 --> 00:09:49,670
+Let me get my talking voice ready.
+
+143
+00:09:50,940 --> 00:09:51,960
+Alright, we crossed the bridge.
+
+144
+00:09:51,960 --> 00:09:52,606
+It's the last thing we did.
+
+145
+00:09:54,100 --> 00:09:54,911
+Another night begins.
+
+146
+00:09:55,520 --> 00:09:58,540
+You should try to find a place to sleep, especially after walking all day without eating.
+
+147
+00:09:58,540 --> 00:09:59,497
+Wait, what?
+
+148
+00:09:59,640 --> 00:10:04,609
+You cross the bridge, wary at each step that the ancient stones will collapse underneath you, but they hold firm.
+
+149
+00:10:05,230 --> 00:10:06,985
+All the way across and you reach the far side.
+
+150
+00:10:07,590 --> 00:10:09,386
+The grassy plains stretch away once more.
+
+151
+00:10:09,770 --> 00:10:11,626
+Behind you, the river roars and screams.
+
+152
+00:10:12,110 --> 00:10:13,081
+It screams at you.
+
+153
+00:10:13,850 --> 00:10:16,022
+The mighty bridge leads back across the river from here.
+
+154
+00:10:17,410 --> 00:10:20,410
+So, I'm going to rest here.
+
+155
+00:10:20,410 --> 00:10:22,540
+I'm going to run to the end of the bridge.
+
+156
+00:10:22,560 --> 00:10:24,290
+I'm going to have a little nap.
+
+157
+00:10:25,940 --> 00:10:27,306
+Jeremy is so kinky.
+
+158
+00:10:30,180 --> 00:10:30,680
+What?
+
+159
+00:10:31,770 --> 00:10:32,410
+Thanks a lot, guys.
+
+160
+00:10:32,410 --> 00:10:34,162
+A little toot-a-beep and black spruce.
+
+161
+00:10:35,290 --> 00:10:59,399
+your eight month resubs guys that's a long time a couple of one one year is coming up we've got some one year anniversaries coming up which I can't believe that that I have been off and on terrible streaming for a year and those guys have continued to support me for some reason a year of subscriptions and like three months of streaming wait what let's keep going close my eyes
+
+162
+00:11:01,020 --> 00:11:03,036
+You close your eyes and let your tiredness overtake you.
+
+163
+00:11:03,580 --> 00:11:05,797
+Sleep well, Lorag murmurs in your mind.
+
+164
+00:11:06,180 --> 00:11:08,248
+Perhaps I will wake you if anything approaches.
+
+165
+00:11:08,890 --> 00:11:09,390
+Perhaps.
+
+166
+00:11:10,570 --> 00:11:10,810
+Really?
+
+167
+00:11:10,810 --> 00:11:12,349
+He's like watching?
+
+168
+00:11:12,390 --> 00:11:12,750
+He's looking.
+
+169
+00:11:12,750 --> 00:11:13,409
+He's like a good guy.
+
+170
+00:11:13,430 --> 00:11:14,399
+He's watching over my body.
+
+171
+00:11:15,630 --> 00:11:17,227
+Your dreams quickly become nightmares.
+
+172
+00:11:17,490 --> 00:11:19,568
+There is a rope around your neck growing tighter.
+
+173
+00:11:19,850 --> 00:11:23,038
+The king of Anorland stands before you, cursing you for your failure.
+
+174
+00:11:23,700 --> 00:11:25,817
+You were sent for the crown, he curses.
+
+175
+00:11:26,180 --> 00:11:28,726
+But instead you wandered the wilderness like a fool.
+
+176
+00:11:30,590 --> 00:11:31,389
+Gonna explain myself.
+
+177
+00:11:31,430 --> 00:11:33,006
+You open your mouth to explain, but you cannot speak.
+
+178
+00:11:33,390 --> 00:11:35,038
+You cannot even find words to breathe.
+
+179
+00:11:37,570 --> 00:11:38,630
+Rip the- get the rope off my neck.
+
+180
+00:11:38,630 --> 00:11:39,286
+Get it off my neck!
+
+181
+00:11:39,450 --> 00:11:45,619
+You reach up to your throat and claw away at the rope to find it has swelled to be as thick as your arm, as though submerged under water.
+
+182
+00:11:46,000 --> 00:11:48,180
+Then one end of the rope splits and bites at your hand.
+
+183
+00:11:48,220 --> 00:11:49,795
+It is no rope, but a snake.
+
+184
+00:11:50,320 --> 00:11:51,755
+Your eyes flick open.
+
+185
+00:11:52,180 --> 00:11:56,472
+A despair snake is wrapped around your throat, breathing its miserable breath into your eyes.
+
+186
+00:11:59,520 --> 00:12:00,345
+First spell of the night.
+
+187
+00:12:02,680 --> 00:12:03,890
+First spell of the night, boys.
+
+188
+00:12:03,930 --> 00:12:04,676
+It's gonna be Zap.
+
+189
+00:12:06,510 --> 00:12:07,010
+No, it's not.
+
+190
+00:12:07,810 --> 00:12:09,156
+I don't have Zap.
+
+191
+00:12:12,110 --> 00:12:12,610
+Hmm.
+
+192
+00:12:12,610 --> 00:12:13,110
+Kin.
+
+193
+00:12:13,680 --> 00:12:14,800
+Summon a replica creature.
+
+194
+00:12:14,820 --> 00:12:16,487
+I don't have the necklace for it.
+
+195
+00:12:19,900 --> 00:12:20,966
+That's explosions.
+
+196
+00:12:21,610 --> 00:12:23,165
+I could just, like, explode.
+
+197
+00:12:23,710 --> 00:12:24,860
+He's wrapped around my neck.
+
+198
+00:12:26,070 --> 00:12:27,728
+Oh, shit, a snake's wrapped around my neck.
+
+199
+00:12:27,910 --> 00:12:31,361
+Better explode it and blow my head clean off my shoulders.
+
+200
+00:12:34,230 --> 00:12:35,177
+Explosions.
+
+201
+00:12:36,870 --> 00:12:39,285
+That would be the most knee-jerk shit reaction.
+
+202
+00:12:40,090 --> 00:12:42,587
+What about does?
+
+203
+00:12:43,070 --> 00:12:43,757
+Cause slowness?
+
+204
+00:12:44,000 --> 00:12:44,582
+Yeah, I could do that.
+
+205
+00:12:47,470 --> 00:12:48,890
+If I... No, I'm not gonna blow it up.
+
+206
+00:12:48,890 --> 00:12:51,117
+If I blow it up, my whole brain blows up.
+
+207
+00:12:51,940 --> 00:12:52,678
+Turn to stone.
+
+208
+00:12:52,760 --> 00:12:53,260
+No.
+
+209
+00:12:54,560 --> 00:12:55,215
+I'm gonna doze it.
+
+210
+00:12:55,420 --> 00:12:56,020
+I'm gonna doze it.
+
+211
+00:12:56,020 --> 00:12:56,520
+Wait, what?
+
+212
+00:12:56,580 --> 00:12:57,080
+Tell?
+
+213
+00:12:58,640 --> 00:12:59,284
+Read his mind?
+
+214
+00:13:02,060 --> 00:13:05,667
+I wonder what that snake is thinking while it's wrapping around my neck, choking me to death.
+
+215
+00:13:07,270 --> 00:13:08,035
+Hmm, I wonder.
+
+216
+00:13:10,150 --> 00:13:10,550
+I'm gonna go doze.
+
+217
+00:13:10,550 --> 00:13:11,100
+I'm doing doze.
+
+218
+00:13:11,670 --> 00:13:12,959
+We're gonna make it sleepy and slow.
+
+219
+00:13:14,390 --> 00:13:15,123
+Cause slowness.
+
+220
+00:13:15,510 --> 00:13:16,012
+One stamina.
+
+221
+00:13:18,460 --> 00:13:23,809
+You craft the spell, and the moment the spell takes effect, the serpent begins to slow down to a fraction of its previous speed.
+
+222
+00:13:24,250 --> 00:13:25,209
+You draw your sword.
+
+223
+00:13:25,250 --> 00:13:27,484
+The Snape leaps back from you, baring its fangs.
+
+224
+00:13:28,490 --> 00:13:29,278
+Look at that stamina.
+
+225
+00:13:30,430 --> 00:13:31,824
+Now, that was the correct play.
+
+226
+00:13:32,430 --> 00:13:36,817
+Only cost one stamina, and I can go full blast at like 5.0 and kill him?
+
+227
+00:13:39,100 --> 00:13:40,300
+Can do it again, even if he blocked.
+
+228
+00:13:40,300 --> 00:13:43,474
+Let's do it again.
+
+229
+00:13:44,880 --> 00:13:45,724
+He cannot stop me.
+
+230
+00:13:47,130 --> 00:13:47,630
+Yeah.
+
+231
+00:13:48,010 --> 00:13:49,082
+You're a little too slow, buddy.
+
+232
+00:13:49,830 --> 00:13:50,190
+Do it again.
+
+233
+00:13:50,190 --> 00:13:51,270
+Doesn't even fucking matter.
+
+234
+00:13:51,270 --> 00:13:52,005
+I don't even need to read.
+
+235
+00:13:52,230 --> 00:13:52,730
+He's dead.
+
+236
+00:13:53,630 --> 00:13:54,130
+Easy.
+
+237
+00:13:55,490 --> 00:13:56,859
+The despair snake is now afraid.
+
+238
+00:13:56,960 --> 00:14:00,037
+Swinging up from a low crouch, you can't really hope to sever its head.
+
+239
+00:14:00,640 --> 00:14:05,918
+With a final, heartfelt sigh, the despair snake falls to the ground and promptly expires.
+
+240
+00:14:06,360 --> 00:14:09,475
+As though simply giving in, you suddenly feel much, much better.
+
+241
+00:14:10,480 --> 00:14:11,235
+No stamina lost.
+
+242
+00:14:11,500 --> 00:14:12,323
+Flawless fighting.
+
+243
+00:14:14,510 --> 00:14:15,990
+Stardew Valley next stream, wink wink.
+
+244
+00:14:16,010 --> 00:14:18,506
+Yeah, I'm going to do next on tomorrow, which is Friday.
+
+245
+00:14:19,150 --> 00:14:19,820
+We're going to do a poll.
+
+246
+00:14:20,470 --> 00:14:22,910
+We're going to see if people want me to continue playing Sorcery.
+
+247
+00:14:22,950 --> 00:14:23,617
+That's going to be on there.
+
+248
+00:14:24,750 --> 00:14:25,899
+Stardew Valley will be on there.
+
+249
+00:14:25,980 --> 00:14:27,515
+Fallout 4 will be on there.
+
+250
+00:14:28,080 --> 00:14:30,879
+And probably Alakin's Gun will be on there as well.
+
+251
+00:14:31,080 --> 00:14:32,328
+So, there will be choices tomorrow.
+
+252
+00:14:34,220 --> 00:14:37,997
+Unfortunately, I was planning on getting through all of Sorcery by like this week.
+
+253
+00:14:38,600 --> 00:14:40,354
+But my internet's a piece of shit.
+
+254
+00:14:41,060 --> 00:14:42,529
+And it's not going to get fixed anytime soon.
+
+255
+00:14:44,340 --> 00:14:50,478
+So the streams, like the hour to two hour streams I've been able to do for the last couple of days, the last couple of streams, it's kind of fucking me up.
+
+256
+00:14:51,240 --> 00:14:51,743
+I had a plan.
+
+257
+00:14:54,680 --> 00:14:55,180
+But yeah.
+
+258
+00:14:56,100 --> 00:14:56,703
+Killed that snake.
+
+259
+00:14:58,390 --> 00:15:02,288
+As you gasp with relief, you clean your blade on the skin of the split snake.
+
+260
+00:15:02,830 --> 00:15:04,589
+Something falls out of its belly.
+
+261
+00:15:04,670 --> 00:15:05,175
+It's a key.
+
+262
+00:15:06,830 --> 00:15:07,330
+It's weird.
+
+263
+00:15:09,380 --> 00:15:10,216
+Thank you for the resubs.
+
+264
+00:15:10,440 --> 00:15:12,232
+And thank you to the new subscribers pouring in.
+
+265
+00:15:13,460 --> 00:15:14,509
+I love you.
+
+266
+00:15:15,900 --> 00:15:16,894
+Alec Keen's Gun.
+
+267
+00:15:17,340 --> 00:15:18,829
+I'm going to write it in chat.
+
+268
+00:15:19,010 --> 00:15:20,178
+It might be like Alec Hine.
+
+269
+00:15:22,110 --> 00:15:25,987
+Alec Keen's Gun is the next game in the series of Death to Spies.
+
+270
+00:15:26,750 --> 00:15:28,399
+If you remember Death to Spies, the grenade room.
+
+271
+00:15:30,310 --> 00:15:32,709
+That's like the next game in the series, technically.
+
+272
+00:15:32,830 --> 00:15:34,164
+Well, like the third game in the series.
+
+273
+00:15:34,690 --> 00:15:35,584
+They made another game.
+
+274
+00:15:36,010 --> 00:15:37,092
+So I have to play it, right?
+
+275
+00:15:40,580 --> 00:15:41,552
+But thank you very much.
+
+276
+00:15:42,140 --> 00:15:42,871
+Let's keep going.
+
+277
+00:15:43,480 --> 00:15:44,026
+Let's look at the key.
+
+278
+00:15:45,260 --> 00:15:46,037
+You look over the key.
+
+279
+00:15:46,180 --> 00:15:49,889
+Aside from the snake blood running between the teeth, it is a normal enough iron key.
+
+280
+00:15:50,290 --> 00:15:53,145
+The snake must have swallowed it at some point and been stuck with it ever since.
+
+281
+00:15:54,110 --> 00:15:56,326
+You pick it up, wipe it clean, and put it in your bag.
+
+282
+00:15:56,930 --> 00:16:00,918
+It's unlikely you'll ever find the lock it opens, but if you do, it'll be a most pleasant surprise.
+
+283
+00:16:01,960 --> 00:16:03,873
+The cold night closes in over you and you try to sleep.
+
+284
+00:16:04,820 --> 00:16:05,320
+Okay, cool.
+
+285
+00:16:06,240 --> 00:16:06,740
+Day four.
+
+286
+00:16:12,440 --> 00:16:14,470
+You reached the northern plains and found no new clues.
+
+287
+00:16:16,560 --> 00:16:19,939
+You pick yourself up to your future and the sound of the river is still with you.
+
+288
+00:16:20,040 --> 00:16:21,119
+It has not disappeared in the night.
+
+289
+00:16:21,180 --> 00:16:22,857
+It's playing a super magical tune.
+
+290
+00:16:23,180 --> 00:16:24,560
+You must explore these fields further.
+
+291
+00:16:24,580 --> 00:16:26,106
+Go, go, go, go, go, go, go, go, go, go, go, go, go, go.
+
+292
+00:16:29,380 --> 00:16:33,617
+You walk for a half hour across the endless dusty plains and the grass turns to dust as you go.
+
+293
+00:16:34,360 --> 00:16:35,879
+The early morning sun makes the air glow.
+
+294
+00:16:35,940 --> 00:16:38,298
+The road is barely visible through the dust.
+
+295
+00:16:38,620 --> 00:16:41,147
+A few scattered bones line the path.
+
+296
+00:16:42,470 --> 00:16:44,002
+Let's take a look at those bones.
+
+297
+00:16:45,130 --> 00:16:46,298
+You pick over a few of the bones.
+
+298
+00:16:46,620 --> 00:16:49,777
+Thin femurs, long arms, elven most likely, or black elf.
+
+299
+00:16:50,300 --> 00:16:51,713
+The wind has scoured them dry.
+
+300
+00:16:52,480 --> 00:16:53,606
+You continue your journey.
+
+301
+00:16:56,040 --> 00:16:57,952
+North, east, back to the fish.
+
+302
+00:16:59,120 --> 00:17:00,945
+Alright, we go north, east, or over to the fish.
+
+303
+00:17:02,510 --> 00:17:06,225
+If Easy Pete owned a restaurant, would it be pizza?
+
+304
+00:17:07,470 --> 00:17:08,112
+Yeah, I'd say so.
+
+305
+00:17:10,860 --> 00:17:18,569
+I'm going to go... Hmm... We can go to this desolate fucking wasteland, or this desolate fucking wasteland.
+
+306
+00:17:19,570 --> 00:17:20,373
+Which one do you want to do?
+
+307
+00:17:24,630 --> 00:17:25,188
+Go back to the fish?
+
+308
+00:17:25,250 --> 00:17:25,750
+No.
+
+309
+00:17:26,990 --> 00:17:27,490
+Strawpole?
+
+310
+00:17:27,490 --> 00:17:28,441
+First strawpole of the night?
+
+311
+00:17:29,230 --> 00:17:30,273
+North, east, or fish?
+
+312
+00:17:33,100 --> 00:17:34,571
+No, this is going to... I'm not going back to fish.
+
+313
+00:17:35,900 --> 00:17:36,918
+No, I'm going to pick this one.
+
+314
+00:17:37,040 --> 00:17:38,020
+I'm going to go with east.
+
+315
+00:17:38,020 --> 00:17:38,520
+East.
+
+316
+00:17:41,550 --> 00:17:42,289
+No poll for this one.
+
+317
+00:17:42,330 --> 00:17:43,740
+That was a dumb decision.
+
+318
+00:17:43,740 --> 00:17:45,490
+We want a good poll for our first poll.
+
+319
+00:17:47,160 --> 00:17:48,733
+The road curves gently as you follow it.
+
+320
+00:17:49,620 --> 00:17:51,495
+The air stirs a little, still cold but fresh.
+
+321
+00:17:52,160 --> 00:17:53,200
+The plains are wide and empty.
+
+322
+00:17:53,220 --> 00:17:54,534
+To the south, the fissure yawns.
+
+323
+00:17:55,060 --> 00:17:56,435
+Wider here and furiously deep.
+
+324
+00:17:56,940 --> 00:17:59,987
+To the north, the lands climb a low, rocky rise.
+
+325
+00:18:01,330 --> 00:18:02,449
+Off the road or northeast?
+
+326
+00:18:02,490 --> 00:18:04,030
+Well, you know, we've got to take a look at this.
+
+327
+00:18:04,030 --> 00:18:05,747
+We've got to take a look at that.
+
+328
+00:18:06,090 --> 00:18:06,590
+Why not?
+
+329
+00:18:09,080 --> 00:18:10,678
+You leave the road and cut across the desolate plain.
+
+330
+00:18:10,840 --> 00:18:13,576
+The day is likely to be clear and will be hot once more.
+
+331
+00:18:14,160 --> 00:18:23,287
+You are climbing up a low rocky rise, not a natural outcrop as you first assumed, but rather a pile of large carved blocks over which the dust of many ages has bloomed.
+
+332
+00:18:26,830 --> 00:18:27,351
+That's the smell.
+
+333
+00:18:34,770 --> 00:18:35,270
+Fireball.
+
+334
+00:18:36,730 --> 00:18:37,230
+Stop.
+
+335
+00:18:38,630 --> 00:18:39,389
+That's not east.
+
+336
+00:18:39,430 --> 00:18:40,219
+That's not east.
+
+337
+00:18:40,300 --> 00:18:41,105
+That's not east.
+
+338
+00:18:43,320 --> 00:18:49,000
+Uh... Look at how... Create wind.
+
+339
+00:18:49,040 --> 00:18:50,362
+I could just blow the Galehorn.
+
+340
+00:18:54,910 --> 00:18:57,730
+I'm just gonna blow... I'm just gonna cause a fucking windstorm.
+
+341
+00:18:57,750 --> 00:18:59,456
+I don't even know why.
+
+342
+00:19:00,840 --> 00:19:04,698
+Reaching up to the stars, you create the magic, lifting the gale horn and blowing a loud note.
+
+343
+00:19:05,200 --> 00:19:12,908
+The resulting wind knocks you to your feet, but that's fortunate as a moment later, boulders from the rubble pile are flying through the air past your head.
+
+344
+00:19:15,090 --> 00:19:15,590
+Look up.
+
+345
+00:19:15,850 --> 00:19:16,623
+Hey, what's that?
+
+346
+00:19:17,070 --> 00:19:19,150
+Gingerly, you lift your head off the ground and look around.
+
+347
+00:19:19,150 --> 00:19:22,876
+A flying brick knocks you in the temple and makes your head spin.
+
+348
+00:19:25,500 --> 00:19:27,076
+Once the wind dies down, you get up.
+
+349
+00:19:27,480 --> 00:19:29,966
+The rubble has been scattered, revealing the blue crystal.
+
+350
+00:19:31,630 --> 00:19:32,399
+Blue crystal.
+
+351
+00:19:33,270 --> 00:19:36,363
+A small lizard scurries out from between the two fallen blocks.
+
+352
+00:19:37,870 --> 00:19:38,250
+I did it.
+
+353
+00:19:38,250 --> 00:19:39,470
+I did it.
+
+354
+00:19:39,470 --> 00:19:40,252
+I got the crystal.
+
+355
+00:19:43,940 --> 00:19:45,188
+Ah, the French champagne.
+
+356
+00:19:47,140 --> 00:19:49,691
+You touch the blue crystal and suddenly you feel yourself ascending.
+
+357
+00:19:51,840 --> 00:19:52,340
+What?
+
+358
+00:19:55,740 --> 00:19:56,760
+What the fuck is going on?
+
+359
+00:19:56,780 --> 00:20:00,967
+I...
+
+360
+00:20:02,530 --> 00:20:03,495
+I can teleport?
+
+361
+00:20:06,390 --> 00:20:07,106
+I did not know this.
+
+362
+00:20:07,270 --> 00:20:08,378
+I don't think I did this at all.
+
+363
+00:20:08,680 --> 00:20:09,714
+Yeah, I had no idea you could do this.
+
+364
+00:20:10,140 --> 00:20:13,538
+A moment later, you are tumbling downwards from the sky, the wind rushing past your face.
+
+365
+00:20:13,860 --> 00:20:15,934
+You are certain to shadow into a thousand pieces.
+
+366
+00:20:16,800 --> 00:20:18,116
+And then suddenly, you're on the ground once more.
+
+367
+00:20:18,460 --> 00:20:20,727
+You're back on top of the southwestern stone tower.
+
+368
+00:20:21,570 --> 00:20:22,280
+The beacon is lit.
+
+369
+00:20:22,990 --> 00:20:24,506
+It's polished crystal eye blazing.
+
+370
+00:20:24,890 --> 00:20:25,630
+I can teleport now.
+
+371
+00:20:25,630 --> 00:20:27,426
+Here's what we're going to do.
+
+372
+00:20:27,890 --> 00:20:29,981
+We're going to adjust the beam back to there.
+
+373
+00:20:31,770 --> 00:20:34,207
+The brick hit me in the head, and now I think I can teleport.
+
+374
+00:20:34,570 --> 00:20:35,335
+I'm hallucinating.
+
+375
+00:20:37,810 --> 00:20:38,740
+Touch the blue crystal.
+
+376
+00:20:39,710 --> 00:20:41,109
+Yeah, touching the blue crystal.
+
+377
+00:20:41,170 --> 00:20:44,597
+Ah, dude, you guys didn't think I should have blown that horn, and I did.
+
+378
+00:20:45,940 --> 00:20:47,225
+Let's put the beam over here.
+
+379
+00:20:48,570 --> 00:20:49,541
+And teleport back to this.
+
+380
+00:20:50,310 --> 00:20:50,810
+Look at that.
+
+381
+00:20:50,950 --> 00:20:51,310
+Look at that.
+
+382
+00:20:51,310 --> 00:20:52,095
+It's one of these beacons.
+
+383
+00:20:54,630 --> 00:20:55,850
+Please play lots more sorcery.
+
+384
+00:20:55,850 --> 00:20:57,210
+I haven't laughed this much in a long time.
+
+385
+00:20:57,210 --> 00:21:00,157
+Well, thank you, Roc... Roc... Roc... Rocopotamus.
+
+386
+00:21:01,440 --> 00:21:02,125
+Thank you for 700 bits, dude.
+
+387
+00:21:04,040 --> 00:21:05,271
+I'm still playing it.
+
+388
+00:21:06,300 --> 00:21:07,176
+Let's get a good arc here.
+
+389
+00:21:07,380 --> 00:21:08,413
+And then I'm going to teleport back.
+
+390
+00:21:09,020 --> 00:21:09,945
+And go to this weird house.
+
+391
+00:21:12,640 --> 00:21:13,812
+You shift the beam around its track.
+
+392
+00:21:14,600 --> 00:21:15,854
+And then take a step back.
+
+393
+00:21:16,400 --> 00:21:17,484
+Let's touch the blue crystal.
+
+394
+00:21:19,270 --> 00:21:20,300
+Oh, this is amazing.
+
+395
+00:21:21,330 --> 00:21:22,190
+This is unbelievable.
+
+396
+00:21:22,210 --> 00:21:23,219
+Thank God I have this.
+
+397
+00:21:24,550 --> 00:21:26,470
+Thank God I blew that stupid fucking gale horn.
+
+398
+00:21:26,470 --> 00:21:27,240
+What if I didn't have the horn?
+
+399
+00:21:28,010 --> 00:21:33,830
+You know what I mean?
+
+400
+00:21:33,850 --> 00:21:35,040
+Ooh, teleportation device worked.
+
+401
+00:21:36,250 --> 00:21:37,410
+You fall from the sky.
+
+402
+00:21:37,430 --> 00:21:38,249
+It's just terrifying.
+
+403
+00:21:38,290 --> 00:21:39,910
+I'm going to burp wicked loud.
+
+404
+00:21:39,950 --> 00:21:40,862
+I've got to hold on a second.
+
+405
+00:21:41,530 --> 00:21:42,826
+But you land safely once again.
+
+406
+00:21:43,130 --> 00:21:44,763
+It takes a moment for you to regain your breath.
+
+407
+00:21:45,630 --> 00:21:46,614
+Incredible.
+
+408
+00:21:50,530 --> 00:21:51,030
+Jeez.
+
+409
+00:21:53,650 --> 00:21:54,150
+That, like, hurt.
+
+410
+00:21:56,110 --> 00:21:59,688
+You're atop the stone tower which did not exist before in the northern plains of Barabak.
+
+411
+00:22:00,170 --> 00:22:02,958
+Set into the floor here is a bearing track on which a brass cylinder rests.
+
+412
+00:22:03,660 --> 00:22:04,160
+Look at this.
+
+413
+00:22:04,540 --> 00:22:04,860
+Look at that.
+
+414
+00:22:04,860 --> 00:22:05,340
+Here we are.
+
+415
+00:22:05,340 --> 00:22:06,079
+Look at the contraptions.
+
+416
+00:22:06,120 --> 00:22:06,743
+The same one.
+
+417
+00:22:11,060 --> 00:22:12,100
+By sound we want.
+
+418
+00:22:12,100 --> 00:22:12,776
+It's so loud.
+
+419
+00:22:12,920 --> 00:22:13,759
+Burp for the audience.
+
+420
+00:22:13,820 --> 00:22:14,856
+No, that's... I don't want to do that.
+
+421
+00:22:15,120 --> 00:22:16,184
+That's rude and gross.
+
+422
+00:22:17,750 --> 00:22:18,515
+It's a trap door?
+
+423
+00:22:20,750 --> 00:22:24,857
+Alright, well, now that we've gone for a few minutes, I do want to say, I have to say this.
+
+424
+00:22:27,000 --> 00:22:28,653
+This stream is going to die.
+
+425
+00:22:29,580 --> 00:22:33,629
+At some point, I don't know when, but hopefully we can play for like an hour or two.
+
+426
+00:22:33,870 --> 00:22:35,502
+I just saw that the viewer count updated.
+
+427
+00:22:36,610 --> 00:22:37,808
+I'm so sorry if it happens.
+
+428
+00:22:37,970 --> 00:22:39,128
+Thank you for coming regardless.
+
+429
+00:22:39,290 --> 00:22:44,080
+But if the stream gets... I might disconnect here in the next, like, hour or two.
+
+430
+00:22:44,120 --> 00:22:44,620
+I don't know when.
+
+431
+00:22:45,120 --> 00:22:45,692
+I'm so sorry.
+
+432
+00:22:46,060 --> 00:22:50,217
+I just had to say that again to reiterate it one more time while most of the people are going to be here that are here.
+
+433
+00:22:50,980 --> 00:22:52,400
+So, sorry in advance.
+
+434
+00:22:52,400 --> 00:22:52,900
+I'm sorry.
+
+435
+00:22:52,920 --> 00:22:54,048
+It's probably going to fucking happen.
+
+436
+00:22:54,310 --> 00:22:55,323
+Wait, what?
+
+437
+00:22:55,890 --> 00:22:56,690
+The stream goes down.
+
+438
+00:22:56,690 --> 00:23:00,585
+That would be so fucking... That would be fucking hilarious.
+
+439
+00:23:01,730 --> 00:23:02,705
+But I hope it doesn't happen.
+
+440
+00:23:03,070 --> 00:23:06,370
+Because I'm having fun and I want to keep having fun with my fucking internet friends.
+
+441
+00:23:06,390 --> 00:23:07,518
+Don't you understand, Comcast?
+
+442
+00:23:09,090 --> 00:23:09,743
+Thank you, Ronnie.
+
+443
+00:23:10,070 --> 00:23:10,570
+Jizzo.
+
+444
+00:23:10,710 --> 00:23:11,394
+For the eight months.
+
+445
+00:23:12,380 --> 00:23:13,915
+Thank you to the new subscriptions that are coming in.
+
+446
+00:23:14,380 --> 00:23:14,880
+Alright.
+
+447
+00:23:17,700 --> 00:23:18,060
+Alright.
+
+448
+00:23:18,060 --> 00:23:19,037
+The contraption is the same one.
+
+449
+00:23:19,200 --> 00:23:19,960
+Yeah, yeah, yeah.
+
+450
+00:23:19,960 --> 00:23:22,218
+On one side of the turret floor is a trap door which is closed.
+
+451
+00:23:22,460 --> 00:23:23,631
+Rip that fucking thing open.
+
+452
+00:23:24,500 --> 00:23:27,398
+It has a long, has an iron ring for a handle.
+
+453
+00:23:27,680 --> 00:23:29,986
+You give it a sharp tug, but it doesn't move an inch.
+
+454
+00:23:31,670 --> 00:23:32,170
+Twist it.
+
+455
+00:23:33,210 --> 00:23:33,710
+Pull it.
+
+456
+00:23:34,770 --> 00:23:35,270
+Bop it.
+
+457
+00:23:35,970 --> 00:23:36,470
+Give up.
+
+458
+00:23:36,550 --> 00:23:37,050
+Twist it.
+
+459
+00:23:37,250 --> 00:23:38,586
+You turn the iron ring, it doesn't shift.
+
+460
+00:23:38,890 --> 00:23:39,390
+Pull it.
+
+461
+00:23:39,750 --> 00:23:40,298
+Wow.
+
+462
+00:23:41,170 --> 00:23:41,714
+I can do that better.
+
+463
+00:23:42,500 --> 00:23:43,088
+Wow.
+
+464
+00:23:44,000 --> 00:23:44,500
+There you go.
+
+465
+00:23:46,910 --> 00:23:47,410
+Pull it again.
+
+466
+00:23:48,370 --> 00:23:50,270
+You attempt a sharp tug, but you seem to be wasting your time.
+
+467
+00:23:50,270 --> 00:23:50,770
+Pull it again.
+
+468
+00:23:51,170 --> 00:23:52,589
+With renewed effort, give it a sharp tug.
+
+469
+00:23:52,630 --> 00:23:54,299
+However, you hard your wriggly wrench tread nothing.
+
+470
+00:23:54,400 --> 00:23:54,900
+Pull it again.
+
+471
+00:23:55,180 --> 00:23:55,995
+You try a sharp tug.
+
+472
+00:23:56,280 --> 00:23:58,860
+You are beginning to develop a crick in your shoulder from all the tugging.
+
+473
+00:23:58,860 --> 00:23:59,360
+Do it again.
+
+474
+00:23:59,640 --> 00:24:04,960
+Once more, you attempt a sharp tug, and you start to wish that you were not traveling alone, so at least there'd be someone to laugh at your feeble attempts.
+
+475
+00:24:04,980 --> 00:24:05,480
+Pull it again.
+
+476
+00:24:05,700 --> 00:24:06,500
+You give it a sharp tug.
+
+477
+00:24:06,520 --> 00:24:10,350
+For a moment, it seems as though the trapdoor is loosening, but then you realize it's your own sweaty fingers slipping from it.
+
+478
+00:24:10,430 --> 00:24:10,930
+Pull it again.
+
+479
+00:24:11,350 --> 00:24:13,989
+With a burst of energy, you try a sharp tug as you struggle and strain to the door.
+
+480
+00:24:14,190 --> 00:24:16,066
+You begin to remember your childhood in Strawberry Wood.
+
+481
+00:24:16,470 --> 00:24:19,509
+You were always the smallest, the weakest, the most feeble of your family.
+
+482
+00:24:19,690 --> 00:24:21,430
+No wonder you were chosen for this fool's mission.
+
+483
+00:24:21,430 --> 00:24:21,930
+Pull it again.
+
+484
+00:24:22,090 --> 00:24:22,970
+You attempt a sharp tug.
+
+485
+00:24:22,990 --> 00:24:26,148
+You are gripped by the sudden fear that perhaps the Archmage is watching your performance.
+
+486
+00:24:26,570 --> 00:24:28,227
+Right now, from somewhere in Manbag, pull it again.
+
+487
+00:24:28,490 --> 00:24:29,950
+Once again, you give it a sharp tug with a heave.
+
+488
+00:24:29,970 --> 00:24:31,874
+The trapdoor shatters and opens.
+
+489
+00:24:40,550 --> 00:24:41,050
+Got it.
+
+490
+00:24:49,740 --> 00:24:50,240
+Got it.
+
+491
+00:24:51,560 --> 00:24:52,370
+Let's make a move.
+
+492
+00:24:53,160 --> 00:24:54,583
+Let's go down and see what's down here.
+
+493
+00:24:57,390 --> 00:24:57,890
+Lower level.
+
+494
+00:25:01,090 --> 00:25:07,516
+The inside of the tower is cavernous and empty, but for a stone staircase that spirals around the walls, the hatch at the top of the stairs is open.
+
+495
+00:25:11,720 --> 00:25:12,220
+Search the room.
+
+496
+00:25:12,720 --> 00:25:15,709
+Instead of going through the hatch, you use the light to poke around the corners of the room.
+
+497
+00:25:16,170 --> 00:25:19,528
+You find little of interest until you stumble over what appears to be an old traveling pack.
+
+498
+00:25:19,870 --> 00:25:20,883
+Wait, what?
+
+499
+00:25:21,430 --> 00:25:21,992
+What a gamer.
+
+500
+00:25:25,970 --> 00:25:26,728
+Should I open it or kick it?
+
+501
+00:25:26,790 --> 00:25:28,100
+There might be like a squirrel in there.
+
+502
+00:25:28,120 --> 00:25:28,644
+Should I kick it?
+
+503
+00:25:30,620 --> 00:25:35,326
+There could be like a rabid squirrel in there and he might like rip out and bite me in my tongue.
+
+504
+00:25:38,690 --> 00:25:39,190
+Kick it.
+
+505
+00:25:41,140 --> 00:25:42,303
+Pro sorcery gameplay.
+
+506
+00:25:45,650 --> 00:25:46,150
+Kick it.
+
+507
+00:25:46,510 --> 00:25:48,049
+You give an experimental kick.
+
+508
+00:25:48,090 --> 00:25:50,130
+It does not move, but only rattles a little.
+
+509
+00:25:50,150 --> 00:25:52,070
+There's a rattlesnake in there.
+
+510
+00:25:52,110 --> 00:25:52,610
+Open it.
+
+511
+00:25:54,290 --> 00:26:00,790
+You open the pack and are surprised to find the brand... Find the brand of the Analand Leathers inside the top flap.
+
+512
+00:26:00,810 --> 00:26:02,875
+Digging inside, you find three stoppered vials.
+
+513
+00:26:04,620 --> 00:26:05,120
+Okay.
+
+514
+00:26:06,380 --> 00:26:07,323
+Cast sap on you.
+
+515
+00:26:09,710 --> 00:26:10,210
+Bop it.
+
+516
+00:26:11,070 --> 00:26:11,570
+Kick it.
+
+517
+00:26:12,490 --> 00:26:12,990
+Pull it.
+
+518
+00:26:14,510 --> 00:26:16,570
+Let's look at the purple one.
+
+519
+00:26:16,570 --> 00:26:17,010
+twitch.tv.
+
+520
+00:26:17,010 --> 00:26:17,583
+You know, twitch.tv.
+
+521
+00:26:17,890 --> 00:26:18,623
+Look at the purple liquid.
+
+522
+00:26:18,990 --> 00:26:20,560
+You lift the purple vial and shake it in the lift.
+
+523
+00:26:20,580 --> 00:26:22,977
+The liquid inside is thin but shines slightly.
+
+524
+00:26:23,340 --> 00:26:24,416
+You recognize it, of course.
+
+525
+00:26:24,680 --> 00:26:25,611
+It's blimbleberry.TV.
+
+526
+00:26:26,420 --> 00:26:27,320
+You put it back in your pack.
+
+527
+00:26:27,340 --> 00:26:28,120
+An excellent find.
+
+528
+00:26:28,120 --> 00:26:30,710
+Now let's do the yellow one.
+
+529
+00:26:30,750 --> 00:26:31,250
+It's piss.
+
+530
+00:26:31,610 --> 00:26:33,130
+The yellow liquid is thin and sour looking.
+
+531
+00:26:33,150 --> 00:26:34,913
+The vial has a mark on it depicting a serpent.
+
+532
+00:26:38,660 --> 00:26:39,952
+Uh, keep it.
+
+533
+00:26:40,780 --> 00:26:42,676
+You put the yellow vial into your packet, it's poison.
+
+534
+00:26:43,160 --> 00:26:45,890
+And so long as you are careful, may come in useful at some point.
+
+535
+00:26:48,600 --> 00:26:49,103
+Brown vial.
+
+536
+00:26:50,350 --> 00:26:52,626
+The brown vial contains a thick oil that you do not eat it.
+
+537
+00:26:53,250 --> 00:26:55,810
+You unstop the vial and boldly take a sip, then you spit it out quickly.
+
+538
+00:26:55,830 --> 00:26:58,604
+This is an essence of bark, powerfully strong and foul to the taste.
+
+539
+00:26:59,850 --> 00:27:00,350
+Keep it.
+
+540
+00:27:02,080 --> 00:27:02,685
+Taste them all.
+
+541
+00:27:04,560 --> 00:27:06,915
+You put the essence of bark into your pack alongside the purple vial.TV.
+
+542
+00:27:07,640 --> 00:27:09,988
+Then you close the pack, satisfied with what you have found.
+
+543
+00:27:10,630 --> 00:27:13,102
+Although the foul bark taste has not yet faded from your mouth.
+
+544
+00:27:14,910 --> 00:27:15,410
+Oh boy.
+
+545
+00:27:16,830 --> 00:27:18,378
+That's 50,000 bits.
+
+546
+00:27:20,570 --> 00:27:21,357
+Thank you, Red Ranger.
+
+547
+00:27:22,850 --> 00:27:23,603
+Thank you for the $500,000.
+
+548
+00:27:23,990 --> 00:27:24,612
+That's, um, thanks.
+
+549
+00:27:29,310 --> 00:27:29,953
+That's a lot of money.
+
+550
+00:27:31,160 --> 00:27:32,757
+You guys are like money bags.
+
+551
+00:27:33,060 --> 00:27:33,890
+Money bags McGee's.
+
+552
+00:27:34,720 --> 00:27:35,269
+Holy shit.
+
+553
+00:27:35,900 --> 00:27:36,400
+Thanks, dude.
+
+554
+00:27:37,940 --> 00:27:38,674
+It's time to move on.
+
+555
+00:27:39,000 --> 00:27:42,279
+You could go back out to the plane or you could say what's up to Red Ranger.
+
+556
+00:27:42,400 --> 00:27:43,389
+Thank you for the 50 bucks.
+
+557
+00:27:44,520 --> 00:27:45,079
+Like I just did.
+
+558
+00:27:45,100 --> 00:27:50,915
+Can you tell me I can just leave out the front door?
+
+559
+00:27:52,780 --> 00:27:53,479
+No, I want to move this.
+
+560
+00:27:53,500 --> 00:27:54,180
+No, I don't want to move it.
+
+561
+00:27:54,180 --> 00:27:54,680
+Do I?
+
+562
+00:27:56,560 --> 00:27:57,065
+Pull it again.
+
+563
+00:27:58,780 --> 00:28:02,450
+So this is the second beam, because I already have a beam pointing this way.
+
+564
+00:28:02,510 --> 00:28:03,647
+God, stop burping!
+
+565
+00:28:03,830 --> 00:28:04,330
+God!
+
+566
+00:28:04,890 --> 00:28:07,430
+Can I get, like, one minute where I don't fucking burp?
+
+567
+00:28:07,470 --> 00:28:10,865
+Yeah, because I already have one pointing this way.
+
+568
+00:28:12,110 --> 00:28:15,740
+So I guess I could... Point this one, like, over here?
+
+569
+00:28:15,740 --> 00:28:17,720
+Where does that one end?
+
+570
+00:28:17,740 --> 00:28:18,000
+That way?
+
+571
+00:28:18,000 --> 00:28:19,686
+So I guess I could go, like, this?
+
+572
+00:28:23,920 --> 00:28:24,542
+I could do that.
+
+573
+00:28:26,950 --> 00:28:27,938
+I'll get the bridge there.
+
+574
+00:28:29,530 --> 00:28:30,053
+We'll put it there.
+
+575
+00:28:33,350 --> 00:28:33,850
+What did I eat?
+
+576
+00:28:34,970 --> 00:28:36,015
+Chicken, broccoli, and ziti.
+
+577
+00:28:36,940 --> 00:28:38,000
+With a shitload of garlic.
+
+578
+00:28:38,000 --> 00:28:38,554
+That's probably why.
+
+579
+00:28:38,800 --> 00:28:41,629
+I'm like a garlic shithead right now.
+
+580
+00:28:45,240 --> 00:28:46,397
+Eat more garlic, by the way, guys.
+
+581
+00:28:46,640 --> 00:28:47,140
+It's good for you.
+
+582
+00:28:50,260 --> 00:28:50,760
+Time to move.
+
+583
+00:28:51,620 --> 00:28:53,813
+Let's go out the front door instead of, like, breaking my arm.
+
+584
+00:28:54,880 --> 00:28:55,980
+You step out into the sunlight.
+
+585
+00:28:55,980 --> 00:28:57,111
+Yeah, I could have just walked in here.
+
+586
+00:28:58,120 --> 00:28:59,060
+And just walked up the stairs.
+
+587
+00:28:59,080 --> 00:29:00,707
+I didn't even need to pull that thing that many times.
+
+588
+00:29:04,000 --> 00:29:05,190
+Turn your sub noise back on.
+
+589
+00:29:06,320 --> 00:29:10,176
+Well, for those that don't know, the reason why it's off is because this involves a lot of talking.
+
+590
+00:29:11,220 --> 00:29:15,753
+And the sheer amount of Twitch Prime subs that... Jesus!
+
+591
+00:29:18,340 --> 00:29:19,002
+Jesus!
+
+592
+00:29:22,430 --> 00:29:23,075
+My god.
+
+593
+00:29:24,830 --> 00:29:26,334
+Another hundred dollars.
+
+594
+00:29:28,440 --> 00:29:29,829
+And you wonder why Tinder ain't working.
+
+595
+00:29:31,380 --> 00:29:32,428
+Jesus, Waffen.
+
+596
+00:29:33,860 --> 00:29:38,054
+Waffen, you're going to like... You're going to get like the fucking million dollar badge.
+
+597
+00:29:40,040 --> 00:29:40,544
+Thanks, dude.
+
+598
+00:29:42,460 --> 00:29:42,979
+That's money.
+
+599
+00:29:43,020 --> 00:29:43,733
+That is money.
+
+600
+00:29:44,120 --> 00:29:45,062
+That's a hundred monies.
+
+601
+00:29:48,170 --> 00:29:51,217
+And this is like what I'm, this is, let me go on a rant for a second here.
+
+602
+00:29:52,540 --> 00:30:07,479
+Like, the reason why I'm so upset about not being able to stream from this, like, internet problem is, like, people are paying me, like, money and shit, and I, like, I always, like, feel so terrible if, you know, people are dropping fucking, that's real money.
+
+603
+00:30:07,900 --> 00:30:11,078
+Like, 50 bucks, like, 10 bucks, 2 bucks, like, even the guy that just gave a dollar.
+
+604
+00:30:11,440 --> 00:30:12,193
+This guy, Jorah, right?
+
+605
+00:30:12,560 --> 00:30:13,380
+Just gave 100 fucking thousand bits.
+
+606
+00:30:13,380 --> 00:30:13,440
+$100.
+
+607
+00:30:13,400 --> 00:30:13,900
+$1. $1.
+
+608
+00:30:17,750 --> 00:30:20,330
+Like, I want to be able to fucking make that worth it, you know?
+
+609
+00:30:20,370 --> 00:30:22,424
+It's like, it just sucks that this is happening.
+
+610
+00:30:23,270 --> 00:30:24,923
+I want you to feel like it was worth it.
+
+611
+00:30:25,890 --> 00:30:30,766
+And I feel so terrible every time that I have an opportunity to stream, and I can't.
+
+612
+00:30:31,950 --> 00:30:39,207
+So, I'm so sorry that people are fucking paying that kind of money, and the stream, my internet just doesn't want to work.
+
+613
+00:30:40,690 --> 00:30:42,056
+It's not real money, it's just bits.
+
+614
+00:30:45,050 --> 00:30:46,307
+But thank you so much nonetheless.
+
+615
+00:30:46,530 --> 00:30:47,030
+Like, it's...
+
+616
+00:30:48,510 --> 00:30:51,682
+Extremely... Oh my fucking god.
+
+617
+00:30:53,810 --> 00:30:54,070
+Alright.
+
+618
+00:30:54,070 --> 00:30:57,358
+Alright, if I'm like the bartender, I'm the bartender.
+
+619
+00:30:57,940 --> 00:30:58,440
+Okay?
+
+620
+00:30:58,840 --> 00:31:00,533
+Oh, there's another 1500 bits and another $100.
+
+621
+00:31:01,400 --> 00:31:02,485
+Alright, you just ordered like 700 drinks.
+
+622
+00:31:05,540 --> 00:31:08,165
+Right now I'm just gonna be like, alright, you don't need any more drinks.
+
+623
+00:31:10,490 --> 00:31:10,990
+Damn.
+
+624
+00:31:12,890 --> 00:31:13,978
+What do you do for work, Waffen?
+
+625
+00:31:15,690 --> 00:31:17,233
+Waffen, are you like a stockbroker?
+
+626
+00:31:20,280 --> 00:31:26,647
+Are you a, a uh, do you like sell fucking Audis or like Lexuses for money?
+
+627
+00:31:29,950 --> 00:31:32,987
+Jeez man, I could, I never can comprehend stuff like this.
+
+628
+00:31:33,430 --> 00:31:34,558
+You guys are fucking too much.
+
+629
+00:31:34,780 --> 00:31:35,280
+Thank you.
+
+630
+00:31:37,540 --> 00:31:41,070
+It's like, it's, let's go into the, let's go into the grass.
+
+631
+00:31:44,280 --> 00:31:48,696
+And don't feel like, I know there's a couple of people dropping mad money, dropping like real fucking cash.
+
+632
+00:31:49,660 --> 00:31:56,279
+It's not like, even if you, even the people that gave $1, people aren't even, the people that aren't even subbed to this channel, don't fucking worry about it.
+
+633
+00:31:56,720 --> 00:31:59,140
+Don't feel like you have to, oh, I got to get my credit card.
+
+634
+00:31:59,140 --> 00:32:00,247
+I got to give like 20 bucks.
+
+635
+00:32:00,670 --> 00:32:01,923
+No, just fucking, you can watch.
+
+636
+00:32:02,530 --> 00:32:03,469
+You can just, you can chill.
+
+637
+00:32:03,530 --> 00:32:04,330
+You can just watch the stream.
+
+638
+00:32:04,330 --> 00:32:05,252
+You don't have to worry about that.
+
+639
+00:32:08,360 --> 00:32:09,838
+We haven't been able to give you money in the past.
+
+640
+00:32:10,020 --> 00:32:10,520
+Believe me.
+
+641
+00:32:10,840 --> 00:32:11,140
+In the past.
+
+642
+00:32:11,140 --> 00:32:12,539
+And believe me if you've earned it and much more.
+
+643
+00:32:12,580 --> 00:32:13,060
+My God.
+
+644
+00:32:13,060 --> 00:32:14,994
+No.
+
+645
+00:32:15,820 --> 00:32:16,320
+No.
+
+646
+00:32:17,720 --> 00:32:18,220
+No.
+
+647
+00:32:20,400 --> 00:32:20,900
+Dude.
+
+648
+00:32:22,800 --> 00:32:24,200
+Oh, my fucking God.
+
+649
+00:32:24,220 --> 00:32:24,720
+No.
+
+650
+00:32:32,030 --> 00:32:34,301
+How quickly can I get 300 bucks to Germany?
+
+651
+00:32:36,350 --> 00:32:37,855
+That is unbelievable, man.
+
+652
+00:32:39,540 --> 00:32:40,906
+I have nothing to say.
+
+653
+00:32:44,500 --> 00:32:45,525
+Welcome to the bitch stream.
+
+654
+00:32:48,340 --> 00:32:49,949
+Thank you, Woffin, so much, man.
+
+655
+00:32:51,880 --> 00:32:52,584
+That's all I can say.
+
+656
+00:32:55,320 --> 00:32:56,788
+What's Woffin's total at the moment?
+
+657
+00:32:57,090 --> 00:32:58,440
+Somewhere around $800 or something like that.
+
+658
+00:32:59,730 --> 00:33:00,230
+Something like that.
+
+659
+00:33:00,230 --> 00:33:00,730
+It's crazy.
+
+660
+00:33:03,840 --> 00:33:04,735
+I have no more money.
+
+661
+00:33:05,000 --> 00:33:05,833
+Don't worry about it.
+
+662
+00:33:06,280 --> 00:33:08,655
+Please do not drain your bank account to give to me.
+
+663
+00:33:09,380 --> 00:33:10,388
+You don't have to do that.
+
+664
+00:33:11,820 --> 00:33:13,359
+I don't have any more money to give you shit.
+
+665
+00:33:13,440 --> 00:33:14,151
+You don't have to do it.
+
+666
+00:33:14,780 --> 00:33:15,280
+Don't worry.
+
+667
+00:33:15,380 --> 00:33:15,880
+It's okay.
+
+668
+00:33:16,750 --> 00:33:17,210
+It's okay.
+
+669
+00:33:17,210 --> 00:33:21,128
+Just go save your money and go buy a fucking... Go buy like a snack.
+
+670
+00:33:21,450 --> 00:33:22,977
+Go take your mother out to dinner.
+
+671
+00:33:25,630 --> 00:33:26,395
+Don't worry about me.
+
+672
+00:33:28,730 --> 00:33:29,658
+You guys are too kind.
+
+673
+00:33:31,050 --> 00:33:32,194
+Is your mortgage paid off yet?
+
+674
+00:33:33,820 --> 00:33:34,492
+For the month, yeah.
+
+675
+00:33:34,940 --> 00:33:35,481
+At this point.
+
+676
+00:33:42,360 --> 00:33:43,046
+Here, have a drink.
+
+677
+00:33:43,550 --> 00:33:43,870
+You know what?
+
+678
+00:33:43,870 --> 00:33:44,498
+I'll drink to that.
+
+679
+00:33:45,370 --> 00:33:45,830
+Thank you.
+
+680
+00:33:45,830 --> 00:33:46,599
+Thank you so much, guys.
+
+681
+00:33:47,630 --> 00:33:50,083
+All the subs that have poured in over the last couple days.
+
+682
+00:33:51,290 --> 00:33:53,567
+It's unbelievable to me.
+
+683
+00:33:53,910 --> 00:33:54,601
+I'll drink to that.
+
+684
+00:33:55,210 --> 00:33:58,459
+To all the viewers, to all the fucking subs, to all the people that are donating the money.
+
+685
+00:33:58,740 --> 00:34:00,345
+You don't have to do it, but like, Jesus, man.
+
+686
+00:34:01,810 --> 00:34:02,336
+You guys all rock.
+
+687
+00:34:03,710 --> 00:34:04,430
+And again, don't worry.
+
+688
+00:34:04,430 --> 00:34:09,850
+If you're just watching the stream, you don't fucking ever feel like you're obligated to give any money to me.
+
+689
+00:34:09,950 --> 00:34:10,450
+Ever.
+
+690
+00:34:10,770 --> 00:34:11,835
+Please never feel that way.
+
+691
+00:34:12,880 --> 00:34:16,357
+You could fucking watch this stream for a full year.
+
+692
+00:34:16,860 --> 00:34:19,997
+Like 10 years without subbing and just watching.
+
+693
+00:34:20,600 --> 00:34:22,083
+And I'm glad you're here.
+
+694
+00:34:25,290 --> 00:34:25,850
+Don't worry about it.
+
+695
+00:34:25,850 --> 00:34:26,708
+You guys all fucking rock.
+
+696
+00:34:26,830 --> 00:34:29,715
+And thank you again to the people that have been throwing this cash.
+
+697
+00:34:32,260 --> 00:34:33,548
+You want to play a game of Swindlestones?
+
+698
+00:34:35,380 --> 00:34:35,880
+Alright.
+
+699
+00:34:36,960 --> 00:34:37,820
+I'm about to burp again.
+
+700
+00:34:37,820 --> 00:34:43,560
+Your router is full of fucking bits.
+
+701
+00:34:43,620 --> 00:34:44,060
+I know.
+
+702
+00:34:44,060 --> 00:34:44,560
+This is fine.
+
+703
+00:34:45,700 --> 00:34:46,380
+That's probably what's doing it.
+
+704
+00:34:46,380 --> 00:34:46,870
+Too many bits.
+
+705
+00:34:46,870 --> 00:34:48,670
+I can't like process the bits quick enough.
+
+706
+00:34:48,670 --> 00:34:53,146
+Oh my god.
+
+707
+00:34:54,370 --> 00:34:56,703
+Exxon Mobil shares won't sell till Tuesday.
+
+708
+00:34:57,850 --> 00:34:58,713
+Oh my god.
+
+709
+00:35:01,260 --> 00:35:02,129
+Alright, let's do it.
+
+710
+00:35:03,280 --> 00:35:04,105
+Let's keep it rolling.
+
+711
+00:35:06,880 --> 00:35:07,380
+Hearts.
+
+712
+00:35:07,750 --> 00:35:08,413
+I've seen... Oh, boy.
+
+713
+00:35:11,830 --> 00:35:12,469
+That garlic.
+
+714
+00:35:12,490 --> 00:35:13,135
+Too much garlic.
+
+715
+00:35:15,270 --> 00:35:16,030
+I won't get to eat tonight.
+
+716
+00:35:16,030 --> 00:35:16,886
+Germany needs this more than me.
+
+717
+00:35:17,110 --> 00:35:18,490
+Everyone, get out your wallets.
+
+718
+00:35:18,510 --> 00:35:19,010
+No.
+
+719
+00:35:19,570 --> 00:35:21,476
+You don't have to do that, but thank you.
+
+720
+00:35:22,780 --> 00:35:26,720
+You make your slow way... Yeah, you make your slow... Okay, I just walked across the field.
+
+721
+00:35:26,760 --> 00:35:29,432
+It took me like an hour to walk across the field.
+
+722
+00:35:31,040 --> 00:35:32,686
+This heart is for Flanker and not for you.
+
+723
+00:35:36,520 --> 00:35:38,320
+I can buy all the fancy drugs now.
+
+724
+00:35:38,340 --> 00:35:40,928
+Oh, jeez.
+
+725
+00:35:41,550 --> 00:35:42,627
+And a bunch of subs, too.
+
+726
+00:35:42,850 --> 00:35:43,310
+God!
+
+727
+00:35:43,310 --> 00:35:47,869
+Oh, my boy.
+
+728
+00:35:48,170 --> 00:35:48,839
+Oh, my boy.
+
+729
+00:35:49,690 --> 00:35:50,643
+You guys fucking rule.
+
+730
+00:35:51,130 --> 00:35:53,050
+A clatter of wheels makes you turn your head.
+
+731
+00:35:53,070 --> 00:35:56,037
+A cart is approaching, driven by a broad figure in a long cloak.
+
+732
+00:35:57,140 --> 00:35:57,907
+There's a guy in a cart.
+
+733
+00:35:59,360 --> 00:36:00,840
+Step aside, greet the figure, duck out of sight.
+
+734
+00:36:00,840 --> 00:36:01,345
+Let's greet him.
+
+735
+00:36:03,080 --> 00:36:04,199
+Let's greet the guy facecam.
+
+736
+00:36:04,260 --> 00:36:05,055
+No, no facecam.
+
+737
+00:36:05,340 --> 00:36:06,160
+I want you to be able to read.
+
+738
+00:36:06,180 --> 00:36:07,605
+You don't want to look at my fucking face.
+
+739
+00:36:09,210 --> 00:36:09,957
+I'm going to go up.
+
+740
+00:36:11,230 --> 00:36:13,088
+You step into the cart's path and raise a hand.
+
+741
+00:36:13,250 --> 00:36:14,804
+The figure raises a fist in return.
+
+742
+00:36:15,490 --> 00:36:16,787
+Stranger, calls the figure.
+
+743
+00:36:17,030 --> 00:36:17,910
+Do you want blood?
+
+744
+00:36:17,930 --> 00:36:20,758
+This guy's selling blood.
+
+745
+00:36:24,670 --> 00:36:25,738
+What manner of blood?
+
+746
+00:36:27,330 --> 00:36:29,995
+You know how many months of Tinder plus all these bits will get you?
+
+747
+00:36:33,200 --> 00:36:35,779
+Time to get our quotas in before your router crashes at 9.
+
+748
+00:36:35,900 --> 00:36:37,810
+Yeah, it's fucking gonna happen.
+
+749
+00:36:39,920 --> 00:36:40,791
+Oh my lord.
+
+750
+00:36:41,500 --> 00:36:43,064
+What manner of blood do you speak of?
+
+751
+00:36:45,290 --> 00:36:47,826
+The cart driver booms a cheerful laugh.
+
+752
+00:36:48,550 --> 00:36:49,343
+All kinds.
+
+753
+00:36:49,770 --> 00:36:53,227
+She throws her hood and waves towards the back of the cart.
+
+754
+00:36:53,830 --> 00:36:59,919
+I am the butcher of Badubak, steak of Oliphant, blue hide of Snattercat, ribs of goats.
+
+755
+00:37:00,540 --> 00:37:01,794
+Your stomach rumbles at the thought.
+
+756
+00:37:02,360 --> 00:37:03,150
+What do you fancy?
+
+757
+00:37:03,900 --> 00:37:04,818
+She sells food.
+
+758
+00:37:04,920 --> 00:37:05,220
+I get it.
+
+759
+00:37:05,220 --> 00:37:05,833
+She's a food cart.
+
+760
+00:37:06,160 --> 00:37:06,789
+It's a food truck.
+
+761
+00:37:07,620 --> 00:37:12,686
+The driver gestures with a brandished cleaver to the back of her cart from which a thin river of blood trickles.
+
+762
+00:37:15,550 --> 00:37:18,143
+Alright, so she's... What if there's, like, people back there?
+
+763
+00:37:19,570 --> 00:37:21,241
+I could get some good Snattercat meat.
+
+764
+00:37:22,590 --> 00:37:24,374
+It is possible to get some good Snattercat meat.
+
+765
+00:37:26,980 --> 00:37:27,737
+Is it all raw?
+
+766
+00:37:27,880 --> 00:37:29,871
+Attempt to rob her, buy something, wave her on.
+
+767
+00:37:31,420 --> 00:37:33,170
+She looks a little... Doesn't she look menacing to you guys?
+
+768
+00:37:35,080 --> 00:37:36,076
+She looks a little too menacing.
+
+769
+00:37:36,320 --> 00:37:37,038
+Cause depression.
+
+770
+00:37:37,100 --> 00:37:40,309
+Hmm...
+
+771
+00:37:44,600 --> 00:37:45,268
+What does she recommend?
+
+772
+00:37:46,360 --> 00:37:47,555
+She considers that for a moment.
+
+773
+00:37:48,000 --> 00:37:48,500
+There you go.
+
+774
+00:37:48,820 --> 00:37:51,677
+The Snattercat meat is the rarest, of course, she says.
+
+775
+00:37:52,220 --> 00:37:56,249
+And if you've never tried invisible steak, then you should, just for the experience.
+
+776
+00:37:56,710 --> 00:37:58,586
+It disappears from sight the more you eat it.
+
+777
+00:37:59,070 --> 00:38:00,937
+But blah, Oliphant tastes the best.
+
+778
+00:38:04,250 --> 00:38:06,495
+Am I getting tried to sell disappearing meat?
+
+779
+00:38:08,520 --> 00:38:09,024
+What an idiot.
+
+780
+00:38:10,780 --> 00:38:12,314
+Everyone looks menacing in this game.
+
+781
+00:38:12,920 --> 00:38:13,886
+No, some of them look alright.
+
+782
+00:38:16,320 --> 00:38:16,996
+It's all raw.
+
+783
+00:38:17,140 --> 00:38:18,170
+Keep the train going.
+
+784
+00:38:18,190 --> 00:38:21,350
+Uh, is it all raw?
+
+785
+00:38:21,350 --> 00:38:22,057
+Do you have anything cooked?
+
+786
+00:38:23,470 --> 00:38:26,168
+Most has barely stopped moving, the butcher replies cheerfully.
+
+787
+00:38:26,510 --> 00:38:28,058
+Freshest meat in all of Vadubak.
+
+788
+00:38:30,190 --> 00:38:30,690
+Hmm.
+
+789
+00:38:30,860 --> 00:38:31,691
+I think I'll buy something.
+
+790
+00:38:32,340 --> 00:38:32,937
+I don't want to rob her.
+
+791
+00:38:33,040 --> 00:38:34,109
+She's got a cleaver in her hand.
+
+792
+00:38:35,520 --> 00:38:36,529
+I'll buy something from you.
+
+793
+00:38:37,760 --> 00:38:38,831
+She beams with pleasure.
+
+794
+00:38:39,780 --> 00:38:40,290
+What'll it be?
+
+795
+00:38:40,800 --> 00:38:46,775
+The oliphant steak is seven gold pieces, blue hide is ten, the steaks are bloody and raw, and will be no good without cooking.
+
+796
+00:38:48,900 --> 00:38:49,643
+That's a little too much.
+
+797
+00:38:51,830 --> 00:38:52,640
+That's too much money.
+
+798
+00:38:53,490 --> 00:38:54,624
+The butcher nods sadly.
+
+799
+00:38:55,090 --> 00:38:57,467
+Then I wish you well, traveler, but I am no charity.
+
+800
+00:38:57,890 --> 00:38:58,390
+Cast a spell.
+
+801
+00:39:01,330 --> 00:39:01,830
+Dude!
+
+802
+00:39:21,160 --> 00:39:21,925
+Let's see, what else?
+
+803
+00:39:22,730 --> 00:39:23,937
+Woffin just gave another $100.
+
+804
+00:39:26,010 --> 00:39:28,528
+Let's just briefly address that.
+
+805
+00:39:28,830 --> 00:39:29,574
+Thank you, Woffin.
+
+806
+00:39:32,750 --> 00:39:34,394
+Every time you give Jerm a bit, he eats $10.
+
+807
+00:39:37,080 --> 00:39:38,347
+What are the other options?
+
+808
+00:39:40,720 --> 00:39:42,368
+Control non-intelligent creatures.
+
+809
+00:39:44,720 --> 00:39:48,031
+We could just blow her up with a zap, but I mean, we've done that so many times.
+
+810
+00:39:50,900 --> 00:39:52,889
+We've done that so many times.
+
+811
+00:39:53,210 --> 00:39:53,996
+Talk with animals.
+
+812
+00:39:55,730 --> 00:39:56,533
+Cause invisibility.
+
+813
+00:40:01,630 --> 00:40:02,130
+Wait a minute.
+
+814
+00:40:02,270 --> 00:40:02,590
+Jig.
+
+815
+00:40:02,590 --> 00:40:03,655
+Cause lively dancing.
+
+816
+00:40:07,190 --> 00:40:08,301
+Oh boy, here comes more.
+
+817
+00:40:09,150 --> 00:40:09,698
+More money.
+
+818
+00:40:10,510 --> 00:40:12,070
+I want to make her start dancing.
+
+819
+00:40:12,090 --> 00:40:13,407
+Alright, hold on a minute.
+
+820
+00:40:13,610 --> 00:40:14,293
+I'm going to put a poll up.
+
+821
+00:40:16,000 --> 00:40:17,104
+It's either Zap or Jig.
+
+822
+00:40:21,700 --> 00:40:23,649
+Zap, Jig, or what's another good one?
+
+823
+00:40:26,100 --> 00:40:27,956
+Thank you, a fine specimen for the 10 bucks.
+
+824
+00:40:28,480 --> 00:40:29,725
+For the 1,000 bits.
+
+825
+00:40:30,910 --> 00:40:31,866
+That first poll of the evening.
+
+826
+00:40:32,070 --> 00:40:32,550
+Here we go, guys.
+
+827
+00:40:32,550 --> 00:40:33,069
+I'm going to put it up.
+
+828
+00:40:33,110 --> 00:40:33,892
+It's going to be Zap or Jig.
+
+829
+00:40:36,920 --> 00:40:38,119
+Commence the juggling.
+
+830
+00:40:38,200 --> 00:40:41,040
+Because that's really the only two options I have.
+
+831
+00:40:41,060 --> 00:40:42,460
+Because I don't have the item for the other stuff.
+
+832
+00:40:42,480 --> 00:40:42,900
+Let's see.
+
+833
+00:40:42,900 --> 00:40:43,912
+What's jog?
+
+834
+00:40:44,580 --> 00:40:45,362
+Illusion of worship.
+
+835
+00:40:47,910 --> 00:40:48,350
+Alright.
+
+836
+00:40:48,350 --> 00:40:48,850
+Let's go.
+
+837
+00:40:51,490 --> 00:40:51,990
+Straw pole.
+
+838
+00:40:54,730 --> 00:40:56,155
+I'm going to give you three options here.
+
+839
+00:41:00,810 --> 00:41:01,310
+Witch.
+
+840
+00:41:01,900 --> 00:41:02,400
+Which one?
+
+841
+00:41:06,840 --> 00:41:08,012
+There's never too much zap.
+
+842
+00:41:08,740 --> 00:41:10,469
+There's $100 gonna be in the next rumble.
+
+843
+00:41:12,440 --> 00:41:13,007
+Alright, which?
+
+844
+00:41:14,060 --> 00:41:14,560
+Zap?
+
+845
+00:41:15,900 --> 00:41:17,410
+Or... Why is this so small?
+
+846
+00:41:18,860 --> 00:41:20,387
+Zap or jig?
+
+847
+00:41:23,140 --> 00:41:25,957
+Oh, the third option is... Sword.
+
+848
+00:41:26,520 --> 00:41:28,100
+Just fucking pulled my sword out.
+
+849
+00:41:28,100 --> 00:41:29,424
+Because that was an option before.
+
+850
+00:41:31,650 --> 00:41:32,150
+Zap?
+
+851
+00:41:33,270 --> 00:41:34,193
+Wait, why does that look so weird?
+
+852
+00:41:36,660 --> 00:41:37,160
+Alright, here we go.
+
+853
+00:41:38,110 --> 00:41:41,982
+Here are your three options to deal with the crazy meat cleaver lady.
+
+854
+00:41:44,490 --> 00:41:44,990
+Which one?
+
+855
+00:41:46,850 --> 00:41:47,350
+Minute or two.
+
+856
+00:41:47,990 --> 00:41:51,884
+I feel like I don't even need to do this poll because I think you're all going to do what I think you're going to do.
+
+857
+00:41:53,390 --> 00:41:53,890
+You know?
+
+858
+00:41:55,470 --> 00:41:55,970
+Oh, no.
+
+859
+00:41:56,070 --> 00:41:56,570
+Wow.
+
+860
+00:41:56,710 --> 00:41:59,360
+I'm really... Well, no.
+
+861
+00:41:59,380 --> 00:41:59,740
+Hold on.
+
+862
+00:41:59,740 --> 00:42:00,644
+I can't speak so quickly.
+
+863
+00:42:03,980 --> 00:42:06,024
+Oh, Jig seems to be winning.
+
+864
+00:42:09,550 --> 00:42:10,810
+Wow, I'm surprised.
+
+865
+00:42:10,830 --> 00:42:12,694
+I really thought you guys wanted to see another zap.
+
+866
+00:42:20,810 --> 00:42:23,822
+If I had 31 bucks for every month I'm subbed, I'd be too lazy to do the math.
+
+867
+00:42:25,750 --> 00:42:27,350
+Well, thank you regardless for staying subbed.
+
+868
+00:42:27,350 --> 00:42:28,649
+And thank you to all the bits that just came in.
+
+869
+00:42:28,710 --> 00:42:30,362
+And the new subs that came in.
+
+870
+00:42:31,430 --> 00:42:32,380
+Looks like we're doing a dance.
+
+871
+00:42:33,290 --> 00:42:33,939
+Ten more seconds.
+
+872
+00:42:34,690 --> 00:42:37,595
+I'll link it one more time for the people that are trying to click it while it goes by real fast.
+
+873
+00:42:41,060 --> 00:42:43,163
+10 more seconds and we're doing jig and we're gonna start dancing.
+
+874
+00:42:47,750 --> 00:42:48,940
+Jig, then zap.
+
+875
+00:42:50,030 --> 00:42:53,414
+Make her dance and then just like cascade a bolt into her forehead.
+
+876
+00:42:58,800 --> 00:43:03,333
+If I donate 30,000 bits, will you put on a wizard outfit and zapchat?
+
+877
+00:43:05,800 --> 00:43:06,300
+No.
+
+878
+00:43:06,820 --> 00:43:09,176
+I don't want to give any incentives for people to have to give money.
+
+879
+00:43:09,820 --> 00:43:11,150
+I'll do that for fucking free.
+
+880
+00:43:12,460 --> 00:43:13,455
+I would just do that for fun.
+
+881
+00:43:13,780 --> 00:43:14,528
+You don't have to pay me $300.
+
+882
+00:43:14,730 --> 00:43:15,230
+Alright.
+
+883
+00:43:20,310 --> 00:43:21,784
+The poll is now closed.
+
+884
+00:43:22,450 --> 00:43:23,397
+The winner is Jig.
+
+885
+00:43:25,150 --> 00:43:26,860
+Jig has won.
+
+886
+00:43:26,900 --> 00:43:27,954
+It's time to start dancing.
+
+887
+00:43:28,360 --> 00:43:30,265
+Does this work on me, too, or is it just her?
+
+888
+00:43:32,570 --> 00:43:33,070
+I don't know.
+
+889
+00:43:34,410 --> 00:43:35,392
+We're about to find out, though.
+
+890
+00:43:38,880 --> 00:43:43,337
+J, I, G. Cause lively dancing.
+
+891
+00:43:44,260 --> 00:43:44,760
+Boink.
+
+892
+00:43:45,600 --> 00:43:50,499
+You weave the constellations into a pattern around you, pulling out your bamboo flute and starting to play.
+
+893
+00:43:50,860 --> 00:43:58,369
+The butcher's expression turns from surprise to horror as she finds herself dancing involuntarily, arms waving this way and that.
+
+894
+00:43:59,050 --> 00:44:03,328
+I'm a respectable butcher, she croaks, before whooping twice and spinning on the spot.
+
+895
+00:44:03,870 --> 00:44:04,435
+Stop this!
+
+896
+00:44:06,010 --> 00:44:07,264
+Dance her into exhaustion.
+
+897
+00:44:07,770 --> 00:44:11,388
+You keep her dancing until she begins to wobble the knees and stumble.
+
+898
+00:44:11,710 --> 00:44:20,299
+She falls face down, but you keep her arms thrashing and her feet pounding until she is fast asleep, still slowly dancing in the grass.
+
+899
+00:44:20,860 --> 00:44:22,157
+You lower the pipe from your lips.
+
+900
+00:44:22,360 --> 00:44:23,914
+Silence descends over the plane.
+
+901
+00:44:24,540 --> 00:44:25,712
+Take some meat from the cart.
+
+902
+00:44:26,500 --> 00:44:29,080
+You take three joints of raw meat from the back of the cart.
+
+903
+00:44:29,100 --> 00:44:31,568
+It's all you can handle before your stomach begins to turn.
+
+904
+00:44:35,280 --> 00:44:37,513
+Oh, thank you for the, thank you for the bits, thank you for the 100 bits, 500 bits.
+
+905
+00:44:38,840 --> 00:44:41,244
+It's not much, but here's a little something from Griffin Steed's vault.
+
+906
+00:44:44,550 --> 00:44:45,056
+Thanks, dude.
+
+907
+00:44:46,290 --> 00:44:48,295
+I don't even go on Twitch, but I spent $20 on a joke.
+
+908
+00:44:53,770 --> 00:44:54,796
+Is she gonna keep dancing?
+
+909
+00:44:55,380 --> 00:44:57,431
+I love how she was, like, unconscious dancing.
+
+910
+00:44:59,000 --> 00:44:59,666
+Zap the ground.
+
+911
+00:45:01,260 --> 00:45:03,926
+If you don't eat a pot of sour cream, I will give you 30,000 bits.
+
+912
+00:45:05,970 --> 00:45:12,368
+Well, Mitzi, I don't have a plan to eat an entire pot of sour cream.
+
+913
+00:45:13,170 --> 00:45:16,556
+But if it's going to save you from having to give me 300 bucks, I probably will.
+
+914
+00:45:18,660 --> 00:45:19,203
+At some point.
+
+915
+00:45:22,260 --> 00:45:22,680
+Alright.
+
+916
+00:45:22,680 --> 00:45:23,507
+Raw meat must be cooked.
+
+917
+00:45:25,180 --> 00:45:26,310
+Got to get to a campfire somewhere.
+
+918
+00:45:27,540 --> 00:45:27,880
+Hold on.
+
+919
+00:45:27,880 --> 00:45:30,225
+Let me just burp wicked loud off camera again.
+
+920
+00:45:33,090 --> 00:45:33,470
+Raw meat.
+
+921
+00:45:33,470 --> 00:45:33,930
+Alright.
+
+922
+00:45:33,930 --> 00:45:34,090
+Cool.
+
+923
+00:45:34,090 --> 00:45:34,653
+We got three of them.
+
+924
+00:45:36,020 --> 00:45:38,594
+That's actually good because I've had no food this entire time.
+
+925
+00:45:39,680 --> 00:45:40,180
+Which sucks.
+
+926
+00:45:45,550 --> 00:45:46,657
+You gotta be fucking kidding me.
+
+927
+00:45:48,510 --> 00:45:49,291
+You've gotta be kidding me.
+
+928
+00:45:54,820 --> 00:45:59,097
+I... I'll... He's crazy.
+
+929
+00:45:59,800 --> 00:46:00,433
+He's crazy.
+
+930
+00:46:00,780 --> 00:46:01,566
+He's out of control.
+
+931
+00:46:03,280 --> 00:46:04,024
+He's giving me 300 bucks.
+
+932
+00:46:06,800 --> 00:46:08,337
+Alright, nobody make any more money jokes.
+
+933
+00:46:08,620 --> 00:46:09,948
+Nobody make any more money jokes.
+
+934
+00:46:10,190 --> 00:46:11,747
+Nobody jokes about how much money.
+
+935
+00:46:12,070 --> 00:46:15,444
+No more jokes about that because I don't want anyone else to give me fucking $300.
+
+936
+00:46:16,810 --> 00:46:17,453
+I don't want it.
+
+937
+00:46:20,770 --> 00:46:21,580
+I mean, I'll take it.
+
+938
+00:46:22,450 --> 00:46:23,357
+But I don't like it.
+
+939
+00:46:25,210 --> 00:46:26,744
+I have nothing to say.
+
+940
+00:46:27,450 --> 00:46:28,753
+What the fuck is happening?
+
+941
+00:46:31,640 --> 00:46:32,685
+No more money jokes.
+
+942
+00:46:35,600 --> 00:46:37,311
+Star, don't make any more videos.
+
+943
+00:46:38,600 --> 00:46:40,513
+Nobody supports videos, only streams.
+
+944
+00:46:41,620 --> 00:46:42,645
+Wait, what?
+
+945
+00:46:43,710 --> 00:46:45,582
+This is fucking insanity, man.
+
+946
+00:46:46,950 --> 00:46:51,924
+I never thought I'd ever see a day where I'd be like hanging out and like some dude gives me like a fucking grand.
+
+947
+00:46:54,010 --> 00:46:54,895
+I can't believe it.
+
+948
+00:46:57,470 --> 00:47:19,948
+no alright we're gonna go northeast let's go northeast we're gonna go northeast let's forget about all this shit and let's keep fucking playing the game don't worry about a thing another fucking hundred dollars thank you there's no fucking stopping this
+
+949
+00:47:22,910 --> 00:47:27,423
+I feel like I went to that casino and put like ten bucks in the machine and pulled it and got a thousand.
+
+950
+00:47:30,070 --> 00:47:30,708
+Jeez, man.
+
+951
+00:47:30,790 --> 00:47:31,290
+Ruby.
+
+952
+00:47:31,710 --> 00:47:33,085
+Ruby R with the fucking hundred.
+
+953
+00:47:33,530 --> 00:47:35,490
+It's not 300, but this is not a competition.
+
+954
+00:47:35,490 --> 00:47:36,286
+There's no competition.
+
+955
+00:47:36,510 --> 00:47:37,530
+Don't compete with each other.
+
+956
+00:47:37,530 --> 00:47:38,666
+There's no competition here.
+
+957
+00:47:38,950 --> 00:47:39,669
+We're all friends.
+
+958
+00:47:39,690 --> 00:47:40,312
+We're all buddies.
+
+959
+00:47:43,380 --> 00:47:46,739
+And then a 600 and a 500 from Mitzi and Saladong.
+
+960
+00:47:46,840 --> 00:47:47,644
+My fucking word.
+
+961
+00:47:50,860 --> 00:47:51,504
+Double zeros.
+
+962
+00:47:54,240 --> 00:47:55,514
+And then PGA with the 15 bucks.
+
+963
+00:47:56,060 --> 00:47:57,258
+This is all I got left to spend.
+
+964
+00:47:57,380 --> 00:47:58,378
+Don't worry about it.
+
+965
+00:47:58,480 --> 00:47:59,490
+Please don't worry about it.
+
+966
+00:48:00,420 --> 00:48:01,660
+Do not worry about this.
+
+967
+00:48:01,660 --> 00:48:06,100
+15 bucks and don't be concerned.
+
+968
+00:48:06,100 --> 00:48:07,120
+This is all I got left.
+
+969
+00:48:07,140 --> 00:48:09,489
+Don't fucking... That's more than enough.
+
+970
+00:48:12,640 --> 00:48:15,540
+Slowly the sun begins to make its way back down to the sky.
+
+971
+00:48:15,580 --> 00:48:18,700
+You buy a Google Fiber line.
+
+972
+00:48:18,700 --> 00:48:19,825
+I don't really... Thanks, dude.
+
+973
+00:48:20,970 --> 00:48:22,789
+You walk through the wide fields thick with crops.
+
+974
+00:48:22,910 --> 00:48:24,786
+A few goats graze on the low hillocks in the land.
+
+975
+00:48:25,210 --> 00:48:27,686
+Watching you with beady eyes, this place seems to be rich.
+
+976
+00:48:28,230 --> 00:48:30,065
+Far richer than the villages west of Kari.
+
+977
+00:48:30,650 --> 00:48:33,896
+It seems impossible that it could ever become a place as desolate as the backlands.
+
+978
+00:48:35,780 --> 00:48:36,280
+Let's look around.
+
+979
+00:48:38,560 --> 00:48:39,598
+Looking south, you see the tower.
+
+980
+00:48:39,700 --> 00:48:41,852
+Further on in that direction, the river rushes through the plains.
+
+981
+00:48:43,280 --> 00:48:43,808
+PogChamp.
+
+982
+00:48:44,620 --> 00:48:45,187
+Got a PogChamp.
+
+983
+00:48:46,180 --> 00:48:48,091
+Ster told me to... God.
+
+984
+00:48:49,660 --> 00:48:50,180
+You Ster...
+
+985
+00:49:02,890 --> 00:49:03,669
+Thank you, Dr. Dad.
+
+986
+00:49:03,690 --> 00:49:04,190
+Okay.
+
+987
+00:49:04,570 --> 00:49:08,707
+You stride on through the long swishy scratch and somewhere close at hand you hear a voice.
+
+988
+00:49:09,430 --> 00:49:10,601
+So, uh, there.
+
+989
+00:49:11,490 --> 00:49:12,861
+Got any water, have you?
+
+990
+00:49:13,890 --> 00:49:14,390
+Zap him.
+
+991
+00:49:19,220 --> 00:49:19,763
+Zap this guy.
+
+992
+00:49:22,940 --> 00:49:25,284
+Stop dancing!
+
+993
+00:49:28,190 --> 00:49:29,690
+Pulling the pipe from your pack, you cast a spell.
+
+994
+00:49:29,710 --> 00:49:32,800
+You soon begin to hear an exhausting puffing sound from somewhere in the grass.
+
+995
+00:49:35,690 --> 00:49:36,200
+Follow the sound.
+
+996
+00:49:36,710 --> 00:49:42,719
+The sound turns into a series of wet clicks which you follow until you all but stumble over a head planted in the soil like a cabbage.
+
+997
+00:49:43,240 --> 00:49:47,613
+It is maniacally rolling from side to side and flaring its nostrils as it tries to dance.
+
+998
+00:49:49,760 --> 00:49:50,292
+Keep playing!
+
+999
+00:49:50,660 --> 00:49:52,520
+You keep playing until the spell finally faints.
+
+1000
+00:49:52,540 --> 00:49:55,826
+The head in the ground is now quite exhausted and looks almost ready to fall asleep.
+
+1001
+00:50:03,100 --> 00:50:06,374
+This guy is... This guy is... Wait, let's wake him up.
+
+1002
+00:50:07,700 --> 00:50:10,395
+You squat down and greet the head, its eyes open wide.
+
+1003
+00:50:11,260 --> 00:50:13,616
+Greetings, it declares cheerfully enough.
+
+1004
+00:50:14,160 --> 00:50:15,232
+Do you have any water?
+
+1005
+00:50:15,880 --> 00:50:18,868
+I'm dying of thirst after all that dancing.
+
+1006
+00:50:23,800 --> 00:50:34,110
+Alright, I'll get... I'll get you some water.
+
+1007
+00:50:34,150 --> 00:50:34,770
+I'll get him some water.
+
+1008
+00:50:34,770 --> 00:50:35,313
+Let me look at the head.
+
+1009
+00:50:36,780 --> 00:50:37,613
+You peer down at the head.
+
+1010
+00:50:38,040 --> 00:50:40,447
+It is a man's, if inanimate.
+
+1011
+00:50:41,450 --> 00:50:43,730
+Decapitated head can give... Wait, hold on.
+
+1012
+00:50:43,750 --> 00:50:44,283
+I'm reading this wrong.
+
+1013
+00:50:44,570 --> 00:50:45,443
+You peer down at the head.
+
+1014
+00:50:45,950 --> 00:50:51,828
+It is a man's, if an animate, decapitated... Okay, if an animate, decapitated head can have a gender.
+
+1015
+00:50:52,410 --> 00:50:55,018
+He has shaggy hair, brown eyes, and parched lips.
+
+1016
+00:50:55,500 --> 00:50:56,892
+He has not shaved for some time.
+
+1017
+00:50:57,840 --> 00:50:58,680
+No need to stare.
+
+1018
+00:50:58,700 --> 00:51:00,557
+Or stare all you like.
+
+1019
+00:51:00,860 --> 00:51:01,945
+But give me some water.
+
+1020
+00:51:04,900 --> 00:51:05,889
+What are you doing down there?
+
+1021
+00:51:07,060 --> 00:51:09,675
+The head wiggles its eyebrows, perhaps the equivalent of a shrug.
+
+1022
+00:51:10,640 --> 00:51:34,298
+stole one too many goats this tower is a place great place but they don't take too well to goat stealing it gets their goat as they say gets them back right up so he's buried in the sand he's got cheer 100 plead reasoning please read the old testament next suck
+
+1023
+00:51:36,850 --> 00:51:37,940
+Why aren't you noticing me?
+
+1024
+00:51:37,960 --> 00:51:38,873
+I have high needs.
+
+1025
+00:51:39,380 --> 00:51:39,800
+It's hard.
+
+1026
+00:51:39,800 --> 00:51:41,490
+There's a lot of fucking bits rolling in.
+
+1027
+00:51:43,200 --> 00:51:44,187
+You're all loved.
+
+1028
+00:51:45,980 --> 00:51:46,526
+So he's a criminal.
+
+1029
+00:51:47,760 --> 00:51:48,260
+I was.
+
+1030
+00:51:49,100 --> 00:51:50,331
+But I'm reformed now.
+
+1031
+00:51:51,300 --> 00:51:53,010
+Not that it does me much good, of course.
+
+1032
+00:51:54,640 --> 00:51:55,369
+Uh, reformed?
+
+1033
+00:51:56,320 --> 00:51:57,209
+You've been punished then?
+
+1034
+00:51:58,200 --> 00:52:00,085
+Well, I didn't bury myself down here, did I?
+
+1035
+00:52:01,870 --> 00:52:02,370
+Listen.
+
+1036
+00:52:02,810 --> 00:52:04,291
+Do you have any water, don't you?
+
+1037
+00:52:14,220 --> 00:52:15,624
+What if I could just zap his head?
+
+1038
+00:52:18,150 --> 00:52:19,179
+Thanks, Tinkle Surprise.
+
+1039
+00:52:20,350 --> 00:52:20,850
+Thanks for the 15.
+
+1040
+00:52:22,250 --> 00:52:23,542
+Thanks for being you, baby.
+
+1041
+00:52:24,330 --> 00:52:24,859
+Thanks, dude.
+
+1042
+00:52:25,570 --> 00:52:27,081
+Alright, uh, what about, like, mud?
+
+1043
+00:52:28,330 --> 00:52:29,454
+Quake, quicksand?
+
+1044
+00:52:30,900 --> 00:52:34,198
+I could just create quicksand around his head and leg, he'll fucking die.
+
+1045
+00:52:34,560 --> 00:52:35,608
+That's so awful.
+
+1046
+00:52:37,080 --> 00:52:37,980
+Jig, do jig again.
+
+1047
+00:52:38,000 --> 00:52:40,065
+Oh, wait, wait, wait, wait.
+
+1048
+00:52:45,680 --> 00:52:46,343
+blow his head up.
+
+1049
+00:52:47,650 --> 00:52:48,741
+That's too horrible.
+
+1050
+00:52:49,690 --> 00:52:50,210
+He's buried.
+
+1051
+00:52:50,210 --> 00:52:51,437
+He can't even defend himself.
+
+1052
+00:52:53,530 --> 00:52:54,745
+You're taking everything from me.
+
+1053
+00:52:55,130 --> 00:52:55,709
+Baked flakes.
+
+1054
+00:52:55,730 --> 00:52:56,230
+Thanks, dude.
+
+1055
+00:52:59,290 --> 00:53:01,036
+I don't have a skullcap to raid his mind.
+
+1056
+00:53:02,220 --> 00:53:05,440
+Am I seriously going to put a grenade next to this guy's head when he's buried in the sand?
+
+1057
+00:53:05,520 --> 00:53:07,007
+That is horrendous.
+
+1058
+00:53:10,060 --> 00:53:12,412
+There is nothing more terrible than doing that.
+
+1059
+00:53:14,100 --> 00:53:15,440
+Pop pop I just keep seeing it.
+
+1060
+00:53:15,440 --> 00:53:37,317
+I'm gonna almost I need the what if I need this for something I need these pebbles I Did it oh no You cast the enchantment over one of your pebbles Threaten them This pebble is enchanted you tell the head if I drop it on you it will explode the head gulps
+
+1061
+00:53:44,070 --> 00:53:44,570
+Don't!
+
+1062
+00:54:03,760 --> 00:54:05,222
+Have you heard of the seven serpents?
+
+1063
+00:54:11,130 --> 00:54:11,861
+The head frowns.
+
+1064
+00:54:12,470 --> 00:54:13,494
+Oh, I'm gonna like pass out.
+
+1065
+00:54:14,900 --> 00:54:18,168
+I want to lie to you and say yes, but I won't.
+
+1066
+00:54:18,830 --> 00:54:22,087
+I've never heard of any serpents, and seven sounds like a lot.
+
+1067
+00:54:22,730 --> 00:54:25,594
+There's a shiver in his voice as he speaks.
+
+1068
+00:54:29,900 --> 00:54:31,011
+I want to know what you're doing here.
+
+1069
+00:54:32,000 --> 00:54:34,477
+I'm being punished for my crimes, obviously.
+
+1070
+00:54:34,880 --> 00:54:38,000
+I'm not on holiday, but I promised you I'm reformed.
+
+1071
+00:54:38,000 --> 00:54:39,090
+I'm quite harmless now.
+
+1072
+00:54:40,080 --> 00:54:42,412
+Look, I can't keep talking or I'll die of thirst.
+
+1073
+00:54:43,940 --> 00:54:44,824
+Alright, enough questions.
+
+1074
+00:54:48,340 --> 00:54:48,840
+Enough questions.
+
+1075
+00:54:48,860 --> 00:54:50,420
+You've learned all you care to learn.
+
+1076
+00:54:50,440 --> 00:54:53,273
+This creature clearly knows nothing of the seven serpents.
+
+1077
+00:54:54,720 --> 00:54:55,539
+Offer to get some water.
+
+1078
+00:54:55,600 --> 00:54:56,740
+Dig up the head or leave.
+
+1079
+00:54:56,740 --> 00:54:58,507
+Wow, why can't I just drop the bomb on him?
+
+1080
+00:55:02,040 --> 00:55:03,299
+Why can't I just drop the bomb?
+
+1081
+00:55:03,360 --> 00:55:06,176
+I'm going to the bathroom, BRP.
+
+1082
+00:55:06,940 --> 00:55:08,245
+Thank you for the bits, guys.
+
+1083
+00:55:12,520 --> 00:55:13,520
+Alright, I'll get him.
+
+1084
+00:55:13,520 --> 00:55:14,020
+Let's see.
+
+1085
+00:55:14,280 --> 00:55:15,280
+Stay here, you declare.
+
+1086
+00:55:15,300 --> 00:55:16,266
+I'll get you some water.
+
+1087
+00:55:17,050 --> 00:55:18,190
+Not like I'm going anywhere.
+
+1088
+00:55:18,210 --> 00:55:22,204
+Uh, where can I get him some water?
+
+1089
+00:55:24,070 --> 00:55:24,670
+Kaz dig?
+
+1090
+00:55:24,670 --> 00:55:28,659
+Yeah, I'll Kaz dig on this guy.
+
+1091
+00:55:33,090 --> 00:55:36,047
+In the 7th grade, I stole your lunch money so you can have it back.
+
+1092
+00:55:36,590 --> 00:55:37,754
+Sorry about that.
+
+1093
+00:55:39,500 --> 00:55:40,544
+Well, thank you, Beralik.
+
+1094
+00:55:41,990 --> 00:55:45,876
+I don't know if you must have gone to my middle school, but thanks a lot.
+
+1095
+00:55:48,060 --> 00:55:50,789
+Alright, let's, this kind of looks like a well, right?
+
+1096
+00:55:54,060 --> 00:55:55,020
+Don't, don't.
+
+1097
+00:55:55,020 --> 00:55:57,420
+I'm going to go this way.
+
+1098
+00:55:57,460 --> 00:55:58,940
+This looks like it could be like a well, right?
+
+1099
+00:55:58,960 --> 00:55:59,827
+It's like a circular thing.
+
+1100
+00:56:01,580 --> 00:56:05,449
+You carry on tramping across the fertile grassland, enjoying the soft chirping of the insects.
+
+1101
+00:56:05,930 --> 00:56:07,668
+The wind picks up as the evening draws on.
+
+1102
+00:56:07,890 --> 00:56:09,323
+Soon, it will be dark.
+
+1103
+00:56:10,030 --> 00:56:12,316
+Nearby, you hear the sound of hammers on stone.
+
+1104
+00:56:13,880 --> 00:56:14,588
+Let's follow the sound.
+
+1105
+00:56:15,740 --> 00:56:16,454
+You approach the sound.
+
+1106
+00:56:16,780 --> 00:56:19,348
+Defied a group of workmen erecting a scaffold.
+
+1107
+00:56:20,010 --> 00:56:20,979
+They ignore your approach.
+
+1108
+00:56:22,170 --> 00:56:27,089
+As you approach the scaffold, you are stopped by a... Oh, I'm almost going to burp again.
+
+1109
+00:56:27,250 --> 00:56:27,750
+God.
+
+1110
+00:56:28,090 --> 00:56:31,346
+As you approach the scaffold, you are stopped by a large svin wearing a metal helmet.
+
+1111
+00:56:32,090 --> 00:56:33,617
+Sneyrak, the creature says.
+
+1112
+00:56:34,160 --> 00:56:35,188
+Big rocks high up.
+
+1113
+00:56:36,880 --> 00:56:37,467
+What are you building?
+
+1114
+00:56:38,520 --> 00:56:39,725
+The seventh beacons.
+
+1115
+00:56:40,970 --> 00:56:44,086
+This one prevent collapsing things in the Cloud Mountains.
+
+1116
+00:56:44,790 --> 00:56:46,283
+Also, make weather nice.
+
+1117
+00:56:47,130 --> 00:56:54,597
+He turns to glance over his shoulder and shout incomprehensible insults at a group of workers' spins, who are clamoring about in the upper reaches of the frame.
+
+1118
+00:56:57,280 --> 00:57:00,067
+Um, I need to cross the mountains to the east.
+
+1119
+00:57:01,550 --> 00:57:02,050
+You tell him.
+
+1120
+00:57:02,480 --> 00:57:03,249
+The Sphin shrugs.
+
+1121
+00:57:04,180 --> 00:57:06,154
+Use the bridge we built for this.
+
+1122
+00:57:06,940 --> 00:57:11,110
+The scaffold sits in a deep pit in the ground, which is being used to hold foundations.
+
+1123
+00:57:11,150 --> 00:57:13,763
+Okay.
+
+1124
+00:57:15,170 --> 00:57:17,129
+The 30 years war was divided into four phases.
+
+1125
+00:57:17,190 --> 00:57:19,657
+The first was the Bohemian Revolt, which began with the division.
+
+1126
+00:57:20,860 --> 00:57:22,032
+What is this like paragraph?
+
+1127
+00:57:22,840 --> 00:57:23,513
+Thanks for the 10.
+
+1128
+00:57:23,880 --> 00:57:25,028
+Thanks for the thousand bits, dude.
+
+1129
+00:57:26,840 --> 00:57:27,900
+He's going off on like a war.
+
+1130
+00:57:27,900 --> 00:57:30,316
+He's like, I think that way that that is the Bible, isn't it?
+
+1131
+00:57:30,940 --> 00:57:31,497
+Is that the Bible?
+
+1132
+00:57:31,580 --> 00:57:32,080
+I don't even know.
+
+1133
+00:57:33,910 --> 00:57:35,364
+How does a beacon prevent avalanches?
+
+1134
+00:57:36,010 --> 00:57:36,760
+The Sphin shrugs.
+
+1135
+00:57:37,510 --> 00:57:38,442
+Magic is magic.
+
+1136
+00:57:39,090 --> 00:57:39,590
+We know.
+
+1137
+00:57:39,910 --> 00:57:42,386
+This high, this wide, this strong.
+
+1138
+00:57:42,930 --> 00:57:44,364
+Strong enough to hold Oliphant.
+
+1139
+00:57:44,970 --> 00:57:46,203
+The rest is them problem.
+
+1140
+00:57:46,910 --> 00:57:48,996
+He jerks a thumb in a general eastwards direction.
+
+1141
+00:57:50,280 --> 00:57:50,869
+Whose problem?
+
+1142
+00:57:51,540 --> 00:57:55,797
+He jerks his clawed thumb eastwards again, but seems reluctant to say any more than that.
+
+1143
+00:57:56,440 --> 00:58:01,495
+There is a crash from the site, and the Sphin turns around and roars, stomping back towards the construction.
+
+1144
+00:58:03,300 --> 00:58:03,967
+Let's follow him back.
+
+1145
+00:58:05,140 --> 00:58:13,489
+You follow him curiously and see that one of the bamboo supports is bent and buckled under the weight of two Svins who are now clinging on like spider monkeys above their pit below.
+
+1146
+00:58:14,050 --> 00:58:17,623
+The Svin to whom you are talking is scratching his belly and trying to work out what to do.
+
+1147
+00:58:19,610 --> 00:58:20,110
+Let's help him.
+
+1148
+00:58:21,350 --> 00:58:24,899
+You step forward intending to assist then realize you do not know what to do.
+
+1149
+00:58:25,460 --> 00:58:28,998
+The two creatures are some height up and swaying violently back and forth.
+
+1150
+00:58:29,380 --> 00:58:32,066
+Their leader is scratching his chin clearly thinking hard.
+
+1151
+00:58:33,770 --> 00:58:34,539
+Wait to see what he does.
+
+1152
+00:58:35,490 --> 00:58:37,253
+Cast a spell, slice the bamboo in half.
+
+1153
+00:58:40,640 --> 00:58:42,159
+From there, Elisha went up to Bethel.
+
+1154
+00:58:42,240 --> 00:58:43,385
+It is the fucking Bible!
+
+1155
+00:58:44,730 --> 00:58:45,500
+What can I do for spells?
+
+1156
+00:58:46,210 --> 00:58:49,359
+You open your eyes to begin a spell, but the Sphin knocks your hands down on reflex.
+
+1157
+00:58:49,880 --> 00:58:50,936
+None of that, he scorns.
+
+1158
+00:58:51,180 --> 00:58:51,989
+We engineers.
+
+1159
+00:58:52,960 --> 00:58:58,149
+With that, he goes over to the edge of the pit and collects two unused bamboo rods and lays them down across the pit.
+
+1160
+00:58:58,730 --> 00:59:04,750
+He then gathers another two, and you quickly realize he's building a support framework to allow the stranded Sphins to climb down.
+
+1161
+00:59:04,770 --> 00:59:08,918
+I should have zapped this guy when I had the chance.
+
+1162
+00:59:10,220 --> 00:59:10,788
+Look around the site.
+
+1163
+00:59:11,560 --> 00:59:16,038
+You take advantage of the distraction to walk around the site and poke into the minerals, materials they have in their stores.
+
+1164
+00:59:16,580 --> 00:59:17,827
+It is mostly as you might expect.
+
+1165
+00:59:18,310 --> 00:59:22,186
+Bamboo, hardwood for cutting joists, and various hammers, chisels, and lathes.
+
+1166
+00:59:23,290 --> 00:59:26,146
+If there is to be stonework, that must be arriving later.
+
+1167
+00:59:26,830 --> 00:59:30,458
+Behind all of this is a small metal box with a catch on the lid and a gourd of water.
+
+1168
+00:59:31,140 --> 00:59:32,107
+Okay.
+
+1169
+00:59:33,780 --> 00:59:34,315
+Oh, there's water!
+
+1170
+00:59:34,500 --> 00:59:34,940
+Wait, water!
+
+1171
+00:59:34,940 --> 00:59:35,678
+There's a gourd of water!
+
+1172
+00:59:35,760 --> 00:59:36,323
+Take the gourd.
+
+1173
+00:59:39,060 --> 00:59:40,480
+You take the gourd and test the water inside.
+
+1174
+00:59:40,480 --> 00:59:41,414
+It seems fresh enough.
+
+1175
+00:59:41,860 --> 00:59:43,837
+It is presumably belonging to one of the workmen.
+
+1176
+00:59:44,160 --> 00:59:46,763
+You put it in your pack, remembering the parched head on the field to the east.
+
+1177
+00:59:54,070 --> 00:59:56,221
+We will rumble for bits.
+
+1178
+00:59:57,990 --> 00:59:58,649
+Thank you for these.
+
+1179
+00:59:58,690 --> 00:59:59,190
+They came in.
+
+1180
+00:59:59,270 --> 00:59:59,898
+Let me see how many.
+
+1181
+01:00:00,790 --> 01:00:01,410
+Thank you for the hundred.
+
+1182
+01:00:01,410 --> 01:00:02,770
+Thank you for the hundred, hundred, hundred, hundred.
+
+1183
+01:00:02,770 --> 01:00:04,035
+You guys rock.
+
+1184
+01:00:05,160 --> 01:00:05,858
+I'm going to open the box.
+
+1185
+01:00:05,920 --> 01:00:06,420
+Let's see what's in it.
+
+1186
+01:00:07,750 --> 01:00:10,529
+You squat down and open the box to reveal a small blue crystal.
+
+1187
+01:00:10,610 --> 01:00:14,198
+It is currently dark, but looks very similar to the ones you have seen previously on the towers.
+
+1188
+01:00:19,570 --> 01:00:20,547
+Wait just a second.
+
+1189
+01:00:20,690 --> 01:00:21,070
+Hold on.
+
+1190
+01:00:21,070 --> 01:00:22,110
+They're building one of these.
+
+1191
+01:00:22,110 --> 01:00:25,606
+Yeah, they're building one of these.
+
+1192
+01:00:26,610 --> 01:00:27,702
+That has to be one of these, because look at it.
+
+1193
+01:00:28,470 --> 01:00:29,456
+And it has a blue crystal in it.
+
+1194
+01:00:31,510 --> 01:00:35,245
+If I take the blue crystal from this in the past...
+
+1195
+01:00:36,550 --> 01:00:39,033
+then in the future this won't be here, right?
+
+1196
+01:00:44,800 --> 01:00:46,175
+You guys just like quoting the Bible.
+
+1197
+01:00:46,640 --> 01:00:48,104
+All I see is like Bible text.
+
+1198
+01:00:53,540 --> 01:00:54,527
+No, this isn't the Bible.
+
+1199
+01:00:56,380 --> 01:00:57,465
+What the hell is this?
+
+1200
+01:01:01,040 --> 01:01:01,790
+I don't even know.
+
+1201
+01:01:02,500 --> 01:01:03,427
+I don't think that's the Bible.
+
+1202
+01:01:05,220 --> 01:01:05,720
+I'm gonna leave it.
+
+1203
+01:01:05,740 --> 01:01:09,931
+I'm gonna leave the crystal because if I take the crystal, then thanks for the hundred fucking bucks again.
+
+1204
+01:01:13,540 --> 01:01:15,860
+Oh, by the way, guys, now we're a Bible stream.
+
+1205
+01:01:15,880 --> 01:01:21,140
+30 years war with the series of Central Europe.
+
+1206
+01:01:21,140 --> 01:01:21,640
+Yeah, that's 1618.
+
+1207
+01:01:22,560 --> 01:01:23,125
+Is that the Bible?
+
+1208
+01:01:24,800 --> 01:01:25,779
+That was Mein Kampf.
+
+1209
+01:01:25,840 --> 01:01:26,535
+Oh, Jesus.
+
+1210
+01:01:26,760 --> 01:01:28,685
+Okay, then that was not the Bible.
+
+1211
+01:01:30,270 --> 01:01:34,188
+Look, all I see is a wall of text with, like, different fucking bibles and shit.
+
+1212
+01:01:34,570 --> 01:01:35,617
+I saw another paragraph.
+
+1213
+01:01:37,770 --> 01:01:38,270
+I'm leaving it.
+
+1214
+01:01:38,990 --> 01:01:40,070
+You flip the box closed once more.
+
+1215
+01:01:40,070 --> 01:01:42,058
+Whatever the jewel is is presumably important to the builders.
+
+1216
+01:01:42,500 --> 01:01:46,195
+The rest of the materials on the site are uninteresting except for a sharp-edged hewing axe.
+
+1217
+01:01:47,380 --> 01:01:47,967
+I'll take that, too.
+
+1218
+01:01:49,120 --> 01:01:50,599
+You pick it up and quietly slip it in your pack.
+
+1219
+01:01:50,640 --> 01:01:51,773
+Yeah, yeah, yeah, yeah, yeah, yeah, yeah.
+
+1220
+01:01:52,380 --> 01:01:52,880
+You move on.
+
+1221
+01:01:53,660 --> 01:01:54,160
+Alright.
+
+1222
+01:01:54,340 --> 01:01:54,840
+I'm back.
+
+1223
+01:01:55,280 --> 01:01:56,002
+I'm back with your water.
+
+1224
+01:02:01,880 --> 01:02:25,769
+sun is now in the lowest quarter of the sky you walk back through the long lush fields look for the head are you there you call out down here you find it in the grass you found me did you bring any water please say you did give water to the head 100 bits for being the only stream I've ever seen that quoted the bible and mineconf within one minute
+
+1225
+01:02:27,390 --> 01:02:28,982
+Well, I didn't knowingly quote.
+
+1226
+01:02:30,070 --> 01:02:33,918
+I thought it was like fucking part of the Bible paragraph stuff.
+
+1227
+01:02:34,740 --> 01:02:36,065
+But I guess that happens.
+
+1228
+01:02:40,180 --> 01:02:41,650
+Thank you, nonetheless, to you guys.
+
+1229
+01:02:41,710 --> 01:02:48,525
+Alright, you take out your... Jesus.
+
+1230
+01:02:50,590 --> 01:02:52,149
+You open your pack and take out the water gourd.
+
+1231
+01:02:52,250 --> 01:02:55,248
+The head follows your every movement with insatiable curiosity.
+
+1232
+01:02:55,550 --> 01:02:57,745
+Then it throws back its upper jaw in excitement.
+
+1233
+01:02:58,510 --> 01:03:00,698
+You squat down and pour the water into its mouth.
+
+1234
+01:03:01,180 --> 01:03:05,056
+It coughs and splutters, drinking to clear its mouth but not wanting to stop.
+
+1235
+01:03:05,880 --> 01:03:06,380
+Wonderful.
+
+1236
+01:03:07,000 --> 01:03:08,456
+You have no idea how wonderful.
+
+1237
+01:03:08,780 --> 01:03:10,768
+That'll keep me going on another day at least.
+
+1238
+01:03:13,480 --> 01:03:14,280
+Let's fucking dig him up.
+
+1239
+01:03:14,280 --> 01:03:19,324
+I'm gonna dig this guy up.
+
+1240
+01:03:28,450 --> 01:03:29,689
+I'll get you out of there, you declare.
+
+1241
+01:03:29,730 --> 01:03:30,385
+The head jiggles.
+
+1242
+01:03:30,610 --> 01:03:31,709
+That would be a great idea.
+
+1243
+01:03:31,750 --> 01:03:33,128
+I'd be more than grateful.
+
+1244
+01:03:33,250 --> 01:03:34,350
+More grateful than you can imagine.
+
+1245
+01:03:34,350 --> 01:03:37,089
+Alright, pick up the head, cast, dig.
+
+1246
+01:03:37,270 --> 01:03:38,492
+I could dig him out.
+
+1247
+01:03:42,840 --> 01:03:43,340
+Hmm.
+
+1248
+01:03:43,660 --> 01:03:44,189
+What do I do here?
+
+1249
+01:03:44,780 --> 01:03:46,432
+I feel like if I do, there's probably like a trap in there.
+
+1250
+01:03:47,580 --> 01:03:48,000
+Wouldn't there be?
+
+1251
+01:03:48,000 --> 01:03:49,243
+Wouldn't you think there'd be like a trap in here?
+
+1252
+01:03:56,200 --> 01:03:56,841
+Let's see what I can do.
+
+1253
+01:04:02,110 --> 01:04:25,899
+Sixteen hundreds equals Bible Well it all started with and Sark said the Pope no so who said about the Bible like I'm gonna read the Bible and I saw a big paragraph with a bunch of like words and I thought that was like a Bible paragraph another Bible paragraph came through and Then fucking that Mein Kampf paragraph, which I ain't gonna read Like I don't I don't want to read that out loud I
+
+1254
+01:04:27,520 --> 01:04:28,614
+And then the next one was a Bible.
+
+1255
+01:04:29,060 --> 01:04:29,634
+It wasn't even the Bible.
+
+1256
+01:04:29,900 --> 01:04:30,800
+It might have been the Bible.
+
+1257
+01:04:30,800 --> 01:04:32,321
+I have no idea.
+
+1258
+01:04:42,810 --> 01:04:43,310
+Oh, boy.
+
+1259
+01:04:44,210 --> 01:04:44,830
+He's wet now.
+
+1260
+01:04:56,860 --> 01:04:58,108
+It's all Sark's fault.
+
+1261
+01:05:00,180 --> 01:05:00,680
+Hold on.
+
+1262
+01:05:02,800 --> 01:05:03,300
+Alright.
+
+1263
+01:05:03,700 --> 01:05:04,200
+Let's see.
+
+1264
+01:05:05,120 --> 01:05:06,170
+I'm not killing this guy.
+
+1265
+01:05:07,300 --> 01:05:08,249
+I'm not zapping this guy.
+
+1266
+01:05:09,500 --> 01:05:11,887
+I want to, like, I'm going to, like, I can go big.
+
+1267
+01:05:12,930 --> 01:05:13,524
+Grow in size.
+
+1268
+01:05:13,770 --> 01:05:15,061
+And I'll just grab him out of the dirt.
+
+1269
+01:05:16,110 --> 01:05:16,859
+That's what I'm going to do.
+
+1270
+01:05:17,770 --> 01:05:18,270
+Big.
+
+1271
+01:05:19,470 --> 01:05:21,429
+Looking to the constellations overhead, you craft a spell.
+
+1272
+01:05:21,490 --> 01:05:23,020
+For a moment, it seems nothing will happen.
+
+1273
+01:05:23,080 --> 01:05:26,037
+Then suddenly, you begin to grow three times your normal size.
+
+1274
+01:05:26,500 --> 01:05:28,081
+The head gasps in shock.
+
+1275
+01:05:37,930 --> 01:05:39,840
+He could stamp on the head.
+
+1276
+01:05:39,900 --> 01:05:49,759
+Okay, what are we doing?
+
+1277
+01:05:50,540 --> 01:05:52,350
+This is too hard of a decision for me to do.
+
+1278
+01:05:54,120 --> 01:05:55,640
+Pull, dig, or stamp.
+
+1279
+01:05:55,660 --> 01:05:58,811
+I'm making a pull.
+
+1280
+01:06:01,420 --> 01:06:02,725
+You guys decide this guy's fate.
+
+1281
+01:06:03,850 --> 01:06:04,533
+This poor dude.
+
+1282
+01:06:07,770 --> 01:06:08,270
+Which?
+
+1283
+01:06:11,310 --> 01:06:11,810
+Pull.
+
+1284
+01:06:13,810 --> 01:06:14,310
+Dig.
+
+1285
+01:06:15,890 --> 01:06:16,976
+Or stamp.
+
+1286
+01:06:19,830 --> 01:06:20,394
+There we go.
+
+1287
+01:06:22,810 --> 01:06:24,476
+I feel like this one's gonna be real close.
+
+1288
+01:06:25,560 --> 01:06:27,164
+I feel like it's gonna be real close.
+
+1289
+01:06:33,400 --> 01:06:34,610
+Let's see what you guys wanna see.
+
+1290
+01:06:35,900 --> 01:06:36,340
+Dig?
+
+1291
+01:06:36,340 --> 01:06:38,827
+Dig is currently- Wow, you guys wanna save this guy, huh?
+
+1292
+01:06:39,870 --> 01:06:41,902
+You don't want me to stomp his head like a bug.
+
+1293
+01:06:43,370 --> 01:06:44,034
+We'll pull him out.
+
+1294
+01:06:46,870 --> 01:06:47,720
+Oh, get your votes in.
+
+1295
+01:06:48,630 --> 01:06:51,714
+This one's getting- No, Dig is really running away with this.
+
+1296
+01:06:56,000 --> 01:06:57,453
+Pull the head free.
+
+1297
+01:06:58,200 --> 01:07:03,306
+If I grab this dude by the head, I'm gonna rip his head off.
+
+1298
+01:07:06,770 --> 01:07:10,558
+Alright, it doesn't seem like it's gonna get any closer than this.
+
+1299
+01:07:11,260 --> 01:07:15,267
+I think you guys want me to like rescue this guy and not fucking squash his head like a bug.
+
+1300
+01:07:23,080 --> 01:07:23,801
+Bug squash.
+
+1301
+01:07:30,350 --> 01:07:31,512
+That person is writing about a bee.
+
+1302
+01:07:35,820 --> 01:07:36,643
+Alright, 10 seconds.
+
+1303
+01:07:41,860 --> 01:07:46,331
+10 seconds remaining before I disregard everything and stamp on his fucking head.
+
+1304
+01:07:49,660 --> 01:07:50,160
+Alright.
+
+1305
+01:07:52,170 --> 01:07:52,986
+You guys have spoken.
+
+1306
+01:07:53,190 --> 01:07:53,958
+The chat has spoken.
+
+1307
+01:07:55,170 --> 01:07:57,699
+By a very large margin, we're going to dig his head up.
+
+1308
+01:08:00,870 --> 01:08:01,310
+Thank you.
+
+1309
+01:08:01,310 --> 01:08:02,097
+Voting is now closed.
+
+1310
+01:08:03,530 --> 01:08:04,257
+Let's dig.
+
+1311
+01:08:04,560 --> 01:08:06,884
+Oh, I almost accidentally clicked on stomp on his head.
+
+1312
+01:08:10,370 --> 01:08:10,993
+Dig up the head.
+
+1313
+01:08:13,970 --> 01:08:22,019
+With fingers the size of shovels, you tug away the clods and Earth around the head, to discover it is in fact a man, buried up to his neck in the ground.
+
+1314
+01:08:22,640 --> 01:08:25,536
+As the spell fades, he clambers to his feet and dusts himself down.
+
+1315
+01:08:26,260 --> 01:08:27,009
+Blessed Throf!
+
+1316
+01:08:27,860 --> 01:08:28,993
+I could hardly believe it.
+
+1317
+01:08:29,640 --> 01:08:32,176
+Turning to you, he lowers his eyes in solemn acknowledgment.
+
+1318
+01:08:32,840 --> 01:08:35,376
+I am quite clear that I owe you me life.
+
+1319
+01:08:36,100 --> 01:08:40,008
+I will repay the debt any way that I can, though I have little to offer.
+
+1320
+01:08:40,850 --> 01:08:43,026
+Gradually, you shrink back down to your normal size.
+
+1321
+01:08:43,550 --> 01:08:44,781
+He pats down his pockets.
+
+1322
+01:08:45,710 --> 01:08:46,940
+I have nothing to offer you.
+
+1323
+01:08:48,210 --> 01:08:48,710
+Search him.
+
+1324
+01:08:49,370 --> 01:08:51,868
+Grabbing his arm, you quickly search him to establish the truth.
+
+1325
+01:08:52,170 --> 01:08:55,138
+Sure enough, in one pocket, you recover a fine pearl ring.
+
+1326
+01:08:56,120 --> 01:08:58,996
+He shrugs, giving a half-smile, but lets you take it.
+
+1327
+01:08:59,760 --> 01:09:00,479
+You search done.
+
+1328
+01:09:00,520 --> 01:09:01,158
+You step back.
+
+1329
+01:09:01,240 --> 01:09:01,766
+He nods.
+
+1330
+01:09:02,880 --> 01:09:04,936
+And so, we are quits.
+
+1331
+01:09:05,380 --> 01:09:05,880
+Be well.
+
+1332
+01:09:06,790 --> 01:09:10,086
+Then with a flamboyant wave, he takes off across the field at a run.
+
+1333
+01:09:10,810 --> 01:09:18,518
+After a few paces, he seems to trip on something, but he quickly gets up, apologizes to something you cannot see, and is gone into the mists of the backlands.
+
+1334
+01:09:20,420 --> 01:09:20,920
+Which way did he go?
+
+1335
+01:09:20,940 --> 01:09:28,916
+Okay, he searches down to be noticed, but he takes off across the field at a run.
+
+1336
+01:09:30,980 --> 01:09:31,661
+What did he trip over?
+
+1337
+01:09:36,590 --> 01:09:37,274
+Which way was he going?
+
+1338
+01:09:39,790 --> 01:09:40,427
+Good shit.
+
+1339
+01:09:40,550 --> 01:09:41,499
+Oh, God.
+
+1340
+01:09:42,770 --> 01:09:44,152
+Okay, across the field?
+
+1341
+01:09:49,020 --> 01:09:49,803
+Which way was he going?
+
+1342
+01:09:53,720 --> 01:09:54,511
+Where the hell, which way was it?
+
+1343
+01:09:55,160 --> 01:09:55,660
+No!
+
+1344
+01:09:55,660 --> 01:09:56,281
+No, the stream!
+
+1345
+01:10:12,810 --> 01:10:13,310
+Fuck!
+
+1346
+01:10:18,750 --> 01:10:19,250
+No!
+
+1347
+01:10:19,280 --> 01:10:21,480
+This is probably gonna be it.
+
+1348
+01:10:21,480 --> 01:10:25,366
+Oh boy, fuck Comcast.
+
+1349
+01:10:27,550 --> 01:10:29,115
+This is why we don't save criminals.
+
+1350
+01:10:30,420 --> 01:10:32,197
+Well, if you can still hear me, good night.
+
+1351
+01:10:32,560 --> 01:10:33,839
+I don't think I'm going to be able to come back.
+
+1352
+01:10:33,940 --> 01:10:36,037
+I've tried multiple times each time this happens.
+
+1353
+01:10:36,400 --> 01:10:37,739
+I'm so sorry this happens.
+
+1354
+01:10:37,820 --> 01:10:39,400
+I'm trying as hard as I can to fix it.
+
+1355
+01:10:39,440 --> 01:10:40,792
+I've been told it's going to get fixed.
+
+1356
+01:10:41,720 --> 01:10:44,040
+If you can hear me, I hope you can hear me.
+
+1357
+01:10:44,060 --> 01:10:45,099
+If you can, then I'm sorry.
+
+1358
+01:10:45,180 --> 01:10:46,129
+I'm trying to get it fixed.
+
+1359
+01:10:47,180 --> 01:10:47,891
+Have a good night, guys.
+
+1360
+01:10:48,420 --> 01:10:49,832
+Fuck, this is the worst.
+
+1361
+01:10:50,860 --> 01:10:51,360
+No.
+
+1362
+01:10:53,140 --> 01:10:54,959
+I'm just when I'm starting to have, like, fucking fun.
+
+1363
+01:10:55,060 --> 01:10:55,967
+Just when I'm getting into it.
+
+1364
+01:10:57,660 --> 01:10:58,302
+God damn it.
+
+1365
+01:11:04,520 --> 01:11:05,020
+Good night, guys.
+
+1366
+01:11:05,520 --> 01:11:06,043
+Sorry again.
+
+1367
+01:11:09,260 --> 01:11:09,942
+Aye, aye, aye.

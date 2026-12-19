@@ -1,0 +1,283 @@
+1
+00:00:06,940 --> 00:00:09,617
+Hey, what is going on everybody?
+
+2
+00:00:10,040 --> 00:00:13,597
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,140 --> 00:00:16,398
+And tonight, I'm gonna be playing as the Scout.
+
+4
+00:00:16,660 --> 00:00:19,276
+And this is gonna be a kind of a special Scout video.
+
+5
+00:00:19,940 --> 00:00:22,417
+And not so much special in the sense, I mean, the gameplay's pretty good.
+
+6
+00:00:22,920 --> 00:00:25,778
+But it's my first really tip video for the Scout.
+
+7
+00:00:26,160 --> 00:00:29,438
+I've done one or two of these before, but I never really went into that much detail.
+
+8
+00:00:29,820 --> 00:00:34,808
+So this is gonna be a detailed look at how I play Scout and why I do the things that I do.
+
+9
+00:00:35,810 --> 00:00:43,068
+So really before we get into this at all, I gotta preface this by saying I am not the most fantastic scout player in the world.
+
+10
+00:00:43,670 --> 00:00:45,749
+I am not like a competitive scout player.
+
+11
+00:00:45,830 --> 00:00:51,179
+I can only give you the advice that I've learned by experimenting and by just playing in pubs.
+
+12
+00:00:51,940 --> 00:00:56,600
+So I guess take this video with a grain of salt, I guess, because like I said, I'm not a comp player.
+
+13
+00:00:56,700 --> 00:00:58,355
+I never plan on being one.
+
+14
+00:00:58,860 --> 00:01:03,058
+But this is just for the new guys, some of the people that are trying to improve their scout game.
+
+15
+00:01:03,540 --> 00:01:04,691
+And I'll start off by saying this.
+
+16
+00:01:05,560 --> 00:01:08,148
+Sensitivity does not really matter.
+
+17
+00:01:08,850 --> 00:01:12,408
+A lot of people will ask, Jerma, what is the sensitivity plate to play on on Scout?
+
+18
+00:01:12,710 --> 00:01:14,104
+Do I need a certain sensitivity?
+
+19
+00:01:14,690 --> 00:01:17,567
+And in general, the answer to that question is always going to be no.
+
+20
+00:01:18,150 --> 00:01:24,879
+You don't have to have some secret magic sensitivity to play any of the classes or to play Scout more specifically.
+
+21
+00:01:25,660 --> 00:01:34,989
+So instead of asking what a sensitivity you should play on, you should find a sensitivity that you're comfortable using and stick with it and never change it.
+
+22
+00:01:35,510 --> 00:01:36,788
+That's the number one thing.
+
+23
+00:01:36,950 --> 00:01:38,225
+I see people do that all the time.
+
+24
+00:01:38,630 --> 00:01:40,355
+They change their sensitivity from
+
+25
+00:01:42,280 --> 00:01:44,473
+4.2 to 3.1, all the way up to 5.8.
+
+26
+00:01:45,780 --> 00:01:55,449
+And when you do that, you're just kind of re-learning the game again because you have to re- your muscle memory from your brain to your hand has to reconfigure everything it's already learned.
+
+27
+00:01:56,350 --> 00:02:01,258
+So just grab a sensitivity that you like, that you can play with all the classes, and just stick with it.
+
+28
+00:02:02,340 --> 00:02:11,849
+So now I want to talk about aiming as the scout and how to improve it and how to make your game a little more cleaner and not so crazy and, you know, ripping the mouse all over the place.
+
+29
+00:02:12,410 --> 00:02:15,246
+This is what I do as the scout as you'll see on the screen here.
+
+30
+00:02:15,950 --> 00:02:20,908
+You want to do as little mouse movement as humanly possible when you shoot someone.
+
+31
+00:02:21,450 --> 00:02:27,028
+The reason for that is you can shoot somebody with the Scattergun simply by strafing and running around.
+
+32
+00:02:27,570 --> 00:02:31,448
+As you'll see, I don't really move the mouse, especially when I get close to somebody.
+
+33
+00:02:31,950 --> 00:02:35,879
+I don't rip the mouse around and try and aim right at their face or aim at their chest.
+
+34
+00:02:36,400 --> 00:02:41,357
+I sort of let them pass through my vision and I strafe around and I shoot them.
+
+35
+00:02:42,100 --> 00:02:44,117
+That's what you want to start to do as the scout.
+
+36
+00:02:44,500 --> 00:02:49,809
+You want to stop aiming at people and start strafing around to get them into your crosshair.
+
+37
+00:02:50,730 --> 00:02:56,240
+Now this is not a 100% you cannot move the mouse, never move the mouse as the Scout.
+
+38
+00:02:56,360 --> 00:02:58,239
+That's not exactly what I'm trying to say.
+
+39
+00:02:58,320 --> 00:03:11,669
+What I'm trying to say is when you get close to somebody, because as the Scout, of course, you have to get really, really close to do any significant damage, you want to try and stop moving around so much with your hand and actually start moving around with your body.
+
+40
+00:03:12,390 --> 00:03:15,688
+Because as we all know, it doesn't matter where you shoot somebody in this game.
+
+41
+00:03:16,110 --> 00:03:21,239
+You could shoot them in their bottom of their stomach, right up to the top of their torso, right in their face.
+
+42
+00:03:21,760 --> 00:03:24,876
+And as long as you get the pellets on them, it's going to do the same amount of damage.
+
+43
+00:03:25,540 --> 00:03:29,897
+So the moral of this story, I guess, is glide, don't jerk.
+
+44
+00:03:30,540 --> 00:03:30,960
+There you go.
+
+45
+00:03:30,960 --> 00:03:32,888
+That's the tagline for the aiming as the scout.
+
+46
+00:03:33,270 --> 00:03:35,156
+Glide your hand, don't jerk your hand.
+
+47
+00:03:36,200 --> 00:03:59,939
+so next up I want to talk about a certain technique I'm not exactly sure what you would call this but it's the jump over I guess you could call it so essentially what's going to happen is when you see a class that will probably kill you in one second those classes include the soldier the heavy and even the Demoman and sometimes in some cases the pyro as well how you want to deal with these people is you want to do your double jump
+
+48
+00:04:00,620 --> 00:04:25,110
+completely over them turn around and try and get behind them and a lot of times people will be so confused they won't even turn around and if they do turn around you can get two or three planted shots on them that should kill them and sometimes there's a lot of cases where you'll jump over somebody that was shooting at you and they just totally forget about you it's happened to me before as well I've been a heavy or soldier and a scout does this technique where he jumps over you
+
+49
+00:04:25,790 --> 00:04:27,919
+And I'm just like, where the hell did he just go?
+
+50
+00:04:28,180 --> 00:04:30,316
+And you turn around, and by that time, you're shot in the face.
+
+51
+00:04:30,880 --> 00:04:35,336
+It's a great technique, and I suggest you try doing more of it, because it can really confuse people.
+
+52
+00:04:36,360 --> 00:05:02,310
+so the last thing that I want to talk about before this video is over is as a scout never stop moving try and memorize where all the health packs and where the dispensers will be and where all the people will be because if you don't stop moving as a scout you're gonna get in this flow where you can just keep running around in circles killing people over and over again and when you stop once you stop moving as a scout you start to really
+
+53
+00:05:02,930 --> 00:05:05,158
+think about what you're doing and you get out of the zone.
+
+54
+00:05:05,700 --> 00:05:10,256
+So stay as focused as you can when you play and just don't stop moving.
+
+55
+00:05:11,300 --> 00:05:13,555
+So before I go, I just want to say one more thing.
+
+56
+00:05:14,280 --> 00:05:16,775
+It all takes practice, guys, and it all takes patience.
+
+57
+00:05:17,520 --> 00:05:19,477
+I was an awful scout.
+
+58
+00:05:19,800 --> 00:05:22,717
+Like, scout was one of my least played classes when the game first came out.
+
+59
+00:05:23,280 --> 00:05:26,979
+I couldn't do it, I couldn't understand, I have such low health, how am I supposed to do this?
+
+60
+00:05:27,240 --> 00:05:28,011
+This is ridiculous.
+
+61
+00:05:28,660 --> 00:05:29,451
+You just have to play.
+
+62
+00:05:30,100 --> 00:05:36,579
+You just have to play, you just have to get comfortable, and once you do those two things, you will get good no matter what you do.
+
+63
+00:05:36,800 --> 00:05:38,474
+Even if you don't do any of these techniques,
+
+64
+00:05:39,220 --> 00:05:39,946
+you will get good.
+
+65
+00:05:40,510 --> 00:05:42,889
+So just practice and play and just have fun.
+
+66
+00:05:43,050 --> 00:05:44,523
+That's what it's all about, guys.
+
+67
+00:05:45,290 --> 00:05:46,568
+So I will see you guys all soon.
+
+68
+00:05:46,730 --> 00:05:49,500
+Hopefully some of you guys could get some information out of this video.
+
+69
+00:05:49,640 --> 00:05:52,579
+And even if you didn't, you just watched for the fun of it, then thanks for watching.
+
+70
+00:05:52,660 --> 00:05:53,331
+I'll see you all soon.
+
+71
+00:05:53,860 --> 00:05:56,002
+And take care, everybody.

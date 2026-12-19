@@ -1,4 +1,3 @@
 yt_dlp
 whisperx
-ffmpeg-python
 python-dateutil

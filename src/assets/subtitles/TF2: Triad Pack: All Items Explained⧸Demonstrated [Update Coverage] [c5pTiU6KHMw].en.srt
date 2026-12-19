@@ -1,0 +1,435 @@
+1
+00:00:06,950 --> 00:00:09,907
+Hey, what is going on, everybody?
+
+2
+00:00:10,430 --> 00:00:14,889
+Jerma here with the Triad Pack for Team Fortress 2.
+
+3
+00:00:15,230 --> 00:00:18,139
+Now, this was a surprise indeed.
+
+4
+00:00:18,320 --> 00:00:26,619
+We just got the Pyromania update less than a month ago, and they're going to throw four new weapons and items at us, and a bunch of new miscellaneous hats and stuff like that.
+
+5
+00:00:26,980 --> 00:00:29,619
+So this is a total unexpected surprise to me.
+
+6
+00:00:29,760 --> 00:00:31,729
+I actually woke up yesterday.
+
+7
+00:00:31,870 --> 00:00:35,527
+I took a nap, and apparently this all updated during my nap time.
+
+8
+00:00:36,270 --> 00:00:43,010
+And when I woke up, I got over to my computer, saw that Team Fortress was updating, and I thought it was, like, localization files or something like that.
+
+9
+00:00:43,070 --> 00:00:44,549
+I didn't think it was some crazy update.
+
+10
+00:00:44,590 --> 00:00:48,028
+And then I saw the main page and gasped.
+
+11
+00:00:48,470 --> 00:00:51,529
+So, there's a bunch of new stuff, a bunch of cool new items.
+
+12
+00:00:51,610 --> 00:00:55,709
+A couple of them are actually really, really good and really, really fun.
+
+13
+00:00:55,830 --> 00:00:57,977
+And the other two are sort of...
+
+14
+00:00:58,980 --> 00:01:03,077
+gimmick items, and they're not really that useful, but it's still interesting to get them in an update.
+
+15
+00:01:03,740 --> 00:01:08,558
+So let's start with the Scout first of all, because he is first in line, of course, and he got a new secondary.
+
+16
+00:01:09,000 --> 00:01:11,997
+The Flying Guillotine, or Guillotine, however you want to say it.
+
+17
+00:01:12,540 --> 00:01:14,669
+Throw at your enemies to make them bleed.
+
+18
+00:01:14,930 --> 00:01:19,988
+Long-distance hits cause mini-crits, and 100% criticals versus stunned players.
+
+19
+00:01:20,570 --> 00:01:21,768
+No random critical hits.
+
+20
+00:01:21,930 --> 00:01:23,846
+This thing is amazing.
+
+21
+00:01:24,290 --> 00:01:25,848
+This thing is so much fun to use.
+
+22
+00:01:26,010 --> 00:01:30,759
+Using this in conjunction with the Sandman is a massive one-two punch.
+
+23
+00:01:31,220 --> 00:01:34,056
+It does 150 damage when it crits somebody.
+
+24
+00:01:34,680 --> 00:01:41,838
+So if you can stun somebody with the Sandman, whip over to this thing and throw it at them, you are guaranteed to kill half of the classes in this game.
+
+25
+00:01:42,520 --> 00:01:47,169
+It is incredibly powerful, and one thing I will say, I haven't been able to make it mini-crit.
+
+26
+00:01:47,650 --> 00:01:55,568
+I don't know what the range on it is, I don't know how far away you have to be, but it seems like you gotta be really far away for it to actually mini-crit somebody from distance.
+
+27
+00:01:56,390 --> 00:02:05,200
+One more thing to say about this item before I move on to the next one is, this and the rap assassin could actually be pretty cool, you know, two different bleeds going on at the same time.
+
+28
+00:02:05,320 --> 00:02:11,829
+I don't know if one will negate the other, but if they don't, then you could potentially do some pretty goofy stuff with that setup.
+
+29
+00:02:12,750 --> 00:02:14,929
+So, moving on now, let's go to the Pyro.
+
+30
+00:02:15,050 --> 00:02:17,786
+He got one item, the Neon Annihilator.
+
+31
+00:02:18,490 --> 00:02:20,407
+It is a melee unlockable for the Pyro.
+
+32
+00:02:20,810 --> 00:02:27,119
+Very, very cool looking, has a really interesting sound, and it does the Grodd Bortz laser death effect when you kill somebody with it.
+
+33
+00:02:28,000 --> 00:02:34,320
+100% criticals versus wet players, minus 20% slower firing speed, which I believe is actually incorrect.
+
+34
+00:02:34,400 --> 00:02:38,668
+I think it's 20% less damage, and no random critical hits.
+
+35
+00:02:39,810 --> 00:02:44,408
+Now this item might be one of, if not the most situational item in this entire game.
+
+36
+00:02:44,870 --> 00:02:49,198
+Specifically speaking, you have to play on the right map for it to even function.
+
+37
+00:02:50,060 --> 00:02:58,829
+And I know it does crit people that are covered in Mad Milk or Jurati, but that's a very counterintuitive way to look at it, only because, and I'll say one reason, think of the Sun-on-a-Stick.
+
+38
+00:02:59,310 --> 00:03:01,849
+When that came out, everyone was like, oh, this is sort of weird.
+
+39
+00:03:01,950 --> 00:03:08,670
+It takes the Scout out of his element and makes him try to do something, relies on another class, and that's sort of what this does as well.
+
+40
+00:03:08,770 --> 00:03:21,359
+I mean, unless you're playing on Lakeside, or Twofort, like you're seeing here, or something like Well, this weapon is totally reliant on another class to do something for you, and that's very, like I said, counterintuitive.
+
+41
+00:03:22,160 --> 00:03:28,549
+Unless Valve comes up with some type of spray can for the Pyro or something, then this falls very, very flat.
+
+42
+00:03:29,510 --> 00:03:31,309
+Next up on the list is the heavy.
+
+43
+00:03:31,430 --> 00:03:34,607
+He got a brand new minigun, the Hulong Heatmaker.
+
+44
+00:03:35,110 --> 00:03:39,908
+I don't know what it is with valve and the word heatmaker, because this is the second update in a row where they've used this name.
+
+45
+00:03:40,370 --> 00:03:41,625
+But it's a brand new minigun, like I said.
+
+46
+00:03:42,090 --> 00:03:50,219
+Sustains a ring of flames while deployed, and it costs six ammo per second while it is down, spinning down deployed.
+
+47
+00:03:51,140 --> 00:03:54,059
+I can explain this weapon in less than 30 seconds or so.
+
+48
+00:03:54,240 --> 00:03:55,907
+It is an anti-spy weapon, of course.
+
+49
+00:03:56,470 --> 00:04:06,870
+And the problem I have with this weapon is not the fact that it's overpowered or anything like that, but the problem I have is when you get backstabbed by a spy, it is their right to get away.
+
+50
+00:04:06,950 --> 00:04:08,570
+If you get backstabbed, you got backstabbed.
+
+51
+00:04:08,610 --> 00:04:09,499
+That's kind of the way it is.
+
+52
+00:04:09,600 --> 00:04:11,837
+Unless, like, you have the Razorback on or something like that.
+
+53
+00:04:12,220 --> 00:04:20,239
+But with this item, what this essentially is going to do is anytime you backstab a heavy, you are just gonna light on fire and just get instantly killed.
+
+54
+00:04:20,620 --> 00:04:30,069
+I don't think I like that as a balanced decision, and it makes the Heavy, instead of an easier target to kill as the Spy, it makes him almost impossible to kill.
+
+55
+00:04:30,590 --> 00:04:37,269
+Because think about it like this, if you're a Spy and you know a Heavy has that item, are you even gonna try to go near him and backstab him?
+
+56
+00:04:37,770 --> 00:04:41,439
+Probably not, which makes the Heavy that much more invulnerable.
+
+57
+00:04:41,960 --> 00:04:43,899
+Because that was a huge downside for the Heavy.
+
+58
+00:04:44,000 --> 00:04:48,958
+You were very, very slow, very vulnerable to spies, and now it's almost totally negated that.
+
+59
+00:04:49,460 --> 00:04:51,096
+And it's not gonna completely negate it.
+
+60
+00:04:51,480 --> 00:05:03,030
+Sure, there's gonna be spies that are still gonna go for the backstab and then get themselves killed, but in the long run, it's going to make spy a ton more difficult to play, especially because the aura is actually pretty large.
+
+61
+00:05:03,510 --> 00:05:05,518
+It's not just a small cone behind the Heavy.
+
+62
+00:05:06,160 --> 00:05:15,438
+It's a fairly large circle encompassing the entire heavy that's using it, and there can be multiple heavies with this item just spamming this fire ring of death.
+
+63
+00:05:16,480 --> 00:05:23,999
+The downside, though, of course, the chewing the ammo, going through the ammo very fast, it's not that big of a deal, especially because there are so many places to get ammo in this game.
+
+64
+00:05:24,520 --> 00:05:27,096
+Running over weapons or picking up ammo crates, dispensers.
+
+65
+00:05:27,760 --> 00:05:34,969
+So that's not that big of a concern, especially considering that this has the exact same damage and shot stats as the default minigun.
+
+66
+00:05:35,510 --> 00:05:44,229
+I think how you fix this, though, I think the way you fix this and make it so it's not better than the default, instead of 200 maximum ammo, bring that down to 150 with this equipped.
+
+67
+00:05:44,510 --> 00:05:45,010
+I think that...
+
+68
+00:05:45,490 --> 00:05:48,085
+Kind of balances it out and fixes that little problem there.
+
+69
+00:05:48,930 --> 00:05:51,059
+But we could talk about that for hours on end.
+
+70
+00:05:51,180 --> 00:05:52,097
+Let's move on to the spy.
+
+71
+00:05:52,240 --> 00:05:54,436
+The spy finally got a new sapper.
+
+72
+00:05:54,940 --> 00:05:56,996
+When I saw this, I literally threw up.
+
+73
+00:05:57,460 --> 00:06:00,377
+Well, I didn't really throw up, but you know, it's just figure of speech.
+
+74
+00:06:00,880 --> 00:06:03,337
+So, when I saw this, we've been waiting so long for a new sapper.
+
+75
+00:06:03,760 --> 00:06:09,349
+We finally got one, and now it is very, very evident as to why we didn't get one for so long.
+
+76
+00:06:09,970 --> 00:06:11,559
+This is a weird friggin' item.
+
+77
+00:06:13,430 --> 00:06:14,823
+This thing is weird, okay?
+
+78
+00:06:15,590 --> 00:06:22,386
+The Red-Tape Recorder reverses enemy building construction minus 100% sapper damage penalty.
+
+79
+00:06:24,330 --> 00:06:25,979
+Okay, let's talk about what this thing actually really does.
+
+80
+00:06:26,080 --> 00:06:26,952
+This thing is very, very weird.
+
+81
+00:06:27,560 --> 00:06:32,660
+When you place this on any engineer building, it's going to reverse the construction.
+
+82
+00:06:32,780 --> 00:06:38,767
+So if you put this on a level 3 sentry, it's going to go and rewind back down to a level 2, and then back down to a level 1.
+
+83
+00:06:41,890 --> 00:06:44,638
+The same can be said for a teleporter or a dispenser.
+
+84
+00:06:45,280 --> 00:06:49,578
+This thing will probably never kill any of the buildings you put this on, because it's just so slow.
+
+85
+00:06:50,080 --> 00:07:04,059
+What this does do is just really, really annoy engineers, and as engineer being my main in this game, this scares the absolute crap out of me, because if you're seeing this gameplay right here, you're gonna see me put this on a level 3, and it instantly goes down to a level 2.
+
+86
+00:07:04,780 --> 00:07:07,739
+That's like, oh my god, that is so horrible.
+
+87
+00:07:07,820 --> 00:07:10,477
+I can't imagine being that engineer that gets that happen to him.
+
+88
+00:07:10,860 --> 00:07:14,158
+Let's say you go pick up the medal, somebody, oh, spy, I sapped my sentry.
+
+89
+00:07:14,480 --> 00:07:15,509
+Oh, now it's a level one.
+
+90
+00:07:16,780 --> 00:07:17,280
+Like, what?
+
+91
+00:07:17,900 --> 00:07:18,755
+That's crazy.
+
+92
+00:07:19,020 --> 00:07:28,330
+But if you really back up and you look at the big picture, a spy's role is to take out engineer sentry guns, take out key targets like medics, heavies, stuff like that.
+
+93
+00:07:28,430 --> 00:07:29,804
+He's very much a support role.
+
+94
+00:07:30,390 --> 00:07:33,446
+So if he's not going to be destroying your sentry gun,
+
+95
+00:07:34,190 --> 00:07:34,698
+That's a good thing.
+
+96
+00:07:35,430 --> 00:07:42,209
+All this item effectively does is make it so it takes twice as long for your buildings as an engineer to go down with a sapper on them.
+
+97
+00:07:42,590 --> 00:07:44,980
+So what does this really do for a spy?
+
+98
+00:07:45,100 --> 00:07:49,659
+Is this just to troll engineers, or what is the actual meaning of this item?
+
+99
+00:07:49,780 --> 00:07:54,838
+Because if you have a default sapper, you're gonna destroy the buildings in twice as much time.
+
+100
+00:07:55,480 --> 00:08:00,988
+I guess we'll have to wait and see after a couple months where this item stands, if it stands anywhere really at all.
+
+101
+00:08:02,270 --> 00:08:04,409
+So that is going to wrap up the video, guys.
+
+102
+00:08:04,530 --> 00:08:05,850
+Thank you all so much for watching.
+
+103
+00:08:05,870 --> 00:08:06,785
+I really do appreciate it.
+
+104
+00:08:07,070 --> 00:08:08,389
+And go have fun with these new items.
+
+105
+00:08:08,470 --> 00:08:08,970
+They're weird.
+
+106
+00:08:09,210 --> 00:08:09,848
+They're interesting.
+
+107
+00:08:09,930 --> 00:08:11,666
+But that's what we love about Team Fortress, isn't it?
+
+108
+00:08:12,070 --> 00:08:13,849
+So I'll see you guys all soon.
+
+109
+00:08:13,970 --> 00:08:16,019
+And of course, take care, everybody.

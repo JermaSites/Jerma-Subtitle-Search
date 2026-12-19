@@ -1,0 +1,299 @@
+1
+00:00:08,960 --> 00:00:10,187
+Hey, what is going on, everybody?
+
+2
+00:00:10,650 --> 00:00:14,007
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,690 --> 00:00:26,329
+And tonight, I'm gonna be playing as the Shuei with the new and improved Diamondback, which we're going to talk about in this video, and the... one of the knives and the Dead Ringer.
+
+4
+00:00:26,910 --> 00:00:30,166
+So, the... Smithmas 2013 came out a couple days ago.
+
+5
+00:00:30,990 --> 00:00:34,758
+Didn't really give us anything substantially new to the game.
+
+6
+00:00:35,660 --> 00:00:40,397
+Which leads me to my initial question of this video, and you guys can chime in in the comment section if you'd like to.
+
+7
+00:00:41,240 --> 00:00:46,340
+Why did we get the Two Cities update back in November, which added a bunch of stuff to the game?
+
+8
+00:00:46,400 --> 00:00:53,618
+They added, like, glowing weapons, a bunch of new MVM stuff, the killstreaks, like, a lot of stuff was added in that November patch.
+
+9
+00:00:54,260 --> 00:01:02,299
+And I guess I'm just curious as to why they didn't wait the extra couple weeks, or a few weeks, to put all this stuff in a big, major, smiss-miss update.
+
+10
+00:01:02,840 --> 00:01:04,718
+But it's not really that big of a deal.
+
+11
+00:01:04,920 --> 00:01:07,010
+We've gotten a lot of content to this game recently.
+
+12
+00:01:07,090 --> 00:01:08,264
+I'm not complaining really at all.
+
+13
+00:01:08,770 --> 00:01:23,580
+But I guess maybe you could probably say that because of the big CS:GO update that just happened, the big Dota 2 update that just happened, they probably didn't want to kill their servers with like three major content updates to all their games at like the same time.
+
+14
+00:01:24,020 --> 00:01:25,326
+So that makes some sense.
+
+15
+00:01:26,290 --> 00:01:30,680
+But regardless of any of this, they did more of these item changes.
+
+16
+00:01:30,760 --> 00:01:35,918
+We didn't get any new items, but they made a bunch of the other items that are already in the game worth using.
+
+17
+00:01:36,440 --> 00:01:41,389
+First and foremost, we're going to talk about this main one right here, the one that I'm using right now, the Diamondback.
+
+18
+00:01:42,070 --> 00:01:42,860
+The Diamondback...
+
+19
+00:01:43,590 --> 00:01:44,801
+was a piece of shit, okay?
+
+20
+00:01:45,890 --> 00:01:53,420
+It doesn't matter which way you swing it, doesn't matter how you, you know, you step up to the plate and you look at the pitcher, you're gonna strike the fuck out if you have the Diamondback equipped.
+
+21
+00:01:53,540 --> 00:01:54,698
+That's just the way it was.
+
+22
+00:01:54,800 --> 00:01:59,059
+I mean, some people could do well with it, but it was a very situational item.
+
+23
+00:01:59,220 --> 00:02:08,450
+The only way you could really use the old Diamondback is if there was, like, three engineers on the other team that were building a ton of buildings and you could really store up crits with it.
+
+24
+00:02:08,870 --> 00:02:09,370
+Other than that...
+
+25
+00:02:10,250 --> 00:02:14,068
+It was just a minus damage penalty that didn't really do anything for you.
+
+26
+00:02:14,550 --> 00:02:30,460
+But now, now you can not only store crits with this by destroying buildings, whether it's a teleporter or a dispenser or a sentry, if you backstab anybody, if you backstab and kill anyone, you're gonna get a crit stored in this gun.
+
+27
+00:02:31,000 --> 00:02:31,932
+Which means...
+
+28
+00:02:32,580 --> 00:02:40,560
+you can go on a good two or three chain stab, whip around, and do 102 guaranteed damage, as long as your aim is good.
+
+29
+00:02:40,600 --> 00:02:42,255
+We're gonna talk about that.
+
+30
+00:02:42,860 --> 00:02:47,237
+Because, like the Frontier Justice, whenever I store this thing with crits,
+
+31
+00:02:47,920 --> 00:02:52,670
+I kind of go into a mini freakout mode where I don't want to lose the crits.
+
+32
+00:02:52,750 --> 00:02:54,169
+I don't want to miss my shots.
+
+33
+00:02:54,230 --> 00:02:58,380
+So I end up hovering over people and not taking the shots, not trusting my muscle memory.
+
+34
+00:02:58,500 --> 00:02:59,213
+And do I shoot?
+
+35
+00:02:59,600 --> 00:03:00,100
+No, no, wait.
+
+36
+00:03:00,340 --> 00:03:01,034
+Oh, fuck, I missed.
+
+37
+00:03:01,360 --> 00:03:02,037
+Oh, I missed again.
+
+38
+00:03:02,160 --> 00:03:04,557
+Like, I miss a lot of shots with the Frontier Justice.
+
+39
+00:03:04,920 --> 00:03:05,420
+And this...
+
+40
+00:03:06,160 --> 00:03:09,769
+But the difference is the Frontier Justice has more pellets.
+
+41
+00:03:10,310 --> 00:03:15,020
+So it's more reliable that you'll at least do some damage to somebody.
+
+42
+00:03:15,240 --> 00:03:20,789
+Whereas with this, if you miss that little pellet from the revolver, it's a complete wasted crit.
+
+43
+00:03:21,750 --> 00:03:27,029
+So this is definitely a patient man's revolver, because you can't spam it.
+
+44
+00:03:27,390 --> 00:03:44,869
+As much as you want to, like the default revolver, you come out of disguise and you bang, bang, bang, bang, land a few shots, you can't really do that with the Diamondback, because the risk versus the reward is so high, you want to be able to land these shots, and it's not like you can just aim over somebody's head and guaranteed get a crit every time.
+
+45
+00:03:45,350 --> 00:03:46,079
+It's not like that.
+
+46
+00:03:46,950 --> 00:03:48,229
+But I do like what Valve has done with it.
+
+47
+00:03:48,290 --> 00:03:52,529
+I do like the direction they're taking it, trying to make some spy players a little more aggressive.
+
+48
+00:03:52,810 --> 00:03:56,180
+So you don't just kind of kill two people, stab the heavy, and then run away.
+
+49
+00:03:56,340 --> 00:03:59,017
+You can stab the heavy, turn around, and shoot the medic in the chest.
+
+50
+00:03:59,500 --> 00:04:02,895
+Whether you shoot him in the chest, the ass, the foot, the head, you're gonna get 102 damage on him.
+
+51
+00:04:04,020 --> 00:04:06,434
+So you can play a little bit more aggressive and less reserved.
+
+52
+00:04:07,520 --> 00:04:14,069
+And probably the best scenario that I would see using this, and where I think it shines the most, is the sap and stab.
+
+53
+00:04:14,590 --> 00:04:18,468
+Because when you sap and stab an engineer, you're gonna get that first guaranteed crit.
+
+54
+00:04:18,950 --> 00:04:24,069
+And on top of that, once the buildings get destroyed, you're gonna get two or three more crits on top of that.
+
+55
+00:04:24,430 --> 00:04:29,469
+So killing the engineer and anybody around you, whenever you do a sap and stab, it is very dangerous.
+
+56
+00:04:29,850 --> 00:04:40,460
+there's always going to be at least probably a couple people potentially around the dispenser if there's a dispenser nearby, so you at least have a chance to protect yourself instantly, rather than, hold on, I gotta wait, where's my watch?
+
+57
+00:04:40,520 --> 00:04:43,140
+I gotta see if those buildings are destroyed yet so I can get my fucking crits.
+
+58
+00:04:43,200 --> 00:04:46,957
+Like, no, that's, that's, it happens instantly now when you get that one backstab.
+
+59
+00:04:47,700 --> 00:04:48,395
+I think it's a good change.
+
+60
+00:04:48,600 --> 00:04:57,650
+I like the philosophy that Valve is taking recently with these items changes, where they update the items, they make the ones that are already here good, before they put on a bunch of bullshit.
+
+61
+00:04:57,750 --> 00:05:07,089
+You know, like, I've talked about this previously, that I think they're gonna go through most, if not all, of the items that are underused, and I'm sure Valve has statistics.
+
+62
+00:05:07,450 --> 00:05:11,567
+I'm sure there's some guy at Valve that can look at a screen and see, hmm...
+
+63
+00:05:12,410 --> 00:05:18,959
+It looks like the only people equipping the Neon Annihilator are people pretending to be a Pyro Shock.
+
+64
+00:05:20,020 --> 00:05:21,218
+Something's probably wrong with that.
+
+65
+00:05:21,360 --> 00:05:22,359
+We should probably change that.
+
+66
+00:05:22,420 --> 00:05:23,711
+Like, I'm sure this is a screen, a big screen.
+
+67
+00:05:24,720 --> 00:05:30,259
+What I picture is like a Minority Report screen where, like, Gabe Newell is sitting there, like, swinging his fingers around.
+
+68
+00:05:30,660 --> 00:05:39,000
+Like: that needs a little bit of change, that was worth the wait, that was not worth the wait, that needs to be removed, and show me all the mutants, please.
+
+69
+00:05:39,000 --> 00:05:47,920
+And then the mutants all show up on the screen, like in X-Men, because he's got the X-Men cranial thing on his head, he's got, like, the X-Men fucking Professor X, I'm in the thing with the world and the reality- virtual reality.
+
+70
+00:05:48,000 --> 00:05:57,337
+That's what this is all about, that's what the VR headset's all about, is eventually to have Gabe Newell control us all through the fucking Professor X X-Men machine,
+
+71
+00:05:58,720 --> 00:06:00,800
+And if you believe that, then there's something really wrong here.
+
+72
+00:06:00,840 --> 00:06:02,326
+But anyways, guys, that's going to wrap up this video.
+
+73
+00:06:03,190 --> 00:06:04,148
+See you guys all next time.
+
+74
+00:06:04,230 --> 00:06:05,117
+Thank you so much for watching.
+
+75
+00:06:05,580 --> 00:06:07,782
+And of course, take care.

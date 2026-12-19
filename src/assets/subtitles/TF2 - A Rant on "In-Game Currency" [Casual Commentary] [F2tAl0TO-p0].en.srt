@@ -1,0 +1,467 @@
+1
+00:00:07,180 --> 00:00:09,949
+Hey, what is going on, everybody?
+
+2
+00:00:10,330 --> 00:00:13,427
+Jerma here with the Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,070 --> 00:00:16,928
+And tonight, I'm going to be playing as one of the classes.
+
+4
+00:00:17,270 --> 00:00:20,069
+Probably the spy, because I thought I got some good spy gameplay.
+
+5
+00:00:20,210 --> 00:00:21,189
+I think I did.
+
+6
+00:00:21,250 --> 00:00:24,430
+If I didn't, then I'm really sorry, and you may be watching the scout right now.
+
+7
+00:00:24,470 --> 00:00:25,202
+I really have no idea.
+
+8
+00:00:25,690 --> 00:00:26,743
+Anyways, we're going to talk about something.
+
+9
+00:00:27,350 --> 00:00:34,319
+That's been on my mind for the last couple of days, and it's been on my mind because I've been playing a whole lot of iPad games and iPhone games.
+
+10
+00:00:34,760 --> 00:00:42,000
+And I've talked about mobile games and free-to-play models before, but I never really dived into in-game currency.
+
+11
+00:00:42,000 --> 00:00:52,040
+And how there are so many games on the App Store that are so obsessed with in-game currency and paywalling people that I just felt like I had to talk about it.
+
+12
+00:00:52,060 --> 00:00:52,829
+I want to make a video on it.
+
+13
+00:00:53,700 --> 00:00:54,376
+So paywalling.
+
+14
+00:00:54,540 --> 00:00:58,729
+Paywalling is when you take a game or you take a service that is free.
+
+15
+00:00:59,030 --> 00:01:02,247
+It's free to play or it was very cheap to begin with.
+
+16
+00:01:02,710 --> 00:01:06,150
+So some of these games that you find on the mobile store are like 99 cents or they're free.
+
+17
+00:01:06,230 --> 00:01:17,530
+But they offer purchases in the game that are nearly required for you to have an enjoyable experience in the game after the tutorial.
+
+18
+00:01:17,570 --> 00:01:21,190
+Because a lot of these paywalling games, you know, I can smell you.
+
+19
+00:01:21,230 --> 00:01:22,789
+I can see this from a mile away, right?
+
+20
+00:01:22,850 --> 00:01:23,663
+Everyone can see this.
+
+21
+00:01:24,070 --> 00:01:28,369
+When they give you, like, the free currency in the tutorial, they go, oh, here you go.
+
+22
+00:01:28,650 --> 00:01:29,589
+We're going to get you started.
+
+23
+00:01:29,650 --> 00:01:30,705
+Welcome to the tutorial.
+
+24
+00:01:31,030 --> 00:01:33,049
+Here's 2,000 super bucks.
+
+25
+00:01:33,150 --> 00:01:34,689
+And you're like, oh, yeah, super bucks.
+
+26
+00:01:34,790 --> 00:01:36,366
+Oh, sick, yeah, Sunny D, alright.
+
+27
+00:01:36,810 --> 00:01:46,000
+And you end up getting kind of sucked in because the game gives you like this- a small amount of their in-game currency that only seems to get you through the tutorial missions.
+
+28
+00:01:46,000 --> 00:01:50,000
+And then when you're done not in the tutorial anymore, now what the fuck are you gonna do?
+
+29
+00:01:50,000 --> 00:01:55,980
+Oh well, that was a pretty fun tutorial. Now I have to wait like two days before I can make my next building?
+
+30
+00:01:56,000 --> 00:02:05,039
+No no no no no. I'm gonna pay like the 10 bucks, get the gem pack, I'm gonna pay them and then we'll be good to go. That'll be fun. That'll be nice.
+
+31
+00:02:05,740 --> 00:02:15,590
+And when you do that, here's what happens when you do that, though, guys, and this is where these guys make a lot of money, is when you spend $10 on a game on their in-game currency.
+
+32
+00:02:16,070 --> 00:02:22,919
+Let's say you take the $10 pack or the $20 pack, whatever one you happen to buy, if you really enjoy the game, if you want to support it, that's great.
+
+33
+00:02:23,440 --> 00:02:25,947
+But that in-game currency runs out.
+
+34
+00:02:26,870 --> 00:02:28,336
+You're not paying $10 to $20 for the game.
+
+35
+00:02:29,220 --> 00:02:36,049
+You're paying $10 to $20 for a currency that is going to be directly manipulated inside of the game.
+
+36
+00:02:36,770 --> 00:02:38,888
+And when it's gone, it's gone.
+
+37
+00:02:39,150 --> 00:02:43,598
+And you gotta buy more of that currency to keep the game essentially going.
+
+38
+00:02:44,440 --> 00:02:47,379
+Now, not every single developer does this.
+
+39
+00:02:47,460 --> 00:02:54,058
+Not every single mobile developer or every free-to-play kind of pay-to-advance, pay-to-go-ahead game does this.
+
+40
+00:02:54,600 --> 00:02:55,290
+But a lot of them do.
+
+41
+00:02:56,020 --> 00:02:58,400
+And it's kind of ridiculous at this point.
+
+42
+00:02:58,440 --> 00:03:02,180
+We're in this weird state of gaming, especially, like I said, the mobile spectrum.
+
+43
+00:03:02,200 --> 00:03:09,859
+This doesn't really affect a whole lot of console and PC users, but the mobile users, mobile games are fucking insane right now.
+
+44
+00:03:10,280 --> 00:03:11,194
+Look at the Flappy Bird.
+
+45
+00:03:11,560 --> 00:03:12,436
+Look at Flappy Bird.
+
+46
+00:03:12,640 --> 00:03:13,719
+You guys remember Flappy Bird?
+
+47
+00:03:13,760 --> 00:03:16,540
+The guy that made Flappy Bird and he pulled it from the App Store?
+
+48
+00:03:16,580 --> 00:03:28,210
+Because for whatever reasons he had, I know he said he just couldn't take the spotlight, he thought the game was too addicting, he said he was making a bunch of money, like he said a lot of reasons why he pulled it.
+
+49
+00:03:28,630 --> 00:03:35,508
+When he pulled that game, go to the App Store right now and just look at the top free apps.
+
+50
+00:03:36,070 --> 00:03:38,583
+It's all clones of Flappy Bird.
+
+51
+00:03:39,870 --> 00:03:41,365
+Did anyone ever see that coming?
+
+52
+00:03:41,930 --> 00:03:47,668
+I don't think so, but people are still downloading all these clones and they're getting their Flappy Bird fix from other people.
+
+53
+00:03:48,170 --> 00:03:49,825
+And then here comes the next part of this.
+
+54
+00:03:50,370 --> 00:03:51,717
+You got the Candy Crush people.
+
+55
+00:03:52,360 --> 00:03:57,177
+You know how many Candy Crushes and Super Swipes and Juice Cubes and Juice Swipes?
+
+56
+00:03:57,960 --> 00:04:04,729
+There is like a thousand different games that are pretty much the exact same game on the App Store right now.
+
+57
+00:04:05,270 --> 00:04:06,604
+And they're all just clones of each other.
+
+58
+00:04:07,210 --> 00:04:12,507
+And it's getting to a point where there are so many clones of clones of the clones.
+
+59
+00:04:13,270 --> 00:04:15,818
+Nobody can even tell who the fucking real Schwarzenegger is.
+
+60
+00:04:16,440 --> 00:04:17,716
+Who's the real Schwarzenegger?
+
+61
+00:04:18,000 --> 00:04:18,998
+Is it me or is it you?
+
+62
+00:04:19,100 --> 00:04:20,677
+I am the real Schwarzenegger.
+
+63
+00:04:20,920 --> 00:04:21,618
+No, you are.
+
+64
+00:04:21,680 --> 00:04:22,180
+No, you are.
+
+65
+00:04:22,220 --> 00:04:22,858
+I'm the governor.
+
+66
+00:04:22,920 --> 00:04:23,488
+Like, there's...
+
+67
+00:04:24,280 --> 00:04:25,056
+It's out of hand.
+
+68
+00:04:25,280 --> 00:04:32,280
+And when some of these companies like just clone, clone, clone, clone, clone, clone and they make the same fucking product and they charge a bunch of money charge a bunch of money.
+
+69
+00:04:32,280 --> 00:04:33,980
+Here. You want the booster? Here.
+
+70
+00:04:34,000 --> 00:04:42,159
+Oh, you blew up all the candies? Oh what you want another booster? Oh this one- that one makes you go 10000 miles per hour faster like *burp*.
+
+71
+00:04:42,780 --> 00:04:43,813
+And I've done this before.
+
+72
+00:04:44,340 --> 00:04:45,157
+I have done this.
+
+73
+00:04:45,280 --> 00:04:52,378
+I have spent a bunch of money on an app, on a game, and afterwards I just go, son of a bitch, what is this?
+
+74
+00:04:53,100 --> 00:04:54,273
+What am I even paying for?
+
+75
+00:04:54,900 --> 00:05:03,380
+Is this even a game anymore or is it just me dropping coins in a machine just to watch the coins drop down the machine to the bottom where the pit of money is?
+
+76
+00:05:03,480 --> 00:05:04,632
+That's all I was doing.
+
+77
+00:05:05,480 --> 00:05:06,654
+Now, I don't have a problem.
+
+78
+00:05:07,140 --> 00:05:14,350
+I don't have a problem at all with supporting games on the App Store that are either pay for the whole goddamn thing and take it.
+
+79
+00:05:14,710 --> 00:05:16,988
+Oh, this app is $4.99, but you get the whole game.
+
+80
+00:05:17,270 --> 00:05:19,089
+There's no, like, bullshit.
+
+81
+00:05:19,230 --> 00:05:20,726
+Just take it and play it and enjoy it.
+
+82
+00:05:21,090 --> 00:05:21,590
+I love that.
+
+83
+00:05:21,990 --> 00:05:27,240
+I also don't mind people doing free-to-play, freemium-type stuff that doesn't have any walls.
+
+84
+00:05:27,340 --> 00:05:28,460
+There's no paywalling.
+
+85
+00:05:28,480 --> 00:05:33,057
+There's no, you have to wait 12 hours to continue playing unless you want to pay us some money.
+
+86
+00:05:33,880 --> 00:05:43,659
+And to end this video, to wrap this all up and to bring this full circle, we're in an age right now, guys, where demos are considered free games.
+
+87
+00:05:44,360 --> 00:05:44,860
+A demo.
+
+88
+00:05:45,380 --> 00:05:46,269
+A demo is free.
+
+89
+00:05:46,390 --> 00:05:49,048
+Companies used to pan out demos on CDs.
+
+90
+00:05:49,390 --> 00:05:52,508
+Then you'd go into GameStop, or not GameStop, you'd go into Electronics Boutique,
+
+91
+00:05:52,910 --> 00:05:56,889
+And there would be fucking people frisbeeing these discs at you for free shit.
+
+92
+00:05:57,150 --> 00:05:59,619
+There'd be a bunch of demos on this PlayStation disk.
+
+93
+00:06:00,000 --> 00:06:01,759
+There'd be a bunch of cool videos.
+
+94
+00:06:01,900 --> 00:06:03,808
+It was a thing that they did every month.
+
+95
+00:06:04,290 --> 00:06:05,702
+A bunch of magazines would do this.
+
+96
+00:06:06,710 --> 00:06:07,964
+They didn't call them free games.
+
+97
+00:06:08,550 --> 00:06:10,329
+They didn't call them free to play games.
+
+98
+00:06:10,470 --> 00:06:12,807
+They called them demos, because that's what they were.
+
+99
+00:06:13,190 --> 00:06:19,239
+You got like a 10 to 20 minute experience, sometimes a little longer, sometimes a little less, and that was it.
+
+100
+00:06:19,700 --> 00:06:22,217
+And then if you wanted to play the game, you had to go buy it.
+
+101
+00:06:22,700 --> 00:06:25,318
+And that's exactly what's happening right now in the mobile market.
+
+102
+00:06:25,540 --> 00:06:26,987
+They're just not calling them demos.
+
+103
+00:06:27,610 --> 00:06:32,838
+And that semantics, the taking the word demo out of the equation and calling the game free,
+
+104
+00:06:33,820 --> 00:06:34,573
+is marketing.
+
+105
+00:06:35,000 --> 00:06:35,850
+That's just marketing.
+
+106
+00:06:35,890 --> 00:06:44,169
+It's people sitting around trying to figure out a way to get you to install their game and get you to play it, get you to really get addicted to it, and pay a bunch of money.
+
+107
+00:06:44,630 --> 00:06:47,170
+And some of these games are really fun, and that's the problem.
+
+108
+00:06:47,230 --> 00:06:57,579
+Some of these games are really goddamn fun, but the amount of expenses and the amount of times that they try to paywall you in some of these titles far exceeds the value of the actual game.
+
+109
+00:06:58,180 --> 00:07:02,128
+There are people that spend hundreds of dollars in the App Store on some of these titles,
+
+110
+00:07:02,930 --> 00:07:08,717
+when they've already paid for the $5 to $10 flash game that's really on the inside, like, 40 times.
+
+111
+00:07:10,940 --> 00:07:12,738
+But anyways, guys, that's going to wrap up this video.
+
+112
+00:07:12,900 --> 00:07:14,200
+Thank you all so much for watching.
+
+113
+00:07:14,220 --> 00:07:15,040
+Really do appreciate it.
+
+114
+00:07:15,060 --> 00:07:16,359
+Let me know what you think in the comments.
+
+115
+00:07:16,420 --> 00:07:21,910
+If you agree, if you disagree, if you want to egg my fucking house, then let me know, and I'll see you guys all next time.
+
+116
+00:07:22,190 --> 00:07:24,453
+And of course, take care, everybody.
+
+117
+00:07:30,560 --> 00:07:31,060
+Yes.

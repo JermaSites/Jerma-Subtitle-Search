@@ -1,0 +1,491 @@
+1
+00:00:02,030 --> 00:00:03,028
+Hey, what's happening, guys?
+
+2
+00:00:03,150 --> 00:00:06,410
+Jerma here again with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:06,490 --> 00:00:09,027
+But you already knew that, so let's get right into this here.
+
+4
+00:00:09,430 --> 00:00:12,086
+Playing as the Engineer, the new Widowmaker Engineer.
+
+5
+00:00:12,650 --> 00:00:15,147
+First time I really got to sit down with it and really try it out.
+
+6
+00:00:15,570 --> 00:00:20,028
+Gonna give you guys my real impressions rather than my live, crazy, psycho impressions.
+
+7
+00:00:20,610 --> 00:00:23,066
+Playing on defense on Upward right now.
+
+8
+00:00:23,690 --> 00:00:28,418
+And we are using the Widowmaker, obviously, the pistol and the Gunslinger.
+
+9
+00:00:29,440 --> 00:00:32,639
+So real quickly, I want to break down what happened right there in the beginning.
+
+10
+00:00:32,880 --> 00:00:35,854
+If you noticed, when I came out of the spawn, I had 200 metal.
+
+11
+00:00:37,180 --> 00:00:40,737
+I dropped a Mini-Sentry on the ground and just started firing away.
+
+12
+00:00:41,360 --> 00:00:44,647
+I killed three people and got back to 200 metal.
+
+13
+00:00:45,770 --> 00:00:53,588
+What that means is I can drop another sentry down if that one gets destroyed, or I can start to build a dispenser and not have to worry about running around to find ammo.
+
+14
+00:00:54,230 --> 00:01:02,329
+What we used to do as engineers is we'd have the frontier justice or the normal shotgun, and we would be waiting for an opportunity to shoot somebody.
+
+15
+00:01:02,750 --> 00:01:06,199
+With the Frontier Justice, you are waiting for an opportunity to shoot.
+
+16
+00:01:06,740 --> 00:01:13,599
+Rather than just shooting and firing away with a regular shotgun, or with this gun, the Frontier Justice was kind of a wait-and-see attitude.
+
+17
+00:01:13,980 --> 00:01:16,618
+You wanted to get those crits, you wanted to really make sure they really counted.
+
+18
+00:01:16,980 --> 00:01:22,819
+With the Widowmaker, you are not as concerned about holding onto your shots or making your shots count.
+
+19
+00:01:23,140 --> 00:01:30,469
+Because honestly, if you miss, if I miss this gun four times, and then I land one body shot, I'm fine.
+
+20
+00:01:31,170 --> 00:01:35,878
+That one-on-one right there that you just saw with that sniper, I missed six times.
+
+21
+00:01:36,740 --> 00:01:39,036
+I missed him six times and still killed him.
+
+22
+00:01:39,640 --> 00:01:44,389
+So throw away the notion that you have to be a really good shot to use this gun.
+
+23
+00:01:44,930 --> 00:01:46,101
+You really don't have to.
+
+24
+00:01:47,150 --> 00:01:50,388
+So now let me just give you guys a few combat engineer tips.
+
+25
+00:01:50,830 --> 00:01:54,519
+Some things that'll help your team out, especially if there's more than one engineer on the team.
+
+26
+00:01:55,160 --> 00:01:55,951
+See what I'm doing right here.
+
+27
+00:01:56,560 --> 00:02:00,897
+I'm giving this guy my dispenser because I technically don't really need it for anything.
+
+28
+00:02:01,680 --> 00:02:03,618
+I don't have to have a constant supply of metal.
+
+29
+00:02:03,880 --> 00:02:06,170
+I don't need to run back to my dispenser all the time.
+
+30
+00:02:06,250 --> 00:02:09,667
+Because of course I throw away my sentries, I drop them in random places.
+
+31
+00:02:10,350 --> 00:02:15,028
+As a combat engie, your dispenser is pretty much designed to be a heal bot for the rest of the team.
+
+32
+00:02:15,670 --> 00:02:17,637
+and to give the other engineers metal.
+
+33
+00:02:18,360 --> 00:02:29,718
+I can't really think of another reason why you'd ever need a dispenser for any reason if you're doing the mini-century, because the Widowmaker is just a generator of metal, so you can technically just run around in circles and get metal by killing people.
+
+34
+00:02:30,740 --> 00:02:37,099
+Also, another really, really important combat NG tip I want to give you guys is don't worry about your Mini-Sentry.
+
+35
+00:02:37,560 --> 00:02:39,115
+Watch how fast I put it down right here.
+
+36
+00:02:39,620 --> 00:02:42,377
+I'm just getting it in the line of sight of the other players.
+
+37
+00:02:42,800 --> 00:02:45,495
+You don't have to really fiddle with it and, oh, should I put it here?
+
+38
+00:02:46,320 --> 00:02:47,508
+Maybe I should put it over here.
+
+39
+00:02:47,730 --> 00:02:48,849
+Like, you know, don't worry about it.
+
+40
+00:02:48,930 --> 00:02:49,866
+Just drop it somewhere.
+
+41
+00:02:50,070 --> 00:02:50,530
+I'll do it again.
+
+42
+00:02:50,530 --> 00:02:51,030
+Ready?
+
+43
+00:02:51,030 --> 00:02:51,739
+Boing, right here.
+
+44
+00:02:52,670 --> 00:02:53,848
+I know it's gonna get destroyed.
+
+45
+00:02:54,010 --> 00:02:57,068
+Your mini-century is always going to get destroyed.
+
+46
+00:02:57,490 --> 00:03:00,027
+So don't try and hide it somewhere, don't try and fiddle with it.
+
+47
+00:03:00,450 --> 00:03:08,960
+The only reason why I would say to hide it somewhere is if you're on a map that's pretty small, like a King of the Hill map, like Harvest or something, where you can sneak it in a window or something.
+
+48
+00:03:09,400 --> 00:03:12,398
+But on a fairly large map like this, just get it out there.
+
+49
+00:03:12,700 --> 00:03:15,077
+It's a huge map, people will always be running around it.
+
+50
+00:03:15,500 --> 00:03:16,008
+Just get it down.
+
+51
+00:03:16,840 --> 00:03:23,598
+The third and final combat engineer tip I'm going to give you guys in this video is about spies and dealing with your sentry being sapped.
+
+52
+00:03:24,320 --> 00:03:28,206
+Up in the top left corner, my sentry has been sapped and I don't care.
+
+53
+00:03:30,510 --> 00:03:31,704
+Never care about that.
+
+54
+00:03:32,230 --> 00:03:46,329
+If your sentry is getting sapped, your Mini-Sentry, by a spy, just let him have his glory, let him have his fun, because it's not worth going over to whack it two times to take the sapper off, when, like I said before, it's just going to get destroyed anyways.
+
+55
+00:03:46,850 --> 00:03:52,239
+You can give that spy a little tip to the hat and say, alright, you did it, you got my Mini-Sentry, whatever.
+
+56
+00:03:52,980 --> 00:03:53,532
+It doesn't matter.
+
+57
+00:03:53,900 --> 00:04:09,190
+Don't get yourself into trouble, because a lot of times when somebody does that, when a spy does that, he's trying to lure you over to the sentry, try to pull you away from the front lines, try to get you in a position where they can get a backstab on you, or where they can get a revolver kill on you, because they're knowing that you're a combat engineer.
+
+58
+00:04:09,930 --> 00:04:11,986
+I have seen it so many times when I play spy.
+
+59
+00:04:12,490 --> 00:04:15,967
+I'll put a sapper on a Mini-Sentry, and I'll just see in the distance...
+
+60
+00:04:16,530 --> 00:04:19,122
+Oh, me, my sentry, I gotta protect it.
+
+61
+00:04:21,050 --> 00:04:23,058
+And they'll just burp and come back over and puke.
+
+62
+00:04:23,500 --> 00:04:24,535
+And you don't have to do that.
+
+63
+00:04:24,880 --> 00:04:26,799
+There really is no reason to do that.
+
+64
+00:04:26,920 --> 00:04:27,738
+It's a Mini-Sentry.
+
+65
+00:04:27,840 --> 00:04:30,148
+Just let it die and say, you did it, spy.
+
+66
+00:04:30,610 --> 00:04:31,110
+Thanks.
+
+67
+00:04:32,080 --> 00:04:35,359
+So right now I'm just browsing the area, trying to get some damage on people.
+
+68
+00:04:35,540 --> 00:04:47,089
+I don't want to shoot with the Widowmaker from that far away, because the Widowmaker takes 30 metal to shoot, and if you hit someone from that far away, you're only going to get like 3 or 4 metal back, and it's totally 100% not worth it.
+
+69
+00:04:49,030 --> 00:04:53,919
+Getting this dispenser up to level 3 because it's been level 1 for the whole entire match.
+
+70
+00:04:54,340 --> 00:04:55,978
+And I apologize to my team for that.
+
+71
+00:04:56,120 --> 00:04:58,936
+Get it right up next to this building so spam can't take it out.
+
+72
+00:04:59,580 --> 00:05:02,159
+The only concern I have is in the right side of that tunnel.
+
+73
+00:05:02,300 --> 00:05:03,735
+Somebody could just come over there and kill it.
+
+74
+00:05:04,220 --> 00:05:09,950
+Not that worried about it though because we have a full level 3 sentry and a level 3 dispenser right in the room next to me.
+
+75
+00:05:10,150 --> 00:05:11,723
+So not that concerned about it.
+
+76
+00:05:12,550 --> 00:05:15,269
+As I was dead, they ended up killing the sentry in this building.
+
+77
+00:05:15,390 --> 00:05:19,119
+Good thing this dispenser is still here, because this engineer is probably going to need it.
+
+78
+00:05:19,520 --> 00:05:24,678
+Like I said before, it's a perfect spot for him to get it, and he can take as much as he wants, because I don't need it.
+
+79
+00:05:25,220 --> 00:05:27,929
+Dropping a Mini-Sentry over here, trying to get these guys off the cart.
+
+80
+00:05:28,370 --> 00:05:30,849
+They get on the cart, the soldiers on the cart, and the scout.
+
+81
+00:05:30,970 --> 00:05:32,765
+I follow the scout into this room, this is great.
+
+82
+00:05:33,350 --> 00:05:38,839
+And I run out of metal, so I pull out the whip and Gunslinger and I just punch him in his face.
+
+83
+00:05:39,360 --> 00:05:41,996
+He was pulling out the fish, I believe, so that could have been bad.
+
+84
+00:05:42,640 --> 00:05:44,849
+Medic is trying to get on the cart, I get him, dominate him.
+
+85
+00:05:45,070 --> 00:05:46,548
+I don't even know how many people I was dominating.
+
+86
+00:05:46,670 --> 00:05:48,344
+I was dominating at least two or three people.
+
+87
+00:05:49,110 --> 00:05:51,309
+This is where it becomes crunch time, as you all know.
+
+88
+00:05:51,430 --> 00:05:52,768
+Less than two minutes on the clock.
+
+89
+00:05:52,890 --> 00:05:54,566
+We all have been in this situation before.
+
+90
+00:05:54,990 --> 00:05:56,547
+Card is very close to being capped.
+
+91
+00:05:56,790 --> 00:05:57,905
+Less than a few minutes to go.
+
+92
+00:05:58,310 --> 00:05:59,299
+Everybody's nervous.
+
+93
+00:05:59,440 --> 00:06:06,078
+Everyone's nerve-wracking right now because you don't want them to cap it because the clock just goes right back up and we start all over again.
+
+94
+00:06:06,980 --> 00:06:14,549
+At this point in the match, when it becomes this hectic and when it becomes this close, definitely help out your other Engineer that has a big Sentry.
+
+95
+00:06:15,170 --> 00:06:25,290
+It's so important that this gets up to at least level 2, because if they did cap it, if they do cap it, they will not be able to just steamroll right through everyone.
+
+96
+00:06:25,350 --> 00:06:31,329
+There will be a big Sentry here to suppress them, and maybe we can keep it rolling, but I don't even want it to get that far.
+
+97
+00:06:31,490 --> 00:06:32,936
+We want to just end it right now.
+
+98
+00:06:33,800 --> 00:06:37,358
+Get back here behind the enemy lines and this is where it gets pretty interesting.
+
+99
+00:06:37,860 --> 00:06:40,739
+Kill this sniper, I was pretty concerned about getting shot in the face.
+
+100
+00:06:40,860 --> 00:06:42,167
+Get him with a nice couple of shots.
+
+101
+00:06:42,710 --> 00:06:44,886
+Another sniper, a Huntsman sniper goes down too.
+
+102
+00:06:45,470 --> 00:06:47,989
+Then me and this spy go over here and look what's in this room.
+
+103
+00:06:48,070 --> 00:06:50,125
+They had a teleporter here the entire time.
+
+104
+00:06:50,790 --> 00:06:53,420
+I'm not going to shoot it because I don't want to steal the spy's kill.
+
+105
+00:06:53,520 --> 00:06:56,738
+Because I don't like when that happens to me, so I don't like doing it to other people.
+
+106
+00:06:57,180 --> 00:06:59,128
+Kill that scout with a few shots right in his face.
+
+107
+00:06:59,670 --> 00:07:00,908
+This is coming down to the end here.
+
+108
+00:07:01,030 --> 00:07:01,667
+Less than a minute left.
+
+109
+00:07:01,770 --> 00:07:05,907
+Putting a Mini-Sentry in this room to surprise the crap out of people.
+
+110
+00:07:06,630 --> 00:07:13,339
+My dispenser right now is being sapped, and there's obviously nothing I can do about it because I just got shot in my face with the Huntsman.
+
+111
+00:07:14,100 --> 00:07:16,817
+Less than 20 seconds left in the game, and look at the cart!
+
+112
+00:07:17,300 --> 00:07:21,038
+I was just screaming in my head, NO PLEASE!
+
+113
+00:07:21,520 --> 00:07:26,118
+So I just get on the cart, do anything I can, I don't care if I die, I'm just going under to stop this cap.
+
+114
+00:07:26,620 --> 00:07:29,968
+And this is the end right here, I push the Scout off, he accidentally falls.
+
+115
+00:07:30,610 --> 00:07:32,905
+And that's going to be the end of the gameplay, guys.
+
+116
+00:07:33,770 --> 00:07:35,850
+I never have said this before, but I want to say it.
+
+117
+00:07:35,890 --> 00:07:36,926
+I've never shouted this out.
+
+118
+00:07:37,150 --> 00:07:41,248
+I have a Facebook now, an official Jerma985 Facebook.
+
+119
+00:07:41,830 --> 00:07:42,769
+No one really knows about it.
+
+120
+00:07:42,830 --> 00:07:44,986
+There's only like 30 or 40 people that even know.
+
+121
+00:07:45,550 --> 00:07:46,427
+So go check it out.
+
+122
+00:07:46,590 --> 00:07:48,465
+The link will be in the description for my Facebook.
+
+123
+00:07:49,050 --> 00:07:52,162
+I will see you all next time, and take care, everybody.

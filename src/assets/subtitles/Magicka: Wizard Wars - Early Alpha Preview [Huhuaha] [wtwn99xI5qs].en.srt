@@ -1,0 +1,415 @@
+1
+00:00:08,950 --> 00:00:10,046
+Hey, what is going on, everybody?
+
+2
+00:00:10,330 --> 00:00:13,787
+Jerma here with some Magicka Wizard Wars.
+
+3
+00:00:14,370 --> 00:00:17,030
+Now, if you're confused by this, that's perfectly fine.
+
+4
+00:00:17,090 --> 00:00:17,922
+This game isn't out.
+
+5
+00:00:18,430 --> 00:00:20,128
+It's not gonna be out for a long time.
+
+6
+00:00:20,290 --> 00:00:23,050
+This is a pre-alpha of this game.
+
+7
+00:00:23,110 --> 00:00:25,849
+It's the game that I got to play when I went to San Francisco.
+
+8
+00:00:25,950 --> 00:00:31,069
+I brought a thumb drive, they allowed us to record it, and they said, if you want to make a video, then go for it.
+
+9
+00:00:31,350 --> 00:00:35,598
+You can talk about whatever you want, just don't talk about, like, the game's development, because it's sacred.
+
+10
+00:00:36,620 --> 00:00:37,355
+No, they didn't say that.
+
+11
+00:00:37,580 --> 00:00:38,397
+But this game's really cool.
+
+12
+00:00:38,520 --> 00:00:40,397
+It's kind of a sequel.
+
+13
+00:00:40,740 --> 00:00:44,728
+Well, not really the sequel to Magicka, but it's an offshoot from Magicka.
+
+14
+00:00:45,650 --> 00:00:51,430
+And something you're very, very easily going to notice with this footage is this is not a single-player game.
+
+15
+00:00:51,510 --> 00:00:53,840
+This has nothing to do with single-player.
+
+16
+00:00:53,920 --> 00:00:55,495
+There's no campaign.
+
+17
+00:00:56,020 --> 00:00:57,736
+There's no storyline.
+
+18
+00:00:58,140 --> 00:01:02,478
+All there is is just competitive multiplayer arena PvP.
+
+19
+00:01:03,020 --> 00:01:04,334
+That's the whole point of this game.
+
+20
+00:01:04,900 --> 00:01:08,469
+Everything that you know about Magicka is kind of still here.
+
+21
+00:01:08,930 --> 00:01:10,706
+The spell combinations are still here.
+
+22
+00:01:11,130 --> 00:01:15,067
+The messing around trying to find cool little spells to do, that's still there.
+
+23
+00:01:15,810 --> 00:01:20,470
+But the guys at Paradox wanted to really flesh out a true multiplayer experience.
+
+24
+00:01:20,470 --> 00:01:26,580
+Because a lot of us know the multiplayer in the original Magicka was kind of technically broken.
+
+25
+00:01:26,620 --> 00:01:28,097
+There was a lot of problems with it.
+
+26
+00:01:28,380 --> 00:01:29,359
+There was disconnecting.
+
+27
+00:01:29,420 --> 00:01:30,757
+There was all kinds of issues with it.
+
+28
+00:01:31,000 --> 00:01:31,657
+It was still fun.
+
+29
+00:01:31,780 --> 00:01:35,389
+Once you got people into a game and you got through the technical issues, it was a lot of fun.
+
+30
+00:01:35,910 --> 00:01:40,659
+This game is from the ground up a multiplayer game, and that's something they're very, very highly stressing.
+
+31
+00:01:41,080 --> 00:01:47,019
+They want nothing to do with single player, they just want you to go into game with a bunch of your friends and murder each other as wizards.
+
+32
+00:01:47,380 --> 00:01:47,995
+Now that's awesome.
+
+33
+00:01:48,200 --> 00:01:49,366
+How is that not cool?
+
+34
+00:01:50,250 --> 00:01:53,486
+Because from personal experience, when I played in the multiplayer in Magicka 1,
+
+35
+00:01:54,390 --> 00:01:56,368
+Killing your friends was one of the funnest things you could do.
+
+36
+00:01:56,650 --> 00:01:59,940
+Just trolling your buddy and hitting him with, like, a lightning strike and having him explode.
+
+37
+00:02:00,020 --> 00:02:02,198
+Like, that was the best part of that game.
+
+38
+00:02:02,380 --> 00:02:05,979
+And they took it and made this offshoot game with that.
+
+39
+00:02:06,240 --> 00:02:07,418
+It's all about just killing each other.
+
+40
+00:02:07,520 --> 00:02:09,679
+And friendly fire is still here.
+
+41
+00:02:09,820 --> 00:02:15,109
+Like, you can kill your teammates, so you have to be pretty careful and you have to be very coordinated with what you're doing.
+
+42
+00:02:15,970 --> 00:02:18,510
+which kind of leads me to how this game is played.
+
+43
+00:02:18,550 --> 00:02:29,140
+And I'm not gonna go into the basics of Magicka, because I'm assuming if you've seen this video and you're interested in this video, then you kind of already know what Magicka is, but just for very, very briefly, I'll explain it.
+
+44
+00:02:29,500 --> 00:02:31,399
+On the bottom of the screen, there are eight spells.
+
+45
+00:02:31,480 --> 00:02:35,899
+They correspond to Q-W-E-R-A-S-D-F on the keyboard.
+
+46
+00:02:36,180 --> 00:02:43,449
+This game is not gonna be up for any consoles, it's kind of impossible for it to be on consoles because of this item combination, well, spell combinations.
+
+47
+00:02:43,830 --> 00:02:46,190
+And you can combine any spell, and they do different things.
+
+48
+00:02:46,210 --> 00:02:49,430
+If you combine water and beam, you're gonna shoot a water beam.
+
+49
+00:02:49,470 --> 00:02:53,460
+If you combine electricity and fire, you're gonna shoot, like, electro fire.
+
+50
+00:02:53,560 --> 00:02:57,778
+You can combine up to three spells for various different effects.
+
+51
+00:02:58,260 --> 00:03:06,749
+that's all I'm going to say about the basics of magicka and this game because that's how you play the game but I'm going to go into the team coordination here and how this is actually working
+
+52
+00:03:07,870 --> 00:03:13,809
+A lot of people at first glance, and me included, thought this game was a MOBA with lanes.
+
+53
+00:03:14,250 --> 00:03:21,419
+I thought they were going to be creep lanes, I thought it was going to be just like something like League of Legends, or Dota 2, or I thought it was going to be another one of those games.
+
+54
+00:03:22,020 --> 00:03:23,777
+It is not that.
+
+55
+00:03:24,040 --> 00:03:31,380
+If that's your predisposition, if you think that that's what this game is, get that out of your head right now, because it's completely different.
+
+56
+00:03:31,540 --> 00:03:39,390
+This game can really be described as just a deathmatch, just an arena deathmatch where you capture points to win the game.
+
+57
+00:03:39,430 --> 00:03:40,629
+And that's really what this is.
+
+58
+00:03:40,670 --> 00:03:41,785
+That's all they're going for.
+
+59
+00:03:42,190 --> 00:03:47,099
+They don't really have any plans as of yet, I don't think, to turn this into like League of Legends.
+
+60
+00:03:47,800 --> 00:03:49,146
+That's not what this is going to be.
+
+61
+00:03:50,150 --> 00:04:04,140
+The way that Paradox described this game when we were in San Francisco is sort of like a team fighting game, along the lines of stuff even like Street Fighter and like Marvel vs. Capcom, but a very team-based, you all control one character.
+
+62
+00:04:04,440 --> 00:04:10,449
+And the reason why they brought that up is because if you look at the bar in the bottom of the screen, there is a spell bar down there.
+
+63
+00:04:10,810 --> 00:04:16,010
+Now, I can only use 1, 2, 3, or 4 if that bar is filled up.
+
+64
+00:04:16,050 --> 00:04:18,570
+And you fill up that bar by doing certain things.
+
+65
+00:04:18,630 --> 00:04:20,789
+By attacking people, by capturing points.
+
+66
+00:04:20,850 --> 00:04:24,019
+But that bar will fill the more stuff that you do.
+
+67
+00:04:24,520 --> 00:04:26,155
+Just like in a game like Street Fighter.
+
+68
+00:04:26,740 --> 00:04:27,240
+And...
+
+69
+00:04:27,400 --> 00:04:33,119
+If I use my one ability, it's going to take one quadrant of that four quadrant bar.
+
+70
+00:04:33,540 --> 00:04:38,400
+If I use my number four, which is a meteor storm, it's going to take the whole damn bar.
+
+71
+00:04:38,520 --> 00:04:45,999
+So they're trying to do this, they're trying to balance this in a way where you have to be very selective on how you use those abilities.
+
+72
+00:04:46,520 --> 00:04:49,479
+And those abilities can be swapped out.
+
+73
+00:04:49,560 --> 00:04:53,798
+They plan on having a ton of different abilities you can put down on that hotbar.
+
+74
+00:04:54,160 --> 00:04:55,529
+So I'm very excited about that.
+
+75
+00:04:55,630 --> 00:05:00,087
+I can't wait to see how many different combinations there'll be, what the meta is going to be.
+
+76
+00:05:00,750 --> 00:05:02,449
+Will there even be a meta with that?
+
+77
+00:05:02,570 --> 00:05:02,990
+I don't know.
+
+78
+00:05:02,990 --> 00:05:05,604
+I'm sure there will, but it'll be fun to watch it happen.
+
+79
+00:05:06,650 --> 00:05:13,419
+And to sort of stay on that same type of topic, there is going to be a fully fleshed out item system in this game.
+
+80
+00:05:13,800 --> 00:05:24,960
+There's going to be different robes, there's going to be different staffs, there's going to be different melee weapons, there's going to be a lot of things you can unlock and equip that will change the properties of some of your spells.
+
+81
+00:05:25,020 --> 00:05:27,060
+So you can build different characters.
+
+82
+00:05:27,100 --> 00:05:30,490
+Let's say you want to build... I want to do like a shitload of lightning damage.
+
+83
+00:05:30,650 --> 00:05:34,950
+Oh, I can build this staff, I can put on this melee weapon, and it'll increase my lightning damage.
+
+84
+00:05:34,990 --> 00:05:35,490
+But it might...
+
+85
+00:05:35,870 --> 00:05:37,669
+decrease your shield capacity.
+
+86
+00:05:37,730 --> 00:05:40,066
+It might make your frost damage be terrible.
+
+87
+00:05:40,630 --> 00:05:42,140
+That's how they're going to balance the game.
+
+88
+00:05:42,160 --> 00:05:43,479
+And I'm very interested to see this.
+
+89
+00:05:43,560 --> 00:05:49,649
+Like I said previously, I want to see the crazy combinations that people will come up with when this game is released.
+
+90
+00:05:50,570 --> 00:05:50,770
+And it's
+
+91
+00:05:50,730 --> 00:05:59,290
+Speaking of releases, the game does not have a release date yet because it's a very early build in the alpha, but you can sign up for the alpha.
+
+92
+00:05:59,330 --> 00:06:00,808
+There's going to be a link in the description.
+
+93
+00:06:00,930 --> 00:06:05,380
+If you are interested in Magicka Wizard Wars, you can click that link and sign up for the alpha.
+
+94
+00:06:05,520 --> 00:06:09,380
+Maybe you'll get in, maybe you won't, but you can still sign up there and hopefully you get there.
+
+95
+00:06:09,380 --> 00:06:13,729
+picked, and the game is going to be completely free to play when it is released.
+
+96
+00:06:14,250 --> 00:06:17,628
+You're not going to have to spend one cent in this game if you don't want to.
+
+97
+00:06:18,030 --> 00:06:19,744
+There will be microtransactions.
+
+98
+00:06:20,410 --> 00:06:29,080
+None of us are really entirely sure what those are going to be yet, but Paradox explicitly stated they do not want this game to be pay to win, so expect something fair.
+
+99
+00:06:29,280 --> 00:06:31,373
+I'm not sure what it is because we really don't know.
+
+100
+00:06:32,520 --> 00:06:34,089
+But that's gonna wrap up the video, guys.
+
+101
+00:06:34,250 --> 00:06:36,548
+Again, if you like what you see, go ahead and sign up for the alpha.
+
+102
+00:06:36,870 --> 00:06:38,747
+Hopefully you get in, I'm rooting for you, baby.
+
+103
+00:06:39,070 --> 00:06:40,360
+And that's gonna end the video, guys.
+
+104
+00:06:40,420 --> 00:06:43,544
+So I'll see you guys all next time, and take care, everybody.

@@ -1,0 +1,327 @@
+1
+00:00:08,590 --> 00:00:09,825
+Hey, what is going on everybody?
+
+2
+00:00:10,210 --> 00:00:12,989
+Jerma here with kind of a different commentary today.
+
+3
+00:00:13,090 --> 00:00:16,190
+This is going to be over, I'm not really sure what gameplay is going to be in the background.
+
+4
+00:00:16,230 --> 00:00:22,239
+I'm actually talking into a black screen right now, so I'm not really sure what's going to be there, but there will be a gameplay there.
+
+5
+00:00:22,680 --> 00:00:26,598
+Whatever loadout I'm using, whatever game it happens to be, that's what I'm doing.
+
+6
+00:00:27,100 --> 00:00:35,039
+But this video is going to talk about something that I've been thinking about lately, and it's a discussion video, so please chime in in the comment section if you have anything to add to this.
+
+7
+00:00:35,520 --> 00:00:48,589
+And it's about the gaming industry plateauing, and how graphics engines and gaming in general is kind of at that area where there's not a whole lot else left to do, there's not a whole lot else left to innovate on.
+
+8
+00:00:49,630 --> 00:00:53,210
+And we're going to talk about some points, some counterpoints as well, to argue this fact.
+
+9
+00:00:53,270 --> 00:00:56,689
+I'm going to play devil's advocate to myself in a small regard.
+
+10
+00:00:56,870 --> 00:01:01,239
+But first of all, let's bring up the fact that gaming... Let's talk about graphics engines first.
+
+11
+00:01:01,680 --> 00:01:06,958
+So the graphics engines of yesteryear, going back to like Super Nintendo and regular Nintendo...
+
+12
+00:01:07,640 --> 00:01:09,489
+Or even if you keep going back to Atari.
+
+13
+00:01:09,650 --> 00:01:10,667
+I guess we'll start at Atari.
+
+14
+00:01:10,870 --> 00:01:11,370
+Atari.
+
+15
+00:01:11,550 --> 00:01:12,343
+So you had Atari.
+
+16
+00:01:12,790 --> 00:01:14,970
+Very, very basic graphics engine.
+
+17
+00:01:15,030 --> 00:01:16,559
+I don't know if you can even call it that.
+
+18
+00:01:16,820 --> 00:01:19,978
+There's like two blips on a screen for most of the Atari games.
+
+19
+00:01:20,400 --> 00:01:22,616
+And then you went from Atari to regular Nintendo.
+
+20
+00:01:23,200 --> 00:01:29,830
+Regular Nintendo had 8-bit graphics and the change from the Atari to the NES was huge.
+
+21
+00:01:30,150 --> 00:01:31,568
+It was astronomical.
+
+22
+00:01:31,690 --> 00:01:35,028
+People had never seen anything like that before ever in their entire lives.
+
+23
+00:01:35,450 --> 00:01:38,187
+And the same can be said from the NES to the Super Nintendo.
+
+24
+00:01:38,610 --> 00:01:41,649
+The Super Nintendo was miles ahead in technology.
+
+25
+00:01:41,730 --> 00:01:42,944
+Same thing for the SEGA Genesis.
+
+26
+00:01:43,470 --> 00:01:47,179
+And it seems that we can keep going generation to generation here.
+
+27
+00:01:47,520 --> 00:01:55,059
+You move on to the Nintendo 64, you move on to, like, SEGA CD, and then you got the Dreamcast, PlayStation 1, PlayStation 2, and then PS3.
+
+28
+00:01:55,620 --> 00:02:04,188
+Everything, every generational jump has been an astronomical change until you got to the PS3 and the 360.
+
+29
+00:02:07,030 --> 00:02:16,269
+When these two systems were being talked about, when the 360 came out first, when the 360 showed its first screenshots and showed its first gameplay demos and stuff, I was kind of let down.
+
+30
+00:02:16,890 --> 00:02:27,420
+Maybe that's because I'm a child of the 80s and I saw this whole revolution of video games, but the Xbox to the Xbox 360, it was a jump, but it was such a tiny jump.
+
+31
+00:02:27,900 --> 00:02:30,957
+It was like a little dude jumping over like a friggin' candlestick.
+
+32
+00:02:31,400 --> 00:02:32,055
+What's the guy's name?
+
+33
+00:02:32,260 --> 00:02:33,433
+Come on, come on, what's the guy's name?
+
+34
+00:02:34,060 --> 00:02:38,396
+Jack be nimble, Jack be quick, Jack jumped over the Xbox to the Xbox 360.
+
+35
+00:02:39,560 --> 00:02:40,309
+That's how I felt.
+
+36
+00:02:41,180 --> 00:02:44,557
+Textures looked kind of the same, modeling looked kind of the same.
+
+37
+00:02:45,100 --> 00:02:49,837
+It was in the same realm of graphics quality as the regular Xbox.
+
+38
+00:02:50,520 --> 00:02:57,099
+Now that they're talking about the Xbox 720 and the PS4, are we gonna see a huge jump?
+
+39
+00:02:57,400 --> 00:03:07,819
+Because guys, you gotta remember, it's been like 10 years since we've seen anything really, really innovatively huge, like graphics engine-wise, in the last 10 years.
+
+40
+00:03:08,240 --> 00:03:09,412
+That's a long time.
+
+41
+00:03:10,140 --> 00:03:20,689
+Especially considering the fact that from the Atari to the Nintendo 64 was like, holy crap, you're like blowing up a nuclear bomb in changes to graphics quality.
+
+42
+00:03:21,650 --> 00:03:25,319
+And moving on to the next point here about not just the graphics quality,
+
+43
+00:03:25,900 --> 00:03:27,799
+Games in general are starting to plateau.
+
+44
+00:03:27,880 --> 00:03:30,978
+We're starting to see the same storylines rehash themselves.
+
+45
+00:03:31,340 --> 00:03:34,330
+We're starting to see way too huge sequel numbers.
+
+46
+00:03:34,390 --> 00:03:35,721
+What are we on, Final Fantasy 75 now?
+
+47
+00:03:36,790 --> 00:03:42,119
+Like, how far are things gonna go before we see a really big innovation change in this industry?
+
+48
+00:03:42,640 --> 00:03:43,734
+And I think it's happening.
+
+49
+00:03:44,240 --> 00:03:45,534
+I really think it's happening, guys.
+
+50
+00:03:46,060 --> 00:04:08,659
+at a much smaller level I think it's happening at the indie level at the independent level because all these huge studios they don't need to innovate anymore they have all their franchises they have all their ideas and they have all their things locked down but it's the little developers the little independent developers that have to strive to create amazing content otherwise they're gonna die they're gonna die off
+
+51
+00:04:09,620 --> 00:04:17,529
+I mean, how is Joe Schmo gonna be able to make a indie platformer or an indie shooting game in his living room and be able to compete with Call of Duty or Battlefield?
+
+52
+00:04:18,010 --> 00:04:22,779
+It's just impossible unless what you're making is a crazy, cool, new idea.
+
+53
+00:04:23,280 --> 00:04:28,318
+And that's one of the reasons why I love Edmund McMillan so much, is because he's an independent developer,
+
+54
+00:04:28,760 --> 00:04:30,639
+That just does such wacky stuff.
+
+55
+00:04:30,700 --> 00:04:33,109
+He's always creating these new crazy things.
+
+56
+00:04:33,530 --> 00:04:44,140
+We got The Binding of Isaac from him, Super Meat Boy, GISH, and he's working on a new title right now called Mugenics, which I cannot friggin' wait for that game to come out, guys, because it's going to be so cool.
+
+57
+00:04:44,180 --> 00:04:44,933
+It's going to be insane.
+
+58
+00:04:45,320 --> 00:04:46,092
+I can't wait to play it.
+
+59
+00:04:46,640 --> 00:04:49,238
+But enough of smoking this guy's ass.
+
+60
+00:04:49,600 --> 00:04:49,880
+What?
+
+61
+00:04:49,880 --> 00:04:50,931
+Smoking this guy's ass?
+
+62
+00:04:51,720 --> 00:04:53,620
+What am I going to roll up his ass and smoke it?
+
+63
+00:04:53,660 --> 00:04:54,506
+What am I talking about?
+
+64
+00:04:55,190 --> 00:04:57,369
+Tooting his horn is what I meant to say.
+
+65
+00:04:57,470 --> 00:04:58,257
+What?
+
+66
+00:04:59,730 --> 00:05:07,710
+Anyways, without stuff like that, without people like independent developers like Edmund McMillan, the industry really might plateau.
+
+67
+00:05:07,830 --> 00:05:09,337
+It really might start to stagnant.
+
+68
+00:05:10,100 --> 00:05:11,519
+But that's where you guys come in.
+
+69
+00:05:11,620 --> 00:05:13,417
+I'd love to hear what you have to say about this topic.
+
+70
+00:05:13,760 --> 00:05:15,169
+Put it in the comment section below.
+
+71
+00:05:15,350 --> 00:05:16,269
+Get a discussion going.
+
+72
+00:05:16,330 --> 00:05:22,030
+Let's talk about the industry plateauing and if indie games can save us all.
+
+73
+00:05:22,110 --> 00:05:26,139
+I guess that's the real meat potatoes point of this entire video.
+
+74
+00:05:26,660 --> 00:05:28,099
+So thank you everybody so much for watching.
+
+75
+00:05:28,180 --> 00:05:29,051
+That's going to wrap it up here.
+
+76
+00:05:29,720 --> 00:05:31,896
+Whatever game I happen to be playing, I hope I won.
+
+77
+00:05:32,380 --> 00:05:32,880
+I don't know.
+
+78
+00:05:33,860 --> 00:05:36,210
+The gameplay is not recorded yet, but I wanted to get this down.
+
+79
+00:05:36,310 --> 00:05:39,827
+I wanted to get this commentary done because I wanted to talk about it really badly.
+
+80
+00:05:40,350 --> 00:05:41,889
+So thank you again, everyone, for watching.
+
+81
+00:05:41,990 --> 00:05:42,676
+I'll see you all soon.
+
+82
+00:05:43,160 --> 00:05:45,183
+And of course, take care, everybody.

@@ -1,0 +1,271 @@
+1
+00:00:08,840 --> 00:00:10,127
+Hey, what is going on everybody?
+
+2
+00:00:10,570 --> 00:00:13,388
+Jerma here with a gameplay commentary.
+
+3
+00:00:13,790 --> 00:00:15,289
+Don't know exactly what's going to be in the background.
+
+4
+00:00:15,330 --> 00:00:23,469
+This is going to be another one of my podcast-y styled type of videos where there's just something random in the background, something to sit there for you to look at while I talk about some things.
+
+5
+00:00:23,950 --> 00:00:26,186
+And we do have something to talk about today.
+
+6
+00:00:26,810 --> 00:00:28,235
+It's going to cover bad games.
+
+7
+00:00:29,900 --> 00:00:41,418
+and not just bad games we're also going to cover bad company decisions whether it be marketing or their infrastructure techniques or release schedules just bad decisions in general in the gaming world
+
+8
+00:00:42,420 --> 00:00:43,939
+So let's add a few ground rules here.
+
+9
+00:00:44,040 --> 00:00:51,990
+When I'm talking about bad games, I do not mean your brother or your friend saying, oh, you know, that game Ice Climbers in like the 80s, I hated that frigging game.
+
+10
+00:00:52,030 --> 00:00:52,642
+That game sucked.
+
+11
+00:00:53,030 --> 00:01:06,050
+I'm talking, no, I'm talking mostly about large quantities of people, large quantities of publications destroying a game, saying that it was a complete atrocity, completely awful game, and it was not even worth playing.
+
+12
+00:01:06,110 --> 00:01:10,038
+These are games that get like less than five on the 10 point scale rating.
+
+13
+00:01:10,900 --> 00:01:22,019
+So with that kind of set as a ground rule, let's bring up a couple of releases in the last year or two that have been really, really high-budget releases, high-touted games that got this type of bad rating.
+
+14
+00:01:22,640 --> 00:01:30,949
+I guess the most recent one you can think of, it just actually came out like this month, Colonial Marines, made by Gearbox Software.
+
+15
+00:01:31,510 --> 00:01:44,700
+This game was panned across the board, which is very, very odd because Gearbox and other guys responsible for Borderlands and Borderlands 2, which are fantastic games, awesome, awesome releases, but I don't know where it went wrong with Colonial Marines.
+
+16
+00:01:44,780 --> 00:01:49,709
+I'm not sure why it turned out to be kind of a bad game and sort of lackluster in all the different regards.
+
+17
+00:01:50,430 --> 00:02:01,599
+But it did happen, and one has to really wonder, the investors and the sales that's probably going to be going down from this bad release, what's going to happen to Gearbox now that this has been a thing?
+
+18
+00:02:02,220 --> 00:02:08,038
+And this is where I want to take the discussion forward here and talk about bad games and the future of bad games and the future of companies.
+
+19
+00:02:08,720 --> 00:02:09,892
+Gaming is changing.
+
+20
+00:02:10,720 --> 00:02:12,937
+You can't make a bad game anymore.
+
+21
+00:02:13,380 --> 00:02:22,450
+You used to be able to make a bad game, and it would still sell, but at least in recent years, in the last like five or six years or so, you can't do that anymore.
+
+22
+00:02:22,790 --> 00:02:27,399
+There's so many people like myself and like a lot of other people on YouTube making videos about content.
+
+23
+00:02:27,780 --> 00:02:29,140
+Are they gonna tell you don't buy that game?
+
+24
+00:02:29,140 --> 00:02:30,259
+Are they gonna tell you buy that game?
+
+25
+00:02:30,300 --> 00:02:34,560
+There's so many reviewing websites that tell you stay away from this game.
+
+26
+00:02:34,620 --> 00:02:40,968
+There's so many places where you can get information now that you can't just sloppily put together a bad game and expect it to do well.
+
+27
+00:02:42,330 --> 00:02:42,921
+On the surface,
+
+28
+00:02:43,410 --> 00:02:59,389
+This is a very good thing, because obviously, if you spend $60 on a game, which is a lot of money, it's almost $100 to buy a new game now, at least on consoles, so if you're going to spend that kind of money, you expect to get an experience that, let's face it, is at least not like a piece of absolute crap.
+
+29
+00:03:00,090 --> 00:03:07,540
+Now don't get me wrong here, I have played and recommended games that have been, let's say, lackluster in the review department.
+
+30
+00:03:07,620 --> 00:03:13,509
+I know a couple games that I've played recently have been very, very low scoring games, but they're also very cheap too.
+
+31
+00:03:13,990 --> 00:03:21,679
+And I think that correlates, there's a difference there between spending 10 bucks on a game rather than 60 bucks on a game and potentially being disappointed.
+
+32
+00:03:22,340 --> 00:03:33,100
+But regardless of that, these companies that are not going to be making money off of you, and they had a $50 million budget or something like that, they're going to lose a lot of money, and they may in fact go under.
+
+33
+00:03:33,200 --> 00:03:49,890
+We have seen so many companies recently start to do a complete nosedive because of poor sales, bad marketing decisions, bad gaming decisions, and they end up crashing and burning very, very violently, most notably THQ.
+
+34
+00:03:50,290 --> 00:03:50,790
+Those guys...
+
+35
+00:03:51,270 --> 00:03:52,347
+don't even exist anymore.
+
+36
+00:03:52,510 --> 00:03:55,848
+All their IPS are being bought up by other companies, and they're gone.
+
+37
+00:03:56,230 --> 00:04:01,148
+THQ was... I used to love that company way back in the day when they made the wrestling games.
+
+38
+00:04:01,610 --> 00:04:05,839
+Not the new wrestling games, the ones like WCW Revenge, No Mercy.
+
+39
+00:04:06,300 --> 00:04:08,255
+I was a huge fan of those games in that series.
+
+40
+00:04:08,920 --> 00:04:34,879
+thq is gone they're they are completely gone and how crazy is that to say they would a major gaming company a major huge development studios it's insane and to know that that's capable of happening these days how who's going to be left when it's all said and done all these people making these kind of mediocre type games he's not so good not so bad maybe they suck maybe they don't but they don't sell well or the decisions were bad when they were released
+
+41
+00:04:36,100 --> 00:04:40,159
+Is it just gonna be like EA and Valve or EA and Blizzard or something that are left?
+
+42
+00:04:40,440 --> 00:04:44,839
+Are they gonna gobble up all these studios, all these independent studios, all these major studios?
+
+43
+00:04:45,180 --> 00:04:47,548
+We're gonna see like a conglomerate in the future maybe?
+
+44
+00:04:48,150 --> 00:04:49,723
+Take a look at Nintendo.
+
+45
+00:04:50,490 --> 00:04:57,709
+Nintendo is on the brink of a complete sales disaster with the Wii U in January.
+
+46
+00:04:58,070 --> 00:05:01,668
+This is a statistic that is actually very shocking and I could not believe it when I heard it.
+
+47
+00:05:02,030 --> 00:05:13,030
+The Wii U sales in January are worse than any other month in the history of every single Xbox 360 and PS3 month. All of them.
+
+48
+00:05:13,190 --> 00:05:19,130
+And those systems have been out for- oh my god, years! They've been out for like five or six years!
+
+49
+00:05:19,190 --> 00:05:25,019
+I think the 360 even was seven years ago now okay yeah the 2005 is when it released.
+
+50
+00:05:25,400 --> 00:05:30,898
+The Wii U hasn't even been out for six months! And it already has doing- it's already doing that poorly in sales?
+
+51
+00:05:31,400 --> 00:05:36,400
+Nintendo's probably very very much concerned right now. They're probably trying to think of ways to change things.
+
+52
+00:05:36,400 --> 00:05:39,400
+Maybe they- who knows maybe this will turn them off from the hardware market?
+
+53
+00:05:39,400 --> 00:05:45,280
+I don't even know that- I mean it saying that statement is completely and totally- I have no base to that.
+
+54
+00:05:45,400 --> 00:05:54,159
+Because obviously Nintendo has like 700 million trillion billion dollars in their bank account, so they're they're not going anywhere but it's interesting to think about because SEGA.
+
+55
+00:05:54,780 --> 00:05:57,776
+Think about SEGA, the Dreamcast, the last SEGA system.
+
+56
+00:05:58,500 --> 00:06:07,839
+That turned out to be a complete and total failure, and SEGA went on to just make their games because they had iconic characters, they had iconic franchises.
+
+57
+00:06:08,440 --> 00:06:15,279
+Think about this, think about Mario being on the PS4 and the Xbox 720, if that's exactly what those names are going to be.
+
+58
+00:06:15,580 --> 00:06:33,580
+But it could happen, and it's because of these poor decisions that companies make, and that's tying it all back to the bad games, and now the Wii U might have some great games, but there's not very many of them, and poor marketing decisions on Nintendo's part probably has led to this almost- almost flop.
+
+59
+00:06:33,580 --> 00:06:44,449
+I don't want to call it a flop yet, because that could be completely untrue - but three or four months into a product's release at the caliber that Nintendo is used to, this is a pretty dire situation right now.
+
+60
+00:06:45,390 --> 00:06:48,489
+But as always, please let me know what you think in the comment section.
+
+61
+00:06:48,570 --> 00:06:49,826
+Let's keep the discussion going.
+
+62
+00:06:50,190 --> 00:06:51,489
+I'm sure a lot of people are going to want to hear.
+
+63
+00:06:51,530 --> 00:06:53,306
+A lot of people are going to have a lot of opinions on this.
+
+64
+00:06:53,710 --> 00:06:54,664
+And I'm glad to see them.
+
+65
+00:06:55,090 --> 00:06:56,629
+So thank you so much for watching, everybody.
+
+66
+00:06:56,690 --> 00:06:57,802
+That's going to wrap up the video.
+
+67
+00:06:58,530 --> 00:06:59,708
+And I'll see you all next time.
+
+68
+00:06:59,870 --> 00:07:02,093
+And of course, take care, everybody.

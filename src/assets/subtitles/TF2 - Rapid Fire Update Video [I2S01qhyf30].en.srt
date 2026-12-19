@@ -1,0 +1,563 @@
+1
+00:00:05,920 --> 00:00:07,256
+Hey, how you doing everybody?
+
+2
+00:00:07,640 --> 00:00:09,353
+Good evening, good morning, good afternoon, good night.
+
+3
+00:00:10,240 --> 00:00:11,287
+Hi, I'm Jerma.
+
+4
+00:00:11,730 --> 00:00:13,550
+This is a gameplay commentary on Team Fortress 2.
+
+5
+00:00:13,570 --> 00:00:15,629
+And we're going to talk about some things today.
+
+6
+00:00:15,710 --> 00:00:18,686
+This is Demoknight with the double donker, Loose Cannon.
+
+7
+00:00:19,470 --> 00:00:21,278
+Although I don't really do very many double donks with it.
+
+8
+00:00:21,780 --> 00:00:23,756
+I was just kind of messing around, just wanted to get a gameplay real quick.
+
+9
+00:00:24,220 --> 00:00:25,391
+So I could talk about some things.
+
+10
+00:00:26,300 --> 00:00:27,214
+And we have a lot to talk about.
+
+11
+00:00:27,600 --> 00:00:30,289
+There are a lot of things to discuss in this video.
+
+12
+00:00:30,570 --> 00:00:33,065
+We're going to go over the first one really specifically, really quickly.
+
+13
+00:00:33,870 --> 00:00:35,517
+Tip of the Hats is this coming weekend.
+
+14
+00:00:36,220 --> 00:00:38,839
+So today, I believe I'm recording this on Monday.
+
+15
+00:00:38,920 --> 00:00:42,288
+So Tip of the Hats starts on the 19th of Saturday.
+
+16
+00:00:43,170 --> 00:00:46,307
+It's the yearly charity event that the TF2 community puts together.
+
+17
+00:00:46,890 --> 00:00:49,706
+It's a lot of great people involved, and it goes to a great charity, the donations.
+
+18
+00:00:50,370 --> 00:00:51,307
+So come hang out.
+
+19
+00:00:51,450 --> 00:00:53,085
+I'll be there for a lot of it.
+
+20
+00:00:53,650 --> 00:00:58,479
+I don't know what my exact time slots will be when I'm going to be pubbing and playing and just hanging out.
+
+21
+00:00:58,920 --> 00:00:59,738
+I'll be there for a lot of it.
+
+22
+00:00:59,820 --> 00:01:00,320
+So come.
+
+23
+00:01:00,520 --> 00:01:01,758
+The link will be there in the description.
+
+24
+00:01:01,900 --> 00:01:02,400
+Come check it out.
+
+25
+00:01:02,780 --> 00:01:05,296
+Tipofthehats.org is the website as well.
+
+26
+00:01:05,940 --> 00:01:07,434
+I encourage you to check it out.
+
+27
+00:01:08,100 --> 00:01:12,040
+So next thing, we're gonna really, really quickly, this is gonna be a real rapid-fire update video.
+
+28
+00:01:12,080 --> 00:01:13,716
+A real rapid-fire update video.
+
+29
+00:01:14,140 --> 00:01:14,600
+There's an update.
+
+30
+00:01:14,600 --> 00:01:15,555
+There's an update right there.
+
+31
+00:01:15,880 --> 00:01:16,490
+There's an update over here.
+
+32
+00:01:17,120 --> 00:01:18,085
+So I'm fully moved in.
+
+33
+00:01:18,950 --> 00:01:20,083
+I am in my new place.
+
+34
+00:01:20,730 --> 00:01:21,407
+I'm settled.
+
+35
+00:01:21,530 --> 00:01:22,510
+I got all my stuff here.
+
+36
+00:01:22,530 --> 00:01:22,950
+Everything is here.
+
+37
+00:01:22,950 --> 00:01:24,249
+I don't have to go back and forth anymore.
+
+38
+00:01:24,310 --> 00:01:26,766
+That was the big problem with trying to settle in here.
+
+39
+00:01:27,410 --> 00:01:28,986
+Every day there was something else.
+
+40
+00:01:29,370 --> 00:01:32,786
+For the last, like, month and a half straight, I had, like, no...
+
+41
+00:01:33,630 --> 00:01:44,080
+I mean, I had free time, but every ounce of my free time, I'd sit down to play a game, or I'd sit down to do something, and like, there's like somebody at my door, yeah, we're here to fucking tear something down and put something up.
+
+42
+00:01:44,220 --> 00:01:45,933
+And I'm like, okay, come on in, gentlemen.
+
+43
+00:01:46,760 --> 00:01:48,977
+It's just been kind of a rollercoaster these last couple of months.
+
+44
+00:01:49,340 --> 00:01:50,997
+But the good thing is, it's over.
+
+45
+00:01:51,260 --> 00:01:52,152
+You know, I'm here.
+
+46
+00:01:52,780 --> 00:01:53,280
+I'm living here.
+
+47
+00:01:53,760 --> 00:01:54,412
+No constraints.
+
+48
+00:01:54,880 --> 00:01:55,618
+I can do what I need.
+
+49
+00:01:55,720 --> 00:01:56,470
+I can do what I please.
+
+50
+00:01:57,240 --> 00:01:58,389
+I am just so excited.
+
+51
+00:01:58,490 --> 00:01:59,380
+We've got another update coming in.
+
+52
+00:02:00,290 --> 00:02:01,502
+Keep the updates coming.
+
+53
+00:02:02,350 --> 00:02:02,850
+My stream.
+
+54
+00:02:03,850 --> 00:02:09,569
+As of this video tonight, I'm going to be streaming at least three or four times a week.
+
+55
+00:02:09,970 --> 00:02:13,888
+This is the announcement video, this is the come to my Twitch channel, come and check it out.
+
+56
+00:02:14,270 --> 00:02:15,697
+I will be live a lot.
+
+57
+00:02:16,340 --> 00:02:19,638
+Now, I don't have exact times, and I probably never will.
+
+58
+00:02:20,080 --> 00:02:22,816
+Because me and schedules, we've talked about this a thousand times.
+
+59
+00:02:23,560 --> 00:02:24,954
+I don't do well with a schedule.
+
+60
+00:02:25,580 --> 00:02:26,080
+Ever.
+
+61
+00:02:27,000 --> 00:02:30,777
+I think I've said this in at least like five or six different videos.
+
+62
+00:02:31,480 --> 00:02:38,089
+But the point is, I'm gonna turn it on whenever I'm comfortable, sitting here, ready to go, ready to stream.
+
+63
+00:02:39,110 --> 00:02:40,304
+Is it two o'clock in the morning?
+
+64
+00:02:40,870 --> 00:02:41,370
+I don't know.
+
+65
+00:02:41,770 --> 00:02:43,144
+Is it four o'clock in the afternoon?
+
+66
+00:02:43,690 --> 00:02:44,199
+Potentially.
+
+67
+00:02:44,810 --> 00:02:46,383
+Could it be a morning breakfast show?
+
+68
+00:02:47,210 --> 00:02:47,710
+You betcha.
+
+69
+00:02:48,350 --> 00:02:53,869
+But I'm not going to pigeonhole myself into a particular time or a particular game for that matter.
+
+70
+00:02:54,270 --> 00:02:58,528
+Don't expect to open up this stream and see Diablo 3 for seven straight months.
+
+71
+00:02:59,070 --> 00:02:59,762
+It's not going to happen.
+
+72
+00:03:00,250 --> 00:03:01,394
+Because streaming for me is...
+
+73
+00:03:02,980 --> 00:03:03,656
+Wait, wait, wait.
+
+74
+00:03:03,840 --> 00:03:04,597
+This update's not done.
+
+75
+00:03:04,740 --> 00:03:05,539
+I'm not done with this update.
+
+76
+00:03:05,600 --> 00:03:06,100
+Stop.
+
+77
+00:03:06,100 --> 00:03:06,952
+This update isn't done yet.
+
+78
+00:03:07,500 --> 00:03:08,995
+In fact, don't fucking do it again.
+
+79
+00:03:09,480 --> 00:03:09,980
+Just don't.
+
+80
+00:03:10,000 --> 00:03:11,499
+That's so done by this point.
+
+81
+00:03:11,560 --> 00:03:12,168
+Just don't do it again.
+
+82
+00:03:13,060 --> 00:03:17,230
+Streaming for me is going to be more of a chilled out, relaxed atmosphere.
+
+83
+00:03:17,330 --> 00:03:21,770
+I'm not doing it for a bigger paycheck or anything like that.
+
+84
+00:03:21,850 --> 00:03:24,347
+It's just I want to be able to chill with you guys, relax in the chat.
+
+85
+00:03:24,870 --> 00:03:26,656
+Everybody has fun and we play whatever.
+
+86
+00:03:27,940 --> 00:03:30,514
+Also, we can talk about YouTube streaming a little bit here, too.
+
+87
+00:03:31,580 --> 00:03:37,529
+It just came into beta, it's out, I can stream on it, I can use YouTube Gaming, the live platform, right now if I wanted to.
+
+88
+00:03:38,270 --> 00:03:52,739
+But I don't think I'm- initially, I don't think I'm going to, because the chat's just really not that great, it's in its very early infancy stages, and Twitch is established, it's ready to be used right now, I have a partnership on Twitch, I can stream in 720, 1080, whatever I want.
+
+89
+00:03:54,260 --> 00:03:56,656
+I might stream on YouTube, eventually.
+
+90
+00:03:57,260 --> 00:03:59,213
+Once it gets into like the adolescent stage.
+
+91
+00:04:00,180 --> 00:04:02,699
+Maybe I'll switch over to YouTube and it'll be a little bit easier for me.
+
+92
+00:04:02,800 --> 00:04:03,480
+But I don't know.
+
+93
+00:04:03,480 --> 00:04:04,052
+I might do both.
+
+94
+00:04:04,400 --> 00:04:06,019
+You might see a YouTube stream sometimes.
+
+95
+00:04:06,120 --> 00:04:07,246
+Maybe you'll see a Twitch stream.
+
+96
+00:04:07,950 --> 00:04:08,620
+I don't know.
+
+97
+00:04:09,330 --> 00:04:09,830
+Keep it rolling.
+
+98
+00:04:09,950 --> 00:04:10,390
+Keep it going.
+
+99
+00:04:10,390 --> 00:04:11,141
+We get aliens.
+
+100
+00:04:11,750 --> 00:04:12,669
+Aliens are coming to TF2.
+
+101
+00:04:12,730 --> 00:04:14,629
+There's a UFO update or something that's coming.
+
+102
+00:04:14,730 --> 00:04:15,230
+Invasion?
+
+103
+00:04:15,270 --> 00:04:15,770
+I have no idea.
+
+104
+00:04:16,210 --> 00:04:17,484
+All I know is that I was in Dust Bowl.
+
+105
+00:04:18,010 --> 00:04:18,510
+Looked up.
+
+106
+00:04:18,730 --> 00:04:19,401
+Saw the UFO.
+
+107
+00:04:19,950 --> 00:04:20,520
+Shit my pants.
+
+108
+00:04:21,110 --> 00:04:24,300
+And then went to Reddit and went to online and looking up all the information.
+
+109
+00:04:24,420 --> 00:04:25,376
+When's it gonna be out?
+
+110
+00:04:25,640 --> 00:04:26,140
+Oh my god.
+
+111
+00:04:26,730 --> 00:04:28,023
+There's a lot of hype around it right now.
+
+112
+00:04:28,670 --> 00:04:31,750
+And, yeah, that's... Alright, what's the next thing?
+
+113
+00:04:31,790 --> 00:04:32,330
+What do we got?
+
+114
+00:04:32,330 --> 00:04:32,899
+What's coming up next?
+
+115
+00:04:33,610 --> 00:04:35,546
+I'm probably going to BlizzCon this year.
+
+116
+00:04:36,030 --> 00:04:38,117
+I'm gonna try my absolute hardest to be there.
+
+117
+00:04:38,980 --> 00:04:41,259
+Mainly because I didn't get to do anything, really, this year.
+
+118
+00:04:41,340 --> 00:04:43,299
+I did PAX East, but that's it.
+
+119
+00:04:43,420 --> 00:04:44,598
+And I love going to conventions.
+
+120
+00:04:44,700 --> 00:04:51,030
+And because of this whole buying this place and moving in and all these busy things that have been going on the last few months, I didn't get to really do much.
+
+121
+00:04:51,170 --> 00:04:52,188
+I couldn't go to PAX Prime.
+
+122
+00:04:52,310 --> 00:04:52,897
+I couldn't go to E3.
+
+123
+00:04:53,930 --> 00:04:54,789
+So I want to make up for that.
+
+124
+00:04:54,850 --> 00:04:58,826
+I want to go to BlizzCon, and Overwatch is going to be there, so that's another huge reason to go.
+
+125
+00:04:59,670 --> 00:05:00,904
+So if you see me there, then just say hello.
+
+126
+00:05:01,470 --> 00:05:03,529
+I'll bring it up again before BlizzCon happens.
+
+127
+00:05:03,590 --> 00:05:05,402
+I believe it's November 10th, November 9th.
+
+128
+00:05:06,570 --> 00:05:09,478
+It's one of the first or second weeks of November is BlizzCon.
+
+129
+00:05:10,320 --> 00:05:10,930
+But that's it!
+
+130
+00:05:11,520 --> 00:05:17,209
+That's really all I have to say, I just wanted to give as many updates as I possibly could, because there's been a lot of shit going on.
+
+131
+00:05:17,950 --> 00:05:25,930
+And I just wanted to make a five or six minute video condensing all these topics down, reiterate a couple of things, bring up some new stuff, and that sort of thing.
+
+132
+00:05:26,030 --> 00:05:27,724
+So, thank you so much for watching, really appreciate it.
+
+133
+00:05:28,390 --> 00:05:29,082
+Come to the Twitch stream,
+
+134
+00:05:29,550 --> 00:05:30,020
+It's there.
+
+135
+00:05:30,020 --> 00:05:31,358
+I don't know if I'm live right now.
+
+136
+00:05:31,540 --> 00:05:32,040
+I might be.
+
+137
+00:05:32,080 --> 00:05:32,691
+I might not be.
+
+138
+00:05:33,200 --> 00:05:36,850
+But if you haven't followed and you're into that sort of thing, then go ahead and follow it.
+
+139
+00:05:36,990 --> 00:05:37,586
+So thank you, guys.
+
+140
+00:05:37,730 --> 00:05:38,261
+I'll see you all soon.
+
+141
+00:05:38,730 --> 00:05:41,133
+Take care, everybody, and good night.

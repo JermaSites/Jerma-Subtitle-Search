@@ -1,0 +1,579 @@
+1
+00:00:13,400 --> 00:00:16,014
+Alright, here we go.
+
+2
+00:00:17,040 --> 00:00:19,613
+Frozen Synapse, MLC_St3alth versus Jerma985.
+
+3
+00:00:20,860 --> 00:00:21,570
+Let's see.
+
+4
+00:00:22,340 --> 00:00:23,611
+Use the arrow keys to move around.
+
+5
+00:00:24,680 --> 00:00:25,255
+Which team are you?
+
+6
+00:00:25,460 --> 00:00:26,023
+I think you're red.
+
+7
+00:00:27,510 --> 00:00:28,881
+Is the top left team green for you?
+
+8
+00:00:29,970 --> 00:00:30,965
+The top left team is red.
+
+9
+00:00:31,290 --> 00:00:33,169
+Alright, so you're the bottom right team.
+
+10
+00:00:33,310 --> 00:00:33,810
+Yeah.
+
+11
+00:00:34,810 --> 00:00:35,457
+So what is the what?
+
+12
+00:00:36,750 --> 00:00:37,269
+What are we doing?
+
+13
+00:00:37,290 --> 00:00:38,074
+Are these like ships?
+
+14
+00:00:39,320 --> 00:00:39,720
+Do I, like, move?
+
+15
+00:00:39,720 --> 00:00:40,220
+These are people.
+
+16
+00:00:40,560 --> 00:00:41,560
+These are assault rifle guys.
+
+17
+00:00:41,560 --> 00:00:42,928
+Okay, so I have to move this guy.
+
+18
+00:00:43,310 --> 00:00:44,702
+You double-click to move.
+
+19
+00:00:45,730 --> 00:00:46,478
+That doesn't do anything.
+
+20
+00:00:47,570 --> 00:00:49,247
+That's because you have to prime your turns.
+
+21
+00:00:49,550 --> 00:00:50,225
+You have three guys.
+
+22
+00:00:50,430 --> 00:00:55,349
+You tell all three of your guys where to go, and then you prime your turn, and then you say, alright, we're doing this.
+
+23
+00:00:55,710 --> 00:01:01,698
+So you can tell your guys where to go right now, and then you can press that little play button to see what... I'm clicking holding right now.
+
+24
+00:01:02,920 --> 00:01:09,008
+You tell your guys where to go, and also they're running whichever direction, or they're looking whichever direction they're running.
+
+25
+00:01:10,470 --> 00:01:11,557
+Okay, your turn.
+
+26
+00:01:13,390 --> 00:01:15,430
+Alright, turn one done.
+
+27
+00:01:15,450 --> 00:01:16,229
+Did you click prime?
+
+28
+00:01:16,270 --> 00:01:21,979
+So you can press play, and pressing play just makes it so... Okay, cool.
+
+29
+00:01:22,400 --> 00:01:22,900
+Prime.
+
+30
+00:01:24,000 --> 00:01:24,667
+Yes, I'm sure.
+
+31
+00:01:25,880 --> 00:01:26,611
+Wait, alright.
+
+32
+00:01:27,240 --> 00:01:28,169
+Okay, what are you doing?
+
+33
+00:01:29,380 --> 00:01:30,283
+I'm doing my turns.
+
+34
+00:01:32,130 --> 00:01:34,926
+And pressing play just plays the turnout like it should.
+
+35
+00:01:35,510 --> 00:01:36,010
+Okay.
+
+36
+00:01:36,590 --> 00:01:40,439
+And then that's just seeing what would happen if things did stuff.
+
+37
+00:01:40,720 --> 00:01:41,220
+I got you.
+
+38
+00:01:42,920 --> 00:01:48,156
+So this is, what is this, just kind of like a I shoot you, you shoot me with turn-based?
+
+39
+00:01:49,580 --> 00:01:50,230
+That's exactly it.
+
+40
+00:01:50,250 --> 00:01:53,629
+Alright, well, let's go.
+
+41
+00:01:53,750 --> 00:01:55,484
+You guys are just sitting in the corner doing nothing.
+
+42
+00:01:56,210 --> 00:01:57,368
+I'm thinking of my turn.
+
+43
+00:01:57,470 --> 00:01:59,368
+Hey, well, we don't have time to think.
+
+44
+00:01:59,570 --> 00:02:01,110
+Is that dubstep in the background?
+
+45
+00:02:01,130 --> 00:02:02,779
+Yeah.
+
+46
+00:02:02,900 --> 00:02:03,732
+Yeah, alright, I went.
+
+47
+00:02:04,300 --> 00:02:06,138
+So now it's sending the turn to server.
+
+48
+00:02:06,360 --> 00:02:07,836
+Okay, would you like... Now it's going.
+
+49
+00:02:08,200 --> 00:02:09,407
+Yes, there's a new turn in the game.
+
+50
+00:02:09,970 --> 00:02:11,500
+Hold on, it has to load the turn?
+
+51
+00:02:13,150 --> 00:02:14,766
+Wait, wait, wait, wait, wait, wait, wait, wait.
+
+52
+00:02:15,170 --> 00:02:16,117
+What is happening right now?
+
+53
+00:02:17,750 --> 00:02:18,210
+What?
+
+54
+00:02:18,210 --> 00:02:19,060
+Oh, we're about to fight.
+
+55
+00:02:19,970 --> 00:02:20,470
+Wait.
+
+56
+00:02:20,930 --> 00:02:23,163
+I am so confused with this game.
+
+57
+00:02:24,330 --> 00:02:24,929
+We just walked.
+
+58
+00:02:24,970 --> 00:02:25,702
+How is that confusing?
+
+59
+00:02:26,230 --> 00:02:28,770
+So, you can only... You can't go through, like, walls.
+
+60
+00:02:28,810 --> 00:02:30,381
+I'm assuming you can only move in one direction, right?
+
+61
+00:02:31,750 --> 00:02:43,080
+Yeah, and those light blue walls you can see over unless you're crouched and you can right click your character to tell them to crouch and wherever you told you guys to go that's what they're still doing so you can click on them and tell them to cancel their turn.
+
+62
+00:02:43,220 --> 00:02:44,698
+How the hell do I move these guys?
+
+63
+00:02:44,820 --> 00:02:46,516
+These guys are like stuck in the well.
+
+64
+00:02:46,960 --> 00:02:47,838
+Double click on them.
+
+65
+00:02:47,960 --> 00:02:48,556
+There's a door.
+
+66
+00:02:48,720 --> 00:02:50,751
+How do you open doors?
+
+67
+00:02:52,360 --> 00:02:53,103
+No, you walk through it.
+
+68
+00:02:54,870 --> 00:02:57,160
+Okay, prime.
+
+69
+00:02:59,690 --> 00:03:01,749
+My guy's walking around in a circle right now.
+
+70
+00:03:01,910 --> 00:03:03,160
+Was this guy dead?
+
+71
+00:03:04,470 --> 00:03:05,342
+Did you kill this guy?
+
+72
+00:03:05,890 --> 00:03:06,390
+Not yet.
+
+73
+00:03:07,380 --> 00:03:07,880
+He's dead.
+
+74
+00:03:07,940 --> 00:03:10,014
+This guy is dead on my screen right now.
+
+75
+00:03:10,840 --> 00:03:11,453
+Alright, I primed.
+
+76
+00:03:11,800 --> 00:03:13,151
+Hold on, did you shoot a gun?
+
+77
+00:03:14,280 --> 00:03:14,952
+They shoot on their own.
+
+78
+00:03:15,400 --> 00:03:15,914
+Wait, wait, wait.
+
+79
+00:03:16,120 --> 00:03:18,715
+They tell them where to go and they fight.
+
+80
+00:03:19,660 --> 00:03:23,647
+So wait, how come my guy was just dead on the screen and now he's alive on my screen again?
+
+81
+00:03:25,470 --> 00:03:26,035
+Is that what happened?
+
+82
+00:03:27,590 --> 00:03:29,418
+How did my guy shoot you from across the map?
+
+83
+00:03:32,170 --> 00:03:34,188
+This game, I don't know if Jerma can handle this game.
+
+84
+00:03:34,450 --> 00:03:37,049
+I just spoke in third person, which I don't approve of that.
+
+85
+00:03:37,150 --> 00:03:39,202
+You should do the tutorial, like I said.
+
+86
+00:03:40,670 --> 00:03:42,307
+I understand, but I don't.
+
+87
+00:03:42,570 --> 00:03:43,030
+But I do.
+
+88
+00:03:43,030 --> 00:03:44,950
+You know what?
+
+89
+00:03:44,990 --> 00:03:48,057
+This game... So, right now... Yeah?
+
+90
+00:03:49,280 --> 00:03:52,376
+So I move that way, and then I shoot you over this way.
+
+91
+00:03:53,260 --> 00:03:54,048
+Alright, done!
+
+92
+00:03:55,240 --> 00:04:17,959
+okay right now one of us is is is dead right like or both of us two of our characters are dead I can't even talk okay I know I see that mine's dead and one of your guys is dead this is just really confusing dubstep chess you gotta love that dubstep chess so is that it no
+
+93
+00:04:19,580 --> 00:04:20,655
+I'm still doing my turn.
+
+94
+00:04:21,000 --> 00:04:21,500
+What do you mean?
+
+95
+00:04:21,520 --> 00:04:23,159
+Wait, is that like the majority?
+
+96
+00:04:23,240 --> 00:04:24,278
+Is that how the game works?
+
+97
+00:04:24,380 --> 00:04:24,880
+Yes.
+
+98
+00:04:25,180 --> 00:04:26,795
+So this, so this is how this game is played.
+
+99
+00:04:27,300 --> 00:04:27,800
+Yeah.
+
+100
+00:04:28,640 --> 00:04:29,140
+Alright.
+
+101
+00:04:29,260 --> 00:04:31,539
+Um, and I primed my turn.
+
+102
+00:04:31,600 --> 00:04:34,140
+Uh, so it's alright.
+
+103
+00:04:34,140 --> 00:04:35,239
+So this is now there's other classes.
+
+104
+00:04:35,320 --> 00:04:40,050
+There's like shotgun dudes and grenade guys, but these are just in rocket guys outcome.
+
+105
+00:04:40,250 --> 00:04:41,361
+Wait, does that mean that it's over?
+
+106
+00:04:42,210 --> 00:04:48,157
+No, I guess they just got stuck at the door.
+
+107
+00:04:50,320 --> 00:04:51,927
+My guys just got stuck in the door.
+
+108
+00:04:54,800 --> 00:04:56,899
+They're on such a messed up route right now.
+
+109
+00:04:56,960 --> 00:04:59,549
+I can't even like... You can press delete to cancel all their stuff.
+
+110
+00:04:59,970 --> 00:05:02,266
+Delete, delete, delete, delete, delete, delete, delete.
+
+111
+00:05:02,890 --> 00:05:05,934
+Okay, I'm going to have them like walk over to you and like greet you.
+
+112
+00:05:11,160 --> 00:05:13,816
+Go that way and then you shoot him.
+
+113
+00:05:14,400 --> 00:05:14,900
+Get him.
+
+114
+00:05:15,060 --> 00:05:15,560
+Prime.
+
+115
+00:05:15,900 --> 00:05:16,400
+Go.
+
+116
+00:05:17,200 --> 00:05:17,872
+You already primed?
+
+117
+00:05:18,280 --> 00:05:18,780
+I think so.
+
+118
+00:05:20,190 --> 00:05:21,404
+Wait, okay, this guy's dead.
+
+119
+00:05:21,930 --> 00:05:22,924
+This guy down here is dead.
+
+120
+00:05:23,310 --> 00:05:24,341
+It's like foreshadowing.
+
+121
+00:05:25,230 --> 00:05:25,981
+Yeah, that's what happens.
+
+122
+00:05:26,550 --> 00:05:30,908
+It's kind of like playing chicken until you see the car, right?
+
+123
+00:05:31,530 --> 00:05:32,030
+Kind of.
+
+124
+00:05:32,810 --> 00:05:34,342
+That was a really bad analogy.
+
+125
+00:05:35,370 --> 00:05:36,330
+Alright, okay, let's do it.
+
+126
+00:05:36,330 --> 00:05:36,810
+Say that again.
+
+127
+00:05:36,810 --> 00:05:37,925
+I didn't hear what you said.
+
+128
+00:05:38,310 --> 00:05:41,305
+I'm going to have to play it back because I don't even remember what I said.
+
+129
+00:05:42,410 --> 00:05:43,415
+Alright, what happened?
+
+130
+00:05:44,440 --> 00:05:45,087
+Wait, did I win?
+
+131
+00:05:46,280 --> 00:05:46,780
+Yeah.
+
+132
+00:05:47,360 --> 00:05:47,860
+You sure did.
+
+133
+00:05:48,080 --> 00:05:49,769
+Oh, champion of setups!
+
+134
+00:05:49,930 --> 00:05:50,922
+Frozen setups!
+
+135
+00:05:51,650 --> 00:05:53,029
+Alright, I want to see that last play again.
+
+136
+00:05:53,110 --> 00:05:54,379
+It's not showing me for whatever reason.
+
+137
+00:05:54,480 --> 00:05:54,980
+Result.
+
+138
+00:05:56,200 --> 00:05:57,132
+Your new level is 2.
+
+139
+00:05:57,720 --> 00:06:00,070
+Oh, let me tweet that out.
+
+140
+00:06:00,110 --> 00:06:00,805
+Let me Facebook it.
+
+141
+00:06:01,050 --> 00:06:01,780
+Wait, YouTube?
+
+142
+00:06:02,470 --> 00:06:03,085
+Hold on, wait, wait.
+
+143
+00:06:03,310 --> 00:06:05,150
+You can upload these straight to YouTube, by the way.
+
+144
+00:06:05,150 --> 00:06:07,998
+If I just click YouTube, it's going to go to YouTube if I put my stuff in?
+
+145
+00:06:08,560 --> 00:06:09,638
+I think so.

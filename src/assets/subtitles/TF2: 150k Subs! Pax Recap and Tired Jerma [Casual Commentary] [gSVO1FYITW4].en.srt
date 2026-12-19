@@ -1,0 +1,467 @@
+1
+00:00:08,810 --> 00:00:10,045
+Hey, what is going on, everybody?
+
+2
+00:00:10,410 --> 00:00:13,326
+Jerma here with a gameplay commentary.
+
+3
+00:00:14,110 --> 00:00:15,129
+I'm not going to be honest.
+
+4
+00:00:15,190 --> 00:00:17,709
+I have absolutely no idea what's going to be in the background.
+
+5
+00:00:17,830 --> 00:00:22,379
+And I have to apologize because my voice probably sounds like shit.
+
+6
+00:00:22,920 --> 00:00:24,659
+And there's a reason for that.
+
+7
+00:00:24,740 --> 00:00:26,072
+I actually just got back from PAX.
+
+8
+00:00:26,880 --> 00:00:29,867
+I slept an entire day.
+
+9
+00:00:30,910 --> 00:00:31,683
+I haven't done that.
+
+10
+00:00:32,070 --> 00:00:41,848
+Let me tell you, I have not slept an entire day, like a full 16-hour period, since I got diagnosed with Crohn's disease.
+
+11
+00:00:42,810 --> 00:00:44,586
+This has not happened in a long time.
+
+12
+00:00:44,970 --> 00:00:45,840
+I was really tired.
+
+13
+00:00:46,650 --> 00:00:48,980
+For good measure, I had a fantastic time at PAX.
+
+14
+00:00:49,100 --> 00:00:52,697
+I had a blast all four days in Seattle.
+
+15
+00:00:53,320 --> 00:00:54,937
+And I want to tell you guys my thoughts on some things.
+
+16
+00:00:55,200 --> 00:00:55,728
+First of all,
+
+17
+00:00:56,600 --> 00:00:57,690
+This is going to be pretty casual.
+
+18
+00:00:58,840 --> 00:01:05,540
+My last video was a casual commentary as well, but as you can imagine, I've been away for almost a full work week.
+
+19
+00:01:05,580 --> 00:01:11,270
+I've been almost gone for five days, so I haven't had a whole lot of time to make any content or do any real videos.
+
+20
+00:01:11,310 --> 00:01:12,804
+I had some things go up over the weekend.
+
+21
+00:01:13,470 --> 00:01:17,668
+And I do apologize for that, because I like to get, like, three, four, five videos uploaded every week.
+
+22
+00:01:18,190 --> 00:01:19,587
+And I'm gonna get back and do it today.
+
+23
+00:01:19,790 --> 00:01:22,639
+I actually have a lot of things planned, so stay tuned.
+
+24
+00:01:22,940 --> 00:01:26,954
+And, before I forget about it, while I was at PAX, I passed 150,000 subscribers.
+
+25
+00:01:28,480 --> 00:01:30,207
+So, huge thank you, everybody.
+
+26
+00:01:31,050 --> 00:01:32,422
+It seems like just yesterday...
+
+27
+00:01:33,410 --> 00:01:58,379
+I was at a hundred thousand subscribers and I just woke up one day looked at the thing and I was like wow we're at 150 000 subscribers right now that's unbelievable and it's happening faster things are my channel's growing it's it's crazy guys it really isn't I can't thank you all enough for everything you do for this channel every day when I wake up and I look at how many views or how many likes or how many uh how much my channel has grown
+
+28
+00:02:00,100 --> 00:02:03,937
+It's one of the most humbling experiences of my entire life, is doing this YouTube thing.
+
+29
+00:02:04,740 --> 00:02:07,559
+It's one of the reasons why I like meeting you guys so much.
+
+30
+00:02:07,660 --> 00:02:11,450
+Like, the guys at PAX Prime, there was a couple dozen of you guys that ended up flagging me down.
+
+31
+00:02:11,550 --> 00:02:12,763
+We did a couple little meetups.
+
+32
+00:02:13,450 --> 00:02:22,420
+It's awesome to see you guys face-to-face, and what you guys look like, how you guys act, what you guys think about games, and where you're from, and how you got there, how you're going home.
+
+33
+00:02:22,480 --> 00:02:24,896
+Like, I love that shit so much.
+
+34
+00:02:25,460 --> 00:02:27,696
+So, if you ever see me at an event,
+
+35
+00:02:28,240 --> 00:02:28,888
+Or on the street.
+
+36
+00:02:29,820 --> 00:02:30,772
+Just come say hello.
+
+37
+00:02:31,440 --> 00:02:33,376
+I will talk to you for as long as I can.
+
+38
+00:02:33,860 --> 00:02:35,129
+And that means a lot to me.
+
+39
+00:02:35,250 --> 00:02:37,149
+So we're going to move on from that, though, guys.
+
+40
+00:02:37,210 --> 00:02:38,190
+Thank you all so much again for $150,000.
+
+41
+00:02:38,190 --> 00:02:40,190
+And we're going to talk about PAX.
+
+42
+00:02:40,230 --> 00:02:46,810
+We're going to talk about the things at PAX that I really liked and the things at PAX that I really didn't like.
+
+43
+00:02:46,890 --> 00:02:47,390
+And we'll start.
+
+44
+00:02:47,430 --> 00:02:49,710
+We'll do, you know, you want the good news or the bad news.
+
+45
+00:02:49,750 --> 00:02:50,816
+We'll start with the bad news first.
+
+46
+00:02:51,620 --> 00:02:52,127
+Mugenics.
+
+47
+00:02:53,080 --> 00:02:53,892
+was not playable.
+
+48
+00:02:54,400 --> 00:03:07,059
+Mugenics had a very, very stuffed-in-the-corner, like, pretend-we're-not-here booth at PAX Prime, and that was one of the most saddening things of the entire weekend for me, because a lot of you guys know I was so excited for Mugenics.
+
+49
+00:03:07,440 --> 00:03:13,598
+I was so happy to see that they were gonna bring it out there, maybe they were gonna show some stuff, it was gonna be, like, playable, or it was gonna be cool.
+
+50
+00:03:14,160 --> 00:03:14,660
+No.
+
+51
+00:03:15,150 --> 00:03:22,469
+The only thing they really had there was t-shirts and Super Meat Boy on two or three computers in the back of their booth.
+
+52
+00:03:22,870 --> 00:03:23,628
+That was really it.
+
+53
+00:03:23,690 --> 00:03:34,340
+They showed a little teaser trailer, like a little cinematic from Eugenics, and they had a big cutout post thing where you could put your face in a cat's ass, and that's... That's funny and all, but I wanted to really play it.
+
+54
+00:03:34,380 --> 00:03:36,259
+I wanted to talk to them about the development of the game.
+
+55
+00:03:36,340 --> 00:03:41,256
+I wanted to really put myself in their shoes, and I really wanted to play the game, but I couldn't play because I wasn't playable.
+
+56
+00:03:42,500 --> 00:03:43,006
+You get the idea.
+
+57
+00:03:44,300 --> 00:03:49,478
+For the good, I will say my top few things at PAX are definitely in the top three at least.
+
+58
+00:03:50,060 --> 00:03:50,750
+Wildstar.
+
+59
+00:03:51,480 --> 00:03:54,009
+Wildstar looks like it's going to be fantastic.
+
+60
+00:03:54,150 --> 00:04:02,179
+I didn't get a chance to play it because the problem with MMOs at a big gaming event like a PAX or like an E3 or something like that...
+
+61
+00:04:03,020 --> 00:04:15,519
+It's really difficult to get on one of those machines because people get really invested, they get sucked into it, they want to play more, they want to get more into it, and they don't leave the machine for like 20 or 30 minutes when there's people behind them wanting to play.
+
+62
+00:04:15,940 --> 00:04:22,369
+So what I, here's my advice, what I suggest to any developers or anybody, it doesn't matter if it's an MMO or an action game, FPS, doesn't matter.
+
+63
+00:04:23,030 --> 00:04:27,390
+bring back the, it's a me, Mario, thank you for playing, goodbye.
+
+64
+00:04:27,430 --> 00:04:28,723
+Do you remember that screen?
+
+65
+00:04:29,370 --> 00:04:42,040
+How many of you guys remember going to GameStop or going to Blockbuster and sitting and playing one of the consoles they had set up, and after you played for like five or ten minutes, the game would turn off and you'd get that screen with Mario telling you to get the fuck out of the line?
+
+66
+00:04:42,380 --> 00:04:45,330
+Like, that thing has to come back for all these events.
+
+67
+00:04:45,350 --> 00:04:49,307
+And you could kind of include this into things I didn't like about PAX, because...
+
+68
+00:04:49,890 --> 00:04:55,989
+That type of screen, that, like, Mario get-out-of-line screen, should be on all these machines at PAX.
+
+69
+00:04:56,170 --> 00:04:56,939
+It really should be.
+
+70
+00:04:57,910 --> 00:05:03,500
+But regardless of that, I highly suggest you keep an eye on WildStar and sign up for that beta.
+
+71
+00:05:03,560 --> 00:05:06,318
+If you're into MMOs, it's very action-oriented.
+
+72
+00:05:06,700 --> 00:05:09,599
+No more of this just, like, stand still and auto-attack people.
+
+73
+00:05:09,700 --> 00:05:12,077
+No, that's not the combat of this game.
+
+74
+00:05:12,520 --> 00:05:16,738
+It's a lot more fluid, a lot more skill shots, it seems like a lot more fun...
+
+75
+00:05:17,320 --> 00:05:20,670
+than really anything on the market right now, so keep an eye on it.
+
+76
+00:05:20,730 --> 00:05:28,799
+Go sign up for the beta, because it's hard to friggin' get into that beta, and you want to be on that list early, so when they include a lot of people, you'll be on it.
+
+77
+00:05:29,800 --> 00:05:34,380
+Other than Wildstar, though, I'd probably tell you to keep your eye on Titanfall.
+
+78
+00:05:34,460 --> 00:05:42,379
+You've probably heard plenty of people talk about this game already, but I was so misinformed about this game, it's not even funny.
+
+79
+00:05:42,780 --> 00:05:45,057
+First of all, I thought it was only on Xbox One.
+
+80
+00:05:45,480 --> 00:05:47,148
+That's wrong, it's on PC as well.
+
+81
+00:05:47,610 --> 00:05:52,148
+Second of all, I thought it was a single-player game with, like, a multiplayer afterthought.
+
+82
+00:05:52,710 --> 00:05:54,967
+That's also wrong, it's multiplayer only.
+
+83
+00:05:55,430 --> 00:05:58,465
+Kind of like a Team Fortress 2, where the whole game from the ground up
+
+84
+00:05:59,450 --> 00:06:14,820
+only for multiplayer it's cool it's crazy it's mech suits it's it's a lot different than what you're used to this is not like Call of Duty 7 Black Ops ghosts versus the ghosts and to train warfare
+
+85
+00:06:15,140 --> 00:06:19,359
+No, this is completely different, and I can't wait for more information about this game.
+
+86
+00:06:19,660 --> 00:06:28,368
+I wish I got a chance to play it, but I didn't, and I'm very, very unfortunately mad that I did not get a chance to sit in line and wait for... And I didn't get to do it.
+
+87
+00:06:30,450 --> 00:06:33,999
+But, what is cool about that game is... Okay, what?
+
+88
+00:06:34,380 --> 00:06:35,012
+Okay, let's move on.
+
+89
+00:06:35,420 --> 00:06:38,928
+So, we're gonna talk about one more thing.
+
+90
+00:06:39,910 --> 00:06:44,759
+Well, actually, two more things that I thought were really interesting at PAX, and they're both indie games.
+
+91
+00:06:45,080 --> 00:06:51,320
+If you're into indie games, then put the cone up to your ear like an old person back in the 1800s and listen to this.
+
+92
+00:06:51,440 --> 00:06:56,609
+So, Octodad 2, well, not really Octodad 2, but Octodad Deadliest Catch...
+
+93
+00:06:57,330 --> 00:06:58,228
+Looks like a great game.
+
+94
+00:06:58,350 --> 00:07:10,360
+It's got a brand new revamped graphics engine, got a bunch of new things to do as the Octopus Father, and I've played almost that whole game on this channel, so when that game actually releases, I'm gonna be playing a lot of it, so keep your eye on that one.
+
+95
+00:07:10,880 --> 00:07:12,073
+Also, for indie stuff,
+
+96
+00:07:12,760 --> 00:07:13,874
+Wasteland Kings.
+
+97
+00:07:14,320 --> 00:07:17,056
+Not sure if you guys have heard of this, but it's by the Vlambeer guys.
+
+98
+00:07:17,640 --> 00:07:19,200
+I did a couple of Vlambeer games on this channel.
+
+99
+00:07:19,220 --> 00:07:22,637
+I did Radical Fishing, well, Ridiculous Fishing, and Super Crate Box.
+
+100
+00:07:23,140 --> 00:07:23,978
+It's the same guys.
+
+101
+00:07:24,080 --> 00:07:29,809
+It's this crazy, like, top-down, roguelike shooter where you have, like, a ton of different weapons and upgrades.
+
+102
+00:07:30,250 --> 00:07:32,028
+It looks, it's actually a prototype.
+
+103
+00:07:32,250 --> 00:07:35,750
+I'm going to put in the description a link to the prototype of the game.
+
+104
+00:07:35,810 --> 00:07:38,827
+It's free, and you can check it out for yourself and see what you think about that.
+
+105
+00:07:39,350 --> 00:07:41,050
+But other than that, I kind of want to wrap this video up.
+
+106
+00:07:41,090 --> 00:07:42,022
+I don't want it to get too long.
+
+107
+00:07:42,670 --> 00:07:47,017
+I do want to say a very, very heartfelt thank you for 150,000 subscribers, guys.
+
+108
+00:07:48,660 --> 00:07:50,100
+And I'm very tired.
+
+109
+00:07:50,140 --> 00:07:51,579
+You can probably already tell this right now.
+
+110
+00:07:51,640 --> 00:07:54,718
+I'm living on caffeine this last couple of days.
+
+111
+00:07:55,040 --> 00:07:57,836
+So I'm probably going to go back and lie down after recording this video.
+
+112
+00:07:58,540 --> 00:07:59,999
+But stay tuned for more stuff.
+
+113
+00:08:00,040 --> 00:08:05,249
+I got like a frog in my throat right now, but I'm not going to redo this video, so I'm going to get progressively worse.
+
+114
+00:08:05,710 --> 00:08:07,370
+But anyways, guys, thank you so much for watching.
+
+115
+00:08:07,390 --> 00:08:08,405
+I really do appreciate it.
+
+116
+00:08:08,750 --> 00:08:10,158
+And I'll see you all next time.
+
+117
+00:08:10,540 --> 00:08:13,284
+And of course, take care, everybody.

@@ -1,0 +1,495 @@
+1
+00:00:09,010 --> 00:00:10,266
+Hey, what is going on everybody?
+
+2
+00:00:10,630 --> 00:00:14,660
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,720 --> 00:00:15,753
+And tonight...
+
+4
+00:00:16,280 --> 00:00:18,496
+Gonna be playing as... I don't know.
+
+5
+00:00:18,980 --> 00:00:19,480
+I don't know.
+
+6
+00:00:19,820 --> 00:00:20,459
+It could be anything.
+
+7
+00:00:20,480 --> 00:00:21,159
+It could be the Scout.
+
+8
+00:00:21,200 --> 00:00:22,319
+It could be the Engineer.
+
+9
+00:00:22,380 --> 00:00:23,059
+It could be the Spy.
+
+10
+00:00:23,080 --> 00:00:23,360
+You know what?
+
+11
+00:00:23,360 --> 00:00:24,078
+We're gonna have a bet.
+
+12
+00:00:24,160 --> 00:00:27,176
+I do this too often, so we're gonna make this interesting.
+
+13
+00:00:28,040 --> 00:00:35,849
+If I'm not playing as the Scout, the Engineer, or the Spy, then you all just won 20 Jermabucks.
+
+14
+00:00:36,490 --> 00:00:39,138
+Now, you're probably wondering, what can I do with Jermabucks?
+
+15
+00:00:39,780 --> 00:00:44,077
+Well, you can head on over to the Jerma store and there's one pretty much in every corner uh...
+
+16
+00:00:44,780 --> 00:00:48,458
+Every Walmart that exists there's at least two Jerma stores.
+
+17
+00:00:48,780 --> 00:00:54,000
+Uh, people think it's a little excessive but I said I didn't think so. I think there had to be a Jerma store on every single corner.
+
+18
+00:00:54,000 --> 00:01:00,639
+And there's like Jerma koozies in there you can put my face on a koozie and there's a mouse pad in there you can get, there's a couple of little print - this is not real uh...
+
+19
+00:01:01,000 --> 00:01:10,678
+I don't even know what I'm doing anymore, anyways guys uh... we're gonna talk about a few things... before I go completely crazy in this commentary.
+
+20
+00:01:11,480 --> 00:01:15,949
+First and foremost, this is going to be casual commentary, as you probably can already tell, this is pretty casual.
+
+21
+00:01:16,490 --> 00:01:24,690
+I got my coffee here, I got my Razer Nostromo here, which I'm not going to own in a couple of weeks, because one of you guys is going to own this.
+
+22
+00:01:24,730 --> 00:01:25,459
+Let me give you the story.
+
+23
+00:01:26,350 --> 00:01:26,875
+So I bought...
+
+24
+00:01:27,500 --> 00:01:29,200
+a Razer Nostromo the other day.
+
+25
+00:01:29,240 --> 00:01:30,533
+Well, like a week ago.
+
+26
+00:01:31,220 --> 00:01:33,420
+And I can't get used to it.
+
+27
+00:01:33,460 --> 00:01:38,300
+It's advertised as a keyboard replacement for hardcore gamers.
+
+28
+00:01:38,300 --> 00:01:47,459
+Like, if you play games all the time on a keyboard, and you want to get, like, better comfort, and you want more buttons and more flexibility, it's supposed to replace this whole keyboard.
+
+29
+00:01:48,140 --> 00:01:53,330
+And, according to what people have said, once you try it, you never go back.
+
+30
+00:01:53,410 --> 00:01:54,748
+And it's, like, the best thing ever.
+
+31
+00:01:54,910 --> 00:01:55,410
+But...
+
+32
+00:01:55,770 --> 00:01:57,169
+I didn't really have that experience.
+
+33
+00:01:57,210 --> 00:02:02,550
+I've been playing PC games for, like, almost 20 years with a keyboard and mouse.
+
+34
+00:02:02,610 --> 00:02:06,670
+And this thing was just, like, putting my hand into a jar of mayonnaise.
+
+35
+00:02:06,730 --> 00:02:09,068
+Like, I could not get used to it.
+
+36
+00:02:09,390 --> 00:02:11,029
+So one of you guys is going to get it.
+
+37
+00:02:11,130 --> 00:02:12,345
+So I'm going to ship it to you.
+
+38
+00:02:12,790 --> 00:02:14,106
+We'll exchange addresses.
+
+39
+00:02:14,470 --> 00:02:16,809
+Do not put your address in the comments section.
+
+40
+00:02:16,870 --> 00:02:18,659
+That is a very terrible idea.
+
+41
+00:02:18,760 --> 00:02:19,409
+Don't do that.
+
+42
+00:02:20,180 --> 00:02:21,598
+If you win, I'll pick you.
+
+43
+00:02:21,720 --> 00:02:23,587
+How to be eligible to win is just write a comment.
+
+44
+00:02:27,120 --> 00:02:33,778
+Make sure you write Razor Dash so I can decipher the comments so I'm not picking random people that don't want it.
+
+45
+00:02:34,340 --> 00:02:38,876
+That's how you can be chosen, and I'll get your address, and I'll ship it to you, and you can check it out for yourself.
+
+46
+00:02:39,980 --> 00:02:43,674
+And now that that's kind of over and done with, I want to talk about...
+
+47
+00:02:45,320 --> 00:02:49,657
+TF2, in a sense, because TF2, I think, does this very well.
+
+48
+00:02:50,340 --> 00:03:11,619
+And we're gonna bring up another game that just recently released, and I was actually gonna make an entire video on this game, but I scratched it, because I did the commentary a few times, and I really couldn't get it right, because I didn't want to piss anybody off, and I didn't want to, like, poke and prod at a company that I actually very highly respect, and we'll go into that in a second, but...
+
+49
+00:03:12,840 --> 00:03:18,329
+TF2 has a fantastic free-to-play model, I think we can all agree on that.
+
+50
+00:03:18,870 --> 00:03:23,988
+The free-to-play model, the freemium way that you play TF2 is very well done.
+
+51
+00:03:24,490 --> 00:03:37,320
+You don't have to buy anything, you can just play, you can just unlock items with achievements, and you can just play and you'll get drops, and none of the things that you unlock are better than the originals.
+
+52
+00:03:37,420 --> 00:03:42,560
+Everything has a downside, nothing is just a pure, straight upgrade than anything of the defaults.
+
+53
+00:03:42,600 --> 00:03:43,460
+We can all agree on that.
+
+54
+00:03:43,480 --> 00:03:44,269
+It's a great model.
+
+55
+00:03:45,240 --> 00:03:58,770
+I played Plants vs. Zombies 2, and I put probably five to six hours into Plants vs. Zombies 2, and I gotta say, that game's really, really heavy with the in-app purchases.
+
+56
+00:03:58,910 --> 00:04:06,669
+It really encourages you to spend a ton of money inside that app store, inside Plants vs. Zombies 2.
+
+57
+00:04:07,170 --> 00:04:09,865
+And I was kind of shocked by this, because first of all,
+
+58
+00:04:10,790 --> 00:04:13,357
+Plants vs. Zombies 2 is not even on PC.
+
+59
+00:04:14,380 --> 00:04:15,176
+I couldn't believe that.
+
+60
+00:04:15,380 --> 00:04:25,370
+When I found out that Plants vs. Zombies 2 was not even installable on the PC, it's only on iOS, I kind of had a little freak out.
+
+61
+00:04:25,430 --> 00:04:26,780
+I was like, why would they do that?
+
+62
+00:04:28,110 --> 00:04:30,447
+Why wouldn't you just put it out on everything at the same time?
+
+63
+00:04:30,830 --> 00:04:34,246
+But that's really besides the point, besides that, which I don't agree with.
+
+64
+00:04:35,070 --> 00:04:37,859
+I didn't really agree with the way that they have purchases in the game.
+
+65
+00:04:38,320 --> 00:04:42,277
+You have to buy some of the old plants that we all used to use and we all used to love.
+
+66
+00:04:43,040 --> 00:04:46,480
+It actually costs money to continue playing through the game.
+
+67
+00:04:46,540 --> 00:04:54,629
+If you get past the first ten levels, and you don't go back and grind out stars, you have to spend five dollars to even continue the campaign.
+
+68
+00:04:55,110 --> 00:05:00,259
+So at that point, it's not even really free to play, it's more so free to download.
+
+69
+00:05:01,000 --> 00:05:04,977
+And if you wanna buy some stuff, then like, nudge nudge, like, go for it, you know?
+
+70
+00:05:05,660 --> 00:05:06,815
+I don't really like that model.
+
+71
+00:05:07,180 --> 00:05:08,379
+It's a fantastic game.
+
+72
+00:05:08,420 --> 00:05:09,139
+The game is great.
+
+73
+00:05:09,180 --> 00:05:10,438
+I love Plants vs. Zombies 2.
+
+74
+00:05:10,600 --> 00:05:11,533
+It's a very fun game.
+
+75
+00:05:12,080 --> 00:05:16,109
+But that just kind of like... It's like taking a cup of coffee, like I got right here.
+
+76
+00:05:16,790 --> 00:05:18,690
+And you got some very delicious coffee.
+
+77
+00:05:18,690 --> 00:05:21,207
+You got like, oh, Dunkin' Donuts, like fresh brewed coffee.
+
+78
+00:05:21,570 --> 00:05:23,485
+You fill it up like halfway with that.
+
+79
+00:05:24,090 --> 00:05:28,588
+And then like Burgah Boy comes over and blows a fucking snot rocket in it.
+
+80
+00:05:28,970 --> 00:05:30,710
+It's like, yeah, the coffee's still good.
+
+81
+00:05:30,750 --> 00:05:32,469
+This is still gonna be like a good coffee.
+
+82
+00:05:32,530 --> 00:05:34,546
+But Burgah Boy just blew a snot in here.
+
+83
+00:05:35,030 --> 00:05:37,778
+Like, I don't want to, I guess I'll drink it.
+
+84
+00:05:38,560 --> 00:05:41,847
+Like, that's how I feel about Plants vs. Zombies 2.
+
+85
+00:05:42,950 --> 00:05:48,089
+And the reason why I bring up TF2, and I talked about TF2's free-to-play system, how it's... I like it.
+
+86
+00:05:48,390 --> 00:05:49,076
+I think it works.
+
+87
+00:05:49,520 --> 00:05:50,190
+And look at Dota 2.
+
+88
+00:05:50,860 --> 00:05:52,737
+Dota 2 gives you everything for free.
+
+89
+00:05:53,060 --> 00:05:54,956
+They unlock all the champions for you.
+
+90
+00:05:55,360 --> 00:06:01,559
+They just want you to go play, and you'll end up spending money just because you, like, wanted to spend money in the game.
+
+91
+00:06:01,940 --> 00:06:06,809
+Now, I know that... I understand the argument here that you're talking about multiplayer games...
+
+92
+00:06:07,310 --> 00:06:11,230
+There's not much to a multiplayer game besides the multiplayer.
+
+93
+00:06:11,330 --> 00:06:15,648
+There is no single-player campaign in TF2 or in Dota.
+
+94
+00:06:16,050 --> 00:06:17,589
+Now, there is a single-player campaign.
+
+95
+00:06:17,650 --> 00:06:28,700
+That's the only thing there is to do in Plants vs. Zombies 2, so it's justified that they make you buy things and spend money on things because you downloaded the game for free and you didn't give them any money at all.
+
+96
+00:06:28,800 --> 00:06:32,690
+Whereas in a multiplayer game, eventually you might do it.
+
+97
+00:06:32,770 --> 00:06:34,797
+You might give money to a multiplayer game.
+
+98
+00:06:35,760 --> 00:06:42,879
+But the whole reason why I'm making this video is because I wanted to say this, like, couple string of sentences that I think really is a good analogy to this.
+
+99
+00:06:43,200 --> 00:06:43,770
+Analogy?
+
+100
+00:06:44,320 --> 00:06:45,887
+Say words, Jerma, correctly, please.
+
+101
+00:06:46,490 --> 00:06:49,126
+A good analogy to this are airlines.
+
+102
+00:06:49,690 --> 00:06:56,810
+And I really don't want to see gaming and the free-to-play model go down the same road as the friggin' airlines.
+
+103
+00:06:56,850 --> 00:07:00,487
+And now, those of us that travel frequently will know exactly what I'm talking about here.
+
+104
+00:07:01,150 --> 00:07:06,849
+Once you go through security, okay, I bought my ticket, I'm ready to go through security, let's go.
+
+105
+00:07:07,250 --> 00:07:09,988
+You go through security and you're stuck there.
+
+106
+00:07:10,330 --> 00:07:17,369
+You can't leave, you can't just like go to the TSA agent and be like, excuse me, can I like get out of here for like an hour and come, but you can't do that.
+
+107
+00:07:17,750 --> 00:07:21,899
+So everything in the airport is insanely expensive.
+
+108
+00:07:22,540 --> 00:07:33,940
+all the drinks, all the food, because they know you can't go anywhere else, and they have you locked in the friggin' airline in the terminal, so you have to spend the money, or else you're just not gonna get a drink today.
+
+109
+00:07:34,100 --> 00:07:37,020
+Like, I don't want that to happen to gaming.
+
+110
+00:07:37,080 --> 00:07:43,619
+I don't want to, like, install a game, and have a pop-up window come up and say, hey, thanks for installing the game, glad you're having a ton of fun.
+
+111
+00:07:44,040 --> 00:07:46,819
+We'd like six dollars now, or go fuck yourself.
+
+112
+00:07:46,920 --> 00:07:50,576
+Like, I don't want that to happen, and I really feel like...
+
+113
+00:07:51,500 --> 00:07:53,038
+we could be getting there soon.
+
+114
+00:07:53,220 --> 00:07:54,729
+So that's really all I want to say.
+
+115
+00:07:54,830 --> 00:08:01,848
+This is not a direct shot at PopCap, because in the very beginning I said I have a lot of respect for PopCap, because they make very good games.
+
+116
+00:08:02,750 --> 00:08:07,168
+But I just want to throw that out there, throw that idea out there that I really don't want to see that happen.
+
+117
+00:08:07,670 --> 00:08:09,526
+And let me know what you think, guys, in the comments section.
+
+118
+00:08:09,970 --> 00:08:25,389
+If you still want to be eligible for the Razer Nostromo, then with your comment about this topic, just put Razer Dash and then your comment, just so I can be able to know that you still do want this Nostromo, but you want to make a comment on this topic.
+
+119
+00:08:25,790 --> 00:08:26,438
+That'll work, too.
+
+120
+00:08:27,330 --> 00:08:28,687
+But yeah, guys, that's gonna wrap it up here.
+
+121
+00:08:28,890 --> 00:08:30,019
+Thank you all so much for watching.
+
+122
+00:08:30,080 --> 00:08:31,072
+I really do appreciate it.
+
+123
+00:08:31,700 --> 00:08:33,259
+And I'll see you guys all next time.
+
+124
+00:08:33,340 --> 00:08:35,623
+And of course, take care, everybody.

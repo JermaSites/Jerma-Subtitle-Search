@@ -1,0 +1,451 @@
+1
+00:00:08,260 --> 00:00:09,456
+Hey, what is going on, everybody?
+
+2
+00:00:09,780 --> 00:00:13,126
+Jerma here with the Team Fortress 2 Smissmas 2012 update.
+
+3
+00:00:15,150 --> 00:00:17,807
+Now, this is not going to cover any of the man versus machine stuff.
+
+4
+00:00:18,210 --> 00:00:22,968
+Just want to talk about the new items, the new weapons that could put into play in Team Fortress 2 with this update.
+
+5
+00:00:23,390 --> 00:00:25,050
+And they are going to start as follows.
+
+6
+00:00:25,070 --> 00:00:25,939
+I'm going to go through three of them.
+
+7
+00:00:26,020 --> 00:00:26,610
+It was only three.
+
+8
+00:00:27,180 --> 00:00:30,520
+I know a lot of us are kind of like, oh, what the hell, man?
+
+9
+00:00:30,600 --> 00:00:31,795
+I wanted like 10 new items.
+
+10
+00:00:32,220 --> 00:00:33,071
+But these items...
+
+11
+00:00:33,720 --> 00:00:34,999
+are pretty substantial.
+
+12
+00:00:35,060 --> 00:00:41,200
+These are not just reskins of a weapon or just one little stat that was added to like, you know, a shovel or something like that.
+
+13
+00:00:41,240 --> 00:00:44,070
+These are very substantial, very interesting items in their own.
+
+14
+00:00:44,110 --> 00:00:49,987
+It's going to take a while to explain at least one of them, which is the first one we're going to talk about, and that is the Vaccinator.
+
+15
+00:00:50,850 --> 00:00:56,030
+So, without confusing you guys, the text on the screen right now is probably going to be pretty confusing.
+
+16
+00:00:56,070 --> 00:01:02,108
+Now let me, without reading a ton of the text and trying to, you know, read you the stats and all that, let me just say what this thing does.
+
+17
+00:01:02,690 --> 00:01:06,750
+This is a specific uber-charging Medi Gun.
+
+18
+00:01:06,850 --> 00:01:11,559
+What that means is that it's going to protect people from specific types of damage.
+
+19
+00:01:11,960 --> 00:01:17,760
+So me healing this heavy right now, just without the uber, me and him take 10% less bullet damage.
+
+20
+00:01:17,840 --> 00:01:19,256
+That's stuff like the scout scattergun.
+
+21
+00:01:19,640 --> 00:01:20,434
+That's the minigun.
+
+22
+00:01:20,760 --> 00:01:23,953
+Stuff that is actually classified as a bullet, we take 10% less of.
+
+23
+00:01:25,500 --> 00:01:26,918
+Now, I can change that.
+
+24
+00:01:27,100 --> 00:01:31,418
+I can change it from bullet damage to blast damage or fire damage.
+
+25
+00:01:31,820 --> 00:01:36,538
+With the number 4, I believe it defaults to number 4, is how you switch this.
+
+26
+00:01:37,000 --> 00:01:39,978
+So, let's say I hit number 4 right now, I'm going to switch over to blast damage.
+
+27
+00:01:40,320 --> 00:01:42,828
+If I hit 4 again, I'm going to switch over to fire damage.
+
+28
+00:01:43,370 --> 00:01:44,761
+10%, it never changes from 10%.
+
+29
+00:01:45,830 --> 00:01:47,786
+We both just take 10% less damage.
+
+30
+00:01:48,310 --> 00:01:50,629
+Now, let's talk about the uber charge.
+
+31
+00:01:50,710 --> 00:01:52,906
+This is where it gets a little bit crazy and a little bit weird.
+
+32
+00:01:53,410 --> 00:01:57,628
+If you look in the lower right, there are four squares there, four different quadrants.
+
+33
+00:01:58,170 --> 00:02:01,207
+Each one of those is a two-second Uber.
+
+34
+00:02:01,710 --> 00:02:03,648
+You don't have to use the whole Uber.
+
+35
+00:02:03,870 --> 00:02:05,830
+We've been waiting for something like this for a long time.
+
+36
+00:02:05,850 --> 00:02:07,244
+I remember people talking about in the comments,
+
+37
+00:02:07,810 --> 00:02:14,509
+like a year ago on one of my Medi Gun videos talking about how cool it would be to have an Uber that you could use halfway through.
+
+38
+00:02:14,810 --> 00:02:16,043
+Like, oh, I filled my Uber up to 20%.
+
+39
+00:02:16,670 --> 00:02:17,519
+I can use 20% of that Uber.
+
+40
+00:02:18,610 --> 00:02:20,589
+They put that in the game now.
+
+41
+00:02:20,670 --> 00:02:21,637
+It's actually a thing.
+
+42
+00:02:22,100 --> 00:02:26,057
+So regardless of how many quadrants you have filled, you can either use one of them
+
+43
+00:02:26,680 --> 00:02:28,279
+two of them, or all of them.
+
+44
+00:02:28,340 --> 00:02:34,559
+You can use all four by holding down the right click, or you can just right click one time and just suck down one of those quadrants.
+
+45
+00:02:34,940 --> 00:02:36,930
+So here is what the Uber Charge actually does.
+
+46
+00:02:37,010 --> 00:02:41,208
+When you Uber Charge, you've probably seen it already on the screen, it's going to put somebody in a little bubble.
+
+47
+00:02:41,710 --> 00:02:44,930
+Uh, they do not, it's not invincibility, it is not invincibility.
+
+48
+00:02:44,990 --> 00:02:50,399
+What happens is, whatever you have selected, whether that's bullet damage, fire damage, or blast damage,
+
+49
+00:02:50,900 --> 00:03:03,469
+You and that person are going to take 75%, not 10%, 75% less damage of that damage type until you're done Ubering them or you change to a different target.
+
+50
+00:03:04,230 --> 00:03:19,320
+Also, on top of this, while you are Uber charging somebody, whatever you have selected for the resistance, let's say you have the bullet damage selected, if your target is taking bullet damage, you get healed for 25% of that incoming bullet damage while they are Uber charged.
+
+51
+00:03:19,960 --> 00:03:26,389
+And talking about just pure stats, this thing has a 50% faster ubercharge rate, which means you'll be getting charges more often.
+
+52
+00:03:26,890 --> 00:03:30,170
+But, and this is a pretty big deal, because it's not the Quick-Fix.
+
+53
+00:03:30,250 --> 00:03:31,517
+This is not the Quick-Fix.
+
+54
+00:03:32,000 --> 00:03:34,892
+It can do overhealing, but it overheals 66% slower.
+
+55
+00:03:36,980 --> 00:03:38,810
+There's a lot going on with this gun.
+
+56
+00:03:38,850 --> 00:03:40,185
+There's a lot going on with this Medi Gun.
+
+57
+00:03:40,650 --> 00:03:43,287
+And hopefully I could break it down a little bit for you there.
+
+58
+00:03:43,730 --> 00:03:44,549
+And go play with it.
+
+59
+00:03:44,590 --> 00:03:45,369
+Go have fun with it, guys.
+
+60
+00:03:45,430 --> 00:03:46,686
+This thing is crazy.
+
+61
+00:03:47,010 --> 00:03:48,540
+But now let's move on to the next thing.
+
+62
+00:03:48,560 --> 00:03:51,988
+Let's move on to the Demoman's new grenade launcher, the Loose Cannon.
+
+63
+00:03:52,890 --> 00:03:57,650
+So this thing is a primary slot replacement, and I guess I can describe this in one way.
+
+64
+00:03:57,770 --> 00:04:01,359
+It's the baby of two items that are already in this game.
+
+65
+00:04:01,900 --> 00:04:07,620
+If you know the detonator from the pyro and the Beggar's Bazooka from the soldier, they got together and had a kid.
+
+66
+00:04:07,680 --> 00:04:08,140
+It's this.
+
+67
+00:04:08,140 --> 00:04:11,470
+This is the Beggar's Bazooka detonator, if that makes any sense at all.
+
+68
+00:04:11,490 --> 00:04:12,114
+Let me try to explain.
+
+69
+00:04:13,240 --> 00:04:18,049
+So the thing shoots cannonballs first off the bat, let's just say that, that's awesome, and they roll around.
+
+70
+00:04:18,470 --> 00:04:24,969
+Now, if a cannonball hits the ground, it's gonna do 50% less damage than if it was not on the ground.
+
+71
+00:04:25,290 --> 00:04:32,940
+So anytime you hit a surface or you hit the ground, it's gonna do a lot less damage, but... if you hit somebody with the cannonball it can go through people.
+
+72
+00:04:33,000 --> 00:04:37,598
+You can actually hit people with the cannonball and it'll go through in a line of people.
+
+73
+00:04:38,000 --> 00:04:42,940
+It also knocks people around and you can detonate this thing in the air.
+
+74
+00:04:43,000 --> 00:04:44,879
+That's what I talked about the detonator in the Beggar's Bazooka.
+
+75
+00:04:45,000 --> 00:04:58,350
+Because you hold the button down and on the lower right you're going to see a bar, when that bar gets to be about 50 or 30 percent of the way, you let go, the thing is going to detonate somewhere in the air depending how long you held it down for.
+
+76
+00:04:58,790 --> 00:05:00,566
+Now, it can blow up in your face.
+
+77
+00:05:01,010 --> 00:05:02,406
+That's where the Beggar's Bazooka comes in.
+
+78
+00:05:02,750 --> 00:05:06,308
+If you hold it down too long, it's just gonna blow up in your face and you're gonna take damage.
+
+79
+00:05:06,730 --> 00:05:15,240
+But, it's very, very fun to try and knock people around with this thing, and shoot this into a hallway with a bunch of people, you're gonna knock it into so many people because the cannonball does damage.
+
+80
+00:05:15,620 --> 00:05:22,580
+So, I don't know right now how this weapon is gonna, you know, be on the list of are these things worth equipping, but it's pretty fun.
+
+81
+00:05:22,640 --> 00:05:25,127
+I will tell you right now, it's very, very fun just to play around with.
+
+82
+00:05:26,110 --> 00:05:41,140
+So let's move on to the third and last weapon of this update, and it is the Rescue Ranger, probably my favorite one so far because it answers the prayers of a lot of big sentry engineer users, and that is, I wish I could move away from my sentry nest.
+
+83
+00:05:41,780 --> 00:05:46,138
+And not have to worry about everything exploding and all my work being thrown down the toilet.
+
+84
+00:05:46,560 --> 00:05:49,758
+What this thing does, it's a ranged sentry healer.
+
+85
+00:05:50,140 --> 00:05:54,038
+Not only is it a projectile shotgun, but it's a ranged sentry healer.
+
+86
+00:05:54,400 --> 00:05:56,560
+It's gonna heal your sentry from any range.
+
+87
+00:05:56,600 --> 00:05:59,960
+You could be 5,000 feet down the road or right next to it.
+
+88
+00:06:00,000 --> 00:06:04,078
+You shoot it with the shotgun a couple times, bada-bing, bada-boom, your sentry is healed.
+
+89
+00:06:04,560 --> 00:06:06,717
+Now, it's very, very, very important to say this.
+
+90
+00:06:07,080 --> 00:06:11,318
+This is not going to replenish ammo into your sentry or rockets.
+
+91
+00:06:11,760 --> 00:06:13,939
+And this will not remove sappers.
+
+92
+00:06:14,000 --> 00:06:21,000
+That's a big deal. So this thing cannot remove sappers or replace ammo into your gun, it can only heal the sentry.
+
+93
+00:06:21,000 --> 00:06:22,973
+So, is this thing worth putting on?
+
+94
+00:06:24,000 --> 00:06:31,269
+I'm gonna say absolutely yes, because I didn't even talk about the second and probably the best feature of this item.
+
+95
+00:06:32,150 --> 00:06:40,809
+This allows you to pick up your sentry gun from anywhere on the map as long as you can see the damn sentry gun.
+
+96
+00:06:41,310 --> 00:06:48,039
+So I can be standing all the way across Dustbowl and right-click and teleport the sentry into my hands.
+
+97
+00:06:48,420 --> 00:06:53,980
+Now when you do that, you are going to be marked for death, but it's a huge upside.
+
+98
+00:06:54,040 --> 00:06:58,858
+That's not even really a downside to me, in my opinion, because you can get your sentry gun out of so much trouble.
+
+99
+00:06:59,400 --> 00:07:07,419
+If you see somebody coming around the corner, if you know the thing's gonna die, you can teleport it to you and run backwards back to the next point or back to the next checkpoint for the payload cart.
+
+100
+00:07:07,760 --> 00:07:09,048
+It is unbelievable.
+
+101
+00:07:09,410 --> 00:07:15,749
+It does take 130 metal to do that, but my goodness gracious, that is the- one of the coolest things I've ever seen in this game.
+
+102
+00:07:16,170 --> 00:07:18,706
+So yes, I'm gonna say absolutely go try this and go put it on.
+
+103
+00:07:19,270 --> 00:07:26,059
+And the downsides, the real downsides of this item are lower clip size and lower maximum ammo capacity.
+
+104
+00:07:26,680 --> 00:07:27,577
+Like, who cares?
+
+105
+00:07:27,720 --> 00:07:28,740
+Like, this thing is ridiculous.
+
+106
+00:07:28,760 --> 00:07:29,260
+Go put it on.
+
+107
+00:07:31,220 --> 00:07:33,279
+So, that is going to wrap up this video, guys.
+
+108
+00:07:33,360 --> 00:07:34,679
+Thank you all so much for watching.
+
+109
+00:07:34,720 --> 00:07:35,635
+I really do appreciate it.
+
+110
+00:07:35,940 --> 00:07:43,079
+And stay tuned for the Man vs. Machine counterpart of this update little series on Smithsmiths 2012 coming in the next couple of days.
+
+111
+00:07:43,440 --> 00:07:44,497
+So, see you guys all soon.
+
+112
+00:07:44,720 --> 00:07:46,700
+And, of course, take care, everybody.
+
+113
+00:07:46,740 --> 00:07:47,625
+Have fun with the new weapons!

@@ -1,0 +1,351 @@
+1
+00:00:08,870 --> 00:00:10,126
+Hey, what is going on, everybody?
+
+2
+00:00:10,470 --> 00:00:14,006
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,770 --> 00:00:17,018
+And tonight, I'm going to be playing as... I don't know.
+
+4
+00:00:17,500 --> 00:00:18,858
+I'm really sick right now.
+
+5
+00:00:19,040 --> 00:00:19,724
+I don't know what to do.
+
+6
+00:00:20,890 --> 00:00:25,349
+No, this is going to be a pretty incoherent video because I am very ill right now, guys.
+
+7
+00:00:25,570 --> 00:00:32,960
+If you follow my Twitter, I made a tweet a couple days ago saying that I woke up as the sickest I've been in a long time.
+
+8
+00:00:33,080 --> 00:00:38,078
+And you probably can't tell, my voice probably doesn't sound that different because it's not really like a cold.
+
+9
+00:00:38,740 --> 00:00:41,559
+It's more so like insta-puke, insta-diarrhea.
+
+10
+00:00:41,720 --> 00:00:45,516
+Like, I'm sorry if you happen to be eating right now and I just ruined your meal.
+
+11
+00:00:46,420 --> 00:01:00,570
+But it is what it is, you know, and I want to make this video just to give kind of an update that I've been under the weather for a couple days, and I'm trying to get better, and my computer needs to be, like, made, like, oh, this had to happen at the stupidest possible time.
+
+12
+00:01:01,250 --> 00:01:05,879
+And I wanted to get so much stuff done, there was a whole lot of things I wanted to do, a whole lot of videos I was planning to make.
+
+13
+00:01:06,560 --> 00:01:11,379
+That just can't be done now, because this last few days I've been pretty much a dead rat.
+
+14
+00:01:11,520 --> 00:01:17,679
+Like, you know when you pick up a dead rat by the tail, and you're like, holy shit, this is a disgusting dead rat.
+
+15
+00:01:17,880 --> 00:01:19,479
+That's, you're holding me right now.
+
+16
+00:01:19,560 --> 00:01:20,968
+Like, that's, I feel like a dead rat.
+
+17
+00:01:21,330 --> 00:01:26,349
+I was actually thinking about putting a picture on the screen of what I look like right now, but it's definitely not there.
+
+18
+00:01:26,550 --> 00:01:30,106
+Because I probably watched this video back, saw the picture, and said...
+
+19
+00:01:30,890 --> 00:01:31,603
+No, fuck no.
+
+20
+00:01:32,010 --> 00:01:32,829
+I'm not going to put that up.
+
+21
+00:01:32,890 --> 00:01:33,422
+That's horrible.
+
+22
+00:01:33,750 --> 00:01:34,636
+So it's probably not there.
+
+23
+00:01:35,260 --> 00:01:36,439
+But point still stands, guys.
+
+24
+00:01:36,500 --> 00:01:37,233
+I feel like crap.
+
+25
+00:01:37,600 --> 00:01:38,292
+I look like crap.
+
+26
+00:01:38,780 --> 00:01:39,965
+It's just a crappy couple days.
+
+27
+00:01:40,970 --> 00:02:03,150
+I actually had to spend yesterday in the ER, and not because I'm, like, really, really sick or something like that, but because with the condition I already have, the disease I already have, on top of this illness, it's very hard for me to, like, take in fluids and stuff, because it just comes right out immediately, so, you know, you can put the pieces together with that if need be.
+
+28
+00:02:03,630 --> 00:02:10,610
+But I had to get like an IV infusion of a couple different pain relievers and some saline, some fluids, just because I couldn't keep anything down.
+
+29
+00:02:10,730 --> 00:02:14,209
+I couldn't keep anything in my body, which obviously is a bad thing.
+
+30
+00:02:14,330 --> 00:02:15,609
+So that's where I was yesterday.
+
+31
+00:02:15,690 --> 00:02:21,948
+Are you sure that you don't want to get an IV shoved up your ass instead of setting up your new computer you just got?
+
+32
+00:02:22,490 --> 00:02:23,544
+An IV doesn't go in your ass.
+
+33
+00:02:23,970 --> 00:02:24,799
+Guys, it goes in your arm.
+
+34
+00:02:25,890 --> 00:02:26,390
+That was a joke.
+
+35
+00:02:27,250 --> 00:02:28,769
+But really, this whole thing got me thinking.
+
+36
+00:02:28,830 --> 00:02:30,284
+This is kind of a whole topic on its own.
+
+37
+00:02:30,870 --> 00:02:33,138
+And chime in if you guys would like to in the comment section.
+
+38
+00:02:33,560 --> 00:02:34,097
+I'd love to hear it.
+
+39
+00:02:34,200 --> 00:02:34,700
+I'm going to burp.
+
+40
+00:02:35,640 --> 00:02:36,140
+Oh, no.
+
+41
+00:02:36,340 --> 00:02:37,108
+No, I'm not going to burp.
+
+42
+00:02:37,250 --> 00:02:37,750
+Hold on.
+
+43
+00:02:39,500 --> 00:02:40,147
+Okay, so we're back.
+
+44
+00:02:41,440 --> 00:02:42,734
+Welcome back to the commentary.
+
+45
+00:02:43,320 --> 00:02:44,839
+Welcome back to the pukeumentary.
+
+46
+00:02:44,940 --> 00:02:46,259
+Is that the title of this video?
+
+47
+00:02:46,320 --> 00:02:47,589
+I don't know, maybe.
+
+48
+00:02:49,020 --> 00:02:49,926
+But anyways, okay.
+
+49
+00:02:50,570 --> 00:02:51,561
+Let's get real here for a second.
+
+50
+00:02:52,390 --> 00:03:03,639
+What I want to talk about in this video, the second half of this video, is how getting sick, and this wasn't something I really thought of until yesterday when I was in the midst of this whole horrible thing.
+
+51
+00:03:04,780 --> 00:03:07,496
+How scary is this goddamn world we live in?
+
+52
+00:03:08,220 --> 00:03:11,710
+Where there's just, like, viruses just floating around.
+
+53
+00:03:11,790 --> 00:03:13,769
+Like, I was lying in bed the other day thinking about this.
+
+54
+00:03:13,830 --> 00:03:15,023
+Just like, this is scary shit.
+
+55
+00:03:15,690 --> 00:03:22,199
+There's just illnesses and viruses just hanging out on, like, a stovetop for you to grab and, like, put your fingers in your mouth.
+
+56
+00:03:22,640 --> 00:03:24,895
+And congratulations, you now have diarrhea.
+
+57
+00:03:25,660 --> 00:03:26,845
+That's a scary thought.
+
+58
+00:03:27,950 --> 00:03:29,429
+And I know that seems a little ridiculous.
+
+59
+00:03:29,470 --> 00:03:33,500
+Oh, I'm going to go over to my friend Harold's house, and this is a nice new stove you got here.
+
+60
+00:03:33,560 --> 00:03:36,078
+Let me put my fingers in my fucking mouth.
+
+61
+00:03:36,420 --> 00:03:37,339
+Like, people don't do that.
+
+62
+00:03:37,400 --> 00:03:38,553
+Well, maybe some of you do.
+
+63
+00:03:39,180 --> 00:03:40,998
+Some people might be, like, under the age of two.
+
+64
+00:03:41,160 --> 00:03:41,857
+Babies do that.
+
+65
+00:03:42,000 --> 00:03:44,449
+Babies grab things and go, and put their hands in.
+
+66
+00:03:44,870 --> 00:03:45,517
+You understand, right?
+
+67
+00:03:46,710 --> 00:03:52,848
+And I didn't even think about this, but there's a huge amount of people that bite their fingernails and bite their fingers, you know, on the sides there.
+
+68
+00:03:53,370 --> 00:03:54,262
+I used to do that all the time.
+
+69
+00:03:54,910 --> 00:03:55,788
+You don't want to get diarrhea.
+
+70
+00:03:55,890 --> 00:03:56,614
+Don't do that anymore.
+
+71
+00:03:57,540 --> 00:04:01,369
+Look, the whole point of this video is you don't want diarrhea, right?
+
+72
+00:04:01,890 --> 00:04:03,627
+There's a checkbox, there's two boxes.
+
+73
+00:04:03,910 --> 00:04:08,009
+One of them says diarrhea, the other one says not diarrhea.
+
+74
+00:04:08,330 --> 00:04:09,656
+Which one of those boxes are you going to check?
+
+75
+00:04:10,520 --> 00:04:11,959
+I'm going to check the knock diarrhea one.
+
+76
+00:04:12,020 --> 00:04:19,309
+I really don't want to wake up with like... It's going to be a record for how many times I've said the word diarrhea in a video.
+
+77
+00:04:20,410 --> 00:04:25,900
+Um, one thing before we go here, before this video wraps up, is Pedialyte, guys.
+
+78
+00:04:26,040 --> 00:04:33,890
+If you don't know what Pedialyte is, Pedialyte is this elixir, this masterful mana potion of the gods when you are sick.
+
+79
+00:04:33,990 --> 00:04:39,979
+If there's anything you take away from this video, besides me being, like, a complete psychopath the last, like, five straight minutes...
+
+80
+00:04:40,980 --> 00:05:01,819
+it's to drink pedialyte it's got a bunch of electrolytes it'll give you more energy it's got zinc to help speed up the recovery process of your illness it's just fantastic it is an absolute dream come true when you are sick it is super gatorade it is ultra power raid the one and only pedialyte and with that I'm going to wrap up this video guys
+
+81
+00:05:02,460 --> 00:05:03,898
+Gonna get my computer squared away.
+
+82
+00:05:04,020 --> 00:05:04,858
+Gonna get it all set up.
+
+83
+00:05:04,940 --> 00:05:07,657
+I got a lot of installation stuff to do in the next day or so.
+
+84
+00:05:08,200 --> 00:05:10,189
+Hopefully I can feel better and get that going.
+
+85
+00:05:10,430 --> 00:05:12,708
+But in the meantime, take care of yourselves.
+
+86
+00:05:12,910 --> 00:05:14,062
+I hope you guys have a great day.
+
+87
+00:05:14,810 --> 00:05:15,889
+And I'll see you all next time.
+
+88
+00:05:15,970 --> 00:05:18,134
+And of course, take care, everybody.

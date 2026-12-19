@@ -1,0 +1,935 @@
+1
+00:00:08,440 --> 00:00:09,776
+Hey, what is going on, everybody?
+
+2
+00:00:10,080 --> 00:00:20,489
+Jerma here with Basecamp Fortress 2, playing as the Scout on CTF Doublecross.
+
+3
+00:00:21,810 --> 00:00:27,478
+And before we get into the video... God, playing Scout and talking, my brain will not be able to handle this.
+
+4
+00:00:28,740 --> 00:00:29,240
+See you later!
+
+5
+00:00:31,050 --> 00:00:31,841
+Today's my birthday.
+
+6
+00:00:32,550 --> 00:00:33,180
+I am 27 years old.
+
+7
+00:00:33,790 --> 00:00:34,372
+September 22nd, 2012.
+
+8
+00:00:36,400 --> 00:00:36,945
+Jerma is 27.
+
+9
+00:00:38,600 --> 00:00:40,195
+So, what does this mean?
+
+10
+00:00:40,700 --> 00:00:41,632
+This means I'm getting old.
+
+11
+00:00:42,300 --> 00:00:45,687
+I'm on the later part of my 20s.
+
+12
+00:00:46,890 --> 00:00:50,425
+Because I used to be able to say I was in my mid-20s, and I can't really say that anymore because...
+
+13
+00:00:51,590 --> 00:00:55,277
+7, 8, 9 is a lot closer to 30 than something like 24, 25, and 26.
+
+14
+00:00:56,940 --> 00:00:59,797
+So now I am a full-fleshed adult.
+
+15
+00:01:00,380 --> 00:01:01,453
+A real adult.
+
+16
+00:01:02,060 --> 00:01:02,577
+Is that a spy?
+
+17
+00:01:02,660 --> 00:01:03,769
+Oh my god.
+
+18
+00:01:05,040 --> 00:01:06,086
+What is this guy doing, man?
+
+19
+00:01:06,910 --> 00:01:08,670
+This guy's acting like a spy.
+
+20
+00:01:08,710 --> 00:01:12,627
+There's nothing I can do besides try and get away from this guy.
+
+21
+00:01:13,450 --> 00:01:14,088
+Oh my god.
+
+22
+00:01:14,150 --> 00:01:15,529
+I actually got away.
+
+23
+00:01:15,590 --> 00:01:17,294
+Oh!
+
+24
+00:01:19,960 --> 00:01:20,460
+Oh!
+
+25
+00:01:21,290 --> 00:01:23,015
+He caught me with a needle right in my back!
+
+26
+00:01:24,520 --> 00:01:25,551
+Oh dear god!
+
+27
+00:01:26,420 --> 00:01:27,423
+Good shot, Medic!
+
+28
+00:01:30,190 --> 00:01:57,779
+coffee actually this is blueberry iced coffee please I'm I'm gonna just beg you guys if you drink coffee if you like the taste of coffee and you have one maybe once in the morning or something or maybe once every couple days you'll have one please try blueberry coffee blueberry coffee is phenomenal you will not regret it it is one of my favorite things in the entire world so please go try some blueberry iced coffee if you like coffee
+
+29
+00:01:59,540 --> 00:02:01,649
+This heavy medic pair, this is bad news.
+
+30
+00:02:04,280 --> 00:02:04,906
+Oh, not anymore!
+
+31
+00:02:06,540 --> 00:02:07,693
+This guy, come on, get out of here.
+
+32
+00:02:08,380 --> 00:02:08,880
+No!
+
+33
+00:02:12,710 --> 00:02:19,647
+Alright, I gotta get the intelligence.
+
+34
+00:02:20,930 --> 00:02:22,098
+That's the number one thing here.
+
+35
+00:02:22,380 --> 00:02:23,190
+Oh hey, so that's a spy.
+
+36
+00:02:24,000 --> 00:02:24,500
+For sure.
+
+37
+00:02:25,140 --> 00:02:26,084
+Bumped right into his butt.
+
+38
+00:02:27,330 --> 00:02:28,447
+Oh, scout on scout.
+
+39
+00:02:28,630 --> 00:02:29,276
+Scout on scout.
+
+40
+00:02:29,780 --> 00:02:30,633
+More scout on scout.
+
+41
+00:02:31,080 --> 00:02:31,580
+Who wants it?
+
+42
+00:02:31,800 --> 00:02:32,180
+More!
+
+43
+00:02:32,180 --> 00:02:32,925
+Who wants some of this?
+
+44
+00:02:35,300 --> 00:02:35,800
+I'm dead.
+
+45
+00:02:36,060 --> 00:02:36,791
+Oh, I'm so dead.
+
+46
+00:02:37,340 --> 00:02:38,434
+Oh my god.
+
+47
+00:02:38,900 --> 00:02:41,059
+How do I keep escaping from these things?
+
+48
+00:02:41,160 --> 00:02:42,469
+I'm insane right now.
+
+49
+00:02:44,000 --> 00:02:44,500
+Ooh.
+
+50
+00:02:46,150 --> 00:02:46,737
+Something's going on.
+
+51
+00:02:47,930 --> 00:02:49,989
+The gods of Team Fortress 2 are being insane.
+
+52
+00:02:50,050 --> 00:02:51,321
+They are letting me do this.
+
+53
+00:02:52,410 --> 00:02:54,829
+Because normally I would get myself killed in all these situations.
+
+54
+00:02:55,010 --> 00:02:55,510
+So...
+
+55
+00:02:58,500 --> 00:03:00,971
+Let me get that intelligence.
+
+56
+00:03:02,980 --> 00:03:03,900
+Oh, I just heard a sentry.
+
+57
+00:03:03,920 --> 00:03:04,425
+There's no way.
+
+58
+00:03:05,940 --> 00:03:06,644
+Oh, it's not up yet.
+
+59
+00:03:09,080 --> 00:03:10,026
+No, I didn't want to go this way.
+
+60
+00:03:10,590 --> 00:03:11,359
+Oh, damn it.
+
+61
+00:03:12,390 --> 00:03:13,176
+Oh, damn it.
+
+62
+00:03:14,990 --> 00:03:15,514
+Oh, no.
+
+63
+00:03:17,330 --> 00:03:18,340
+I did not want to do this.
+
+64
+00:03:19,410 --> 00:03:20,139
+I'm dead.
+
+65
+00:03:20,950 --> 00:03:21,812
+I can't even hit this guy.
+
+66
+00:03:24,620 --> 00:03:26,293
+Oh my god, that was so lucky.
+
+67
+00:03:27,120 --> 00:03:27,969
+I can't walk by here.
+
+68
+00:03:29,080 --> 00:03:30,477
+I cannot, there's nowhere I can go.
+
+69
+00:03:30,740 --> 00:03:34,040
+I might as well just sit here with my fingers in my face.
+
+70
+00:03:34,080 --> 00:03:37,353
+Hold on, I can get up there.
+
+71
+00:03:39,280 --> 00:03:40,270
+Come on, come on.
+
+72
+00:03:41,220 --> 00:03:42,445
+God, this is embarrassing.
+
+73
+00:03:46,260 --> 00:03:50,230
+Well, so I'll tell you a story while I sit here and can't jump over this thing.
+
+74
+00:03:50,290 --> 00:03:53,097
+Oh, it's not up, it's not up.
+
+75
+00:03:54,580 --> 00:03:55,080
+It's not up.
+
+76
+00:03:56,720 --> 00:03:57,220
+Oh!
+
+77
+00:03:58,300 --> 00:04:02,217
+Wow, that was, uh... Gotta use that.
+
+78
+00:04:02,940 --> 00:04:04,993
+My noggin wasn't, uh, being functioning right there.
+
+79
+00:04:06,180 --> 00:04:06,680
+Mmm.
+
+80
+00:04:07,500 --> 00:04:08,122
+Unfortunately.
+
+81
+00:04:10,570 --> 00:04:11,409
+See, are we gonna cap it?
+
+82
+00:04:11,470 --> 00:04:12,089
+What's going on here?
+
+83
+00:04:12,130 --> 00:04:14,058
+Let's cap that thing.
+
+84
+00:04:17,250 --> 00:04:20,316
+Yay, I have a new rank on my strange scattergun.
+
+85
+00:04:22,420 --> 00:04:25,747
+This guy is going to run into that.
+
+86
+00:04:27,050 --> 00:04:28,910
+I just got so confused right there.
+
+87
+00:04:28,930 --> 00:04:31,902
+No!
+
+88
+00:04:33,870 --> 00:04:34,666
+I'll take this guy out.
+
+89
+00:04:34,850 --> 00:04:35,350
+Right in his back.
+
+90
+00:04:35,410 --> 00:04:35,910
+Come on.
+
+91
+00:04:37,230 --> 00:04:38,042
+Spy up top.
+
+92
+00:04:38,590 --> 00:04:39,149
+Oh, baby.
+
+93
+00:04:39,190 --> 00:04:39,772
+Give me those crits.
+
+94
+00:04:42,600 --> 00:04:43,100
+Get crit.
+
+95
+00:04:43,420 --> 00:04:43,920
+Get crit.
+
+96
+00:04:44,060 --> 00:04:44,560
+Where is he?
+
+97
+00:04:45,220 --> 00:04:45,640
+Damn.
+
+98
+00:04:45,640 --> 00:04:46,261
+Oh, man.
+
+99
+00:04:50,830 --> 00:04:51,330
+Whoa!
+
+100
+00:04:51,350 --> 00:04:51,850
+Whoa!
+
+101
+00:04:53,010 --> 00:04:53,926
+What was... did I get him?
+
+102
+00:04:54,170 --> 00:04:54,778
+At least I got him.
+
+103
+00:04:55,650 --> 00:04:56,392
+Didn't get the heavy, though.
+
+104
+00:04:59,660 --> 00:05:01,170
+Oh yeah, blueberry ice coffee, baby.
+
+105
+00:05:02,780 --> 00:05:07,897
+But, the beginning of this video, before all this weird stuff started happening, um... I'm getting old, guys.
+
+106
+00:05:08,820 --> 00:05:10,813
+I'm starting to feel kinda like Grandpa.
+
+107
+00:05:11,800 --> 00:05:14,373
+My joints hurt, my neck hurts, my face hurts.
+
+108
+00:05:15,800 --> 00:05:21,440
+I wake up in the morning sometimes and I'm just like, my god, what did I eat for lunch last night?
+
+109
+00:05:21,480 --> 00:05:22,419
+I have diarrhea.
+
+110
+00:05:22,480 --> 00:05:24,275
+Oh my god.
+
+111
+00:05:24,940 --> 00:05:26,319
+But that is starting to happen now.
+
+112
+00:05:26,360 --> 00:05:28,295
+I'm an actual real, real, real adult.
+
+113
+00:05:28,960 --> 00:05:29,821
+And it's kind of scary.
+
+114
+00:05:40,880 --> 00:05:41,808
+I'll get that guy up there.
+
+115
+00:05:43,140 --> 00:05:44,444
+I will get that guy right now.
+
+116
+00:05:46,290 --> 00:05:46,849
+Get me up here.
+
+117
+00:05:46,870 --> 00:05:47,669
+Get me up the stairs.
+
+118
+00:05:47,710 --> 00:05:49,348
+Around the corner.
+
+119
+00:05:49,570 --> 00:05:50,331
+Around the bend.
+
+120
+00:05:57,440 --> 00:05:57,940
+Take it out.
+
+121
+00:05:58,840 --> 00:05:59,040
+Come on.
+
+122
+00:05:59,040 --> 00:05:59,540
+Come on here.
+
+123
+00:06:00,080 --> 00:06:00,580
+Come on.
+
+124
+00:06:01,100 --> 00:06:01,600
+Come on.
+
+125
+00:06:02,540 --> 00:06:03,418
+I can get that sentry.
+
+126
+00:06:03,500 --> 00:06:04,000
+I can get it.
+
+127
+00:06:06,740 --> 00:06:07,857
+I'm gonna get this sentry down.
+
+128
+00:06:08,020 --> 00:06:08,480
+Come on.
+
+129
+00:06:08,480 --> 00:06:08,980
+Yes.
+
+130
+00:06:10,120 --> 00:06:10,620
+Wow.
+
+131
+00:06:13,320 --> 00:06:13,820
+Ooh.
+
+132
+00:06:15,880 --> 00:06:16,380
+Dammit!
+
+133
+00:06:16,740 --> 00:06:17,240
+Get that!
+
+134
+00:06:17,700 --> 00:06:19,258
+Oh, good job, Demoman!
+
+135
+00:06:19,440 --> 00:06:21,780
+Dammit, I should have went for him first, because he was eating a sandwich.
+
+136
+00:06:21,820 --> 00:06:24,160
+I should have killed him, and I should have killed the sandwich-eating heavy, but I didn't do that.
+
+137
+00:06:24,200 --> 00:06:29,087
+I didn't get the... This respawn time is really, really long.
+
+138
+00:06:30,830 --> 00:06:31,770
+We'll get it, and we're going to get it.
+
+139
+00:06:31,790 --> 00:06:32,656
+We're going to win, for sure.
+
+140
+00:06:34,470 --> 00:06:34,970
+Come on, guys.
+
+141
+00:06:34,990 --> 00:06:35,490
+Come on, guys.
+
+142
+00:06:35,490 --> 00:06:35,970
+Come on, guys.
+
+143
+00:06:35,970 --> 00:06:36,470
+Somebody pick it up.
+
+144
+00:06:38,730 --> 00:06:39,354
+The Ambassador.
+
+145
+00:06:41,590 --> 00:06:42,090
+Here we are.
+
+146
+00:06:43,200 --> 00:06:43,764
+Here we are.
+
+147
+00:06:46,120 --> 00:06:47,707
+You are a spy.
+
+148
+00:06:50,860 --> 00:06:51,414
+Take that.
+
+149
+00:06:51,680 --> 00:06:52,180
+Take that!
+
+150
+00:06:54,180 --> 00:06:55,268
+They got our intelligence.
+
+151
+00:06:55,570 --> 00:06:56,114
+That's not cool.
+
+152
+00:06:58,490 --> 00:06:59,809
+Not going in that front door.
+
+153
+00:06:59,870 --> 00:07:00,998
+No bags.
+
+154
+00:07:02,770 --> 00:07:03,499
+Go around the sewer.
+
+155
+00:07:04,450 --> 00:07:07,535
+We'll go into the sewer and stink like a sewer rat.
+
+156
+00:07:10,680 --> 00:07:11,384
+No, where am I going?
+
+157
+00:07:14,060 --> 00:07:14,560
+Excuse me.
+
+158
+00:07:16,280 --> 00:07:16,947
+I'm gonna get this.
+
+159
+00:07:18,100 --> 00:07:18,928
+I'm gonna cap this.
+
+160
+00:07:19,190 --> 00:07:20,577
+God damn.
+
+161
+00:07:23,010 --> 00:07:23,510
+What?
+
+162
+00:07:23,630 --> 00:07:24,130
+What?
+
+163
+00:07:24,750 --> 00:07:25,720
+What the hell is going on?
+
+164
+00:07:26,670 --> 00:07:28,069
+Oh, he's putting stickies down.
+
+165
+00:07:28,130 --> 00:07:32,857
+Oh, he doesn't even know I'm there.
+
+166
+00:07:34,860 --> 00:07:35,360
+Watch this.
+
+167
+00:07:36,020 --> 00:07:36,520
+Oh!
+
+168
+00:07:36,620 --> 00:07:37,120
+My god!
+
+169
+00:07:38,740 --> 00:07:39,240
+Come on!
+
+170
+00:07:39,280 --> 00:07:39,720
+Come on!
+
+171
+00:07:39,720 --> 00:07:40,220
+Let's go!
+
+172
+00:07:41,580 --> 00:07:42,440
+Come on, at least I'm going to get it.
+
+173
+00:07:42,440 --> 00:07:44,076
+I'll get it far enough where somebody can get it on the other team.
+
+174
+00:07:44,460 --> 00:07:44,998
+On my team.
+
+175
+00:07:45,060 --> 00:07:45,832
+Come on, somebody pick that up.
+
+176
+00:07:46,400 --> 00:07:47,049
+Pick that up, somebody.
+
+177
+00:07:47,110 --> 00:07:47,610
+Come on.
+
+178
+00:07:49,450 --> 00:07:50,100
+Somebody get that.
+
+179
+00:07:50,690 --> 00:07:51,367
+It's right there.
+
+180
+00:07:51,490 --> 00:07:52,377
+Come on, somebody get that.
+
+181
+00:07:54,130 --> 00:07:54,630
+Come on, Spy.
+
+182
+00:07:54,650 --> 00:07:55,150
+Just touch it.
+
+183
+00:07:55,350 --> 00:07:56,143
+Just touch it, Spy.
+
+184
+00:07:56,550 --> 00:07:57,056
+Oh, no.
+
+185
+00:07:58,170 --> 00:07:58,670
+No.
+
+186
+00:08:00,640 --> 00:08:01,298
+I'm going to get that.
+
+187
+00:08:01,380 --> 00:08:02,368
+I'm going to cap it right now.
+
+188
+00:08:03,880 --> 00:08:04,393
+Whoa.
+
+189
+00:08:04,680 --> 00:08:05,282
+No, I'm not.
+
+190
+00:08:07,410 --> 00:08:08,500
+What is this guy doing here?
+
+191
+00:08:09,550 --> 00:08:11,056
+How do we get two people spawn camping?
+
+192
+00:08:12,020 --> 00:08:13,007
+Spawn camping.
+
+193
+00:08:14,780 --> 00:08:15,357
+Dude, let's go.
+
+194
+00:08:15,460 --> 00:08:16,245
+I'm doing this thing.
+
+195
+00:08:18,640 --> 00:08:19,742
+I need some backup.
+
+196
+00:08:24,910 --> 00:08:25,410
+Come on.
+
+197
+00:08:30,630 --> 00:08:31,228
+Need to get that.
+
+198
+00:08:31,290 --> 00:08:31,799
+Need to touch it.
+
+199
+00:08:32,370 --> 00:08:32,870
+Need to touch it.
+
+200
+00:08:33,860 --> 00:08:34,360
+I touched it!
+
+201
+00:08:34,680 --> 00:08:35,180
+Yes!
+
+202
+00:08:35,360 --> 00:08:35,860
+Yes!
+
+203
+00:08:35,940 --> 00:08:36,440
+Alright.
+
+204
+00:08:36,500 --> 00:08:37,766
+Now somebody go over there and grab it.
+
+205
+00:08:40,600 --> 00:08:41,639
+We can win this right now.
+
+206
+00:08:41,680 --> 00:08:43,279
+We can win this right freaking now.
+
+207
+00:08:43,400 --> 00:08:43,900
+Touch it.
+
+208
+00:08:44,030 --> 00:08:44,530
+Come on, man.
+
+209
+00:08:46,090 --> 00:08:46,590
+Good.
+
+210
+00:08:46,590 --> 00:08:47,090
+Good.
+
+211
+00:08:47,510 --> 00:08:47,810
+Good.
+
+212
+00:08:47,810 --> 00:08:50,710
+Oh, come on.
+
+213
+00:08:50,750 --> 00:08:51,508
+We gotta get this.
+
+214
+00:08:51,590 --> 00:08:52,090
+Come on.
+
+215
+00:08:54,990 --> 00:08:55,843
+I'm going to get this.
+
+216
+00:08:56,310 --> 00:08:56,951
+It's gonna happen.
+
+217
+00:09:02,160 --> 00:09:03,181
+Oh, now they got a soldier here.
+
+218
+00:09:10,230 --> 00:09:10,730
+No!
+
+219
+00:09:10,990 --> 00:09:11,597
+I got it, I got it!
+
+220
+00:09:12,670 --> 00:09:13,537
+No, I'm getting stuck on stuff.
+
+221
+00:09:15,050 --> 00:09:15,596
+Oh, this is it.
+
+222
+00:09:16,810 --> 00:09:17,513
+That's not a spy.
+
+223
+00:09:19,040 --> 00:09:19,540
+Where am I going?
+
+224
+00:09:19,700 --> 00:09:20,334
+What am I doing that for?
+
+225
+00:09:20,620 --> 00:09:22,831
+Oh my god, my brain just fried, but this is gonna be it.
+
+226
+00:09:24,560 --> 00:09:25,489
+And... boom!
+
+227
+00:09:26,700 --> 00:09:28,727
+Thank you guys so much for watching Facecam Fortress 2.
+
+228
+00:09:29,710 --> 00:09:30,608
+Jerma the old man.
+
+229
+00:09:30,690 --> 00:09:32,096
+I'm old now, so 27 years old.
+
+230
+00:09:35,130 --> 00:09:35,800
+I'm so sad.
+
+231
+00:09:36,430 --> 00:09:37,970
+But anyways, thank you so much for watching, guys.
+
+232
+00:09:37,990 --> 00:09:38,744
+Really do appreciate it.
+
+233
+00:09:39,090 --> 00:09:40,329
+And I'll catch you guys all next time.
+
+234
+00:09:40,390 --> 00:09:42,620
+And of course, take care, everybody.

@@ -1,0 +1,331 @@
+1
+00:00:08,770 --> 00:00:09,905
+Hey, what is going on everybody?
+
+2
+00:00:10,250 --> 00:00:21,009
+Jerma here with a Team Fortress 2 gameplay commentary, and tonight I'm going to be playing as the spy with the ambassador, the kunai, and the Dead Ringer.
+
+3
+00:00:21,630 --> 00:00:23,884
+My typical spy setup, a lot of you guys know that.
+
+4
+00:00:24,750 --> 00:00:27,189
+This video is going to discuss the spy.
+
+5
+00:00:27,350 --> 00:00:29,160
+It's gonna be kind of a casual commentary.
+
+6
+00:00:29,220 --> 00:00:30,318
+Gonna sit back and talk about things.
+
+7
+00:00:30,420 --> 00:00:32,776
+Relax, drink a few Dr. Peppers, you know, crack one open.
+
+8
+00:00:33,340 --> 00:00:35,519
+If I had one, I would, but I have one already open.
+
+9
+00:00:35,600 --> 00:00:37,837
+So that joke does not exist because I can't make it.
+
+10
+00:00:38,220 --> 00:00:40,174
+But I want to talk about the old spy.
+
+11
+00:00:41,060 --> 00:00:44,179
+Those of you that will remember, and I don't know why I thought about this.
+
+12
+00:00:44,300 --> 00:00:46,500
+It was when I was getting this gameplay, I thought about it.
+
+13
+00:00:46,500 --> 00:00:52,529
+Because there's a couple of instances where my knife comes down really quickly and I was like, you know what, wasn't there a time...
+
+14
+00:00:53,350 --> 00:00:54,805
+when the spy didn't have that?
+
+15
+00:00:55,330 --> 00:00:55,923
+And there wasn't.
+
+16
+00:00:56,270 --> 00:01:02,190
+For those of you that do not know, the spy's backstab animation never was like this.
+
+17
+00:01:02,330 --> 00:01:04,620
+It was never this quick a few years ago.
+
+18
+00:01:04,720 --> 00:01:06,135
+Actually, it was probably more than that.
+
+19
+00:01:06,620 --> 00:01:07,514
+But it was when the game came out.
+
+20
+00:01:07,940 --> 00:01:10,996
+When the game came out, and maybe for like six, seven, eight months after the game came out,
+
+21
+00:01:11,800 --> 00:01:15,790
+The backstab animation took almost a full second to complete.
+
+22
+00:01:15,930 --> 00:01:18,349
+You brought the knife up, and then you brought the knife down.
+
+23
+00:01:18,490 --> 00:01:19,987
+It was kind of slow.
+
+24
+00:01:20,230 --> 00:01:27,300
+In comparison to what it is right now, where it's almost a quarter of a second when you stab somebody, it's just... It was much longer than that.
+
+25
+00:01:27,500 --> 00:01:33,168
+And I'm sure... I'm gonna put a link in the description here of what it looks like compared to what it looks like now.
+
+26
+00:01:34,430 --> 00:01:34,930
+I'm old.
+
+27
+00:01:36,210 --> 00:01:37,102
+Like, seriously.
+
+28
+00:01:37,650 --> 00:01:42,047
+I thought about this, and this change happened when I was in college.
+
+29
+00:01:42,690 --> 00:01:47,009
+It's almost, like, what, four or five years ago now that this change was made.
+
+30
+00:01:47,210 --> 00:01:52,509
+And I remember sitting in my college dormitory and being like, oh, wow, they changed the backstab animation.
+
+31
+00:01:52,730 --> 00:01:55,746
+I'm young and fun and young and good-looking.
+
+32
+00:01:56,490 --> 00:01:58,123
+And fast forward a little bit.
+
+33
+00:01:59,090 --> 00:01:59,881
+I'm an old shithead.
+
+34
+00:02:00,550 --> 00:02:03,420
+I'm just sitting here drinking Dr. Peppers five years later.
+
+35
+00:02:03,520 --> 00:02:07,438
+I really can't even believe that it's been five years since that change.
+
+36
+00:02:07,800 --> 00:02:14,329
+And this is also kind of around the time when they added the compression blast to the Pyro, because the Pyro never had the compression blast.
+
+37
+00:02:14,810 --> 00:02:20,767
+And I'm just going through all these changes in my head and thinking to myself, if you were to tell me when I was in college...
+
+38
+00:02:21,850 --> 00:02:28,729
+All this stuff is going to be hats, there's going to be new backstab animations, Pyro's going to have a thing that knocks people away with his compression blaster.
+
+39
+00:02:29,010 --> 00:02:32,109
+If you told me all this stuff, I would say, what the hell are you talking about?
+
+40
+00:02:32,190 --> 00:02:36,930
+TF2 is just like a fun multiplayer game that I play online sometimes.
+
+41
+00:02:37,030 --> 00:02:45,739
+I would have never believed that this would have turned into the TF2 hat combat simulation virtual reality Burgah Boy 2012 Emperor of Earth.
+
+42
+00:02:46,980 --> 00:02:48,586
+I would never have been able to guess that.
+
+43
+00:02:49,690 --> 00:02:50,540
+So what's the point here?
+
+44
+00:02:51,330 --> 00:02:51,830
+What's the point?
+
+45
+00:02:51,850 --> 00:02:52,668
+Why did I make this video?
+
+46
+00:02:52,750 --> 00:02:53,823
+What's the point of me making this video?
+
+47
+00:02:54,390 --> 00:02:59,939
+The point is, from right now, July... Hold on, I need to... Yeah, yeah.
+
+48
+00:03:00,360 --> 00:03:01,385
+July 22nd, Monday of 2013.
+
+49
+00:03:04,600 --> 00:03:06,193
+Where is this game going to be five years from now?
+
+50
+00:03:07,120 --> 00:03:14,738
+In 13, 14, 15, 16, 17, 18... In 2018, if TF2 still has an active community, if they're still making updates, or if TF3 comes out...
+
+51
+00:03:15,420 --> 00:03:16,693
+What the hell are they going to do?
+
+52
+00:03:17,320 --> 00:03:20,830
+How are they going to change this game even more than they already have drastically done it?
+
+53
+00:03:20,910 --> 00:03:26,908
+And I don't think anyone will ever be able to foresee it because nobody could foresee that there was going to be a hat economy.
+
+54
+00:03:27,430 --> 00:03:28,645
+Who the hell knew that was going to happen?
+
+55
+00:03:29,030 --> 00:03:33,168
+Who in their right mind could have ever said that TF2 was going to have a hat economy?
+
+56
+00:03:33,750 --> 00:03:34,250
+What?
+
+57
+00:03:34,790 --> 00:03:36,302
+What are you talking about?
+
+58
+00:03:37,230 --> 00:03:39,860
+And it interests me for a very specific reason.
+
+59
+00:03:39,980 --> 00:03:52,129
+It's because when you get older, and you look back at the games that you've been playing, and you look back at the games that have been out for a very long time, that have undergone huge, drastic changes, and you can remember back to when the game was completely different.
+
+60
+00:03:52,950 --> 00:04:10,740
+It's kind of sad and kind of a little depressing, but it's cool at the same time, because you get to see from the beginning of a game's life to where it's currently standing, and you get to see all the changes, all the things that happened, and it sort of reminds me, now we're going a little bit deeper here, but the console generations.
+
+61
+00:04:10,840 --> 00:04:12,052
+Like, I've been alive.
+
+62
+00:04:12,780 --> 00:04:27,670
+long enough to see all the console generations, all the way back from, like, the Atari almost, the regular Nintendo, the whole Super Nintendo, N64, PlayStation 1, all those generational changes, I've seen everything.
+
+63
+00:04:27,870 --> 00:04:29,523
+And it's crazy to think about...
+
+64
+00:04:30,450 --> 00:04:36,380
+Team Fortress 2 has gone through just about one and a half console generations.
+
+65
+00:04:36,480 --> 00:04:42,616
+I mean, it started during the midst of the Xbox 360 and the PS3, the prime of those two consoles.
+
+66
+00:04:44,300 --> 00:04:46,336
+2006, 2007, everybody had one, everyone was using one.
+
+67
+00:04:46,880 --> 00:04:52,349
+And we're gonna go into the Xbox One and the PS4, and TF2 is still here, still actively played.
+
+68
+00:04:52,770 --> 00:04:58,487
+So it's done its own, in quotes, console generational leaps, if that makes any sense.
+
+69
+00:04:59,330 --> 00:05:14,149
+and I truly do wonder if TF2 eventually if there is no tf3 if they will do some type of source 2.0 port because I'm sure a lot of you guys know the source engine the new source engine is currently being worked on so
+
+70
+00:05:14,930 --> 00:05:18,529
+A world where we would see maybe another generational jump for this game.
+
+71
+00:05:18,630 --> 00:05:23,640
+Team Fortress 2 is a complete graphical reworking or a port to the new Source Engine.
+
+72
+00:05:23,700 --> 00:05:24,672
+I don't know if that's gonna happen.
+
+73
+00:05:25,280 --> 00:05:29,877
+It's obviously just wishful thinking at this point, because who knows what Valve's gonna do with this game.
+
+74
+00:05:30,680 --> 00:05:31,276
+Nobody knows.
+
+75
+00:05:31,440 --> 00:05:33,410
+But that's really where I want to take this video.
+
+76
+00:05:33,490 --> 00:05:34,442
+Just want to wrap it up here, guys.
+
+77
+00:05:35,110 --> 00:05:39,687
+A quick little casual commentary about the Spy, and then transitioning, kind of going off on a tangent about...
+
+78
+00:05:40,490 --> 00:05:42,839
+consoles and stuff, but that's gonna wrap it up here.
+
+79
+00:05:43,000 --> 00:05:44,159
+I'll see you guys all next time.
+
+80
+00:05:44,240 --> 00:05:45,779
+Thank you all so much for watching.
+
+81
+00:05:45,840 --> 00:05:46,775
+I really do appreciate it.
+
+82
+00:05:47,120 --> 00:05:48,159
+And I'll see you guys all next time.
+
+83
+00:05:48,240 --> 00:05:50,403
+And of course, take care, everybody.

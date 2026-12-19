@@ -1,0 +1,383 @@
+1
+00:00:03,580 --> 00:00:07,197
+Hey, what's happening everybody?
+
+2
+00:00:07,720 --> 00:00:11,757
+Jerma here with a gameplay commentary on Hand of Fate.
+
+3
+00:00:12,380 --> 00:00:14,653
+A recently released game on Steam.
+
+4
+00:00:15,780 --> 00:00:16,470
+And it's fun!
+
+5
+00:00:17,160 --> 00:00:18,200
+And I kinda just wanna talk about it.
+
+6
+00:00:18,200 --> 00:00:20,416
+This is gonna be one of those videos where I just kinda talk about a game.
+
+7
+00:00:21,000 --> 00:00:21,886
+This one in particular.
+
+8
+00:00:22,610 --> 00:00:23,110
+And here we go!
+
+9
+00:00:23,850 --> 00:00:25,103
+So, what is Hand of Fate?
+
+10
+00:00:25,770 --> 00:00:27,188
+You're watching right now, you probably have no idea.
+
+11
+00:00:27,330 --> 00:00:30,345
+Or maybe you do, because a lot of people have been starting to talk about it more recently.
+
+12
+00:00:31,290 --> 00:00:38,227
+It's a deck-building RPG hybrid Arkham Asylum rogue-like board game.
+
+13
+00:00:39,530 --> 00:00:40,030
+Whoa!
+
+14
+00:00:40,150 --> 00:00:44,310
+How dare you try to convince me that that many genres will work in a game?
+
+15
+00:00:44,370 --> 00:00:47,868
+That is absurd and disgusting and I hope you get killed.
+
+16
+00:00:48,290 --> 00:00:48,929
+I'm out of here.
+
+17
+00:00:48,970 --> 00:00:49,510
+I'm leaving.
+
+18
+00:00:49,510 --> 00:00:50,168
+Whoa, whoa, whoa.
+
+19
+00:00:50,250 --> 00:00:51,689
+You just threw your fucking drink at me.
+
+20
+00:00:51,750 --> 00:00:52,429
+Hold on a second.
+
+21
+00:00:52,470 --> 00:00:53,006
+Hey, hey, hey!
+
+22
+00:00:53,150 --> 00:00:54,829
+No, I'm not going to convince me.
+
+23
+00:00:54,890 --> 00:00:55,390
+Stop.
+
+24
+00:00:55,470 --> 00:00:56,568
+Just listen to me for a second.
+
+25
+00:00:56,690 --> 00:00:58,038
+Okay, what do you want?
+
+26
+00:00:58,300 --> 00:00:58,809
+Make it quick.
+
+27
+00:00:59,460 --> 00:01:01,937
+The reason why the game is so much fun... Yes?
+
+28
+00:01:02,300 --> 00:01:07,259
+Is because it... Is the experience of how you... You make a deck and you fight your... Oh, please tell me!
+
+29
+00:01:07,560 --> 00:01:09,917
+It's the... It's about how... That's what I thought.
+
+30
+00:01:10,400 --> 00:01:11,058
+Good day, Emily!
+
+31
+00:01:11,120 --> 00:01:11,833
+No, no, no, no, no!
+
+32
+00:01:12,240 --> 00:01:14,770
+I can't... It's just hard to put into words why the game's fun.
+
+33
+00:01:14,850 --> 00:01:16,928
+Just... Just... You're ugly!
+
+34
+00:01:17,190 --> 00:01:17,690
+He's gone.
+
+35
+00:01:20,110 --> 00:01:22,217
+But that's the problem that I have with Hand of Fate.
+
+36
+00:01:23,100 --> 00:01:30,469
+I've been sitting here trying to come up with how I'm going to explain how this game works or what this game is for at least probably 40 minutes.
+
+37
+00:01:31,010 --> 00:01:34,986
+I've been sitting here just, I don't know, how do you explain this game to somebody that doesn't know what it is?
+
+38
+00:01:35,970 --> 00:01:38,858
+Because at its core, it doesn't have a core.
+
+39
+00:01:39,580 --> 00:01:43,217
+It's got so many things going on that you can't say it's one or the other.
+
+40
+00:01:43,780 --> 00:01:46,758
+If I tell you this is a card game, that's not true.
+
+41
+00:01:47,020 --> 00:01:51,340
+That's not entirely true, because you're watching me brawl guys with an axe and bury it into their chests.
+
+42
+00:01:51,440 --> 00:01:53,879
+Like, this is not a card game that you're watching right now.
+
+43
+00:01:53,960 --> 00:01:54,889
+This is a brawler.
+
+44
+00:01:55,980 --> 00:02:06,909
+If you were to walk in and you had no idea what this game was, and you came in at two separate intervals, and you saw this on the first time, and this on the second time, you might think this is two entirely different games.
+
+45
+00:02:07,850 --> 00:02:08,679
+And it kind of is.
+
+46
+00:02:09,670 --> 00:02:12,267
+On one hand, you have the deck building, and on the other hand, you have the combat.
+
+47
+00:02:12,810 --> 00:02:22,740
+And as easy as I can put this, as simple as I can explain this in like three sentences or less, you unlock cards by playing through the game and achieving certain goals.
+
+48
+00:02:23,180 --> 00:02:30,598
+You then take those cards and make a deck, which then you traverse on a game board and fight your own deck.
+
+49
+00:02:31,440 --> 00:02:32,153
+And permadeath.
+
+50
+00:02:32,500 --> 00:02:37,488
+If you lose, you have to start from the beginning of the level again and maybe do some deck modifications.
+
+51
+00:02:38,590 --> 00:02:39,438
+Hope that made sense.
+
+52
+00:02:40,670 --> 00:02:49,169
+And the confusion that sets in when you initially see somebody play this game... I saw somebody stream this game a long time ago, and I thought to myself, what am I even watching?
+
+53
+00:02:49,710 --> 00:02:50,889
+What the fuck is this guy doing?
+
+54
+00:02:50,930 --> 00:02:52,947
+I don't even... I don't like this.
+
+55
+00:02:53,370 --> 00:02:53,870
+I don't like it.
+
+56
+00:02:54,570 --> 00:02:59,639
+I actually ended up installing the game and playing for like 15 minutes before I gave up.
+
+57
+00:03:00,420 --> 00:03:02,536
+And you can't do that with this game.
+
+58
+00:03:03,020 --> 00:03:06,055
+This game's tutorial is not only very easy...
+
+59
+00:03:07,100 --> 00:03:08,299
+It's not the whole game.
+
+60
+00:03:08,340 --> 00:03:09,389
+It's not the point of the game.
+
+61
+00:03:09,450 --> 00:03:11,545
+And I jumped in wanting something immediately.
+
+62
+00:03:12,170 --> 00:03:16,378
+And I got overwhelmed with everything and had no idea what was going on.
+
+63
+00:03:17,420 --> 00:03:25,050
+And part of me is glad that I didn't give it a chance back when it was in Early Access, and I didn't really start to play it till right now, because it's done now.
+
+64
+00:03:25,410 --> 00:03:35,639
+It's released, it is 1.0, it is no longer in Early Access, so I get to experience the game that was intended to be played at the initial conception of the game.
+
+65
+00:03:36,660 --> 00:03:39,935
+And besides the game, besides the gameplay, besides what I've been talking about so far,
+
+66
+00:03:40,940 --> 00:03:46,818
+My favorite part about this title is the fact that it was on Early Access and it released.
+
+67
+00:03:47,420 --> 00:03:47,920
+And it's good.
+
+68
+00:03:49,010 --> 00:03:57,040
+That alone is enough to make me happy because we've seen in the past so many early access games that kind of just get stuck in limbo.
+
+69
+00:03:57,200 --> 00:03:59,917
+Some of them are like abandoned almost entirely.
+
+70
+00:04:00,480 --> 00:04:11,829
+So it's refreshing to see a title like this in just over one year's development time after being funded on Kickstarter for $55,000 by the way, which by industry standards is...
+
+71
+00:04:13,030 --> 00:04:16,368
+a handful of quarters at this point in the state of the industry.
+
+72
+00:04:16,830 --> 00:04:17,590
+But it's great to see that.
+
+73
+00:04:17,610 --> 00:04:20,585
+It's great to see it actually releasing, coming out, and people enjoying it, and it's a fun game.
+
+74
+00:04:21,590 --> 00:04:27,270
+And I think my most enjoyment from this game comes from the choose-your-own-adventure aspect that it has in it.
+
+75
+00:04:27,290 --> 00:04:28,778
+Because, like I said, you unlock cards.
+
+76
+00:04:29,180 --> 00:04:32,597
+When you unlock cards in this game, you don't know what they do.
+
+77
+00:04:33,140 --> 00:04:40,019
+You have to physically put them in your deck and run into them RNG on the game board before you even know what they do.
+
+78
+00:04:40,500 --> 00:04:41,290
+And some of them are...
+
+79
+00:04:42,140 --> 00:04:48,669
+very clever, you'll run into them thinking you know how it's gonna play out, but in fact, this vampire wanted to suck your blood for money.
+
+80
+00:04:49,250 --> 00:04:56,989
+And you have to make that decision, because health is a resource, food is a resource, every single time you take a step on the game board, you lose one food.
+
+81
+00:04:57,610 --> 00:05:03,459
+And it's jumbling all these resources and managing them, or mismanaging them, like I do very frequently when I play,
+
+82
+00:05:04,440 --> 00:05:09,899
+makes it an interesting dynamic because you kind of like to lose as much as you like to win.
+
+83
+00:05:10,160 --> 00:05:18,969
+My enjoyment does stem from finding these cards that I've never seen before and watching the interesting story of the card play out in front of me.
+
+84
+00:05:20,050 --> 00:05:24,419
+So hopefully you've gotten some type of coherent message from this video.
+
+85
+00:05:25,140 --> 00:05:28,736
+And the game currently right now is sitting at $20 because of its launch sale.
+
+86
+00:05:29,560 --> 00:05:34,289
+And I think it's going to go to $25 when it's all said and done after the whole sale thing.
+
+87
+00:05:34,870 --> 00:05:35,750
+But that's going to wrap it up, guys.
+
+88
+00:05:35,770 --> 00:05:38,405
+Just wanted to give a little bit of a quick shout out to the game because I thought it was really fun.
+
+89
+00:05:39,290 --> 00:05:40,129
+And that's going to wrap it up.
+
+90
+00:05:40,170 --> 00:05:42,558
+Is that the fucking bottle guy again?
+
+91
+00:05:46,510 --> 00:05:47,547
+Hey, this is a neighborhood!
+
+92
+00:05:47,710 --> 00:05:48,292
+Slow down!
+
+93
+00:05:50,920 --> 00:05:52,000
+Oh shit, I hit him right in the face.
+
+94
+00:05:52,020 --> 00:05:53,385
+I hit him right in the face.
+
+95
+00:05:54,730 --> 00:05:56,277
+Oh, come.
+
+96
+00:05:59,090 --> 00:06:00,713
+Trimma, Trimma, you alright?

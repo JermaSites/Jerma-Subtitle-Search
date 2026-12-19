@@ -1,0 +1,3691 @@
+1
+00:00:26,420 --> 00:00:26,920
+Hey.
+
+2
+00:00:29,030 --> 00:00:29,913
+Good morning.
+
+3
+00:00:31,800 --> 00:00:32,483
+How are you?
+
+4
+00:00:36,940 --> 00:00:38,289
+We might be on the wrong microphone.
+
+5
+00:00:38,410 --> 00:00:39,272
+No, no, we're not.
+
+6
+00:00:42,560 --> 00:00:43,060
+How you doing?
+
+7
+00:00:43,580 --> 00:00:44,307
+Why does it sound so low?
+
+8
+00:00:45,580 --> 00:00:46,080
+Hello.
+
+9
+00:00:47,570 --> 00:00:48,319
+What's going on with my mic?
+
+10
+00:00:49,330 --> 00:00:50,132
+Does my mic sound fine?
+
+11
+00:00:54,560 --> 00:00:55,312
+Does it sound normal?
+
+12
+00:00:55,820 --> 00:00:56,681
+Why does it look so low?
+
+13
+00:01:02,590 --> 00:01:03,309
+What's going on here?
+
+14
+00:01:03,350 --> 00:01:03,918
+Let me test it.
+
+15
+00:01:04,810 --> 00:01:05,398
+Hello, hello!
+
+16
+00:01:05,560 --> 00:01:07,506
+Why is it doing that?
+
+17
+00:01:08,710 --> 00:01:09,210
+Hold on.
+
+18
+00:01:14,130 --> 00:01:14,992
+Let me swap it out.
+
+19
+00:01:19,860 --> 00:01:20,362
+One sec.
+
+20
+00:01:25,100 --> 00:01:25,600
+How's that?
+
+21
+00:01:27,330 --> 00:01:29,319
+Let me mess with the gain on it real quick.
+
+22
+00:01:31,590 --> 00:01:31,910
+How's that?
+
+23
+00:01:31,910 --> 00:01:32,310
+Better?
+
+24
+00:01:32,310 --> 00:01:32,810
+No?
+
+25
+00:01:32,960 --> 00:01:33,320
+Better?
+
+26
+00:01:33,320 --> 00:01:33,820
+No?
+
+27
+00:01:34,760 --> 00:01:35,070
+Better?
+
+28
+00:01:35,070 --> 00:01:35,570
+No?
+
+29
+00:01:37,790 --> 00:01:38,399
+That is very weird.
+
+30
+00:01:38,500 --> 00:01:39,148
+Why is it doing that?
+
+31
+00:01:40,160 --> 00:01:41,988
+Well, anyways, hi, welcome to another stream.
+
+32
+00:01:44,600 --> 00:01:45,947
+We've got an interesting one today.
+
+33
+00:01:48,200 --> 00:01:49,087
+Is there a limiter on it?
+
+34
+00:01:49,390 --> 00:01:50,438
+No, I don't know.
+
+35
+00:01:51,970 --> 00:01:55,496
+Maybe it like the did the game mess with my mic last night?
+
+36
+00:01:57,480 --> 00:01:58,228
+That didn't change anything.
+
+37
+00:01:59,360 --> 00:02:01,463
+Hold on.
+
+38
+00:02:05,590 --> 00:02:06,192
+That's very weird.
+
+39
+00:02:09,360 --> 00:02:14,797
+Um... Why is it doing this?
+
+40
+00:02:15,880 --> 00:02:22,791
+it's not like super low but I can see it's definitely way lower than it should be I streamed yesterday
+
+41
+00:02:28,060 --> 00:02:31,064
+Anyways, we've got some fun stuff today.
+
+42
+00:02:35,130 --> 00:02:41,796
+We've got, first of all, the House Flipper devs are here to do a Q&A.
+
+43
+00:02:45,660 --> 00:02:46,224
+So we're going to do that.
+
+44
+00:02:47,270 --> 00:02:48,437
+We're also going to do
+
+45
+00:02:50,670 --> 00:02:51,170
+Some other games.
+
+46
+00:02:51,440 --> 00:02:52,568
+I want to finish Dream Corps.
+
+47
+00:02:54,100 --> 00:02:56,092
+Dream Corps is something I want to get done.
+
+48
+00:02:57,460 --> 00:02:57,960
+It is...
+
+49
+00:02:59,240 --> 00:03:00,606
+Something I've been putting off for a long time.
+
+50
+00:03:03,560 --> 00:03:06,505
+But you know, I'm going to finish it.
+
+51
+00:03:10,070 --> 00:03:15,036
+Let me check one more thing before I do this because it's very odd.
+
+52
+00:03:17,880 --> 00:03:21,566
+I'm going to put the gain up on this and lower it somewhere else.
+
+53
+00:03:24,430 --> 00:03:24,930
+How's that?
+
+54
+00:03:25,050 --> 00:03:25,510
+Better?
+
+55
+00:03:25,510 --> 00:03:26,010
+Better?
+
+56
+00:03:27,240 --> 00:03:28,886
+Because it's very odd that this is happening.
+
+57
+00:03:29,990 --> 00:03:31,204
+Didn't change a single setting.
+
+58
+00:03:31,670 --> 00:03:31,910
+Alright.
+
+59
+00:03:31,910 --> 00:03:35,787
+Well, I have to drop a few other things, but that's fine.
+
+60
+00:03:36,350 --> 00:03:37,877
+I'll figure this out tomorrow.
+
+61
+00:03:40,690 --> 00:03:44,679
+But yeah, we've got house slipper devs waiting in the wings.
+
+62
+00:03:45,100 --> 00:03:48,730
+Uh, we took questions from the Discord and also from...
+
+63
+00:03:48,870 --> 00:03:50,549
+I think they were doing it too.
+
+64
+00:03:50,630 --> 00:03:51,595
+They were taking questions as well.
+
+65
+00:03:54,710 --> 00:03:55,759
+Though I'm very curious.
+
+66
+00:03:55,880 --> 00:03:56,739
+I've seen some of them.
+
+67
+00:03:56,800 --> 00:03:57,504
+I have gone through them.
+
+68
+00:03:58,670 --> 00:03:59,618
+We've got some pretty good questions.
+
+69
+00:04:01,030 --> 00:04:02,397
+So let's, I'm going to give him a call right now.
+
+70
+00:04:02,940 --> 00:04:03,712
+Oh, I got to start the game.
+
+71
+00:04:04,240 --> 00:04:04,868
+Should I start the game?
+
+72
+00:04:05,880 --> 00:04:07,169
+Because we're going to play House Flipper 2.
+
+73
+00:04:08,640 --> 00:04:10,311
+I'm not a great interviewer, by the way.
+
+74
+00:04:11,820 --> 00:04:13,099
+So we'll see how this goes.
+
+75
+00:04:13,180 --> 00:04:15,144
+I'm going to be like Mr. Interview.
+
+76
+00:04:18,690 --> 00:04:20,227
+I'm going to call them right now.
+
+77
+00:04:20,490 --> 00:04:21,729
+These are the House Flipper.
+
+78
+00:04:21,790 --> 00:04:27,060
+I think it's a dev and a kind of community manager.
+
+79
+00:04:27,240 --> 00:04:27,740
+Let's see.
+
+80
+00:04:30,940 --> 00:04:31,440
+Hello there.
+
+81
+00:04:31,500 --> 00:04:32,763
+Hi.
+
+82
+00:04:36,450 --> 00:04:37,341
+So who do we have?
+
+83
+00:04:38,050 --> 00:04:38,676
+Yeah, I can hear you fine.
+
+84
+00:04:40,310 --> 00:04:40,810
+Awesome.
+
+85
+00:04:41,870 --> 00:04:46,079
+You are with myself, Sufin, and... Regsburg, hello.
+
+86
+00:04:46,420 --> 00:04:46,952
+How you doing?
+
+87
+00:04:47,320 --> 00:04:47,820
+What's going on?
+
+88
+00:04:47,920 --> 00:04:48,625
+Ooh, how you doing?
+
+89
+00:04:50,980 --> 00:04:51,759
+Very well, thank you.
+
+90
+00:04:51,780 --> 00:04:54,909
+We've just finished our own summer update stream.
+
+91
+00:04:55,370 --> 00:04:56,244
+Oh yeah, that was cool.
+
+92
+00:04:56,590 --> 00:04:57,526
+Yeah, very nice.
+
+93
+00:04:57,790 --> 00:04:59,441
+So you guys were just live right now?
+
+94
+00:05:00,690 --> 00:05:00,970
+Yeah.
+
+95
+00:05:00,970 --> 00:05:02,744
+Oh, alright.
+
+96
+00:05:03,510 --> 00:05:04,010
+Cool.
+
+97
+00:05:05,230 --> 00:05:07,729
+So we're going to hang out for like 30, 40 minutes.
+
+98
+00:05:07,890 --> 00:05:09,935
+We'll just go until we can get through the questions or whatever.
+
+99
+00:05:11,980 --> 00:05:12,754
+Awesome.
+
+100
+00:05:13,080 --> 00:05:13,766
+Okay, awesome.
+
+101
+00:05:14,250 --> 00:05:21,498
+We do have dev in, not only dev in chat, by the way, dev in call to all of you watching, which is, that's crazy.
+
+102
+00:05:23,420 --> 00:05:25,439
+It's a pleasure to be here.
+
+103
+00:05:25,500 --> 00:05:27,478
+Thank you very much for having us on.
+
+104
+00:05:27,660 --> 00:05:28,327
+Hello, chat.
+
+105
+00:05:29,500 --> 00:05:30,154
+Can you guys see the chat?
+
+106
+00:05:30,440 --> 00:05:30,959
+Look at the chat.
+
+107
+00:05:30,980 --> 00:05:31,360
+Look at the chat.
+
+108
+00:05:31,360 --> 00:05:31,860
+It's going.
+
+109
+00:05:33,060 --> 00:05:36,586
+Do you want me to start the game or we have everybody in the game that's going to be playing?
+
+110
+00:05:38,870 --> 00:05:40,417
+Yeah, yeah, we're just...
+
+111
+00:05:41,120 --> 00:05:44,009
+It's not swift in playing, the game lies.
+
+112
+00:05:44,390 --> 00:05:46,241
+Yeah, there is a lie.
+
+113
+00:05:47,890 --> 00:05:51,820
+It's Regberg who will be playing even though it's my name on the screen.
+
+114
+00:05:51,820 --> 00:05:52,320
+That's right.
+
+115
+00:05:52,460 --> 00:05:53,647
+I'm just going to pick, I'll just do Sam.
+
+116
+00:05:54,230 --> 00:05:55,257
+Anywhere in particular you guys want to go?
+
+117
+00:05:57,210 --> 00:06:00,099
+No, let's just go crazy.
+
+118
+00:06:00,380 --> 00:06:01,919
+Dude, it's the middle of summer here.
+
+119
+00:06:01,960 --> 00:06:03,409
+How about snowy suburbs?
+
+120
+00:06:05,100 --> 00:06:05,648
+Oh, nice.
+
+121
+00:06:06,560 --> 00:06:07,060
+Alright.
+
+122
+00:06:07,480 --> 00:06:15,388
+snowy suburb sounds fun alright you guys loading in yep yeah alright so this is gonna be interesting because
+
+123
+00:06:16,870 --> 00:06:19,261
+You guys obviously know this game in and out.
+
+124
+00:06:21,110 --> 00:06:24,657
+I'm very curious to see what a dev does in the game.
+
+125
+00:06:26,240 --> 00:06:26,740
+Oh.
+
+126
+00:06:26,920 --> 00:06:27,420
+Uh-oh.
+
+127
+00:06:27,640 --> 00:06:28,140
+Uh-oh.
+
+128
+00:06:28,440 --> 00:06:29,419
+How does a dev play this game?
+
+129
+00:06:29,460 --> 00:06:29,620
+Okay.
+
+130
+00:06:29,620 --> 00:06:30,120
+Will I just...
+
+131
+00:06:34,340 --> 00:06:36,130
+First of all, mouse and keyboard only, right?
+
+132
+00:06:36,190 --> 00:06:37,023
+Like, let's not...
+
+133
+00:06:37,490 --> 00:06:38,509
+Wait, you don't play with a controller?
+
+134
+00:06:38,550 --> 00:06:39,954
+I thought you guys would play with a controller, right?
+
+135
+00:06:41,900 --> 00:06:44,678
+No, that's the wrong thing to do.
+
+136
+00:06:45,000 --> 00:06:47,860
+We have some very lovely House Flipper 2 controllers.
+
+137
+00:06:47,860 --> 00:06:49,760
+But we have some lovely House Flipper 2 controllers.
+
+138
+00:06:49,780 --> 00:06:50,707
+We're not using them.
+
+139
+00:06:52,460 --> 00:06:53,930
+It has controller support, right?
+
+140
+00:06:53,950 --> 00:06:55,041
+You can play with the controller if you want.
+
+141
+00:06:55,950 --> 00:06:56,754
+Yeah, of course.
+
+142
+00:06:57,920 --> 00:07:04,598
+okay cool yeah but yeah so are you a controller or a mouse and keyboard it depends on the game
+
+143
+00:07:05,140 --> 00:07:06,508
+Well, Frank, first question of the Q&A.
+
+144
+00:07:06,890 --> 00:07:07,390
+Look at that.
+
+145
+00:07:07,440 --> 00:07:07,940
+Alright.
+
+146
+00:07:08,570 --> 00:07:15,828
+uh I am hey I am a it depends on the game if it's a third person action game
+
+147
+00:07:16,810 --> 00:07:19,645
+I will be playing with controller.
+
+148
+00:07:20,670 --> 00:07:24,938
+If it's anything else, usually it'll be, if it's a first-person shooter, keyboard and mouse.
+
+149
+00:07:25,800 --> 00:07:27,511
+If it's a strategy game, keyboard and mouse.
+
+150
+00:07:28,840 --> 00:07:31,070
+Uh, it, wait, I'm supposed to be the one asking people that mad at me.
+
+151
+00:07:31,090 --> 00:07:32,274
+I'm supposed to be the one asking questions.
+
+152
+00:07:33,780 --> 00:07:37,055
+No, this is, this is an open forum where this is an open forum.
+
+153
+00:07:38,200 --> 00:07:38,700
+Exactly.
+
+154
+00:07:38,720 --> 00:07:39,220
+Yeah.
+
+155
+00:07:39,430 --> 00:07:40,336
+Open floor Q&A.
+
+156
+00:07:42,370 --> 00:07:44,210
+Now you guys, you do have a list, right?
+
+157
+00:07:44,230 --> 00:07:45,596
+You got a list of a bunch of questions to go through?
+
+158
+00:07:46,640 --> 00:07:53,377
+We've taken some best questions from our community and yours that we have prepared.
+
+159
+00:07:54,800 --> 00:07:59,248
+But we're happy to take any questions from yourself or from chat.
+
+160
+00:08:00,330 --> 00:08:02,626
+And we actually have some questions for you as well.
+
+161
+00:08:03,170 --> 00:08:03,670
+Okay.
+
+162
+00:08:03,850 --> 00:08:04,300
+Alright.
+
+163
+00:08:04,300 --> 00:08:04,800
+Hold on.
+
+164
+00:08:04,860 --> 00:08:05,648
+I should have brought a tie.
+
+165
+00:08:06,800 --> 00:08:12,998
+Maybe the first one, can we do a poll in the chat, mouse and keyboard versus controller?
+
+166
+00:08:13,520 --> 00:08:14,586
+Because I'm just really...
+
+167
+00:08:15,350 --> 00:08:24,667
+intrigued by the idea uh keyboard mouse is going to obliterate win that's good to hear that that's what I wanted to hear thank you chat
+
+168
+00:08:26,070 --> 00:08:33,347
+But yeah, I guess the, the, this is, this is, this build is curious already, but I guess my, my
+
+169
+00:08:34,550 --> 00:08:40,699
+My big question for you would first be about the House Flipper Invitational 3.
+
+170
+00:08:41,440 --> 00:08:42,492
+It was so much fun to
+
+171
+00:08:43,220 --> 00:08:50,410
+be a part of it and see it really become such a such a long and interesting contest.
+
+172
+00:08:50,710 --> 00:08:51,414
+It was really cool.
+
+173
+00:08:53,850 --> 00:08:54,527
+I was glad to do it.
+
+174
+00:08:54,650 --> 00:08:56,401
+I think I told you guys before that
+
+175
+00:08:57,910 --> 00:09:03,658
+I kind of like the idea of doing the competition that's not really... Is it a little different than other competitions?
+
+176
+00:09:04,980 --> 00:09:08,016
+How do you do a house build competition and not in real life?
+
+177
+00:09:08,820 --> 00:09:10,789
+Because I thought before it would be fun to do.
+
+178
+00:09:10,970 --> 00:09:11,800
+This is a long time ago.
+
+179
+00:09:12,670 --> 00:09:15,557
+to do a like house flipping IRL stream.
+
+180
+00:09:16,680 --> 00:09:23,490
+where, but getting that many people to actually do that is kind of, that's insane.
+
+181
+00:09:23,550 --> 00:09:24,576
+That's almost impossible to do.
+
+182
+00:09:25,340 --> 00:09:32,470
+But this game just lets you kind of just make whatever you want and just kind of put it out there.
+
+183
+00:09:32,490 --> 00:09:34,142
+And I figured that's like a kind of a fun thing to do.
+
+184
+00:09:35,170 --> 00:09:39,507
+And it was honestly just something, it was just a fun thing to do one day with some of my friends.
+
+185
+00:09:40,370 --> 00:09:42,285
+And now we're in the third one.
+
+186
+00:09:42,970 --> 00:09:44,800
+And I have fun every single time.
+
+187
+00:09:44,820 --> 00:09:46,666
+It's like the most fun I have on stream almost every time we do it.
+
+188
+00:09:48,150 --> 00:09:49,749
+Whoa, that's awesome to hear.
+
+189
+00:09:49,830 --> 00:09:54,507
+Yeah, it was so much fun as a viewer as well, just watching along and...
+
+190
+00:09:55,190 --> 00:10:00,520
+I think the excitement of every house, you have no idea what to expect.
+
+191
+00:10:00,720 --> 00:10:02,827
+And some of them weren't even houses.
+
+192
+00:10:03,930 --> 00:10:11,627
+I actually have a question from Rex, somebody called Rex from your Discord who asked us,
+
+193
+00:10:12,790 --> 00:10:17,747
+uh what houses from the House Flipper invitationals did the House Flipper team find the funniest
+
+194
+00:10:18,790 --> 00:10:22,298
+or what strategies were not expected.
+
+195
+00:10:22,940 --> 00:10:25,707
+For me personally, the most unexpected one was
+
+196
+00:10:26,910 --> 00:10:30,726
+Doug Doug Stans and Andre, who did the
+
+197
+00:10:31,750 --> 00:10:39,899
+casino oh yeah that was my yeah I love this one too and uh oh yeah that was great then the whole story of that was crazy
+
+198
+00:10:41,180 --> 00:10:43,987
+Exactly, the storytelling, what I loved about it.
+
+199
+00:10:45,290 --> 00:10:46,264
+Really, really great one.
+
+200
+00:10:46,690 --> 00:10:46,990
+Okay.
+
+201
+00:10:46,990 --> 00:10:50,356
+The thing about this game that I think grabs people when we do these events like that is.
+
+202
+00:10:53,100 --> 00:11:00,169
+because you can just kind of do whatever you want and not even including custom content because the first round had no custom content at all.
+
+203
+00:11:00,710 --> 00:11:02,638
+It was only that second round that allowed it.
+
+204
+00:11:03,100 --> 00:11:08,348
+But just being able to custom content alone for a lot of these, like the Scooby-Doo house and stuff was...
+
+205
+00:11:09,330 --> 00:11:14,718
+Being able just to put up random stuff on the walls, or just change whole wallpapers if you want, or...
+
+206
+00:11:16,400 --> 00:11:18,109
+You can kind of just tell a story.
+
+207
+00:11:18,250 --> 00:11:21,766
+It's almost like a little RP event that you can make in the game, which is weird.
+
+208
+00:11:22,730 --> 00:11:23,882
+I think it's the only game I've really...
+
+209
+00:11:24,590 --> 00:11:32,069
+played that allowed just sort of, hey, you can just kind of make an RP map that's not like something like a Garry's Mod or something.
+
+210
+00:11:32,310 --> 00:11:33,585
+It really does feel like it's a little...
+
+211
+00:11:34,010 --> 00:11:38,618
+like mini like map maker in the game which is fun yeah
+
+212
+00:11:39,560 --> 00:11:44,919
+The comparison to Gary's mod is exactly how I feel watching the House Slipper Invitational.
+
+213
+00:11:45,100 --> 00:11:45,869
+It feels like...
+
+214
+00:11:46,780 --> 00:11:52,178
+the it's so sandboxing that it's really really up to you like the rp one with
+
+215
+00:11:52,700 --> 00:11:56,872
+I believe it was RTGameCrickenAndLime who did the Scooby-Doo RP.
+
+216
+00:11:59,840 --> 00:12:02,508
+I loved that one because of the RP.
+
+217
+00:12:02,990 --> 00:12:03,807
+They got so into it.
+
+218
+00:12:03,930 --> 00:12:04,516
+You don't even really...
+
+219
+00:12:04,900 --> 00:12:06,270
+I guess I never really thought that...
+
+220
+00:12:07,660 --> 00:12:12,048
+this this game the sandbox mode itself really just kind of is like a map maker
+
+221
+00:12:12,930 --> 00:12:14,589
+Now there's, there's no, there's no script.
+
+222
+00:12:14,650 --> 00:12:15,810
+There's no scripting, right?
+
+223
+00:12:15,830 --> 00:12:21,866
+Like there's no, you can't do like, oh, like events that happened during this way if this happens, but it kind of, it's just like a fun little map maker.
+
+224
+00:12:23,610 --> 00:12:26,629
+It's actually being used as a mapmaker by our level designers.
+
+225
+00:12:26,870 --> 00:12:28,195
+That's like how we used to...
+
+226
+00:12:29,700 --> 00:12:37,219
+Like when we were just introducing it, we were like, hey guys, you're pretty much using the same tools as our team to build houses.
+
+227
+00:12:37,420 --> 00:12:37,900
+That's cool.
+
+228
+00:12:37,900 --> 00:12:39,488
+Which sounds pretty awesome, yeah.
+
+229
+00:12:41,760 --> 00:12:45,046
+Yeah, and on top of that too, at least for me, I...
+
+230
+00:12:46,910 --> 00:12:50,978
+one of the things I was gonna do that I kind of, I didn't do is I was gonna make a like,
+
+231
+00:12:51,740 --> 00:12:58,369
+Willy Wonka type house where... Like a choose your own adventure house where it was...
+
+232
+00:12:59,310 --> 00:13:07,907
+the map is was going to just kind of take you all over the place you would have to choose doors and I was going to have chat choose what door to go into and it'd be different things in each room uh so
+
+233
+00:13:09,290 --> 00:13:16,107
+the idea of making making a choose your own adventure game in a House Flipper sandbox mode
+
+234
+00:13:17,150 --> 00:13:19,619
+It's just, I never would have thought that that would be possible, but it is.
+
+235
+00:13:22,670 --> 00:13:27,649
+Yeah, that's a, it's a really good, a good point and I'm really excited
+
+236
+00:13:27,790 --> 00:13:35,968
+And for that reason, for the Scooby DLC, we had Jay, our UX designer, on stream with us.
+
+237
+00:13:37,090 --> 00:13:42,598
+sneaking at the fact that escape room mechanics will be coming alongside the
+
+238
+00:13:43,880 --> 00:13:44,754
+Scooby-Doo DLC.
+
+239
+00:13:45,120 --> 00:13:46,298
+Escape room mechanics?
+
+240
+00:13:46,420 --> 00:13:47,831
+What do you mean escape room mechanics?
+
+241
+00:13:48,940 --> 00:13:53,167
+So you'll have like, I mean, I can't talk too much details right now,
+
+242
+00:13:54,630 --> 00:14:00,720
+But things that you'd expect to find in an escape room like digital locks and the ability
+
+243
+00:14:00,800 --> 00:14:04,929
+to make puzzles and trap doors and things like that will be coming into the game.
+
+244
+00:14:05,150 --> 00:14:06,115
+Okay, that's pretty awesome.
+
+245
+00:14:07,100 --> 00:14:13,237
+Because I was just saying that, oh, there's no scripting in the making a house, but...
+
+246
+00:14:14,360 --> 00:14:20,557
+That's kind of like making events be able to happen if you do A then B happens in the actual game, in the map?
+
+247
+00:14:21,760 --> 00:14:22,260
+Yeah.
+
+248
+00:14:22,280 --> 00:14:22,780
+That's cool.
+
+249
+00:14:23,300 --> 00:14:25,773
+What's, what's the release date on all this potentially?
+
+250
+00:14:27,040 --> 00:14:31,537
+We don't have a concrete release date yet, but we've been saying
+
+251
+00:14:32,420 --> 00:14:38,429
+goobtober so we're hoping it will be October and we're aiming for October but
+
+252
+00:14:39,010 --> 00:14:42,056
+We we don't have a guarantee on it right now, but that's alright.
+
+253
+00:14:44,460 --> 00:14:51,308
+I'm laughing a little bit because I'm noticing that I'm just, I do this thing where I'm just putting up random walls while we're talking.
+
+254
+00:14:53,510 --> 00:14:54,114
+So relaxing.
+
+255
+00:14:54,920 --> 00:14:59,669
+I have not even thought my brain power has been like wall up, then go right.
+
+256
+00:14:59,970 --> 00:15:00,496
+And then click.
+
+257
+00:15:01,870 --> 00:15:07,458
+So I can't say I'm making the best house for us on this Q&A stream, but you know, it is what it is.
+
+258
+00:15:08,500 --> 00:15:09,505
+You're doing awesome, man.
+
+259
+00:15:10,370 --> 00:15:11,059
+It's beautiful.
+
+260
+00:15:11,910 --> 00:15:13,013
+In its own way.
+
+261
+00:15:15,960 --> 00:15:17,008
+I did have a question for you.
+
+262
+00:15:17,210 --> 00:15:21,698
+How was it as a player in the tournament as you...
+
+263
+00:15:22,960 --> 00:15:27,350
+You switched in the final round from host to contestant yourself.
+
+264
+00:15:27,470 --> 00:15:29,097
+How was that change of pace for you?
+
+265
+00:15:29,880 --> 00:15:34,398
+Well, it's fun because I've played this game a lot, obviously, right?
+
+266
+00:15:34,840 --> 00:15:36,518
+Over the years, House of Super 1, House of Super 2.
+
+267
+00:15:36,720 --> 00:15:37,220
+Yeah.
+
+268
+00:15:37,950 --> 00:15:45,788
+so playing I kind of didn't really want to play that much in the game because of my incredible experience you know and I it would have been unfair for me to have played uh for real
+
+269
+00:15:46,730 --> 00:15:53,499
+uh so but getting one of the things about watching people play that haven't really played before
+
+270
+00:15:54,520 --> 00:15:58,797
+I think that's some of the most fun in the world because people have to sit back
+
+271
+00:15:59,660 --> 00:16:04,430
+And first of all, the learning curve of this game is not very large, but it's still kind of there.
+
+272
+00:16:04,430 --> 00:16:07,530
+You need to know how to build a wall and you know what tool does what.
+
+273
+00:16:07,550 --> 00:16:08,823
+You need to know why the tool does what.
+
+274
+00:16:09,510 --> 00:16:14,719
+But throwing people into a scenario where they maybe don't know that much about like house design or house flipping or...
+
+275
+00:16:15,460 --> 00:16:21,297
+structural what what is and isn't interesting or good in a structural integrity for a house hey go build a house you have an hour
+
+276
+00:16:22,240 --> 00:16:29,388
+is from a viewer perspective, at least for me, because I was effectively just watching it over the course of the weeks after.
+
+277
+00:16:30,890 --> 00:16:35,887
+going to everybody's VODs and perspectives and just seeing how they handled, hey, build a house now.
+
+278
+00:16:36,910 --> 00:16:37,815
+Um, was great.
+
+279
+00:16:38,620 --> 00:16:45,090
+And I did playing in it though, the actual PVP thing, which I think we'll touch upon that a little bit later.
+
+280
+00:16:45,150 --> 00:16:46,055
+Uh,
+
+281
+00:16:48,830 --> 00:16:50,058
+There's a market there, guys.
+
+282
+00:16:50,360 --> 00:16:51,277
+There's a market there.
+
+283
+00:16:51,420 --> 00:16:55,886
+And I'm telling you, I feel like there's a market in there for like a PvP mode in the game.
+
+284
+00:16:59,470 --> 00:17:00,978
+It would be cool to see it, actually.
+
+285
+00:17:01,400 --> 00:17:01,900
+I know.
+
+286
+00:17:02,040 --> 00:17:03,039
+Esports, let's go.
+
+287
+00:17:03,100 --> 00:17:04,829
+House Slipper Esports.
+
+288
+00:17:04,930 --> 00:17:05,714
+House Slipper Esports.
+
+289
+00:17:07,040 --> 00:17:09,604
+I could die happy if there was a House Flipper esport event.
+
+290
+00:17:13,670 --> 00:17:15,256
+You'll be one of the main casters for sure.
+
+291
+00:17:19,210 --> 00:17:20,219
+Yeah, that would be really cool.
+
+292
+00:17:20,360 --> 00:17:24,948
+I mean the PvP ending of the tournament was a really nice twist on it.
+
+293
+00:17:25,990 --> 00:17:31,079
+And I like that the sky building was so clutch in the end.
+
+294
+00:17:31,760 --> 00:17:34,608
+Yeah, that adds like a whole other dynamic to the whole game.
+
+295
+00:17:35,390 --> 00:17:36,356
+I like when games...
+
+296
+00:17:38,630 --> 00:17:44,798
+can become a game that's not the game do you know what I mean doing even the tournament in the first place
+
+297
+00:17:45,940 --> 00:17:51,738
+that's like not this game from the ground up is a you build houses you flip them
+
+298
+00:17:52,300 --> 00:17:59,158
+and you clean stuff and you build interesting things and you can make a cool property, a like PVP competition between people
+
+299
+00:17:59,820 --> 00:18:03,999
+I like taking things and seeing things that are not really not supposed to do that.
+
+300
+00:18:04,140 --> 00:18:05,028
+And then you just do it anyways.
+
+301
+00:18:06,300 --> 00:18:07,643
+I have some of the most fun doing that.
+
+302
+00:18:11,350 --> 00:18:11,850
+Cool.
+
+303
+00:18:13,900 --> 00:18:14,507
+Alright.
+
+304
+00:18:15,700 --> 00:18:16,383
+We have a...
+
+305
+00:18:18,090 --> 00:18:25,178
+A funny question from Coco from your Discord who asked,
+
+306
+00:18:26,840 --> 00:18:33,439
+House Flipper devs will bessie the beaver ever respond to the illegal dam construction allegations
+
+307
+00:18:33,900 --> 00:18:38,828
+And I believe my colleague, I came up with a little announcement on this.
+
+308
+00:18:40,270 --> 00:18:41,062
+So here we go.
+
+309
+00:18:41,550 --> 00:18:42,719
+At this time,
+
+310
+00:18:44,150 --> 00:18:51,219
+Bessidy Beaver maintains her innocence and refuses to comment on any ongoing investigations.
+
+311
+00:18:52,280 --> 00:18:56,368
+The alleged illegal construction is something we, Frozen District,
+
+312
+00:18:57,350 --> 00:18:58,481
+have no comment on.
+
+313
+00:18:59,350 --> 00:19:04,968
+We would simply like to remind viewers that all beavers are innocent until proven guilty.
+
+314
+00:19:05,610 --> 00:19:06,110
+Guys.
+
+315
+00:19:06,170 --> 00:19:08,037
+That's something incriminating.
+
+316
+00:19:11,190 --> 00:19:17,268
+Our thoughts are with Bessie and beavers everywhere at this difficult and sensitive time.
+
+317
+00:19:17,830 --> 00:19:18,330
+Thank you.
+
+318
+00:19:18,670 --> 00:19:19,478
+Great question, Coco.
+
+319
+00:19:19,700 --> 00:19:20,180
+There you go.
+
+320
+00:19:20,180 --> 00:19:20,701
+There's your answer.
+
+321
+00:19:26,950 --> 00:19:27,661
+What else do we have?
+
+322
+00:19:28,270 --> 00:19:34,438
+Oh, we had a great question from Austin, also from your Discord, who asked...
+
+323
+00:19:36,340 --> 00:19:44,138
+Will you guys please consider making my ex's house as an option so I can sell all their furniture?
+
+324
+00:19:45,040 --> 00:19:49,137
+And our official answer to that is good news in sandbox mode.
+
+325
+00:19:49,820 --> 00:19:51,608
+You can totally do this by yourself.
+
+326
+00:19:52,010 --> 00:19:53,930
+You don't need an update.
+
+327
+00:19:53,970 --> 00:19:58,164
+You can recreate your ex's house and do with it as you please.
+
+328
+00:19:59,950 --> 00:20:06,288
+that's a that's a wild stuff you know making an x as a house to then like yeah I'm gonna sell that
+
+329
+00:20:06,970 --> 00:20:07,600
+You're not getting that.
+
+330
+00:20:08,290 --> 00:20:09,669
+I'm going to destroy this wall too.
+
+331
+00:20:09,710 --> 00:20:10,566
+I never liked that wall.
+
+332
+00:20:10,790 --> 00:20:12,500
+We always put that wallpaper up there.
+
+333
+00:20:12,580 --> 00:20:13,128
+I always hated.
+
+334
+00:20:13,980 --> 00:20:15,095
+That's wild.
+
+335
+00:20:15,480 --> 00:20:15,980
+That's wild.
+
+336
+00:20:18,500 --> 00:20:19,150
+Great question.
+
+337
+00:20:19,840 --> 00:20:20,785
+So thank you, Austin.
+
+338
+00:20:21,670 --> 00:20:23,443
+If Austin is here, that was a great one.
+
+339
+00:20:24,430 --> 00:20:30,859
+um my head we we had a a more sensible question for you also from kaylin risu
+
+340
+00:20:31,660 --> 00:20:39,269
+who asked, what content or one feature would you love to see be brought into House Flipper in the future?
+
+341
+00:20:39,810 --> 00:20:41,414
+I would say other than PvP.
+
+342
+00:20:44,060 --> 00:20:44,540
+I think.
+
+343
+00:20:44,540 --> 00:20:45,186
+Do you have any?
+
+344
+00:20:46,840 --> 00:20:47,376
+Okay, I do.
+
+345
+00:20:47,500 --> 00:20:48,000
+I do.
+
+346
+00:20:49,410 --> 00:20:57,219
+and I don't know the technical limitations on the game because obviously especially if there's more than two or three people building in one multiplayer game
+
+347
+00:20:57,720 --> 00:21:06,919
+Do you guys have any plans for a kind of we take no responsibility if this breaks, but no limitations at all
+
+348
+00:21:07,560 --> 00:21:14,388
+to building at all and having like a gigantic sandbox where you can actually kind of just make a huge map and a huge house with tons of rooms and everything.
+
+349
+00:21:16,110 --> 00:21:21,348
+Damn, I remember this coming up before we even released House of Batuu.
+
+350
+00:21:22,030 --> 00:21:27,079
+And I remember we were kind of thinking about putting a code for the console
+
+351
+00:21:27,800 --> 00:21:33,678
+oh that allows you to do that and we were like okay yeah we're not gonna you know take responsibility you can break your game but we
+
+352
+00:21:34,380 --> 00:21:38,449
+We were about to put this in the game, but I don't know what happened to it.
+
+353
+00:21:38,910 --> 00:21:39,682
+Honestly, I have
+
+354
+00:21:40,170 --> 00:21:41,163
+I have no idea.
+
+355
+00:21:41,650 --> 00:21:47,179
+But the idea was there already, so we might actually ask around and see if this can be done.
+
+356
+00:21:47,620 --> 00:21:50,547
+Because I guess that would be very useful for some bigger projects.
+
+357
+00:21:51,970 --> 00:21:54,986
+Even like content creation projects as well.
+
+358
+00:21:55,650 --> 00:21:56,304
+That would be amazing.
+
+359
+00:21:56,570 --> 00:21:57,177
+I think that
+
+360
+00:21:58,210 --> 00:22:00,057
+Obviously, as devs, you never...
+
+361
+00:22:00,980 --> 00:22:04,977
+I don't want to speak for you guys, but I'm sure this goes through your head, is if you put a feature into a game...
+
+362
+00:22:05,660 --> 00:22:08,088
+and it's messed up or it doesn't work or it breaks.
+
+363
+00:22:08,670 --> 00:22:11,080
+You're kind of like, people go, hey, why'd you put that in?
+
+364
+00:22:11,160 --> 00:22:11,736
+Why is it broken?
+
+365
+00:22:11,900 --> 00:22:14,346
+But you're like, we just did it because maybe you wanted it.
+
+366
+00:22:16,150 --> 00:22:19,708
+But having that kind of disclaimer that, hey, this thing is wide open.
+
+367
+00:22:20,030 --> 00:22:21,658
+You can build as far and wide as you want.
+
+368
+00:22:22,060 --> 00:22:24,475
+Your computer is going to explode.
+
+369
+00:22:25,220 --> 00:22:26,197
+Or it will crash.
+
+370
+00:22:26,400 --> 00:22:27,586
+Or it's probably going to crash.
+
+371
+00:22:28,230 --> 00:22:28,730
+Almost like the...
+
+372
+00:22:29,880 --> 00:22:30,816
+It is what it is.
+
+373
+00:22:31,080 --> 00:22:34,887
+We've implemented it and good luck because it might not work very well.
+
+374
+00:22:36,470 --> 00:22:39,878
+I think I just would love to see more
+
+375
+00:22:40,920 --> 00:22:43,970
+especially people making their own little custom RP events and stuff in here.
+
+376
+00:22:44,010 --> 00:22:48,379
+I feel in custom, even like custom neighborhoods, which again,
+
+377
+00:22:49,060 --> 00:22:54,488
+That's probably so difficult to do, and I'm not going to speak as an armchair game developer, but being able to build...
+
+378
+00:22:55,510 --> 00:22:56,209
+A neighborhood, right?
+
+379
+00:22:56,230 --> 00:22:58,358
+Like look at where I am right now, being across the street here.
+
+380
+00:22:58,960 --> 00:23:03,588
+If you could make your own, effectively your own little town would be kind of fun.
+
+381
+00:23:04,730 --> 00:23:14,046
+depending on the limitations, but because having like across the street, down the street, almost like a little zoomed in little diagram town world you can kind of have here.
+
+382
+00:23:16,430 --> 00:23:16,930
+Yeah.
+
+383
+00:23:17,930 --> 00:23:20,099
+Everybody in the tournament could have their own little house.
+
+384
+00:23:20,320 --> 00:23:22,248
+I would love to see that one day, something like that.
+
+385
+00:23:22,710 --> 00:23:24,133
+Yeah, that would be amazing.
+
+386
+00:23:27,980 --> 00:23:30,219
+What else have we got for you?
+
+387
+00:23:30,380 --> 00:23:30,880
+We did...
+
+388
+00:23:32,070 --> 00:23:39,820
+We did get a question about Scooby-Doo and we haven't actually released this information before.
+
+389
+00:23:40,200 --> 00:23:46,709
+So we're letting people know for the first time, how much will the Scooby-Doo DLC be
+
+390
+00:23:47,390 --> 00:23:47,890
+on release.
+
+391
+00:23:48,370 --> 00:23:53,939
+It will be the first paid DLC on House Liber 2.
+
+392
+00:23:54,860 --> 00:23:56,163
+And it will be $19.99 USD.
+
+393
+00:23:59,550 --> 00:24:00,050
+20 bucks.
+
+394
+00:24:00,050 --> 00:24:01,469
+So that was 20 bucks.
+
+395
+00:24:01,510 --> 00:24:02,178
+20 bucks.
+
+396
+00:24:03,110 --> 00:24:03,975
+So what is in the...
+
+397
+00:24:06,530 --> 00:24:09,279
+What is like the meat and potatoes of that DLC?
+
+398
+00:24:09,460 --> 00:24:10,829
+Like if you can speak on a little bit of it.
+
+399
+00:24:12,520 --> 00:24:13,020
+We can.
+
+400
+00:24:13,820 --> 00:24:18,878
+It will be several new jobs, several new items.
+
+401
+00:24:19,580 --> 00:24:20,080
+We just had...
+
+402
+00:24:21,030 --> 00:24:29,119
+Jay, one of our UX designers on stream with us, who was highlighting the fact that even if you aren't a fan of Scooby per se,
+
+403
+00:24:29,820 --> 00:24:35,117
+There is going to be so much like medieval and Gothic style
+
+404
+00:24:35,940 --> 00:24:39,457
+furniture and items, and like I said, the escape room mechanics.
+
+405
+00:24:40,060 --> 00:24:45,567
+There's a lot of stuff coming, even if you aren't a particularly big fan of
+
+406
+00:24:47,790 --> 00:24:49,124
+It's going to be over 500 items, actually.
+
+407
+00:24:49,650 --> 00:24:52,800
+I was going to say, do you have an item count number?
+
+408
+00:24:52,880 --> 00:24:53,504
+500, you said.
+
+409
+00:24:56,060 --> 00:24:56,606
+Yeah, over.
+
+410
+00:24:57,880 --> 00:25:00,713
+We might go for more, but for now we're keeping it at around 500.
+
+411
+00:25:02,360 --> 00:25:05,168
+How many items are in the game for you to place right now and use right now?
+
+412
+00:25:05,730 --> 00:25:06,257
+Out of curiosity.
+
+413
+00:25:07,170 --> 00:25:07,989
+I gotta find this.
+
+414
+00:25:08,050 --> 00:25:10,677
+Is it in some folder somewhere?
+
+415
+00:25:12,040 --> 00:25:21,719
+I know that since launch, we've added over 1.5K new items since launch, but that doesn't include the items that came out on launch.
+
+416
+00:25:22,460 --> 00:25:23,606
+So yeah.
+
+417
+00:25:26,020 --> 00:25:28,849
+It's four and a half thousand, actually.
+
+418
+00:25:29,010 --> 00:25:29,390
+Yes.
+
+419
+00:25:29,390 --> 00:25:30,261
+Four and a half thousand.
+
+420
+00:25:30,990 --> 00:25:33,663
+So with the DLC update, it'd be over 5,000.
+
+421
+00:25:35,110 --> 00:25:36,268
+Yeah, over 5,000.
+
+422
+00:25:36,370 --> 00:25:39,219
+Oh, well, that's a number we should use in our marketing.
+
+423
+00:25:39,440 --> 00:25:39,940
+Yeah.
+
+424
+00:25:40,460 --> 00:25:41,279
+That sounds good.
+
+425
+00:25:41,320 --> 00:25:42,926
+Over 5,000 items.
+
+426
+00:25:44,130 --> 00:25:45,717
+Yes, exactly.
+
+427
+00:25:48,490 --> 00:25:53,600
+So items, items, but then all the new mechanics and there is some content coming to the base game as well.
+
+428
+00:25:53,820 --> 00:25:54,320
+Yeah.
+
+429
+00:25:54,460 --> 00:25:55,469
+So that's pretty exciting.
+
+430
+00:25:56,820 --> 00:25:59,266
+And there's like, it's going to be a lot of new
+
+431
+00:26:01,170 --> 00:26:05,440
+customization options for the already existing items and stuff like that.
+
+432
+00:26:05,500 --> 00:26:09,889
+So it's just going to be a big update as well, more than just a DLC release.
+
+433
+00:26:10,490 --> 00:26:10,990
+Yeah.
+
+434
+00:26:11,710 --> 00:26:12,210
+Very cool.
+
+435
+00:26:14,230 --> 00:26:18,705
+We got another question from someone on your Discord called Grandpa, which...
+
+436
+00:26:20,110 --> 00:26:25,440
+Actually, let me address a little bit of a misconception that we have in the House Slipper community.
+
+437
+00:26:25,660 --> 00:26:26,120
+Oh, okay.
+
+438
+00:26:26,120 --> 00:26:29,747
+The question was, what's inspired a sequel so soon?
+
+439
+00:26:31,310 --> 00:26:36,808
+And we get this kind of question a lot, but there's five and a half years
+
+440
+00:26:37,450 --> 00:26:43,750
+between the release of House Flipper 1 and House Flipper 2, which is a long time in game dev.
+
+441
+00:26:43,830 --> 00:26:44,330
+So they're not...
+
+442
+00:26:44,830 --> 00:26:49,025
+It seems like they came out quite close together, but it's over half a decade.
+
+443
+00:26:50,370 --> 00:26:51,338
+between the two games.
+
+444
+00:26:51,520 --> 00:26:52,503
+So there is huge differences.
+
+445
+00:26:55,250 --> 00:26:58,142
+One of the big differences being, I've been told,
+
+446
+00:27:00,250 --> 00:27:09,009
+In the original game, you build in, everything is in columns, everything's based on columns, whereas in the sequel, it's all based on blocks.
+
+447
+00:27:09,710 --> 00:27:12,398
+which makes the sandbox mode.
+
+448
+00:27:13,080 --> 00:27:18,070
+possible and you can do a lot more in it based on the block system.
+
+449
+00:27:18,290 --> 00:27:19,517
+But yeah, five and a half years.
+
+450
+00:27:20,160 --> 00:27:22,295
+A lot of people think they came out right after each other.
+
+451
+00:27:22,980 --> 00:27:26,008
+It's interesting because I feel like time, this is just a...
+
+452
+00:27:26,970 --> 00:27:31,367
+I I keep on like jump scaring myself with the wallpaper I'm putting up so I'm gonna go over here um
+
+453
+00:27:32,170 --> 00:27:35,590
+The, I feel like time in general feels like it's going so much better.
+
+454
+00:27:35,590 --> 00:27:37,360
+Like you just said House for One came out when?
+
+455
+00:27:39,150 --> 00:27:39,650
+2018.
+
+456
+00:27:40,510 --> 00:27:41,049
+May 2018.
+
+457
+00:27:41,070 --> 00:27:45,010
+That just doesn't seem correct in my brain.
+
+458
+00:27:45,110 --> 00:27:45,610
+It's like...
+
+459
+00:27:46,170 --> 00:27:52,418
+didn't it come out like two years ago like I feel like time has gone so fast in the last like four or five six years
+
+460
+00:27:53,980 --> 00:27:56,947
+I think the pandemic added to that, right?
+
+461
+00:27:57,990 --> 00:28:00,978
+But yeah, over seven years old, House Flipper 1 now.
+
+462
+00:28:01,660 --> 00:28:02,160
+Crazy.
+
+463
+00:28:03,220 --> 00:28:07,710
+I, I know that any, any, you guys still do periodic updates to house for one.
+
+464
+00:28:07,810 --> 00:28:09,479
+Is that something that you guys still doing or.
+
+465
+00:28:11,590 --> 00:28:14,998
+or you guys kind of you guys solely kind of like want to put all the attention on the house slipper too
+
+466
+00:28:16,040 --> 00:28:20,268
+Yeah, we're slowly starting to... Yeah, yeah, we're just kind of like doing that right now.
+
+467
+00:28:21,150 --> 00:28:24,237
+But even after the launch of House of Batuu, we tried to...
+
+468
+00:28:25,460 --> 00:28:31,535
+not completely leave the House of One community because some people prefer House of One and we were like, okay guys, we get it.
+
+469
+00:28:33,660 --> 00:28:39,359
+So we brought up some new updates, but now we're focusing on the second one.
+
+470
+00:28:39,820 --> 00:28:40,030
+Cool.
+
+471
+00:28:40,030 --> 00:28:40,310
+100%.
+
+472
+00:28:40,310 --> 00:28:40,810
+Yeah.
+
+473
+00:28:44,570 --> 00:28:46,627
+I also had a question from us to you.
+
+474
+00:28:47,030 --> 00:28:50,117
+Have you ever visited Poland before, Czerma?
+
+475
+00:28:51,220 --> 00:28:58,888
+No, this might shock all of you in the call right now, but I have never left North America in my life and I'm 40 this year.
+
+476
+00:29:00,650 --> 00:29:01,150
+Wow.
+
+477
+00:29:02,500 --> 00:29:03,410
+Would you like to?
+
+478
+00:29:04,240 --> 00:29:09,228
+I've always wanted to do a full kind of European tour.
+
+479
+00:29:10,330 --> 00:29:19,399
+So I've wanted to do the whole go from, you know, start in Spain or start in France and just kind of go all the way and spend like a month doing it.
+
+480
+00:29:20,140 --> 00:29:23,788
+But every time I always think about doing it, I'm like, yeah, maybe this is the year.
+
+481
+00:29:24,550 --> 00:29:25,697
+And then something just happens.
+
+482
+00:29:26,240 --> 00:29:33,629
+where it's just like it's not this year it's next year and then something happens that year and it's like it's not this year it's next year so I I do there's also that I just want to go to Japan
+
+483
+00:29:34,350 --> 00:29:37,160
+I've had friends be like, hey, you want to come out to Japan?
+
+484
+00:29:37,260 --> 00:29:37,760
+It's great.
+
+485
+00:29:38,360 --> 00:29:40,949
+It's like, yeah, I would, yeah, next year.
+
+486
+00:29:41,150 --> 00:29:43,044
+And then I go, wait, I said next year for the EU.
+
+487
+00:29:43,830 --> 00:29:46,158
+And like, oh, wait, I can't, am I going to do them both?
+
+488
+00:29:46,800 --> 00:29:51,778
+So I need to get out of the United States travel-wise.
+
+489
+00:29:52,380 --> 00:29:54,546
+So I'm hoping to do that next year.
+
+490
+00:29:56,070 --> 00:29:56,570
+Cool.
+
+491
+00:29:57,160 --> 00:29:57,706
+Very nice.
+
+492
+00:29:58,860 --> 00:30:02,537
+One of the reasons I ask you, outside of my own curiosity,
+
+493
+00:30:03,200 --> 00:30:10,789
+is that we just launched the new community contest today and the grand prize is an all expenses paid trip
+
+494
+00:30:11,390 --> 00:30:18,849
+to Krakow, Poland to come and meet the devs and we'll take you, the winner, out on trips.
+
+495
+00:30:19,350 --> 00:30:20,017
+That's cool.
+
+496
+00:30:21,370 --> 00:30:27,879
+Any of your community would like to check it out, you can just go on House Leopard 2 page on mod.io.
+
+497
+00:30:28,600 --> 00:30:32,407
+And whoever wins, we're going to pay for them on a plus one to fly out
+
+498
+00:30:33,950 --> 00:30:39,358
+come stay in a hotel, spend some time with us and see a bit of medieval Europe.
+
+499
+00:30:40,420 --> 00:30:40,920
+That's cool.
+
+500
+00:30:41,030 --> 00:30:42,669
+What, what, what are the details of the, of the contest?
+
+501
+00:30:42,730 --> 00:30:43,230
+What is it?
+
+502
+00:30:43,310 --> 00:30:44,318
+Uh, certain builds or.
+
+503
+00:30:45,690 --> 00:30:51,885
+Yeah, we've got a shell map of a pool that our level designer Artec has made.
+
+504
+00:30:53,890 --> 00:30:56,878
+Basically, it's like the imagination is the limit.
+
+505
+00:30:57,700 --> 00:31:03,616
+As long as you don't modify the pool in the sandbox map itself,
+
+506
+00:31:05,240 --> 00:31:06,847
+You can do whatever you want.
+
+507
+00:31:07,490 --> 00:31:11,387
+The full rules and the list of everything is going to be on the
+
+508
+00:31:12,130 --> 00:31:15,250
+the mod.io page that we've got somewhere.
+
+509
+00:31:15,270 --> 00:31:19,137
+But if you just Google House Flipper 2 mod.io, you'll find it.
+
+510
+00:31:20,860 --> 00:31:26,274
+For anybody who's interested in applying, we'd love to meet the lucky winner.
+
+511
+00:31:28,360 --> 00:31:28,860
+Yeah.
+
+512
+00:31:30,320 --> 00:31:32,906
+Do you have a favorite place that you've been to in North America then?
+
+513
+00:31:34,710 --> 00:31:36,739
+I guess you've traveled a lot in North America.
+
+514
+00:31:36,960 --> 00:31:38,506
+Yeah, I'm kind of biased too.
+
+515
+00:31:39,630 --> 00:31:40,405
+I love New England.
+
+516
+00:31:40,690 --> 00:31:41,466
+I grew up in New England.
+
+517
+00:31:41,690 --> 00:31:42,415
+I love the Northeast.
+
+518
+00:31:43,280 --> 00:31:52,989
+you get every single season you get great summers you get great falls you get great the winter I you get everything if you want to experience every single type of weather it's new England
+
+519
+00:31:53,830 --> 00:31:54,330
+Um...
+
+520
+00:31:55,110 --> 00:31:57,926
+Also, parts of California are really wonderful too.
+
+521
+00:31:58,690 --> 00:32:02,616
+I live in Vegas right now, which I love Las Vegas for a lot of reasons, but the weather is...
+
+522
+00:32:04,820 --> 00:32:08,895
+Pretty extreme for a lot of people, so I feel like that wouldn't be, the weather wouldn't be the thing to say, but...
+
+523
+00:32:10,300 --> 00:32:12,599
+Yeah, I'm a sucker for New England.
+
+524
+00:32:12,680 --> 00:32:13,286
+I love Boston.
+
+525
+00:32:13,690 --> 00:32:15,577
+I love like New Hampshire, Vermont.
+
+526
+00:32:19,210 --> 00:32:22,636
+I've never been there, but I'd love to see it.
+
+527
+00:32:24,640 --> 00:32:25,211
+That whole area.
+
+528
+00:32:25,640 --> 00:32:29,887
+I've never been to any of the northeast coast actually.
+
+529
+00:32:31,610 --> 00:32:34,225
+Mainly Los Angeles for certain, where you guys usually have been.
+
+530
+00:32:35,110 --> 00:32:35,694
+Do you work?
+
+531
+00:32:36,680 --> 00:32:41,376
+Yeah, California for conventions, TwitchCon.
+
+532
+00:32:42,560 --> 00:32:45,390
+What's the other big one out there Ida went to?
+
+533
+00:32:45,470 --> 00:32:46,249
+GDC.
+
+534
+00:32:46,270 --> 00:32:46,480
+GDC.
+
+535
+00:32:46,480 --> 00:32:47,023
+Yeah, right.
+
+536
+00:32:50,740 --> 00:32:53,713
+Yeah, but I'd love to see more of the US.
+
+537
+00:32:55,400 --> 00:33:00,710
+Hopefully, I mean, it's not guaranteed, but hopefully we'll be at TwitchCon San Diego this year.
+
+538
+00:33:00,810 --> 00:33:01,310
+Very cool.
+
+539
+00:33:02,330 --> 00:33:03,234
+Awaiting confirmation
+
+540
+00:33:04,380 --> 00:33:13,649
+Yeah, just noticing right now that you, again, going back to how this is House Flipper, where you flip houses, but you are making a game to play in here.
+
+541
+00:33:14,450 --> 00:33:22,060
+And I think I remember Doug Doug and I think Doug Doug and Ludwig was it that decided to make like a huge.
+
+542
+00:33:22,100 --> 00:33:25,728
+game as one of their competition maps.
+
+543
+00:33:26,590 --> 00:33:27,757
+So they didn't even make a house.
+
+544
+00:33:30,070 --> 00:33:31,220
+That's what I love actually.
+
+545
+00:33:32,350 --> 00:33:34,538
+This update was probably my favorite one, Flores Lava.
+
+546
+00:33:35,040 --> 00:33:37,374
+Great update and I remember we
+
+547
+00:33:38,340 --> 00:33:44,050
+We kept playing the same three levels that we put in the game and we just kept speedrunning them in the office here.
+
+548
+00:33:44,070 --> 00:33:45,923
+You know, recording our speedruns.
+
+549
+00:33:46,950 --> 00:33:47,310
+That's so cool.
+
+550
+00:33:47,310 --> 00:33:47,815
+Yeah, that was cool.
+
+551
+00:33:49,190 --> 00:33:49,390
+Yeah.
+
+552
+00:33:49,390 --> 00:33:56,919
+And also the, uh, one of the, but just not talking about like, uh, favorites from the last tournament, but Joel, uh, Doug, Doug point crow.
+
+553
+00:33:57,920 --> 00:34:03,108
+They did that plane routine where there was just, we were in the airplane and they put in sound effects in and...
+
+554
+00:34:04,530 --> 00:34:05,906
+That wasn't a house.
+
+555
+00:34:06,230 --> 00:34:09,038
+That was not a home that you built and flipped.
+
+556
+00:34:09,880 --> 00:34:13,327
+Which is just, again, goes back to how I feel about the game in general.
+
+557
+00:34:14,670 --> 00:34:18,579
+I'd never seen anybody do a plane in house flip or two until that point.
+
+558
+00:34:19,080 --> 00:34:20,018
+That was true.
+
+559
+00:34:20,120 --> 00:34:20,777
+Yeah.
+
+560
+00:34:20,900 --> 00:34:21,905
+Hey, that's right.
+
+561
+00:34:22,890 --> 00:34:23,829
+I got a question for you guys.
+
+562
+00:34:23,890 --> 00:34:27,726
+Do you ever get anybody... You're talking about creative communities?
+
+563
+00:34:28,650 --> 00:34:33,287
+I feel like this game is great for staging stuff.
+
+564
+00:34:34,050 --> 00:34:42,379
+for like a TV shoot or a certain ideas for like a bit like a theater production or something buying the base game here
+
+565
+00:34:43,060 --> 00:34:44,000
+and staging something.
+
+566
+00:34:44,020 --> 00:34:45,930
+Do you guys ever, people ever use it for that purpose?
+
+567
+00:34:45,950 --> 00:34:46,939
+You ever hear about anything like that?
+
+568
+00:34:48,170 --> 00:34:48,994
+I haven't actually.
+
+569
+00:34:50,200 --> 00:34:50,845
+I'm not sure, yeah.
+
+570
+00:34:51,610 --> 00:34:53,769
+I'd be very curious to see it used for that reason.
+
+571
+00:34:53,890 --> 00:34:54,390
+True.
+
+572
+00:34:55,540 --> 00:34:58,100
+Because you could... Yeah, exactly.
+
+573
+00:34:58,140 --> 00:35:01,675
+I was going to say, people seem to be using it for...
+
+574
+00:35:02,820 --> 00:35:05,307
+At least in the tournaments that we do as these little sets.
+
+575
+00:35:06,450 --> 00:35:12,890
+And this game seems kind of perfect just to build a little quick set that you can visualize shots and stuff.
+
+576
+00:35:12,930 --> 00:35:14,167
+I feel like people would be using it for that.
+
+577
+00:35:14,350 --> 00:35:15,293
+If they're not, they probably should be.
+
+578
+00:35:17,200 --> 00:35:18,589
+Yeah, it's true.
+
+579
+00:35:18,690 --> 00:35:25,529
+I mean, I can't remember whose it was now, but somebody else had the underground
+
+580
+00:35:26,070 --> 00:35:27,080
+like drug lab.
+
+581
+00:35:28,050 --> 00:35:31,988
+I'd never seen it be used for that either, but it looked totally legit.
+
+582
+00:35:32,470 --> 00:35:37,457
+By the way, I do have to say, thank you, House Flipper, all of you House Flipper devs.
+
+583
+00:35:39,880 --> 00:35:41,725
+Some of the content of some of these houses have been...
+
+584
+00:35:43,290 --> 00:35:50,066
+outrageous and uh I it's funny it's fun that I told people oh hey well it's a sponsor stream hold on
+
+585
+00:35:51,910 --> 00:35:54,677
+It's like you guys were just on board with everything.
+
+586
+00:35:56,060 --> 00:35:58,218
+Yeah, I mean, it's sandbox, right?
+
+587
+00:35:58,400 --> 00:36:01,557
+Like whatever people do with it is what they
+
+588
+00:36:02,120 --> 00:36:02,906
+what they do with it.
+
+589
+00:36:03,430 --> 00:36:07,318
+I remember tuning into some VTubers streaming
+
+590
+00:36:08,040 --> 00:36:11,087
+I was Flipper 2 once, and I was like, oh, hey, guys.
+
+591
+00:36:12,290 --> 00:36:12,949
+Hi, we're the devs.
+
+592
+00:36:12,990 --> 00:36:13,976
+We just came to say hi.
+
+593
+00:36:14,780 --> 00:36:21,749
+went to see what they're doing and they were making a sex dungeon in the haunted house that's right
+
+594
+00:36:22,950 --> 00:36:28,689
+So like if you wish to do with the games up to you, I mean, if possible,
+
+595
+00:36:28,990 --> 00:36:29,816
+Creativity is there.
+
+596
+00:36:30,300 --> 00:36:30,871
+It's there.
+
+597
+00:36:31,360 --> 00:36:33,130
+The creativity is the limit, really.
+
+598
+00:36:34,780 --> 00:36:35,879
+Hey, well, no, no, it's okay.
+
+599
+00:36:35,960 --> 00:36:36,681
+Peggy's fine with that.
+
+600
+00:36:42,270 --> 00:36:42,770
+Hey, what is it?
+
+601
+00:36:43,530 --> 00:36:45,366
+Online interactions will differ, right?
+
+602
+00:36:45,810 --> 00:36:47,697
+Online interactions may differ from the original product.
+
+603
+00:36:48,360 --> 00:36:48,860
+Yep.
+
+604
+00:36:48,880 --> 00:36:49,940
+That's what it is, right?
+
+605
+00:36:49,940 --> 00:36:50,440
+That's what you say.
+
+606
+00:36:50,460 --> 00:36:51,885
+Yep.
+
+607
+00:36:55,840 --> 00:36:57,257
+What else have we got for you?
+
+608
+00:36:57,480 --> 00:37:01,054
+Oh, I did want to know if you have a favorite video game of all time.
+
+609
+00:37:02,460 --> 00:37:04,536
+Oh, hard question, isn't it?
+
+610
+00:37:04,980 --> 00:37:07,795
+Or any honorable mentions?
+
+611
+00:37:08,740 --> 00:37:10,131
+I can give you like the top five.
+
+612
+00:37:11,200 --> 00:37:11,972
+Okay, wow.
+
+613
+00:37:12,520 --> 00:37:13,022
+Diablo II.
+
+614
+00:37:14,810 --> 00:37:15,334
+Oh, wow.
+
+615
+00:37:17,230 --> 00:37:17,917
+Team Fortress 2.
+
+616
+00:37:19,250 --> 00:37:20,134
+Oh yeah!
+
+617
+00:37:23,870 --> 00:37:24,370
+Uh...
+
+618
+00:37:24,370 --> 00:37:25,637
+Okay, after the first Bloodborne...
+
+619
+00:37:27,910 --> 00:37:28,698
+That's one, two, three.
+
+620
+00:37:29,970 --> 00:37:31,180
+Then it gets messy.
+
+621
+00:37:32,330 --> 00:37:33,132
+Mario RPG?
+
+622
+00:37:35,560 --> 00:37:35,880
+Hold on.
+
+623
+00:37:35,880 --> 00:37:36,380
+It's fighting.
+
+624
+00:37:36,460 --> 00:37:36,900
+It's fighting.
+
+625
+00:37:36,900 --> 00:37:37,240
+It's fighting.
+
+626
+00:37:37,240 --> 00:37:37,740
+It's fighting.
+
+627
+00:37:38,290 --> 00:37:38,790
+Because...
+
+628
+00:37:40,580 --> 00:37:45,510
+I see people saying, um, sorcery, but sorcery was a book first.
+
+629
+00:37:45,710 --> 00:37:46,720
+So I don't, I guess that counts.
+
+630
+00:37:46,760 --> 00:37:47,260
+It was game book.
+
+631
+00:37:47,300 --> 00:37:48,190
+It was a treasure and adventure book.
+
+632
+00:37:49,080 --> 00:37:50,065
+That would definitely be up there.
+
+633
+00:37:51,110 --> 00:37:52,437
+And yep, Chrono Trigger.
+
+634
+00:37:53,020 --> 00:37:53,906
+I'd say that's probably top five.
+
+635
+00:37:55,880 --> 00:37:56,569
+Great list.
+
+636
+00:37:57,420 --> 00:38:00,687
+And Sorcery and House Flipper and House Flipper 2.
+
+637
+00:38:02,030 --> 00:38:02,579
+Hey!
+
+638
+00:38:03,210 --> 00:38:05,460
+That was the answer we were waiting for.
+
+639
+00:38:07,610 --> 00:38:08,110
+Good.
+
+640
+00:38:09,540 --> 00:38:16,859
+Yeah, our stream master is a huge Diablo fan and jumped for joy at your
+
+641
+00:38:17,300 --> 00:38:17,948
+Oh yeah.
+
+642
+00:38:18,940 --> 00:38:19,440
+True.
+
+643
+00:38:19,480 --> 00:38:20,022
+I think Diablo II is...
+
+644
+00:38:22,670 --> 00:38:23,170
+It's just the...
+
+645
+00:38:24,230 --> 00:38:28,846
+I determine how I feel about what the best game that I think is
+
+646
+00:38:30,150 --> 00:38:33,237
+by how many times I've come back to it and played it again.
+
+647
+00:38:34,440 --> 00:38:38,788
+And all the ones that I've said to you, at least in the top five there, I have beaten
+
+648
+00:38:39,590 --> 00:38:42,758
+and come back to dozens and dozens of times.
+
+649
+00:38:43,320 --> 00:38:46,456
+And some of them hundreds of times, for instance, like Team Fortress.
+
+650
+00:38:47,140 --> 00:38:48,569
+I have stopped playing Team Fortress.
+
+651
+00:38:48,770 --> 00:38:49,584
+Come back, play it again.
+
+652
+00:38:49,950 --> 00:38:50,968
+Stopped, come back, play it again.
+
+653
+00:38:51,070 --> 00:38:51,869
+For over a decade.
+
+654
+00:38:51,910 --> 00:38:54,441
+Almost 15 plus years of how long it's been out.
+
+655
+00:38:56,330 --> 00:39:01,678
+So I think that the more you go back to a game, the more you actually do like it, even if it might not even be
+
+656
+00:39:02,640 --> 00:39:05,530
+Doesn't need to be like the top acclaimed, highly acclaimed games.
+
+657
+00:39:05,550 --> 00:39:06,158
+Like those are.
+
+658
+00:39:07,010 --> 00:39:10,976
+But I think the list should always be how many times you can come back to it and love it again.
+
+659
+00:39:13,380 --> 00:39:14,908
+Yeah, true, true, true.
+
+660
+00:39:15,190 --> 00:39:16,159
+What about you guys?
+
+661
+00:39:16,280 --> 00:39:17,893
+What are some of your favorites?
+
+662
+00:39:18,860 --> 00:39:22,394
+Well, just before I answer you, I just wanted to mention your TF2 days.
+
+663
+00:39:23,740 --> 00:39:27,607
+We actually got a question from someone from your community, bluelion101.
+
+664
+00:39:28,930 --> 00:39:33,176
+who asked, how did we become aware of you and
+
+665
+00:39:36,000 --> 00:39:37,967
+How did this collaboration between us progress?
+
+666
+00:39:38,690 --> 00:39:43,298
+And it was actually one of our 3D artists called Fez.
+
+667
+00:39:44,160 --> 00:39:49,216
+He was a huge fan of your TF2 content and
+
+668
+00:39:50,460 --> 00:39:55,689
+one day suggested, somebody suggested to him
+
+669
+00:39:56,330 --> 00:40:01,440
+that you love House Flipper and he suggested it to the marketing team and here we are.
+
+670
+00:40:01,560 --> 00:40:02,466
+So it all came from
+
+671
+00:40:03,110 --> 00:40:08,700
+one of our 3D artists being obsessed with your TF2 content back in the days.
+
+672
+00:40:08,760 --> 00:40:09,342
+That's how we...
+
+673
+00:40:11,470 --> 00:40:13,277
+We originally reached out.
+
+674
+00:40:14,180 --> 00:40:15,120
+Well, that's awesome.
+
+675
+00:40:15,120 --> 00:40:17,759
+We're talking about time going fast.
+
+676
+00:40:17,860 --> 00:40:18,628
+It's crazy that that...
+
+677
+00:40:19,760 --> 00:40:26,838
+it's that's 15 years ago that's a long time ago so at I it's funny I hear about sometimes people
+
+678
+00:40:27,780 --> 00:40:28,874
+Especially when I started streaming.
+
+679
+00:40:29,400 --> 00:40:34,429
+Because I... People in this community, in my community, maybe some of you don't even know.
+
+680
+00:40:34,950 --> 00:40:35,956
+Maybe a lot of you do, but...
+
+681
+00:40:36,700 --> 00:40:37,616
+I was a YouTuber.
+
+682
+00:40:37,860 --> 00:40:38,817
+I was a YouTuber.
+
+683
+00:40:39,000 --> 00:40:40,546
+I made YouTube videos.
+
+684
+00:40:41,710 --> 00:40:44,060
+from 2011 on, uh, on through like 2015.
+
+685
+00:40:44,100 --> 00:40:45,384
+I'd probably even turn my stream on.
+
+686
+00:40:47,490 --> 00:40:47,990
+And, uh,
+
+687
+00:40:49,010 --> 00:40:54,839
+it's interesting to see people that kind of show up later, decade later, saying, oh,
+
+688
+00:40:55,620 --> 00:40:59,650
+wait a minute, you made those TF2 videos 15 years ago.
+
+689
+00:40:59,750 --> 00:41:00,250
+And it's like,
+
+690
+00:41:01,230 --> 00:41:02,119
+Oh yeah, I did.
+
+691
+00:41:02,260 --> 00:41:02,760
+Yeah.
+
+692
+00:41:02,800 --> 00:41:03,368
+Oh shit.
+
+693
+00:41:04,180 --> 00:41:04,745
+You know those?
+
+694
+00:41:05,430 --> 00:41:06,514
+So that's, it's cool to hear that.
+
+695
+00:41:07,980 --> 00:41:08,480
+Yeah.
+
+696
+00:41:09,310 --> 00:41:10,343
+Wow, that must be trippy.
+
+697
+00:41:10,930 --> 00:41:11,430
+15 years.
+
+698
+00:41:13,040 --> 00:41:14,393
+I can't believe there are people here right now.
+
+699
+00:41:15,200 --> 00:41:16,203
+Honestly, I've said this before.
+
+700
+00:41:18,870 --> 00:41:24,416
+There's people still here and we're still going and I'm just happy and grateful that people still think it's fun.
+
+701
+00:41:28,160 --> 00:41:34,115
+I have maybe one last question or last couple of questions to round the dump.
+
+702
+00:41:36,360 --> 00:41:42,149
+With Scooby-Doo being our first licensed collaboration, do you have any
+
+703
+00:41:43,050 --> 00:41:47,689
+other collabs that you'd love to see be brought into House Flipper?
+
+704
+00:41:47,890 --> 00:41:52,540
+Is there any other IPS that you think would make a great crossover?
+
+705
+00:41:57,610 --> 00:41:59,798
+People are saying, don't make me say this.
+
+706
+00:42:00,200 --> 00:42:00,918
+Don't make me say this.
+
+707
+00:42:01,000 --> 00:42:02,204
+I was going to say it anyways, but...
+
+708
+00:42:04,390 --> 00:42:06,117
+Okay, so there's a little bit of context to this answer.
+
+709
+00:42:06,960 --> 00:42:12,129
+I'm going to give you the context before I give the suggestion because I will be accused of trying to get
+
+710
+00:42:12,830 --> 00:42:16,295
+content in a game so I can prove to people that I was right about something.
+
+711
+00:42:19,260 --> 00:42:19,884
+Three Stooges.
+
+712
+00:42:22,580 --> 00:42:23,623
+The Three Stooges.
+
+713
+00:42:26,650 --> 00:42:27,243
+Don't put it in.
+
+714
+00:42:27,570 --> 00:42:29,260
+Don't even consider putting it in.
+
+715
+00:42:30,950 --> 00:42:32,297
+The actual, the real answer is
+
+716
+00:42:34,730 --> 00:42:40,058
+What put a lot of people, and this is, I imagine the licensing and the rating of the game too.
+
+717
+00:42:41,160 --> 00:42:48,129
+But the big thing that got people into the first kind of House Flipper stuff that I was doing years ago was Saw.
+
+718
+00:42:49,130 --> 00:42:55,626
+I was making saw rooms and saw traps and like horror games in like RPing in the game.
+
+719
+00:42:57,230 --> 00:42:58,855
+So, horror stuff?
+
+720
+00:43:00,460 --> 00:43:04,608
+I think a suggestion I would actually have, not necessarily an IP, but...
+
+721
+00:43:05,990 --> 00:43:15,280
+Being able to kind of make, you said that there might be something coming in here soon of being able to actually interact with stuff and have things happen, like digital number pads and escape room stuff.
+
+722
+00:43:15,460 --> 00:43:15,960
+Thank you.
+
+723
+00:43:16,300 --> 00:43:18,769
+Being able to make like a little horror map would be kind of fun.
+
+724
+00:43:19,130 --> 00:43:19,980
+Making like a haunted house.
+
+725
+00:43:20,810 --> 00:43:24,806
+Because that was sort of the idea when I said I wanted the ultimate haunted manor was...
+
+726
+00:43:25,930 --> 00:43:30,166
+how do they interpret that how do you make a haunted house in this game House Flipper
+
+727
+00:43:31,070 --> 00:43:34,818
+So I feel like more like spooky stuff, more scary stuff would be kind of fun.
+
+728
+00:43:35,540 --> 00:43:40,654
+I don't know how that changes the rating of the game if horror stuff is added like that.
+
+729
+00:43:42,980 --> 00:43:49,469
+Well, like you said, technically, if it's in sandbox mode, I think it wouldn't affect the rating.
+
+730
+00:43:49,970 --> 00:43:50,761
+I'm assuming not.
+
+731
+00:43:51,430 --> 00:43:52,999
+But that's a really good idea.
+
+732
+00:43:53,160 --> 00:43:53,660
+And maybe...
+
+733
+00:43:55,500 --> 00:43:59,077
+Maybe it could be the basis of House Flipper Invitational 4.
+
+734
+00:43:59,620 --> 00:44:00,904
+I'd love to...
+
+735
+00:44:02,570 --> 00:44:09,257
+Talk about potential tournaments in the future with you coming up second half of this year or next year.
+
+736
+00:44:12,100 --> 00:44:18,875
+I will be reaching out soon to you and your team about what we could be doing in the near future.
+
+737
+00:44:21,280 --> 00:44:28,329
+A scary round or a scary themed house slipper invitational would be fantastic actually.
+
+738
+00:44:28,850 --> 00:44:29,915
+I think that's a really good idea.
+
+739
+00:44:31,060 --> 00:44:31,560
+Saw?
+
+740
+00:44:33,400 --> 00:44:35,305
+Saw is the first thing that comes to mind, but...
+
+741
+00:44:37,130 --> 00:44:42,079
+Every time I ever wanted to do one of these, there always was like a theme kind of behind why I wanted to do it.
+
+742
+00:44:42,720 --> 00:44:44,099
+This one was obviously co-op related.
+
+743
+00:44:44,140 --> 00:44:47,477
+It was everyone's going to work together at the same time because the co-op update came out.
+
+744
+00:44:48,040 --> 00:44:48,540
+But...
+
+745
+00:44:49,350 --> 00:44:55,548
+Yeah, I like having a reason to have people do things and without spoiling potential future things.
+
+746
+00:44:56,230 --> 00:44:58,169
+I like it when they don't know either, too.
+
+747
+00:44:58,310 --> 00:44:59,630
+Where it's like, what are we building?
+
+748
+00:44:59,630 --> 00:45:00,110
+What are we doing?
+
+749
+00:45:00,110 --> 00:45:01,139
+And it's like, good luck.
+
+750
+00:45:02,290 --> 00:45:04,260
+So there is a lot of potential for future stuff.
+
+751
+00:45:04,320 --> 00:45:05,725
+So I'm open to it for sure.
+
+752
+00:45:07,430 --> 00:45:07,930
+Awesome.
+
+753
+00:45:08,450 --> 00:45:08,950
+Awesome.
+
+754
+00:45:09,470 --> 00:45:09,890
+Right.
+
+755
+00:45:09,890 --> 00:45:10,390
+Great.
+
+756
+00:45:10,420 --> 00:45:13,426
+Do you have any questions for us?
+
+757
+00:45:15,430 --> 00:45:15,930
+Yeah.
+
+758
+00:45:17,250 --> 00:45:18,409
+I've never, this is so cool.
+
+759
+00:45:18,450 --> 00:45:22,139
+I've never been in this position to just ask a dev anything I want about the game that I like.
+
+760
+00:45:22,780 --> 00:45:23,280
+Okay.
+
+761
+00:45:26,120 --> 00:45:26,620
+When you...
+
+762
+00:45:27,100 --> 00:45:27,917
+Okay, House Slipper 1.
+
+763
+00:45:28,040 --> 00:45:28,540
+What...
+
+764
+00:45:31,390 --> 00:45:33,580
+What did you guys do before House Slipper 1?
+
+765
+00:45:35,790 --> 00:45:38,918
+Any other games that you guys wanted to make or want to make besides something like this?
+
+766
+00:45:39,560 --> 00:45:40,060
+Why a...
+
+767
+00:45:40,360 --> 00:45:41,530
+game where you flip houses.
+
+768
+00:45:42,620 --> 00:45:46,807
+Was there other ideas that you guys had iterated on before locking in this?
+
+769
+00:45:48,970 --> 00:45:49,470
+Or this genre.
+
+770
+00:45:49,550 --> 00:45:50,314
+We had some niche games.
+
+771
+00:45:53,250 --> 00:45:58,157
+I remember some games that we used to work on, but they were very niche.
+
+772
+00:46:00,220 --> 00:46:05,250
+We had a game called, for example, Body of Evidence, which is like hiding bodies.
+
+773
+00:46:05,450 --> 00:46:05,930
+No, no, no.
+
+774
+00:46:05,930 --> 00:46:08,162
+It was like a murder scene cleanup.
+
+775
+00:46:09,790 --> 00:46:10,332
+Oh, cool.
+
+776
+00:46:12,300 --> 00:46:12,640
+Yeah.
+
+777
+00:46:12,640 --> 00:46:14,874
+It didn't reach any huge success.
+
+778
+00:46:15,800 --> 00:46:16,691
+So that was something.
+
+779
+00:46:17,440 --> 00:46:17,940
+What else?
+
+780
+00:46:19,490 --> 00:46:24,718
+I will say, what gravitated me towards this game is, it's funny you mention that, because I was on a kick for a while
+
+781
+00:46:26,140 --> 00:46:27,623
+The act of cleaning up an area, I love that.
+
+782
+00:46:30,570 --> 00:46:32,686
+I spent a ton of time playing games like that.
+
+783
+00:46:33,190 --> 00:46:34,723
+Like the viscera cleanup details.
+
+784
+00:46:35,490 --> 00:46:37,176
+I was on a big kick of that.
+
+785
+00:46:41,210 --> 00:46:45,959
+Seeing your game come out, I remember looking at the Steam page and it was this broken down
+
+786
+00:46:46,500 --> 00:46:48,476
+trash everywhere, bugs everywhere.
+
+787
+00:46:49,040 --> 00:46:52,008
+And it showed people cleaning up and scrubbing the windows.
+
+788
+00:46:52,610 --> 00:46:54,740
+And then putting in a piece of furniture and taking off the paint.
+
+789
+00:46:54,820 --> 00:46:56,057
+I was like, okay, I got to play this.
+
+790
+00:46:56,240 --> 00:46:56,890
+I have to play this game.
+
+791
+00:46:57,480 --> 00:46:59,215
+That was what gravitated me there in the first place.
+
+792
+00:46:59,720 --> 00:47:00,220
+So...
+
+793
+00:47:00,980 --> 00:47:06,007
+That's funny that you guys started there, because that's exactly why I even opened it for the first time.
+
+794
+00:47:07,950 --> 00:47:08,458
+Wow.
+
+795
+00:47:09,190 --> 00:47:10,116
+It all comes together.
+
+796
+00:47:12,290 --> 00:47:19,120
+I'm really enjoying watching, because I'm not actually playing, but I'm watching this house that you're building right now come together.
+
+797
+00:47:19,160 --> 00:47:20,443
+Yeah, I'm more of a participant.
+
+798
+00:47:23,110 --> 00:47:26,722
+I'm drinking the coffee and playing the level that he's making.
+
+799
+00:47:29,170 --> 00:47:30,259
+It's pretty good so far.
+
+800
+00:47:30,400 --> 00:47:31,027
+I'd rate this level.
+
+801
+00:47:32,160 --> 00:47:33,289
+I'd rate it an eight and a half out of 10.
+
+802
+00:47:34,700 --> 00:47:38,089
+You know, I'm actually looking at you going through this and I'm like, uh,
+
+803
+00:47:38,650 --> 00:47:39,618
+like iterating here.
+
+804
+00:47:41,070 --> 00:47:41,570
+I see.
+
+805
+00:47:41,790 --> 00:47:43,067
+Like, yeah, yeah, yeah.
+
+806
+00:47:43,270 --> 00:47:45,609
+Because I got to make this a little bit challenging.
+
+807
+00:47:45,690 --> 00:47:46,496
+So it really helps.
+
+808
+00:47:47,080 --> 00:47:54,008
+A live game where the developers of the game make the game while players are playing it in a server.
+
+809
+00:47:55,770 --> 00:47:56,270
+Boom.
+
+810
+00:47:57,300 --> 00:47:57,800
+Boom.
+
+811
+00:47:58,480 --> 00:47:58,980
+You can have that.
+
+812
+00:48:00,330 --> 00:48:00,690
+Wow.
+
+813
+00:48:00,690 --> 00:48:01,190
+Thank you.
+
+814
+00:48:02,250 --> 00:48:04,079
+Another RP event potential.
+
+815
+00:48:04,380 --> 00:48:04,880
+I see.
+
+816
+00:48:07,380 --> 00:48:14,578
+Alright, I believe that is all of our questions that we've chosen.
+
+817
+00:48:15,200 --> 00:48:20,174
+I'd like to say thank you to your Discord community for submitting so many
+
+818
+00:48:22,120 --> 00:48:25,508
+I mean, we had serious questions, total meme questions.
+
+819
+00:48:26,590 --> 00:48:28,149
+It was a really good selection there.
+
+820
+00:48:28,270 --> 00:48:30,137
+So thanks to everybody who got involved.
+
+821
+00:48:31,100 --> 00:48:38,188
+And well, thanks to you guys, because I'll tell you, when I first played this game, when I first loaded up House Flipper 1 for the first time,
+
+822
+00:48:39,950 --> 00:48:44,582
+I never would have thought in a million years that we'd be in this call right now talking about the things we're talking about.
+
+823
+00:48:47,450 --> 00:48:48,479
+I'm a huge fan of the franchise.
+
+824
+00:48:48,540 --> 00:48:51,235
+You guys obviously put a lot of time into it, a lot of work.
+
+825
+00:48:52,060 --> 00:48:54,734
+And you guys seem like really cool dudes, really fun team, so...
+
+826
+00:48:55,840 --> 00:49:01,030
+I'm happy to have you guys on, happy to do all this stuff and continue to collaborate and talk things.
+
+827
+00:49:01,130 --> 00:49:03,169
+And it's been a lot of fun.
+
+828
+00:49:03,250 --> 00:49:03,750
+So thanks.
+
+829
+00:49:05,510 --> 00:49:06,427
+Man, it's a pleasure.
+
+830
+00:49:06,570 --> 00:49:08,569
+It's a pleasure for us too, yeah, for sure.
+
+831
+00:49:08,710 --> 00:49:12,037
+Like, for us to have yourself...
+
+832
+00:49:13,380 --> 00:49:21,069
+Showing so much support and appreciation and enjoyment from our game and so much creativity and so much involvement is such a...
+
+833
+00:49:22,050 --> 00:49:25,599
+a pleasure and a privilege to have you connected with our IP.
+
+834
+00:49:26,180 --> 00:49:27,426
+It's so nice to get to
+
+835
+00:49:28,210 --> 00:49:32,299
+work with you, explore ideas with you and get these tournaments set up.
+
+836
+00:49:32,600 --> 00:49:37,209
+So it's really been an absolute highlight of getting to
+
+837
+00:49:37,850 --> 00:49:39,318
+to work on House of R2.
+
+838
+00:49:39,600 --> 00:49:42,906
+So thank you to you and your mods and your community.
+
+839
+00:49:44,690 --> 00:49:46,120
+It's been a really, really fun ride.
+
+840
+00:49:47,450 --> 00:49:49,234
+Yeah, I could say the same thing.
+
+841
+00:49:51,680 --> 00:49:55,510
+Anytime there's ever like a potential to talk to devs or have like a partnership or do anything like
+
+842
+00:49:55,570 --> 00:49:58,583
+this or do like a, you know, collaboration sponsor type stuff, whatever.
+
+843
+00:50:00,310 --> 00:50:04,259
+It's really cool to actually be able to be on the same wavelength as you guys.
+
+844
+00:50:04,900 --> 00:50:07,700
+So it's just, it all comes together perfectly, I think.
+
+845
+00:50:07,760 --> 00:50:09,139
+So I'm very happy about it.
+
+846
+00:50:09,240 --> 00:50:09,740
+You guys are great.
+
+847
+00:50:11,460 --> 00:50:12,528
+Aw, likewise.
+
+848
+00:50:12,850 --> 00:50:13,350
+Thank you.
+
+849
+00:50:14,150 --> 00:50:14,650
+Awesome.
+
+850
+00:50:14,850 --> 00:50:15,399
+Damn!
+
+851
+00:50:16,110 --> 00:50:16,827
+That's wholesome.
+
+852
+00:50:16,950 --> 00:50:18,675
+Yeah, what a wholesome way to end.
+
+853
+00:50:20,240 --> 00:50:25,147
+Thank you so much for your time and for having us as guests on your stream.
+
+854
+00:50:26,950 --> 00:50:27,708
+Thank you, thank you.
+
+855
+00:50:27,810 --> 00:50:32,630
+The release date for Scooby-Doo DLC is you got coming at some point?
+
+856
+00:50:32,710 --> 00:50:34,456
+You maybe got potential, you said?
+
+857
+00:50:35,760 --> 00:50:44,237
+We're aiming for October, you know, like Halloween themed, but we don't have any official release date.
+
+858
+00:50:45,560 --> 00:50:46,546
+Like we don't even know.
+
+859
+00:50:47,330 --> 00:50:49,803
+It's not like we're just- The nature of game development, right?
+
+860
+00:50:51,070 --> 00:50:52,299
+Yeah, exactly.
+
+861
+00:50:52,420 --> 00:50:54,749
+So we're really hoping for October.
+
+862
+00:50:57,400 --> 00:51:00,306
+you know, the Halloween the Halloween vibe, but but we'll see.
+
+863
+00:51:01,910 --> 00:51:05,084
+That's that and I don't have any any concrete date
+
+864
+00:51:06,390 --> 00:51:11,838
+But yeah, I'm looking forward to...
+
+865
+00:51:13,080 --> 00:51:18,938
+continuing working with you and seeing whatever we come up with on our next idea.
+
+866
+00:51:19,420 --> 00:51:20,368
+It's been such a pleasure.
+
+867
+00:51:21,740 --> 00:51:27,768
+yeah well thanks thanks for stopping by and I you guys just had your uh stream before hope it went well and yeah
+
+868
+00:51:29,770 --> 00:51:31,062
+Uh, we'll, we'll talk again.
+
+869
+00:51:31,890 --> 00:51:32,190
+Okay.
+
+870
+00:51:32,190 --> 00:51:32,690
+Yeah.
+
+871
+00:51:32,730 --> 00:51:33,687
+So thank you.
+
+872
+00:51:33,830 --> 00:51:35,199
+And thanks to thanks chat.
+
+873
+00:51:35,320 --> 00:51:39,216
+Thank you for being so, uh, active and participating and, uh,
+
+874
+00:51:40,240 --> 00:51:42,856
+I'll look forward to tuning into your stream again soon.
+
+875
+00:51:43,580 --> 00:51:44,133
+Exactly.
+
+876
+00:51:44,460 --> 00:51:44,960
+Thank you.
+
+877
+00:51:45,100 --> 00:51:45,430
+Thanks guys.
+
+878
+00:51:45,430 --> 00:51:45,930
+Thank you.
+
+879
+00:51:46,410 --> 00:51:47,845
+Have a wonderful day, everyone.
+
+880
+00:51:48,290 --> 00:51:48,931
+Bye.
+
+881
+00:51:54,140 --> 00:51:54,640
+The great group.
+
+882
+00:51:55,200 --> 00:51:55,700
+The great group.
+
+883
+00:51:57,980 --> 00:51:58,480
+That was cool.
+
+884
+00:51:59,870 --> 00:52:04,517
+I haven't really done a Q&A interview type thing with a dev in a very long time.
+
+885
+00:52:06,800 --> 00:52:10,246
+For these guys, yeah, of course.
+
+886
+00:52:12,390 --> 00:52:13,762
+But yeah, I'm going to switch now.
+
+887
+00:52:14,750 --> 00:52:15,400
+That was only like...
+
+888
+00:52:16,090 --> 00:52:17,059
+40 minutes, like an hour or so.
+
+889
+00:52:18,290 --> 00:52:19,015
+I'm not done streaming.
+
+890
+00:52:19,660 --> 00:52:20,497
+We are going to do...
+
+891
+00:52:20,660 --> 00:52:22,533
+I want to finish Dreamcore.
+
+892
+00:52:23,440 --> 00:52:23,940
+So...
+
+893
+00:52:26,500 --> 00:52:28,124
+What was your previous Q&A with devs?
+
+894
+00:52:30,410 --> 00:52:35,618
+Going to like PAX East and deciding that I was a journalist.
+
+895
+00:52:36,560 --> 00:52:37,060
+You know what I mean?
+
+896
+00:52:37,060 --> 00:52:37,560
+This is okay.
+
+897
+00:52:37,980 --> 00:52:40,649
+I gotta explain something to you guys.
+
+898
+00:52:40,810 --> 00:52:47,199
+10 to 15 years ago, everybody that was on YouTube that was doing any type of commentary videos or...
+
+899
+00:52:48,140 --> 00:52:49,790
+Oh, hey, I'm a YouTuber.
+
+900
+00:52:49,830 --> 00:52:50,828
+I'm a gaming YouTuber.
+
+901
+00:52:50,970 --> 00:52:54,238
+Of course I want to go talk to the press guy at the...
+
+902
+00:52:55,240 --> 00:52:57,329
+The League of Legends booth.
+
+903
+00:52:57,510 --> 00:52:58,308
+I didn't do that, by the way.
+
+904
+00:52:58,390 --> 00:52:58,890
+I never did that.
+
+905
+00:52:58,890 --> 00:52:59,920
+I don't think I ever did that.
+
+906
+00:53:00,910 --> 00:53:05,306
+But you'd find booths maybe that you would want to, hey, do you want to talk about your game?
+
+907
+00:53:06,410 --> 00:53:08,457
+It was kind of like journalist mode.
+
+908
+00:53:11,910 --> 00:53:14,058
+Uh, that's like kind of what I was like, maybe I should do that.
+
+909
+00:53:14,720 --> 00:53:17,639
+I did it like two or three times during some of those PAX videos.
+
+910
+00:53:17,780 --> 00:53:21,029
+And then I was like, yeah, I will not, not fucking doing this again.
+
+911
+00:53:25,280 --> 00:53:27,893
+Like, hey man, we're here with the devs of XYZ.
+
+912
+00:53:29,160 --> 00:53:32,046
+And I thought that that was like what you had to do.
+
+913
+00:53:33,670 --> 00:53:34,313
+But nowadays...
+
+914
+00:53:35,740 --> 00:53:39,206
+Hey, nowadays, we've reserved that for the fucking house slipper team.
+
+915
+00:53:41,110 --> 00:53:41,610
+No, they're great.
+
+916
+00:53:41,710 --> 00:53:42,728
+I was happy to do that.
+
+917
+00:53:42,830 --> 00:53:43,353
+That was a lot of fun.
+
+918
+00:53:44,820 --> 00:53:48,667
+Happy to continue the partnership and collaboration with them.
+
+919
+00:53:49,990 --> 00:53:53,738
+As you can see, I did say that they were cool, and I feel like they are.
+
+920
+00:53:54,500 --> 00:53:55,085
+They're really sweet.
+
+921
+00:53:56,880 --> 00:53:57,632
+I will be right back.
+
+922
+00:53:58,180 --> 00:54:01,749
+When I return, we will do Dream Corps.
+
+923
+00:54:02,250 --> 00:54:02,891
+So I'll be right back.

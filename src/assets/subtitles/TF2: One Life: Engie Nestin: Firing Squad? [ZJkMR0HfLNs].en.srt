@@ -1,0 +1,371 @@
+1
+00:00:00,850 --> 00:00:01,867
+Hey, what is going on, guys?
+
+2
+00:00:02,050 --> 00:00:07,108
+Jerma here with a Team Fortress 2 gameplay commentary, a one-life commentary at that.
+
+3
+00:00:07,810 --> 00:00:14,808
+Gonna be playing as the Engineer tonight with the default Jag, the strange Frontier Justice, and the strange pistol.
+
+4
+00:00:15,450 --> 00:00:17,947
+And before I get into any of this, do this, guys.
+
+5
+00:00:18,430 --> 00:00:23,659
+When you come out of the spawn, if you've got plenty of setup time, get one of your buildings built already out of the way.
+
+6
+00:00:24,100 --> 00:00:28,037
+Because then you can get a full level 3 Dispenser or a full level 3 Sentry.
+
+7
+00:00:28,800 --> 00:00:33,098
+then you can just drag it out there, drop it down somewhere that you want it, and be fine.
+
+8
+00:00:33,500 --> 00:00:38,769
+A lot of people don't realize that just because the setup time goes down to zero, that doesn't mean anything.
+
+9
+00:00:39,290 --> 00:00:46,249
+It's gonna take the other team at least 10 to 20 seconds to get over to where your sentry gun even will be in the first place.
+
+10
+00:00:46,810 --> 00:00:51,219
+So it's alright if you're like, oh no, I don't wanna do that because you only got like four seconds left on the clock.
+
+11
+00:00:51,920 --> 00:00:53,026
+Don't worry about it, you'll be fine.
+
+12
+00:00:53,870 --> 00:00:59,779
+And before we get into this gameplay, guys, I want to show you something that happened earlier when I was trying to play Sniper.
+
+13
+00:01:00,480 --> 00:01:07,460
+So I came into this gameplay, I wanted to play Sniper, I wanted to do a gameplay commentary for Sniper, and look what happens right here, okay?
+
+14
+00:01:07,520 --> 00:01:08,311
+This is ridiculous.
+
+15
+00:01:09,000 --> 00:01:10,878
+So right now, there's two snipers right here, right?
+
+16
+00:01:11,100 --> 00:01:15,879
+And as anyone will know, it is very difficult to countersnipe two snipers when they're both aiming at you.
+
+17
+00:01:16,260 --> 00:01:16,765
+So watch this.
+
+18
+00:01:17,250 --> 00:01:17,750
+Aim down.
+
+19
+00:01:18,150 --> 00:01:19,485
+I missed this shot, but watch right here.
+
+20
+00:01:19,910 --> 00:01:21,366
+Bang, headshot, doesn't kill him.
+
+21
+00:01:21,690 --> 00:01:23,222
+Bang, headshot, doesn't kill him.
+
+22
+00:01:24,270 --> 00:01:25,370
+Like, wait, what happened right there?
+
+23
+00:01:25,390 --> 00:01:26,001
+And then look at this!
+
+24
+00:01:26,530 --> 00:01:28,467
+There's four snipers right here.
+
+25
+00:01:28,830 --> 00:01:31,029
+I was looking down the sights at a firing squad.
+
+26
+00:01:31,130 --> 00:01:32,428
+They're all aiming at me.
+
+27
+00:01:32,570 --> 00:01:33,944
+Look at how ridiculous that is.
+
+28
+00:01:34,590 --> 00:01:35,461
+I couldn't believe it.
+
+29
+00:01:36,110 --> 00:01:36,616
+Ha ha ha.
+
+30
+00:01:37,730 --> 00:01:39,769
+So let's get back into the engineer gameplay.
+
+31
+00:01:39,850 --> 00:01:45,470
+I just thought that was insane, so... Got my buildings all pretty much secured, need a teleporter.
+
+32
+00:01:45,590 --> 00:01:47,049
+Here is a tip for this spot.
+
+33
+00:01:47,110 --> 00:01:48,264
+This is a great spot.
+
+34
+00:01:48,710 --> 00:01:53,108
+Build all your buildings back here, but leave enough room for you to fit back there.
+
+35
+00:01:53,650 --> 00:01:58,239
+It's really hard for a spy to get back here and backstab you if you hang out back in this spot.
+
+36
+00:01:58,680 --> 00:02:06,699
+You'll see a couple of times a spy will come back here, and he just gets screwed, because they have to jump over things, they have to get really, really up in your face to be able to even get behind you.
+
+37
+00:02:07,240 --> 00:02:13,780
+But don't leave too much room, guys, because if you leave enough room for another person to fit back there, you're going to get backstabbed.
+
+38
+00:02:13,820 --> 00:02:16,576
+You want your back to be stuffed right in the back of the wall.
+
+39
+00:02:17,180 --> 00:02:26,489
+Also, make sure your teleporter is your number one priority in this type of situation, because if you take a look to the right, that metal, there's 200 metal like five feet away from me.
+
+40
+00:02:27,010 --> 00:02:29,639
+So my dispenser is not really that big of a concern.
+
+41
+00:02:30,040 --> 00:02:32,519
+I want to get it up to level three, but that's not priority.
+
+42
+00:02:32,680 --> 00:02:34,035
+Get your teleporter up there first.
+
+43
+00:02:34,500 --> 00:02:35,000
+And here we go.
+
+44
+00:02:35,100 --> 00:02:36,434
+Here's that spy I was talking about.
+
+45
+00:02:36,980 --> 00:02:42,169
+Notice how there's not any room back here for him to decloak and find a little situation where he can be safe.
+
+46
+00:02:42,650 --> 00:02:46,728
+He's stuffed in the back of the wall with all of us, so there's no way he's gonna be able to do anything.
+
+47
+00:02:47,290 --> 00:02:55,879
+Where that situation goes really, really bad for most engineers is if that dispenser is five or six inches up from where it is right now,
+
+48
+00:02:56,560 --> 00:02:58,689
+A good spy will always kill you.
+
+49
+00:02:58,890 --> 00:03:07,180
+So if you are having lots of problems as an engineer getting backstabbed every single time you build a sentry or every single time you try to do something, try this technique.
+
+50
+00:03:07,240 --> 00:03:09,177
+You really want to stuff your back against a wall.
+
+51
+00:03:09,580 --> 00:03:11,539
+If you're against a wall, they can't do anything.
+
+52
+00:03:11,600 --> 00:03:12,792
+They have to shoot you with a gun.
+
+53
+00:03:13,540 --> 00:03:15,470
+Pretty risky move I just did right there.
+
+54
+00:03:15,550 --> 00:03:16,347
+I pulled it off though.
+
+55
+00:03:16,470 --> 00:03:20,150
+Sometimes that works, sometimes it doesn't, but I am a risky bastard.
+
+56
+00:03:20,190 --> 00:03:20,981
+You guys all know that.
+
+57
+00:03:21,590 --> 00:03:24,567
+What I'm trying to do right here is I am the only engineer on the team.
+
+58
+00:03:25,130 --> 00:03:29,319
+So if there is no structure, no defensive structure right there, they will just cap it with no problem.
+
+59
+00:03:29,900 --> 00:03:31,839
+Looks like they were going to cap it, so I brought it over there.
+
+60
+00:03:31,920 --> 00:03:33,194
+Want to try and get some defense on it.
+
+61
+00:03:33,800 --> 00:03:37,459
+It does a little bit of work, but you can't really be in two places at the same time.
+
+62
+00:03:37,560 --> 00:03:40,877
+I'm trying to be two engineers, and it just doesn't work out so well.
+
+63
+00:03:41,520 --> 00:03:47,058
+Sentry goes down, but I end up with a large amount of revenge crits, and I put them to very good use.
+
+64
+00:03:47,840 --> 00:03:54,638
+Just peeking around this corner right here, making sure no demomen or soldiers were shooting any stickies across the map, because sometimes that will happen.
+
+65
+00:03:55,420 --> 00:03:58,878
+Sentry ends up going down, like I said, and I got the 10 revenge crits.
+
+66
+00:03:59,260 --> 00:04:01,268
+Take out this heavy medic pair with a couple of shots.
+
+67
+00:04:01,830 --> 00:04:02,969
+Miss this one, but he's running away.
+
+68
+00:04:03,030 --> 00:04:03,685
+Get him right in the back.
+
+69
+00:04:03,910 --> 00:04:04,410
+Boink.
+
+70
+00:04:04,570 --> 00:04:06,086
+Get the pyro as well.
+
+71
+00:04:06,490 --> 00:04:07,019
+Doing work.
+
+72
+00:04:07,630 --> 00:04:10,348
+So this part right here is an enormous mistake.
+
+73
+00:04:10,610 --> 00:04:11,789
+I should not have done this.
+
+74
+00:04:11,870 --> 00:04:18,399
+What I should have done is gone right back to my sentry nest, make sure I can get some ammo, make sure to build another sentry to full completion.
+
+75
+00:04:18,900 --> 00:04:22,717
+Instead I'm trying to go for some shady business here, try to drop a sentry in the tunnel.
+
+76
+00:04:23,320 --> 00:04:25,937
+Look what happens, spy drops a sapper on my stuff.
+
+77
+00:04:26,440 --> 00:04:28,035
+I don't end up getting there in time.
+
+78
+00:04:28,600 --> 00:04:31,236
+Major, major mistake right there, I should not have been doing that.
+
+79
+00:04:31,980 --> 00:04:35,618
+Trying to get my nest back up to square one, get a dispenser, get a sentry.
+
+80
+00:04:36,100 --> 00:04:40,429
+It's not worth it though, they are encroaching way too far on this point right now, so I say screw it.
+
+81
+00:04:40,830 --> 00:04:42,887
+I'm gonna come out here and kill some people with my revenge crits.
+
+82
+00:04:43,270 --> 00:04:45,606
+And I get a couple of kills, get that Demoman, get that spy.
+
+83
+00:04:46,210 --> 00:04:48,105
+Not going after a heavy, that's a dumb idea.
+
+84
+00:04:48,770 --> 00:04:54,809
+end up jumping down to this little area on the right side, see a spy freak out for a second, and then these guys just kind of go in front of me.
+
+85
+00:04:55,250 --> 00:04:58,699
+They didn't even know I was there, and at this point right now, guys, I am freaking out.
+
+86
+00:04:59,200 --> 00:05:02,718
+Because look, there's only one minute left on the clock, pretty much, and there's no defenses here.
+
+87
+00:05:03,200 --> 00:05:06,757
+And they start to get onto the point, and I'm just like, oh my god, oh my god, oh my god, I gotta do something.
+
+88
+00:05:07,460 --> 00:05:14,218
+And it's all for naught, because I end up just dying right there, and that spy saps the sentry, and they cap the point.
+
+89
+00:05:14,880 --> 00:05:18,029
+That is going to be the end of the gameplay, the one life as the engineer.
+
+90
+00:05:18,310 --> 00:05:20,089
+Thank you so much for watching, guys.
+
+91
+00:05:20,210 --> 00:05:21,204
+I really do appreciate it.
+
+92
+00:05:21,590 --> 00:05:25,087
+If you like this video, go ahead and shoot me a like, and I will see you all next time.
+
+93
+00:05:25,630 --> 00:05:26,936
+Take care, everybody.

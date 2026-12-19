@@ -1,0 +1,351 @@
+1
+00:00:06,980 --> 00:00:10,498
+Hey, what is happening everybody?
+
+2
+00:00:10,840 --> 00:00:14,770
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,890 --> 00:00:16,504
+And guys, I'm in a great mood today.
+
+4
+00:00:17,210 --> 00:00:18,949
+It is beautiful outside.
+
+5
+00:00:19,010 --> 00:00:24,069
+You know those days where you just look outside and you say, my god, it is a great world we live in.
+
+6
+00:00:24,210 --> 00:00:25,605
+It's one of those days today, guys.
+
+7
+00:00:26,030 --> 00:00:31,209
+Hopefully you're having a good day too, but this is going to be an Engineer Widowmaker only video.
+
+8
+00:00:31,410 --> 00:00:49,220
+stipulation match and I know it's been kind of a long time it's been maybe a month since that last spy stipulation and I do apologize but I've been trying to work on other projects trying to get a new Enlighten done and expect that Enlighten in the next probably three or four days I'm still working on it trying to get it as good as I can possibly make it
+
+9
+00:00:49,820 --> 00:00:50,891
+So expect that soon.
+
+10
+00:00:51,720 --> 00:01:00,929
+Now this video, this particular video, is I said engineer, Widowmaker only, that means no buildings, no pistol, no sentries, no nothing.
+
+11
+00:01:01,670 --> 00:01:04,687
+It's only point and shoot with the Widowmaker.
+
+12
+00:01:05,190 --> 00:01:08,927
+Now that on paper might sound kinda bad, but think about it like this.
+
+13
+00:01:09,630 --> 00:01:11,347
+When you build buildings, you're using metal.
+
+14
+00:01:11,670 --> 00:01:13,319
+When you upgrade buildings, you're using metal.
+
+15
+00:01:13,460 --> 00:01:17,417
+When you do anything with any of your buildings, you're using a substantial amount of metal.
+
+16
+00:01:18,000 --> 00:01:24,789
+This setup allows you to use 100% of your metal and ammo, whatever you want to call it, for shooting people.
+
+17
+00:01:25,750 --> 00:01:31,589
+Now, this is not totally recommended that you do this all the time, because obviously this is just a stipulation match.
+
+18
+00:01:32,010 --> 00:01:37,120
+This is not something you should be doing every time you play Engineer, because you would really irritate your team.
+
+19
+00:01:37,220 --> 00:01:41,700
+Your team would just be like, uh, where's the dispensers and the teleporters?
+
+20
+00:01:41,760 --> 00:01:42,331
+What the hell?
+
+21
+00:01:42,820 --> 00:01:46,577
+And you kind of have to defend yourself by going, oh, I don't know.
+
+22
+00:01:47,320 --> 00:01:49,637
+But every now and then it is totally worth doing this.
+
+23
+00:01:50,100 --> 00:01:52,977
+And like I was going to say before, it takes you out of the engineer mindset.
+
+24
+00:01:53,580 --> 00:01:55,129
+There's no nest you have to protect.
+
+25
+00:01:55,230 --> 00:01:58,187
+There's no dispenser that your teammates are going to need at level three.
+
+26
+00:01:58,690 --> 00:02:00,388
+You're just a powerhouse enji.
+
+27
+00:02:00,530 --> 00:02:05,219
+And that can be a problem when you face a couple of different classes, like the scout or the heavy.
+
+28
+00:02:05,840 --> 00:02:07,639
+And I say those two things for very good reasons.
+
+29
+00:02:07,720 --> 00:02:12,819
+The heavy, of course, if you run at a heavy with a shotgun, I'm gonna get you just dead.
+
+30
+00:02:12,980 --> 00:02:14,158
+You're instantly gonna die.
+
+31
+00:02:14,260 --> 00:02:20,169
+There's no way a heavy won't kill you with this setup unless you get behind them or you catch them somehow off guard.
+
+32
+00:02:20,710 --> 00:02:22,004
+That's the only real way that's gonna happen.
+
+33
+00:02:22,610 --> 00:02:29,288
+And I say scout for the second reason because they're jumping around all over the place and it can be tough to get those shots on a scout, especially with the shotgun.
+
+34
+00:02:29,930 --> 00:02:34,158
+And it makes it even worse when you don't have a Mini-Sentry backing you up shooting them.
+
+35
+00:02:35,100 --> 00:02:52,509
+So now I want to briefly talk about the stipulation series in general, and what I plan on doing with it, where I plan on going, because before this, I tried to get a sniper, no scope only, and jarate, which means I could throw the jarate on somebody and obviously get the mini-crits with the no scope.
+
+36
+00:02:54,530 --> 00:02:56,706
+I tried doing that in so many places.
+
+37
+00:02:57,210 --> 00:03:00,807
+I tried so many times to do that, and it really just wasn't happening.
+
+38
+00:03:01,430 --> 00:03:02,599
+I'm still going to try and get it.
+
+39
+00:03:02,760 --> 00:03:07,677
+I am determined to get that stipulation, because I think it's a really good idea, a really funny idea.
+
+40
+00:03:08,380 --> 00:03:12,738
+And another one somebody sent me a long time ago, Soda Popper and Pistol with the Scout.
+
+41
+00:03:13,240 --> 00:03:16,317
+And I can only use the Pistol to shoot, and I can use the Mini-Crits.
+
+42
+00:03:16,760 --> 00:03:20,778
+So bring up the Soda Popper, run around a little bit, get the Mini-Crits, switch to the Pistol.
+
+43
+00:03:21,180 --> 00:03:22,333
+I think that's a great idea.
+
+44
+00:03:22,940 --> 00:03:27,869
+But the reason why I'm talking about this right now is because these things are kind of difficult to get good gameplays on.
+
+45
+00:03:28,410 --> 00:03:34,640
+So expect the stipulation series to be maybe once a month now, rather than once every week or once every couple weeks.
+
+46
+00:03:34,900 --> 00:03:37,335
+Because it is pretty difficult to get some of these gameplays.
+
+47
+00:03:38,180 --> 00:03:41,529
+Speaking of the gameplay, it's coming to a close right now.
+
+48
+00:03:41,710 --> 00:03:44,629
+I think, pretty sure I second frag or top frag.
+
+49
+00:03:44,710 --> 00:03:47,085
+I'm actually not sure, I don't remember, but I know I'm there.
+
+50
+00:03:47,810 --> 00:03:53,129
+So in the title of this video, you're probably looking at it and going, wait, wait, wait, he's revealing something?
+
+51
+00:03:53,310 --> 00:03:53,908
+What's he revealing?
+
+52
+00:03:53,970 --> 00:03:54,549
+He's got an item?
+
+53
+00:03:54,570 --> 00:03:55,340
+He's gonna show us the stuff?
+
+54
+00:03:56,150 --> 00:03:57,308
+That is absolutely right.
+
+55
+00:03:57,410 --> 00:04:01,018
+I'm gonna finally... I've been talking about it for so long now.
+
+56
+00:04:01,820 --> 00:04:05,748
+But here are the prototype items for the Heavy.
+
+57
+00:04:06,810 --> 00:04:07,512
+As you can see...
+
+58
+00:04:10,200 --> 00:04:11,854
+It is a baby heavy.
+
+59
+00:04:12,540 --> 00:04:19,179
+So we got the bonnet, we have the diaper, and there's going to be a secret item that this guy DJ Thed, he's going to be working on.
+
+60
+00:04:19,580 --> 00:04:20,439
+That's the guy who's been doing it.
+
+61
+00:04:20,500 --> 00:04:21,607
+He'll be in the description, his link.
+
+62
+00:04:22,050 --> 00:04:23,804
+He's a really talented guy, really nice guy.
+
+63
+00:04:24,490 --> 00:04:25,863
+And he's actually really young, too.
+
+64
+00:04:26,530 --> 00:04:30,770
+For the talent he shows and for the stuff he's doing, he's a pretty young guy, so it's interesting to see that.
+
+65
+00:04:30,850 --> 00:04:31,662
+Really cool to see that.
+
+66
+00:04:32,170 --> 00:04:32,785
+But here you go.
+
+67
+00:04:32,970 --> 00:04:37,919
+This is the baby diaper heavy thing that I've been talking about for like four months.
+
+68
+00:04:38,720 --> 00:04:41,154
+And so this is my call to you guys.
+
+69
+00:04:42,200 --> 00:04:45,016
+What do you think this set should be called?
+
+70
+00:04:45,740 --> 00:04:47,334
+Should this be called the Big Baby?
+
+71
+00:04:47,940 --> 00:04:51,120
+Should it be called the Fat Heavy Diaper Bastard?
+
+72
+00:04:51,180 --> 00:04:53,055
+Like, I'm leaving it up to you guys.
+
+73
+00:04:53,620 --> 00:04:56,288
+I want to pick the coolest name for this set.
+
+74
+00:04:57,170 --> 00:05:01,988
+So drop that into the comments section of this video and I will pick the best one.
+
+75
+00:05:02,510 --> 00:05:04,946
+And that's what's going to be the name of this set.
+
+76
+00:05:05,510 --> 00:05:07,049
+So it's not on the workshop right now.
+
+77
+00:05:07,090 --> 00:05:08,446
+I really want to state that.
+
+78
+00:05:08,830 --> 00:05:11,269
+This is not on the Steam Workshop right now.
+
+79
+00:05:11,350 --> 00:05:12,505
+These are prototype items.
+
+80
+00:05:12,890 --> 00:05:13,884
+They are not final.
+
+81
+00:05:14,350 --> 00:05:19,290
+So I will give you guys the link so you can finally see the finished versions sometime at a later date.
+
+82
+00:05:19,330 --> 00:05:20,328
+But I had to show you.
+
+83
+00:05:20,430 --> 00:05:21,554
+I couldn't hold it anymore.
+
+84
+00:05:23,380 --> 00:05:24,838
+So this is going to be the end of the video, guys.
+
+85
+00:05:24,980 --> 00:05:26,689
+Thank you so much for watching.
+
+86
+00:05:26,790 --> 00:05:27,743
+I really do appreciate it.
+
+87
+00:05:28,270 --> 00:05:29,101
+And I'll see you all soon.
+
+88
+00:05:29,810 --> 00:05:31,854
+Take care, everybody.

@@ -1,0 +1,299 @@
+1
+00:00:09,020 --> 00:00:10,336
+Hey, what is going on everybody?
+
+2
+00:00:10,700 --> 00:00:14,068
+Gerber here with the Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,750 --> 00:00:15,250
+And tonight...
+
+4
+00:00:15,630 --> 00:00:18,165
+Gonna be playing as the Demoman.
+
+5
+00:00:18,910 --> 00:00:32,810
+So what I want to talk about in this video is something that has been posted on the blog, the Team Fortress 2 blog, and it's something I'm really excited for, and you should be too if you're a fan of Team Fortress 2, and that is because it's a content update.
+
+6
+00:00:32,930 --> 00:00:35,330
+It's gonna be a somewhat major content update.
+
+7
+00:00:35,390 --> 00:00:36,908
+They're working on some things.
+
+8
+00:00:37,070 --> 00:00:40,467
+I don't know if this has anything to do with End of the Line,
+
+9
+00:00:41,150 --> 00:00:44,520
+End of the Line is supposed to be mostly a community-driven effort, so I don't know.
+
+10
+00:00:44,600 --> 00:00:50,878
+All we know is there's a blog post saying, hey, everybody, we got some new shit coming, and that makes me excited.
+
+11
+00:00:51,740 --> 00:01:03,770
+And firstly, one of the main reasons why I'm so excited about this is because we might potentially be getting something that we have not received from Valve in just about two years of development on this game.
+
+12
+00:01:04,290 --> 00:01:05,463
+And what is that thing you might ask?
+
+13
+00:01:06,030 --> 00:01:10,838
+An officially made non-Man vs. Machine map added to the game.
+
+14
+00:01:11,840 --> 00:01:15,959
+Now, I really kind of hope that this is not Man vs. Machine.
+
+15
+00:01:16,080 --> 00:01:32,210
+As much as I like Man vs. Machine, as much as it added gameplay to T-Fortress 2, I'd actually like to see them make an old-school map, like an old game mode map, like a CP map or a new payload map.
+
+16
+00:01:32,250 --> 00:01:40,008
+They haven't done that in so long, and we've gotten so many good community ones to fill the gap, and they've been made official by Valve, but Valve hasn't made one.
+
+17
+00:01:40,710 --> 00:01:46,180
+in so long that even the notion that it could be happening has got me pretty excited.
+
+18
+00:01:46,400 --> 00:01:51,640
+I just hope it's not Doomsday or Special Delivery, because how stupid would that be?
+
+19
+00:01:51,700 --> 00:01:57,738
+How much would that suck if it was like, oh, we've made a new one since, like, 2012, and it's another fucking Doomsday.
+
+20
+00:01:58,500 --> 00:01:59,470
+Happy Thanksgiving!
+
+21
+00:02:00,520 --> 00:02:01,550
+Alright, we're going to move on.
+
+22
+00:02:02,520 --> 00:02:07,009
+I want to talk about the second part that was teased in this little blog post about the taunts.
+
+23
+00:02:07,550 --> 00:02:10,529
+About making taunts for the various characters.
+
+24
+00:02:10,610 --> 00:02:11,764
+It's going to be coming to the workshop.
+
+25
+00:02:12,210 --> 00:02:16,280
+A bunch of all these source filmmaker animators and all these guys that are really talented model makers.
+
+26
+00:02:16,320 --> 00:02:17,678
+They're going to have more stuff to do.
+
+27
+00:02:17,800 --> 00:02:20,495
+And I hope, I really hope,
+
+28
+00:02:21,320 --> 00:02:22,773
+we can make our own taunt kills.
+
+29
+00:02:23,520 --> 00:02:30,950
+How amazing is this system going to be if we can make these wacky, crazy, new taunt kills for the various classes?
+
+30
+00:02:31,030 --> 00:02:33,608
+Because that's some of the most fun in this game.
+
+31
+00:02:33,970 --> 00:02:40,087
+When you catch somebody around a corner or you see somebody that's not paying attention and you do one of those crazy, fun taunt kills,
+
+32
+00:02:40,970 --> 00:02:47,600
+It adds almost another dimension to what this game is and what you can do and how you can have fun playing it.
+
+33
+00:02:47,940 --> 00:02:52,895
+So I can just see the various things people will come up with for taunt kills, if it's allowed, hoping it is.
+
+34
+00:02:54,720 --> 00:03:07,489
+I'm such a huge fan of the nonsensical, outrageous taunt kills, like the guitar smash with the engineer, the head slash with the Demoknight, the crazy home run bat with the scout.
+
+35
+00:03:08,330 --> 00:03:11,726
+How funny would it be if we got to see somebody get kicked in the balls for a taunt kill?
+
+36
+00:03:12,490 --> 00:03:16,520
+Just rear back and absolutely smash the person's nuts with your leg and foot.
+
+37
+00:03:16,620 --> 00:03:19,195
+Like, that would be funny, would it not?
+
+38
+00:03:20,100 --> 00:03:21,575
+And, like, you could give the animation.
+
+39
+00:03:22,080 --> 00:03:24,869
+You could do animations for all the different characters getting kicked.
+
+40
+00:03:25,290 --> 00:03:26,389
+And it would just be hilarious.
+
+41
+00:03:26,450 --> 00:03:27,580
+I would love to do that.
+
+42
+00:03:27,620 --> 00:03:29,291
+I would love to kick people in their balls.
+
+43
+00:03:30,600 --> 00:03:37,019
+But regardless of my strange fantasies I'm laying out for you guys right now, you could do anything.
+
+44
+00:03:37,260 --> 00:03:44,250
+You could do literally anything and there are so many different creative aspects to fun taunt kills and even just taunts in general.
+
+45
+00:03:44,350 --> 00:03:50,308
+I'm really happy to see that they're gonna open up the animation side of things because for the longest time,
+
+46
+00:03:51,050 --> 00:03:54,288
+it was never the animation stuff would come into Team Fortress 2.
+
+47
+00:03:54,570 --> 00:04:05,449
+If you wanted to make some type of animation, it was a community thing, it was Source Filmmaker, you'd get some people to act out like a script or something, or you'd play up, it was cool in that regard.
+
+48
+00:04:05,990 --> 00:04:12,007
+But now, instead of it just being models added to Team Fortress 2, you can animate for Team Fortress 2.
+
+49
+00:04:13,190 --> 00:04:23,689
+And I've seen a lot of Source Filmmaker stuff, I've seen a lot of the Garry's Mod stuff, a lot of the creative stuff that you guys in the community, the Team Fortress community could come up with, and some of it's fucking really good.
+
+50
+00:04:24,070 --> 00:04:29,660
+Some of it is really good, to the point where you say, man, you should really be doing this for Valve.
+
+51
+00:04:29,820 --> 00:04:32,113
+You should really be making this type of content for Valve.
+
+52
+00:04:33,320 --> 00:04:33,829
+You can do it now!
+
+53
+00:04:34,440 --> 00:04:37,375
+And hopefully it gets into the workshop and goes through and goes into the game.
+
+54
+00:04:38,320 --> 00:04:46,270
+And to end this video, I'm just going to very simply say, if this has to do with End of the Line, then I'm sure we'll hear more about that pretty soon.
+
+55
+00:04:46,330 --> 00:04:54,520
+And if it doesn't, if this has nothing to do with End of the Line, then that's awesome too, because that means there's two different updates being worked on right now.
+
+56
+00:04:54,600 --> 00:04:59,588
+So that's a good thing regardless of whatever update this update is going to be part of.
+
+57
+00:05:00,530 --> 00:05:01,689
+So that's gonna wrap it up here, guys.
+
+58
+00:05:01,770 --> 00:05:02,850
+Thank you all so much for watching.
+
+59
+00:05:02,850 --> 00:05:03,717
+Really do appreciate it.
+
+60
+00:05:04,040 --> 00:05:09,918
+And before the video ends, I just want to very briefly say I'm going to be at PAX East this year.
+
+61
+00:05:10,400 --> 00:05:13,456
+PAX East is April 11th through the 13th.
+
+62
+00:05:14,340 --> 00:05:16,416
+So if you're going to PAX, I'm gonna be there.
+
+63
+00:05:17,000 --> 00:05:20,239
+I'll be there all three days, Friday, Saturday, and Sunday.
+
+64
+00:05:20,360 --> 00:05:22,074
+So if you wanna say hello, if you see me,
+
+65
+00:05:22,780 --> 00:05:26,009
+Do not be afraid to wave me down or say hello or scream in my face.
+
+66
+00:05:26,450 --> 00:05:29,390
+Either of those things, any of those things would be fine.
+
+67
+00:05:29,430 --> 00:05:33,188
+I'm also going to be doing a meetup, which will probably be on Sunday.
+
+68
+00:05:33,650 --> 00:05:40,249
+So if you're following me on Twitter, I will make a tweet saying like where I am on Sunday and what I'm going to be doing for like a little meetup.
+
+69
+00:05:40,570 --> 00:05:45,310
+So if you don't follow me on Twitter, that's really the only place you will know what I'm doing.
+
+70
+00:05:45,430 --> 00:05:48,250
+So I suggest you do that if you want to know where I'm going to be on Sunday.
+
+71
+00:05:48,310 --> 00:05:49,169
+And that's going to wrap up the video.
+
+72
+00:05:49,210 --> 00:05:49,924
+So thank you so much for watching.
+
+73
+00:05:50,250 --> 00:05:51,170
+I really do appreciate it.
+
+74
+00:05:51,170 --> 00:05:51,670
+And of course...
+
+75
+00:05:52,730 --> 00:05:53,851
+Come and find me at PAX!

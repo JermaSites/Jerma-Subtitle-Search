@@ -1,0 +1,843 @@
+1
+00:00:08,730 --> 00:00:11,470
+I'm going to be your distraction heavy.
+
+2
+00:00:11,510 --> 00:00:12,261
+You're going to be sniper.
+
+3
+00:00:12,850 --> 00:00:14,709
+Your goal is to don't use the machine gun.
+
+4
+00:00:14,790 --> 00:00:16,169
+You're going to use the sniper rifle gun.
+
+5
+00:00:16,250 --> 00:00:17,726
+I want to use the machine gun.
+
+6
+00:00:18,110 --> 00:00:18,626
+Oh, dude.
+
+7
+00:00:18,770 --> 00:00:19,362
+Whoa, easy.
+
+8
+00:00:19,790 --> 00:00:20,380
+Watch that hand.
+
+9
+00:00:21,030 --> 00:00:21,641
+Watch that right hand.
+
+10
+00:00:22,170 --> 00:00:22,670
+Watch that hit.
+
+11
+00:00:25,480 --> 00:00:26,753
+We're playing an RTS right now.
+
+12
+00:00:27,480 --> 00:00:28,819
+Like, I'm one of your units.
+
+13
+00:00:28,900 --> 00:00:29,551
+Go towards the door.
+
+14
+00:00:30,100 --> 00:00:30,794
+Stand next to the door.
+
+15
+00:00:31,100 --> 00:00:32,139
+Okay, I'm one of your units.
+
+16
+00:00:32,180 --> 00:00:33,051
+You're just like, yeah, Commander!
+
+17
+00:00:33,780 --> 00:00:34,280
+Affirmative.
+
+18
+00:00:34,760 --> 00:00:35,260
+I'm gonna die.
+
+19
+00:00:35,460 --> 00:00:36,696
+Alright, I'm here.
+
+20
+00:00:36,980 --> 00:00:37,300
+I'm here.
+
+21
+00:00:37,300 --> 00:00:38,344
+I need to be commanded.
+
+22
+00:00:39,830 --> 00:00:40,658
+I don't have any commands.
+
+23
+00:00:41,970 --> 00:00:42,542
+What am I supposed to do?
+
+24
+00:00:42,930 --> 00:00:43,578
+Affirmative.
+
+25
+00:00:44,630 --> 00:00:45,130
+Affirmative.
+
+26
+00:00:46,830 --> 00:00:47,330
+Distract him.
+
+27
+00:00:47,330 --> 00:00:48,608
+What do you think I'm doing?
+
+28
+00:00:48,730 --> 00:00:49,230
+He's running away.
+
+29
+00:00:51,570 --> 00:00:52,630
+He's just trying to kill me.
+
+30
+00:00:52,650 --> 00:00:53,469
+Come back, come back, come back.
+
+31
+00:00:53,530 --> 00:00:54,088
+I'm trying.
+
+32
+00:00:54,150 --> 00:00:58,130
+I think he knows you're there.
+
+33
+00:00:58,210 --> 00:00:59,908
+I know he knows I'm here.
+
+34
+00:01:00,130 --> 00:01:00,781
+Is he taunting you?
+
+35
+00:01:01,310 --> 00:01:01,810
+No.
+
+36
+00:01:02,490 --> 00:01:03,492
+I heard a Pyro taunting.
+
+37
+00:01:10,950 --> 00:01:14,450
+We don't have players on this team that he can just walk around and do that.
+
+38
+00:01:14,510 --> 00:01:16,668
+Yeah, come back with me.
+
+39
+00:01:16,870 --> 00:01:20,699
+You need to like... Your default position as I command you is on me.
+
+40
+00:01:21,340 --> 00:01:23,138
+So my default position is on you.
+
+41
+00:01:23,300 --> 00:01:23,800
+That is my point.
+
+42
+00:01:24,020 --> 00:01:26,869
+If I'm not saying anything, you need to, like, try and stand in me.
+
+43
+00:01:27,110 --> 00:01:30,188
+So I'm, like, tethered to you, and then you need to select me?
+
+44
+00:01:30,510 --> 00:01:30,950
+Yeah.
+
+45
+00:01:30,950 --> 00:01:33,709
+Yeah, select you, and then I send you after someone.
+
+46
+00:01:33,930 --> 00:01:34,430
+Okay.
+
+47
+00:01:34,670 --> 00:01:35,170
+You've got it.
+
+48
+00:01:35,950 --> 00:01:36,450
+Affirmative.
+
+49
+00:01:38,410 --> 00:01:38,910
+Excuse me.
+
+50
+00:01:39,030 --> 00:01:39,530
+Excuse me.
+
+51
+00:01:41,410 --> 00:01:41,850
+Yeah.
+
+52
+00:01:41,850 --> 00:01:42,478
+Stand in front of me.
+
+53
+00:01:42,680 --> 00:01:43,180
+No, the spy.
+
+54
+00:01:43,220 --> 00:01:43,720
+Punch the spy.
+
+55
+00:01:44,040 --> 00:01:44,552
+Punch the demo.
+
+56
+00:01:44,880 --> 00:01:45,500
+No, don't punch the demo.
+
+57
+00:01:45,500 --> 00:01:46,540
+Back up, back up.
+
+58
+00:01:46,540 --> 00:01:46,680
+What?
+
+59
+00:01:46,680 --> 00:01:49,716
+You can't give me two different... I'm not... Come with me.
+
+60
+00:01:50,480 --> 00:01:51,579
+You can't give me, like, that many commands.
+
+61
+00:01:51,640 --> 00:01:52,169
+Give it to Locus Bar.
+
+62
+00:01:52,840 --> 00:01:53,160
+Here.
+
+63
+00:01:53,160 --> 00:01:53,660
+Mine.
+
+64
+00:01:53,840 --> 00:01:54,290
+Take it.
+
+65
+00:01:54,290 --> 00:01:54,790
+I can't.
+
+66
+00:01:55,530 --> 00:01:56,242
+You can't drop it.
+
+67
+00:01:56,730 --> 00:01:57,390
+I'm gonna get headshot.
+
+68
+00:01:57,390 --> 00:01:58,604
+Why are you not using the sandwich?
+
+69
+00:01:59,130 --> 00:02:00,108
+Because I wanted extra health.
+
+70
+00:02:00,210 --> 00:02:00,710
+I wanted 350 health.
+
+71
+00:02:02,390 --> 00:02:03,307
+Get a medic to heal you.
+
+72
+00:02:03,450 --> 00:02:05,898
+You'd have full health right now if you had the normal thing.
+
+73
+00:02:06,420 --> 00:02:07,512
+Well, we don't have a medic.
+
+74
+00:02:08,200 --> 00:02:08,911
+Walk in front of this heavy.
+
+75
+00:02:09,500 --> 00:02:10,182
+I... Okay.
+
+76
+00:02:12,490 --> 00:02:12,990
+Do something.
+
+77
+00:02:15,850 --> 00:02:17,322
+You didn't do it right.
+
+78
+00:02:18,310 --> 00:02:18,810
+What?
+
+79
+00:02:19,610 --> 00:02:21,074
+You didn't do it right?
+
+80
+00:02:23,260 --> 00:02:23,992
+Walk in front of this heavy.
+
+81
+00:02:24,500 --> 00:02:25,000
+Okay.
+
+82
+00:02:25,560 --> 00:02:26,554
+You didn't do it right.
+
+83
+00:02:26,940 --> 00:02:31,218
+Let me just take my feet and walk one after the other after the other in front of the heavy.
+
+84
+00:02:31,620 --> 00:02:33,224
+How do you not do that right?
+
+85
+00:02:35,510 --> 00:02:36,249
+There's a soldier back here.
+
+86
+00:02:36,290 --> 00:02:37,268
+If you see him, run towards him.
+
+87
+00:02:37,350 --> 00:02:38,043
+Otherwise, you're tethered.
+
+88
+00:02:38,390 --> 00:02:39,248
+Okay, I see the soldier.
+
+89
+00:02:39,350 --> 00:02:40,008
+Run towards soldier.
+
+90
+00:02:40,070 --> 00:02:40,570
+Walk at him.
+
+91
+00:02:41,450 --> 00:02:41,950
+Going for him.
+
+92
+00:02:42,890 --> 00:02:43,390
+Commanded.
+
+93
+00:02:44,290 --> 00:02:44,790
+Excellent job.
+
+94
+00:02:44,790 --> 00:02:45,290
+Distracted.
+
+95
+00:02:45,290 --> 00:02:45,570
+Distracted.
+
+96
+00:02:45,570 --> 00:02:46,345
+Excellent distraction.
+
+97
+00:02:46,630 --> 00:02:47,130
+Excellent work.
+
+98
+00:02:48,630 --> 00:02:49,435
+Okay.
+
+99
+00:02:50,360 --> 00:02:50,760
+Okay.
+
+100
+00:02:50,760 --> 00:02:51,631
+Hold your position on me.
+
+101
+00:02:52,360 --> 00:02:53,066
+Watch for spies.
+
+102
+00:02:54,760 --> 00:02:55,850
+I just saw that spy, dude.
+
+103
+00:02:56,920 --> 00:02:57,240
+Back up.
+
+104
+00:02:57,240 --> 00:02:57,740
+Back up.
+
+105
+00:02:57,980 --> 00:02:58,420
+Watch out.
+
+106
+00:02:58,420 --> 00:02:58,840
+Watch out.
+
+107
+00:02:58,840 --> 00:02:59,340
+Watch out.
+
+108
+00:02:59,380 --> 00:03:00,079
+Why is he here?
+
+109
+00:03:00,120 --> 00:03:01,607
+Let's be realistic about this.
+
+110
+00:03:02,190 --> 00:03:02,690
+No.
+
+111
+00:03:02,910 --> 00:03:03,410
+No.
+
+112
+00:03:06,690 --> 00:03:07,316
+Walk at this pyro.
+
+113
+00:03:08,670 --> 00:03:10,118
+I'm not with you right now.
+
+114
+00:03:12,110 --> 00:03:13,187
+Don't worry, I'm here!
+
+115
+00:03:13,370 --> 00:03:13,870
+I'm here!
+
+116
+00:03:14,750 --> 00:03:16,078
+He just doesn't know I exist yet.
+
+117
+00:03:18,210 --> 00:03:18,710
+Say nicely.
+
+118
+00:03:21,990 --> 00:03:23,599
+Oh, you... What the fuck is this hat?! !
+
+119
+00:03:25,730 --> 00:03:27,909
+I was getting tons of kills before we started this.
+
+120
+00:03:28,030 --> 00:03:29,244
+I can't headshot anyone right now.
+
+121
+00:03:29,710 --> 00:03:31,840
+I think it's all your fault How is it my fault?
+
+122
+00:03:31,940 --> 00:03:32,733
+Nothing's changed.
+
+123
+00:03:33,180 --> 00:03:34,657
+If anything it's gotten easier for you.
+
+124
+00:03:34,940 --> 00:03:38,236
+No, this is way harder I don't think you understand how much harder this is.
+
+125
+00:03:38,980 --> 00:03:39,480
+Where are you?
+
+126
+00:03:39,480 --> 00:03:44,680
+Because I'm trying to keep track of like a child while I'm playing this game Fight this spy with me.
+
+127
+00:03:44,780 --> 00:03:46,172
+You never like know where I am.
+
+128
+00:03:47,180 --> 00:03:48,118
+Okay, where am I going?
+
+129
+00:03:48,200 --> 00:03:48,700
+Captain?
+
+130
+00:03:49,280 --> 00:03:49,822
+Commander?
+
+131
+00:03:52,030 --> 00:03:52,570
+Alright, he's dead.
+
+132
+00:03:52,570 --> 00:03:53,070
+Stay on me.
+
+133
+00:03:53,550 --> 00:03:54,010
+I have on you.
+
+134
+00:03:54,010 --> 00:03:55,269
+Keep your focus on me.
+
+135
+00:03:55,330 --> 00:03:55,930
+What do you think I'm doing?
+
+136
+00:03:55,930 --> 00:03:59,246
+If you see anything else that you think is happening that's important, it's not me.
+
+137
+00:03:59,990 --> 00:04:00,984
+Alright, okay, alright.
+
+138
+00:04:01,370 --> 00:04:02,634
+You're much faster than me.
+
+139
+00:04:04,820 --> 00:04:05,320
+Okay.
+
+140
+00:04:05,940 --> 00:04:06,554
+Where are the coordinates?
+
+141
+00:04:06,820 --> 00:04:08,480
+Go stand right out on the tracks.
+
+142
+00:04:08,520 --> 00:04:09,938
+Watch it, watch it, watch it, watch it, watch it.
+
+143
+00:04:10,080 --> 00:04:11,699
+Yeah, yeah, distraction heavy's giving you a hand here.
+
+144
+00:04:11,820 --> 00:04:12,421
+Watch out for this guy.
+
+145
+00:04:16,770 --> 00:04:17,898
+Walk towards this health kit.
+
+146
+00:04:19,630 --> 00:04:20,070
+Okay.
+
+147
+00:04:20,070 --> 00:04:21,384
+There's a teleporter up there.
+
+148
+00:04:21,970 --> 00:04:24,530
+There's also a sentry and a dispenser.
+
+149
+00:04:24,570 --> 00:04:25,262
+Let me get rid of the sentry.
+
+150
+00:04:25,770 --> 00:04:27,509
+First, let me... Excuse me.
+
+151
+00:04:27,630 --> 00:04:27,770
+Hello?
+
+152
+00:04:27,770 --> 00:04:28,446
+Let's give him Uber.
+
+153
+00:04:28,610 --> 00:04:29,110
+Give him Uber.
+
+154
+00:04:29,370 --> 00:04:30,035
+Let me give him Uber.
+
+155
+00:04:30,620 --> 00:04:31,331
+That's what you're doing.
+
+156
+00:04:31,860 --> 00:04:32,160
+Eat it.
+
+157
+00:04:32,160 --> 00:04:32,660
+Eat it.
+
+158
+00:04:32,660 --> 00:04:33,594
+Fucking Christ.
+
+159
+00:04:34,000 --> 00:04:35,907
+You're supposed to be shooting them.
+
+160
+00:04:39,680 --> 00:04:46,349
+It's so hard to stop and aim and focus on what I'm supposed to do when you desperately want, like, me to give you commands.
+
+161
+00:04:46,790 --> 00:04:51,202
+You would not fist fight that medic unless I gave you instruction to do it.
+
+162
+00:04:54,230 --> 00:04:55,359
+I'm going to take the heat from the sentry.
+
+163
+00:04:55,460 --> 00:04:56,309
+There's a sentry in here.
+
+164
+00:04:57,440 --> 00:04:57,940
+Do something!
+
+165
+00:04:58,820 --> 00:04:59,320
+Please!
+
+166
+00:04:59,900 --> 00:05:03,390
+What the f- Did we do anything?
+
+167
+00:05:03,450 --> 00:05:05,266
+There was pure carnage on that sentry.
+
+168
+00:05:05,790 --> 00:05:06,480
+We didn't do it.
+
+169
+00:05:07,110 --> 00:05:13,368
+Three- Me, you, and one pyro, I don't know why, ran at the sentry and tried to- What the fuck is going on here?
+
+170
+00:05:14,030 --> 00:05:15,117
+He's doing a germaplan.
+
+171
+00:05:15,640 --> 00:05:16,860
+How is that sentry still alive?
+
+172
+00:05:16,880 --> 00:05:19,094
+Did you see how many people were just shooting at it?
+
+173
+00:05:19,940 --> 00:05:20,753
+I don't know, sentries.
+
+174
+00:05:21,160 --> 00:05:24,475
+There were like nine people shooting at the sentry and it was still alive.
+
+175
+00:05:25,640 --> 00:05:26,444
+How did that- It was immortal.
+
+176
+00:05:29,700 --> 00:05:31,265
+I just expect you to know some things.
+
+177
+00:05:32,710 --> 00:05:33,210
+Coming back.
+
+178
+00:05:34,110 --> 00:05:34,610
+Coming back.
+
+179
+00:05:35,010 --> 00:05:35,585
+Right behind you.
+
+180
+00:05:35,790 --> 00:05:36,648
+How old is this lemonade?
+
+181
+00:05:36,750 --> 00:05:37,716
+I'm gonna have to find this out.
+
+182
+00:05:40,210 --> 00:05:41,902
+I order you to not drink that lemonade.
+
+183
+00:05:43,150 --> 00:05:43,924
+Oh, that was gross.
+
+184
+00:05:44,290 --> 00:05:45,167
+Behind you, please.
+
+185
+00:05:45,310 --> 00:05:46,642
+Oh, that was disgusting, dude.
+
+186
+00:05:47,570 --> 00:05:48,182
+I ordered you.
+
+187
+00:05:48,590 --> 00:05:49,090
+Come on.
+
+188
+00:05:49,290 --> 00:05:50,082
+Wait, you told me not to?
+
+189
+00:05:50,650 --> 00:05:51,150
+Yes.
+
+190
+00:05:51,170 --> 00:05:51,888
+Oh, shit.
+
+191
+00:05:51,950 --> 00:05:52,469
+I wouldn't have done it.
+
+192
+00:05:52,510 --> 00:05:53,580
+Alright, where am I going?
+
+193
+00:05:54,590 --> 00:05:55,253
+Up here, tether.
+
+194
+00:05:57,000 --> 00:05:58,683
+We're gonna... Mission ends in 60 seconds.
+
+195
+00:06:02,230 --> 00:06:02,843
+Okay, come with me.
+
+196
+00:06:03,150 --> 00:06:03,650
+What's up?
+
+197
+00:06:03,710 --> 00:06:04,210
+Going under.
+
+198
+00:06:04,740 --> 00:06:05,738
+This is an ultimate strat.
+
+199
+00:06:05,840 --> 00:06:06,935
+I really believe in this strat.
+
+200
+00:06:07,280 --> 00:06:07,858
+You believe in this one?
+
+201
+00:06:07,920 --> 00:06:08,464
+Okay.
+
+202
+00:06:10,540 --> 00:06:11,536
+We're trying to get to their spawn.
+
+203
+00:06:11,800 --> 00:06:12,853
+We're about to, like, lose the game.
+
+204
+00:06:13,460 --> 00:06:14,059
+No, it doesn't matter.
+
+205
+00:06:14,100 --> 00:06:14,960
+It doesn't matter?
+
+206
+00:06:14,960 --> 00:06:15,694
+I think this is important.
+
+207
+00:06:16,020 --> 00:06:16,728
+Ah, watch it, watch it.
+
+208
+00:06:17,800 --> 00:06:18,240
+He's distracted.
+
+209
+00:06:18,240 --> 00:06:18,790
+Get your sandwich.
+
+210
+00:06:18,790 --> 00:06:19,373
+He's distracted.
+
+211
+00:06:22,470 --> 00:06:24,172
+They're both... Dude, come on.

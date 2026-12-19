@@ -1,0 +1,971 @@
+1
+00:00:08,450 --> 00:00:10,105
+Um, yeah, I have one.
+
+2
+00:00:10,690 --> 00:00:11,190
+Oh!
+
+3
+00:00:12,090 --> 00:00:12,809
+Did you just die?
+
+4
+00:00:12,830 --> 00:00:13,573
+No.
+
+5
+00:00:17,130 --> 00:00:18,215
+What just happened?
+
+6
+00:00:19,300 --> 00:00:20,567
+Did you just fall off the bridge?
+
+7
+00:00:23,060 --> 00:00:23,717
+Seriously?
+
+8
+00:00:23,820 --> 00:00:26,840
+I fell through one of the halls in the damn bridge.
+
+9
+00:00:26,880 --> 00:00:28,007
+Oh, my God.
+
+10
+00:00:30,180 --> 00:00:31,436
+Oh.
+
+11
+00:00:31,740 --> 00:00:33,043
+I had the goddamn...
+
+12
+00:00:35,770 --> 00:00:36,585
+Were you recording?
+
+13
+00:00:36,850 --> 00:00:37,350
+Yeah.
+
+14
+00:00:39,070 --> 00:00:41,367
+I say we just give you all the stuff back.
+
+15
+00:00:41,830 --> 00:00:45,203
+I had the enchanted bits all gone down there, man.
+
+16
+00:00:46,910 --> 00:00:47,552
+Oh, jeez.
+
+17
+00:00:49,700 --> 00:00:53,698
+I don't think I took a backup of this map since the last time.
+
+18
+00:00:54,140 --> 00:00:58,374
+Okay, I guess that's all we need, hopefully.
+
+19
+00:01:00,240 --> 00:01:01,299
+There's a creeper out here, though.
+
+20
+00:01:01,360 --> 00:01:03,315
+Alright, we'll take care of him.
+
+21
+00:01:04,020 --> 00:01:04,790
+We got three doors.
+
+22
+00:01:05,500 --> 00:01:06,877
+We got two creepers, actually.
+
+23
+00:01:07,160 --> 00:01:08,857
+That's the way to the creepers.
+
+24
+00:01:09,120 --> 00:01:10,460
+Alright, so let's go out the back door.
+
+25
+00:01:10,480 --> 00:01:13,808
+Alright, I don't see anything.
+
+26
+00:01:14,750 --> 00:01:15,449
+Oh, I'll be right back.
+
+27
+00:01:15,490 --> 00:01:16,006
+Run, run.
+
+28
+00:01:16,150 --> 00:01:17,669
+Alright, we're good.
+
+29
+00:01:17,710 --> 00:01:18,399
+We're good.
+
+30
+00:01:19,270 --> 00:01:19,948
+Okay, okay.
+
+31
+00:01:20,030 --> 00:01:20,530
+We're good.
+
+32
+00:01:21,030 --> 00:01:21,530
+We're good.
+
+33
+00:01:21,830 --> 00:01:22,385
+Got that one.
+
+34
+00:01:22,550 --> 00:01:23,010
+Got that one.
+
+35
+00:01:23,010 --> 00:01:23,970
+We didn't shut the door, though.
+
+36
+00:01:23,970 --> 00:01:26,290
+Alright, we'll shut the door after we kill this bastard.
+
+37
+00:01:26,330 --> 00:01:29,598
+Are you going to blow up, or are you doing it?
+
+38
+00:01:30,460 --> 00:01:31,157
+I'm pushing him back.
+
+39
+00:01:31,260 --> 00:01:32,519
+I'm doing like the sprint attack.
+
+40
+00:01:32,580 --> 00:01:34,650
+He's like, he's chilling on top of the tree now.
+
+41
+00:01:34,690 --> 00:01:36,649
+He's like, he's like, I'm pretty cool up here.
+
+42
+00:01:36,770 --> 00:01:37,090
+I'm pretty cool.
+
+43
+00:01:37,090 --> 00:01:37,929
+Is he like a tree frog?
+
+44
+00:01:37,970 --> 00:01:38,475
+What is he doing?
+
+45
+00:01:39,870 --> 00:01:44,958
+I think with the, with 1.2, it's like they're more scared to jump down.
+
+46
+00:01:45,880 --> 00:01:46,490
+They really are.
+
+47
+00:01:47,160 --> 00:01:50,614
+Hold on, I'm going to try and, wow, he really isn't coming down.
+
+48
+00:01:52,020 --> 00:01:52,551
+Oh, there he goes.
+
+49
+00:01:52,960 --> 00:01:53,460
+Watch out.
+
+50
+00:01:54,350 --> 00:01:54,850
+There we go.
+
+51
+00:01:55,170 --> 00:01:57,088
+Got a nice little crit hit on him.
+
+52
+00:01:57,270 --> 00:01:58,282
+Close that door.
+
+53
+00:01:58,930 --> 00:01:59,479
+Close the door.
+
+54
+00:02:00,150 --> 00:02:01,197
+And onwards we go.
+
+55
+00:02:03,310 --> 00:02:07,564
+For those of you that don't know, I just ruined everything, essentially.
+
+56
+00:02:09,490 --> 00:02:15,288
+I broke a bunch of stuff because I fell in the lava with the enchanted bow and pretty much I'm just a terrible person.
+
+57
+00:02:15,910 --> 00:02:16,895
+So that's that story.
+
+58
+00:02:19,630 --> 00:02:20,889
+Hold shift from now on.
+
+59
+00:02:20,990 --> 00:02:21,639
+That's what we gotta do.
+
+60
+00:02:21,700 --> 00:02:22,829
+We just gotta cross the bridge.
+
+61
+00:02:24,320 --> 00:02:25,410
+I totally forgot about that.
+
+62
+00:02:26,480 --> 00:02:27,418
+While holding shift.
+
+63
+00:02:27,540 --> 00:02:29,320
+If you hold shift, then you won't fall through.
+
+64
+00:02:29,340 --> 00:02:35,737
+And also, for those of you wondering, Lepter is away on vacation.
+
+65
+00:02:36,680 --> 00:02:39,274
+So we had to continue on briefly without him.
+
+66
+00:02:40,260 --> 00:02:40,760
+Yep.
+
+67
+00:02:41,680 --> 00:02:43,805
+And he should be back pretty soon.
+
+68
+00:02:46,230 --> 00:02:48,683
+Man, the one block wide stuff's really scary.
+
+69
+00:02:49,870 --> 00:02:52,184
+Yeah, I couldn't believe I fell through that.
+
+70
+00:02:53,250 --> 00:02:53,773
+I couldn't believe it.
+
+71
+00:02:55,240 --> 00:02:57,658
+I don't know how to really destroy spider webs.
+
+72
+00:02:57,900 --> 00:02:59,933
+Maybe a pickaxe is faster.
+
+73
+00:03:00,940 --> 00:03:03,158
+They seem like they take a long time to break.
+
+74
+00:03:03,400 --> 00:03:03,900
+Sword.
+
+75
+00:03:04,510 --> 00:03:04,930
+Sword?
+
+76
+00:03:04,930 --> 00:03:05,430
+Okay.
+
+77
+00:03:06,210 --> 00:03:06,793
+You, sir, win.
+
+78
+00:03:10,150 --> 00:03:11,157
+Alright, I guess... Whoa.
+
+79
+00:03:13,110 --> 00:03:15,077
+There are some traps apparently laid.
+
+80
+00:03:15,940 --> 00:03:17,389
+And we've got a mob spawner right here.
+
+81
+00:03:19,040 --> 00:03:24,950
+So all I have to do is destroy it with the wooden pick before it spawns any pesky spiders.
+
+82
+00:03:25,230 --> 00:03:26,199
+And there's a chest in here too.
+
+83
+00:03:27,410 --> 00:03:29,670
+You shouldn't attempt this if you are not yet ready.
+
+84
+00:03:29,690 --> 00:03:31,367
+I have a feeling it's going to explode.
+
+85
+00:03:31,710 --> 00:03:32,600
+That's what I feel.
+
+86
+00:03:33,470 --> 00:03:34,428
+So I should open it then.
+
+87
+00:03:34,550 --> 00:03:35,118
+Look down here.
+
+88
+00:03:35,260 --> 00:03:35,760
+Look down here.
+
+89
+00:03:35,760 --> 00:03:37,466
+Oh, wow.
+
+90
+00:03:41,040 --> 00:03:42,012
+Frozen waterfall.
+
+91
+00:03:42,700 --> 00:03:43,389
+That's pretty crazy.
+
+92
+00:03:44,260 --> 00:03:45,494
+You want me to open this?
+
+93
+00:03:46,040 --> 00:03:47,038
+Here's what we should do.
+
+94
+00:03:47,140 --> 00:03:52,439
+If one of us needs to stand way back here, where it's safe, as far back as possible.
+
+95
+00:03:52,860 --> 00:03:54,678
+I have the most stuff, so go ahead and open it.
+
+96
+00:03:54,840 --> 00:03:56,739
+If it starts hissing, run for your life.
+
+97
+00:03:56,860 --> 00:03:57,368
+Okay, here we go.
+
+98
+00:03:58,140 --> 00:03:59,331
+Oh my god, there's a lot of stuff in here.
+
+99
+00:04:00,240 --> 00:04:00,740
+Is it hissing?
+
+100
+00:04:01,320 --> 00:04:01,820
+No.
+
+101
+00:04:02,340 --> 00:04:03,210
+I'm scared.
+
+102
+00:04:03,230 --> 00:04:04,162
+There's a ton of leather.
+
+103
+00:04:04,730 --> 00:04:05,749
+How do I take things really fast?
+
+104
+00:04:05,790 --> 00:04:07,241
+There we go.
+
+105
+00:04:08,450 --> 00:04:09,529
+Something's going to explode.
+
+106
+00:04:09,590 --> 00:04:11,564
+I got everything out of the chest.
+
+107
+00:04:12,370 --> 00:04:12,870
+I'm stuck.
+
+108
+00:04:14,830 --> 00:04:15,330
+What's going on?
+
+109
+00:04:15,450 --> 00:04:16,652
+You're stuck in the spider web.
+
+110
+00:04:20,320 --> 00:04:21,086
+You shouldn't attempt this.
+
+111
+00:04:23,040 --> 00:04:24,328
+Maybe they mean the drop down here.
+
+112
+00:04:26,240 --> 00:04:27,209
+I got a bunch of leather.
+
+113
+00:04:28,320 --> 00:04:33,137
+Let's go back over here where it's kind of safe and craft that leather into armor for you real quick.
+
+114
+00:04:34,000 --> 00:04:35,211
+Make sure I don't waste it this time.
+
+115
+00:04:36,260 --> 00:04:38,560
+I want to say the raw fish is just like one.
+
+116
+00:04:38,580 --> 00:04:41,318
+So I think I'm going to go ahead and eat one of those.
+
+117
+00:04:41,560 --> 00:04:42,138
+We got company.
+
+118
+00:04:42,200 --> 00:04:46,030
+There's a skeleton coming down here right now.
+
+119
+00:04:46,230 --> 00:04:48,405
+Well, with the update, they're going to stay in the shadow.
+
+120
+00:04:49,150 --> 00:04:53,699
+So they're not going to follow you too far while the sun is shining bright in the sky.
+
+121
+00:04:53,980 --> 00:04:54,792
+There's another one up there.
+
+122
+00:04:55,300 --> 00:04:55,700
+I'll get him.
+
+123
+00:04:55,700 --> 00:04:56,969
+I'll get this rat bastard.
+
+124
+00:04:58,520 --> 00:04:59,174
+So do you want to go up?
+
+125
+00:04:59,460 --> 00:04:59,960
+Oh, wow!
+
+126
+00:05:00,220 --> 00:05:00,817
+Watch out behind you!
+
+127
+00:05:00,920 --> 00:05:01,420
+Oh no!
+
+128
+00:05:05,200 --> 00:05:06,199
+Well, they just poured out.
+
+129
+00:05:06,240 --> 00:05:08,026
+It's alright, we're good.
+
+130
+00:05:09,350 --> 00:05:11,669
+Oh, there's like a bunch of spawners in here.
+
+131
+00:05:11,750 --> 00:05:15,330
+Do we want to do this first or do we want to do the waterfall thing first down there?
+
+132
+00:05:15,350 --> 00:05:17,360
+I guess we're already in here.
+
+133
+00:05:17,400 --> 00:05:18,617
+Might as well destroy the spawner.
+
+134
+00:05:18,860 --> 00:05:19,360
+Okay.
+
+135
+00:05:20,910 --> 00:05:21,370
+Oh, watch out.
+
+136
+00:05:21,370 --> 00:05:21,870
+Hit that guy.
+
+137
+00:05:22,230 --> 00:05:22,730
+Yeah.
+
+138
+00:05:23,250 --> 00:05:23,869
+Leave him alone.
+
+139
+00:05:23,890 --> 00:05:24,454
+He's my friend.
+
+140
+00:05:25,420 --> 00:05:29,298
+Yeah, one of us has to, like, distract while the other one, like, destroys.
+
+141
+00:05:29,760 --> 00:05:31,677
+And if you want to destroy one, it's with your pickaxe.
+
+142
+00:05:32,080 --> 00:05:32,749
+I don't have a pickaxe.
+
+143
+00:05:33,520 --> 00:05:33,970
+Oh, yeah.
+
+144
+00:05:33,970 --> 00:05:34,470
+Whoa.
+
+145
+00:05:35,090 --> 00:05:35,640
+Yeah, hit that guy.
+
+146
+00:05:36,150 --> 00:05:36,650
+Hit that guy.
+
+147
+00:05:37,350 --> 00:05:37,810
+Yeah.
+
+148
+00:05:37,810 --> 00:05:38,900
+Oh, I'm getting close to being dead.
+
+149
+00:05:39,910 --> 00:05:40,370
+Close.
+
+150
+00:05:40,370 --> 00:05:40,870
+Okay.
+
+151
+00:05:42,210 --> 00:05:43,075
+How's your hunger doing?
+
+152
+00:05:44,020 --> 00:05:44,520
+I got 70%.
+
+153
+00:05:45,420 --> 00:05:47,667
+Alright, here, take this breath.
+
+154
+00:05:48,450 --> 00:05:51,406
+And once your hunger's full, you'll start healing automatically.
+
+155
+00:05:52,130 --> 00:05:55,483
+A bunch of coal, a bunch of arrows in this chest, bones.
+
+156
+00:05:57,490 --> 00:05:58,154
+Do you still have a bow?
+
+157
+00:05:59,040 --> 00:05:59,540
+I do.
+
+158
+00:06:01,180 --> 00:06:02,459
+So I guess you took the arrows already?
+
+159
+00:06:02,520 --> 00:06:03,020
+Yep.
+
+160
+00:06:04,860 --> 00:06:10,058
+What we should do is, like, all these bones are gonna be really valuable, so I'm thinking... Just put them in a chest?
+
+161
+00:06:10,500 --> 00:06:11,700
+Yeah, like, make a chest over here.
+
+162
+00:06:11,720 --> 00:06:13,978
+Uh, do you still have the, is the crafting table down here?
+
+163
+00:06:14,240 --> 00:06:14,844
+It's still down there.
+
+164
+00:06:15,830 --> 00:06:16,250
+It's down there.
+
+165
+00:06:16,250 --> 00:06:18,168
+Also, um, never mind.
+
+166
+00:06:18,330 --> 00:06:23,588
+We got this heal pad out here, so if we start running out of food, we can, like, retreat and, like, heal up.
+
+167
+00:06:24,050 --> 00:06:24,550
+Alright.
+
+168
+00:06:24,690 --> 00:06:25,190
+Nice, nice.
+
+169
+00:06:26,910 --> 00:06:28,398
+Hey, you want me to throw these bones down to you?
+
+170
+00:06:30,530 --> 00:06:31,030
+Oh, sure.
+
+171
+00:06:32,340 --> 00:06:32,990
+Where should I?
+
+172
+00:06:33,600 --> 00:06:34,134
+Creeper behind you.
+
+173
+00:06:34,380 --> 00:06:35,147
+Creeper coming up behind you.
+
+174
+00:06:36,620 --> 00:06:37,735
+Where did they just fall?
+
+175
+00:06:38,100 --> 00:06:39,145
+I just threw it down then.
+
+176
+00:06:40,030 --> 00:06:42,747
+I think I see him down here.
+
+177
+00:06:43,270 --> 00:06:44,708
+Gotta watch out for this guy though.
+
+178
+00:06:44,830 --> 00:06:45,844
+Can I shoot him with the arrow?
+
+179
+00:06:46,270 --> 00:06:47,200
+We got a zombie here too.
+
+180
+00:06:48,190 --> 00:06:49,467
+Don't waste the arrows unless you have to.
+
+181
+00:06:49,710 --> 00:06:50,297
+He's in the water.
+
+182
+00:06:51,310 --> 00:06:51,810
+Now he's up.
+
+183
+00:06:52,530 --> 00:06:53,083
+They're crafty.
+
+184
+00:06:53,370 --> 00:06:53,870
+They're cunning.
+
+185
+00:06:55,070 --> 00:06:55,601
+Watch yourself.
+
+186
+00:06:56,070 --> 00:06:57,385
+Okay, I'm safe.
+
+187
+00:06:57,790 --> 00:06:58,570
+Nothing even took damage.
+
+188
+00:06:58,570 --> 00:07:00,024
+I'm gonna throw all the bones down at you.
+
+189
+00:07:00,690 --> 00:07:02,481
+There's a zombie coming for one of us.
+
+190
+00:07:04,010 --> 00:07:05,022
+And now a thunderstorm.
+
+191
+00:07:05,730 --> 00:07:06,230
+What was that?
+
+192
+00:07:06,870 --> 00:07:08,384
+It was like, it was just thunder.
+
+193
+00:07:09,030 --> 00:07:09,530
+Oh, oh.
+
+194
+00:07:10,610 --> 00:07:11,759
+I gotta turn my volume down again.
+
+195
+00:07:13,130 --> 00:07:20,359
+Get that, son of a B. Right, what does it mean when there's just a thing of fire just sitting here burning on obsidian?
+
+196
+00:07:21,500 --> 00:07:46,790
+we at this is um this looks uh I think that's just netherrack oh a bunch of arrows but all the redstone torches around it kind of freaked me out I'm not gonna lie I got a bunch of arrows now here's uh here's seven more alright here's what we're gonna have to do see how the floor is made out of obsidian yeah that's scary because there could be explosions here obsidian is resistant to explosions so like
+
+197
+00:07:47,970 --> 00:07:48,530
+You know what I'm saying?
+
+198
+00:07:48,530 --> 00:07:49,546
+Like, the floor won't crumble.
+
+199
+00:07:49,790 --> 00:07:50,130
+Okay, I see.
+
+200
+00:07:50,130 --> 00:07:51,182
+Whenever something explodes.
+
+201
+00:07:51,950 --> 00:07:57,498
+So... Be careful when you're removing these redstone torches, because they could set off... Explosion.
+
+202
+00:07:58,640 --> 00:08:00,149
+Yeah, so we gotta listen.
+
+203
+00:08:01,960 --> 00:08:02,460
+Alright.
+
+204
+00:08:03,520 --> 00:08:03,880
+We're good.
+
+205
+00:08:03,880 --> 00:08:05,033
+What is that?
+
+206
+00:08:05,720 --> 00:08:06,220
+Netherrack.
+
+207
+00:08:07,150 --> 00:08:08,449
+So, is this just... That's it?
+
+208
+00:08:08,490 --> 00:08:09,104
+There's nothing else here?
+
+209
+00:08:09,390 --> 00:08:11,456
+I don't... I hope we don't just randomly explode...
+
+210
+00:08:12,820 --> 00:08:17,218
+I feel like there should be, like, another area or something.
+
+211
+00:08:17,740 --> 00:08:20,160
+Well, what's with, like, the broken edges on these walls?
+
+212
+00:08:20,180 --> 00:08:20,620
+You know what I mean?
+
+213
+00:08:20,620 --> 00:08:22,280
+See how, like, the walls are kind of cracked over here?
+
+214
+00:08:22,300 --> 00:08:25,429
+Um, I... What's that mean?
+
+215
+00:08:25,850 --> 00:08:27,105
+Yeah, that's... I don't know.
+
+216
+00:08:27,570 --> 00:08:28,448
+Ooh, there's another area.
+
+217
+00:08:28,550 --> 00:08:29,786
+Good find, Jerma.
+
+218
+00:08:30,070 --> 00:08:30,638
+Good find.
+
+219
+00:08:31,430 --> 00:08:32,214
+Watch out, that's lava.
+
+220
+00:08:35,530 --> 00:08:36,442
+Can you get that chest without...
+
+221
+00:08:37,010 --> 00:08:42,030
+Ooh, a golden sword, which is not the greatest thing in the world, but there's another one over here.
+
+222
+00:08:42,130 --> 00:08:43,899
+Okay, do you have a pickaxe?
+
+223
+00:08:44,160 --> 00:08:44,917
+Did I already ask you that?
+
+224
+00:08:45,060 --> 00:08:46,074
+I do not have a pickaxe.
+
+225
+00:08:46,460 --> 00:08:47,114
+Here, take mine.
+
+226
+00:08:47,400 --> 00:08:50,515
+I've got a lot more stuff than you, so break the other side.
+
+227
+00:08:51,640 --> 00:08:53,600
+I'm really scared something's going to explode in here.
+
+228
+00:08:53,620 --> 00:08:55,369
+Alright, here we go.
+
+229
+00:08:57,640 --> 00:08:59,350
+I'm trying to stay as far back as I can.
+
+230
+00:08:59,390 --> 00:09:02,222
+Alright, it's a very long hallway and a sign.
+
+231
+00:09:04,190 --> 00:09:04,872
+You can have that back.
+
+232
+00:09:08,320 --> 00:09:09,211
+Uh, you want me to go first?
+
+233
+00:09:09,900 --> 00:09:10,618
+I guess, man.
+
+234
+00:09:10,700 --> 00:09:11,649
+Obsidian Hall.
+
+235
+00:09:11,750 --> 00:09:13,988
+Well, nothing can get through us in this hallway.
+
+236
+00:09:14,270 --> 00:09:15,367
+Shivering Sands.
+
+237
+00:09:15,570 --> 00:09:16,070
+One record.
+
+238
+00:09:16,150 --> 00:09:18,689
+So this is a whole other area, it sounds like.
+
+239
+00:09:18,870 --> 00:09:19,370
+Wow.
+
+240
+00:09:20,180 --> 00:09:21,569
+Apparently you dropped down.
+
+241
+00:09:23,300 --> 00:09:24,314
+That looks kind of sketchy.
+
+242
+00:09:24,700 --> 00:09:25,000
+I know.
+
+243
+00:09:25,000 --> 00:09:25,706
+I don't know about that.

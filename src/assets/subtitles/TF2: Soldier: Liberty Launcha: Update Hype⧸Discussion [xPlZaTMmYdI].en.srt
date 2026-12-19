@@ -1,0 +1,339 @@
+1
+00:00:09,060 --> 00:00:10,275
+Hey, what's happening, everybody?
+
+2
+00:00:10,700 --> 00:00:14,197
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,760 --> 00:00:19,349
+And tonight, gonna be playing as the soldier with the Liberty Launcher.
+
+4
+00:00:19,790 --> 00:00:21,022
+Oh, the Liberty Launcher.
+
+5
+00:00:21,770 --> 00:00:25,346
+The strange shotgun and, of course, the equalizer.
+
+6
+00:00:26,190 --> 00:00:33,329
+And this is probably my first Liberty Launcher gameplay since the thing came out back in June of last year.
+
+7
+00:00:33,890 --> 00:00:37,739
+So it's been about four or five months, so I figured I'd give this thing a go.
+
+8
+00:00:38,320 --> 00:00:46,939
+I also plan on doing a Calm Angler video as well soon, so be on the lookout for that video at some point in the future, I just don't know when it's gonna come.
+
+9
+00:00:47,480 --> 00:00:49,907
+Probably in the next few weeks.
+
+10
+00:00:50,910 --> 00:00:54,870
+So what I want to talk about, specifically in this video, I want to bring up a couple of things.
+
+11
+00:00:54,890 --> 00:00:58,507
+The first thing I want to bring up is the rocket speed on this thing.
+
+12
+00:00:59,270 --> 00:01:05,208
+And how after playing with it for a long time, you can really screw up your soldier gameplay.
+
+13
+00:01:05,770 --> 00:01:14,140
+Now let me just brief, before I tell any of this and before I get into the story at all, I want to say that no, this is not like the worst rocket launcher, this is a great rocket launcher.
+
+14
+00:01:14,280 --> 00:01:14,969
+I love this thing.
+
+15
+00:01:15,800 --> 00:01:28,559
+But what I would say to anyone that wants to use this rocket launcher and use it well and continue to use it, I would say get your hands on this thing as early as possible and stick with it.
+
+16
+00:01:29,100 --> 00:01:39,879
+Because if you transition from the normal rocket launcher to the Liberty Launcher, or if you go back, oh, I've played for a couple weeks, I'm really into this weapon, and you go back to the normal rocket launcher,
+
+17
+00:01:40,420 --> 00:01:47,409
+you're gonna see a pretty weird problem where you can't really hit people with your rockets because you're so used to the different speeds.
+
+18
+00:01:48,210 --> 00:01:53,509
+Now I would say the same thing about the direct hit, but the direct hit has a totally different mechanic.
+
+19
+00:01:53,810 --> 00:01:55,345
+They're not really in the same ballpark.
+
+20
+00:01:55,850 --> 00:02:04,569
+Because obviously the Liberty Launcher and the Default are the exact same thing, the only difference is the rocket speed and the lower clip size.
+
+21
+00:02:05,090 --> 00:02:06,398
+There's no other difference.
+
+22
+00:02:06,800 --> 00:02:20,029
+So I'd say going back and forth between the Direct Hit and the Default is fine, because the Direct Hit has that other mechanic that's straight on, fast, hit them in the stomach, get them right in the gut mechanic, that you can get used to and go back to the Default.
+
+23
+00:02:21,090 --> 00:02:24,588
+Now, this is not a boycott the Liberty Launcher video.
+
+24
+00:02:24,910 --> 00:02:25,897
+No, that's not what this is.
+
+25
+00:02:26,420 --> 00:02:28,679
+I'm just giving you guys my experience with this thing.
+
+26
+00:02:28,740 --> 00:02:39,019
+And fair warning that if you're new or if you're thinking about trying to play with the Liberty Launcher a lot, then be weary of your default rocket launcher going back to it.
+
+27
+00:02:39,500 --> 00:02:40,818
+Because it happens all the time to me.
+
+28
+00:02:40,940 --> 00:02:41,784
+I get so screwed up.
+
+29
+00:02:43,050 --> 00:02:50,859
+So the second thing I want to talk about in this video is specifically the new update that is looming over all of our heads.
+
+30
+00:02:51,400 --> 00:02:59,738
+I'm sure a lot of you guys know that the Dr. Grodbot's people, they have a scout pack and they have a medic pack that's kind of just sitting in the wings.
+
+31
+00:03:00,540 --> 00:03:01,914
+And I think we're going to get it soon.
+
+32
+00:03:02,460 --> 00:03:03,299
+I hope we get it soon.
+
+33
+00:03:03,360 --> 00:03:04,672
+I hope we get a ton of stuff soon.
+
+34
+00:03:05,500 --> 00:03:11,069
+But one of the things I was thinking about, and I was talking to somebody about this the other day, is the Scout.
+
+35
+00:03:11,790 --> 00:03:15,038
+So the Scout is supposed to get one of these Dr. Grodbot packs.
+
+36
+00:03:15,700 --> 00:03:28,099
+And I was really, really trying to figure out, I was really trying to piece together in my brain, how a Scout Grodbot pack, Grodbot, that's a hard word to say, Grodbot, how that pack would work.
+
+37
+00:03:28,880 --> 00:03:34,298
+Because the scout with a laser beam... Because all the Grodbart stuff is laser beams and alien stuff.
+
+38
+00:03:34,980 --> 00:03:36,967
+How would they put that in the game?
+
+39
+00:03:37,670 --> 00:03:41,467
+I can't imagine a scout running around with the Phlogistinator or something.
+
+40
+00:03:42,170 --> 00:03:45,406
+If any of you guys have any ideas, if you think you know what they're going to do...
+
+41
+00:03:46,150 --> 00:03:50,190
+Definitely shoot me a comment or shoot me a PM or something, because I like hearing your ideas.
+
+42
+00:03:50,250 --> 00:03:50,922
+You guys know that.
+
+43
+00:03:51,370 --> 00:03:52,865
+But it's just blowing my mind.
+
+44
+00:03:53,390 --> 00:03:58,737
+I cannot imagine a scout with some kind of crazy laser beam, because it scares me.
+
+45
+00:04:00,820 --> 00:04:01,578
+And also the Medic.
+
+46
+00:04:01,640 --> 00:04:04,395
+The Medic has a new Medi Gun apparently you could use.
+
+47
+00:04:05,200 --> 00:04:06,389
+A Laserbeam Medi Gun.
+
+48
+00:04:06,590 --> 00:04:07,989
+I just, I'm so, I love this.
+
+49
+00:04:08,090 --> 00:04:09,243
+I love this time period.
+
+50
+00:04:09,870 --> 00:04:13,890
+Once we get into this period before a huge update, there's so much speculation.
+
+51
+00:04:13,930 --> 00:04:14,788
+There's so much stuff.
+
+52
+00:04:14,890 --> 00:04:17,307
+Everyone's making up these crazy item ideas.
+
+53
+00:04:17,770 --> 00:04:19,409
+Everyone's throwing stats around.
+
+54
+00:04:19,470 --> 00:04:20,709
+Everyone's throwing ideas around.
+
+55
+00:04:20,750 --> 00:04:21,688
+I love it.
+
+56
+00:04:21,810 --> 00:04:23,189
+I love going on the Steam forums.
+
+57
+00:04:23,230 --> 00:04:24,437
+Let me know if you guys do this as well.
+
+58
+00:04:24,960 --> 00:04:26,279
+I go on the Steam forums.
+
+59
+00:04:26,340 --> 00:04:28,256
+The Team Fortress 2 sub Steam forums.
+
+60
+00:04:28,800 --> 00:04:35,118
+And I just read all the crazy ideas people have, and I read all the interesting things people have to say.
+
+61
+00:04:35,940 --> 00:04:41,019
+It really does get you hyped up, and it puts you in the update mindset, where you're just waiting.
+
+62
+00:04:41,340 --> 00:04:42,205
+Is it going to happen this week?
+
+63
+00:04:42,910 --> 00:04:43,270
+No.
+
+64
+00:04:43,270 --> 00:04:44,180
+Is it going to happen next week?
+
+65
+00:04:45,010 --> 00:04:45,330
+No.
+
+66
+00:04:45,330 --> 00:04:47,409
+When is this goddamn update going to happen?
+
+67
+00:04:47,470 --> 00:04:49,805
+And you really start to get so hyped, and when it launches...
+
+68
+00:04:50,630 --> 00:05:05,679
+I log on to Team Fortress, I see the blog post, I see the new update, and then of course you have to deal with the downloading, where you don't download the whole, it takes like 12 hours to download the update, but once you get that update, it is the most fun ever, and it's like Christmas Day.
+
+69
+00:05:07,900 --> 00:05:09,829
+I also want to bring up something about the gameplay.
+
+70
+00:05:09,990 --> 00:05:18,080
+If you noticed in the background here in the gameplay, they had a teleporter up on the second floor over there, and I went up there twice.
+
+71
+00:05:18,220 --> 00:05:20,296
+I went up there the first time, as you saw, with the shotgun.
+
+72
+00:05:20,740 --> 00:05:24,929
+I put five shotgun shots into that thing, and the engineer was repairing it.
+
+73
+00:05:25,350 --> 00:05:29,989
+And I came back, and I put three rockets into it, and it was still up.
+
+74
+00:05:30,110 --> 00:05:38,510
+Now, I don't know if that engineer, it was just a coincidence, and he was just back there that whole time, just whacking at it, or if that's some kind of glitch or something.
+
+75
+00:05:38,550 --> 00:05:41,319
+I have no idea, but I was really mad about that.
+
+76
+00:05:41,780 --> 00:05:48,737
+I couldn't believe it, because I sacrificed my life pretty much two times to try and get rid of that thing, and it didn't work.
+
+77
+00:05:49,900 --> 00:05:51,260
+So I have no idea what was happening there.
+
+78
+00:05:51,260 --> 00:05:53,446
+That's either a good engineer, or I'm just crazy.
+
+79
+00:05:54,970 --> 00:05:57,009
+So this is going to be the end of the video, guys.
+
+80
+00:05:57,170 --> 00:05:59,220
+Thank you all so, so much for watching.
+
+81
+00:05:59,280 --> 00:06:00,275
+I really do appreciate it.
+
+82
+00:06:00,600 --> 00:06:01,633
+And I'll see you guys all soon.
+
+83
+00:06:02,160 --> 00:06:04,571
+And let's get this update rolling out here, Valve, huh?
+
+84
+00:06:06,360 --> 00:06:07,179
+Take care, everybody.
+
+85
+00:06:07,220 --> 00:06:07,841
+I'll see you all soon.

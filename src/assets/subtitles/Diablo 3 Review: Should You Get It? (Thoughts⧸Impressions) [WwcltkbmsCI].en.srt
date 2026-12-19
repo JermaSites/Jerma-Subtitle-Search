@@ -1,0 +1,419 @@
+1
+00:00:08,950 --> 00:00:28,549
+Hey what is going on everybody Jerma here with the Diablo 3 review that I promised probably four or five days ago and I've played through the game already with two different characters I have a witch doctor and a barbarian and the barbarian has gone through hell so I have pretty much all the difficulties except for inferno covered
+
+2
+00:00:29,330 --> 00:00:36,628
+I've also dumped about 60 hours into the game so far, so now I think I can sit down and do a concise, honest review of this game.
+
+3
+00:00:37,450 --> 00:00:41,879
+So I'm going to break this presentation down, I guess, into three different bullet points.
+
+4
+00:00:42,320 --> 00:00:47,278
+That's going to be story slash pacing, gameplay, and fun factor.
+
+5
+00:00:47,920 --> 00:00:53,698
+And of course, there are a lot of different subcategories that can fit into those three areas, so I'll make sure to touch upon as much as I can.
+
+6
+00:00:54,220 --> 00:00:55,340
+But let's get started right now.
+
+7
+00:00:55,340 --> 00:00:57,542
+I'm going to start with the story and the pacing.
+
+8
+00:01:04,570 --> 00:01:09,427
+So Diablo III's storyline takes place 20 years exactly after the events of Diablo II.
+
+9
+00:01:10,170 --> 00:01:18,860
+The world is in absolute turmoil after Tyrael, the angel, the archangel of justice, threw his sword into the world stone and it pretty much ruined everything.
+
+10
+00:01:18,880 --> 00:01:19,501
+We'll put it that way.
+
+11
+00:01:23,150 --> 00:01:27,270
+So without giving away any spoilers, I will tell you that the story is very, very well done.
+
+12
+00:01:27,290 --> 00:01:33,540
+There's a lot of twists, there's a lot of things you did not think was gonna happen, and of course there's obviously some things you knew were gonna happen.
+
+13
+00:01:33,560 --> 00:01:36,176
+You can see things from a mile away in this game at some points.
+
+14
+00:01:36,920 --> 00:01:42,869
+That aside, the cinematics in this game really draw you in and really help to pull the story together.
+
+15
+00:01:43,270 --> 00:01:53,360
+Especially because Blizzard, of course, has a really, really long track record of having incredible cinematics, which absolutely rival the highest budget movie you've ever seen.
+
+16
+00:01:53,380 --> 00:01:56,730
+I defy you.
+
+17
+00:02:00,400 --> 00:02:07,870
+So the pacing of the story and the pacing of the game in general, it'll take you probably six to eight hours to complete the normal difficulty.
+
+18
+00:02:08,050 --> 00:02:10,305
+And it's very, very linear.
+
+19
+00:02:11,030 --> 00:02:16,080
+Those of you that remember Diablo II, you had to really explore and you had to really know where you were going.
+
+20
+00:02:16,080 --> 00:02:18,420
+You had to find out on the map, where am I going?
+
+21
+00:02:18,420 --> 00:02:19,153
+What town am I in?
+
+22
+00:02:19,540 --> 00:02:20,332
+What's the next town?
+
+23
+00:02:20,820 --> 00:02:22,275
+In Diablo 3, they kind of...
+
+24
+00:02:22,820 --> 00:02:37,250
+drag you along by one hand and they show you exactly where to go and there's never a point in Diablo 3 not one point where you don't know what to do and you have to explore and I think that that kinda takes away from the real experience it takes away from the questing that takes away from the drive to play
+
+25
+00:02:37,890 --> 00:02:49,480
+A good pro to that con, though, is when you make a new character, you don't have to spend the huge amount of time figuring out where to go and what to do and what randomly generated part of the map you're in, because obviously it's pretty linear.
+
+26
+00:02:49,780 --> 00:02:54,455
+So making new characters is encouraged in this game, and it's actually a lot easier than it used to be in Diablo II.
+
+27
+00:02:56,100 --> 00:03:02,049
+So the gameplay now, let's talk about the gameplay, what they did, the massive changes they made to this game.
+
+28
+00:03:02,490 --> 00:03:06,930
+If you play Diablo II, then Diablo 3 is going to be a totally different breed to you.
+
+29
+00:03:06,930 --> 00:03:11,719
+It's going to be a totally different world, because of course they've removed a lot of the customization.
+
+30
+00:03:12,120 --> 00:03:14,175
+Now before I say anything about customization,
+
+31
+00:03:14,780 --> 00:03:16,376
+They removed attribute points.
+
+32
+00:03:16,780 --> 00:03:18,677
+You no longer put in your own attribute points.
+
+33
+00:03:19,060 --> 00:03:20,220
+They took away skill points.
+
+34
+00:03:20,220 --> 00:03:22,629
+You do not put in skill points into a tree anymore.
+
+35
+00:03:23,050 --> 00:03:29,788
+They just give you every single move that you can possibly get in the game, and you pick the ones you want to use.
+
+36
+00:03:30,750 --> 00:03:39,579
+And at the end of the day, you end up with six active abilities, ones that you can actually click on, things that actually do things on the screen, and three passives.
+
+37
+00:03:40,100 --> 00:03:41,420
+And there is a lot of choice.
+
+38
+00:03:41,440 --> 00:03:42,733
+It doesn't seem like there is.
+
+39
+00:03:43,460 --> 00:03:56,979
+On a very base level, it seems like they took away all the customization they possibly could have, and they just said, hey, here's every single move your character can do, just pick whatever ones you want, you can use them whenever you want, there's no respeccing or anything like that.
+
+40
+00:03:57,560 --> 00:04:03,429
+But the really intuitive thing that they did in Diablo 3, which is something I actually absolutely agree with, is the skill runes.
+
+41
+00:04:04,030 --> 00:04:18,300
+So every single move in this game, whether that be Blow Dart or Cleave or Bash or Arcane Orb, every single move has five different runes that drastically change the way the move works.
+
+42
+00:04:18,920 --> 00:04:24,079
+So what ends up happening is each move has five different moves built into it.
+
+43
+00:04:24,460 --> 00:04:33,129
+So you end up with an endless amount of build possibilities and character customization possibilities, because there's 5 million different combinations of these runes and spells.
+
+44
+00:04:33,810 --> 00:04:39,769
+And using these abilities, the combat in this game, is unbelievable.
+
+45
+00:04:40,130 --> 00:04:44,248
+If there's one reason to pick up this game, it is because of the satisfying combat.
+
+46
+00:04:44,670 --> 00:04:55,460
+I can't tell you how amazing it is to charge into a group of 50 enemies and just bash the absolute crap out of them and have that little pop-up come up in front of the screen telling you how many enemies you killed.
+
+47
+00:04:55,860 --> 00:04:57,760
+You get almost like killstreaks in this game.
+
+48
+00:04:57,780 --> 00:05:00,937
+The more people you kill in a row, the more experience you get.
+
+49
+00:05:01,500 --> 00:05:04,638
+And like I said, everything is so fluid, everything is so streamlined.
+
+50
+00:05:04,920 --> 00:05:10,629
+And they did a really, really good job of making sure this was paced very well in the build process.
+
+51
+00:05:11,230 --> 00:05:14,501
+So two thumbs up for sure for the gameplay of Diablo 3.
+
+52
+00:05:17,450 --> 00:05:19,830
+So finally we come to fun factor.
+
+53
+00:05:19,890 --> 00:05:29,199
+This is probably the most important part of the entire review because I have a lot to say about this and it brings me back to when I was a younger kid playing Diablo II.
+
+54
+00:05:29,980 --> 00:05:32,917
+But before we get into that I'm going to just briefly talk about how fun this game is.
+
+55
+00:05:33,520 --> 00:05:38,998
+If you get more than two or three of your friends to get into the same party you will have the most fun out of any game this year.
+
+56
+00:05:39,600 --> 00:05:45,389
+getting into a party of a few people, questing, getting loot, it's just, it's very very addicting and very very fun.
+
+57
+00:05:46,050 --> 00:05:53,489
+And talking about the loot system, so this is where I really differ in opinion with a lot of people that love Diablo 3, and that is the loot system.
+
+58
+00:05:54,090 --> 00:05:57,458
+So what they did, they added an auction house into Diablo 3.
+
+59
+00:05:58,240 --> 00:06:06,439
+So while you're questing, while you're adventuring with your friends, you pick up random items, they go in different categories, there is magical, rare, and legendary.
+
+60
+00:06:07,020 --> 00:06:16,850
+And what they did in Diablo 3, because there is an auction house and because they're adding a real money auction house, that's right, you can spend real money for items in Diablo 3.
+
+61
+00:06:16,990 --> 00:06:21,059
+It's not out yet, as of this recording of this review, but it's coming soon.
+
+62
+00:06:21,480 --> 00:06:30,950
+And essentially what that does, when you make a real money auction house or you make an auction house in general, you have to make the loot rarer and you have to make it actually have economical value.
+
+63
+00:06:31,410 --> 00:06:37,959
+And I think that's where they went off the beaten path a little bit with this game, because in Diablo II, stuff would drop all the time.
+
+64
+00:06:38,420 --> 00:06:47,279
+You would kill an Act 5 boss, or you'd kill an Act 3 boss in hell or nightmare difficulty, and three rares and two uniques and one set item would drop.
+
+65
+00:06:47,740 --> 00:06:51,270
+In Diablo 3, you don't really see any of those items.
+
+66
+00:06:51,350 --> 00:06:55,769
+You see rares, but you never get to see the legendary, you never get to see the uniques.
+
+67
+00:06:56,070 --> 00:07:03,189
+And I think that really is a huge pull away from the franchise, because the reason why people played this game for so long was to collect items.
+
+68
+00:07:03,550 --> 00:07:04,510
+It was a treasure hunt.
+
+69
+00:07:04,510 --> 00:07:08,959
+It was a huge, awesome thing to kill Bale or kill Diablo on Hell.
+
+70
+00:07:09,400 --> 00:07:12,200
+And he drops two uniques and three rares and two sets.
+
+71
+00:07:12,240 --> 00:07:13,272
+It was just amazing.
+
+72
+00:07:13,940 --> 00:07:16,676
+And I'll tie this back to a real situation in Diablo 3.
+
+73
+00:07:17,340 --> 00:07:26,610
+I'm not going to tell you the name of the boss, but the final boss in the game, on Hell difficulty, Shibby was in the call, Star was in the call, we were all in the call, and I listened to them.
+
+74
+00:07:26,850 --> 00:07:39,139
+I actually wasn't at that point in the game where they were, but I was listening to them do strategies, running around, kiting them, watch out, don't let them, don't stand in that, oh god, and it took like 15 minutes for them to kill this final boss in Hell, Hell difficulty.
+
+75
+00:07:39,940 --> 00:07:41,275
+And nothing dropped.
+
+76
+00:07:41,720 --> 00:07:46,469
+They all said that maybe two blues or two regular items dropped and maybe one rare.
+
+77
+00:07:47,070 --> 00:07:49,585
+That is not the way this series needs to be taken.
+
+78
+00:07:50,350 --> 00:07:55,088
+The risk versus the reward in Diablo 3 doesn't really seem to be there.
+
+79
+00:07:55,630 --> 00:08:01,279
+And like I said, in Diablo II, you'd kill a boss in Nightmare, and he would drop all kinds of stuff, and you could talk with your friends.
+
+80
+00:08:01,660 --> 00:08:02,160
+Oh, what's that?
+
+81
+00:08:02,360 --> 00:08:02,999
+Is that better for me?
+
+82
+00:08:03,020 --> 00:08:03,690
+Is that better for you?
+
+83
+00:08:04,360 --> 00:08:08,936
+It just feels very, very flat in Diablo 3, because there's nothing really drops.
+
+84
+00:08:09,980 --> 00:08:33,510
+and that's really just my own personal opinion there are a lot of people that love the new system because of course when you have an auction house and you bring real money into the situation things have to be more rare you can't have crazy drops anymore because the auction house will just get flooded so I can totally understand the direction but I don't necessarily agree with it and I guess my final thoughts on this game are if you are a huge massive Diablo II fan
+
+85
+00:08:34,170 --> 00:08:36,667
+you might get let down in a lot of aspects.
+
+86
+00:08:37,130 --> 00:08:39,428
+But this game is incredible.
+
+87
+00:08:39,710 --> 00:08:41,966
+This is one of the best releases this year for sure.
+
+88
+00:08:42,510 --> 00:08:43,529
+And it's so much fun.
+
+89
+00:08:43,570 --> 00:08:44,489
+Get your friends together.
+
+90
+00:08:44,550 --> 00:08:45,320
+Go through Nightmare.
+
+91
+00:08:45,360 --> 00:08:45,959
+Go through Hell.
+
+92
+00:08:46,000 --> 00:08:47,279
+Play the challenges.
+
+93
+00:08:47,360 --> 00:08:48,372
+It is amazing.
+
+94
+00:08:49,060 --> 00:08:53,697
+But it does fall flat in a lot of the staple of the franchise sort of ways.
+
+95
+00:08:54,480 --> 00:08:56,038
+But I would totally recommend this game.
+
+96
+00:08:56,260 --> 00:09:00,619
+It has lived up to a lot of my expectations in regards to gameplay, in regards to story.
+
+97
+00:09:00,860 --> 00:09:04,509
+Because for the most part, I wanted to see the story in Diablo 3, and it really does deliver.
+
+98
+00:09:05,090 --> 00:09:06,430
+So I would recommend this game.
+
+99
+00:09:06,430 --> 00:09:12,509
+I'm not going to give really a letter grade, or I'm not going to give a point score or something, because I think that deters a lot of people from certain things.
+
+100
+00:09:12,890 --> 00:09:18,749
+So yes, I recommend Diablo 3, and hopefully this review helped you decide if you were going to get it as well.
+
+101
+00:09:19,210 --> 00:09:21,090
+But anyways, guys, I'm going to get going here.
+
+102
+00:09:21,110 --> 00:09:22,200
+Thank you so much for watching.
+
+103
+00:09:22,200 --> 00:09:23,134
+I really do appreciate it.
+
+104
+00:09:23,520 --> 00:09:24,734
+And I'll catch you guys all next time.
+
+105
+00:09:25,240 --> 00:09:27,891
+So take care, everybody.

@@ -1,0 +1,1691 @@
+1
+00:00:05,390 --> 00:00:06,584
+Hey, what is going on everybody?
+
+2
+00:00:07,050 --> 00:00:11,410
+Jerma here with some live Dermalicians Man gameplay commentary.
+
+3
+00:00:11,470 --> 00:00:15,267
+Tonight I'm going to be playing with the new items, the new demo items.
+
+4
+00:00:16,030 --> 00:00:19,379
+Because, you know, I haven't really had a chance to sit down with them consecutively.
+
+5
+00:00:19,720 --> 00:00:20,544
+So, let's go.
+
+6
+00:00:23,520 --> 00:00:25,294
+So I have to try to like figure out how this stuff works.
+
+7
+00:00:26,140 --> 00:00:29,653
+It's been a week or so since I've played Team Fortress 2.
+
+8
+00:00:31,600 --> 00:00:32,367
+But we're going to give it a go.
+
+9
+00:00:33,840 --> 00:00:38,056
+When I first saw this sticky launcher, I was under the impression that I was probably going to like it.
+
+10
+00:00:39,220 --> 00:00:41,134
+Because you just shoot stuff and explode.
+
+11
+00:00:41,900 --> 00:00:42,891
+Shoot stuff and explode.
+
+12
+00:00:43,680 --> 00:00:44,246
+Is that spy dead?
+
+13
+00:00:44,590 --> 00:00:45,090
+I have no idea.
+
+14
+00:00:45,930 --> 00:00:47,180
+Does anybody know if that spy is dead?
+
+15
+00:00:48,450 --> 00:00:49,720
+Can I please hit...
+
+16
+00:00:50,970 --> 00:00:51,576
+You want to go ham on ham?
+
+17
+00:00:53,090 --> 00:00:53,848
+You want to go ham on ham?
+
+18
+00:00:53,910 --> 00:00:55,136
+It was a big mistake.
+
+19
+00:00:56,020 --> 00:00:57,652
+You never go ham on ham with a demo.
+
+20
+00:00:58,640 --> 00:01:00,319
+Oh, you were a demo, so never mind.
+
+21
+00:01:00,400 --> 00:01:01,050
+You are a spy.
+
+22
+00:01:01,640 --> 00:01:04,264
+If I've ever seen one, you are a goddamn spy.
+
+23
+00:01:07,950 --> 00:01:08,450
+No, he wasn't.
+
+24
+00:01:09,730 --> 00:01:10,798
+He was a regular player.
+
+25
+00:01:12,430 --> 00:01:12,930
+Look at you!
+
+26
+00:01:16,040 --> 00:01:17,333
+Oh no, we can't lose.
+
+27
+00:01:18,040 --> 00:01:18,989
+No, you fucker!
+
+28
+00:01:20,080 --> 00:01:21,685
+Oh, I saw that happening too.
+
+29
+00:01:23,210 --> 00:01:26,670
+I legit just watched that happen and didn't do anything about it.
+
+30
+00:01:26,730 --> 00:01:28,149
+I just kind of, my brain turned off.
+
+31
+00:01:28,230 --> 00:01:30,525
+And he's gonna get to the point here with crits.
+
+32
+00:01:31,350 --> 00:01:32,419
+Somebody do something about that.
+
+33
+00:01:33,850 --> 00:01:34,350
+Oh, good job.
+
+34
+00:01:34,390 --> 00:01:34,934
+Good job Pyro.
+
+35
+00:01:35,620 --> 00:01:36,120
+You flamed him.
+
+36
+00:01:37,080 --> 00:01:38,009
+Nice job flaming him.
+
+37
+00:01:39,200 --> 00:01:39,749
+Now we lose.
+
+38
+00:01:40,420 --> 00:01:41,926
+That guy charged on it and we lose.
+
+39
+00:01:43,050 --> 00:01:44,544
+Alright, let's just restock the video.
+
+40
+00:01:45,210 --> 00:01:46,529
+Hey, what's going on everybody?
+
+41
+00:01:46,610 --> 00:01:50,818
+So you're probably wondering why we're on cold front.
+
+42
+00:01:51,680 --> 00:01:53,273
+And the answer to that is quite simple.
+
+43
+00:01:54,140 --> 00:01:55,839
+It's really, really cold right now in the northeast.
+
+44
+00:01:55,940 --> 00:01:59,455
+There's like a big cold front passing through.
+
+45
+00:02:00,520 --> 00:02:04,040
+And I figured why not show the implication that it's chilly out.
+
+46
+00:02:04,100 --> 00:02:06,310
+And it's like five degrees outside.
+
+47
+00:02:06,310 --> 00:02:09,586
+And I'm sure a lot of you guys from really cold areas are probably like, wow, that's nothing.
+
+48
+00:02:10,430 --> 00:02:14,167
+You're telling me you're, like, you're gonna close schools for, like, 5 degree weather?
+
+49
+00:02:14,710 --> 00:02:16,129
+I walked a school in, like, negative 15!
+
+50
+00:02:16,170 --> 00:02:18,019
+What does this guy think he's doing?
+
+51
+00:02:20,110 --> 00:02:20,857
+Oh, I didn't get anybody.
+
+52
+00:02:22,130 --> 00:02:22,797
+I'm gonna wrap around.
+
+53
+00:02:24,110 --> 00:02:25,240
+I still don't understand this item.
+
+54
+00:02:26,290 --> 00:02:28,466
+This item is, like, what, a combination of the lock and load?
+
+55
+00:02:29,050 --> 00:02:30,689
+Should I be treating it like a lock and load, or what?
+
+56
+00:02:30,770 --> 00:02:31,945
+It's, like, lock and load in the default.
+
+57
+00:02:32,350 --> 00:02:33,128
+Kind of, as one.
+
+58
+00:02:33,210 --> 00:02:35,944
+I'm not even entirely sure how I should be playing with this.
+
+59
+00:02:37,210 --> 00:02:40,817
+But all I know is it's good for stuff like that, because it travels really far.
+
+60
+00:02:42,060 --> 00:02:46,996
+And that's what you should be using it for, at least in my opinion, is to launch stuff really far very quickly.
+
+61
+00:02:48,320 --> 00:02:49,359
+Well, let's try to get this capped.
+
+62
+00:02:49,420 --> 00:02:49,780
+Hey!
+
+63
+00:02:49,780 --> 00:02:50,140
+Hey!
+
+64
+00:02:50,140 --> 00:02:50,640
+That's two spies.
+
+65
+00:02:50,700 --> 00:02:51,060
+No, it's not.
+
+66
+00:02:51,060 --> 00:02:51,440
+It's just one.
+
+67
+00:02:51,440 --> 00:02:52,870
+Where'd you go?
+
+68
+00:02:54,180 --> 00:02:54,680
+Show yourself.
+
+69
+00:02:55,960 --> 00:02:56,818
+Give me this health.
+
+70
+00:02:56,920 --> 00:02:58,325
+I don't feel like dying right now.
+
+71
+00:03:00,030 --> 00:03:00,530
+Is he dead?
+
+72
+00:03:01,010 --> 00:03:01,370
+Alright, he's dead.
+
+73
+00:03:01,370 --> 00:03:01,870
+We're gonna get this.
+
+74
+00:03:03,270 --> 00:03:05,219
+These rounds are going super, super fast.
+
+75
+00:03:07,710 --> 00:03:09,101
+But yeah, I mean, direct shotting with this thing?
+
+76
+00:03:10,190 --> 00:03:11,463
+Is it as fast as the lock and load?
+
+77
+00:03:12,190 --> 00:03:12,817
+I just don't even know.
+
+78
+00:03:13,890 --> 00:03:15,220
+What the hell do I even know?
+
+79
+00:03:16,630 --> 00:03:17,130
+Got that guy.
+
+80
+00:03:18,910 --> 00:03:22,499
+The one thing I don't like about this new sticky launcher is the... The point... The point.
+
+81
+00:03:23,080 --> 00:03:23,711
+The thing.
+
+82
+00:03:24,280 --> 00:03:25,211
+Can you... Say words!
+
+83
+00:03:26,020 --> 00:03:26,520
+Say words!
+
+84
+00:03:27,500 --> 00:03:29,672
+It's not that difficult to produce vocabulary.
+
+85
+00:03:31,060 --> 00:03:33,799
+Do we have a medic?
+
+86
+00:03:34,000 --> 00:03:34,500
+I don't even know.
+
+87
+00:03:35,620 --> 00:03:36,651
+Is the short detonation time...
+
+88
+00:03:37,520 --> 00:03:38,020
+I don't like that.
+
+89
+00:03:39,220 --> 00:03:44,909
+But I guess you kind of have to give up the fact that you're able to shoot things across the map in like less than two seconds like that.
+
+90
+00:03:45,850 --> 00:03:46,987
+So we're gonna wait for this health to spawn.
+
+91
+00:03:47,150 --> 00:03:47,661
+Please spawn.
+
+92
+00:03:48,090 --> 00:03:49,545
+And you are... I'm sorry.
+
+93
+00:03:50,090 --> 00:03:51,084
+I'm really sorry about that.
+
+94
+00:03:51,530 --> 00:03:52,520
+You could have used that health.
+
+95
+00:03:53,550 --> 00:03:55,249
+Instead, I took it from you.
+
+96
+00:03:55,310 --> 00:03:57,189
+Do we... Are there this many snipers on the team?
+
+97
+00:03:57,310 --> 00:03:58,718
+Or is that like a spy or something?
+
+98
+00:04:00,950 --> 00:04:01,580
+Get rid of that thing.
+
+99
+00:04:02,270 --> 00:04:02,770
+Where's the medic?
+
+100
+00:04:04,740 --> 00:04:05,558
+There's too many snipers.
+
+101
+00:04:05,660 --> 00:04:06,763
+I keep thinking you're all spies.
+
+102
+00:04:13,020 --> 00:04:13,520
+One more hit.
+
+103
+00:04:13,880 --> 00:04:15,470
+Oh, I would have had him.
+
+104
+00:04:15,510 --> 00:04:16,010
+Still got him.
+
+105
+00:04:16,010 --> 00:04:16,510
+I'm good.
+
+106
+00:04:16,550 --> 00:04:17,050
+It's good to go.
+
+107
+00:04:18,910 --> 00:04:19,410
+Good to go.
+
+108
+00:04:19,410 --> 00:04:19,810
+Good to go.
+
+109
+00:04:19,810 --> 00:04:20,310
+Good to go.
+
+110
+00:04:20,790 --> 00:04:21,290
+Not really.
+
+111
+00:04:21,370 --> 00:04:22,149
+Here comes everybody.
+
+112
+00:04:22,210 --> 00:04:24,944
+I should really pull this out.
+
+113
+00:04:25,990 --> 00:04:27,108
+There we go.
+
+114
+00:04:27,210 --> 00:04:29,883
+Oh, I just barely didn't get that guy with the long range shot.
+
+115
+00:04:31,430 --> 00:04:31,930
+Come here, medic.
+
+116
+00:04:33,970 --> 00:04:34,470
+Holy shit.
+
+117
+00:04:34,820 --> 00:04:35,320
+Get me out of there.
+
+118
+00:04:36,560 --> 00:04:37,225
+Let's recharge.
+
+119
+00:04:39,060 --> 00:04:39,627
+We need some health.
+
+120
+00:04:40,780 --> 00:04:41,427
+Give us the health.
+
+121
+00:04:42,580 --> 00:04:43,388
+Ooh, damn!
+
+122
+00:04:44,560 --> 00:04:46,108
+Was that a crit screen, or did he just get a random crit?
+
+123
+00:04:48,500 --> 00:04:49,000
+Shit!
+
+124
+00:04:50,060 --> 00:04:52,191
+I wanted to win the video game!
+
+125
+00:04:54,060 --> 00:04:54,724
+They got it, damn it!
+
+126
+00:04:55,930 --> 00:04:58,243
+Alright, I gotta... I gotta, like, sit up in my chair.
+
+127
+00:04:59,410 --> 00:05:00,180
+Let's sit up in the chair.
+
+128
+00:05:00,970 --> 00:05:04,103
+Let's take a sip of our crystal clear... That guy just lost an Uber.
+
+129
+00:05:05,650 --> 00:05:06,150
+Shit.
+
+130
+00:05:07,050 --> 00:05:07,550
+That's no good.
+
+131
+00:05:09,070 --> 00:05:10,108
+Can I stick... I can sticky jump.
+
+132
+00:05:10,210 --> 00:05:11,228
+Yeah, I think so, right?
+
+133
+00:05:11,330 --> 00:05:11,830
+Yeah.
+
+134
+00:05:12,730 --> 00:05:13,396
+Whee!
+
+135
+00:05:14,990 --> 00:05:16,509
+That's a sniper that's going for my... You know what?
+
+136
+00:05:16,550 --> 00:05:16,880
+Screw it.
+
+137
+00:05:16,880 --> 00:05:17,688
+I'm gonna use this thing.
+
+138
+00:05:18,900 --> 00:05:20,779
+I like this thing more than the... Holy shit!
+
+139
+00:05:20,840 --> 00:05:22,891
+Did he really just launch that across everything and hit me?
+
+140
+00:05:24,620 --> 00:05:25,120
+Damn it!
+
+141
+00:05:26,000 --> 00:05:26,667
+Now they're gonna cap it.
+
+142
+00:05:28,000 --> 00:05:28,500
+No.
+
+143
+00:05:30,290 --> 00:05:30,950
+I didn't... And you know what?
+
+144
+00:05:30,950 --> 00:05:31,717
+I didn't even sit up in the chair.
+
+145
+00:05:33,110 --> 00:05:33,962
+That's problem number one.
+
+146
+00:05:34,590 --> 00:05:37,582
+I'm still, like, slouching back like a fucking sloth.
+
+147
+00:05:39,670 --> 00:05:40,170
+There we go.
+
+148
+00:05:40,170 --> 00:05:40,773
+Now we're sitting up.
+
+149
+00:05:42,040 --> 00:05:43,019
+We're just gonna go for this.
+
+150
+00:05:43,060 --> 00:05:44,337
+Let's see if we can get somebody right now.
+
+151
+00:05:44,600 --> 00:05:45,449
+See if that just hit somebody.
+
+152
+00:05:46,580 --> 00:05:46,840
+It did.
+
+153
+00:05:46,840 --> 00:05:51,098
+That's too bad that that didn't kill somebody.
+
+154
+00:05:51,540 --> 00:05:52,443
+That would have been pretty funny.
+
+155
+00:05:54,830 --> 00:05:55,349
+Oh, pop it.
+
+156
+00:05:55,390 --> 00:05:55,890
+He popped it.
+
+157
+00:05:56,130 --> 00:05:56,717
+He didn't drop it.
+
+158
+00:05:57,810 --> 00:05:58,415
+That's too bad.
+
+159
+00:06:00,390 --> 00:06:01,917
+And I'm still taking damage at 1 HP.
+
+160
+00:06:04,510 --> 00:06:05,177
+Spirit of Halloween?
+
+161
+00:06:06,370 --> 00:06:07,781
+No!
+
+162
+00:06:09,050 --> 00:06:10,394
+We're in the middle of January!
+
+163
+00:06:12,120 --> 00:06:13,592
+It's like, what is this?
+
+164
+00:06:14,520 --> 00:06:21,540
+Halloween only comes once a year, and I would accept Halloween anywhere between late September to early November.
+
+165
+00:06:21,660 --> 00:06:23,948
+But in January, that's pushing it.
+
+166
+00:06:24,710 --> 00:06:25,281
+And I need health.
+
+167
+00:06:25,790 --> 00:06:26,969
+We're getting just swarmed right now.
+
+168
+00:06:27,030 --> 00:06:31,763
+Oh my god, I'm using this thing like a shotgun.
+
+169
+00:06:34,130 --> 00:06:37,400
+If I could just hit this medic, that would be fantastic.
+
+170
+00:06:37,400 --> 00:06:37,900
+Fantastic.
+
+171
+00:06:39,380 --> 00:06:39,986
+But I can't.
+
+172
+00:06:41,580 --> 00:06:43,600
+Actually, maybe I can... I'll just babysit up here.
+
+173
+00:06:43,640 --> 00:06:46,148
+At least for now, until I can get some health.
+
+174
+00:06:46,790 --> 00:06:47,326
+There we go.
+
+175
+00:06:47,450 --> 00:06:50,203
+Did the spirit of Halloween go through?
+
+176
+00:06:51,530 --> 00:06:52,578
+I just saw a candy pumpkin.
+
+177
+00:06:54,050 --> 00:06:54,979
+That was a candy pumpkin.
+
+178
+00:06:56,210 --> 00:06:56,972
+Oh my god.
+
+179
+00:06:59,820 --> 00:07:00,965
+You're no longer among the living.
+
+180
+00:07:04,280 --> 00:07:04,845
+Get over here.
+
+181
+00:07:06,660 --> 00:07:07,962
+Where the fuck did you come from?! !
+
+182
+00:07:12,010 --> 00:07:12,819
+Ooh, I got a winter crate!
+
+183
+00:07:13,850 --> 00:07:14,756
+I gotta do some shit.
+
+184
+00:07:16,750 --> 00:07:18,253
+I'm not doing so well right now.
+
+185
+00:07:22,020 --> 00:07:23,528
+I'm gonna arc these differently, I think.
+
+186
+00:07:25,800 --> 00:07:26,300
+Sort of.
+
+187
+00:07:27,940 --> 00:07:28,786
+You're not getting away with that.
+
+188
+00:07:30,580 --> 00:07:31,080
+Damn it!
+
+189
+00:07:33,000 --> 00:07:33,500
+Come on up here.
+
+190
+00:07:35,180 --> 00:07:35,743
+Come on up here.
+
+191
+00:07:38,500 --> 00:07:38,600
+No!
+
+192
+00:07:38,600 --> 00:07:39,503
+Get away with me with that shit!
+
+193
+00:07:44,380 --> 00:07:46,810
+There's a lot of people coming down there.
+
+194
+00:07:46,910 --> 00:07:48,099
+I need some health.
+
+195
+00:07:49,630 --> 00:07:50,133
+Give me the heals.
+
+196
+00:07:52,970 --> 00:07:53,623
+No, not quite.
+
+197
+00:07:53,990 --> 00:07:54,920
+Not quite through the hall.
+
+198
+00:07:55,810 --> 00:07:57,054
+But there are a bunch of people in here now.
+
+199
+00:07:59,180 --> 00:07:59,840
+Especially that spy.
+
+200
+00:07:59,840 --> 00:08:01,147
+I don't want that spy to wrap around.
+
+201
+00:08:03,760 --> 00:08:04,473
+Yeah, there he is.
+
+202
+00:08:04,840 --> 00:08:05,340
+Where's he going?
+
+203
+00:08:06,780 --> 00:08:07,120
+Where is he?
+
+204
+00:08:07,120 --> 00:08:07,620
+Right there?
+
+205
+00:08:08,960 --> 00:08:09,460
+Get out of here.
+
+206
+00:08:10,290 --> 00:08:10,790
+Get out of...
+
+207
+00:08:13,100 --> 00:08:13,400
+Damn it!
+
+208
+00:08:13,400 --> 00:08:16,019
+Come on, we gotta spawn.
+
+209
+00:08:16,100 --> 00:08:16,886
+We can't lose right here!
+
+210
+00:08:18,700 --> 00:08:19,200
+What's going on?
+
+211
+00:08:19,240 --> 00:08:21,219
+We having like a fucking tea potty and spawn, guys?
+
+212
+00:08:21,300 --> 00:08:21,800
+Let's go!
+
+213
+00:08:21,940 --> 00:08:25,547
+And there's a spy that just opened this door.
+
+214
+00:08:27,210 --> 00:08:28,560
+Because the invisible man.
+
+215
+00:08:29,810 --> 00:08:31,302
+Nobody can open doors like that.
+
+216
+00:08:32,330 --> 00:08:33,448
+Unless... Holy shit.
+
+217
+00:08:33,590 --> 00:08:36,849
+What do we got here?
+
+218
+00:08:36,970 --> 00:08:37,470
+You.
+
+219
+00:08:38,710 --> 00:08:39,150
+That's a crit.
+
+220
+00:08:39,150 --> 00:08:39,675
+Come on, hit somebody.
+
+221
+00:08:41,310 --> 00:08:42,045
+That didn't hit anybody?
+
+222
+00:08:42,310 --> 00:08:43,777
+There was like three people just standing here.
+
+223
+00:08:46,410 --> 00:08:47,398
+I'm gonna wrap around this way.
+
+224
+00:08:48,890 --> 00:08:49,596
+Well, I got the medic.
+
+225
+00:08:51,070 --> 00:08:51,840
+Of all people to get.
+
+226
+00:08:52,610 --> 00:08:53,110
+Oh, damn it.
+
+227
+00:08:53,630 --> 00:08:54,660
+You're gonna run right into me, aren't you?
+
+228
+00:08:55,790 --> 00:08:57,709
+You didn't think that spy was gonna get you.
+
+229
+00:08:57,790 --> 00:08:59,701
+I hit him with two.
+
+230
+00:09:01,130 --> 00:09:02,989
+Can I hit him with that?
+
+231
+00:09:03,110 --> 00:09:04,100
+I'm just gonna go for the sniper instead.
+
+232
+00:09:05,170 --> 00:09:05,695
+Screw that guy.
+
+233
+00:09:07,310 --> 00:09:10,276
+Sniper won't even know I'm gonna do this, because I can shoot at super long range.
+
+234
+00:09:12,060 --> 00:09:13,795
+Good thing I detonated before it even got to anybody.
+
+235
+00:09:14,400 --> 00:09:15,399
+Holy shit, bye.
+
+236
+00:09:15,440 --> 00:09:18,011
+I didn't even kill him either.
+
+237
+00:09:20,180 --> 00:09:21,252
+I did not even kill him.
+
+238
+00:09:21,940 --> 00:09:24,109
+But I will take credit for it nonetheless.
+
+239
+00:09:27,040 --> 00:09:28,327
+Damn it, I'm so bad with that thing.
+
+240
+00:09:30,920 --> 00:09:31,320
+Anybody?
+
+241
+00:09:31,320 --> 00:09:31,954
+No, nobody on it.
+
+242
+00:09:32,200 --> 00:09:32,766
+They're all over here.
+
+243
+00:09:33,980 --> 00:09:34,300
+You know what?
+
+244
+00:09:34,300 --> 00:09:35,530
+There's definitely a sniper here.
+
+245
+00:09:35,530 --> 00:09:36,312
+Yeah, of course there is.
+
+246
+00:09:38,680 --> 00:09:40,312
+Can't even hit a guy standing still with this thing.
+
+247
+00:09:41,320 --> 00:09:42,423
+Can't even hit a guy standing still.
+
+248
+00:09:44,490 --> 00:09:44,990
+Goodness.
+
+249
+00:09:46,990 --> 00:09:48,606
+Okay, well, sort of made up for it.
+
+250
+00:09:49,030 --> 00:09:49,530
+Sort of.
+
+251
+00:09:51,590 --> 00:09:52,297
+You need a medic, don't you?
+
+252
+00:09:53,590 --> 00:09:54,090
+What?
+
+253
+00:09:54,790 --> 00:09:56,409
+What?
+
+254
+00:09:56,510 --> 00:09:56,730
+What?
+
+255
+00:09:56,730 --> 00:09:58,676
+It's okay.
+
+256
+00:10:00,240 --> 00:10:01,752
+I will take this medic, and maybe we can push in.
+
+257
+00:10:02,780 --> 00:10:03,304
+That would be great.
+
+258
+00:10:05,540 --> 00:10:07,728
+That would be fantastic if we could just push in right now.
+
+259
+00:10:10,880 --> 00:10:12,288
+Oh, don't let him get over on that health.
+
+260
+00:10:14,360 --> 00:10:16,110
+You've got to cover all your bases when there's a health there.
+
+261
+00:10:16,130 --> 00:10:18,078
+You've got to put one here, you've got to put one there, you've got to put one over there.
+
+262
+00:10:21,050 --> 00:10:21,595
+This is not good.
+
+263
+00:10:23,370 --> 00:10:24,120
+Okay, well, we've got a team.
+
+264
+00:10:24,850 --> 00:10:25,894
+Whoa, somebody's going to cap it.
+
+265
+00:10:27,740 --> 00:10:29,347
+Somebody was just about to cap it on our team.
+
+266
+00:10:32,480 --> 00:10:33,127
+And we've got a Kritskrieg.
+
+267
+00:10:34,240 --> 00:10:35,337
+Ooh, a Kritskrieg.
+
+268
+00:10:35,500 --> 00:10:37,571
+I bet you if you use it, we win.
+
+269
+00:10:39,120 --> 00:10:40,666
+I betcha we win.
+
+270
+00:10:43,880 --> 00:10:44,644
+Oh my god!
+
+271
+00:10:45,970 --> 00:10:46,836
+I got two people.
+
+272
+00:10:48,710 --> 00:10:51,923
+Perfect timing for me to be good at the game.
+
+273
+00:10:53,530 --> 00:10:54,030
+What's happening?
+
+274
+00:10:54,070 --> 00:10:54,688
+Just, you know what, screw it.
+
+275
+00:10:54,770 --> 00:10:56,159
+I'm going for it.
+
+276
+00:10:57,790 --> 00:10:58,537
+Ah!
+
+277
+00:11:00,070 --> 00:11:00,738
+I made up for it.
+
+278
+00:11:01,770 --> 00:11:03,447
+I made up for my two-kill crit screen.
+
+279
+00:11:03,770 --> 00:11:06,564
+I did the sticky jump over and got the point.
+
+280
+00:11:07,890 --> 00:11:08,390
+I did it.
+
+281
+00:11:10,620 --> 00:11:11,629
+I just heard a spy decloak.
+
+282
+00:11:12,800 --> 00:11:13,300
+Is that you?
+
+283
+00:11:14,280 --> 00:11:14,780
+That was you.
+
+284
+00:11:15,600 --> 00:11:16,124
+That was you!
+
+285
+00:11:18,140 --> 00:11:18,939
+That absen- I got him!
+
+286
+00:11:18,980 --> 00:11:19,790
+Okay.
+
+287
+00:11:20,620 --> 00:11:21,264
+Well, okay.
+
+288
+00:11:22,190 --> 00:11:23,240
+So, got a spy.
+
+289
+00:11:24,310 --> 00:11:25,197
+Got ourselves a spy there.
+
+290
+00:11:27,010 --> 00:11:28,789
+They're flooding the point right now.
+
+291
+00:11:28,870 --> 00:11:32,466
+Ooh, don't stop and drink!
+
+292
+00:11:33,390 --> 00:11:35,098
+Don't stop and drink your fluids!
+
+293
+00:11:35,660 --> 00:11:36,994
+Your Gatorade or your Powerade!
+
+294
+00:11:37,580 --> 00:11:38,864
+Whatever the hell you were just drinking!
+
+295
+00:11:41,050 --> 00:11:41,550
+Dear!
+
+296
+00:11:43,910 --> 00:11:44,370
+Nobody there?
+
+297
+00:11:44,370 --> 00:11:45,310
+Nobody there.
+
+298
+00:11:45,330 --> 00:11:46,602
+How are our sentries doing?
+
+299
+00:11:47,530 --> 00:11:48,030
+Good?
+
+300
+00:11:48,390 --> 00:11:48,890
+Alright.
+
+301
+00:11:49,330 --> 00:11:51,282
+Well, we only have to push through four points.
+
+302
+00:11:52,710 --> 00:11:53,789
+Or not lose it.
+
+303
+00:11:53,850 --> 00:11:54,614
+Oh, there we go, there we go.
+
+304
+00:11:56,000 --> 00:11:57,230
+Thanks for the speed boost, dude.
+
+305
+00:11:58,380 --> 00:11:59,149
+We're actually gonna push out.
+
+306
+00:12:00,100 --> 00:12:00,768
+Would you look at that?
+
+307
+00:12:01,760 --> 00:12:02,385
+Here comes a scout.
+
+308
+00:12:04,320 --> 00:12:05,267
+I thought he was gonna open the door.
+
+309
+00:12:07,100 --> 00:12:08,505
+He kinda isn't gonna open the door, is he?
+
+310
+00:12:09,990 --> 00:12:10,859
+This is what we're talking about here.
+
+311
+00:12:10,940 --> 00:12:12,391
+What we're talking about like long red is a crit.
+
+312
+00:12:13,480 --> 00:12:13,980
+Was that a crit?
+
+313
+00:12:14,880 --> 00:12:15,908
+How am I not hitting anybody?
+
+314
+00:12:17,360 --> 00:12:19,586
+I can't hit the backside of a fucking barn door.
+
+315
+00:12:24,320 --> 00:12:25,419
+Oh, that's a lot of damage.
+
+316
+00:12:25,500 --> 00:12:26,484
+At least I got somebody.
+
+317
+00:12:27,750 --> 00:12:28,537
+Hopefully it was the heavy.
+
+318
+00:12:30,030 --> 00:12:32,144
+If it wasn't the heavy, then... No.
+
+319
+00:12:33,070 --> 00:12:33,570
+Spy!
+
+320
+00:12:34,450 --> 00:12:34,950
+Where is he?
+
+321
+00:12:35,550 --> 00:12:36,108
+Watch out for the spy.
+
+322
+00:12:36,170 --> 00:12:36,975
+Okay.
+
+323
+00:12:37,900 --> 00:12:39,053
+Dude, no, I gotta wait here.
+
+324
+00:12:39,660 --> 00:12:41,779
+Because there's no way I can let that happen.
+
+325
+00:12:41,860 --> 00:12:45,836
+Because he will come over here and just zap this thing.
+
+326
+00:12:46,840 --> 00:12:48,913
+I gotta give this guy a little bit of protection, at least.
+
+327
+00:12:49,940 --> 00:12:50,686
+At the very least.
+
+328
+00:12:52,420 --> 00:12:52,920
+No, you're real.
+
+329
+00:12:54,140 --> 00:12:54,807
+There's a sniper.
+
+330
+00:12:55,960 --> 00:12:56,460
+Sniper down.
+
+331
+00:12:56,500 --> 00:12:58,784
+That's a lot of people.
+
+332
+00:13:02,330 --> 00:13:02,830
+Oh.
+
+333
+00:13:04,870 --> 00:13:05,370
+No, I got him.
+
+334
+00:13:06,480 --> 00:13:07,095
+Alright, let's push out.
+
+335
+00:13:07,280 --> 00:13:07,847
+Push out, boys.
+
+336
+00:13:09,000 --> 00:13:09,734
+We got places to be.
+
+337
+00:13:10,040 --> 00:13:10,582
+Guy's on the right.
+
+338
+00:13:15,720 --> 00:13:16,378
+Oh, he's still alive.
+
+339
+00:13:16,460 --> 00:13:17,666
+There he goes.
+
+340
+00:13:18,410 --> 00:13:18,958
+What about this guy?
+
+341
+00:13:19,830 --> 00:13:20,330
+Long range.
+
+342
+00:13:21,870 --> 00:13:22,370
+Oof.
+
+343
+00:13:22,650 --> 00:13:23,150
+Too bad.
+
+344
+00:13:24,390 --> 00:13:24,913
+Too bad.
+
+345
+00:13:27,870 --> 00:13:29,038
+No, get away from me with that.
+
+346
+00:13:30,870 --> 00:13:31,796
+And now I'm on fire.
+
+347
+00:13:34,210 --> 00:13:34,710
+Heal up.
+
+348
+00:13:36,210 --> 00:13:39,464
+We actually, surprisingly, we were back on our toes there.
+
+349
+00:13:40,770 --> 00:13:41,778
+We were back on our heels.
+
+350
+00:13:43,250 --> 00:13:44,178
+Whatever the expression is.
+
+351
+00:13:44,380 --> 00:13:45,236
+Is that even an expression?
+
+352
+00:13:45,480 --> 00:13:45,920
+I don't know.
+
+353
+00:13:45,920 --> 00:13:46,420
+Probably not.
+
+354
+00:13:47,360 --> 00:13:48,659
+We're going to pretend it is, though.
+
+355
+00:13:48,740 --> 00:13:53,997
+And we're going to hope that the spy did not just walk right by my ass.
+
+356
+00:13:55,080 --> 00:13:55,865
+Which he probably did.
+
+357
+00:13:58,300 --> 00:14:00,307
+That scout just almost ate me alive.
+
+358
+00:14:04,400 --> 00:14:05,929
+Here comes the Uber.
+
+359
+00:14:07,740 --> 00:14:08,944
+Don't you even think about it, you two.
+
+360
+00:14:10,570 --> 00:14:10,870
+Ah!
+
+361
+00:14:10,870 --> 00:14:11,428
+Did I get the medic?
+
+362
+00:14:11,490 --> 00:14:12,809
+Ah, I didn't get the medic.
+
+363
+00:14:12,890 --> 00:14:13,414
+I didn't get the medic.
+
+364
+00:14:15,290 --> 00:14:15,790
+We're in trouble now.
+
+365
+00:14:20,030 --> 00:14:20,698
+We still got the sentries?
+
+366
+00:14:21,670 --> 00:14:24,876
+If we still got those sentries, we'd be in pretty okay shape.
+
+367
+00:14:26,720 --> 00:14:28,753
+But I'm going to assume... Okay, we got one.
+
+368
+00:14:29,900 --> 00:14:31,475
+That might be enough to prolong this.
+
+369
+00:14:32,060 --> 00:14:32,540
+Oh no, we got two.
+
+370
+00:14:32,540 --> 00:14:32,860
+We got two.
+
+371
+00:14:32,860 --> 00:14:33,762
+There's one right there.
+
+372
+00:14:36,870 --> 00:14:37,414
+Don't worry about it.
+
+373
+00:14:38,320 --> 00:14:38,834
+Nobody worry.
+
+374
+00:14:39,080 --> 00:14:42,214
+We just gotta make sure this heavy medic doesn't roll in here and just destroy everything.
+
+375
+00:14:43,700 --> 00:14:46,352
+I'm gonna try to shoot over the heavy and kill the medic.
+
+376
+00:14:48,100 --> 00:14:50,194
+And I was sort of successful.
+
+377
+00:14:51,140 --> 00:14:51,520
+Kind of.
+
+378
+00:14:51,520 --> 00:14:52,021
+I did damage.
+
+379
+00:14:56,010 --> 00:14:56,843
+Don't even... Don't turn around.
+
+380
+00:14:57,310 --> 00:14:57,770
+Don't turn around.
+
+381
+00:14:57,770 --> 00:14:58,356
+There's nobody behind you.
+
+382
+00:14:59,790 --> 00:15:01,549
+Oh, I... I should have paid attention behind me.
+
+383
+00:15:01,630 --> 00:15:03,243
+I was too busy hamming people.
+
+384
+00:15:04,070 --> 00:15:04,570
+Oh, well.
+
+385
+00:15:05,510 --> 00:15:05,710
+Shit.
+
+386
+00:15:05,710 --> 00:15:07,300
+Shit.
+
+387
+00:15:07,300 --> 00:15:08,489
+Well, that's what happens.
+
+388
+00:15:09,820 --> 00:15:10,679
+I'm gonna try one more time.
+
+389
+00:15:10,740 --> 00:15:12,447
+I'm gonna go balls to the wall.
+
+390
+00:15:13,350 --> 00:15:16,584
+I'm gonna try to just cap it quick.
+
+391
+00:15:18,090 --> 00:15:19,258
+Hashtag cap it quick.
+
+392
+00:15:21,170 --> 00:15:22,233
+Is what I'm trying to do here.
+
+393
+00:15:24,280 --> 00:15:26,893
+But it's probably gonna end in my own death.
+
+394
+00:15:28,240 --> 00:15:30,039
+Considering I didn't do any jumping or anything.
+
+395
+00:15:30,120 --> 00:15:31,428
+I didn't like sticky jump or anything.
+
+396
+00:15:33,460 --> 00:15:33,900
+But here we go.
+
+397
+00:15:33,900 --> 00:15:34,400
+Cap it quick.
+
+398
+00:15:37,100 --> 00:15:37,600
+Middle point.
+
+399
+00:15:40,050 --> 00:15:40,846
+We got a couple people coming out.
+
+400
+00:15:41,070 --> 00:15:41,570
+Oh, we got... There we go.
+
+401
+00:15:41,710 --> 00:15:44,209
+There we go.
+
+402
+00:15:44,330 --> 00:15:46,926
+Alright, we got two or three down.
+
+403
+00:15:47,490 --> 00:15:47,910
+Two or three down.
+
+404
+00:15:47,910 --> 00:15:48,330
+What do we got?
+
+405
+00:15:48,330 --> 00:15:48,830
+One Demoman?
+
+406
+00:15:49,990 --> 00:15:50,490
+Where's he at?
+
+407
+00:15:53,080 --> 00:15:53,708
+There we go.
+
+408
+00:15:54,640 --> 00:15:55,184
+No, not quite.
+
+409
+00:15:57,100 --> 00:15:57,959
+You bastard.
+
+410
+00:15:58,020 --> 00:15:58,710
+You just killed my medic.
+
+411
+00:15:59,360 --> 00:15:59,860
+We're gonna cap it.
+
+412
+00:16:00,580 --> 00:16:01,000
+We just got it.
+
+413
+00:16:01,000 --> 00:16:02,439
+Oh my god.
+
+414
+00:16:02,520 --> 00:16:03,245
+Hashtag cap it quick.
+
+415
+00:16:03,930 --> 00:16:04,517
+It's actually a thing.
+
+416
+00:16:05,650 --> 00:16:06,159
+No, shit.
+
+417
+00:16:06,830 --> 00:16:07,330
+Cap it quick!
+
+418
+00:16:07,650 --> 00:16:08,150
+Yes!
+
+419
+00:16:11,420 --> 00:16:12,070
+You see what happened?
+
+420
+00:16:12,660 --> 00:16:14,531
+You see what happened when you use a hashtag in a game?
+
+421
+00:16:16,160 --> 00:16:16,660
+You gotta write it.
+
+422
+00:16:16,700 --> 00:16:17,609
+You gotta know what's gonna be written.
+
+423
+00:16:18,740 --> 00:16:21,524
+Hashtag... Cap it quick.

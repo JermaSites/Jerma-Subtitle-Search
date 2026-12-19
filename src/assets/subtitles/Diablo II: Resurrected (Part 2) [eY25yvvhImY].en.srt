@@ -1,0 +1,6827 @@
+1
+00:00:02,440 --> 00:00:03,360
+Is this thing installed?
+
+2
+00:00:03,360 --> 00:00:07,393
+Is it installed?
+
+3
+00:00:09,620 --> 00:00:10,040
+Better be.
+
+4
+00:00:10,040 --> 00:00:11,259
+I'm playing with a controller today too.
+
+5
+00:00:11,300 --> 00:00:13,865
+I feel like that's all an extra hardcore hard.
+
+6
+00:00:16,750 --> 00:00:25,526
+Alright, title of the stream, D2 Hardcore with Controller and Thorns build, and then
+
+7
+00:00:27,450 --> 00:00:30,594
+Um, and then in parentheses, come see what happens.
+
+8
+00:00:50,740 --> 00:00:52,367
+I would not click that stream.
+
+9
+00:00:55,700 --> 00:00:56,507
+Yes you would.
+
+10
+00:00:58,040 --> 00:00:58,608
+Yes, you would.
+
+11
+00:00:58,790 --> 00:01:03,595
+Alright, then we have Will Not Die Jr. Is the character we got here.
+
+12
+00:01:08,340 --> 00:01:09,061
+And I'm just going in.
+
+13
+00:01:18,550 --> 00:01:20,156
+Alright, so here's... Whoa.
+
+14
+00:01:21,300 --> 00:01:22,671
+I've joined the trade channel?
+
+15
+00:01:23,740 --> 00:01:24,170
+Since when?
+
+16
+00:01:24,170 --> 00:01:26,404
+Alright, controller time.
+
+17
+00:01:27,470 --> 00:01:33,036
+a while since I've used controller so let's see let me see the stash where's my stash tabs
+
+18
+00:01:37,020 --> 00:01:37,901
+How do I activate it?
+
+19
+00:01:45,070 --> 00:01:45,696
+You don't have shit.
+
+20
+00:01:46,160 --> 00:01:47,015
+You have to pay for those.
+
+21
+00:01:47,280 --> 00:01:47,640
+I did.
+
+22
+00:01:47,640 --> 00:01:48,469
+I did pay for those.
+
+23
+00:01:48,610 --> 00:01:49,615
+I bought the expansion.
+
+24
+00:01:52,850 --> 00:01:53,507
+Oh, fuck.
+
+25
+00:01:53,630 --> 00:01:56,777
+I might have to make it on a Warlock expansion character.
+
+26
+00:01:58,020 --> 00:01:58,757
+Convert the character.
+
+27
+00:01:58,880 --> 00:01:59,541
+Oh shit, okay.
+
+28
+00:02:04,030 --> 00:02:04,569
+How do I do that?
+
+29
+00:02:04,590 --> 00:02:09,636
+Do I have to make a new character?
+
+30
+00:02:12,440 --> 00:02:16,431
+bottom right convert to ROTW
+
+31
+00:02:19,980 --> 00:02:26,946
+um okay I guess we did it whoa
+
+32
+00:02:31,130 --> 00:02:32,615
+Okay, that's actually really useful.
+
+33
+00:02:33,940 --> 00:02:34,714
+Materials, runes.
+
+34
+00:02:35,060 --> 00:02:36,524
+Didn't they add a unique tab too?
+
+35
+00:02:43,340 --> 00:02:43,840
+Where is that?
+
+36
+00:02:47,130 --> 00:02:48,493
+There's a whole collection thing, right?
+
+37
+00:02:52,080 --> 00:02:52,770
+I saw it, I saw it.
+
+38
+00:02:52,770 --> 00:02:53,270
+There's a whole...
+
+39
+00:02:54,350 --> 00:02:55,100
+There's a whole collection.
+
+40
+00:02:55,100 --> 00:02:57,560
+Track your uniques you've collected.
+
+41
+00:02:57,580 --> 00:02:58,282
+It's in the pause menu.
+
+42
+00:03:03,740 --> 00:03:04,519
+Does it loot filter?
+
+43
+00:03:04,540 --> 00:03:05,384
+No, the Chronicle.
+
+44
+00:03:06,950 --> 00:03:08,274
+Yeah, okay, this is Uniques.
+
+45
+00:03:10,200 --> 00:03:11,426
+This is what I've always wanted.
+
+46
+00:03:12,290 --> 00:03:16,377
+Because not having a spreadsheet where you keep track of every single unique you've ever picked up.
+
+47
+00:03:18,280 --> 00:03:18,780
+Okay, cool.
+
+48
+00:03:20,630 --> 00:03:21,948
+They have sets as well.
+
+49
+00:03:22,110 --> 00:03:23,216
+Dude, I remember Holly and I...
+
+50
+00:03:24,060 --> 00:03:25,213
+It was like three or four years ago.
+
+51
+00:03:25,880 --> 00:03:29,726
+We actually had a little spreadsheet with all the items we had picked up when we played this before.
+
+52
+00:03:32,650 --> 00:03:33,203
+Alright, well, let's go.
+
+53
+00:03:33,490 --> 00:03:34,575
+What am I doing here?
+
+54
+00:03:37,830 --> 00:03:38,799
+Oh, right, let's talk about the build.
+
+55
+00:03:39,890 --> 00:03:40,574
+Here's what I'm thinking.
+
+56
+00:03:41,820 --> 00:03:42,320
+Um...
+
+57
+00:03:44,180 --> 00:03:52,897
+I'm thinking... We go to... Holy Shield I put 20 points in Holy Shield
+
+58
+00:03:54,460 --> 00:03:56,664
+I do 20 points in thorns.
+
+59
+00:03:59,670 --> 00:04:01,574
+And we just die in hardcore.
+
+60
+00:04:08,250 --> 00:04:09,308
+Controllers are good in the remaster.
+
+61
+00:04:09,410 --> 00:04:10,413
+I remember it was pretty good.
+
+62
+00:04:12,440 --> 00:04:13,991
+That sounds like holy shit.
+
+63
+00:04:15,320 --> 00:04:16,959
+You will block the thorns damage.
+
+64
+00:04:17,020 --> 00:04:17,520
+Wait.
+
+65
+00:04:18,580 --> 00:04:19,499
+That is actually true.
+
+66
+00:04:19,540 --> 00:04:19,720
+Okay.
+
+67
+00:04:19,720 --> 00:04:20,220
+Wait a minute.
+
+68
+00:04:21,100 --> 00:04:23,910
+So then how about, how about like meditation?
+
+69
+00:04:23,990 --> 00:04:24,490
+Okay.
+
+70
+00:04:25,390 --> 00:04:26,820
+One point, 20 points in prayer.
+
+71
+00:04:28,350 --> 00:04:31,779
+and then one point in Meditation, so it doesn't cost mana.
+
+72
+00:04:32,100 --> 00:04:34,609
+And we get the bonus for having it be Prayer.
+
+73
+00:04:37,900 --> 00:04:39,323
+20 points in prayer, I think is what I'm doing.
+
+74
+00:04:42,050 --> 00:04:46,836
+So then I get the, I just do one point meditation and then heal the hell out of myself.
+
+75
+00:04:49,560 --> 00:04:50,628
+That sounds pretty sick to me.
+
+76
+00:04:50,950 --> 00:04:51,450
+Let's do it.
+
+77
+00:04:51,690 --> 00:04:52,190
+Let's do it.
+
+78
+00:04:52,410 --> 00:04:52,910
+Fuck it.
+
+79
+00:04:53,450 --> 00:04:54,452
+This is the stupid run.
+
+80
+00:04:59,200 --> 00:05:01,245
+Alright, so I need to go to... What's the last thing I just did?
+
+81
+00:05:03,530 --> 00:05:04,879
+Alright, we're gonna go to Darkwood.
+
+82
+00:05:05,060 --> 00:05:05,560
+Let's go.
+
+83
+00:05:09,840 --> 00:05:10,425
+I have a whole...
+
+84
+00:05:11,130 --> 00:05:11,630
+Wait a minute.
+
+85
+00:05:12,860 --> 00:05:13,443
+It's been a while.
+
+86
+00:05:14,770 --> 00:05:16,970
+Don't you have to actually physically go like this?
+
+87
+00:05:16,990 --> 00:05:18,015
+Yeah, buying skill, okay.
+
+88
+00:05:18,860 --> 00:05:20,851
+Put it on, uh, X.
+
+89
+00:05:22,640 --> 00:05:27,512
+Put this on, put might on, I don't know, right bumper or something?
+
+90
+00:05:30,720 --> 00:05:32,924
+We'll do left trigger, right bumper.
+
+91
+00:05:36,650 --> 00:05:37,509
+We don't need that right now.
+
+92
+00:05:37,570 --> 00:05:40,307
+Alright, that's good.
+
+93
+00:05:40,790 --> 00:05:41,290
+Is it on?
+
+94
+00:05:42,500 --> 00:05:42,840
+Oh, there we go.
+
+95
+00:05:42,840 --> 00:05:44,354
+Alright.
+
+96
+00:05:44,960 --> 00:05:46,255
+Alright, it begins.
+
+97
+00:05:46,640 --> 00:05:48,842
+Welcome to my Diablo II hardcore playthrough.
+
+98
+00:05:58,290 --> 00:06:03,438
+I did this eight years ago, and I let chat choose.
+
+99
+00:06:04,700 --> 00:06:11,125
+This time, however, I'm taking away what people thought was the fun part of that stream and just gonna do it myself.
+
+100
+00:06:17,170 --> 00:06:17,771
+It's Donnie Field.
+
+101
+00:06:26,340 --> 00:06:27,199
+That was eight years ago.
+
+102
+00:06:27,240 --> 00:06:28,725
+Actually, it was, I think, probably a little less.
+
+103
+00:06:30,050 --> 00:06:30,609
+How's the audio?
+
+104
+00:06:30,650 --> 00:06:31,220
+Audio alright?
+
+105
+00:06:31,810 --> 00:06:32,424
+Are we too loud?
+
+106
+00:06:32,710 --> 00:06:33,210
+Too soft?
+
+107
+00:06:41,700 --> 00:06:42,180
+Did I buy?
+
+108
+00:06:42,180 --> 00:06:42,680
+I did.
+
+109
+00:06:48,160 --> 00:06:48,928
+Alright, Stonyfield.
+
+110
+00:06:50,060 --> 00:06:51,845
+That's the burial grounds, not that way.
+
+111
+00:06:57,820 --> 00:06:59,646
+Hey, I'll hit you with this.
+
+112
+00:07:00,630 --> 00:07:04,118
+We're going for an Andariel kill tonight.
+
+113
+00:07:05,220 --> 00:07:05,720
+You heard that?
+
+114
+00:07:05,800 --> 00:07:06,300
+Yep.
+
+115
+00:07:07,720 --> 00:07:08,220
+tonight.
+
+116
+00:07:13,920 --> 00:07:17,916
+which any competent Diablo II player could do that in about 10 minutes.
+
+117
+00:07:19,060 --> 00:07:21,184
+But over here it's going to take us about eight hours.
+
+118
+00:07:30,520 --> 00:07:31,130
+No, I'll get it.
+
+119
+00:07:31,130 --> 00:07:31,651
+I'll get it quick.
+
+120
+00:07:40,130 --> 00:07:41,211
+Alright, Darkwood.
+
+121
+00:07:50,800 --> 00:07:51,913
+Darkwood is on the edges.
+
+122
+00:07:52,480 --> 00:07:53,319
+You gotta go through.
+
+123
+00:07:53,360 --> 00:07:56,866
+I probably should find the waypoint here first.
+
+124
+00:07:58,830 --> 00:07:59,330
+Yeah.
+
+125
+00:08:01,040 --> 00:08:02,674
+Diablo II and 3 are the only ones you need to play.
+
+126
+00:08:03,420 --> 00:08:07,192
+I would even tell you that this is the only one you need to play, but this could be dangerous.
+
+127
+00:08:09,760 --> 00:08:10,260
+Ow.
+
+128
+00:08:13,500 --> 00:08:17,886
+Dude, if I die to lag at level 7, then I'm just gonna uninstall the game, okay?
+
+129
+00:08:28,180 --> 00:08:29,609
+Why can I not hit...
+
+130
+00:08:29,710 --> 00:08:30,914
+Okay, I'm gonna die to lag at level 5!
+
+131
+00:08:32,760 --> 00:08:33,282
+What the hell?
+
+132
+00:08:38,820 --> 00:08:39,320
+What's going on?
+
+133
+00:08:39,340 --> 00:08:40,622
+Why is this lagging out my game?
+
+134
+00:08:53,560 --> 00:08:55,416
+The other one was a romp for how easy it was to break.
+
+135
+00:08:55,840 --> 00:08:59,207
+You and a few buddies duping obsidian plates, so you're all equal.
+
+136
+00:09:04,940 --> 00:09:05,440
+What'd I just get?
+
+137
+00:09:05,440 --> 00:09:06,110
+Is that better than this?
+
+138
+00:09:06,130 --> 00:09:08,333
+Oh yeah, this thing's terrible.
+
+139
+00:09:14,200 --> 00:09:15,084
+Wait, axe might be better.
+
+140
+00:09:18,600 --> 00:09:18,900
+How do I?
+
+141
+00:09:18,900 --> 00:09:19,400
+Okay.
+
+142
+00:09:20,050 --> 00:09:21,079
+I'm trying to get used to controller.
+
+143
+00:09:22,370 --> 00:09:23,979
+Three to six poison damage?
+
+144
+00:09:25,930 --> 00:09:28,723
+Yeah, that sounds pretty sweet.
+
+145
+00:09:30,370 --> 00:09:31,688
+This game's graphics are not very good.
+
+146
+00:09:31,850 --> 00:09:32,898
+I think they're great.
+
+147
+00:09:33,240 --> 00:09:33,842
+I think it looks great.
+
+148
+00:09:40,980 --> 00:09:43,580
+That's one of the one things I really do like about their remake.
+
+149
+00:09:43,580 --> 00:09:47,066
+Alright, where's the waypoint?
+
+150
+00:09:55,140 --> 00:09:57,374
+Waypoint is important here because I need to come back to do the stones.
+
+151
+00:09:58,280 --> 00:09:58,969
+Oh, okay.
+
+152
+00:09:59,010 --> 00:09:59,290
+Hold on.
+
+153
+00:09:59,290 --> 00:10:01,050
+Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait.
+
+154
+00:10:01,090 --> 00:10:01,590
+This is bad.
+
+155
+00:10:03,830 --> 00:10:04,509
+I gotta take this slow.
+
+156
+00:10:04,530 --> 00:10:05,409
+This is hardcore.
+
+157
+00:10:05,470 --> 00:10:06,334
+I can't play like an idiot.
+
+158
+00:10:07,780 --> 00:10:08,280
+I need a portal.
+
+159
+00:10:08,780 --> 00:10:10,321
+I gotta bind portal, by the way.
+
+160
+00:10:21,930 --> 00:10:26,959
+I don't think I have any... Dude, this stamina is gonna get me killed.
+
+161
+00:10:27,380 --> 00:10:27,740
+I'm leaving.
+
+162
+00:10:27,740 --> 00:10:31,727
+Remember the Diablo mobile game?
+
+163
+00:10:33,150 --> 00:10:39,819
+Yeah, some would say that was the true downfall of the entire franchise.
+
+164
+00:10:56,630 --> 00:10:57,412
+I need more of these.
+
+165
+00:11:01,440 --> 00:11:02,480
+Sell the mana potions.
+
+166
+00:11:02,480 --> 00:11:06,330
+I don't need them.
+
+167
+00:11:06,510 --> 00:11:07,795
+The infamous you guys have phones.
+
+168
+00:11:09,360 --> 00:11:10,365
+I mean, I get...
+
+169
+00:11:11,390 --> 00:11:16,462
+they were trying to tap into the insanely lucrative mobile market at the time.
+
+170
+00:11:20,030 --> 00:11:20,816
+And I get it.
+
+171
+00:11:22,770 --> 00:11:28,436
+We could probably make billions of dollars on people opening fucking Diablo boxes.
+
+172
+00:11:32,840 --> 00:11:34,967
+but I mean, it's still lucrative now.
+
+173
+00:11:35,990 --> 00:11:38,839
+I think it was way more lucrative five years ago though.
+
+174
+00:11:41,990 --> 00:11:44,452
+Okay, I don't wanna die here.
+
+175
+00:11:56,420 --> 00:11:57,625
+Yeah I'm playing like a coward, I know.
+
+176
+00:11:58,850 --> 00:11:59,533
+You don't have to tell me.
+
+177
+00:12:03,590 --> 00:12:04,701
+But I don't want to die right now.
+
+178
+00:12:05,690 --> 00:12:07,240
+I'm going to be playing a stupid build.
+
+179
+00:12:08,670 --> 00:12:09,807
+It's not even stupid.
+
+180
+00:12:10,010 --> 00:12:11,460
+It's probably going to be good.
+
+181
+00:12:11,520 --> 00:12:12,502
+It's not for hardcore.
+
+182
+00:12:16,130 --> 00:12:16,785
+Alright, here we go.
+
+183
+00:12:17,010 --> 00:12:19,781
+This guy has been known to kill hardcore players at this very moment.
+
+184
+00:12:22,050 --> 00:12:27,158
+in the YouTube video on the subject that I made up, edited, published, uploaded in my own head.
+
+185
+00:12:28,500 --> 00:12:29,844
+And dude, look at the view count on that.
+
+186
+00:12:31,930 --> 00:12:33,574
+Fucking 4 million views, damn.
+
+187
+00:12:36,420 --> 00:12:37,872
+That's at 4.5 million views.
+
+188
+00:12:38,900 --> 00:12:39,784
+Oh my god, he's gonna kill me.
+
+189
+00:12:41,170 --> 00:12:50,945
+yeah yep yep yep oh we got a Scooby-Doo why did you say Scooby-Doo what's up Joel
+
+190
+00:12:54,550 --> 00:12:55,594
+Thanks to the ray, welcome everybody.
+
+191
+00:12:57,320 --> 00:12:57,971
+How you doing Joel?
+
+192
+00:12:58,480 --> 00:12:58,900
+How's things?
+
+193
+00:12:58,900 --> 00:12:59,200
+How's life?
+
+194
+00:12:59,200 --> 00:12:59,700
+You doing good?
+
+195
+00:13:00,040 --> 00:13:00,623
+Hope you're doing good.
+
+196
+00:13:04,060 --> 00:13:06,482
+So you're into the Tamodachi life as well, aren't you?
+
+197
+00:13:15,190 --> 00:13:15,877
+Raid from Joey?
+
+198
+00:13:17,030 --> 00:13:17,653
+Thanks, Joey.
+
+199
+00:13:21,930 --> 00:13:24,855
+He was getting baited into playing a terrible Flash game with insane music.
+
+200
+00:13:27,780 --> 00:13:29,844
+Oh yeah, it's making me laugh so hard my toes hurt.
+
+201
+00:13:32,650 --> 00:13:33,294
+That sounds...
+
+202
+00:13:36,210 --> 00:13:37,460
+I feel like there's a connection there.
+
+203
+00:13:37,500 --> 00:13:41,840
+There's some kind of nerve that's going down from your neck to your... That's a sciatic nerve, man.
+
+204
+00:13:41,840 --> 00:13:44,627
+I think you gotta check on that sciatic nerve.
+
+205
+00:13:49,940 --> 00:13:56,389
+alright uh but well thanks for the raid hope you're doing good we should catch up at some point dude it's been a while
+
+206
+00:14:07,230 --> 00:14:08,174
+Play with the old graphics.
+
+207
+00:14:09,700 --> 00:14:10,200
+I want to play.
+
+208
+00:14:10,200 --> 00:14:11,149
+I actually don't think I can.
+
+209
+00:14:12,220 --> 00:14:17,770
+If you do the Reign of the Warlock expansion, I don't think you can switch to the legacy graphics.
+
+210
+00:14:17,770 --> 00:14:18,270
+Is that true?
+
+211
+00:14:19,230 --> 00:14:19,952
+Can I not do that?
+
+212
+00:14:23,320 --> 00:14:24,216
+Not on this.
+
+213
+00:14:24,460 --> 00:14:25,782
+Dude, you can't even look at it.
+
+214
+00:14:32,090 --> 00:14:33,858
+Okay, that's a little disappointing.
+
+215
+00:14:34,360 --> 00:14:38,588
+I almost would have preferred if they just made the warlock a just giant, untextured...
+
+216
+00:14:39,350 --> 00:14:42,337
+Like CS fucking 1.6 jump map texture.
+
+217
+00:14:43,820 --> 00:14:44,430
+Do you know what I mean?
+
+218
+00:14:44,450 --> 00:14:45,494
+I still want to be able to do that.
+
+219
+00:14:49,830 --> 00:14:52,394
+Or a surf map, whatever, or a TF2 jump map.
+
+220
+00:14:56,020 --> 00:14:56,520
+I heard a charm.
+
+221
+00:14:58,490 --> 00:15:00,137
+Alright, I need to find this waypoint.
+
+222
+00:15:00,900 --> 00:15:01,400
+What's going on?
+
+223
+00:15:01,400 --> 00:15:01,900
+Where is it?
+
+224
+00:15:04,750 --> 00:15:06,573
+Alright, don't fight any more enemies until I find the waypoint.
+
+225
+00:15:15,710 --> 00:15:16,564
+Just doing the A pose.
+
+226
+00:15:16,930 --> 00:15:18,434
+That would be great.
+
+227
+00:15:20,500 --> 00:15:22,318
+Hey, there it is.
+
+228
+00:15:22,520 --> 00:15:23,800
+Okay, now we can keep going.
+
+229
+00:15:23,820 --> 00:15:24,661
+Actually, I probably should go back to town.
+
+230
+00:15:29,730 --> 00:15:35,579
+I got the exp shrine fight enemies uh yeah you're right
+
+231
+00:15:43,250 --> 00:15:44,990
+Do 8% extra gold for monsters.
+
+232
+00:15:44,990 --> 00:15:46,073
+That's got to be sick, right guys?
+
+233
+00:15:48,500 --> 00:15:49,201
+That's good, right?
+
+234
+00:15:54,610 --> 00:15:55,890
+That's almost 10% more money.
+
+235
+00:15:55,910 --> 00:15:58,480
+Oh, I can give this to my mercenary.
+
+236
+00:16:01,230 --> 00:16:02,080
+It has to be ethereal.
+
+237
+00:16:02,910 --> 00:16:03,410
+Really?
+
+238
+00:16:05,450 --> 00:16:06,770
+I mean it's fucking good.
+
+239
+00:16:06,790 --> 00:16:09,654
+But it's gonna break.
+
+240
+00:16:14,820 --> 00:16:15,985
+These things are usually worth a lot of money.
+
+241
+00:16:19,960 --> 00:16:21,219
+I mean, why do that?
+
+242
+00:16:21,300 --> 00:16:21,952
+Why sell that?
+
+243
+00:16:22,380 --> 00:16:22,880
+Because...
+
+244
+00:16:24,420 --> 00:16:24,920
+Yeah.
+
+245
+00:16:25,990 --> 00:16:27,050
+I like a clean inventory.
+
+246
+00:16:27,070 --> 00:16:28,081
+I don't want a bunch of bullshit in it.
+
+247
+00:16:28,870 --> 00:16:31,025
+Actually, the charm system drives me crazy.
+
+248
+00:16:31,730 --> 00:16:36,278
+Because you end up having an entire inventory with, like, one slot for one item.
+
+249
+00:16:37,240 --> 00:16:40,335
+And he's like, plus one to offensive orbs, plus one to offensive orbs, +2 to offensive orbs.
+
+250
+00:16:41,420 --> 00:16:42,464
+Oh it drove me insane, I hated it.
+
+251
+00:16:46,940 --> 00:16:50,227
+Uh, how can you... Can I... Is there an easy way for me to put these up here?
+
+252
+00:16:51,750 --> 00:16:52,314
+On controller?
+
+253
+00:16:54,510 --> 00:16:55,010
+Sort?
+
+254
+00:16:55,850 --> 00:16:56,350
+Nope.
+
+255
+00:16:59,670 --> 00:17:00,730
+Do I gotta physically do this every time?
+
+256
+00:17:00,730 --> 00:17:02,414
+It's gotta be like a little controller keybind, right?
+
+257
+00:17:09,690 --> 00:17:18,497
+members are dead greetings I'll put that to good use
+
+258
+00:17:21,480 --> 00:17:22,208
+How's the game so far?
+
+259
+00:17:23,220 --> 00:17:23,744
+I mean, this is...
+
+260
+00:17:25,640 --> 00:17:26,558
+This is like probably one of my...
+
+261
+00:17:26,680 --> 00:17:27,340
+This is probably one of my...
+
+262
+00:17:27,340 --> 00:17:28,039
+This is probably the favorite.
+
+263
+00:17:28,060 --> 00:17:29,081
+This is one of my...
+
+264
+00:17:38,330 --> 00:17:42,917
+Alright, I need to put points into... ...uh, prayer, right?
+
+265
+00:17:51,270 --> 00:17:52,975
+It's funny to put points into Ferrera.
+
+266
+00:17:58,510 --> 00:18:00,496
+It's good though, and actually I liked that move.
+
+267
+00:18:01,960 --> 00:18:04,276
+They're not even using it yet because it drains mana like crazy.
+
+268
+00:18:04,880 --> 00:18:05,744
+And I want to do Sacrifice.
+
+269
+00:18:07,210 --> 00:18:08,953
+I guess at this stage it doesn't matter.
+
+270
+00:18:18,230 --> 00:18:19,244
+Yeah, but look at that.
+
+271
+00:18:19,630 --> 00:18:20,315
+That shit's gone.
+
+272
+00:18:22,350 --> 00:18:23,373
+I guess I only use it when I need it.
+
+273
+00:18:25,300 --> 00:18:29,395
+The reason why you do that and you do meditation so it doesn't cost mana to do prayer.
+
+274
+00:18:30,820 --> 00:18:32,822
+You actually gain mana with meditation.
+
+275
+00:18:40,330 --> 00:18:41,513
+Alright, Darkwood time.
+
+276
+00:18:48,610 --> 00:18:49,596
+This versus Chrono Trigger.
+
+277
+00:18:50,260 --> 00:18:53,345
+Ah, well you're gonna have to find out in like a couple weeks.
+
+278
+00:18:56,270 --> 00:18:58,494
+Dude, I tested the top 300 website today thing.
+
+279
+00:19:01,500 --> 00:19:02,625
+Dude, it's a program.
+
+280
+00:19:03,890 --> 00:19:06,029
+That is like a program web page thing.
+
+281
+00:19:06,150 --> 00:19:06,651
+It's awesome.
+
+282
+00:19:13,280 --> 00:19:14,626
+It actually might even be sooner than that.
+
+283
+00:19:15,530 --> 00:19:17,255
+But I want to do it on a Saturday night.
+
+284
+00:19:19,100 --> 00:19:21,727
+That's not a Wednesday at 1 p.m. stream.
+
+285
+00:19:22,670 --> 00:19:26,023
+That's a Saturday at- that's a- that's like 5 o'clock Saturday night.
+
+286
+00:19:27,870 --> 00:19:30,352
+which would be somewhere like seven or eight Eastern.
+
+287
+00:19:38,180 --> 00:19:39,723
+That's a primetime stream, not tomorrow.
+
+288
+00:19:47,160 --> 00:19:48,049
+Alright, alright, alright.
+
+289
+00:19:49,140 --> 00:19:49,941
+I'm running too slow.
+
+290
+00:20:02,960 --> 00:20:03,839
+Do we get another raid?
+
+291
+00:20:03,880 --> 00:20:04,820
+Dude, these are...
+
+292
+00:20:04,840 --> 00:20:05,369
+Okay, this...
+
+293
+00:20:06,020 --> 00:20:06,904
+I'll give you a streamer tip.
+
+294
+00:20:08,510 --> 00:20:09,202
+If you want...
+
+295
+00:20:09,630 --> 00:20:10,838
+This is actually streamer advice.
+
+296
+00:20:12,570 --> 00:20:20,626
+stream until everybody else stops streaming you know what I'm saying like if people come in with the raids like if you're still going
+
+297
+00:20:22,650 --> 00:20:24,736
+Then you're just like, oh shit, like you're still going.
+
+298
+00:20:29,470 --> 00:20:31,000
+Be the last one standing.
+
+299
+00:20:31,040 --> 00:20:31,743
+Yeah, that's funny.
+
+300
+00:20:33,430 --> 00:20:38,200
+I mean, it makes sense because if I was looking at the people that raid, the list's like, oh man, dude, it's like 1 a.m.
+
+301
+00:20:38,260 --> 00:20:39,533
+It's fucking late as fuck.
+
+302
+00:20:40,240 --> 00:20:40,888
+Who's still up?
+
+303
+00:20:41,820 --> 00:20:42,959
+Oh, okay, yeah, you're still up.
+
+304
+00:20:43,020 --> 00:20:43,562
+You're still going.
+
+305
+00:20:46,030 --> 00:20:47,370
+Did I miss the Darkwood?
+
+306
+00:20:47,370 --> 00:20:47,870
+No, I didn't.
+
+307
+00:20:50,270 --> 00:20:51,600
+But that was... Who just came in with a raid?
+
+308
+00:20:51,600 --> 00:20:51,880
+Let me see.
+
+309
+00:20:51,880 --> 00:20:53,404
+I don't want to miss your name.
+
+310
+00:20:59,840 --> 00:21:01,205
+That was Seneca TTV.
+
+311
+00:21:02,690 --> 00:21:03,251
+Thanks for the raid.
+
+312
+00:21:08,480 --> 00:21:09,601
+Poke would get all the raids.
+
+313
+00:21:17,450 --> 00:21:18,078
+Alright.
+
+314
+00:21:18,280 --> 00:21:19,575
+How have I not found this?
+
+315
+00:21:19,960 --> 00:21:20,620
+It's on the edge.
+
+316
+00:21:20,620 --> 00:21:21,898
+You go down the underground passage.
+
+317
+00:21:22,060 --> 00:21:22,818
+I know this game.
+
+318
+00:21:22,920 --> 00:21:23,621
+It's my favorite.
+
+319
+00:21:27,650 --> 00:21:28,711
+Did I miss it when I was talking?
+
+320
+00:21:35,800 --> 00:21:37,853
+Can it only be against a certain edge?
+
+321
+00:21:39,000 --> 00:21:39,781
+Or am I making that up?
+
+322
+00:21:46,570 --> 00:21:50,114
+I'm gonna be so mad if it's literally right here It's gonna be right here
+
+323
+00:21:56,140 --> 00:21:57,587
+Dude, I've seen the whole map.
+
+324
+00:22:00,160 --> 00:22:02,243
+Have I seen everything and just didn't touch it?
+
+325
+00:22:12,160 --> 00:22:13,745
+Wait, do I have my misremembering this?
+
+326
+00:22:15,550 --> 00:22:17,257
+Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait.
+
+327
+00:22:17,860 --> 00:22:18,585
+It's been a long time.
+
+328
+00:22:20,760 --> 00:22:22,770
+Uh-huh, uh-huh, okay, okay, okay, yeah.
+
+329
+00:22:24,860 --> 00:22:25,744
+Yeah, I got that wrong.
+
+330
+00:22:26,970 --> 00:22:30,460
+Alright, now we're looking for Darkwood.
+
+331
+00:22:30,580 --> 00:22:31,341
+It's been a while.
+
+332
+00:22:37,330 --> 00:22:38,124
+Did I level up during that?
+
+333
+00:22:38,430 --> 00:22:38,910
+I did.
+
+334
+00:22:38,910 --> 00:22:40,256
+Alright, don't run around too much.
+
+335
+00:22:41,300 --> 00:22:42,260
+Oh my god, I'm gonna lose!
+
+336
+00:22:42,260 --> 00:22:44,523
+I'm not cut out for this.
+
+337
+00:22:51,070 --> 00:22:52,480
+Okay, this is supposed to be a chill stream.
+
+338
+00:22:52,520 --> 00:22:54,390
+People are going to be falling asleep to this.
+
+339
+00:22:54,430 --> 00:22:55,312
+I can't be screaming.
+
+340
+00:23:02,810 --> 00:23:06,085
+Dude, sometimes you turn the corner and there's five skeleton bowmen.
+
+341
+00:23:07,190 --> 00:23:08,152
+And you're just dead.
+
+342
+00:23:11,200 --> 00:23:12,036
+You woke me up, dude.
+
+343
+00:23:12,260 --> 00:23:13,360
+I know, that's what I'm saying.
+
+344
+00:23:13,380 --> 00:23:20,532
+Alright, well that was kind of scary.
+
+345
+00:23:24,980 --> 00:23:25,483
+Give me that ring.
+
+346
+00:23:28,260 --> 00:23:28,979
+Yeah, sure.
+
+347
+00:23:29,000 --> 00:23:30,202
+I'll take some free strength.
+
+348
+00:23:36,410 --> 00:23:37,412
+These always sell for a lot.
+
+349
+00:23:45,010 --> 00:23:45,510
+Good luck, dude.
+
+350
+00:23:45,570 --> 00:23:46,189
+This is the run.
+
+351
+00:23:46,230 --> 00:23:49,754
+It might not be.
+
+352
+00:23:55,700 --> 00:23:56,502
+Yeah, these guys are awful.
+
+353
+00:24:02,800 --> 00:24:03,621
+It's dropping a lot of money.
+
+354
+00:24:09,410 --> 00:24:11,778
+Ah!
+
+355
+00:24:15,390 --> 00:24:16,302
+Please don't fuck this up.
+
+356
+00:24:16,850 --> 00:24:18,180
+I'm beating Andariel tonight.
+
+357
+00:24:18,200 --> 00:24:20,545
+That's like the end of the stream ending credits.
+
+358
+00:24:26,800 --> 00:24:29,828
+If I don't beat Endario on hardcore with this...
+
+359
+00:24:30,590 --> 00:24:32,338
+I'm doing a prayer build, guys.
+
+360
+00:24:34,770 --> 00:24:37,982
+man we all those d2 heads in here we all chuckled at that
+
+361
+00:24:40,030 --> 00:24:41,196
+We all laughed at that.
+
+362
+00:24:42,120 --> 00:24:46,966
+You can laugh with us, even if you don't get it, but you can laugh with us so you can be involved in the crew, you know?
+
+363
+00:25:00,570 --> 00:25:01,975
+Yeah, it was funny.
+
+364
+00:25:05,790 --> 00:25:07,120
+Playing it on controller is good though.
+
+365
+00:25:08,350 --> 00:25:13,349
+One thing, I get Diablo fatigue syndrome, where you just click click click click click click click click click click click click click click click click.
+
+366
+00:25:13,530 --> 00:25:14,492
+It just kind of drives me insane.
+
+367
+00:25:17,440 --> 00:25:20,399
+Almost two decades ago, I wanted controller support for Diablo II.
+
+368
+00:25:20,520 --> 00:25:25,888
+I just want to play with controller with everything.
+
+369
+00:25:26,870 --> 00:25:27,873
+It's crazy how that's evolved.
+
+370
+00:25:30,560 --> 00:25:32,153
+I was keyboard and mouse only.
+
+371
+00:25:33,080 --> 00:25:34,999
+And get that controller out of my hands, but...
+
+372
+00:25:35,100 --> 00:25:37,433
+in the last five to ten years.
+
+373
+00:25:38,680 --> 00:25:40,480
+I really appreciate controller support, I do.
+
+374
+00:25:40,520 --> 00:25:45,772
+Alright, let's just get out of here.
+
+375
+00:25:49,060 --> 00:25:52,366
+It's not about just resting your arms down kind of by your sides and having it in your lap.
+
+376
+00:25:54,870 --> 00:25:58,404
+Especially for a high action per minute experience like a Diablo.
+
+377
+00:26:00,050 --> 00:26:01,195
+Where clicking to move is...
+
+378
+00:26:02,560 --> 00:26:03,840
+I could never play League of Legends.
+
+379
+00:26:03,860 --> 00:26:04,889
+You guys are kidding me.
+
+380
+00:26:06,240 --> 00:26:06,820
+Okay, hold on.
+
+381
+00:26:06,820 --> 00:26:07,320
+Be careful.
+
+382
+00:26:10,730 --> 00:26:15,700
+Okay, my Bing wallpaper just changed and it looked like my monitors were on fire.
+
+383
+00:26:20,290 --> 00:26:21,501
+It's some desert picture...
+
+384
+00:26:22,530 --> 00:26:24,796
+I don't know, it just looks like it's... my monitors look like they're on fire.
+
+385
+00:26:30,290 --> 00:26:31,148
+Did you use Bing?
+
+386
+00:26:31,250 --> 00:26:32,725
+No, I use Bing wallpaper.
+
+387
+00:26:33,230 --> 00:26:33,730
+It's different.
+
+388
+00:26:36,960 --> 00:26:38,520
+I don't use Bing the search engine.
+
+389
+00:26:38,540 --> 00:26:39,942
+I use Bing the wallpaper.
+
+390
+00:26:46,010 --> 00:26:48,278
+And you can go ahead and talk your shit if you want.
+
+391
+00:26:48,740 --> 00:26:49,247
+Go get it.
+
+392
+00:26:50,140 --> 00:26:55,348
+And then realize that now for the rest of the time that you use your computer...
+
+393
+00:26:56,570 --> 00:27:05,579
+the stress of picking the correct background it changes every day and you can click on it and it'll tell you about it
+
+394
+00:27:06,200 --> 00:27:14,335
+who the photographer was, where it is, what they, you know, a little snippet of the information of what the town it is or whatever.
+
+395
+00:27:17,120 --> 00:27:24,790
+a little it's cool alright I gotta pay attention this is a scary room
+
+396
+00:27:36,420 --> 00:27:37,669
+Isn't that called Bing backgrounds?
+
+397
+00:27:37,810 --> 00:27:38,836
+Is it Bing wallpaper?
+
+398
+00:27:41,230 --> 00:27:42,917
+Unless... No, I didn't...
+
+399
+00:27:43,600 --> 00:27:45,071
+I think it came with my computer.
+
+400
+00:27:46,180 --> 00:27:49,308
+And it was one of those things where I scrolled over and I was like, get this shit out of here.
+
+401
+00:27:50,330 --> 00:27:54,658
+And then my wallpaper changed to some lagoon in South America.
+
+402
+00:27:55,940 --> 00:27:56,954
+I was like, wait a minute, what is this?
+
+403
+00:27:57,400 --> 00:27:58,599
+And it said, learn more about this.
+
+404
+00:27:58,660 --> 00:27:59,867
+And I was like, wait, what lagoon is this?
+
+405
+00:28:00,470 --> 00:28:02,541
+South America, this is kind of interesting.
+
+406
+00:28:04,230 --> 00:28:05,373
+It was a beautiful photograph, too.
+
+407
+00:28:07,640 --> 00:28:12,110
+And now, every day, I get... Oh, here's a picture from NASA.
+
+408
+00:28:12,210 --> 00:28:12,832
+It's a...
+
+409
+00:28:15,140 --> 00:28:16,288
+The Milky Way Galaxy!
+
+410
+00:28:16,530 --> 00:28:17,568
+And I go, dude, that's cool.
+
+411
+00:28:17,670 --> 00:28:18,428
+That's where we are.
+
+412
+00:28:18,490 --> 00:28:19,252
+Let me learn about that.
+
+413
+00:28:26,570 --> 00:28:28,319
+This is way longer than I remember it being.
+
+414
+00:28:30,590 --> 00:28:33,056
+Why is this like the Mario N64 staircase?
+
+415
+00:28:34,500 --> 00:28:35,927
+Am I crazy or was it ever this big?
+
+416
+00:28:36,410 --> 00:28:36,910
+Okay, there it is.
+
+417
+00:28:37,150 --> 00:28:38,105
+Alright, this is important.
+
+418
+00:28:38,430 --> 00:28:39,175
+Be careful here.
+
+419
+00:28:41,170 --> 00:28:44,138
+Tons of us hardcore players have been known to die at this exact spot.
+
+420
+00:28:45,100 --> 00:28:49,489
+This is where the big crazy... What is it?
+
+421
+00:28:49,870 --> 00:28:50,370
+Oh.
+
+422
+00:28:51,750 --> 00:28:52,110
+There we go.
+
+423
+00:28:52,110 --> 00:28:52,610
+Yeah.
+
+424
+00:28:52,740 --> 00:28:53,923
+All of that would do strength as well.
+
+425
+00:28:56,190 --> 00:28:56,892
+And we'll go in prayer.
+
+426
+00:29:00,740 --> 00:29:05,086
+Uh, this is where a very scary elite is, and he's right next to the tree I need to get to, and...
+
+427
+00:29:07,750 --> 00:29:08,381
+Do I still have...
+
+428
+00:29:08,910 --> 00:29:09,410
+Okay.
+
+429
+00:29:09,990 --> 00:29:13,455
+What is a... What is a... Do I still have points to put in?
+
+430
+00:29:17,120 --> 00:29:19,563
+Why is it doing the... you have points to put in thing?
+
+431
+00:29:24,910 --> 00:29:25,890
+See the middle of the screen down there?
+
+432
+00:29:25,890 --> 00:29:27,514
+Usually that means that... Do I have one more point?
+
+433
+00:29:30,400 --> 00:29:31,200
+Alright, this is important.
+
+434
+00:29:31,200 --> 00:29:31,860
+I can't mess it up.
+
+435
+00:29:31,860 --> 00:29:33,287
+This is the... Dude, yup.
+
+436
+00:29:35,980 --> 00:29:41,048
+Alright, this is either really annoying to people that play this or really charming and I don't know which one it is yet.
+
+437
+00:29:42,610 --> 00:29:45,845
+Because reacting to like a chip gem, I feel like it's like, bro, come on, just play the game.
+
+438
+00:29:47,010 --> 00:29:47,510
+Ow.
+
+439
+00:29:53,240 --> 00:29:53,840
+is right there.
+
+440
+00:30:08,170 --> 00:30:09,354
+Isn't the tree right there usually?
+
+441
+00:30:13,790 --> 00:30:15,428
+I am curious about the stash tab stuff, though.
+
+442
+00:30:15,590 --> 00:30:17,240
+It's kind of cool.
+
+443
+00:30:17,240 --> 00:30:17,827
+Oh, no, you're not.
+
+444
+00:30:18,050 --> 00:30:18,550
+Yes, you are.
+
+445
+00:30:31,030 --> 00:30:31,530
+Uh, pick it up.
+
+446
+00:30:33,480 --> 00:30:35,166
+Please just find Tyrael's might already.
+
+447
+00:30:36,490 --> 00:30:36,990
+Just wait.
+
+448
+00:30:38,620 --> 00:30:43,607
+Just wait till we get to the point where I'm doing Mephisto runs on Nightmare
+
+449
+00:30:45,470 --> 00:30:54,867
+and I'm all I'm trying to get playing the Diablo II slot machine I used to come home from school
+
+450
+00:30:56,430 --> 00:31:02,957
+and I would do Mephisto runs with my sorceress for... until I went to sleep.
+
+451
+00:31:06,080 --> 00:31:10,750
+On Nightmare specifically, because I couldn't beat it on... My character wasn't strong enough to do it on Hell.
+
+452
+00:31:15,800 --> 00:31:16,714
+So Nightmare was...
+
+453
+00:31:17,080 --> 00:31:22,556
+Okay, Nightmare is a great in-between because it makes you feel like you're getting cool items, but you're not getting the actual elite uniques.
+
+454
+00:31:23,880 --> 00:31:25,170
+but it's still kind of hard.
+
+455
+00:31:25,230 --> 00:31:28,233
+Alright, I'm not fucking around with this.
+
+456
+00:31:34,020 --> 00:31:35,120
+Alright, I'm progressing here.
+
+457
+00:31:35,120 --> 00:31:36,396
+This is, what, Tamu Highlands?
+
+458
+00:31:36,760 --> 00:31:37,480
+No, Black Marsh.
+
+459
+00:31:37,480 --> 00:31:39,166
+Alright, I don't want to go this far yet.
+
+460
+00:31:42,740 --> 00:31:44,509
+Excited to see where this ranks on the ranking system.
+
+461
+00:31:44,650 --> 00:31:46,257
+It's top five.
+
+462
+00:31:47,080 --> 00:31:47,921
+That's guaranteed, I think.
+
+463
+00:31:56,390 --> 00:31:57,392
+I don't want to die.
+
+464
+00:32:01,040 --> 00:32:02,239
+Usually I run right into the tree.
+
+465
+00:32:02,320 --> 00:32:02,986
+Am I just crazy?
+
+466
+00:32:04,520 --> 00:32:05,209
+I gotta go back down.
+
+467
+00:32:06,060 --> 00:32:07,350
+This isn't right here, it's right here.
+
+468
+00:32:07,390 --> 00:32:09,414
+Did I just not see it?
+
+469
+00:32:13,080 --> 00:32:14,686
+What about D2 makes it a top five?
+
+470
+00:32:15,810 --> 00:32:21,418
+It's one of the reasons why I love this game, and why I love ARPGs, and we've lost our way.
+
+471
+00:32:23,000 --> 00:32:25,505
+Oh god, hold on, I'll tell you a fucking sob story in a minute.
+
+472
+00:32:32,880 --> 00:32:33,480
+Alright, you do it.
+
+473
+00:32:33,480 --> 00:32:33,980
+You kill it.
+
+474
+00:32:42,400 --> 00:32:42,900
+Ooh.
+
+475
+00:32:46,980 --> 00:32:48,506
+So, uh, hold on.
+
+476
+00:32:49,630 --> 00:32:50,580
+I know, it's a habit.
+
+477
+00:32:51,570 --> 00:32:55,458
+Um, so Diablo, and ARPGs in general, one of the things I like the most
+
+478
+00:32:56,520 --> 00:33:01,209
+is having generations of characters.
+
+479
+00:33:01,870 --> 00:33:02,734
+And this is what I mean by that.
+
+480
+00:33:04,040 --> 00:33:06,548
+If something drops in the game, that's a big club.
+
+481
+00:33:07,130 --> 00:33:12,046
+The big club from, you know, Johnny's tooth drops.
+
+482
+00:33:13,150 --> 00:33:19,558
+I'm not going to use that on my Paladin, but it makes me want to have another character that will eventually use it.
+
+483
+00:33:20,820 --> 00:33:22,192
+even if it's not that good.
+
+484
+00:33:23,120 --> 00:33:27,777
+And what it does is it creates this generation that you create of multiple characters
+
+485
+00:33:28,460 --> 00:33:30,664
+that kind of follow each other in a row.
+
+486
+00:33:33,390 --> 00:33:40,539
+I think ARPGs, and now some still do this very well, but I think like a lot of the big, big popular ones besides maybe PoE does this pretty well still too.
+
+487
+00:33:41,660 --> 00:33:42,187
+Um, but...
+
+488
+00:33:43,100 --> 00:33:44,489
+I actually hate smart loot.
+
+489
+00:33:44,710 --> 00:33:46,620
+I think smart loot has destroyed all video games.
+
+490
+00:33:48,690 --> 00:33:57,659
+And I think the need to have smart loot and the need to have... Loot in general has become just kind of...
+
+491
+00:33:58,780 --> 00:34:06,168
+randomness is the only thing that matters and that's like what I think a lot of developers think that's what I care about I don't really care about randomness
+
+492
+00:34:07,690 --> 00:34:13,366
+or having like a 5% chance to roll something good on me like reforging something.
+
+493
+00:34:14,770 --> 00:34:17,525
+I like collecting stuff and giving it to my fucking grandkids.
+
+494
+00:34:18,410 --> 00:34:18,911
+End the game.
+
+495
+00:34:22,120 --> 00:34:30,189
+I like getting a really shittily rolled bone snap, so my level 3 Barbarian at his birthday party, when he turns fucking 6,
+
+496
+00:34:31,530 --> 00:34:34,287
+can pick it up and go, wow, where's this bone snap?
+
+497
+00:34:34,750 --> 00:34:35,250
+That's right.
+
+498
+00:34:35,770 --> 00:34:36,422
+That's right, Junior.
+
+499
+00:34:36,890 --> 00:34:38,181
+I got you a fucking bone snap.
+
+500
+00:34:39,350 --> 00:34:43,099
+And you play with it, and it's fun, and it has, like, different unique little abilities on it.
+
+501
+00:34:43,580 --> 00:34:44,080
+And guess what?
+
+502
+00:34:45,380 --> 00:34:46,316
+You might put it back.
+
+503
+00:34:46,560 --> 00:34:47,088
+Guess what?
+
+504
+00:34:47,960 --> 00:34:56,209
+John the Barbarian, whatever your name is, when you're done with that, you might put it in your stash for when another barbarian comes through.
+
+505
+00:34:57,470 --> 00:34:58,059
+And guess what?
+
+506
+00:34:58,810 --> 00:35:01,840
+Your father gave you that, and now your kid's going to get that too.
+
+507
+00:35:01,900 --> 00:35:03,888
+He's going to get his own birthday bone snap.
+
+508
+00:35:06,980 --> 00:35:08,593
+or maybe you trade it to somebody.
+
+509
+00:35:09,440 --> 00:35:10,699
+Somebody could need a bone snap.
+
+510
+00:35:10,740 --> 00:35:11,873
+Dude, I need a bone snap.
+
+511
+00:35:12,480 --> 00:35:13,372
+My character sucks.
+
+512
+00:35:14,000 --> 00:35:14,500
+Come over here.
+
+513
+00:35:15,250 --> 00:35:16,363
+I've had this for 10 years.
+
+514
+00:35:17,010 --> 00:35:18,323
+My father gave me this bone snap.
+
+515
+00:35:18,990 --> 00:35:19,874
+I'm going to give it to you now.
+
+516
+00:35:21,140 --> 00:35:22,410
+But you got to give me a Stone of Jordan.
+
+517
+00:35:23,580 --> 00:35:28,365
+And that's how you scam a kid and you get fucking money for doing like nothing on Diablo.
+
+518
+00:35:32,470 --> 00:35:32,970
+Anyways.
+
+519
+00:35:40,720 --> 00:35:41,805
+That's how I feel about ARPGs.
+
+520
+00:35:43,050 --> 00:35:44,441
+I like collecting things.
+
+521
+00:35:45,490 --> 00:35:47,036
+Wait, I gotta use that shit.
+
+522
+00:35:50,270 --> 00:35:53,817
+I like having multiple characters that are very distinct from each other.
+
+523
+00:35:55,060 --> 00:35:58,487
+I don't like making a barbarian that's just every single barbarian ever.
+
+524
+00:36:00,170 --> 00:36:07,095
+I don't want to play as my barbarian and just get stuff catered directly to my barbarian and only my barbarian.
+
+525
+00:36:13,480 --> 00:36:13,980
+I hate it.
+
+526
+00:36:15,700 --> 00:36:16,356
+Play Grim Dawn.
+
+527
+00:36:16,540 --> 00:36:22,528
+And look, like I said, I know that other ARPGs do this, but...
+
+528
+00:36:24,170 --> 00:36:29,298
+There's something about Diablo II in particular that feels like it did it the best.
+
+529
+00:36:30,440 --> 00:36:35,008
+And everybody else seems to try to do it somewhat differently, and it's like, bro, no!
+
+530
+00:36:35,830 --> 00:36:37,782
+Just do the Diablo II formula!
+
+531
+00:36:39,130 --> 00:36:40,589
+You don't need to reinvent the wheel.
+
+532
+00:36:40,670 --> 00:36:42,098
+The Dorito already exists.
+
+533
+00:36:42,360 --> 00:36:43,806
+We don't need to reinvent the Dorito.
+
+534
+00:36:47,200 --> 00:36:49,536
+I want the Diablo II loot system.
+
+535
+00:36:50,120 --> 00:36:52,402
+I don't want a bunch of other weird bullshit.
+
+536
+00:37:04,030 --> 00:37:05,594
+Okay, let's check out the new system.
+
+537
+00:37:07,580 --> 00:37:08,998
+You've never had a Doritos Locos Taco?
+
+538
+00:37:09,180 --> 00:37:12,145
+That's my favorite item at Taco Bell besides the cheese aguerrita crunch.
+
+539
+00:37:15,030 --> 00:37:15,653
+Do you even know me?
+
+540
+00:37:19,050 --> 00:37:22,596
+Fuck, okay, getting used to the controller is kind of... Like, I think I'm just gonna click on this
+
+541
+00:37:24,680 --> 00:37:27,580
+Okay, it weirdly freezes for a second when you change to mouse.
+
+542
+00:37:27,580 --> 00:37:28,102
+I don't like that.
+
+543
+00:37:30,190 --> 00:37:30,976
+Dude, look at that.
+
+544
+00:37:32,750 --> 00:37:33,130
+Cool.
+
+545
+00:37:33,130 --> 00:37:33,851
+How many can it stack?
+
+546
+00:37:41,060 --> 00:37:42,670
+Dude, we're already getting rejuvenation potions.
+
+547
+00:37:42,690 --> 00:37:44,189
+Like, kind of... Like, crazy.
+
+548
+00:37:44,270 --> 00:37:44,770
+Alright.
+
+549
+00:37:45,590 --> 00:37:45,930
+I'm good.
+
+550
+00:37:45,930 --> 00:37:47,012
+Uh...
+
+551
+00:37:50,820 --> 00:37:51,542
+Let me go get the scroll.
+
+552
+00:37:58,720 --> 00:38:07,067
+But even stuff like this, you'll find, I think a lot of ARPGs nowadays are the everything is garbage, pick up a bunch of shit and throw it in the trash.
+
+553
+00:38:10,630 --> 00:38:12,541
+I'm a ARPG environmentalist.
+
+554
+00:38:14,010 --> 00:38:17,579
+I want to repurpose the things that I get and give it to other people.
+
+555
+00:38:17,820 --> 00:38:19,571
+I am a ARPG item recyclist.
+
+556
+00:38:20,960 --> 00:38:28,879
+I don't like this whole, just, like, 5,000 things, like, sell everything and fucking sell, I don't even, I'm not even gonna look at the item.
+
+557
+00:38:29,420 --> 00:38:31,321
+I'm not even going to look at the item cell at all.
+
+558
+00:38:42,930 --> 00:38:43,512
+Diablo 4.
+
+559
+00:38:45,880 --> 00:38:50,318
+or Diablo 3, because they turned items into little fucking cubes.
+
+560
+00:38:50,820 --> 00:38:54,120
+I don't get the cube item shit out of every video game.
+
+561
+00:38:54,160 --> 00:38:54,768
+Stop doing it.
+
+562
+00:38:54,890 --> 00:38:55,618
+I demand it.
+
+563
+00:38:56,730 --> 00:38:57,353
+I demand it.
+
+564
+00:39:00,550 --> 00:39:09,969
+two square pixels for an item and bone snap is two pixels big and your hat is two pixels big and you're
+
+565
+00:39:10,430 --> 00:39:11,368
+Get that shit out of here.
+
+566
+00:39:11,490 --> 00:39:12,292
+I demand it.
+
+567
+00:39:15,540 --> 00:39:16,509
+Alright, I didn't touch the tree.
+
+568
+00:39:16,570 --> 00:39:17,070
+Whoops.
+
+569
+00:39:21,020 --> 00:39:23,160
+Talk about taking all character away from something.
+
+570
+00:39:23,200 --> 00:39:26,839
+It's just, oh, I'll just make it the same size and the same fucking everything.
+
+571
+00:39:27,120 --> 00:39:27,791
+Everything's the same.
+
+572
+00:39:28,380 --> 00:39:30,550
+Plus 10% fucking critical strike damage.
+
+573
+00:39:30,590 --> 00:39:32,257
+Who gives a fuck about anything?
+
+574
+00:39:33,120 --> 00:39:33,736
+Did I already pick it up?
+
+575
+00:39:33,880 --> 00:39:34,459
+Oh, I got it already.
+
+576
+00:39:34,480 --> 00:39:34,980
+Hooray.
+
+577
+00:39:40,530 --> 00:39:43,519
+D4 and D3 are better than D2 in every measurable way.
+
+578
+00:39:47,090 --> 00:39:47,590
+Hmm.
+
+579
+00:39:56,440 --> 00:40:00,225
+I'm not going to fight you on that because... what's the point?
+
+580
+00:40:03,790 --> 00:40:04,576
+Is you feel that way?
+
+581
+00:40:06,510 --> 00:40:07,021
+Diablo 3.
+
+582
+00:40:07,430 --> 00:40:08,080
+I just think that you took...
+
+583
+00:40:08,100 --> 00:40:10,260
+Okay, here's... No, you know what?
+
+584
+00:40:10,280 --> 00:40:10,560
+I'm taking...
+
+585
+00:40:10,560 --> 00:40:11,459
+The gloves are off, buddy.
+
+586
+00:40:11,500 --> 00:40:12,000
+Let's go.
+
+587
+00:40:13,320 --> 00:40:16,088
+There was a system in place in Diablo 1 and Diablo II.
+
+588
+00:40:16,830 --> 00:40:17,714
+It was Unique's.
+
+589
+00:40:18,800 --> 00:40:24,218
+Somewhere down the road we decided that wasn't fucking good enough, and there had to be Legendaries.
+
+590
+00:40:24,940 --> 00:40:26,745
+Legendaries replaced Uniques in D3,
+
+591
+00:40:28,630 --> 00:40:30,920
+gag-inducing, horrific fucking decision.
+
+592
+00:40:30,940 --> 00:40:32,451
+Worst decision of any video game ever.
+
+593
+00:40:33,600 --> 00:40:36,788
+They got rid of Uniques and they replaced it with this new thing called Legendaries.
+
+594
+00:40:37,470 --> 00:40:40,957
+Diablo 4 then took the Legendary system
+
+595
+00:40:42,600 --> 00:40:47,778
+and had like 10 or 20 uniques in the whole game, they're like, we're bringing uniques back, dude!
+
+596
+00:40:48,240 --> 00:40:49,167
+There's 12 of them!
+
+597
+00:40:50,720 --> 00:40:56,169
+Are you sure you don't want to re-roll- fucking roll a bunch of dice on your- this legendary aspect power?
+
+598
+00:40:56,610 --> 00:40:59,397
+And now you have a compendium of legendary aspect powers.
+
+599
+00:41:00,640 --> 00:41:02,053
+Just do unique items.
+
+600
+00:41:02,860 --> 00:41:06,708
+There should be 500 fucking unique items in Diablo 4, not 10.
+
+601
+00:41:07,950 --> 00:41:09,698
+Now, the game's been out for like two years.
+
+602
+00:41:10,260 --> 00:41:11,419
+The game's been out for a long time.
+
+603
+00:41:11,480 --> 00:41:13,334
+Yeah, there's like a hundred uniques in the game now.
+
+604
+00:41:14,140 --> 00:41:16,211
+But let me tell you, as somebody that played a lot of Diablo 4...
+
+605
+00:41:17,760 --> 00:41:24,369
+Watching one item drop that's gold letters on the ground, that's unique, over and fucking over again,
+
+606
+00:41:24,970 --> 00:41:29,059
+Every item in Diablo 4 that was unique that dropped was Saigon's boots.
+
+607
+00:41:29,760 --> 00:41:31,452
+Over and over and over again.
+
+608
+00:41:32,580 --> 00:41:39,598
+only getting Saigon's Boots, forever, every single time you play, every fucking single time,
+
+609
+00:41:40,360 --> 00:41:41,346
+is not fun.
+
+610
+00:41:42,090 --> 00:41:43,112
+It's not fun at all.
+
+611
+00:41:46,320 --> 00:41:51,677
+And I know the point of Diablo 4 was to not really care that much about the uniques, but then there were like super uniques.
+
+612
+00:41:52,540 --> 00:41:57,030
+There's super-duper unique versions of the uniques, and you want those, though.
+
+613
+00:41:57,070 --> 00:41:57,876
+Those are the good ones.
+
+614
+00:41:59,650 --> 00:42:09,160
+Oh, and by the way, take this fucking super duper unique, bring it to the blacksmith and have him turn it into a super duper duper duper unique by spending materials to upgrade the super duper duper duper unique into a super duper
+
+615
+00:42:09,160 --> 00:42:10,464
+duper duper duper duper duper unique.
+
+616
+00:42:12,390 --> 00:42:13,981
+What have we done as a fucking culture?
+
+617
+00:42:15,370 --> 00:42:16,292
+Oh, I'm getting angry.
+
+618
+00:42:26,030 --> 00:42:29,136
+Hey, that Ondario fight in D4, though?
+
+619
+00:42:30,840 --> 00:42:32,999
+Damn, that was, that was a wow moment for me.
+
+620
+00:42:33,100 --> 00:42:33,707
+I actually loved it.
+
+621
+00:42:34,920 --> 00:42:36,234
+Good, good, good, very good.
+
+622
+00:42:36,840 --> 00:42:37,340
+Loved it.
+
+623
+00:42:38,580 --> 00:42:39,621
+Genuinely really loved it.
+
+624
+00:42:46,130 --> 00:42:47,312
+Best part of that whole game by far.
+
+625
+00:42:52,960 --> 00:42:53,833
+Anyways, what was your question?
+
+626
+00:42:54,340 --> 00:42:55,363
+You had a question about something.
+
+627
+00:43:00,680 --> 00:43:06,735
+And yeah, I can come back to D2 and be the boomer remember member berries guy.
+
+628
+00:43:08,880 --> 00:43:14,588
+but they took the randomness factor and everything has to be upgraded 5,000 times.
+
+629
+00:43:15,890 --> 00:43:16,764
+And they just ran with it.
+
+630
+00:43:17,130 --> 00:43:19,800
+And I just don't, I don't want to run fucking hell tides, dude.
+
+631
+00:43:19,800 --> 00:43:21,362
+I want a generation of grandchildren.
+
+632
+00:43:28,070 --> 00:43:29,146
+Is that person even still here?
+
+633
+00:43:29,450 --> 00:43:31,680
+They probably left when I said, take the gloves off.
+
+634
+00:43:31,680 --> 00:43:32,981
+They were like, fuck this guy, I'm out of here.
+
+635
+00:43:40,390 --> 00:43:44,400
+Okay, that person probably heard me say that Diablo II is better, and he was like, well, this guy's dumb and left.
+
+636
+00:43:44,600 --> 00:43:46,305
+And then I just yelled at a wall for five minutes.
+
+637
+00:43:48,190 --> 00:43:49,054
+Why won't you play PoE 2?
+
+638
+00:43:50,120 --> 00:43:58,088
+I have a problem with PoE 2, here's my problem with PoE 2, the game's awesome, but it crashes my fucking computer every time I try to play it!
+
+639
+00:43:59,850 --> 00:44:01,342
+It crashes by computer!
+
+640
+00:44:02,250 --> 00:44:05,534
+The game is so fun and so interesting, but I fucking can't play it.
+
+641
+00:44:11,140 --> 00:44:14,971
+The last big druid patch that they did, my game would hard crash every 10 to 20 minutes.
+
+642
+00:44:18,380 --> 00:44:21,206
+And it just kind of got tiring, so I was like, I'll pick this up when it's done.
+
+643
+00:44:23,090 --> 00:44:24,920
+The game's actually really fun, though.
+
+644
+00:44:24,960 --> 00:44:25,663
+I really enjoy it.
+
+645
+00:44:29,280 --> 00:44:30,166
+I want to play PoE 2.
+
+646
+00:44:30,710 --> 00:44:31,576
+It's fucking great.
+
+647
+00:44:32,280 --> 00:44:33,302
+At least what I played of it.
+
+648
+00:44:37,650 --> 00:44:39,510
+It has a conflict with Bing wallpaper, dude.
+
+649
+00:44:39,550 --> 00:44:43,759
+That's why... Oh, you think I'm not getting rid of Bing wallpaper, if that's what you're asking.
+
+650
+00:44:49,030 --> 00:44:49,490
+Alright, alright.
+
+651
+00:44:49,490 --> 00:44:49,850
+Let me play.
+
+652
+00:44:49,850 --> 00:44:50,350
+Let me play.
+
+653
+00:44:53,030 --> 00:45:01,210
+Dude, if you told me that a game had a conflict with Bing Wallpaper and it was documented on like the PC gaming wiki website thing to help people, I wouldn't uninstall it.
+
+654
+00:45:01,210 --> 00:45:01,913
+I would uninstall the game.
+
+655
+00:45:06,210 --> 00:45:08,281
+Okay, so now...
+
+656
+00:45:10,090 --> 00:45:11,045
+Here we go, we got that.
+
+657
+00:45:11,390 --> 00:45:13,215
+Now we go do the stones.
+
+658
+00:45:19,210 --> 00:45:21,213
+It's your McAfee taskbar, dude.
+
+659
+00:45:26,200 --> 00:45:32,617
+But yes, maybe it's a simpler time or a simpler gaming world where I just want...
+
+660
+00:45:33,700 --> 00:45:34,020
+I just...
+
+661
+00:45:34,020 --> 00:45:40,197
+I just don't want to have to roll 500 dice and... Yeah, but dude, aren't you doing that right now?
+
+662
+00:45:41,380 --> 00:45:44,617
+You have to roll 500 dice to get the grandfather sword to drop.
+
+663
+00:45:45,160 --> 00:45:48,886
+Yes, but once that dice is rolled, it rolls enhanced damage.
+
+664
+00:45:51,810 --> 00:45:52,310
+But that's it.
+
+665
+00:45:53,110 --> 00:45:54,129
+You roll the item.
+
+666
+00:45:54,170 --> 00:45:59,099
+If your item drops, then you roll whatever, you know, skill point increase or enhanced damage on it.
+
+667
+00:45:59,360 --> 00:45:59,923
+And that's it.
+
+668
+00:46:01,030 --> 00:46:06,246
+There isn't then a whole nother system baked five times on top of that to continue to roll dice.
+
+669
+00:46:07,370 --> 00:46:08,293
+I already rolled my dice.
+
+670
+00:46:10,860 --> 00:46:12,526
+This place is great for experience by the way.
+
+671
+00:46:16,360 --> 00:46:17,592
+No one's arguing with you, dude.
+
+672
+00:46:18,360 --> 00:46:21,113
+Yeah, but dude, I'm trying to get the yes, let's go points.
+
+673
+00:46:22,520 --> 00:46:25,559
+Because then you'll watch this clip and you'll go, fuck yeah, that guy's fucking...
+
+674
+00:46:25,700 --> 00:46:26,324
+I like that guy.
+
+675
+00:46:27,390 --> 00:46:28,210
+He... agreeable.
+
+676
+00:46:28,230 --> 00:46:28,900
+Agreeable.
+
+677
+00:46:29,570 --> 00:46:30,193
+Agreeable.
+
+678
+00:46:31,680 --> 00:46:32,180
+Love it.
+
+679
+00:46:32,500 --> 00:46:33,000
+More.
+
+680
+00:46:33,830 --> 00:46:34,270
+What'd he say?
+
+681
+00:46:34,270 --> 00:46:35,219
+More of that.
+
+682
+00:46:36,430 --> 00:46:36,830
+What's this guy?
+
+683
+00:46:36,830 --> 00:46:37,548
+Let me follow this guy.
+
+684
+00:46:37,610 --> 00:46:38,110
+What's his name?
+
+685
+00:46:39,300 --> 00:46:39,827
+Like this dude.
+
+686
+00:46:40,780 --> 00:46:41,438
+Like this dude.
+
+687
+00:46:41,500 --> 00:46:42,309
+I like this dude, man.
+
+688
+00:46:43,360 --> 00:46:43,860
+What's his name?
+
+689
+00:46:45,820 --> 00:46:47,710
+I like this dude.
+
+690
+00:46:47,790 --> 00:46:48,170
+Anything else?
+
+691
+00:46:48,170 --> 00:46:48,747
+What else you got?
+
+692
+00:46:48,850 --> 00:46:49,749
+You got something else?
+
+693
+00:46:49,810 --> 00:46:50,310
+Cool.
+
+694
+00:46:55,180 --> 00:46:56,811
+Uh, we're not leaving till I kill... Oh, no!
+
+695
+00:46:58,280 --> 00:46:59,385
+Where's Waldo?
+
+696
+00:47:00,650 --> 00:47:01,537
+You have a one!
+
+697
+00:47:03,250 --> 00:47:04,019
+Fucking kill him.
+
+698
+00:47:04,100 --> 00:47:06,066
+This guy actually can hurt a lot.
+
+699
+00:47:10,280 --> 00:47:18,010
+if he hits you because of that I don't want to get killed here come on abhaya good
+
+700
+00:47:26,410 --> 00:47:27,173
+She's actually pretty good.
+
+701
+00:47:31,610 --> 00:47:33,029
+This guy never drops shit, by the way.
+
+702
+00:47:33,110 --> 00:47:33,937
+Yeah, thanks.
+
+703
+00:47:35,470 --> 00:47:36,553
+Worst enemy in the game.
+
+704
+00:47:39,140 --> 00:47:40,031
+He's got a cool set though.
+
+705
+00:47:40,740 --> 00:47:41,703
+I think it's a Paladin set too.
+
+706
+00:47:47,080 --> 00:47:48,367
+sound effects in D2 are so good.
+
+707
+00:47:48,970 --> 00:47:50,113
+But that's the whole package.
+
+708
+00:47:52,500 --> 00:47:53,766
+Everybody wants to make... Oh, boy.
+
+709
+00:47:54,670 --> 00:47:57,708
+Everybody wants to make D2 again, but they don't actually.
+
+710
+00:47:58,010 --> 00:48:00,857
+They want to make D2, but then make it different.
+
+711
+00:48:02,140 --> 00:48:10,698
+don't even make it different I said this many many years ago if they just made if they just took this remake
+
+712
+00:48:11,840 --> 00:48:17,516
+and just said, we're making another Diablo game based off the D2 Resurrected engine.
+
+713
+00:48:19,100 --> 00:48:22,873
+And it's D2 Diablo II, colon.
+
+714
+00:48:24,820 --> 00:48:25,831
+They're all back again.
+
+715
+00:48:26,660 --> 00:48:29,146
+And they just made another game with the same engine.
+
+716
+00:48:31,070 --> 00:48:32,578
+I would probably think it was great.
+
+717
+00:48:34,830 --> 00:48:35,851
+Not D, yeah, D 2.5.
+
+718
+00:48:43,280 --> 00:48:44,599
+Let's open up a portal somewhere.
+
+719
+00:48:44,640 --> 00:48:45,070
+I don't care.
+
+720
+00:48:45,070 --> 00:48:50,283
+But we got to reinvent the wheel every time we make a new Diablo game.
+
+721
+00:48:53,130 --> 00:48:56,925
+And again, at some point in the Diablo 4 dev cycle, they kept using the term
+
+722
+00:48:58,290 --> 00:49:07,659
+slaying monsters dude and when you get in there and you start slaying waves of monsters has anyone ever said that out loud that that's what they wanted to do in a diablo game
+
+723
+00:49:08,680 --> 00:49:09,710
+I've never said that.
+
+724
+00:49:09,750 --> 00:49:10,836
+I've never spoken that out loud.
+
+725
+00:49:13,410 --> 00:49:15,979
+Dude, and then you can go slay tons of monsters.
+
+726
+00:49:16,260 --> 00:49:17,730
+I don't care about slaying monsters.
+
+727
+00:49:17,790 --> 00:49:19,232
+I care about my fucking grandkids.
+
+728
+00:49:27,020 --> 00:49:28,204
+I said that one time.
+
+729
+00:49:29,930 --> 00:49:35,136
+Like, pressing a button and having like a wave of enemies just die in one click, I don't care.
+
+730
+00:49:38,600 --> 00:49:39,545
+I think that's pretty much everybody.
+
+731
+00:49:42,080 --> 00:49:46,510
+That's cool, but that's not the only thing I care about, and they kind of made it the only thing to care about.
+
+732
+00:49:50,800 --> 00:49:51,569
+I like this dude.
+
+733
+00:49:51,670 --> 00:49:52,331
+What's his name again?
+
+734
+00:50:00,100 --> 00:50:01,990
+Hello, you have risked your life.
+
+735
+00:50:01,990 --> 00:50:02,993
+It's a good ring.
+
+736
+00:50:05,340 --> 00:50:05,640
+Usually.
+
+737
+00:50:05,640 --> 00:50:08,248
+Thing sucks.
+
+738
+00:50:12,160 --> 00:50:19,049
+Hey dude, just want to say that I enjoy the streams, I'm a new viewer from the Diablo community, and I just find it insane that
+
+739
+00:50:19,830 --> 00:50:24,340
+I think you're funny and I agree with you, but it's weird that you've taken this long to get to Deckard Cain.
+
+740
+00:50:24,380 --> 00:50:25,083
+It's been four hours.
+
+741
+00:50:28,440 --> 00:50:29,407
+Well, I appreciate the feedback.
+
+742
+00:50:29,770 --> 00:50:33,117
+I think it's cool to have, you know, different opinions on different topics and everything.
+
+743
+00:50:34,560 --> 00:50:34,900
+Um...
+
+744
+00:50:34,900 --> 00:50:35,400
+Yes?
+
+745
+00:50:35,680 --> 00:50:36,180
+But...
+
+746
+00:50:36,480 --> 00:50:39,023
+I'm just kind of going at a pace that I'm kind of comfortable with,
+
+747
+00:50:54,070 --> 00:50:55,911
+There's gotta be a better way I can do this on controller, right?
+
+748
+00:51:08,240 --> 00:51:11,432
+And like I said, when I saw the previews for D4,
+
+749
+00:51:13,700 --> 00:51:15,067
+I was like, man, this actually looks awesome.
+
+750
+00:51:15,610 --> 00:51:19,166
+I actually played the demo of D4 on this very stream.
+
+751
+00:51:19,970 --> 00:51:22,518
+And I think I said, this is going to be kind of cool.
+
+752
+00:51:23,080 --> 00:51:26,577
+They're going back to the skill tree with putting multiple points and stuff.
+
+753
+00:51:27,240 --> 00:51:28,486
+Unique items they set are back.
+
+754
+00:51:29,190 --> 00:51:29,690
+I...
+
+755
+00:51:30,460 --> 00:51:32,102
+I don't think Diablo 4 is a bad video game.
+
+756
+00:51:38,130 --> 00:51:43,426
+It's just, I think it didn't become, when after the first like act,
+
+757
+00:51:44,590 --> 00:51:51,387
+And I don't know, getting sick and tired for the entire game and the expansions, all of them, every second of the story.
+
+758
+00:51:52,410 --> 00:51:55,178
+you just barely missed the bad guy.
+
+759
+00:51:56,060 --> 00:51:57,747
+It got kind of lame after a while.
+
+760
+00:52:00,780 --> 00:52:02,568
+Like, oh, you just missed her.
+
+761
+00:52:02,950 --> 00:52:07,905
+That was the entire campaign of all the expansions and every single thing you did in Diablo IV.
+
+762
+00:52:09,510 --> 00:52:15,960
+And it's like, can you just have her be there at one point and just fucking shoot me with a fucking bow and arrow?
+
+763
+00:52:16,100 --> 00:52:16,600
+I don't know.
+
+764
+00:52:17,570 --> 00:52:18,642
+That's kind of Diablo II as well.
+
+765
+00:52:19,330 --> 00:52:23,517
+It is Diablo II, but at least we get to walk behind him.
+
+766
+00:52:24,920 --> 00:52:25,425
+Do you know what I mean?
+
+767
+00:52:26,960 --> 00:52:30,256
+Like, Marius walks behind the Wanderer, and you get to actually see him.
+
+768
+00:52:30,980 --> 00:52:35,036
+Instead of, like, getting to Act 2 and having a guy in Act 2 say,
+
+769
+00:52:36,180 --> 00:52:36,944
+You just missed her.
+
+770
+00:52:37,910 --> 00:52:38,954
+She was here a minute ago.
+
+771
+00:52:40,760 --> 00:52:42,373
+There was a couple of major cutscenes that...
+
+772
+00:52:43,320 --> 00:52:44,986
+But at least Marius got to walk behind him.
+
+773
+00:52:49,140 --> 00:52:50,439
+Alright, we got one chip gem.
+
+774
+00:52:50,540 --> 00:52:51,482
+Shit's going crazy.
+
+775
+00:52:54,470 --> 00:52:55,540
+That's what the blood petals are for?
+
+776
+00:52:56,610 --> 00:52:58,675
+And Mephisto shi- uh, the dog Mephisto thing.
+
+777
+00:53:01,060 --> 00:53:02,077
+Do I hate Diablo 4?
+
+778
+00:53:02,280 --> 00:53:02,780
+I probably do.
+
+779
+00:53:05,710 --> 00:53:07,521
+Alright, let me... Let me take a break.
+
+780
+00:53:08,990 --> 00:53:09,490
+I'll be back.
+
+781
+00:53:09,950 --> 00:53:10,450
+And then...
+
+782
+00:53:11,110 --> 00:53:12,594
+Dude, we're going right to it.
+
+783
+00:53:14,420 --> 00:53:15,161
+I'm having fun, this is fun.
+
+784
+00:53:20,370 --> 00:53:22,340
+You made it one of your Tamodachi talking points.
+
+785
+00:53:22,440 --> 00:53:23,202
+Yeah, I did, but...
+
+786
+00:53:26,130 --> 00:53:31,068
+There's probably people that really like Diablo 4 and Diablo 3, and I am just stuck in the mud as...
+
+787
+00:53:31,530 --> 00:53:32,655
+But I gave you my reasons.
+
+788
+00:53:33,920 --> 00:53:37,067
+You might think my reasons are not valid to you, but they sure are.
+
+789
+00:53:38,490 --> 00:53:38,990
+They are.
+
+790
+00:53:40,150 --> 00:53:41,658
+Think about what I talked about about your grandkids.
+
+791
+00:53:43,970 --> 00:53:44,470
+It's important.
+
+792
+00:53:45,770 --> 00:53:46,598
+I'm very agreeable.
+
+793
+00:53:47,730 --> 00:53:48,330
+For the most part.
+
+794
+00:53:48,330 --> 00:53:52,275
+Alright, uh, beer pack.
+
+795
+00:54:12,510 --> 00:54:15,918
+Just real quick, somebody asked, have you explored any of the mods for Legacy D2?
+
+796
+00:54:16,700 --> 00:54:19,938
+I have played MedianXL a very long time ago.
+
+797
+00:54:20,320 --> 00:54:21,623
+Ster is a huge fan of MedianXL.
+
+798
+00:54:24,610 --> 00:54:27,137
+That was crazy when I tried it 15 years ago.
+
+799
+00:54:28,240 --> 00:54:30,696
+But I heard what this PD2 or something, right?
+
+800
+00:54:31,260 --> 00:54:31,804
+Heard about that.
+
+801
+00:54:32,690 --> 00:54:33,358
+Maybe I'll look into it.
+
+802
+00:54:34,330 --> 00:54:34,961
+Seems like kind of cool.
+
+803
+00:54:35,450 --> 00:54:46,525
+But be right back.
+
+804
+00:54:59,620 --> 00:55:00,120
+Okay.
+
+805
+00:58:04,470 --> 00:58:04,970
+Good evening.
+
+806
+00:58:08,330 --> 00:58:09,730
+Hey, I'm watching that hot dog video now.
+
+807
+00:58:09,750 --> 00:58:11,257
+I hope it's funny, but are you...
+
+808
+00:58:14,090 --> 00:58:14,590
+How?
+
+809
+00:58:15,230 --> 00:58:16,073
+It's been like two hours.
+
+810
+00:58:18,020 --> 00:58:20,662
+You want like a 400,000 millisecond stream delay?
+
+811
+00:58:30,290 --> 00:58:31,797
+Miss Piggy is the sexiest me.
+
+812
+00:58:32,360 --> 00:58:33,318
+PD2 is quite good.
+
+813
+00:58:33,400 --> 00:58:36,007
+Feels like D2 is some of the good crafting boss stuff from PoE.
+
+814
+00:58:37,230 --> 00:58:38,277
+and I'm yet to try meeting XL.
+
+815
+00:58:38,720 --> 00:58:40,786
+Okay, I looked into some of the PD2 stuff.
+
+816
+00:58:42,010 --> 00:58:42,828
+It actually looks pretty cool.
+
+817
+00:58:42,930 --> 00:58:49,598
+It seems like they took every unique in the game and sort of made it a little better.
+
+818
+00:58:50,860 --> 00:58:59,736
+some of the underpowered uniques they didn't drastically change everything about them it's just like oh this one does more damage this one has cold damage seems like they kind of just made every unique worth playing
+
+819
+00:59:02,120 --> 00:59:02,949
+Which is... that's pretty cool.
+
+820
+00:59:03,900 --> 00:59:05,285
+It's a... just a well-balanced D2.
+
+821
+00:59:06,950 --> 00:59:08,095
+Does it work with Resurrected?
+
+822
+00:59:09,060 --> 00:59:10,987
+Or am I gonna get banned from the Blizzard servers?
+
+823
+00:59:11,930 --> 00:59:12,430
+How does that work?
+
+824
+00:59:21,330 --> 00:59:21,830
+Alright, here we go.
+
+825
+00:59:23,500 --> 00:59:24,268
+I got my move.
+
+826
+00:59:25,540 --> 00:59:26,535
+We got thorns now.
+
+827
+00:59:26,840 --> 00:59:27,459
+This is the play.
+
+828
+00:59:27,500 --> 00:59:28,253
+The play is to do...
+
+829
+00:59:28,640 --> 00:59:29,140
+Wait a minute.
+
+830
+00:59:32,600 --> 00:59:34,270
+I can't, I can only have one aura on.
+
+831
+00:59:34,350 --> 00:59:38,598
+So prayer is, wait, this whole build doesn't work.
+
+832
+00:59:39,820 --> 00:59:40,320
+Yeah, it does.
+
+833
+00:59:45,550 --> 00:59:46,322
+This still works, right?
+
+834
+00:59:46,850 --> 00:59:47,350
+I can switch...
+
+835
+00:59:47,450 --> 00:59:52,798
+I swap to prayer when I get hit by... Dude, you got aura capped.
+
+836
+00:59:54,080 --> 00:59:55,084
+I may have screwed up a little.
+
+837
+00:59:59,240 --> 00:59:59,961
+I love the sound it makes
+
+838
+01:00:09,860 --> 01:00:11,390
+I might just go prayer anyways.
+
+839
+01:00:11,430 --> 01:00:17,180
+Okay, now we gotta go from here.
+
+840
+01:00:17,220 --> 01:00:19,388
+Let me do this.
+
+841
+01:00:22,760 --> 01:00:25,040
+Uh, yeah, so I get to go all the way over here.
+
+842
+01:00:25,080 --> 01:00:28,534
+Should I even do the Countess right now if I'm just trying to kill on Daryl?
+
+843
+01:00:30,080 --> 01:00:34,386
+You know what, we're just going right to Andariel, and I'm gonna have the laugh out loud moment where I die to the poison.
+
+844
+01:00:47,280 --> 01:00:48,164
+How good is Thorns?
+
+845
+01:00:49,470 --> 01:00:50,461
+Anyways, let's see.
+
+846
+01:00:51,330 --> 01:00:52,169
+Um, excuse me?
+
+847
+01:00:52,230 --> 01:00:53,113
+That was kind of insane.
+
+848
+01:00:57,510 --> 01:00:58,549
+I'm gonna keep it on, actually.
+
+849
+01:00:58,630 --> 01:00:59,110
+What does it do?
+
+850
+01:00:59,110 --> 01:01:00,110
+It's... 200%?
+
+851
+01:01:00,110 --> 01:01:01,840
+250% damage return to attacker.
+
+852
+01:01:01,840 --> 01:01:02,340
+Damn.
+
+853
+01:01:07,500 --> 01:01:08,022
+I'll just keep it on.
+
+854
+01:01:13,260 --> 01:01:14,943
+The one's got a huge buff in D2 Remastered.
+
+855
+01:01:18,770 --> 01:01:25,520
+seems like it um where it's over here I think
+
+856
+01:01:32,610 --> 01:01:33,615
+Oh no no, what the hell am I doing?
+
+857
+01:01:34,680 --> 01:01:35,386
+Oh shit.
+
+858
+01:01:36,920 --> 01:01:38,504
+I may have made a huge boo-boo.
+
+859
+01:01:40,830 --> 01:01:41,330
+I did.
+
+860
+01:01:42,550 --> 01:01:44,399
+Oh, wait, where does my waypoint go?
+
+861
+01:01:44,580 --> 01:01:45,209
+Where's my, um...
+
+862
+01:01:46,040 --> 01:01:47,225
+It goes to Tristram, fuck.
+
+863
+01:01:48,510 --> 01:01:49,912
+Oh boy, that's a big boo-boo.
+
+864
+01:01:55,120 --> 01:01:56,762
+because I have to go I have to run all the way back there
+
+865
+01:02:08,740 --> 01:02:09,240
+It's okay.
+
+866
+01:02:10,490 --> 01:02:10,830
+It's okay.
+
+867
+01:02:10,830 --> 01:02:11,372
+It'll be okay.
+
+868
+01:02:13,180 --> 01:02:14,348
+But I'm going right for Andariel.
+
+869
+01:02:14,690 --> 01:02:16,896
+We're going right for the fucking kill shot on Andariel.
+
+870
+01:02:18,360 --> 01:02:19,043
+I got thorns.
+
+871
+01:02:22,500 --> 01:02:23,506
+Does Thorns work for ranged?
+
+872
+01:02:24,170 --> 01:02:27,150
+It definitely doesn't work for spells, but does it work for range melee?
+
+873
+01:02:27,170 --> 01:02:30,095
+I don't think I've ever done a Thorns build ever.
+
+874
+01:02:32,800 --> 01:02:37,640
+in all of Diablo II. Who has the best thorns?
+
+875
+01:02:37,680 --> 01:02:41,468
+I know that Druid has the... Druid has one.
+
+876
+01:02:42,410 --> 01:02:44,908
+Paladin has one, and Necromancer has one.
+
+877
+01:02:45,210 --> 01:02:46,654
+I think Iron Maiden's the best one, right?
+
+878
+01:02:48,460 --> 01:02:49,113
+At least it used to be.
+
+879
+01:02:49,440 --> 01:02:54,459
+Dude, see me when I was doing Iron Maiden confused builds as Necromancer?
+
+880
+01:02:54,780 --> 01:02:55,280
+Awesome.
+
+881
+01:02:57,300 --> 01:03:00,592
+You would do Iron Maiden on everybody and then you're confused and they'd all attack each other and kill each other.
+
+882
+01:03:02,820 --> 01:03:05,487
+That just sounds like a more fun version of what I'm doing right now.
+
+883
+01:03:06,670 --> 01:03:08,671
+Maybe I should just do that.
+
+884
+01:03:20,160 --> 01:03:28,206
+Okay, here we go Progress Paladin is better than Necro for Norns Thorns
+
+885
+01:03:34,270 --> 01:03:34,770
+Norms.
+
+886
+01:03:42,660 --> 01:03:44,100
+Alright, we're not trying to get into any fights right here.
+
+887
+01:03:44,100 --> 01:03:45,542
+We're just trying to go to where I need to go.
+
+888
+01:03:56,440 --> 01:03:59,469
+Thorn's actually is kind of crazy early.
+
+889
+01:03:59,850 --> 01:04:01,093
+I remember this being awful.
+
+890
+01:04:09,250 --> 01:04:10,252
+Oh man, that's actually kind of good.
+
+891
+01:04:18,050 --> 01:04:20,181
+Why do we stop having cool user interfaces like this?
+
+892
+01:04:21,830 --> 01:04:24,040
+Um, because square cube.
+
+893
+01:04:26,390 --> 01:04:27,399
+Two square cubes.
+
+894
+01:04:28,730 --> 01:04:29,593
+It has to be efficient.
+
+895
+01:04:31,420 --> 01:04:32,270
+It has to be efficient.
+
+896
+01:04:32,270 --> 01:04:33,050
+It has to be efficient.
+
+897
+01:04:33,050 --> 01:04:33,774
+It has to look efficient.
+
+898
+01:04:36,650 --> 01:04:38,499
+Get all the places out of McDonald's.
+
+899
+01:04:38,740 --> 01:04:39,467
+Make them all gray.
+
+900
+01:04:40,940 --> 01:04:42,230
+Let's have a cafe, dude.
+
+901
+01:04:42,270 --> 01:04:43,619
+Let's have the McCafe.
+
+902
+01:04:45,130 --> 01:04:50,624
+it's gray and black and and and gray
+
+903
+01:04:53,050 --> 01:04:55,798
+McDonald's, we're a fucking real restaurant.
+
+904
+01:04:59,870 --> 01:05:01,677
+We're not just some goofy toy.
+
+905
+01:05:02,620 --> 01:05:03,841
+We are a restaurant.
+
+906
+01:05:11,810 --> 01:05:12,492
+Alright, I gotta keep going.
+
+907
+01:05:15,020 --> 01:05:17,176
+Fun will now commence in 2 cube fashion.
+
+908
+01:05:17,640 --> 01:05:18,140
+Exactly.
+
+909
+01:05:26,620 --> 01:05:27,302
+Ronald McDonald.
+
+910
+01:05:29,750 --> 01:05:30,967
+I could bring back Ronald McDonald.
+
+911
+01:05:31,150 --> 01:05:31,650
+I could do it.
+
+912
+01:05:35,140 --> 01:05:36,500
+There always must be a Lich King.
+
+913
+01:05:36,500 --> 01:05:38,083
+There always must be a Ronald McDonald.
+
+914
+01:05:42,430 --> 01:05:43,735
+on TV currently.
+
+915
+01:05:44,820 --> 01:05:45,421
+What's going on?
+
+916
+01:05:54,650 --> 01:05:56,950
+These brutes just do so much damage to themselves, too.
+
+917
+01:05:56,990 --> 01:05:57,490
+It's great.
+
+918
+01:05:58,450 --> 01:05:58,951
+That is great.
+
+919
+01:06:02,160 --> 01:06:03,263
+Alright, we're going right to Undariel.
+
+920
+01:06:06,470 --> 01:06:09,374
+I'm gonna walk in and kick the front door, and I'm gonna spit on the ground.
+
+921
+01:06:22,300 --> 01:06:24,644
+My stamina is so ass right now, it's awful.
+
+922
+01:06:28,290 --> 01:06:31,404
+This is just, why do I still wear the default cap that I had on?
+
+923
+01:06:32,590 --> 01:06:33,807
+This fucking cheesecloth.
+
+924
+01:06:34,010 --> 01:06:35,033
+That's not going to help me right now.
+
+925
+01:06:41,370 --> 01:06:42,265
+Poison resist potions.
+
+926
+01:06:42,590 --> 01:06:44,230
+I will definitely get those.
+
+927
+01:06:44,250 --> 01:06:48,578
+I think they're expensive though, aren't they?
+
+928
+01:06:49,460 --> 01:06:50,020
+A carousel.
+
+929
+01:07:03,130 --> 01:07:03,670
+What level am I?
+
+930
+01:07:03,670 --> 01:07:06,524
+Level... Level 8.
+
+931
+01:07:07,670 --> 01:07:10,500
+I really should probably be level 12-ish for Andariel.
+
+932
+01:07:13,450 --> 01:07:19,795
+at least 12 to 13 or something but what are you gonna do alright this is gonna be huge watch this
+
+933
+01:07:25,720 --> 01:07:27,103
+Thorn should work very well right here.
+
+934
+01:07:34,700 --> 01:07:38,102
+Okay, well, huge is not the thing I would say I would call, but it was still good.
+
+935
+01:07:49,150 --> 01:07:49,677
+Still working it.
+
+936
+01:07:50,670 --> 01:07:52,818
+After 15 hours, and this shit gives me energy.
+
+937
+01:07:53,400 --> 01:07:55,285
+He didn't even say shit, I just added that.
+
+938
+01:07:57,070 --> 01:07:57,696
+15 hours?
+
+939
+01:07:59,230 --> 01:08:00,110
+You get a break soon.
+
+940
+01:08:00,130 --> 01:08:01,473
+That sounds like a lot.
+
+941
+01:08:05,120 --> 01:08:05,786
+Hope you're doing alright.
+
+942
+01:08:07,240 --> 01:08:08,058
+Alright, this is the Countess.
+
+943
+01:08:08,140 --> 01:08:10,407
+I'm not doing the Countess right now because I want to do Endarial.
+
+944
+01:08:11,330 --> 01:08:14,754
+And I'm going to make a bologna and cheese sandwich in real life.
+
+945
+01:08:20,220 --> 01:08:20,863
+I do wanna level up.
+
+946
+01:08:24,540 --> 01:08:25,040
+Hmm.
+
+947
+01:08:28,120 --> 01:08:28,958
+That sounds good right now.
+
+948
+01:08:29,060 --> 01:08:30,166
+It would be good if I had it.
+
+949
+01:08:30,870 --> 01:08:31,431
+I just made it up.
+
+950
+01:08:38,850 --> 01:08:41,898
+Nothing can beat a bologna and cheese sandwich in a hoagie roll.
+
+951
+01:08:42,460 --> 01:08:46,375
+Just a sub roll with a good amount of mayonnaise on it.
+
+952
+01:08:47,580 --> 01:08:54,095
+roll it up, squish it, sit on it and shit in a lunch bag, and eat it six hours later after you make it.
+
+953
+01:08:56,180 --> 01:08:57,081
+Okay, this could be bad.
+
+954
+01:09:03,010 --> 01:09:03,620
+What's he got on him?
+
+955
+01:09:04,190 --> 01:09:04,670
+Cursed?
+
+956
+01:09:04,670 --> 01:09:05,170
+Oh.
+
+957
+01:09:09,910 --> 01:09:10,553
+going to explode.
+
+958
+01:09:11,760 --> 01:09:13,229
+Oh, that's barbarian only.
+
+959
+01:09:13,470 --> 01:09:14,451
+I hate smart loot.
+
+960
+01:09:27,620 --> 01:09:28,402
+Why can't I wear this?
+
+961
+01:09:30,910 --> 01:09:33,178
+How come I can't equip every single item?
+
+962
+01:09:36,790 --> 01:09:37,434
+An old book!
+
+963
+01:09:38,520 --> 01:09:39,020
+What is this?
+
+964
+01:09:40,080 --> 01:09:41,290
+Whoa, that was weird.
+
+965
+01:09:41,330 --> 01:09:42,828
+That's like a fucking dream item.
+
+966
+01:09:43,010 --> 01:09:44,600
+This is- I've never seen anything like this before.
+
+967
+01:09:46,350 --> 01:09:47,130
+An old boy.
+
+968
+01:09:47,130 --> 01:09:48,100
+It's a warlock item.
+
+969
+01:09:48,100 --> 01:09:49,742
+I feel like I'm playing a mob.
+
+970
+01:09:48,670 --> 01:09:49,170
+That's weird.
+
+971
+01:09:56,770 --> 01:09:57,521
+Why am I punching?
+
+972
+01:09:58,110 --> 01:09:58,854
+I gotta go back home.
+
+973
+01:10:01,570 --> 01:10:02,178
+That's weird.
+
+974
+01:10:02,320 --> 01:10:02,820
+Alright.
+
+975
+01:10:03,280 --> 01:10:04,751
+Blood Oath, Demonic Mastery.
+
+976
+01:10:06,060 --> 01:10:06,560
+Cool.
+
+977
+01:10:07,250 --> 01:10:08,876
+So they added a whole new item class.
+
+978
+01:10:10,100 --> 01:10:11,462
+Multiple item classes, I imagine?
+
+979
+01:10:16,070 --> 01:10:19,409
+Dude, I'm gonna save this for my... one of my grandkids.
+
+980
+01:10:19,650 --> 01:10:20,150
+Maybe, should I?
+
+981
+01:10:24,950 --> 01:10:26,092
+Wait, come here Deckard.
+
+982
+01:10:36,030 --> 01:10:38,110
+What the hell is this?
+
+983
+01:10:38,130 --> 01:10:38,956
+Oh, two to seven.
+
+984
+01:10:40,950 --> 01:10:41,717
+Alright, wait a minute.
+
+985
+01:10:43,030 --> 01:10:43,652
+I got gems.
+
+986
+01:10:48,590 --> 01:10:49,508
+Let's go, dude.
+
+987
+01:10:49,610 --> 01:10:52,139
+Let's fucking... Boom!
+
+988
+01:10:55,110 --> 01:10:56,071
+Now that thing is legendary.
+
+989
+01:11:01,780 --> 01:11:03,584
+1-3 cold damage and attack rating.
+
+990
+01:11:06,210 --> 01:11:09,638
+And by the way, boys and girls, you can never take those out.
+
+991
+01:11:10,720 --> 01:11:11,302
+There is no...
+
+992
+01:11:13,210 --> 01:11:16,278
+Well, just bring it over to the Jewel Crafter and we'll take those out.
+
+993
+01:11:17,300 --> 01:11:18,050
+You made a mistake.
+
+994
+01:11:18,740 --> 01:11:20,223
+No, those are there for fucking life.
+
+995
+01:11:23,970 --> 01:11:26,144
+Oh my god, dude, I'm not even kidding.
+
+996
+01:11:27,170 --> 01:11:29,316
+I thought she was a spider on my fucking monitor.
+
+997
+01:11:30,840 --> 01:11:32,270
+Dude, look at her up top right there.
+
+998
+01:11:33,740 --> 01:11:34,220
+She was...
+
+999
+01:11:34,220 --> 01:11:35,484
+I thought she was a spider on my monitor.
+
+1000
+01:11:37,370 --> 01:11:38,809
+I legit had a heart attack right there.
+
+1001
+01:11:38,850 --> 01:11:40,716
+She looked like a brown recluse spider!
+
+1002
+01:11:45,430 --> 01:11:52,665
+At the very top over-character inventory skill tree she walked across, I fucking froze, man.
+
+1003
+01:11:55,150 --> 01:11:56,974
+She looked like a brown recluse spider.
+
+1004
+01:11:59,600 --> 01:12:00,578
+Oh, that was awful.
+
+1005
+01:12:00,700 --> 01:12:01,511
+I was like, what the fuck?
+
+1006
+01:12:02,200 --> 01:12:03,165
+What am I going to do?
+
+1007
+01:12:04,090 --> 01:12:04,934
+Okay, what's happening?
+
+1008
+01:12:06,260 --> 01:12:07,115
+Somebody said, yes, there is.
+
+1009
+01:12:07,420 --> 01:12:08,319
+You can remove gems.
+
+1010
+01:12:08,360 --> 01:12:08,860
+Can you?
+
+1011
+01:12:10,940 --> 01:12:11,681
+Wait, no, you can't.
+
+1012
+01:12:20,750 --> 01:12:21,519
+It's the cube?
+
+1013
+01:12:21,580 --> 01:12:22,687
+Oh, wait, the cube!
+
+1014
+01:12:23,090 --> 01:12:23,590
+Oh, dude.
+
+1015
+01:12:26,590 --> 01:12:27,948
+Oops, I forgot about that.
+
+1016
+01:12:28,090 --> 01:12:31,217
+Sorry, all the D4 Andes that are now laughing at their screen.
+
+1017
+01:12:36,590 --> 01:12:38,113
+Okay, continue.
+
+1018
+01:12:45,910 --> 01:12:47,360
+Dude, +2 to find potion?
+
+1019
+01:12:48,890 --> 01:12:49,511
+I'm holding on to this.
+
+1020
+01:12:57,620 --> 01:13:04,288
+I definitely need that Which is the one...
+
+1021
+01:13:06,430 --> 01:13:09,580
+This one controller is good, but not for menu navigating at all.
+
+1022
+01:13:12,670 --> 01:13:16,730
+And I would just swap to the mouse, but it does a weird thing where it freezes your game for two or three seconds every time you switch.
+
+1023
+01:13:16,770 --> 01:13:17,270
+I hate that.
+
+1024
+01:13:37,710 --> 01:13:38,547
+Who's the archer later?
+
+1025
+01:13:38,670 --> 01:13:40,670
+That's, uh, Apaya.
+
+1026
+01:13:40,710 --> 01:13:42,010
+That is my mercenary.
+
+1027
+01:13:42,010 --> 01:13:45,656
+I should probably get her some clothes.
+
+1028
+01:13:47,940 --> 01:13:50,843
+Do I just... Oh yeah, okay, remind me to give her, because I keep throwing stuff away.
+
+1029
+01:13:58,090 --> 01:13:58,590
+Oops.
+
+1030
+01:14:01,890 --> 01:14:02,543
+Alright, let's go.
+
+1031
+01:14:02,930 --> 01:14:04,172
+Ondario's dying in 10 seconds.
+
+1032
+01:14:10,080 --> 01:14:11,088
+This is already a 290% return damage.
+
+1033
+01:14:12,620 --> 01:14:13,602
+This is going to be cool, man.
+
+1034
+01:14:16,650 --> 01:14:18,049
+Alright, zero skills remaining.
+
+1035
+01:14:18,090 --> 01:14:18,773
+So what is still...
+
+1036
+01:14:20,140 --> 01:14:21,009
+What does it still want me to do?
+
+1037
+01:14:21,090 --> 01:14:28,420
+Why is that thing still lit up in the center?
+
+1038
+01:14:37,840 --> 01:14:39,671
+Hey, Jerma, do you ever watch comedy porn?
+
+1039
+01:14:41,060 --> 01:14:41,560
+Um...
+
+1040
+01:14:44,710 --> 01:14:45,372
+Okay, dude, what...
+
+1041
+01:14:48,800 --> 01:14:51,947
+I mean, that got auto blocked, but it was intriguing enough for me to look at it.
+
+1042
+01:14:57,380 --> 01:14:58,029
+Nobody said that.
+
+1043
+01:14:58,090 --> 01:14:58,590
+No, they did.
+
+1044
+01:14:58,590 --> 01:14:59,693
+It's just they got auto-banned.
+
+1045
+01:15:02,920 --> 01:15:03,640
+Why did you read that?
+
+1046
+01:15:03,640 --> 01:15:05,064
+That's a late... Yeah, it's a late night question.
+
+1047
+01:15:10,700 --> 01:15:12,629
+They drop again.
+
+1048
+01:15:12,770 --> 01:15:14,298
+Alright.
+
+1049
+01:15:14,680 --> 01:15:15,619
+You got to laugh at me.
+
+1050
+01:15:15,680 --> 01:15:17,082
+Congratulations, chatter.
+
+1051
+01:15:22,710 --> 01:15:24,794
+Alright, we're going looking for the, uh, looking for the barracks.
+
+1052
+01:15:34,490 --> 01:15:36,636
+Dude, that new weapon, that cold damage on it though?
+
+1053
+01:15:38,100 --> 01:15:39,121
+Excuse you?
+
+1054
+01:15:52,900 --> 01:15:55,354
+This gives you, I think, +2 skill points to everything you have.
+
+1055
+01:15:56,340 --> 01:15:57,330
+That's still so slow.
+
+1056
+01:15:57,350 --> 01:15:57,894
+Oh my god.
+
+1057
+01:16:00,290 --> 01:16:00,790
+This way.
+
+1058
+01:16:05,770 --> 01:16:08,529
+Did it block the comedy or the porn part?
+
+1059
+01:16:08,690 --> 01:16:10,176
+What do you think?
+
+1060
+01:16:13,290 --> 01:16:14,037
+What do you think?
+
+1061
+01:16:15,290 --> 01:16:16,091
+Dan Henschel video.
+
+1062
+01:16:34,630 --> 01:16:39,216
+What do you think a stamina potion tastes like?
+
+1063
+01:16:52,880 --> 01:16:53,401
+The pit.
+
+1064
+01:16:57,410 --> 01:17:01,457
+Who's ever completed the pit in their Diablo playthrough?
+
+1065
+01:17:03,060 --> 01:17:05,778
+We all just... Hey, I like this guy.
+
+1066
+01:17:06,100 --> 01:17:10,180
+We all just kind of walk by it and go, oh man, not going in there.
+
+1067
+01:17:10,200 --> 01:17:14,216
+What's this guy doing?
+
+1068
+01:17:15,160 --> 01:17:15,776
+The name started with a J.
+
+1069
+01:17:15,940 --> 01:17:19,290
+It was like Jerema or something.
+
+1070
+01:17:19,430 --> 01:17:19,949
+That was kind of cool.
+
+1071
+01:17:19,990 --> 01:17:20,490
+I liked him.
+
+1072
+01:17:22,540 --> 01:17:23,462
+He streams late at night too.
+
+1073
+01:17:34,800 --> 01:17:36,005
+I just are an okay buddy.
+
+1074
+01:17:37,370 --> 01:17:39,453
+That's my cue that I should probably stop doing that.
+
+1075
+01:17:44,880 --> 01:17:45,645
+Where's the barracks?
+
+1076
+01:17:46,570 --> 01:17:47,291
+Isn't it always down?
+
+1077
+01:17:54,860 --> 01:17:56,042
+I feel like it's probably over here.
+
+1078
+01:18:04,800 --> 01:18:06,688
+Strangling Gas, MonkaS.
+
+1079
+01:18:09,740 --> 01:18:10,612
+I think you can actually...
+
+1080
+01:18:11,140 --> 01:18:13,409
+They're actually really good early, if I remember.
+
+1081
+01:18:16,020 --> 01:18:19,554
+I think they just do a flat 100 damage or something crazy.
+
+1082
+01:18:21,080 --> 01:18:22,377
+Okay, this is where I have to be careful.
+
+1083
+01:18:22,600 --> 01:18:25,145
+Let's just, yeah, hold on a second here.
+
+1084
+01:18:27,790 --> 01:18:34,536
+don't just run in this is hardcore so I don't want to just die and not care because yeah this is bad
+
+1085
+01:18:39,020 --> 01:18:41,330
+Good thing that I have prayer, in case I need it.
+
+1086
+01:18:41,370 --> 01:18:46,957
+It's that guy right there that's the problem.
+
+1087
+01:18:57,860 --> 01:18:58,360
+Yikes.
+
+1088
+01:18:58,480 --> 01:19:01,490
+Oh, they killed the mercenary.
+
+1089
+01:19:01,530 --> 01:19:02,569
+Uh-oh.
+
+1090
+01:19:02,630 --> 01:19:03,399
+Oh my god!
+
+1091
+01:19:03,460 --> 01:19:03,960
+I gotta go.
+
+1092
+01:19:27,320 --> 01:19:28,371
+I'm sorry, people are sleeping.
+
+1093
+01:19:29,200 --> 01:19:31,223
+This is not the time to play hardcore Diablo II.
+
+1094
+01:19:45,280 --> 01:19:46,510
+That is actually the exact time.
+
+1095
+01:19:46,510 --> 01:19:47,289
+You know, it's true.
+
+1096
+01:19:47,310 --> 01:19:52,816
+Okay, that was interesting.
+
+1097
+01:19:56,120 --> 01:19:58,093
+Even the light cannot pierce this gloom.
+
+1098
+01:19:59,160 --> 01:20:04,547
+If you actually have never played Diablo II before though, probably speaking to people that mostly have played it before,
+
+1099
+01:20:06,490 --> 01:20:07,859
+It is genuinely...
+
+1100
+01:20:09,590 --> 01:20:11,783
+If you take it slow, it's a lot of fun.
+
+1101
+01:20:12,990 --> 01:20:15,636
+This is one of the most fun games you can play with other people.
+
+1102
+01:20:17,780 --> 01:20:19,143
+Especially with the trading aspect.
+
+1103
+01:20:22,270 --> 01:20:24,674
+But we're going anti-social solo hardcore mode right now.
+
+1104
+01:20:33,130 --> 01:20:34,659
+Okay, Inspector Gadget, does that happen?
+
+1105
+01:20:34,760 --> 01:20:35,351
+Did he say that?
+
+1106
+01:20:35,800 --> 01:20:38,083
+Did Inspector Gadget play Diablo II at some point?
+
+1107
+01:20:42,730 --> 01:20:44,530
+Alright, this is the one you want to get.
+
+1108
+01:20:44,550 --> 01:20:47,061
+Alright, no, it's Inner Cloister.
+
+1109
+01:20:49,250 --> 01:20:52,341
+I'm not gonna kill the blacksmith guy.
+
+1110
+01:20:54,830 --> 01:20:56,156
+I'm just going right for the catacombs.
+
+1111
+01:20:56,940 --> 01:21:01,008
+And we're gonna hope I have enough skill points to not lose.
+
+1112
+01:21:01,830 --> 01:21:02,330
+Oh boy.
+
+1113
+01:21:04,750 --> 01:21:05,592
+let's do a town run
+
+1114
+01:21:15,110 --> 01:21:19,017
+I know you booted this up on a whim, but I can't describe how comfy this is.
+
+1115
+01:21:20,380 --> 01:21:21,944
+Well, I'm glad you're having a comfortable day.
+
+1116
+01:21:23,990 --> 01:21:29,841
+because it's about to get really, really rotten in here when I die to Endarial and start talking a ton of shit about this game.
+
+1117
+01:21:34,450 --> 01:21:41,443
+And I have to get tattooed on my forehead The Diablo 4... People that like the game were right
+
+1118
+01:21:44,950 --> 01:21:45,734
+That's a lot of damage.
+
+1119
+01:21:47,140 --> 01:21:47,879
+Maybe I'll just use this.
+
+1120
+01:21:47,920 --> 01:21:49,728
+1 to 27.
+
+1121
+01:21:52,340 --> 01:21:55,086
+This is, right now this is 3 to 10, technically.
+
+1122
+01:21:57,110 --> 01:21:57,610
+Eh.
+
+1123
+01:22:13,210 --> 01:22:18,058
+I actually do like that because it always ended up becoming that one of your stash tabs
+
+1124
+01:22:19,040 --> 01:22:21,860
+or your whole one character that you made.
+
+1125
+01:22:21,860 --> 01:22:26,936
+You'd have to make an actual separate character just to hold your flawless and perfect gems.
+
+1126
+01:22:28,400 --> 01:22:30,887
+It was their entire inventory and their entire stash.
+
+1127
+01:22:32,010 --> 01:22:32,815
+So I'm glad they did that.
+
+1128
+01:22:33,640 --> 01:22:34,862
+Yeah, there was a gem alt, always.
+
+1129
+01:22:38,850 --> 01:22:39,874
+What is going on here?
+
+1130
+01:22:41,520 --> 01:22:42,122
+Is that just a bug?
+
+1131
+01:22:44,770 --> 01:22:45,331
+It was, okay.
+
+1132
+01:23:00,700 --> 01:23:07,392
+I don't even need the potions just give me the healing ones alright let me figure this out how do I just put these up here without
+
+1133
+01:23:11,920 --> 01:23:14,690
+Pick up, hold to use, drop, hold to... Oh, there we go.
+
+1134
+01:23:14,770 --> 01:23:17,012
+I think you have to be out of the buying menu.
+
+1135
+01:23:24,620 --> 01:23:25,398
+Alright, I'm ready.
+
+1136
+01:23:25,480 --> 01:23:26,132
+And revive.
+
+1137
+01:23:26,560 --> 01:23:27,377
+It gets expensive.
+
+1138
+01:23:27,500 --> 01:23:28,042
+360 gold?
+
+1139
+01:23:29,870 --> 01:23:30,370
+I got 20.
+
+1140
+01:23:30,450 --> 01:23:31,713
+Wait.
+
+1141
+01:23:35,480 --> 01:23:36,083
+I know what I can do.
+
+1142
+01:23:37,330 --> 01:23:38,769
+There he is, there's Geed.
+
+1143
+01:23:38,850 --> 01:23:40,693
+Alright, what do I need?
+
+1144
+01:23:46,120 --> 01:23:48,428
+Uh, gambling is awesome in Diablo II.
+
+1145
+01:23:51,720 --> 01:23:53,628
+It's expensive, but you can get some good shit from here.
+
+1146
+01:23:56,220 --> 01:23:57,679
+Can you get uniques from Geed?
+
+1147
+01:23:57,720 --> 01:23:58,309
+I don't think you can.
+
+1148
+01:23:58,370 --> 01:23:59,181
+I think it's rares only.
+
+1149
+01:23:59,810 --> 01:24:00,673
+Or maybe, did they change that?
+
+1150
+01:24:05,010 --> 01:24:06,314
+It's a very low chance though isn't it?
+
+1151
+01:24:11,790 --> 01:24:14,044
+I think I'm going to look for... how many gloves?
+
+1152
+01:24:15,070 --> 01:24:15,530
+How much are they?
+
+1153
+01:24:15,530 --> 01:24:17,058
+Alright, here we go.
+
+1154
+01:24:19,130 --> 01:24:21,089
+You can always tell if you get a good one, because it'll change...
+
+1155
+01:24:21,170 --> 01:24:22,414
+The gloves will change color.
+
+1156
+01:24:24,420 --> 01:24:25,410
+Aww, well, cold's fine.
+
+1157
+01:24:26,480 --> 01:24:27,001
+Uh, another one.
+
+1158
+01:24:31,850 --> 01:24:32,350
+That's better.
+
+1159
+01:24:35,940 --> 01:24:36,659
+That's good.
+
+1160
+01:24:36,680 --> 01:24:38,102
+Uh, give me new helmet.
+
+1161
+01:24:43,870 --> 01:24:44,290
+Do I dare?
+
+1162
+01:24:44,290 --> 01:24:46,890
+Oh, you know what?
+
+1163
+01:24:46,890 --> 01:24:47,270
+Wait, wait, wait.
+
+1164
+01:24:47,270 --> 01:24:47,510
+Hold on.
+
+1165
+01:24:47,510 --> 01:24:48,010
+Watch this.
+
+1166
+01:24:49,350 --> 01:24:50,351
+I gotta give this to my mercenary.
+
+1167
+01:24:56,100 --> 01:24:59,409
+Alright, come here.
+
+1168
+01:24:59,670 --> 01:25:03,000
+Do you have more health than I do?
+
+1169
+01:25:03,040 --> 01:25:03,962
+How much health do I have?
+
+1170
+01:25:07,990 --> 01:25:10,013
+Ooh, that's expensive.
+
+1171
+01:25:14,600 --> 01:25:15,529
+That's better is it?
+
+1172
+01:25:16,720 --> 01:25:17,543
+I think it actually might be.
+
+1173
+01:25:22,240 --> 01:25:23,022
+Poison resist though?
+
+1174
+01:25:25,690 --> 01:25:26,190
+Nah.
+
+1175
+01:25:31,740 --> 01:25:32,622
+That's good for right now.
+
+1176
+01:25:40,340 --> 01:25:41,308
+Shit, I thought it was rare.
+
+1177
+01:25:42,840 --> 01:25:44,101
+5% of lifesteal, that's kind of good.
+
+1178
+01:25:51,550 --> 01:25:52,736
+Alright, I'm gonna be broke in a second.
+
+1179
+01:25:53,620 --> 01:25:54,120
+Alright, I'm done.
+
+1180
+01:25:55,880 --> 01:25:56,407
+What about belt?
+
+1181
+01:25:56,610 --> 01:25:57,691
+Is it good to have a different belt?
+
+1182
+01:26:05,820 --> 01:26:06,240
+Ah.
+
+1183
+01:26:06,240 --> 01:26:06,900
+Alright, alright, alright.
+
+1184
+01:26:06,900 --> 01:26:07,602
+Don't blow all my money.
+
+1185
+01:26:14,460 --> 01:26:15,745
+It's 9am in the UK right now.
+
+1186
+01:26:17,070 --> 01:26:21,397
+If I were to take a guess, I would say I'll probably be done streaming in about 45 minutes.
+
+1187
+01:26:23,560 --> 01:26:25,543
+maybe less, depending on how fast I get over there.
+
+1188
+01:26:37,420 --> 01:26:44,274
+Alright, so... That thorn's back on.
+
+1189
+01:26:47,400 --> 01:26:48,704
+How do I give a potion to her?
+
+1190
+01:26:50,330 --> 01:26:52,599
+It's gonna be a weird keybind on controller.
+
+1191
+01:26:52,780 --> 01:27:01,610
+Anyone know what it is?
+
+1192
+01:27:01,790 --> 01:27:02,410
+Shift click.
+
+1193
+01:27:02,410 --> 01:27:03,195
+What is it on controller?
+
+1194
+01:27:04,040 --> 01:27:04,540
+L2?
+
+1195
+01:27:06,850 --> 01:27:07,573
+And then you press it?
+
+1196
+01:27:09,180 --> 01:27:10,089
+Left trigger and potion.
+
+1197
+01:27:11,140 --> 01:27:11,821
+That sounds correct.
+
+1198
+01:27:23,260 --> 01:27:24,620
+It's gonna get a little scarier in here.
+
+1199
+01:27:24,620 --> 01:27:29,485
+I'm gonna stay with the mercenary.
+
+1200
+01:27:35,350 --> 01:27:35,690
+What did I say?
+
+1201
+01:27:35,690 --> 01:27:36,206
+I wanted to be 12?
+
+1202
+01:27:36,350 --> 01:27:41,308
+Alright, don't fight the Armorer unless I have to.
+
+1203
+01:27:41,730 --> 01:27:42,649
+Maybe I will, whatever.
+
+1204
+01:27:42,710 --> 01:27:43,210
+Oh boy.
+
+1205
+01:27:51,890 --> 01:27:52,505
+Don't scream.
+
+1206
+01:27:52,710 --> 01:27:53,435
+I'm holding it in.
+
+1207
+01:27:54,300 --> 01:27:54,842
+Oh, fuck.
+
+1208
+01:27:59,840 --> 01:28:01,045
+I think I'm just running by this.
+
+1209
+01:28:02,250 --> 01:28:02,650
+I'm gonna die.
+
+1210
+01:28:02,650 --> 01:28:02,990
+I'm dead.
+
+1211
+01:28:02,990 --> 01:28:03,250
+I'm dead.
+
+1212
+01:28:03,250 --> 01:28:03,690
+I'm dead.
+
+1213
+01:28:03,690 --> 01:28:04,190
+I'm dead.
+
+1214
+01:28:07,260 --> 01:28:07,580
+I'm dead.
+
+1215
+01:28:07,580 --> 01:28:08,522
+I can't fight that.
+
+1216
+01:28:18,080 --> 01:28:19,582
+I'm running by that I'm not fighting that
+
+1217
+01:28:25,930 --> 01:28:26,657
+Why am I walking?
+
+1218
+01:28:28,050 --> 01:28:28,550
+Oh.
+
+1219
+01:28:35,390 --> 01:28:36,379
+It just drains your mana.
+
+1220
+01:28:36,440 --> 01:28:37,482
+I can't put might on.
+
+1221
+01:28:41,390 --> 01:28:45,585
+Dude, don't... Dude, going in portals in D2 is so scary.
+
+1222
+01:28:47,170 --> 01:28:47,570
+Come with me!
+
+1223
+01:28:47,570 --> 01:28:47,890
+Come with me!
+
+1224
+01:28:47,890 --> 01:28:48,732
+Come out, come out, come out, come out!
+
+1225
+01:28:51,880 --> 01:28:52,441
+Alright, one at a time.
+
+1226
+01:28:57,690 --> 01:28:58,520
+Oh my god, please.
+
+1227
+01:28:59,290 --> 01:29:00,331
+Why am I missing?
+
+1228
+01:29:09,200 --> 01:29:09,700
+Okay.
+
+1229
+01:29:13,120 --> 01:29:14,103
+That's a warlock item, right?
+
+1230
+01:29:18,860 --> 01:29:20,126
+I was like, did I just leak my game?
+
+1231
+01:29:23,280 --> 01:29:23,780
+Cool.
+
+1232
+01:29:26,720 --> 01:29:31,330
+You can't die before you click on skull.
+
+1233
+01:29:31,350 --> 01:29:31,894
+What does that mean?
+
+1234
+01:29:34,190 --> 01:29:35,270
+No, we're beating Andariel.
+
+1235
+01:29:35,270 --> 01:29:36,479
+I don't care if I have to literally...
+
+1236
+01:29:36,600 --> 01:29:38,143
+It might take me 25 minutes to kill her.
+
+1237
+01:29:48,120 --> 01:29:49,522
+A lot of champions in here.
+
+1238
+01:29:59,960 --> 01:30:00,941
+Oh, she leveled up, that's good
+
+1239
+01:30:07,130 --> 01:30:07,630
+1 to 30?
+
+1240
+01:30:08,870 --> 01:30:09,912
+Maybe I will roll with this.
+
+1241
+01:30:14,580 --> 01:30:16,769
+Any tips for leg drive during a bench press?
+
+1242
+01:30:19,360 --> 01:30:19,860
+Uh.
+
+1243
+01:30:21,770 --> 01:30:30,367
+I would say you probably should consult the relevant nutritionist and medical professionals and your doctor and fitness executive.
+
+1244
+01:30:31,630 --> 01:30:32,830
+Somebody that knows what they're talking about.
+
+1245
+01:30:32,830 --> 01:30:34,815
+And you should listen to...
+
+1246
+01:30:36,960 --> 01:30:39,847
+The water intake should be in a good spot.
+
+1247
+01:30:41,030 --> 01:30:43,101
+You should also be incorporating
+
+1248
+01:30:44,670 --> 01:30:46,876
+Multiple different varied whole foods in your diet.
+
+1249
+01:30:48,220 --> 01:30:48,720
+And...
+
+1250
+01:30:49,510 --> 01:30:55,078
+give yourself a strict regimen of learning.
+
+1251
+01:30:56,460 --> 01:31:05,257
+and finding correct ways that you can learn for yourself what you should be learning for experts in the field that you are experiencing.
+
+1252
+01:31:07,000 --> 01:31:12,787
+Um... That's... that's... that's... that's what I would do.
+
+1253
+01:31:15,290 --> 01:31:16,050
+Look at all that money in there!
+
+1254
+01:31:16,050 --> 01:31:16,550
+I can't get it!
+
+1255
+01:31:17,850 --> 01:31:18,351
+It's locked.
+
+1256
+01:31:24,460 --> 01:31:25,819
+Dude, I gotta go all in on Thorns.
+
+1257
+01:31:25,920 --> 01:31:26,424
+This is turning...
+
+1258
+01:31:27,070 --> 01:31:27,898
+I think this is getting ugly.
+
+1259
+01:31:29,090 --> 01:31:30,613
+This has an opportunity to be very ugly.
+
+1260
+01:31:33,580 --> 01:31:35,623
+2022, you would have said push harder.
+
+1261
+01:31:40,510 --> 01:31:46,642
+Yeah, but what year is it?
+
+1262
+01:31:50,730 --> 01:31:51,600
+That might be a better bow.
+
+1263
+01:31:51,640 --> 01:31:52,060
+What do you got?
+
+1264
+01:31:52,060 --> 01:31:53,751
+3 to 10?
+
+1265
+01:31:55,100 --> 01:31:55,600
+5% lifesteal?
+
+1266
+01:32:04,030 --> 01:32:04,530
+That is better.
+
+1267
+01:32:06,250 --> 01:32:07,969
+Well, now you're going to be doing mad damage.
+
+1268
+01:32:08,090 --> 01:32:09,250
+Oh, this actually went through now too.
+
+1269
+01:32:09,270 --> 01:32:09,430
+Good.
+
+1270
+01:32:09,430 --> 01:32:12,316
+Alright.
+
+1271
+01:32:18,570 --> 01:32:19,528
+I gotta get magic fine.
+
+1272
+01:32:19,630 --> 01:32:21,219
+That was one of my favorite parts about this game too.
+
+1273
+01:32:21,380 --> 01:32:22,647
+I know that a lot of people hate that.
+
+1274
+01:32:25,180 --> 01:32:25,687
+But I liked it.
+
+1275
+01:32:26,540 --> 01:32:27,483
+I thought it was interesting.
+
+1276
+01:32:33,380 --> 01:32:34,847
+We can come back and clean the quest up too.
+
+1277
+01:32:35,490 --> 01:32:37,855
+We can get the hammer.
+
+1278
+01:32:44,450 --> 01:32:52,336
+Always pick these up, you never know when you're gonna need them.
+
+1279
+01:32:57,520 --> 01:32:58,402
+I need jail level two.
+
+1280
+01:33:01,650 --> 01:33:02,150
+Nope.
+
+1281
+01:33:08,820 --> 01:33:10,365
+You're supposed to help the demons, dude.
+
+1282
+01:33:12,030 --> 01:33:13,050
+Not in this one!
+
+1283
+01:33:13,070 --> 01:33:18,377
+This is El Dio de Diablo de El Dio de los Muertos.
+
+1284
+01:33:20,640 --> 01:33:21,481
+You're thinking of a different game.
+
+1285
+01:33:36,340 --> 01:33:37,303
+The orange is pretty good.
+
+1286
+01:33:42,080 --> 01:33:42,580
+Almost there.
+
+1287
+01:33:46,500 --> 01:33:47,301
+Reckon I need you.
+
+1288
+01:33:57,240 --> 01:34:02,529
+nope look at how fucked up that is there's blood on that
+
+1289
+01:34:08,460 --> 01:34:08,960
+There it is.
+
+1290
+01:34:10,360 --> 01:34:12,039
+Is it three levels in the jail or only two?
+
+1291
+01:34:12,140 --> 01:34:12,702
+I don't remember.
+
+1292
+01:34:19,380 --> 01:34:21,890
+Why am I putting down portals in case I die?
+
+1293
+01:34:21,930 --> 01:34:25,094
+Have I learned nothing of what I'm doing right now?
+
+1294
+01:34:39,680 --> 01:34:48,087
+I love when somebody, when you don't have a high range on Paladin Ori yet, because it increases range every level, and you just keep hearing the like,
+
+1295
+01:34:52,450 --> 01:34:53,570
+when they lose it and gain it again.
+
+1296
+01:34:53,570 --> 01:34:58,560
+Alright, slow down.
+
+1297
+01:35:03,230 --> 01:35:05,400
+I actually think the Act 1 Mercenaries are one of my favorites.
+
+1298
+01:35:05,420 --> 01:35:07,507
+Because they can do stuff like this.
+
+1299
+01:35:08,350 --> 01:35:10,058
+I know Act 3 Mercenaries can do it too.
+
+1300
+01:35:12,850 --> 01:35:13,715
+But I like the...
+
+1301
+01:35:14,500 --> 01:35:15,141
+I like the archers
+
+1302
+01:35:20,870 --> 01:35:23,656
+I don't want this I don't want this either I don't want this
+
+1303
+01:35:29,930 --> 01:35:31,890
+My entire belt is mana potions.
+
+1304
+01:35:31,930 --> 01:35:32,451
+What am I doing?
+
+1305
+01:35:41,750 --> 01:35:43,283
+This is not a bad class in Diablo II.
+
+1306
+01:35:44,130 --> 01:35:50,584
+I think that's another reason why I like it a lot, is every class in Diablo II feels like it's worth playing a lot.
+
+1307
+01:35:53,470 --> 01:35:57,014
+I'm trying to think of what class I wouldn't want to play with.
+
+1308
+01:36:02,720 --> 01:36:12,613
+Now, obviously, there are some that are way better than others, but you can play anything in D2 and beat the game and get to hell and farm whatever you want.
+
+1309
+01:36:20,810 --> 01:36:21,664
+Assassin is not fun.
+
+1310
+01:36:22,010 --> 01:36:24,320
+Didn't they do a lot of changes in Resurrected?
+
+1311
+01:36:24,420 --> 01:36:28,436
+They did a huge balance patch last year or a year ago, whatever it was.
+
+1312
+01:36:29,400 --> 01:36:30,350
+I didn't look into any of it.
+
+1313
+01:36:31,380 --> 01:36:33,725
+But that was pretty controversial when they did that.
+
+1314
+01:36:36,150 --> 01:36:40,296
+The nature of taking a game like this and saying, hey, we're going to do a balance patch to it.
+
+1315
+01:36:42,760 --> 01:36:43,550
+How was it received?
+
+1316
+01:36:43,590 --> 01:36:44,779
+I didn't play it since then.
+
+1317
+01:36:46,210 --> 01:36:47,176
+I think I played it before.
+
+1318
+01:36:47,820 --> 01:36:48,708
+2.4 was from 2023.
+
+1319
+01:36:50,000 --> 01:36:52,447
+Yeah, I definitely played before that patch.
+
+1320
+01:36:53,430 --> 01:36:56,305
+I played it at launch and I played it for months after launch.
+
+1321
+01:36:57,170 --> 01:36:58,994
+And then I put it down for till now.
+
+1322
+01:37:01,360 --> 01:37:03,884
+so I wonder how it was received people liked it
+
+1323
+01:37:13,460 --> 01:37:14,774
+It'd be cool to get a unique right now.
+
+1324
+01:37:15,360 --> 01:37:16,522
+It's one of those low-level uniques.
+
+1325
+01:37:25,900 --> 01:37:26,743
+A lot of money's dropping.
+
+1326
+01:37:32,520 --> 01:37:33,685
+Alright, this is how you get caught.
+
+1327
+01:37:35,010 --> 01:37:36,131
+This is how you get caught and die.
+
+1328
+01:37:52,960 --> 01:37:53,489
+Alright, here we go.
+
+1329
+01:37:54,160 --> 01:37:56,368
+So this is, well now, here comes the inner cloister.
+
+1330
+01:37:56,770 --> 01:37:58,033
+I actually have to lock in for this.
+
+1331
+01:38:01,500 --> 01:38:05,747
+Once we get to Inner Cloister, we're pretty much at Ondario in about 10 to 20 minutes.
+
+1332
+01:38:07,730 --> 01:38:10,264
+And it's pretty scary in there, I'm not going to lie.
+
+1333
+01:38:11,290 --> 01:38:12,847
+Yeah, it's pretty scary in there too.
+
+1334
+01:38:13,090 --> 01:38:14,013
+Can you do all that for me?
+
+1335
+01:38:16,300 --> 01:38:17,506
+Oh, you always were such a good shot.
+
+1336
+01:38:20,620 --> 01:38:21,685
+Just go ahead and kill everything.
+
+1337
+01:38:22,590 --> 01:38:23,090
+That'd be great.
+
+1338
+01:38:25,090 --> 01:38:26,152
+I'm getting experience for it.
+
+1339
+01:38:36,890 --> 01:38:37,660
+Just keep, you know what?
+
+1340
+01:38:38,450 --> 01:38:38,981
+Keep going.
+
+1341
+01:38:39,390 --> 01:38:40,203
+They can't come out.
+
+1342
+01:38:40,650 --> 01:38:41,351
+They can't get us.
+
+1343
+01:38:47,320 --> 01:38:48,200
+I'll sit here all night.
+
+1344
+01:38:48,220 --> 01:38:48,720
+I don't care.
+
+1345
+01:38:49,280 --> 01:38:52,024
+There's way too many champion and unique monsters in here.
+
+1346
+01:38:55,670 --> 01:38:56,222
+You just do you.
+
+1347
+01:38:56,570 --> 01:38:57,072
+I'll be alright.
+
+1348
+01:39:02,550 --> 01:39:03,186
+I want the health.
+
+1349
+01:39:03,350 --> 01:39:05,450
+Alright, now... Thorns again.
+
+1350
+01:39:05,470 --> 01:39:06,739
+This'll be 330%.
+
+1351
+01:39:06,880 --> 01:39:07,380
+370% return damage.
+
+1352
+01:39:16,540 --> 01:39:17,721
+I hope Andariel hits me.
+
+1353
+01:39:27,950 --> 01:39:28,591
+Get a different angle.
+
+1354
+01:39:35,040 --> 01:39:37,174
+You're shooting a wall right now, but it's okay.
+
+1355
+01:39:38,080 --> 01:39:38,743
+You did a lot of work.
+
+1356
+01:39:42,640 --> 01:39:43,478
+I gave you that new bow.
+
+1357
+01:39:43,560 --> 01:39:44,060
+Doesn't it work?
+
+1358
+01:39:44,180 --> 01:39:44,680
+Good.
+
+1359
+01:39:47,910 --> 01:39:48,913
+Alright, I think I'm safe to open this.
+
+1360
+01:39:54,630 --> 01:39:57,358
+Lightning is the scariest thing to see in this game, by far.
+
+1361
+01:40:01,090 --> 01:40:04,864
+Those beetles in Act 2 is a jump scare every time you attack them.
+
+1362
+01:40:06,330 --> 01:40:07,209
+Hey, look, she leveled up too.
+
+1363
+01:40:07,250 --> 01:40:07,650
+Perfect.
+
+1364
+01:40:07,650 --> 01:40:08,433
+Alright.
+
+1365
+01:40:12,630 --> 01:40:13,232
+Two-handed sword?
+
+1366
+01:40:16,320 --> 01:40:16,820
+8 to 17?
+
+1367
+01:40:20,160 --> 01:40:20,660
+I might just...
+
+1368
+01:40:25,950 --> 01:40:27,272
+You might just go with this right now.
+
+1369
+01:40:37,330 --> 01:40:38,045
+What time is it over there?
+
+1370
+01:40:38,270 --> 01:40:39,996
+Um, I think it's like 1 o'clock in the morning?
+
+1371
+01:40:41,300 --> 01:40:41,800
+1.30, 2?
+
+1372
+01:40:42,480 --> 01:40:43,194
+We're almost done, though.
+
+1373
+01:40:43,480 --> 01:40:46,204
+I imagine we'll be done in about 25 minutes, 30 minutes.
+
+1374
+01:40:51,150 --> 01:40:57,078
+I might take one more break We'll see I think I'll get there
+
+1375
+01:41:10,640 --> 01:41:11,823
+Yo, yo, yo, yo, yo.
+
+1376
+01:41:14,950 --> 01:41:16,255
+4.30 a.m. in Boston.
+
+1377
+01:41:17,800 --> 01:41:18,300
+Damn.
+
+1378
+01:41:20,270 --> 01:41:20,770
+That is late.
+
+1379
+01:41:23,970 --> 01:41:25,292
+I guess I have to run away, which I will.
+
+1380
+01:41:30,400 --> 01:41:33,957
+I always love the Diablo II Paladin two-handed swing.
+
+1381
+01:41:34,500 --> 01:41:37,969
+It's very, it's just an overhead swing for the most part to do a skill.
+
+1382
+01:41:42,420 --> 01:41:43,545
+Alright, we gotta get to the inner cloister.
+
+1383
+01:41:44,750 --> 01:41:45,531
+And I don't think it's over here.
+
+1384
+01:41:53,880 --> 01:41:54,886
+Am I already out of stamina?
+
+1385
+01:41:57,160 --> 01:41:58,181
+That barrel almost killed me.
+
+1386
+01:42:13,100 --> 01:42:13,600
+I'm not...
+
+1387
+01:42:15,670 --> 01:42:18,361
+I'm not over leveled for this, that's for sure.
+
+1388
+01:42:20,370 --> 01:42:22,049
+Alright, slow down, slow down, slow down.
+
+1389
+01:42:22,110 --> 01:42:24,333
+This is how you get killed.
+
+1390
+01:42:39,360 --> 01:42:40,836
+Just turn the stream off if you die.
+
+1391
+01:42:41,160 --> 01:42:41,742
+Yeah that sounds fun.
+
+1392
+01:42:44,030 --> 01:42:47,053
+If I die, the stream is just going to be turned off.
+
+1393
+01:42:55,180 --> 01:42:56,042
+Alright, it's gotta be right here.
+
+1394
+01:42:59,610 --> 01:43:00,110
+Yep.
+
+1395
+01:43:02,060 --> 01:43:03,586
+Alright, inner cloister.
+
+1396
+01:43:04,550 --> 01:43:05,451
+We're that much closer.
+
+1397
+01:43:12,860 --> 01:43:13,360
+Okay.
+
+1398
+01:43:18,460 --> 01:43:19,302
+Sell all this bullshit.
+
+1399
+01:43:25,660 --> 01:43:27,381
+No, no, no, no, I want to put those in my belt.
+
+1400
+01:43:38,530 --> 01:43:40,895
+I'm going to save the rejuvenation potions for Endarial.
+
+1401
+01:43:43,460 --> 01:43:45,779
+I'm probably going to get my ass kicked, dude.
+
+1402
+01:43:45,940 --> 01:43:46,802
+It's probably over.
+
+1403
+01:43:49,610 --> 01:43:50,110
+Not here.
+
+1404
+01:43:53,020 --> 01:43:53,960
+We've still got a long ways to go.
+
+1405
+01:43:53,980 --> 01:43:56,575
+Actually, it might be another, like, 20, 30 minutes from now.
+
+1406
+01:43:57,540 --> 01:43:58,074
+It depends.
+
+1407
+01:43:58,280 --> 01:44:02,371
+Whatever the RNG is of the catacombs.
+
+1408
+01:44:05,740 --> 01:44:06,863
+Alright, this is fine for now.
+
+1409
+01:44:13,980 --> 01:44:14,649
+Okay, I can just do that.
+
+1410
+01:44:14,730 --> 01:44:15,230
+Good.
+
+1411
+01:44:15,950 --> 01:44:16,450
+Alright.
+
+1412
+01:44:18,190 --> 01:44:18,690
+I'm ready.
+
+1413
+01:44:22,780 --> 01:44:23,280
+Let's go.
+
+1414
+01:44:27,970 --> 01:44:29,692
+Let's go.
+
+1415
+01:44:34,880 --> 01:44:35,888
+Take a potion, please.
+
+1416
+01:44:37,260 --> 01:44:40,125
+Oh boy, she's gonna die.
+
+1417
+01:44:43,510 --> 01:44:44,511
+I'm just gonna let her play the game.
+
+1418
+01:44:56,360 --> 01:44:57,100
+Okay, that was rough.
+
+1419
+01:44:57,100 --> 01:44:59,220
+I used all my potions on her.
+
+1420
+01:44:59,220 --> 01:45:05,770
+No, this place is scary.
+
+1421
+01:45:05,930 --> 01:45:06,430
+It is.
+
+1422
+01:45:13,900 --> 01:45:14,661
+It's very needed.
+
+1423
+01:45:31,070 --> 01:45:31,410
+Run.
+
+1424
+01:45:31,410 --> 01:45:31,810
+I'm running.
+
+1425
+01:45:31,810 --> 01:45:32,130
+I'm running.
+
+1426
+01:45:32,130 --> 01:45:32,630
+I'm running.
+
+1427
+01:45:40,950 --> 01:45:42,669
+Thorns is probably not a good idea.
+
+1428
+01:45:42,750 --> 01:45:44,411
+But what am I going to do?
+
+1429
+01:45:55,800 --> 01:45:56,300
+Bye.
+
+1430
+01:46:06,610 --> 01:46:07,869
+You aggroed the whole room?
+
+1431
+01:46:07,910 --> 01:46:08,764
+I... yeah.
+
+1432
+01:46:09,090 --> 01:46:15,664
+I was gonna run right to the, uh, entrance to the catacombs, but then I chickened out and then I panicked.
+
+1433
+01:46:18,370 --> 01:46:20,216
+Because I still want to kill the unique enemy.
+
+1434
+01:46:24,690 --> 01:46:27,435
+Dude, all it takes is one drop and I'm good.
+
+1435
+01:46:30,660 --> 01:46:32,585
+One unique drop and I'm done, right?
+
+1436
+01:46:39,160 --> 01:46:42,743
+I'm out of here That is great
+
+1437
+01:46:49,530 --> 01:46:51,577
+Yeah, if I can just get one bone snap, I'll be happy.
+
+1438
+01:46:55,450 --> 01:46:58,854
+A lot of potions on that guy.
+
+1439
+01:47:03,080 --> 01:47:04,184
+Alright, I'm gonna take it slow.
+
+1440
+01:47:05,830 --> 01:47:07,275
+This place will kill me.
+
+1441
+01:47:08,800 --> 01:47:10,529
+Especially the area where she is.
+
+1442
+01:47:12,640 --> 01:47:13,228
+Which is level 4.
+
+1443
+01:47:14,040 --> 01:47:14,918
+Let's get lucky and get...
+
+1444
+01:47:15,000 --> 01:47:19,010
+If I need level 2, I need the... Waypoint to level 2.
+
+1445
+01:47:23,280 --> 01:47:26,063
+Thank you.
+
+1446
+01:47:33,030 --> 01:47:33,950
+Yeah, hardcore does hit.
+
+1447
+01:47:33,950 --> 01:47:34,916
+I remember doing this before.
+
+1448
+01:47:37,110 --> 01:47:42,178
+And it does hit way different because in a typical setting, I would just be barreling through this and not care at all.
+
+1449
+01:47:43,840 --> 01:47:50,446
+But if you get caught on a doorway and attacked by 10 things and go, your whole game is over.
+
+1450
+01:47:55,790 --> 01:47:56,304
+Like right there.
+
+1451
+01:47:56,550 --> 01:47:58,453
+If I had ran down that hallway, that would've been a bad idea.
+
+1452
+01:48:09,910 --> 01:48:11,079
+Alright, I'm level... level 12.
+
+1453
+01:48:12,530 --> 01:48:13,989
+Alright, I'm- I'm in an alright spot.
+
+1454
+01:48:14,090 --> 01:48:15,431
+I'd like to be maybe more like 15.
+
+1455
+01:48:25,760 --> 01:48:26,682
+Ooh, good.
+
+1456
+01:48:34,680 --> 01:48:35,462
+Eh, that's alright.
+
+1457
+01:48:38,770 --> 01:48:39,918
+Ooh, that's very good.
+
+1458
+01:48:41,830 --> 01:48:43,029
+We want that poison reduction.
+
+1459
+01:48:43,070 --> 01:48:45,148
+Ondario has awful poison.
+
+1460
+01:48:45,350 --> 01:48:45,850
+Dude.
+
+1461
+01:48:51,150 --> 01:48:51,945
+Dude.
+
+1462
+01:48:52,190 --> 01:48:52,855
+Okay, cool.
+
+1463
+01:48:53,540 --> 01:48:55,133
+Wait, what are you doing?
+
+1464
+01:48:55,940 --> 01:48:56,641
+Oh, move to belly up.
+
+1465
+01:49:07,100 --> 01:49:12,100
+Alright, so I'm going to take one more break, because I might have to run around like an asshole when I fight Endario.
+
+1466
+01:49:12,100 --> 01:49:14,210
+It might take another 30 minutes or so.
+
+1467
+01:49:16,120 --> 01:49:20,657
+So I'll take one more break for the night, and I'll be back, and we'll finish this up.
+
+1468
+01:49:21,580 --> 01:49:22,080
+But not yet.
+
+1469
+01:49:33,380 --> 01:49:35,024
+Coming up on the hour here in a minute anyways.
+
+1470
+01:49:42,100 --> 01:49:45,264
+I feel naked without my mercenary though, especially in hardcore.
+
+1471
+01:50:03,720 --> 01:50:05,264
+Come on, my hit rating is so bad.
+
+1472
+01:50:12,100 --> 01:50:14,487
+Does Sacrifice have a bad hit rating?
+
+1473
+01:50:15,450 --> 01:50:20,015
+I feel like it does.
+
+1474
+01:50:24,180 --> 01:50:28,015
+D2 is the perfect length where dying on hardcore doesn't feel like a waste of time, but a learning experience.
+
+1475
+01:50:29,460 --> 01:50:34,089
+I mean, you can literally just run to catacombs immediately if you really wanted to.
+
+1476
+01:50:39,560 --> 01:50:40,325
+I took it pretty slow.
+
+1477
+01:50:42,380 --> 01:50:42,880
+There we go.
+
+1478
+01:50:42,980 --> 01:50:44,087
+I mean, we were just talking as well.
+
+1479
+01:50:46,100 --> 01:50:48,427
+Alright, find the waypoint and then take a break.
+
+1480
+01:50:49,490 --> 01:50:49,990
+That's the goal.
+
+1481
+01:50:58,770 --> 01:51:00,631
+that's horrible to see okay we're fine
+
+1482
+01:51:11,520 --> 01:51:14,257
+This thing's hurt a lot, especially if you find a unique or a champion.
+
+1483
+01:51:14,760 --> 01:51:16,121
+Usually there's like four champions.
+
+1484
+01:51:27,270 --> 01:51:27,770
+Oh my god.
+
+1485
+01:51:32,130 --> 01:51:32,651
+I'm out of stamina.
+
+1486
+01:51:41,520 --> 01:51:43,028
+Alright, I'm getting my mercenary back.
+
+1487
+01:51:43,430 --> 01:51:44,031
+Forget that.
+
+1488
+01:51:49,040 --> 01:51:50,408
+I feel way safer now.
+
+1489
+01:51:52,280 --> 01:51:53,144
+Alright, I'm gonna take a break now.
+
+1490
+01:51:54,450 --> 01:51:55,380
+This is the last break of the night.
+
+1491
+01:51:56,370 --> 01:51:56,870
+I'll be back.
+
+1492
+01:51:57,230 --> 01:51:58,345
+We'll do everything we need to do.
+
+1493
+01:51:58,730 --> 01:51:59,534
+We'll kill Andario.
+
+1494
+01:52:00,780 --> 01:52:02,709
+And I'll just look around Act 2 for a little bit.
+
+1495
+01:52:03,030 --> 01:52:04,091
+And then it is bedtime.
+
+1496
+01:52:12,400 --> 01:52:14,202
+So I'll be back in three minutes.
+
+1497
+01:52:22,890 --> 01:52:23,390
+See you very soon.
+
+1498
+01:55:27,140 --> 01:55:27,640
+Thank you.
+
+1499
+01:55:43,590 --> 01:55:44,472
+Perfect timing.
+
+1500
+01:55:47,680 --> 01:55:50,732
+Do you think it's hard to get back into D2 since your younger years?
+
+1501
+01:55:52,960 --> 01:55:54,385
+Not since the Resurrected came out.
+
+1502
+01:55:55,770 --> 01:56:00,277
+I think Resurrected's the perfect way to get back into it if you want to try it again.
+
+1503
+01:56:08,470 --> 01:56:08,970
+Okay.
+
+1504
+01:56:11,320 --> 01:56:12,027
+You know what we're doing.
+
+1505
+01:56:13,420 --> 01:56:14,190
+Thorns again.
+
+1506
+01:56:14,190 --> 01:56:15,973
+410 damage percentage.
+
+1507
+01:56:21,040 --> 01:56:21,540
+And.
+
+1508
+01:56:26,420 --> 01:56:28,490
+I'm already doing kind of a lot of damage with sacrifice.
+
+1509
+01:56:28,510 --> 01:56:29,613
+It seems kind of crazy this early.
+
+1510
+01:56:35,810 --> 01:56:36,372
+Vitality.
+
+1511
+01:56:38,800 --> 01:56:39,763
+Alright, it's time.
+
+1512
+01:56:45,260 --> 01:56:46,144
+I got my friend back.
+
+1513
+01:56:47,250 --> 01:56:49,110
+I have two town portals left.
+
+1514
+01:56:49,130 --> 01:56:49,891
+That ain't gonna cut it.
+
+1515
+01:57:04,520 --> 01:57:05,142
+Here we go.
+
+1516
+01:57:07,890 --> 01:57:08,970
+Don't get caught in here.
+
+1517
+01:57:08,990 --> 01:57:09,933
+Just keep going.
+
+1518
+01:57:12,380 --> 01:57:13,040
+Look for the waypoint.
+
+1519
+01:57:13,040 --> 01:57:13,741
+That's all we care about.
+
+1520
+01:57:21,850 --> 01:57:22,382
+Beautiful.
+
+1521
+01:57:22,750 --> 01:57:26,776
+Alright, so now I can come back here and farm Andariel whenever I want.
+
+1522
+01:57:28,980 --> 01:57:30,244
+And yes, I said Andariel.
+
+1523
+01:57:31,970 --> 01:57:32,631
+Not on Dario.
+
+1524
+01:57:36,400 --> 01:57:37,420
+Look at that, you'd love to see it.
+
+1525
+01:57:37,420 --> 01:57:40,708
+I need a key.
+
+1526
+01:57:45,660 --> 01:57:46,901
+Okay.
+
+1527
+01:57:55,270 --> 01:57:56,281
+Okay, I think I'll be alright.
+
+1528
+01:57:57,130 --> 01:57:58,580
+I don't think it's gonna be as horrible as it could be.
+
+1529
+01:57:58,620 --> 01:58:01,143
+The poison's gonna be awful, but I'm just gonna be a coward.
+
+1530
+01:58:07,170 --> 01:58:07,670
+That hurt.
+
+1531
+01:58:17,900 --> 01:58:19,301
+I'm not going in there.
+
+1532
+01:58:28,330 --> 01:58:28,931
+My God.
+
+1533
+01:58:33,660 --> 01:58:34,239
+That might be better.
+
+1534
+01:58:34,260 --> 01:58:35,200
+3 to 10.
+
+1535
+01:58:35,220 --> 01:58:35,720
+Yeah.
+
+1536
+01:58:38,790 --> 01:58:39,851
+817, now we're fine.
+
+1537
+01:58:51,060 --> 01:58:52,485
+I love- it's so funny when that happens.
+
+1538
+01:58:54,150 --> 01:58:56,916
+You get the weird piece that's just the hallway with the door, hallway with the door.
+
+1539
+01:59:03,590 --> 01:59:04,415
+Good morning, EU.
+
+1540
+01:59:05,260 --> 01:59:05,760
+Oh, EU!
+
+1541
+01:59:05,880 --> 01:59:06,539
+Good morning!
+
+1542
+01:59:06,560 --> 01:59:09,362
+How's it going?
+
+1543
+01:59:18,870 --> 01:59:20,111
+We're about to kill on Dario.
+
+1544
+01:59:32,100 --> 01:59:36,146
+I feel like I'm gonna run into it in... 10 seconds.
+
+1545
+01:59:45,720 --> 01:59:46,220
+Right over here.
+
+1546
+01:59:48,610 --> 01:59:49,609
+Good morning from Finland.
+
+1547
+01:59:49,650 --> 01:59:52,575
+Hey, good morning.
+
+1548
+02:00:02,330 --> 02:00:02,830
+Nope.
+
+1549
+02:00:03,870 --> 02:00:04,370
+Maybe down.
+
+1550
+02:00:04,750 --> 02:00:06,773
+It's going to be right next to the entrance, isn't it?
+
+1551
+02:00:11,480 --> 02:00:13,429
+Okay, come back, come back, come back, come back.
+
+1552
+02:00:15,640 --> 02:00:17,062
+Just in case I have to just be a coward.
+
+1553
+02:00:31,440 --> 02:00:32,281
+Come on, give me Unique.
+
+1554
+02:00:38,590 --> 02:00:41,765
+I think Uniques and D2 have a perfect drop rate without Magic Find 2.
+
+1555
+02:00:42,730 --> 02:00:44,100
+Because sometimes you just don't get one.
+
+1556
+02:00:44,160 --> 02:00:45,270
+Sometimes you'll get like three.
+
+1557
+02:00:46,340 --> 02:00:47,248
+Sometimes you get like ten.
+
+1558
+02:00:48,720 --> 02:00:49,259
+Alright, here we go.
+
+1559
+02:00:49,280 --> 02:00:49,780
+This is it.
+
+1560
+02:00:50,910 --> 02:00:51,628
+Alright, everybody.
+
+1561
+02:00:51,690 --> 02:00:52,250
+Place your bets.
+
+1562
+02:00:52,250 --> 02:00:54,002
+Will I actually beat Andariel right now?
+
+1563
+02:00:55,250 --> 02:00:55,690
+I don't know.
+
+1564
+02:00:55,690 --> 02:00:56,190
+Maybe.
+
+1565
+02:01:00,950 --> 02:01:02,712
+But we gotta get through this room first.
+
+1566
+02:01:08,740 --> 02:01:10,145
+It shouldn't be too much of a problem.
+
+1567
+02:01:11,790 --> 02:01:12,838
+Did you just open that door?
+
+1568
+02:01:13,140 --> 02:01:14,183
+Mercenaries can open the doors?
+
+1569
+02:01:19,800 --> 02:01:20,832
+Kill all the Shamans.
+
+1570
+02:01:21,520 --> 02:01:24,324
+Come back.
+
+1571
+02:01:38,690 --> 02:01:39,638
+Alright, any more Shamans?
+
+1572
+02:01:39,880 --> 02:01:40,961
+There's one hiding in the back.
+
+1573
+02:01:48,910 --> 02:01:49,433
+Okay, we're good.
+
+1574
+02:01:52,030 --> 02:01:54,153
+Do not open that door until I say so.
+
+1575
+02:02:06,970 --> 02:02:08,031
+Clear the whole room.
+
+1576
+02:02:19,120 --> 02:02:19,620
+Okay.
+
+1577
+02:02:25,950 --> 02:02:26,430
+We good?
+
+1578
+02:02:26,430 --> 02:02:28,301
+Are we ready?
+
+1579
+02:02:29,890 --> 02:02:31,053
+I got my town portal.
+
+1580
+02:02:37,550 --> 02:02:38,340
+Don't go in yet.
+
+1581
+02:02:39,170 --> 02:02:39,951
+Yeah, hold on.
+
+1582
+02:02:45,560 --> 02:02:48,400
+I always try to clear the room first before I fight.
+
+1583
+02:02:48,400 --> 02:02:49,341
+I don't want to aggro her yet.
+
+1584
+02:02:56,370 --> 02:02:57,080
+Do not go up there.
+
+1585
+02:02:57,830 --> 02:02:58,493
+Don't go up there!
+
+1586
+02:03:00,220 --> 02:03:02,828
+You're gonna aggro Andariel and you're gonna get us both killed.
+
+1587
+02:03:03,330 --> 02:03:04,642
+I know you're not on hardcore.
+
+1588
+02:03:05,450 --> 02:03:06,349
+I'm on hardcore.
+
+1589
+02:03:06,390 --> 02:03:07,372
+I know you get to come back.
+
+1590
+02:03:17,970 --> 02:03:18,470
+Yeah.
+
+1591
+02:03:31,160 --> 02:03:31,660
+Do not...
+
+1592
+02:03:31,940 --> 02:03:32,823
+Okay, please snipe him.
+
+1593
+02:03:37,600 --> 02:03:38,100
+Snipe him.
+
+1594
+02:03:40,860 --> 02:03:43,032
+If I go up there, I'm gonna aggro on Daryl and I don't want to do that.
+
+1595
+02:03:44,500 --> 02:03:45,162
+Good sniping.
+
+1596
+02:03:47,530 --> 02:03:48,030
+Okay.
+
+1597
+02:03:49,690 --> 02:03:50,455
+What do I have for potions?
+
+1598
+02:03:51,340 --> 02:03:52,442
+I need a full thing of potions.
+
+1599
+02:04:01,660 --> 02:04:02,240
+Are any on the ground?
+
+1600
+02:04:02,240 --> 02:04:03,420
+There's a mana on the ground.
+
+1601
+02:04:03,420 --> 02:04:05,950
+Alright, there's one.
+
+1602
+02:04:05,970 --> 02:04:06,571
+Two more on the ground.
+
+1603
+02:04:12,720 --> 02:04:15,322
+Okay, let me get... Let me get two more potions and I'll be alright.
+
+1604
+02:04:27,630 --> 02:04:29,060
+I'm just gonna get a fuckload of potions.
+
+1605
+02:04:29,120 --> 02:04:29,973
+Now I need... where is it?
+
+1606
+02:04:30,400 --> 02:04:31,847
+Um... Antidotes?
+
+1607
+02:04:34,600 --> 02:04:35,570
+That might be overkill.
+
+1608
+02:04:35,590 --> 02:04:36,713
+Is that way too much?
+
+1609
+02:04:43,270 --> 02:04:43,933
+I don't think it is.
+
+1610
+02:04:47,970 --> 02:04:48,810
+This is hardcore, man.
+
+1611
+02:04:48,810 --> 02:04:50,420
+I don't want to be poisoned for more than one second.
+
+1612
+02:04:50,420 --> 02:04:53,884
+Alright, and then I can just... Alright, I'm ready.
+
+1613
+02:04:59,070 --> 02:05:00,309
+There's a bet going on, by the way.
+
+1614
+02:05:00,390 --> 02:05:04,076
+Options are you either win, flee, or die.
+
+1615
+02:05:07,040 --> 02:05:09,529
+And could you bet on either one of those outcomes?
+
+1616
+02:05:12,600 --> 02:05:14,649
+It's either win, flee, or die.
+
+1617
+02:05:17,240 --> 02:05:21,999
+Okay, well... I-I-I'm ju- I don't know what's gonna happen!
+
+1618
+02:05:22,320 --> 02:05:22,820
+Good luck.
+
+1619
+02:05:25,910 --> 02:05:26,535
+Okay, here we go.
+
+1620
+02:05:28,330 --> 02:05:28,830
+Am I on...
+
+1621
+02:05:29,050 --> 02:05:30,028
+Okay, I'm on thorns.
+
+1622
+02:05:30,150 --> 02:05:30,650
+I'm ready.
+
+1623
+02:05:32,080 --> 02:05:32,581
+There she is!
+
+1624
+02:05:40,400 --> 02:05:41,165
+Oh my god, I'm gonna die!
+
+1625
+02:05:43,640 --> 02:05:44,403
+I have to kill this guy.
+
+1626
+02:05:49,140 --> 02:05:49,728
+No, fuck!
+
+1627
+02:05:49,850 --> 02:05:50,651
+I needed her alive!
+
+1628
+02:06:04,970 --> 02:06:05,569
+Get over here!
+
+1629
+02:06:05,590 --> 02:06:14,802
+Oh my god, don't get stuck.
+
+1630
+02:06:27,230 --> 02:06:27,730
+Oh fuck!
+
+1631
+02:06:27,810 --> 02:06:28,310
+Oh my god!
+
+1632
+02:06:28,530 --> 02:06:29,400
+Oh my god, I have to leave!
+
+1633
+02:06:29,420 --> 02:06:29,920
+I have to run!
+
+1634
+02:06:30,240 --> 02:06:30,849
+I think I have to flee.
+
+1635
+02:06:31,560 --> 02:06:32,563
+I need to go to my inventory.
+
+1636
+02:06:38,740 --> 02:06:49,400
+I gotta-
+
+1637
+02:06:49,440 --> 02:06:49,962
+Oh, fuck!
+
+1638
+02:06:52,770 --> 02:06:54,416
+What will everybody think of me?
+
+1639
+02:06:55,400 --> 02:06:56,483
+Hold on, I got an opportunity here.
+
+1640
+02:07:01,760 --> 02:07:03,429
+Fucking controller sucks for this.
+
+1641
+02:07:03,550 --> 02:07:04,851
+Okay, I'm sorry for everybody that's asleep.
+
+1642
+02:07:13,680 --> 02:07:14,181
+Alright, I'm ready.
+
+1643
+02:07:20,490 --> 02:07:21,960
+Dude, I got no more town portals either.
+
+1644
+02:07:21,960 --> 02:07:23,100
+I'm fine, I have one right there.
+
+1645
+02:07:23,100 --> 02:07:24,240
+Alright, here we go.
+
+1646
+02:07:24,240 --> 02:07:25,005
+You piece of shit.
+
+1647
+02:07:25,830 --> 02:07:26,619
+You have any idea who I am?
+
+1648
+02:07:27,530 --> 02:07:30,675
+look at her health already thorns is fucking insane here we go
+
+1649
+02:07:39,830 --> 02:07:40,330
+Yeah!
+
+1650
+02:07:41,290 --> 02:07:42,929
+Let's see, it's Andariel.
+
+1651
+02:07:43,030 --> 02:07:44,630
+It's normal Andariel.
+
+1652
+02:07:44,630 --> 02:07:46,632
+You guys thought that that was even hairy at all.
+
+1653
+02:07:56,020 --> 02:08:00,847
+Actually, the thorns is what made that actually worth doing that.
+
+1654
+02:08:03,410 --> 02:08:06,043
+That was gonna take me forever if I was... didn't have thorns.
+
+1655
+02:08:07,390 --> 02:08:07,890
+Am I though?
+
+1656
+02:08:11,370 --> 02:08:12,575
+I got a regular sapphire.
+
+1657
+02:08:13,660 --> 02:08:14,160
+Oops.
+
+1658
+02:08:23,810 --> 02:08:24,310
+Cool.
+
+1659
+02:08:25,040 --> 02:08:25,540
+Okay.
+
+1660
+02:08:26,680 --> 02:08:28,006
+Well, that's Act 1.
+
+1661
+02:08:29,070 --> 02:08:32,698
+And Daryl's death brings about renewed life for us all.
+
+1662
+02:08:33,460 --> 02:08:36,854
+We mourn the loss of our dear sisters, but at least...
+
+1663
+02:08:38,480 --> 02:08:38,980
+Cool.
+
+1664
+02:08:40,510 --> 02:08:41,275
+Let me see what I got here.
+
+1665
+02:08:43,630 --> 02:08:44,995
+Throwing Axe, huh?
+
+1666
+02:08:46,460 --> 02:08:47,059
+Oh, let's go to the cane.
+
+1667
+02:08:47,080 --> 02:08:47,580
+What am I doing?
+
+1668
+02:08:49,240 --> 02:08:49,922
+It is clear...
+
+1669
+02:08:57,160 --> 02:09:02,128
+This is a great victory indeed, but many more battles await.
+
+1670
+02:09:03,030 --> 02:09:07,150
+I will accompany you on your journey, leading what assistance I can.
+
+1671
+02:09:07,250 --> 02:09:09,453
+I don't even know this fucking game.
+
+1672
+02:09:14,100 --> 02:09:15,199
+Those are crazy.
+
+1673
+02:09:15,240 --> 02:09:17,927
+Oh, that's... Yeah.
+
+1674
+02:09:18,990 --> 02:09:19,792
+Just spear for a while.
+
+1675
+02:09:28,290 --> 02:09:29,189
+That's kind of good too, though.
+
+1676
+02:09:29,250 --> 02:09:29,750
+Alright.
+
+1677
+02:09:30,650 --> 02:09:31,150
+That's it.
+
+1678
+02:09:31,550 --> 02:09:32,316
+I'll see you later.
+
+1679
+02:09:33,970 --> 02:09:34,893
+Maybe we'll pick this up again.
+
+1680
+02:09:40,710 --> 02:09:43,290
+I would say not... Maybe tomorrow?
+
+1681
+02:09:43,290 --> 02:09:43,790
+The next day?
+
+1682
+02:09:44,520 --> 02:09:45,420
+Within the next two or three days.
+
+1683
+02:09:45,420 --> 02:09:45,920
+You know the deal.
+
+1684
+02:09:53,790 --> 02:09:54,499
+Thanks for staying up.
+
+1685
+02:09:55,450 --> 02:09:58,240
+Or if you're just going to bed now, get some sleep.
+
+1686
+02:09:58,280 --> 02:09:59,563
+Or if you're just waking up, good morning.
+
+1687
+02:10:02,330 --> 02:10:04,036
+Uh, well I'm just gonna keep going till I die.
+
+1688
+02:10:08,050 --> 02:10:08,950
+I did this before.
+
+1689
+02:10:08,970 --> 02:10:12,500
+It's not like a crazy gamer challenge to get to the end.
+
+1690
+02:10:12,580 --> 02:10:14,474
+Actually, we'll move once again to Act 5, though.
+
+1691
+02:10:15,220 --> 02:10:16,366
+Axe 4 is pretty dangerous.
+
+1692
+02:10:17,210 --> 02:10:18,078
+Especially on Nightmare.
+
+1693
+02:10:19,490 --> 02:10:20,351
+Well, I'll go till I die.
+
+1694
+02:10:26,020 --> 02:10:27,845
+I don't know when we're going to do it again, but we'll do it again soon.
+
+1695
+02:10:29,870 --> 02:10:30,180
+Cool.
+
+1696
+02:10:30,180 --> 02:10:30,680
+Alright.
+
+1697
+02:10:31,380 --> 02:10:31,780
+Take care.
+
+1698
+02:10:31,780 --> 02:10:32,280
+See you later.
+
+1699
+02:10:37,050 --> 02:10:37,631
+I have a good one.
+
+1700
+02:10:40,940 --> 02:10:43,647
+I think I've watched this cutscene maybe four or five hundred times.
+
+1701
+02:10:48,340 --> 02:10:53,514
+For those of you that have never seen that cutscene before, I'm very sorry that we just skipped it.
+
+1702
+02:10:55,640 --> 02:10:56,551
+How do I know I can trust you?
+
+1703
+02:10:57,280 --> 02:10:58,384
+How do I know I can trust you?
+
+1704
+02:11:00,430 --> 02:11:00,930
+Alright, goodbye.
+
+1705
+02:11:01,540 --> 02:11:02,040
+See you later.
+
+1706
+02:11:08,010 --> 02:11:08,931
+Bye-bye.
+
+1707
+02:11:47,000 --> 02:11:47,500
+you

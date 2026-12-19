@@ -1,0 +1,279 @@
+1
+00:00:08,950 --> 00:00:10,424
+Hey, what is going on everybody?
+
+2
+00:00:10,990 --> 00:00:14,806
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,670 --> 00:00:19,758
+And tonight, gonna be playing as the Sniper in a stipulation match.
+
+4
+00:00:20,720 --> 00:00:36,429
+Now, before I get into this, I want to talk about, uh, it's summertime right now, and the pollen in the air is making my voice and throat and nose all scratchy and screwy-louy, so I do apologize if in this video it sounds a little raspy, but hopefully this damn pollen goes away so I can breathe again.
+
+5
+00:00:38,370 --> 00:00:41,266
+Anyways, this is a stipulation match.
+
+6
+00:00:42,090 --> 00:00:49,679
+The series where I take a certain class and a certain loadout, and I have to follow a very very strict set of rules and guidelines during the entire video.
+
+7
+00:00:50,280 --> 00:00:56,259
+Now this video, playing as the sniper, I have to use the sniper rifle and the Jurati only.
+
+8
+00:00:56,740 --> 00:00:59,055
+Now here's the big kicker, that doesn't sound so bad, now does it?
+
+9
+00:00:59,800 --> 00:01:03,769
+The big stipulation here is I can only no-scope with this sniper rifle.
+
+10
+00:01:04,330 --> 00:01:11,509
+Now, this was requested a very, very long time ago, back when I first started the stipulation series to begin with, and I've never been able to get a gameplay.
+
+11
+00:01:11,990 --> 00:01:13,948
+It has taken me so long to get this.
+
+12
+00:01:14,110 --> 00:01:17,270
+It is very, very difficult, and I suggest you try it out.
+
+13
+00:01:17,350 --> 00:01:23,849
+If you've never tried something like this before, jump into a server and just try to do this, throw the Jurati on somebody and no-scope.
+
+14
+00:01:24,330 --> 00:01:25,600
+It is freaking hard.
+
+15
+00:01:26,790 --> 00:01:32,269
+Specifically, because when you throw the Jurati on somebody and you no-scope them... Well, you know, let's start from the beginning here.
+
+16
+00:01:32,630 --> 00:01:37,039
+When you no-scope somebody in general, it's only going to do about 50 damage.
+
+17
+00:01:37,620 --> 00:01:41,452
+So when you throw the Jurati on somebody, you increase that number to about 65 to 72.
+
+18
+00:01:44,120 --> 00:01:45,838
+which really isn't that big of an increase.
+
+19
+00:01:46,080 --> 00:01:52,169
+If you look at the damage spread and the random number generation in this game, it only ends up being about 20 extra damage.
+
+20
+00:01:52,770 --> 00:01:58,609
+So it turns out, you're better off not using the Jurati to begin with, if you're going to do this stipulation, of course.
+
+21
+00:01:59,050 --> 00:01:59,963
+Because let's think of it like this.
+
+22
+00:02:00,450 --> 00:02:02,157
+When you throw the Jurati, it takes about...
+
+23
+00:02:02,960 --> 00:02:06,898
+three seconds for you to throw the Jurati, get your weapon back up ready to shoot.
+
+24
+00:02:07,360 --> 00:02:11,135
+So after that, when you shoot somebody, let's say you connect with someone, it does 68 damage.
+
+25
+00:02:12,360 --> 00:02:13,232
+That's fantastic.
+
+26
+00:02:13,840 --> 00:02:23,349
+But in the time it takes to pull out the rifle after throwing out the Jurati, you could have potentially already no-scoped two or three times and done more damage than that one Jurati shot.
+
+27
+00:02:24,210 --> 00:02:31,140
+So with that out of the way, which that kind of goes over the whole process of how this setup works, I told you it's very, very difficult.
+
+28
+00:02:31,240 --> 00:02:32,674
+This is so hard to do this.
+
+29
+00:02:33,260 --> 00:02:37,097
+I only got maybe two or three kills in a row before I would get killed by somebody.
+
+30
+00:02:37,680 --> 00:02:38,995
+It's just super, super hard.
+
+31
+00:02:39,460 --> 00:02:41,687
+And I came to the conclusion while I was doing this,
+
+32
+00:02:42,490 --> 00:02:43,943
+I'm pretty much a gimped scout.
+
+33
+00:02:44,690 --> 00:02:46,244
+And here's my explanation for that.
+
+34
+00:02:46,850 --> 00:02:49,246
+So I'm using a hip-firing hitscan weapon.
+
+35
+00:02:49,910 --> 00:02:54,879
+The only other classes that have hitscan weapons are the soldier, the scout, and the engineer.
+
+36
+00:02:55,480 --> 00:03:01,258
+Now, I'm not going to really count the pistol that much, or really any of the melee items, because those are technically hitscan as well.
+
+37
+00:03:01,820 --> 00:03:03,713
+I'm just talking primary or secondary.
+
+38
+00:03:04,760 --> 00:03:13,949
+So I have a scattergun as the sniper, except it shoots a whole lot slower, it does a hell of a lot less damage, and it only shoots one pellet.
+
+39
+00:03:15,310 --> 00:03:16,223
+And I run slower.
+
+40
+00:03:16,670 --> 00:03:18,066
+I don't run as fast as a scout either.
+
+41
+00:03:18,430 --> 00:03:28,170
+So when you play this setup as the sniper, essentially you're just taking the scout, clubbing him in the head with a bowling pin, and then letting him out of spawn and saying, okay, go kill the red team.
+
+42
+00:03:28,250 --> 00:03:30,516
+And he's like, Joey, what time is it?
+
+43
+00:03:32,320 --> 00:03:38,930
+And it really is no surprise that when you go up against any other class, really any other class, it is very hard to kill them.
+
+44
+00:03:39,190 --> 00:03:40,920
+And they are going to get you probably 80% of the time.
+
+45
+00:03:42,610 --> 00:03:47,410
+But that does not mean this is not fun, and should not be tried at least a couple of times.
+
+46
+00:03:47,490 --> 00:03:52,088
+And it took me, like I said, a while before I got this down, before I got the actual strategy down.
+
+47
+00:03:52,630 --> 00:03:55,186
+But it is really cool when you kill one or two people like that.
+
+48
+00:03:55,750 --> 00:03:57,340
+It's very interesting, makes you feel good.
+
+49
+00:03:58,950 --> 00:04:02,499
+So here are just a couple of examples of how I got these kills that you're seeing.
+
+50
+00:04:02,880 --> 00:04:04,239
+So this soldier hits me with a rocket.
+
+51
+00:04:04,340 --> 00:04:07,757
+I know for a fact he's coming in the room, and sure enough, there he is, right in his face.
+
+52
+00:04:08,300 --> 00:04:12,708
+If I had thrown the Jurati at him when he came into the room, I probably would have died.
+
+53
+00:04:13,490 --> 00:04:16,047
+He turns that corner and shoots one rocket at me.
+
+54
+00:04:16,490 --> 00:04:20,208
+I will explode all over the walls, all over all the nice paintings in that room.
+
+55
+00:04:20,670 --> 00:04:22,758
+There are no paintings in that room, but you get the idea.
+
+56
+00:04:23,140 --> 00:04:24,351
+I would have instantly died.
+
+57
+00:04:25,340 --> 00:04:30,389
+So killing that scout right there is a pretty good example of knowing when somebody is trying to get health.
+
+58
+00:04:30,950 --> 00:04:34,166
+Because as you saw, he was jumping all over the place, trying to get over me.
+
+59
+00:04:34,870 --> 00:04:37,868
+And I was certain if I put one bullet into him, I would have killed him.
+
+60
+00:04:38,270 --> 00:04:41,318
+And those two examples, no Jurati was thrown at all.
+
+61
+00:04:42,120 --> 00:04:48,089
+And that, of course, goes back to my previous point of me not using the Jurati and how it's a little easier to not throw the Jurati.
+
+62
+00:04:49,010 --> 00:04:52,889
+So while this commentary comes to a close, I just want to say thank you, of course, for watching.
+
+63
+00:04:53,010 --> 00:04:53,896
+I really do appreciate it.
+
+64
+00:04:54,460 --> 00:04:55,738
+And I will see you guys all next time.
+
+65
+00:04:55,900 --> 00:04:57,696
+More stipulations are in the works.
+
+66
+00:04:58,180 --> 00:04:59,998
+I think Pyro is going to be the next one.
+
+67
+00:05:00,220 --> 00:05:00,720
+We will see.
+
+68
+00:05:01,540 --> 00:05:02,215
+So peace, guys.
+
+69
+00:05:02,460 --> 00:05:03,191
+I'll see you all soon.
+
+70
+00:05:03,780 --> 00:05:05,262
+And take care, everybody.

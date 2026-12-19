@@ -1,0 +1,7983 @@
+1
+00:01:24,630 --> 00:01:25,774
+Hey, hi guys.
+
+2
+00:01:27,760 --> 00:01:30,711
+Hope you're having a good Saturday afternoon.
+
+3
+00:01:33,080 --> 00:01:34,630
+Hi, my name is Jeremy.
+
+4
+00:01:36,100 --> 00:01:37,605
+Sometimes we play video wake-ups here.
+
+5
+00:01:41,920 --> 00:01:43,274
+And that's what we're going to do.
+
+6
+00:01:43,860 --> 00:01:44,947
+Something's wrong with me tonight.
+
+7
+00:01:46,980 --> 00:01:47,604
+Something's not right.
+
+8
+00:01:49,820 --> 00:01:50,748
+Something's not right with me.
+
+9
+00:01:52,200 --> 00:01:53,812
+No, we're gonna play The Pursuit of Justice.
+
+10
+00:01:54,820 --> 00:01:55,430
+I got it to work.
+
+11
+00:01:56,020 --> 00:01:58,366
+I got my Windows 98 virtual machine to work.
+
+12
+00:01:59,690 --> 00:02:02,903
+So, let's hope this actually does what it's supposed to do.
+
+13
+00:02:04,490 --> 00:02:05,167
+Nervous streamer.
+
+14
+00:02:05,270 --> 00:02:05,770
+No, I don't know.
+
+15
+00:02:05,810 --> 00:02:07,473
+I'm, like, tired or something.
+
+16
+00:02:10,600 --> 00:02:12,679
+This actually was pretty exhausting to get this to work.
+
+17
+00:02:12,800 --> 00:02:13,387
+I'm exhausted.
+
+18
+00:02:14,420 --> 00:02:15,298
+Give me a break, guys.
+
+19
+00:02:15,400 --> 00:02:17,134
+Go on.
+
+20
+00:02:17,900 --> 00:02:19,470
+Yeah, this is a Windows 98 virtual machine.
+
+21
+00:02:20,960 --> 00:02:22,579
+And in it, we're gonna play the Pursuit of Justice.
+
+22
+00:02:22,660 --> 00:02:25,220
+It's an FMV crime lawyer game.
+
+23
+00:02:25,240 --> 00:02:27,840
+I have no fucking idea.
+
+24
+00:02:27,860 --> 00:02:29,705
+I just bought it from Amazon because I thought it looked funny.
+
+25
+00:02:31,850 --> 00:02:32,869
+This could be a terrible stream.
+
+26
+00:02:32,910 --> 00:02:33,658
+It could be a great stream.
+
+27
+00:02:34,690 --> 00:02:35,916
+You have to roll the dice when you come here.
+
+28
+00:02:38,550 --> 00:02:40,248
+You have to stop downloading Injustice for that?
+
+29
+00:02:40,390 --> 00:02:41,168
+How is Injustice 2?
+
+30
+00:02:41,270 --> 00:02:41,770
+Is it fun?
+
+31
+00:02:43,010 --> 00:02:43,594
+Or is it like, eh?
+
+32
+00:02:46,330 --> 00:02:47,198
+What happened to Yakuza?
+
+33
+00:02:48,530 --> 00:02:53,579
+Um... I want my internal capture card to work before I play Yakuza again.
+
+34
+00:02:54,260 --> 00:03:00,777
+Because I did go back and watch some of the VOD and, like, the audio sync issues with my Elgato... Like, they are enough for me to be fucking annoyed.
+
+35
+00:03:01,900 --> 00:03:05,020
+So... That's gonna get fixed this weekend.
+
+36
+00:03:05,080 --> 00:03:07,026
+We're gonna go back strong to that probably on Tuesday.
+
+37
+00:03:08,370 --> 00:03:09,475
+And, uh, you know...
+
+38
+00:03:12,630 --> 00:03:14,945
+We'll get back to square one with that.
+
+39
+00:03:15,770 --> 00:03:16,270
+You know.
+
+40
+00:03:20,780 --> 00:03:21,280
+Oh, hey!
+
+41
+00:03:24,640 --> 00:03:25,404
+Oh, hey!
+
+42
+00:03:28,160 --> 00:03:28,878
+Why am I so big?
+
+43
+00:03:28,980 --> 00:03:29,808
+Alright, let's go.
+
+44
+00:03:30,940 --> 00:03:32,206
+This game might just fucking break.
+
+45
+00:03:33,210 --> 00:03:34,519
+And I'm not prepared for that.
+
+46
+00:03:35,990 --> 00:03:36,490
+Yes, I am.
+
+47
+00:03:36,510 --> 00:03:37,283
+I'm always prepared.
+
+48
+00:03:37,730 --> 00:03:38,556
+I'm prepared for anything.
+
+49
+00:03:40,470 --> 00:03:41,529
+So let's move over here.
+
+50
+00:03:41,610 --> 00:03:42,254
+Hey, look at that.
+
+51
+00:03:43,420 --> 00:03:43,995
+Windows 98.
+
+52
+00:03:44,180 --> 00:03:51,308
+I hope this works, because if it doesn't, then I'm gonna be in a lot of trouble.
+
+53
+00:03:53,090 --> 00:03:54,519
+Hopefully there's no nudity in this game.
+
+54
+00:03:56,290 --> 00:03:56,790
+There could be.
+
+55
+00:03:58,210 --> 00:03:59,464
+You're literally never prepared.
+
+56
+00:03:59,990 --> 00:04:00,708
+Yes I am, come on.
+
+57
+00:04:00,770 --> 00:04:02,321
+You know how hard it is to prepare this shit?
+
+58
+00:04:03,550 --> 00:04:06,286
+I didn't just open up a fucking box from GameStop and press play.
+
+59
+00:04:07,070 --> 00:04:10,184
+I had to go install a computer inside of my computer.
+
+60
+00:04:11,490 --> 00:04:12,848
+That's not just like opening a fucking box.
+
+61
+00:04:13,010 --> 00:04:14,837
+That's not just opening a fucking box, okay?
+
+62
+00:04:15,740 --> 00:04:17,210
+I didn't go get a key and open a crate.
+
+63
+00:04:18,740 --> 00:04:20,450
+I had to install a computer in my computer.
+
+64
+00:04:22,160 --> 00:04:23,125
+And you know how fucking hard that is?
+
+65
+00:04:25,940 --> 00:04:27,369
+You know how much nudity is in this game?
+
+66
+00:04:27,470 --> 00:04:27,987
+Alright, let's go.
+
+67
+00:04:28,090 --> 00:04:29,538
+Alright, here we go.
+
+68
+00:04:31,550 --> 00:04:37,289
+Double-clicking, you know, like say your fucking prayers Hopefully you can hear it too.
+
+69
+00:04:37,530 --> 00:04:38,030
+There we go.
+
+70
+00:04:38,430 --> 00:04:40,409
+Here it comes Here we go.
+
+71
+00:04:40,530 --> 00:04:44,515
+The pursuit of justice Why is there a red outline?
+
+72
+00:04:59,450 --> 00:05:02,133
+Okay, ladies and gentlemen, it works perfectly fine.
+
+73
+00:05:09,660 --> 00:05:10,651
+Oh my god.
+
+74
+00:05:11,480 --> 00:05:11,980
+Okay.
+
+75
+00:05:13,040 --> 00:05:13,646
+This is a dog.
+
+76
+00:05:15,180 --> 00:05:15,974
+Special delivery.
+
+77
+00:05:16,320 --> 00:05:17,328
+Sign here, please.
+
+78
+00:05:18,900 --> 00:05:21,165
+I already put my name in here.
+
+79
+00:05:23,130 --> 00:05:24,365
+I wrote my name already.
+
+80
+00:05:24,810 --> 00:05:25,582
+I skipped everything.
+
+81
+00:05:26,110 --> 00:05:27,004
+I didn't see that, though.
+
+82
+00:05:27,430 --> 00:05:27,951
+That's not good.
+
+83
+00:05:31,000 --> 00:05:31,500
+Okay.
+
+84
+00:05:32,820 --> 00:05:33,320
+So.
+
+85
+00:05:34,060 --> 00:05:34,785
+Case selection.
+
+86
+00:05:37,180 --> 00:05:39,174
+I guess we pick a certain case we want to work on.
+
+87
+00:05:40,080 --> 00:05:45,265
+Is the Sunset Boulevard Deuce, the Gatsby Diamond Jewelry Theft, or the Rat Tattoo Murder?
+
+88
+00:05:50,170 --> 00:05:52,355
+Well, I think I know which one you guys are going to want me to do.
+
+89
+00:05:54,340 --> 00:05:55,689
+If I'm going to be honest.
+
+90
+00:05:57,220 --> 00:05:59,049
+Why would I even do a poll?
+
+91
+00:06:01,480 --> 00:06:02,549
+Alright, let's preview this one.
+
+92
+00:06:03,860 --> 00:06:11,009
+When a pool hall challenge turns from a game of nine ball to a dangerous skirmish between two rival Chinese gangs, young Tommy Woo loses his life.
+
+93
+00:06:11,530 --> 00:06:17,909
+Innocent victim or calculated target, it's you against the defense in a high-profile case, fresh out of today's headlines.
+
+94
+00:06:18,370 --> 00:06:22,450
+Murder weapon, motive, passionate testimony, it's all there and it's time for the District Attorney to make a stand.
+
+95
+00:06:22,510 --> 00:06:25,960
+Alright, let's hope this works.
+
+96
+00:06:26,060 --> 00:06:30,468
+Because if it doesn't, I'm gonna be very, very upset.
+
+97
+00:06:31,910 --> 00:06:32,410
+Oh well.
+
+98
+00:06:32,990 --> 00:06:33,490
+Here we go.
+
+99
+00:06:33,890 --> 00:06:34,899
+Rat tattoo murder.
+
+100
+00:06:36,230 --> 00:06:36,730
+Play.
+
+101
+00:06:38,530 --> 00:06:39,665
+Wait, not play, not play.
+
+102
+00:06:40,030 --> 00:06:42,446
+Well first we have to like fucking sacrifice somebody.
+
+103
+00:06:43,090 --> 00:06:44,094
+To make sure this works.
+
+104
+00:06:45,920 --> 00:06:46,965
+Alright, they've been sacrificed.
+
+105
+00:06:50,300 --> 00:06:50,890
+Oh yeah.
+
+106
+00:06:51,520 --> 00:06:52,029
+You're him.
+
+107
+00:06:52,640 --> 00:06:54,643
+It was you who sent my brother up the river.
+
+108
+00:06:58,890 --> 00:06:59,772
+Did I already lose?
+
+109
+00:07:08,070 --> 00:07:10,669
+Everybody's a fucking malfunctioning android.
+
+110
+00:07:10,750 --> 00:07:11,710
+What do I have to do?
+
+111
+00:07:11,730 --> 00:07:13,633
+Have to go to the deputy's office?
+
+112
+00:07:37,520 --> 00:07:38,177
+I don't understand.
+
+113
+00:07:38,280 --> 00:07:45,590
+Uh, I guess I have to like... Like if nothing happens in here.
+
+114
+00:07:45,790 --> 00:07:46,290
+Okay, cool.
+
+115
+00:07:46,290 --> 00:07:47,964
+What is this?
+
+116
+00:07:48,610 --> 00:07:49,398
+Lawyer's Lounge.
+
+117
+00:07:50,670 --> 00:07:51,170
+Okay.
+
+118
+00:07:53,130 --> 00:07:55,535
+Should I watch the TV?
+
+119
+00:07:58,080 --> 00:07:59,864
+You kids have got to stop the violence.
+
+120
+00:08:03,150 --> 00:08:06,182
+You young people have got to stop all the killing.
+
+121
+00:08:08,130 --> 00:08:08,410
+Tell me.
+
+122
+00:08:08,410 --> 00:08:08,610
+Show me.
+
+123
+00:08:08,610 --> 00:08:09,352
+What am I supposed to do?
+
+124
+00:08:14,830 --> 00:08:15,330
+I don't get this.
+
+125
+00:08:18,180 --> 00:08:19,648
+Is this like one of those Pac-Man tables?
+
+126
+00:08:21,640 --> 00:08:22,405
+All rise!
+
+127
+00:08:24,640 --> 00:08:25,925
+It's time now to play
+
+128
+00:08:29,520 --> 00:08:33,857
+The audio is certainly trying its best.
+
+129
+00:08:34,480 --> 00:08:36,320
+Yeah, uh, choose a point value.
+
+130
+00:08:36,360 --> 00:08:37,709
+The higher the number, the tougher the question.
+
+131
+00:08:37,810 --> 00:08:38,934
+What the fuck is going on?
+
+132
+00:08:44,130 --> 00:08:45,523
+Alright, just get me out of here.
+
+133
+00:08:46,270 --> 00:08:51,537
+Like, I need to go, like, fucking... Where's, like, the rat tattoo murderer?
+
+134
+00:08:54,360 --> 00:08:54,882
+Alright, go back.
+
+135
+00:08:56,510 --> 00:08:57,690
+Yeah, why was he a cartoonist?
+
+136
+00:08:57,690 --> 00:08:59,539
+Okay, District Attorney, here we go.
+
+137
+00:08:59,640 --> 00:09:00,168
+Frank Jarrett.
+
+138
+00:09:00,920 --> 00:09:02,155
+Let's see how much- here we go.
+
+139
+00:09:02,620 --> 00:09:03,341
+Whoa!
+
+140
+00:09:21,840 --> 00:09:25,038
+Suspect's name is Michael Fong.
+
+141
+00:09:25,320 --> 00:09:26,595
+He's a member of a Chu Sing.
+
+142
+00:09:27,000 --> 00:09:28,147
+That's a Chinese gang.
+
+143
+00:09:30,300 --> 00:09:33,520
+A group of kids, mostly ABCs, American-born Chinese.
+
+144
+00:09:33,560 --> 00:09:34,586
+Wait a minute!
+
+145
+00:09:36,780 --> 00:09:37,512
+I know that actor!
+
+146
+00:09:37,980 --> 00:09:40,478
+They were pretty much minding their own business on the night of January 24th.
+
+147
+00:09:40,740 --> 00:09:41,328
+Hold on, what?
+
+148
+00:09:42,280 --> 00:09:44,165
+Until three members of the Chu Sing come in.
+
+149
+00:09:46,210 --> 00:10:12,080
+one of the guys playing pool is a member of the resident gang the spring street boys and he's got a few it's a little shorter than the rest of his buddies and a 25 automatic so he shows the two sings and they decide to honor his request that they leave there was a security guard posted at the door but from what I understand he's got his nose in the racing form all the wireless is going on and uh he's got headphones on so he's completely oblivious
+
+150
+00:10:12,980 --> 00:10:18,507
+An hour and a half later, there's six Chu Sings that come barging in, and Michael Fong is the point man, the ringleader.
+
+151
+00:10:20,570 --> 00:10:21,070
+Oh, Jesus!
+
+152
+00:10:21,250 --> 00:10:23,269
+Only this time, he had one purpose in mind.
+
+153
+00:10:23,370 --> 00:10:24,869
+To get Tommy Woo.
+
+154
+00:10:24,950 --> 00:10:25,889
+This is, like, pretty good.
+
+155
+00:10:25,930 --> 00:10:32,170
+While hell breaks loose, Tommy gets stomped because he's down on the floor.
+
+156
+00:10:32,190 --> 00:10:33,286
+Whoa!
+
+157
+00:10:33,590 --> 00:10:34,523
+Stop it!
+
+158
+00:10:35,050 --> 00:10:39,399
+The bullet in the head makes sure he never gets up.
+
+159
+00:10:44,810 --> 00:10:47,109
+Anyway, that's what this one is all about.
+
+160
+00:10:47,230 --> 00:10:49,083
+So, uh, get to work.
+
+161
+00:10:50,170 --> 00:10:51,267
+Yeah, that was, like, better acting.
+
+162
+00:10:51,450 --> 00:10:54,027
+Like, 30 years ago, there was better acting in full motion games.
+
+163
+00:10:54,410 --> 00:10:55,349
+That's something to be said, right?
+
+164
+00:10:55,390 --> 00:10:59,030
+Alright, we got four days until the trial.
+
+165
+00:10:59,050 --> 00:11:04,276
+I don't know who we're supposed to be, uh... Who are we supposed to... What are we supposed to be doing?
+
+166
+00:11:08,520 --> 00:11:09,634
+Chief Deputy D.A.
+
+167
+00:11:10,060 --> 00:11:10,560
+Gerb.
+
+168
+00:11:12,440 --> 00:11:12,940
+Okay.
+
+169
+00:11:14,270 --> 00:11:15,320
+I can live in this place.
+
+170
+00:11:15,360 --> 00:11:17,999
+Is it me?
+
+171
+00:11:18,080 --> 00:11:19,291
+That's supposed to be me talking.
+
+172
+00:11:20,280 --> 00:11:21,259
+Okay, I got a phone call.
+
+173
+00:11:21,300 --> 00:11:21,800
+Who is it?
+
+174
+00:11:32,590 --> 00:11:33,268
+Pick it up.
+
+175
+00:11:33,330 --> 00:11:33,830
+Hello.
+
+176
+00:11:34,250 --> 00:11:35,520
+Four days is ridiculous.
+
+177
+00:11:36,810 --> 00:11:38,933
+I just got threatened, by the way.
+
+178
+00:12:07,170 --> 00:12:07,510
+Okay.
+
+179
+00:12:07,510 --> 00:12:09,630
+So I just got threatened.
+
+180
+00:12:09,630 --> 00:12:11,530
+Let's go to my new supercomputer.
+
+181
+00:12:11,550 --> 00:12:13,750
+Yeah, tell me what to do here.
+
+182
+00:12:13,750 --> 00:12:15,372
+But you can always show up early if you think you're ready.
+
+183
+00:12:27,690 --> 00:12:31,050
+First thing is the main menu, which shows you the different functions.
+
+184
+00:12:31,070 --> 00:12:32,184
+Why is this skipping?
+
+185
+00:12:32,610 --> 00:12:34,967
+The most important thing is the case constructor.
+
+186
+00:12:35,330 --> 00:12:37,937
+Why is this skipping like it's on a fucking record player?
+
+187
+00:12:38,960 --> 00:12:41,115
+This is where you organize your case for trial.
+
+188
+00:12:41,760 --> 00:12:47,317
+As you go around checking out all the evidence and testimony, you take a digital picture of the stuff that looks relevant.
+
+189
+00:12:48,180 --> 00:12:49,750
+And it shows up here in your toolbox.
+
+190
+00:12:49,770 --> 00:12:50,270
+Go to trial?
+
+191
+00:12:50,350 --> 00:12:51,739
+I have no evidence.
+
+192
+00:12:53,570 --> 00:12:57,286
+Anything that can be used as evidence, you can photograph with a digital camera.
+
+193
+00:12:58,210 --> 00:13:01,077
+If the camera's there and doesn't work, it's because your toolbar is full.
+
+194
+00:13:02,380 --> 00:13:03,889
+Hardcore mode trial now?
+
+195
+00:13:05,840 --> 00:13:06,869
+The first one... Okay.
+
+196
+00:13:08,100 --> 00:13:08,600
+Fine.
+
+197
+00:13:10,240 --> 00:13:10,740
+Going to trial.
+
+198
+00:13:10,880 --> 00:13:15,852
+Well, if you really think you're prepared enough, go ahead.
+
+199
+00:13:19,180 --> 00:13:19,680
+Yeah, I'm ready.
+
+200
+00:13:20,500 --> 00:13:21,858
+I'm ready to go to trial.
+
+201
+00:13:21,980 --> 00:13:23,370
+I just got hired.
+
+202
+00:13:24,840 --> 00:13:25,344
+All rise.
+
+203
+00:13:27,580 --> 00:13:29,863
+The Honorable Judge Lawrence Adams presiding.
+
+204
+00:13:34,350 --> 00:13:34,850
+Okay.
+
+205
+00:13:37,410 --> 00:13:39,847
+Your Honor, I don't have any fucking evidence.
+
+206
+00:13:40,350 --> 00:13:40,929
+I don't even know.
+
+207
+00:13:40,950 --> 00:13:41,669
+I just got hired.
+
+208
+00:13:41,710 --> 00:13:44,046
+I just got off the subway to my desk.
+
+209
+00:13:44,570 --> 00:13:47,258
+Ladies and gentlemen, court is now in session.
+
+210
+00:13:50,930 --> 00:13:52,913
+I literally haven't even opened up the wax seal.
+
+211
+00:14:10,850 --> 00:14:13,805
+The defendant is charged with first degree murder.
+
+212
+00:14:14,790 --> 00:14:17,548
+The evidence will show he is guilty.
+
+213
+00:14:17,870 --> 00:14:18,811
+Please insert CD2?
+
+214
+00:14:25,540 --> 00:14:26,040
+What?
+
+215
+00:14:26,380 --> 00:14:27,043
+Do I even have CD2?
+
+216
+00:14:30,200 --> 00:14:30,816
+I don't think I do.
+
+217
+00:14:30,960 --> 00:14:31,340
+Okay, I do.
+
+218
+00:14:31,340 --> 00:14:33,299
+Hold on, I'm going to insert the second disk.
+
+219
+00:14:33,400 --> 00:14:34,239
+Hold on a minute, guys.
+
+220
+00:14:34,280 --> 00:14:37,080
+I'm going to insert disk 2 to object to the murder.
+
+221
+00:14:37,100 --> 00:14:37,600
+Hold on.
+
+222
+00:14:42,170 --> 00:14:42,670
+Where is it?
+
+223
+00:14:43,450 --> 00:14:43,950
+Here it is.
+
+224
+00:14:50,110 --> 00:14:50,970
+That's so funny.
+
+225
+00:14:50,970 --> 00:14:51,715
+Alright, this is disk two.
+
+226
+00:14:54,090 --> 00:14:56,101
+Way to really take me out of the game, Pursuit of Justice.
+
+227
+00:14:57,910 --> 00:15:00,183
+Alright, insert CD two, The Rat Tattoo Murder.
+
+228
+00:15:01,410 --> 00:15:01,910
+Okay.
+
+229
+00:15:04,600 --> 00:15:06,820
+Okay, you gotta wait for windows to understand.
+
+230
+00:15:06,840 --> 00:15:09,280
+There we go.
+
+231
+00:15:09,280 --> 00:15:09,807
+Alright, witnesses.
+
+232
+00:15:10,860 --> 00:15:11,987
+I don't have any witnesses, I don't think.
+
+233
+00:15:14,260 --> 00:15:15,207
+I have no witnesses.
+
+234
+00:15:15,530 --> 00:15:16,420
+I can't even, like, click that.
+
+235
+00:15:17,270 --> 00:15:18,389
+Just give up.
+
+236
+00:15:18,430 --> 00:15:19,523
+I just spit everywhere.
+
+237
+00:15:20,070 --> 00:15:20,855
+Like, give up.
+
+238
+00:15:22,930 --> 00:15:24,440
+We brought all these people to trial.
+
+239
+00:15:25,970 --> 00:15:28,480
+Everybody get over here for me to say, by the way, I'm done.
+
+240
+00:15:28,520 --> 00:15:29,185
+I got nothing.
+
+241
+00:15:31,120 --> 00:15:31,666
+Revolving law.
+
+242
+00:15:32,820 --> 00:15:33,558
+Examining witnesses.
+
+243
+00:15:33,620 --> 00:15:35,408
+Okay.
+
+244
+00:15:38,080 --> 00:15:39,145
+Okay, case constructor.
+
+245
+00:15:40,130 --> 00:15:41,148
+Got this guy's beat up face.
+
+246
+00:15:41,250 --> 00:15:42,800
+I have literally nothing.
+
+247
+00:15:44,290 --> 00:15:45,051
+Okay, let's go back.
+
+248
+00:15:51,360 --> 00:15:52,188
+Okay.
+
+249
+00:15:53,400 --> 00:15:54,182
+How do I get out of here?
+
+250
+00:16:01,520 --> 00:16:02,223
+I don't have anything.
+
+251
+00:16:06,500 --> 00:16:07,302
+How do I leave?
+
+252
+00:16:11,290 --> 00:16:13,969
+At least one witness of the case can't proceed.
+
+253
+00:16:14,170 --> 00:16:18,267
+Okay, part of the screen is cut off?
+
+254
+00:16:19,090 --> 00:16:20,112
+No, hold on, I'll fix that.
+
+255
+00:16:23,420 --> 00:16:27,539
+Don't worry, I'll fix that.
+
+256
+00:16:27,680 --> 00:16:28,828
+I'm trapped in the courtroom.
+
+257
+00:16:30,420 --> 00:16:34,219
+I have to insert, like, oh, that was, like, my, like, hold on, move this.
+
+258
+00:16:34,380 --> 00:16:39,666
+Okay, relevant law, relevant codes.
+
+259
+00:16:43,290 --> 00:16:43,929
+Okay, that's fine.
+
+260
+00:16:43,950 --> 00:16:44,860
+Like, how do I get out of this?
+
+261
+00:16:44,900 --> 00:16:50,419
+Okay, I guess I got out.
+
+262
+00:16:50,580 --> 00:16:51,040
+Witnesses.
+
+263
+00:16:51,040 --> 00:16:51,340
+I don't know.
+
+264
+00:16:51,340 --> 00:16:52,655
+Okay, well, uh, alright.
+
+265
+00:16:53,060 --> 00:16:56,628
+Uh, I... At this time, Your Honor, the people rest.
+
+266
+00:17:02,380 --> 00:17:02,820
+I missed y'all.
+
+267
+00:17:02,820 --> 00:17:04,014
+Let me just insert disk three.
+
+268
+00:17:04,580 --> 00:17:05,368
+Hold on, give me one sec.
+
+269
+00:17:06,680 --> 00:17:08,241
+Let me just insert disk three.
+
+270
+00:17:17,510 --> 00:17:18,010
+Here he comes.
+
+271
+00:17:18,070 --> 00:17:19,274
+Oh my God.
+
+272
+00:17:24,390 --> 00:17:30,959
+Alright, what do you have to say?
+
+273
+00:17:31,640 --> 00:17:36,848
+Your Honor, I would like to make a motion to dismiss this case due to the insufficiency of the evidence.
+
+274
+00:17:37,790 --> 00:17:39,002
+Ocean Granite, Mr. Blaine.
+
+275
+00:17:39,830 --> 00:17:43,946
+Counselor, if you aren't going to do your homework, stay out of my courtroom.
+
+276
+00:17:45,110 --> 00:17:45,919
+Case dismissed.
+
+277
+00:17:46,910 --> 00:17:51,940
+Holy shit, does that guy have a face?
+
+278
+00:17:51,940 --> 00:17:52,798
+Alright, case dismissed.
+
+279
+00:17:52,900 --> 00:17:53,180
+I got 0%.
+
+280
+00:17:53,180 --> 00:17:54,245
+Oh my fucking god.
+
+281
+00:17:57,380 --> 00:17:57,880
+Hold on.
+
+282
+00:18:06,310 --> 00:18:08,922
+Do you remember this shit back in the day, you had to like change discs?
+
+283
+00:18:10,530 --> 00:18:13,490
+I had to put a new disk in just for them to tell me I failed the game.
+
+284
+00:18:13,530 --> 00:18:23,987
+We actually, I want to actually see, like I want to try to do something.
+
+285
+00:18:25,530 --> 00:18:28,229
+Don't worry about losing that case.
+
+286
+00:18:28,350 --> 00:18:29,184
+Oh, you lost one.
+
+287
+00:18:29,550 --> 00:18:30,202
+Big deal.
+
+288
+00:18:30,610 --> 00:18:34,087
+You know, you didn't expect to retire undefeated, did you?
+
+289
+00:18:34,790 --> 00:18:36,029
+So don't think about it.
+
+290
+00:18:36,090 --> 00:18:39,560
+Just go back to your office and get to work.
+
+291
+00:18:43,110 --> 00:18:43,390
+Oh no.
+
+292
+00:18:43,390 --> 00:18:44,832
+What the fuck is happening?
+
+293
+00:19:00,760 --> 00:19:01,730
+What the fuck was that?
+
+294
+00:19:02,780 --> 00:19:03,342
+Get to work.
+
+295
+00:19:08,520 --> 00:19:11,425
+I think the whole computer, I think my entire computer crashed.
+
+296
+00:19:14,110 --> 00:19:15,101
+Yeah, yeah, it did.
+
+297
+00:19:15,990 --> 00:19:16,450
+Hold on.
+
+298
+00:19:16,450 --> 00:19:20,183
+Let me just reset the machine.
+
+299
+00:19:22,230 --> 00:19:23,017
+Just give me a second.
+
+300
+00:19:24,550 --> 00:19:26,429
+Yeah, Windows was not shut down properly.
+
+301
+00:19:26,570 --> 00:19:27,070
+I know.
+
+302
+00:19:28,130 --> 00:19:28,630
+I know.
+
+303
+00:19:31,960 --> 00:19:32,920
+Yeah, I understand.
+
+304
+00:19:32,940 --> 00:19:40,359
+Just give me a minute for Windows to properly reinstall itself.
+
+305
+00:19:40,560 --> 00:19:43,907
+I think Windows 98 got fucked up.
+
+306
+00:19:45,150 --> 00:19:45,650
+No, there it goes.
+
+307
+00:19:45,810 --> 00:19:46,310
+Okay.
+
+308
+00:19:47,970 --> 00:19:50,754
+By the way, my password here is BumBum, if anyone was curious.
+
+309
+00:19:55,040 --> 00:19:55,544
+Let's do it again.
+
+310
+00:19:57,300 --> 00:19:58,689
+Why did I want to play this game so much?
+
+311
+00:19:58,790 --> 00:19:59,270
+I didn't know.
+
+312
+00:19:59,270 --> 00:20:00,789
+This is just like, this is display doctor.
+
+313
+00:20:00,850 --> 00:20:02,313
+This is like, welcome to my shitty 98 computer.
+
+314
+00:20:09,830 --> 00:20:11,250
+Your new computer uses Windows 98.
+
+315
+00:20:11,250 --> 00:20:12,575
+No, this is a virtual machine.
+
+316
+00:20:16,170 --> 00:20:18,783
+Virtual machine is that I'm running this on my new computer.
+
+317
+00:20:20,190 --> 00:20:22,130
+It's a goofed operating system.
+
+318
+00:20:22,170 --> 00:20:22,670
+It's not real.
+
+319
+00:20:23,320 --> 00:20:24,419
+Well, it is real, but it's not real.
+
+320
+00:20:24,460 --> 00:20:25,827
+It's a goof operating system.
+
+321
+00:20:28,480 --> 00:20:28,980
+Alright, here we go.
+
+322
+00:20:29,420 --> 00:20:30,066
+I'm gonna try this again.
+
+323
+00:20:31,600 --> 00:20:32,965
+Play real life games.
+
+324
+00:20:34,170 --> 00:20:34,670
+Here we go.
+
+325
+00:20:35,590 --> 00:20:37,014
+I wanna at least, like, do one thing.
+
+326
+00:20:42,170 --> 00:20:42,924
+Special delivery.
+
+327
+00:20:43,250 --> 00:20:44,262
+Sign here, please.
+
+328
+00:20:44,870 --> 00:20:45,886
+I remember this part.
+
+329
+00:20:46,170 --> 00:20:47,450
+Then the guy punches you in the face.
+
+330
+00:20:47,470 --> 00:20:52,236
+Alright, we're gonna do the Sunset Boulevard Deuce.
+
+331
+00:20:55,000 --> 00:20:55,500
+Yeah.
+
+332
+00:20:56,850 --> 00:20:57,190
+I love this.
+
+333
+00:20:57,190 --> 00:21:01,744
+For information on these and other real-life games from Legacy Interactive, please call our toll-free number.
+
+334
+00:21:03,590 --> 00:21:04,090
+Why?
+
+335
+00:21:06,630 --> 00:21:07,511
+I can't play this one.
+
+336
+00:21:13,260 --> 00:21:15,249
+I can only play the Rat Tattoo Murder, by the way.
+
+337
+00:21:17,520 --> 00:21:18,948
+Yeah, I can't play these other ones.
+
+338
+00:21:20,900 --> 00:21:21,470
+Call the number.
+
+339
+00:21:22,000 --> 00:21:22,500
+Okay, fine.
+
+340
+00:21:25,820 --> 00:21:26,813
+You guys want me to call this number?
+
+341
+00:21:27,320 --> 00:21:27,820
+Sure.
+
+342
+00:21:28,990 --> 00:21:35,876
+Let's see what happens.
+
+343
+00:21:41,140 --> 00:21:41,640
+Okay.
+
+344
+00:21:42,510 --> 00:21:43,010
+Let's give it a go.
+
+345
+00:21:55,200 --> 00:21:56,320
+Okay, the number's not in service.
+
+346
+00:21:56,340 --> 00:21:57,072
+There's your answer.
+
+347
+00:21:57,540 --> 00:21:58,880
+We have to do the tattoo murder.
+
+348
+00:21:58,900 --> 00:22:01,094
+I think this is a different... No, this isn't a different game.
+
+349
+00:22:02,040 --> 00:22:03,045
+It's the same fucking game.
+
+350
+00:22:04,210 --> 00:22:05,473
+Why would I not be able to click this?
+
+351
+00:22:12,410 --> 00:22:13,171
+Why can't I play this?
+
+352
+00:22:28,550 --> 00:22:29,399
+Why can't I play these?
+
+353
+00:22:30,530 --> 00:22:32,962
+I have to... Maybe I have to beat the... Why would that be listed last?
+
+354
+00:22:34,570 --> 00:22:35,070
+Okay.
+
+355
+00:22:36,510 --> 00:22:37,246
+Oh, I remember you.
+
+356
+00:22:37,450 --> 00:22:38,625
+I fucking punched you in the face.
+
+357
+00:22:39,050 --> 00:22:41,099
+It was you who sent my brother up the river.
+
+358
+00:22:43,630 --> 00:22:45,069
+You gonna work your way up different cases?
+
+359
+00:22:45,110 --> 00:22:46,988
+Okay.
+
+360
+00:22:47,230 --> 00:22:48,700
+Well, let's actually try to do a case here.
+
+361
+00:22:50,090 --> 00:22:51,803
+I think you, uh, spree take.
+
+362
+00:22:52,690 --> 00:22:54,509
+Or sprit take for the ten bucks.
+
+363
+00:22:54,570 --> 00:22:56,000
+I have the fluke and I have a cheap joke.
+
+364
+00:22:57,410 --> 00:22:57,910
+Uh, yeah.
+
+365
+00:22:59,440 --> 00:23:00,242
+Knock knock, who's there?
+
+366
+00:23:03,570 --> 00:23:04,070
+Ice.
+
+367
+00:23:04,630 --> 00:23:05,156
+Ice who?
+
+368
+00:23:06,270 --> 00:23:06,894
+Gazuntay.
+
+369
+00:23:09,330 --> 00:23:11,469
+Okay, uh, so let's go to my computer.
+
+370
+00:23:11,530 --> 00:23:16,877
+No, I want to, like, go, like... It has to be something I can do, right?
+
+371
+00:23:19,580 --> 00:23:20,827
+We gotta go talk to Frank Jarrett.
+
+372
+00:23:23,140 --> 00:23:24,058
+I gotta tell you about this guy.
+
+373
+00:23:24,140 --> 00:23:25,548
+I got a pool cue shoved up his ass.
+
+374
+00:23:26,010 --> 00:23:26,804
+Okay, yeah, I get you.
+
+375
+00:23:27,170 --> 00:23:28,013
+Four days until the trial.
+
+376
+00:23:30,380 --> 00:23:31,099
+Can we talk to him again?
+
+377
+00:23:31,140 --> 00:23:32,824
+Let's see what he says this time.
+
+378
+00:23:38,700 --> 00:23:39,443
+Okay, well, he doesn't care.
+
+379
+00:23:42,980 --> 00:23:46,986
+Uh... I got a new message.
+
+380
+00:23:50,250 --> 00:23:50,830
+What's the message?
+
+381
+00:23:50,830 --> 00:23:51,494
+Oh, wait.
+
+382
+00:23:54,570 --> 00:23:55,070
+No, no, no, no.
+
+383
+00:23:55,130 --> 00:23:56,249
+Don't go back to this guy's office.
+
+384
+00:23:56,330 --> 00:23:57,313
+I don't want to talk to this guy again.
+
+385
+00:23:59,280 --> 00:24:02,024
+Okay, let me go to my office we go to the wall library I
+
+386
+00:24:26,590 --> 00:24:27,840
+Wait, we gotta get a person in here.
+
+387
+00:24:29,190 --> 00:24:30,977
+We'll get somebody else to like go like... Let's see.
+
+388
+00:24:34,490 --> 00:24:40,789
+Can I sit down next to him?
+
+389
+00:24:41,250 --> 00:24:42,414
+No, this guy's just a freeze frame.
+
+390
+00:24:47,850 --> 00:24:51,555
+Keep going into his office, maybe he'll confess the... Detective 2, I forgot.
+
+391
+00:24:55,840 --> 00:24:56,920
+I can live in this place.
+
+392
+00:24:56,940 --> 00:24:59,658
+I don't understand why that's supposed to be me.
+
+393
+00:25:00,000 --> 00:25:00,803
+Yeah, I know how to, I know.
+
+394
+00:25:02,850 --> 00:25:04,147
+Let's actually listen to the rundown.
+
+395
+00:25:04,370 --> 00:25:07,030
+You might have gotten a little rusty on that since you've been away.
+
+396
+00:25:07,050 --> 00:25:09,090
+Why don't I just give you a little recap on how it works?
+
+397
+00:25:09,090 --> 00:25:10,279
+I want to actually learn how to do this.
+
+398
+00:25:11,730 --> 00:25:15,138
+The clock lets you know how much time you have before you have to go to trial.
+
+399
+00:25:15,760 --> 00:25:18,054
+But you can always show up early if you think you're ready.
+
+400
+00:25:19,080 --> 00:25:22,735
+First thing is the main menu, which shows you the different functions.
+
+401
+00:25:24,100 --> 00:25:25,404
+The most important thing is the case constructor.
+
+402
+00:25:30,820 --> 00:25:32,996
+This is where you organize your case for trial.
+
+403
+00:25:33,620 --> 00:25:39,178
+As you go around checking out all the evidence and testimony, you take a digital picture of the stuff that looks relevant.
+
+404
+00:25:39,960 --> 00:25:41,807
+And it shows up here in your toolbar.
+
+405
+00:25:44,940 --> 00:25:48,636
+Anything that can be used as evidence, you can photograph with a digital camera.
+
+406
+00:25:49,540 --> 00:25:52,408
+If the camera's there and doesn't work, it's because your toolbar is full.
+
+407
+00:25:53,270 --> 00:25:55,482
+For each case, you have to prove two things.
+
+408
+00:25:56,930 --> 00:25:58,677
+The first one is the identity.
+
+409
+00:26:01,890 --> 00:26:05,339
+You have to show that the defendant is the person who committed the crime.
+
+410
+00:26:09,830 --> 00:26:13,958
+All evidence and testimony that links the defendant to the crime scene should go here.
+
+411
+00:26:15,320 --> 00:26:17,175
+The second is the criminal charge.
+
+412
+00:26:17,720 --> 00:26:22,390
+You have to prove that each element of the charge against the defendant actually took place.
+
+413
+00:26:22,450 --> 00:26:24,199
+Motor vehicle while under the influence of alcohol.
+
+414
+00:26:24,420 --> 00:26:24,920
+Okay.
+
+415
+00:26:26,660 --> 00:26:27,160
+Easy.
+
+416
+00:26:30,210 --> 00:26:38,427
+So you click and you drag your evidence, testimony, and tests from the toolbar into the appropriate place like this.
+
+417
+00:26:39,850 --> 00:26:41,862
+You can use the same piece of evidence more than once.
+
+418
+00:26:43,070 --> 00:26:47,528
+You can clear anything you decide you don't want anymore by highlighting it and hitting clear.
+
+419
+00:26:47,890 --> 00:26:48,390
+Cool.
+
+420
+00:26:48,570 --> 00:26:49,070
+Got it.
+
+421
+00:26:53,000 --> 00:26:53,500
+Legal by map.
+
+422
+00:26:55,540 --> 00:26:58,114
+DA building, police station, crime scene, crime lab.
+
+423
+00:26:59,260 --> 00:27:00,499
+Let's go to the coroner's office first.
+
+424
+00:27:00,540 --> 00:27:05,519
+Fucking Bill Nye.
+
+425
+00:27:05,740 --> 00:27:06,120
+Alright.
+
+426
+00:27:06,120 --> 00:27:06,970
+Is this guy on the floor dead?
+
+427
+00:27:06,990 --> 00:27:08,249
+This is the dead guy, right?
+
+428
+00:27:08,330 --> 00:27:09,207
+Me talking again?
+
+429
+00:27:09,390 --> 00:27:09,690
+Okay.
+
+430
+00:27:09,690 --> 00:27:10,682
+Let's examine the body.
+
+431
+00:27:11,370 --> 00:27:12,852
+Let's take some photos.
+
+432
+00:27:26,680 --> 00:27:50,130
+I guess you hear about the Chinese kid from the bar cause of death in layman's terms is a bullet through the brain Okay, there's a number of contusions and abrasions including the strangulation marks on the throat, but he was alive I Guess you hear about the Chinese kid from the shit like I Guess you hear about the Chinese kid from how do I how?
+
+433
+00:27:51,010 --> 00:27:52,299
+Alright, case constructor.
+
+434
+00:27:53,770 --> 00:27:55,003
+So here we got, we have nothing.
+
+435
+00:27:55,650 --> 00:27:56,150
+Okay.
+
+436
+00:28:00,740 --> 00:28:03,138
+No, I don't want to hear this guy's dumb, shitty, corny intro again.
+
+437
+00:28:03,380 --> 00:28:03,660
+Here we go.
+
+438
+00:28:03,660 --> 00:28:06,190
+Alright, let's take a look over here.
+
+439
+00:28:08,860 --> 00:28:09,240
+Scan it.
+
+440
+00:28:09,240 --> 00:28:10,173
+Okay, evidence bag 125.
+
+441
+00:28:10,680 --> 00:28:11,180
+Watch.
+
+442
+00:28:12,160 --> 00:28:12,837
+M. Fong's watch.
+
+443
+00:28:12,940 --> 00:28:13,754
+Corpse of Tommy Woo.
+
+444
+00:28:14,080 --> 00:28:15,145
+Scan it.
+
+445
+00:28:18,340 --> 00:28:18,840
+Got it.
+
+446
+00:28:18,980 --> 00:28:19,597
+In my brain.
+
+447
+00:28:19,720 --> 00:28:19,960
+Alright.
+
+448
+00:28:19,960 --> 00:28:20,497
+Legal notebook.
+
+449
+00:28:20,580 --> 00:28:21,080
+Case.
+
+450
+00:28:21,380 --> 00:28:21,880
+Constructor.
+
+451
+00:28:22,700 --> 00:28:23,200
+We got a watch.
+
+452
+00:28:24,020 --> 00:28:24,520
+Yeah.
+
+453
+00:28:25,060 --> 00:28:25,706
+Case for identity.
+
+454
+00:28:27,180 --> 00:28:27,888
+We got a watch here.
+
+455
+00:28:29,000 --> 00:28:30,062
+That's somebody's fucking watch.
+
+456
+00:28:33,310 --> 00:28:33,810
+Okay.
+
+457
+00:28:34,070 --> 00:28:34,793
+We're going strong.
+
+458
+00:28:39,510 --> 00:28:40,869
+Let's go to trial with the watch.
+
+459
+00:28:40,970 --> 00:28:46,250
+That's it.
+
+460
+00:28:46,330 --> 00:28:47,097
+All I have is a watch.
+
+461
+00:28:48,470 --> 00:28:50,724
+What did you bring to the evidence table, Mr. Detective?
+
+462
+00:28:51,750 --> 00:28:53,909
+Ah, I got this guy's watch.
+
+463
+00:28:54,030 --> 00:28:57,924
+I don't know if it means anything, but it's a nice watch.
+
+464
+00:28:59,410 --> 00:28:59,932
+Mistrial.
+
+465
+00:29:01,520 --> 00:29:04,080
+What about over here?
+
+466
+00:29:04,080 --> 00:29:04,939
+They took his brain out?
+
+467
+00:29:04,980 --> 00:29:05,918
+Why'd they take his brain out?
+
+468
+00:29:06,000 --> 00:29:10,157
+That jar there contains the part of the brain called the cerebral cortex.
+
+469
+00:29:11,000 --> 00:29:14,436
+That's the part of the brain that controls higher cognitive functions such as
+
+470
+00:29:15,220 --> 00:29:17,398
+You're putting things in an ordered sequence.
+
+471
+00:29:17,680 --> 00:29:18,845
+Okay.
+
+472
+00:29:22,160 --> 00:29:22,660
+Who cares?
+
+473
+00:29:23,280 --> 00:29:23,967
+Why do I need to know that?
+
+474
+00:29:25,140 --> 00:29:25,818
+Is it the guy's balls?
+
+475
+00:29:25,900 --> 00:29:32,129
+In that jar are some human eyes from a guy who died in ex- I thought that was the guy's balls.
+
+476
+00:29:33,190 --> 00:29:33,737
+Is that the spleen?
+
+477
+00:29:34,670 --> 00:29:37,648
+That jar contains two kidneys from a... Okay, I was wrong.
+
+478
+00:29:37,890 --> 00:29:40,223
+And there is their... That's the stomach.
+
+479
+00:29:41,370 --> 00:29:45,330
+You know, that jar has part of the brain called... Yeah, I was wrong every time.
+
+480
+00:29:45,430 --> 00:29:46,051
+Okay.
+
+481
+00:29:50,840 --> 00:29:54,159
+Uh... This looks like the case file.
+
+482
+00:29:54,260 --> 00:29:56,307
+Let's open that up.
+
+483
+00:29:57,150 --> 00:30:17,009
+House bar, homicide, wound to the head, entry point is center of forehead, exit point of crown, bullet fragment lodged in the skull, there's a contusion at the right thigh, right, I'll get a knife, right thigh, raisin, last raisin on the neck, one out of 16, there's 16 cuts on his neck, that's one of, that's one of them, along with swelling and two fractured ribs.
+
+484
+00:30:17,590 --> 00:30:18,496
+Okay.
+
+485
+00:30:20,590 --> 00:30:21,368
+Right, wait, there was more there.
+
+486
+00:30:21,470 --> 00:30:25,665
+What else we got?
+
+487
+00:30:27,010 --> 00:30:27,891
+There it is, let's scan that.
+
+488
+00:30:33,060 --> 00:30:34,789
+That's what happens when you fail biology.
+
+489
+00:30:36,720 --> 00:30:39,849
+Alright, let's scan this too.
+
+490
+00:30:43,520 --> 00:30:45,093
+I love how we're just scanning this shit.
+
+491
+00:30:45,880 --> 00:30:49,874
+I'm gonna come to trial with a bunch of nonsense.
+
+492
+00:30:51,540 --> 00:30:52,800
+Sam Iverson, coroner.
+
+493
+00:30:52,820 --> 00:30:53,369
+Alright, let's go.
+
+494
+00:30:53,980 --> 00:30:54,742
+I got some evidence.
+
+495
+00:30:57,650 --> 00:30:59,157
+I guess you're here about the Chinese kid.
+
+496
+00:30:59,820 --> 00:31:00,403
+Yeah, okay.
+
+497
+00:31:04,020 --> 00:31:05,363
+Alright, I got that done.
+
+498
+00:31:09,150 --> 00:31:11,006
+I just took a bunch of, like, fucked up images.
+
+499
+00:31:11,450 --> 00:31:12,453
+Legal notebook, let's go to the map.
+
+500
+00:31:15,040 --> 00:31:16,120
+Uh, let's go case constructor.
+
+501
+00:31:16,120 --> 00:31:17,210
+We're gonna make an identity here.
+
+502
+00:31:18,300 --> 00:31:19,771
+Autopsy photos, case for identity.
+
+503
+00:31:21,020 --> 00:31:22,020
+Let's get this up here.
+
+504
+00:31:22,040 --> 00:31:23,713
+I mean, this is head and his thigh.
+
+505
+00:31:24,520 --> 00:31:25,459
+Well, case for criminal act.
+
+506
+00:31:25,520 --> 00:31:27,996
+I mean, like, killing of a human being.
+
+507
+00:31:28,540 --> 00:31:29,652
+We got his head contuted.
+
+508
+00:31:30,420 --> 00:31:31,388
+He's got a head contusion.
+
+509
+00:31:31,690 --> 00:31:33,723
+And, uh, he did it because he stole the guy's fucking watch.
+
+510
+00:31:34,770 --> 00:31:37,585
+He stole his watch, so he gave him a thigh and brain contusion.
+
+511
+00:31:38,530 --> 00:31:39,348
+And then he killed him.
+
+512
+00:31:39,430 --> 00:31:40,457
+So we're gonna put this over here.
+
+513
+00:31:42,230 --> 00:31:43,518
+Uh, that means he's dead.
+
+514
+00:31:45,290 --> 00:31:45,968
+So there you go.
+
+515
+00:31:46,050 --> 00:31:47,069
+That's it with the intent to kill.
+
+516
+00:31:47,110 --> 00:31:47,610
+He's dead.
+
+517
+00:31:49,030 --> 00:31:50,219
+I think that's a pretty good case so far.
+
+518
+00:31:51,550 --> 00:31:52,633
+Let's head over to the crime scene.
+
+519
+00:31:55,620 --> 00:31:57,959
+Okay.
+
+520
+00:31:58,140 --> 00:32:04,035
+I don't think I can do anything here.
+
+521
+00:32:06,040 --> 00:32:07,986
+I cannot do anything here.
+
+522
+00:32:09,190 --> 00:32:10,384
+Let's look at that notebook again.
+
+523
+00:32:10,950 --> 00:32:12,654
+Let's question somebody at the police station.
+
+524
+00:32:14,840 --> 00:32:15,924
+Oh, did we go to the jail too?
+
+525
+00:32:17,370 --> 00:32:18,623
+Hey, how you doing, counselor?
+
+526
+00:32:19,370 --> 00:32:21,606
+You got your work cut, I'll work you on this one.
+
+527
+00:32:22,130 --> 00:32:24,306
+Do us a favor and get this kid off the streets, huh?
+
+528
+00:32:24,930 --> 00:32:27,000
+I can't stand all this gangbanging crap.
+
+529
+00:32:27,060 --> 00:32:28,486
+Oh my god.
+
+530
+00:32:31,660 --> 00:32:32,000
+Okay.
+
+531
+00:32:32,000 --> 00:32:35,680
+Okay, evidence, records, and interrogation.
+
+532
+00:32:35,680 --> 00:32:36,803
+We're gonna go to the interrogation room.
+
+533
+00:32:39,330 --> 00:32:40,655
+See if we can figure out what's going on here.
+
+534
+00:32:44,850 --> 00:32:46,105
+We have a suspect in here, right?
+
+535
+00:32:46,510 --> 00:32:47,010
+Get in there.
+
+536
+00:32:48,990 --> 00:32:50,294
+You got your work out for you.
+
+537
+00:32:55,910 --> 00:32:57,295
+So we have to watch the interrogation tapes.
+
+538
+00:32:58,900 --> 00:33:01,230
+Detective Gonzalez, Alien Brody.
+
+539
+00:33:03,660 --> 00:33:05,170
+Let's take a look at a witness tape.
+
+540
+00:33:06,680 --> 00:33:07,180
+Mr. Son.
+
+541
+00:33:08,790 --> 00:33:10,729
+Can you tell me where you were at the time of the shooting?
+
+542
+00:33:10,790 --> 00:33:12,370
+Let's see what Harold and Kumar have to say.
+
+543
+00:33:12,370 --> 00:33:16,064
+I went outside for a smoke around that time, so I didn't really see anything.
+
+544
+00:33:17,570 --> 00:33:21,745
+I ran back inside when I heard a shot, and that's when I found Tommy on the floor.
+
+545
+00:33:23,210 --> 00:33:24,097
+Part of his head blown off.
+
+546
+00:33:25,730 --> 00:33:29,525
+From what I understand, there was a pretty nasty fight going on before the shooting.
+
+547
+00:33:30,770 --> 00:33:31,559
+You didn't hear any of that?
+
+548
+00:33:32,550 --> 00:33:33,050
+No.
+
+549
+00:33:33,710 --> 00:33:34,430
+I got suspenders.
+
+550
+00:33:34,430 --> 00:33:35,468
+That's how you know I'm a detective.
+
+551
+00:33:35,590 --> 00:33:36,502
+But it don't matter anyway.
+
+552
+00:33:37,170 --> 00:33:37,670
+Oh, yeah?
+
+553
+00:33:38,770 --> 00:33:40,450
+He's gonna smash his head into the fucking table.
+
+554
+00:33:40,450 --> 00:33:44,940
+He's gonna grab his head and smash it into the table, just like an old, like, 1980s cop.
+
+555
+00:33:45,020 --> 00:33:45,660
+Scan that, by the way.
+
+556
+00:33:45,660 --> 00:33:52,780
+I'm gonna go into court with like, oh, by the way, I scanned with my fucking x-ray glasses the TV screen.
+
+557
+00:33:52,860 --> 00:33:54,042
+Let's get that into evidence.
+
+558
+00:34:10,290 --> 00:34:33,729
+case for identity we got this fucking guy yeah okay let's get some legal advice for a second here do I need more evidence do I need more evidence for trial I actually said that yeah you bet you do looks like your work's cut off you this time
+
+559
+00:34:35,660 --> 00:34:36,840
+Do I need witnesses?
+
+560
+00:34:36,840 --> 00:34:38,588
+Do I need more witnesses for trial?
+
+561
+00:34:39,070 --> 00:34:40,749
+Do I need more witnesses for trial?
+
+562
+00:34:40,810 --> 00:34:41,915
+Why is it Sonic the Hedgehog?
+
+563
+00:34:45,550 --> 00:34:46,629
+Okay, I've talked too much.
+
+564
+00:34:46,670 --> 00:34:47,614
+This guy left the room.
+
+565
+00:34:51,090 --> 00:34:54,203
+Have I supported each aspect of the charge against the defendant?
+
+566
+00:34:55,910 --> 00:34:57,105
+He's just like, you're a fucking idiot.
+
+567
+00:34:57,530 --> 00:34:59,636
+I'm just leaving you, you fucking dummy.
+
+568
+00:35:00,800 --> 00:35:04,126
+Have I established that the defendant is the person who committed this crime?
+
+569
+00:35:06,370 --> 00:35:33,929
+talking to I'm just sitting here saying things do I need more evidence for trial he's gone he's just gone he can't fucking take me anymore he's out oh shit it's day two already what what the fuck oh god I gotta get my case ready case for murder yeah there's the watch wait yeah he was there
+
+570
+00:35:36,430 --> 00:35:38,370
+Okay, let's go to the map here.
+
+571
+00:35:38,370 --> 00:35:39,300
+Let's go to the jail.
+
+572
+00:35:40,190 --> 00:35:40,690
+Anybody?
+
+573
+00:35:41,650 --> 00:35:42,418
+Let's talk this out.
+
+574
+00:35:43,510 --> 00:35:44,010
+There we go.
+
+575
+00:35:44,170 --> 00:35:45,812
+Look at all these bad men in prison.
+
+576
+00:35:51,220 --> 00:35:53,877
+I spent four hours asking questions in an empty room.
+
+577
+00:35:54,420 --> 00:35:55,994
+Guess you're the new guy from the DA's office.
+
+578
+00:35:56,720 --> 00:35:58,632
+Well, everything's pretty easy to find around here.
+
+579
+00:35:59,880 --> 00:36:02,193
+Visiting area and the lineup booth are right over there.
+
+580
+00:36:03,360 --> 00:36:04,084
+Knock yourself out.
+
+581
+00:36:05,030 --> 00:36:09,168
+Spent too much time scanning TVs with my RoboCop glasses.
+
+582
+00:36:09,590 --> 00:36:11,700
+Eh, my dad always said I'd end up in jail someday.
+
+583
+00:36:13,690 --> 00:36:14,190
+Really?
+
+584
+00:36:14,230 --> 00:36:15,560
+Your dad's fucking crazy.
+
+585
+00:36:16,890 --> 00:36:17,777
+Uh, let's go to the lineup.
+
+586
+00:36:19,510 --> 00:36:19,890
+Room B109.
+
+587
+00:36:19,890 --> 00:36:23,187
+Sorry if you heard different, counselor, but there's no lineup scheduled.
+
+588
+00:36:23,790 --> 00:36:24,290
+Are you serious?
+
+589
+00:36:24,370 --> 00:36:24,870
+What the fuck?
+
+590
+00:36:26,010 --> 00:36:27,159
+Can I talk to anybody in the prison?
+
+591
+00:36:28,550 --> 00:36:29,169
+Prisoner visiting.
+
+592
+00:36:29,190 --> 00:36:29,690
+Here it is.
+
+593
+00:36:30,150 --> 00:36:30,943
+Let's go talk to this guy.
+
+594
+00:36:31,390 --> 00:36:32,143
+Sorry, counselor.
+
+595
+00:36:32,510 --> 00:36:34,507
+I haven't got any prisoner requests for you today.
+
+596
+00:36:34,890 --> 00:36:35,927
+Somebody tell you otherwise?
+
+597
+00:36:36,110 --> 00:36:37,229
+There's nobody in this jail.
+
+598
+00:36:37,270 --> 00:36:38,052
+Okay, that's fine.
+
+599
+00:36:40,480 --> 00:36:41,164
+So what am I doing here?
+
+600
+00:36:43,780 --> 00:36:44,560
+Well, there's nobody in jail.
+
+601
+00:36:44,560 --> 00:36:45,427
+I gotta go arrest somebody.
+
+602
+00:36:47,080 --> 00:36:51,166
+Can I go to like crime scene, DA building, jail, coroner's office, courthouse?
+
+603
+00:36:53,610 --> 00:36:53,840
+Uh-oh.
+
+604
+00:36:53,840 --> 00:36:54,543
+No, no, no, no, no, no, no, no, no.
+
+605
+00:36:59,340 --> 00:36:59,840
+We're not ready.
+
+606
+00:36:59,840 --> 00:37:00,340
+No, no, no, no.
+
+607
+00:37:00,340 --> 00:37:01,351
+I do not want to go to trial yet.
+
+608
+00:37:02,120 --> 00:37:03,319
+Let's go to the crime lab.
+
+609
+00:37:03,380 --> 00:37:08,534
+Really good opening acting.
+
+610
+00:37:10,660 --> 00:37:11,160
+What a good one.
+
+611
+00:37:11,420 --> 00:37:13,036
+That one gets me every time, Carol.
+
+612
+00:37:13,440 --> 00:37:15,603
+I can't read my fucking messages by the way.
+
+613
+00:37:42,090 --> 00:37:42,590
+Main menu?
+
+614
+00:37:42,630 --> 00:37:43,195
+What is this?
+
+615
+00:37:45,090 --> 00:37:46,313
+I guess I don't have anything in here.
+
+616
+00:37:48,880 --> 00:37:51,560
+Alright, let's go, like, snort some helium.
+
+617
+00:37:51,560 --> 00:37:51,960
+Okay, scan it.
+
+618
+00:37:51,960 --> 00:37:52,440
+I can't scan it.
+
+619
+00:37:52,440 --> 00:37:53,037
+God damn it.
+
+620
+00:37:53,140 --> 00:37:53,661
+Uh...
+
+621
+00:38:10,560 --> 00:38:11,327
+What else can I do in here?
+
+622
+00:38:12,840 --> 00:38:13,390
+Not much.
+
+623
+00:38:13,900 --> 00:38:17,185
+Alright, well, let's go to the map.
+
+624
+00:38:20,530 --> 00:38:23,400
+Uh, crime scene, jail, coroner's office, courthouse, DA building.
+
+625
+00:38:26,150 --> 00:38:26,410
+Uh-oh.
+
+626
+00:38:26,410 --> 00:38:27,572
+I gotta get some witnesses.
+
+627
+00:38:42,270 --> 00:38:43,970
+Let me get in my computer.
+
+628
+00:38:44,010 --> 00:38:45,836
+Put it in my office for a second.
+
+629
+00:38:50,170 --> 00:38:50,908
+Okay, here we go.
+
+630
+00:38:50,970 --> 00:38:51,850
+Let's get in that computer.
+
+631
+00:38:51,870 --> 00:38:52,599
+Uh-oh.
+
+632
+00:38:52,660 --> 00:38:53,579
+Leave me the fuck alone.
+
+633
+00:38:53,620 --> 00:38:54,260
+I got a lot of work to do.
+
+634
+00:38:54,260 --> 00:38:55,040
+Oh, we got a fax coming in.
+
+635
+00:38:55,040 --> 00:38:55,540
+What's it from?
+
+636
+00:39:04,450 --> 00:39:05,209
+Dude, Detective 2.
+
+637
+00:39:05,230 --> 00:39:08,398
+Did you hear about the terrorist that hijacked a 747 full of lawyers?
+
+638
+00:39:09,140 --> 00:39:13,324
+He threatened to release one every half hour if his demands weren't met.
+
+639
+00:39:18,450 --> 00:39:18,670
+What?
+
+640
+00:39:18,670 --> 00:39:19,229
+What is this?
+
+641
+00:39:19,250 --> 00:39:20,581
+Why are you texting?
+
+642
+00:39:21,650 --> 00:39:23,109
+I have important fucking work to do.
+
+643
+00:39:23,190 --> 00:39:24,049
+What the fuck are you doing?
+
+644
+00:39:24,090 --> 00:39:24,912
+Get the fuck out of here.
+
+645
+00:39:28,100 --> 00:39:29,009
+Who the fuck sent me that?
+
+646
+00:39:30,080 --> 00:39:32,899
+I want that person's job, fucking- I want that person's job.
+
+647
+00:39:33,120 --> 00:39:34,939
+It's Tommy Woo's own fault that he's dead.
+
+648
+00:39:35,080 --> 00:39:39,037
+And the juicing don't appreciate having one of our people locked up just for defending himself.
+
+649
+00:39:39,660 --> 00:39:41,985
+You'd be a lot better off if you'd just walk away from this thing.
+
+650
+00:39:44,490 --> 00:39:45,462
+Hi, this is Cindy Chen.
+
+651
+00:39:46,070 --> 00:39:49,989
+I wanted to call and see if there's any way me and my family could get some round-the-clock protection.
+
+652
+00:39:50,130 --> 00:39:55,399
+We're worried about the two things that maybe they'll try to retaliate once they find out I'm going to testify and all.
+
+653
+00:39:55,700 --> 00:39:57,740
+So please, if you can do something.
+
+654
+00:39:57,780 --> 00:39:58,456
+I'm going to call her back.
+
+655
+00:39:58,620 --> 00:39:59,717
+Okay, cool.
+
+656
+00:39:59,920 --> 00:40:02,479
+Well, this is Sergeant Stafford down at the police station.
+
+657
+00:40:02,580 --> 00:40:04,294
+I heard you were down here earlier.
+
+658
+00:40:04,960 --> 00:40:09,697
+Just wanted to let you know I'm getting ready to pack up the evidence for the case you were working on.
+
+659
+00:40:10,400 --> 00:40:13,154
+So you better get down here if you missed anything.
+
+660
+00:40:14,200 --> 00:40:15,011
+Alright.
+
+661
+00:40:15,740 --> 00:40:16,775
+I gotta go get evidence, okay.
+
+662
+00:40:17,140 --> 00:40:20,389
+Uh, counselor, uh, this is Sergeant Stafford down here at the, uh, station.
+
+663
+00:40:20,650 --> 00:40:21,150
+Okay.
+
+664
+00:40:21,150 --> 00:40:27,048
+Uh, I'm not trying to tell you to do your job or nothing, but, uh, did you watch those witness interrogations on tape for you or what?
+
+665
+00:40:27,610 --> 00:40:29,389
+Um, well, uh, they're down here.
+
+666
+00:40:29,490 --> 00:40:29,990
+Okay.
+
+667
+00:40:30,270 --> 00:40:30,770
+Bye.
+
+668
+00:40:31,700 --> 00:40:35,500
+He's not gonna- Hi, this is a courtesy call from Cellular One.
+
+669
+00:40:35,540 --> 00:40:36,518
+That's fucking annoying.
+
+670
+00:40:36,600 --> 00:40:41,099
+I'd like to talk to you about our new monthly service plans, as well as our new line of equipment.
+
+671
+00:40:41,460 --> 00:40:42,705
+But I'll try you back late in the week.
+
+672
+00:40:43,830 --> 00:40:44,810
+What's with all the phones ringing?
+
+673
+00:40:44,810 --> 00:40:45,769
+There's only one phone in here.
+
+674
+00:40:45,810 --> 00:40:48,894
+I'm about to rip the phone out of the socket.
+
+675
+00:41:03,720 --> 00:41:05,599
+Okay, it's that- Oh my fucking god.
+
+676
+00:41:05,660 --> 00:41:06,439
+I forgot everything.
+
+677
+00:41:06,480 --> 00:41:06,580
+What?
+
+678
+00:41:06,580 --> 00:41:07,000
+Oh, what's that?
+
+679
+00:41:07,000 --> 00:41:07,739
+Police station.
+
+680
+00:41:07,760 --> 00:41:08,200
+You got it.
+
+681
+00:41:08,200 --> 00:41:09,056
+Alright, I'm going.
+
+682
+00:41:09,240 --> 00:41:09,740
+Here we go.
+
+683
+00:41:09,760 --> 00:41:10,294
+Alright, let's go.
+
+684
+00:41:10,500 --> 00:41:11,819
+Let's go to the police station.
+
+685
+00:41:11,860 --> 00:41:12,720
+Let's question that guy.
+
+686
+00:41:12,740 --> 00:41:13,240
+Police station.
+
+687
+00:41:14,050 --> 00:41:14,684
+You got a guy for me?
+
+688
+00:41:14,930 --> 00:41:15,330
+Where is he?
+
+689
+00:41:15,330 --> 00:41:16,351
+Prisoner visiting.
+
+690
+00:41:34,930 --> 00:41:35,525
+Let's go take a look.
+
+691
+00:41:35,730 --> 00:41:36,305
+There he is, right?
+
+692
+00:41:36,510 --> 00:41:37,136
+No, that's not him.
+
+693
+00:41:38,530 --> 00:41:39,070
+We're gonna do the thing.
+
+694
+00:41:39,070 --> 00:41:39,729
+We're gonna do the thing.
+
+695
+00:41:39,750 --> 00:41:40,704
+We both pick up the phones.
+
+696
+00:41:41,150 --> 00:41:41,610
+There he is.
+
+697
+00:41:41,610 --> 00:41:42,266
+He wants to talk.
+
+698
+00:41:42,430 --> 00:41:42,930
+Oh, yeah.
+
+699
+00:41:43,020 --> 00:41:43,946
+Spill it all on that guy.
+
+700
+00:41:46,140 --> 00:41:46,859
+Is that guy even there?
+
+701
+00:41:46,900 --> 00:41:49,195
+What up?
+
+702
+00:41:49,960 --> 00:41:50,460
+What?
+
+703
+00:41:51,400 --> 00:41:53,494
+I seen a microphone on the yard yesterday.
+
+704
+00:41:54,340 --> 00:41:54,620
+Fuck.
+
+705
+00:41:54,620 --> 00:41:57,429
+I don't know what made me think maybe I got something to turn him around.
+
+706
+00:41:57,750 --> 00:41:59,024
+I can't even hear what he's saying.
+
+707
+00:41:59,570 --> 00:42:00,462
+Some prior knowledge.
+
+708
+00:42:01,030 --> 00:42:01,803
+Know what I'm talking about?
+
+709
+00:42:02,230 --> 00:42:02,730
+What?
+
+710
+00:42:03,850 --> 00:42:09,167
+Like six months ago, I heard the word on the street that some white child was moving through the hood.
+
+711
+00:42:09,990 --> 00:42:13,764
+And something like that, it's best to go right to the runner that's got the hook up.
+
+712
+00:42:15,230 --> 00:42:16,382
+It's a landline phone.
+
+713
+00:42:17,130 --> 00:42:24,506
+Now, we had a bad deal with, it's a bad deal, it's a busy deal with the Tongs, but they was using gangs up front to choose things mostly.
+
+714
+00:42:26,130 --> 00:42:27,990
+The Japanese was easier to understand.
+
+715
+00:42:28,010 --> 00:42:29,209
+Oh, thanks for the info.
+
+716
+00:42:29,250 --> 00:42:32,290
+Neither do I. So go find... This guy's going to be my mole?
+
+717
+00:42:32,310 --> 00:42:33,231
+That's what I'm getting out of this?
+
+718
+00:42:51,720 --> 00:42:52,346
+I didn't get any of that.
+
+719
+00:42:52,730 --> 00:42:53,663
+I didn't get a fucking word.
+
+720
+00:42:54,170 --> 00:42:56,581
+All I know is that he said he's gonna be my mole for me.
+
+721
+00:42:58,730 --> 00:43:09,620
+Let's make sure we scan that!
+
+722
+00:43:09,640 --> 00:43:10,798
+Get that over here somewhere.
+
+723
+00:43:10,920 --> 00:43:12,968
+Alright.
+
+724
+00:43:16,100 --> 00:43:16,640
+Day three.
+
+725
+00:43:16,640 --> 00:43:17,140
+Three day.
+
+726
+00:43:20,040 --> 00:43:20,693
+I do want to talk.
+
+727
+00:43:21,040 --> 00:43:21,857
+I want to do the evidence.
+
+728
+00:43:22,020 --> 00:43:22,738
+Where's the evidence?
+
+729
+00:43:22,840 --> 00:43:24,105
+Uh-oh.
+
+730
+00:43:27,540 --> 00:43:28,939
+I'm about to get, like, attacked in the office.
+
+731
+00:43:28,980 --> 00:43:32,706
+What are you talking about?
+
+732
+00:43:34,950 --> 00:43:36,434
+I'm not supposed to be here.
+
+733
+00:43:41,770 --> 00:43:42,616
+You got a lineup for me yet?
+
+734
+00:43:44,390 --> 00:43:47,395
+Sorry if you heard different, counselor, but there's no lineup scheduled.
+
+735
+00:43:51,000 --> 00:43:51,500
+Okay.
+
+736
+00:43:52,210 --> 00:43:53,626
+Well, at least I scanned that guy.
+
+737
+00:43:53,970 --> 00:43:54,733
+Where's the evidence room?
+
+738
+00:43:58,530 --> 00:43:58,850
+Map.
+
+739
+00:43:58,850 --> 00:44:00,506
+Okay.
+
+740
+00:44:00,970 --> 00:44:01,470
+Courthouse.
+
+741
+00:44:01,680 --> 00:44:02,305
+Police station.
+
+742
+00:44:04,140 --> 00:44:04,620
+Crime scene.
+
+743
+00:44:04,620 --> 00:44:05,859
+Let's go back to the crime scene.
+
+744
+00:44:05,920 --> 00:44:07,400
+I feel like I can scan something here.
+
+745
+00:44:07,400 --> 00:44:09,087
+You know what I mean?
+
+746
+00:44:09,970 --> 00:44:11,459
+There's something here that I can do.
+
+747
+00:44:11,580 --> 00:44:13,777
+I definitely can scan something.
+
+748
+00:44:14,120 --> 00:44:14,696
+Why would this exist?
+
+749
+00:44:14,820 --> 00:44:16,299
+For no reason.
+
+750
+00:44:16,380 --> 00:44:19,000
+It's gonna be like one of those hidden object games.
+
+751
+00:44:19,000 --> 00:44:21,399
+It's gonna be like a bloody knife over here somewhere that I'm not seeing.
+
+752
+00:44:21,500 --> 00:44:22,983
+Shit.
+
+753
+00:44:26,330 --> 00:44:29,630
+I don't know.
+
+754
+00:44:29,670 --> 00:44:30,515
+Okay.
+
+755
+00:44:33,030 --> 00:44:33,870
+Uh, test order form.
+
+756
+00:44:33,870 --> 00:44:34,756
+I don't know what this does.
+
+757
+00:44:36,670 --> 00:44:38,020
+Fingerprint analysis.
+
+758
+00:44:39,450 --> 00:44:40,196
+Submit that to the lab.
+
+759
+00:44:41,770 --> 00:44:43,116
+Pick up results in two hours at the lab.
+
+760
+00:44:43,940 --> 00:44:44,870
+Tool mark identification.
+
+761
+00:44:45,820 --> 00:44:46,747
+Submit that to the lab too.
+
+762
+00:44:48,600 --> 00:44:49,040
+Two hours.
+
+763
+00:44:49,040 --> 00:44:50,820
+Alright, we got some good evidence here.
+
+764
+00:44:50,840 --> 00:44:54,425
+Let's see if we can get some more legal advice.
+
+765
+00:44:57,850 --> 00:45:00,881
+Have I supported each aspect of the charge against the defendant?
+
+766
+00:45:03,170 --> 00:45:03,934
+I wouldn't say so, no.
+
+767
+00:45:05,160 --> 00:45:17,339
+So bored do I need to order more tests for trial I Love that Can you imagine Sonic the Hedgehog coming in with like a detective cap on and like a suit sitting cross-legged?
+
+768
+00:45:17,940 --> 00:45:24,570
+You know with like a leg up on the end with like a fucking he's got like a pen and paper and a clipboard I Could see them doing that.
+
+769
+00:45:24,810 --> 00:45:29,718
+They've made so many stupid shit Sonic games that make no fucking sense He turned into a goddamn werewolf
+
+770
+00:45:31,280 --> 00:45:34,839
+I mean, is it against the realm of possibility that Sonic Team would make him like a shitty detective?
+
+771
+00:45:35,000 --> 00:45:35,790
+Like, it's probably gonna happen.
+
+772
+00:45:36,520 --> 00:45:37,105
+Mark my words.
+
+773
+00:45:38,960 --> 00:45:40,660
+Do I need more evidence for trial?
+
+774
+00:45:40,700 --> 00:45:44,700
+Alright, let's go.
+
+775
+00:45:44,720 --> 00:45:48,276
+Alright, let's go to the map.
+
+776
+00:45:49,060 --> 00:45:54,916
+And let's take a look at the, uh... Uh... Go back to the crime lab.
+
+777
+00:45:56,600 --> 00:45:57,100
+There she is.
+
+778
+00:45:57,100 --> 00:45:57,600
+She's gonna go...
+
+779
+00:46:00,190 --> 00:46:01,537
+By the way, she's eating a sandwich.
+
+780
+00:46:02,020 --> 00:46:02,739
+How unsanitary.
+
+781
+00:46:02,780 --> 00:46:04,223
+You're gonna fuck it all up.
+
+782
+00:46:12,300 --> 00:46:13,695
+This lady is like Poki the pig.
+
+783
+00:46:14,200 --> 00:46:14,540
+What's this?
+
+784
+00:46:14,540 --> 00:46:15,040
+Fingerprint.
+
+785
+00:46:15,320 --> 00:46:16,640
+Watch the finger- Watch fingerprint!
+
+786
+00:46:16,640 --> 00:46:20,548
+What you're looking for when making a fingerprint match are pattern similarities.
+
+787
+00:46:21,290 --> 00:46:22,985
+There are three patterns to look for.
+
+788
+00:46:23,550 --> 00:46:25,505
+Arches, loops, and whorls.
+
+789
+00:46:26,170 --> 00:46:29,030
+Narrow down your options by looking at the basic type of print.
+
+790
+00:46:29,050 --> 00:46:29,970
+Ah, this looks pretty close here.
+
+791
+00:46:29,990 --> 00:46:31,143
+What are the dominant patterns?
+
+792
+00:46:31,790 --> 00:46:34,867
+Then you can get more specific and count and identify the ridges.
+
+793
+00:46:35,490 --> 00:46:36,628
+Go ahead and take a shot.
+
+794
+00:46:36,770 --> 00:46:37,766
+Try and make the match.
+
+795
+00:46:37,990 --> 00:46:39,537
+This looks like- This looks pretty close to me here.
+
+796
+00:46:40,140 --> 00:46:40,640
+Doesn't it?
+
+797
+00:46:42,020 --> 00:46:42,624
+It's this one right here.
+
+798
+00:46:44,860 --> 00:46:45,360
+There it is.
+
+799
+00:46:45,700 --> 00:46:46,559
+That's a loop print.
+
+800
+00:46:46,600 --> 00:46:48,600
+The index finger of Tommy Woo's right hand.
+
+801
+00:46:48,600 --> 00:46:49,248
+That's Tommy Woo.
+
+802
+00:46:49,410 --> 00:46:50,163
+He had the knife in his hand.
+
+803
+00:46:50,570 --> 00:46:51,070
+Scan that.
+
+804
+00:46:53,150 --> 00:46:54,126
+Hey, scan the thing.
+
+805
+00:46:54,390 --> 00:46:57,486
+Scan the scan of the fingerprint scan that's on the computer.
+
+806
+00:46:58,350 --> 00:46:58,972
+Okay.
+
+807
+00:47:01,760 --> 00:47:25,269
+back here let's take a look at the uh the victim's thigh let's see if we can identify a tool here tools such as hammers screwdrivers drills and crowbars can be linked to marks left on door molding safes and window sashes we look on minute but corresponding imperfections engraved on the tools through manufacturing or use this method is also used when linking an implement to impressions found on a body
+
+808
+00:47:27,110 --> 00:47:27,610
+Huh.
+
+809
+00:47:27,850 --> 00:47:31,919
+I mean, this kind of looks like... Is it the horseshoe, or is it the wine glass?
+
+810
+00:47:32,480 --> 00:47:33,852
+Or is it, like, the Gatorade bottle?
+
+811
+00:47:34,800 --> 00:47:35,360
+What do you think he did?
+
+812
+00:47:35,360 --> 00:47:36,988
+Did he think he smashed it with a Gatorade bottle?
+
+813
+00:47:39,280 --> 00:47:40,553
+No, this is definitely not the Gatorade bottle.
+
+814
+00:47:41,240 --> 00:47:43,145
+Um... I'm gonna say it's this one.
+
+815
+00:47:45,070 --> 00:47:45,771
+Is it this one or this one?
+
+816
+00:47:51,220 --> 00:47:51,791
+You got it.
+
+817
+00:47:52,300 --> 00:47:56,773
+Mark on Tommy's leg is consistent with the boot that Michael Fong was wearing when he was arrested.
+
+818
+00:47:58,980 --> 00:48:00,182
+Alright, let's open up the notebook.
+
+819
+00:48:04,130 --> 00:48:05,176
+Let's get these scans in there.
+
+820
+00:48:07,810 --> 00:48:08,446
+Case for identity.
+
+821
+00:48:08,630 --> 00:48:10,034
+We've got some scans now.
+
+822
+00:48:12,040 --> 00:48:12,540
+Yep.
+
+823
+00:48:15,180 --> 00:48:15,719
+Case for identity.
+
+824
+00:48:15,760 --> 00:48:16,307
+Case for murder.
+
+825
+00:48:17,420 --> 00:48:18,138
+Case for criminal act.
+
+826
+00:48:18,200 --> 00:48:20,113
+We got fingerprints now.
+
+827
+00:48:21,200 --> 00:48:22,049
+And it was premeditated.
+
+828
+00:48:23,080 --> 00:48:25,850
+And like with the intent to kill, he like fucking stomped on his thigh.
+
+829
+00:48:25,930 --> 00:48:27,497
+I think that's pretty good.
+
+830
+00:48:30,690 --> 00:48:31,190
+Okay, good.
+
+831
+00:48:31,430 --> 00:48:32,055
+DA building.
+
+832
+00:48:34,150 --> 00:48:34,650
+Jail.
+
+833
+00:48:35,310 --> 00:48:36,749
+Let's go back to the coroner's office for a second.
+
+834
+00:48:36,810 --> 00:48:38,195
+Got one day.
+
+835
+00:48:42,310 --> 00:48:43,564
+I guess you're here about the Chinese.
+
+836
+00:48:44,130 --> 00:48:45,125
+No, just stay here.
+
+837
+00:48:45,470 --> 00:48:45,970
+Let him talk.
+
+838
+00:48:46,070 --> 00:48:48,204
+I guess you're here about the Chinese kid from the bar.
+
+839
+00:48:49,130 --> 00:48:50,767
+Cause of death in layman's terms.
+
+840
+00:48:51,050 --> 00:48:52,178
+I got a lot of phone messages.
+
+841
+00:48:53,770 --> 00:48:58,087
+There's a number of contusions and abrasions including the strangulation marks on the throat.
+
+842
+00:48:58,910 --> 00:49:00,997
+But he was alive when the shooting occurred.
+
+843
+00:49:05,050 --> 00:49:05,666
+Scan him.
+
+844
+00:49:05,810 --> 00:49:06,570
+I can't scan him.
+
+845
+00:49:06,570 --> 00:49:07,840
+Alright, let's go back.
+
+846
+00:49:07,900 --> 00:49:09,584
+I gotta go to my phone.
+
+847
+00:49:12,310 --> 00:49:14,056
+I'm going to go get up.
+
+848
+00:49:17,930 --> 00:49:23,057
+Why is this called the rat tattoo, by the way?
+
+849
+00:49:25,160 --> 00:49:25,966
+Yeah, that's not a strangulation.
+
+850
+00:49:27,720 --> 00:49:28,869
+That is somebody who, like, stabbed him.
+
+851
+00:49:30,160 --> 00:49:31,170
+I need to go listen to my phone.
+
+852
+00:49:32,120 --> 00:49:34,463
+Let's see what the messages are.
+
+853
+00:49:39,970 --> 00:49:40,736
+Make sure we don't miss anything.
+
+854
+00:49:42,510 --> 00:49:43,010
+There we go.
+
+855
+00:49:43,490 --> 00:49:46,037
+You have four messages.
+
+856
+00:49:50,690 --> 00:49:51,523
+Hey, some bad news.
+
+857
+00:49:51,990 --> 00:49:55,249
+Blaine got a court order to suppress Michael Fawn's confession in the squad car.
+
+858
+00:49:55,370 --> 00:49:58,549
+Apparently his Miranda rights weren't read to him first.
+
+859
+00:49:58,690 --> 00:50:02,590
+Don't embarrass yourself by asking Detective Gonzalez- Shut the fuck up, the phone's ringing!
+
+860
+00:50:02,670 --> 00:50:04,475
+Looks like Mr. Blaine is in top form.
+
+861
+00:50:06,620 --> 00:50:06,840
+Yep.
+
+862
+00:50:06,840 --> 00:50:07,680
+We gotta go, we gotta do the lineup.
+
+863
+00:50:07,680 --> 00:50:08,736
+Why would one of my old teachers be calling me?
+
+864
+00:50:09,020 --> 00:50:10,642
+Get the fuck outta here, how'd you find this number?
+
+865
+00:50:35,630 --> 00:50:36,379
+That's terrifying.
+
+866
+00:50:37,330 --> 00:50:38,829
+I, like, taught you in grade school.
+
+867
+00:50:38,910 --> 00:50:42,123
+I'm gonna call you at your job twenty fucking five years later.
+
+868
+00:50:43,930 --> 00:50:45,746
+Make sure you don't cram like you did on my exam.
+
+869
+00:50:46,170 --> 00:50:48,490
+I'm scary and, like, looking for you every day.
+
+870
+00:50:48,530 --> 00:50:50,112
+Let's do the lineup.
+
+871
+00:50:57,440 --> 00:50:57,940
+Oh, shit.
+
+872
+00:51:02,100 --> 00:51:03,584
+Who am I- What am I supposed to be identifying here?
+
+873
+00:51:05,950 --> 00:51:06,554
+Turn to your left.
+
+874
+00:51:08,930 --> 00:51:09,430
+Oh, no.
+
+875
+00:51:09,530 --> 00:51:10,289
+I don't have to do this, do I?
+
+876
+00:51:10,330 --> 00:51:10,913
+Turn to your right.
+
+877
+00:51:14,850 --> 00:51:15,454
+Face the front.
+
+878
+00:51:17,970 --> 00:51:20,147
+Recognize the man who shot Tommy from any of these five?
+
+879
+00:51:20,470 --> 00:51:22,116
+I do, because he was in the... Oh, shit.
+
+880
+00:51:23,140 --> 00:51:24,006
+Wait a minute.
+
+881
+00:51:25,880 --> 00:51:26,471
+Which one was it?
+
+882
+00:51:26,940 --> 00:51:27,566
+I think it was this guy.
+
+883
+00:51:29,020 --> 00:51:30,398
+We watched the video.
+
+884
+00:51:30,520 --> 00:51:31,020
+Who was it?
+
+885
+00:51:33,040 --> 00:51:34,001
+I think it was that guy on the right.
+
+886
+00:51:41,470 --> 00:52:04,947
+scan them it's not is it the first one no it's not this guy the middle one no it's not the middle one it was this guy look we got to we watched like the flashback go watch the VOD somebody figure it out it was the guy in the middle guys we're talking about like somebody's life here
+
+887
+00:52:10,630 --> 00:52:12,120
+It's the middle guy, it's the middle one.
+
+888
+00:52:13,530 --> 00:52:15,815
+Alright, we're gonna do a straw poll.
+
+889
+00:52:18,400 --> 00:52:19,526
+Yeah, here comes a straw poll.
+
+890
+00:52:21,980 --> 00:52:22,759
+Second from the left.
+
+891
+00:52:22,820 --> 00:52:23,959
+Alright, here comes the straw poll.
+
+892
+00:52:24,040 --> 00:52:24,540
+Hold on.
+
+893
+00:52:26,200 --> 00:52:26,790
+I have no idea.
+
+894
+00:52:27,380 --> 00:52:29,311
+And we're about to, like, identify, like, the fucking murderer.
+
+895
+00:52:30,780 --> 00:52:31,782
+I'm just gonna do 1, 2, 3, 4, 5.
+
+896
+00:52:39,480 --> 00:52:40,691
+One, two, three, four, five.
+
+897
+00:52:41,780 --> 00:52:42,280
+Who is it?
+
+898
+00:52:46,380 --> 00:52:47,524
+Give me some help here, guys.
+
+899
+00:52:52,360 --> 00:52:53,283
+One, two, three, four, five.
+
+900
+00:52:59,560 --> 00:53:00,546
+Looks like three is winning.
+
+901
+00:53:02,640 --> 00:53:04,394
+I'm almost as tall as suspect number one.
+
+902
+00:53:05,060 --> 00:53:07,632
+Actually, guys, sorry to say this, but I'm up here.
+
+903
+00:53:09,360 --> 00:53:10,270
+I'm like right there.
+
+904
+00:53:11,200 --> 00:53:12,147
+I'm taller than all these guys.
+
+905
+00:53:13,880 --> 00:53:14,547
+So, sorry.
+
+906
+00:53:15,740 --> 00:53:16,240
+You're wrong.
+
+907
+00:53:16,960 --> 00:53:17,460
+This is 5'6".
+
+908
+00:53:17,520 --> 00:53:21,839
+By the way, how do you go from 5'6 to 6 feet right here?
+
+909
+00:53:22,100 --> 00:53:23,344
+That's not... Alright, it's the middle guy.
+
+910
+00:53:28,200 --> 00:53:29,719
+The middle guy is winning by a huge amount.
+
+911
+00:53:29,760 --> 00:53:30,319
+Thank you for voting.
+
+912
+00:53:30,360 --> 00:53:31,245
+It's a close in the poll.
+
+913
+00:53:32,030 --> 00:53:32,530
+Middle guy.
+
+914
+00:53:33,680 --> 00:53:36,014
+By the way, why do I have to pick for her?
+
+915
+00:53:36,900 --> 00:53:38,151
+She's the one that witnessed the crime.
+
+916
+00:53:39,100 --> 00:53:40,152
+I was just told about it.
+
+917
+00:53:40,880 --> 00:53:41,743
+Why do I have to pick this?
+
+918
+00:53:43,930 --> 00:53:44,430
+That's the guy.
+
+919
+00:53:45,150 --> 00:53:45,713
+I'm sure of it.
+
+920
+00:53:49,590 --> 00:53:51,837
+Okay, let me scan these people.
+
+921
+00:53:55,610 --> 00:53:56,810
+Okay, we need to go to legal level.
+
+922
+00:53:56,810 --> 00:53:57,629
+We gotta build the case here.
+
+923
+00:53:57,690 --> 00:53:58,190
+Do identity.
+
+924
+00:53:58,710 --> 00:53:59,416
+Case constructor.
+
+925
+00:54:01,010 --> 00:54:01,510
+Line up.
+
+926
+00:54:01,510 --> 00:54:02,179
+Case for identity.
+
+927
+00:54:02,240 --> 00:54:02,740
+There he is.
+
+928
+00:54:09,090 --> 00:54:09,734
+Case for identity.
+
+929
+00:54:10,820 --> 00:54:11,320
+Line up.
+
+930
+00:54:12,220 --> 00:54:12,998
+Okay.
+
+931
+00:54:13,100 --> 00:54:13,340
+See?
+
+932
+00:54:13,340 --> 00:54:13,640
+Yep.
+
+933
+00:54:13,640 --> 00:54:14,140
+There he is.
+
+934
+00:54:19,020 --> 00:54:22,658
+Why would he just scan that button?
+
+935
+00:54:22,960 --> 00:54:24,494
+That doesn't seem like something that needs to be scanned.
+
+936
+00:54:25,220 --> 00:54:29,688
+Hey, thank you, Spangroo, for the ten bucks.
+
+937
+00:54:30,570 --> 00:54:32,709
+These streams make my night, no matter what, don't ever stop.
+
+938
+00:54:32,770 --> 00:54:34,605
+Well, I don't plan on it.
+
+939
+00:54:35,270 --> 00:54:36,782
+Thank you for the ten dollars, though, Spangroo.
+
+940
+00:54:37,810 --> 00:54:38,868
+Also, Stix Renegade.
+
+941
+00:54:38,990 --> 00:54:39,450
+Stix.
+
+942
+00:54:39,450 --> 00:54:40,899
+Welcome to the stream again, Stix.
+
+943
+00:54:42,610 --> 00:54:43,110
+With $10.26.
+
+944
+00:54:43,490 --> 00:54:43,995
+The jig is up.
+
+945
+00:54:45,630 --> 00:54:46,130
+The news is out.
+
+946
+00:54:46,170 --> 00:54:47,007
+They finally found me.
+
+947
+00:54:47,150 --> 00:54:51,467
+The renegade whom had made retrieved for a bounty.
+
+948
+00:54:52,310 --> 00:54:52,590
+Cure 342.
+
+949
+00:54:52,590 --> 00:54:52,790
+342.
+
+950
+00:54:52,610 --> 00:54:55,689
+Well, thanks a lot, man.
+
+951
+00:54:55,850 --> 00:54:56,550
+Thanks for the $10.26.
+
+952
+00:54:56,550 --> 00:54:57,229
+So, 342 three times.
+
+953
+00:54:57,270 --> 00:54:58,313
+Thank you also, Sprite.
+
+954
+00:55:05,150 --> 00:55:07,710
+Thank you for making me laugh and keeping me going while working on game sprites.
+
+955
+00:55:07,730 --> 00:55:09,742
+Well, your name makes sense now, Sprite37.
+
+956
+00:55:10,970 --> 00:55:11,714
+You have a good one as well.
+
+957
+00:55:14,290 --> 00:55:15,217
+And also, thank you to Spritake.
+
+958
+00:55:16,970 --> 00:55:18,063
+Spritake, again, for the $5.
+
+959
+00:55:18,610 --> 00:55:20,040
+Have the rest of my tax returns.
+
+960
+00:55:20,080 --> 00:55:20,985
+Thank you.
+
+961
+00:55:23,520 --> 00:55:24,020
+Alright, let's go.
+
+962
+00:55:24,920 --> 00:55:25,549
+Are we ready for trial?
+
+963
+00:55:26,260 --> 00:55:27,409
+I'm not sure.
+
+964
+00:55:28,740 --> 00:55:29,240
+Probably not.
+
+965
+00:55:29,680 --> 00:55:30,567
+But, you know, fucking whatever.
+
+966
+00:55:32,380 --> 00:55:32,880
+Uh...
+
+967
+00:55:35,530 --> 00:55:38,626
+There has to be something I can do here, but there's just absolutely nothing to do.
+
+968
+00:55:39,430 --> 00:55:39,972
+Why does this exist?
+
+969
+00:55:46,210 --> 00:55:46,973
+Like, there's nothing here.
+
+970
+00:55:50,730 --> 00:55:51,738
+Let's go back to the courthouse.
+
+971
+00:55:53,350 --> 00:55:53,850
+No, wait.
+
+972
+00:55:55,610 --> 00:55:58,610
+It says four day three.
+
+973
+00:55:58,670 --> 00:55:59,170
+No, not yet.
+
+974
+00:55:59,170 --> 00:56:00,098
+I want to make sure I have everything.
+
+975
+00:56:00,320 --> 00:56:00,660
+Let's go.
+
+976
+00:56:00,660 --> 00:56:00,860
+Oh, wait.
+
+977
+00:56:00,860 --> 00:56:01,925
+I have a new message.
+
+978
+00:56:03,130 --> 00:56:03,835
+I got a phone message.
+
+979
+00:56:04,520 --> 00:56:10,135
+From what I understand, the hearing will be conducted in Judge Hilton's office at 10 o'clock on Wednesday morning.
+
+980
+00:56:12,140 --> 00:56:12,640
+Yes, sir.
+
+981
+00:56:13,080 --> 00:56:14,937
+Court reporter will be present at the time.
+
+982
+00:56:15,260 --> 00:56:16,279
+Did she just shoo me away?
+
+983
+00:56:16,320 --> 00:56:17,590
+I guess so.
+
+984
+00:56:17,590 --> 00:56:18,090
+Alright.
+
+985
+00:56:18,170 --> 00:56:19,669
+This is our last chance here.
+
+986
+00:56:19,770 --> 00:56:20,559
+Let's listen to the phones.
+
+987
+00:56:21,550 --> 00:56:24,917
+Let's take a look.
+
+988
+00:56:30,870 --> 00:56:33,404
+You have two messages.
+
+989
+00:56:34,490 --> 00:56:36,206
+This is Larry from the Gear Hodge.
+
+990
+00:56:36,690 --> 00:56:38,587
+Looks like you got some problems here.
+
+991
+00:56:38,950 --> 00:56:41,845
+Your front brakes are shot and your back ones ain't so hot either.
+
+992
+00:56:42,770 --> 00:56:45,998
+I'll transmit a facsimile over to you with an estimate.
+
+993
+00:56:46,920 --> 00:56:47,577
+The witness tapes.
+
+994
+00:56:47,680 --> 00:56:48,450
+Right, the witness tapes.
+
+995
+00:56:49,220 --> 00:56:51,058
+Hi, this is Canada Stationary and Supply.
+
+996
+00:56:51,280 --> 00:56:52,133
+Welcome to the neighborhood.
+
+997
+00:56:52,640 --> 00:56:57,400
+Anything you need in the way of office supplies, paper clips, the fax machines, keep us in mind.
+
+998
+00:56:57,440 --> 00:57:00,211
+Okay, thanks for the filler.
+
+999
+00:57:02,300 --> 00:57:03,034
+Thank you for the filler.
+
+1000
+00:57:03,340 --> 00:57:04,036
+I appreciate that.
+
+1001
+00:57:04,200 --> 00:57:04,814
+Let's go to the map.
+
+1002
+00:57:05,060 --> 00:57:05,520
+Where were those?
+
+1003
+00:57:05,520 --> 00:57:08,250
+At the, uh... Police station?
+
+1004
+00:57:08,270 --> 00:57:09,701
+Let's go to the police station.
+
+1005
+00:57:10,950 --> 00:57:12,116
+Interrogation records evidence.
+
+1006
+00:57:14,930 --> 00:57:15,479
+Let's get in here.
+
+1007
+00:57:16,210 --> 00:57:17,697
+For the, uh, trial tomorrow.
+
+1008
+00:57:20,530 --> 00:57:21,157
+Basketball.
+
+1009
+00:57:22,430 --> 00:57:23,022
+Weed eaters.
+
+1010
+00:57:23,430 --> 00:57:24,459
+What the fuck?
+
+1011
+00:57:24,600 --> 00:57:25,863
+Where's the evidence?
+
+1012
+00:57:32,920 --> 00:57:33,420
+Oh, here we go.
+
+1013
+00:57:33,420 --> 00:57:33,920
+Alright.
+
+1014
+00:57:35,120 --> 00:57:36,354
+Uh, we got the car.
+
+1015
+00:57:36,940 --> 00:57:38,047
+Scan that.
+
+1016
+00:57:40,080 --> 00:57:40,580
+Okay.
+
+1017
+00:57:41,070 --> 00:57:43,889
+I'm just gonna have to scan all this shit, aren't I?
+
+1018
+00:57:44,030 --> 00:57:44,768
+Of course I am.
+
+1019
+00:57:44,850 --> 00:57:46,796
+And, like, I'm gonna have to get the fingerprints and shit.
+
+1020
+00:57:51,590 --> 00:57:52,090
+Oh, no.
+
+1021
+00:57:52,470 --> 00:57:53,101
+No time for that.
+
+1022
+00:57:53,630 --> 00:57:54,643
+Court is about to start.
+
+1023
+00:57:55,210 --> 00:57:56,378
+Court is about to- Good luck, counselor.
+
+1024
+00:57:56,600 --> 00:57:57,100
+Oh, no.
+
+1025
+00:57:57,300 --> 00:57:57,800
+Oh, God.
+
+1026
+00:57:58,880 --> 00:57:59,437
+Okay, okay.
+
+1027
+00:57:59,540 --> 00:58:00,387
+Case for identity.
+
+1028
+00:58:01,940 --> 00:58:02,440
+We got this.
+
+1029
+00:58:04,740 --> 00:58:08,387
+Okay, we got... Okay.
+
+1030
+00:58:10,230 --> 00:58:10,995
+And case for murder.
+
+1031
+00:58:13,210 --> 00:58:14,529
+We have, like, killing of a human being.
+
+1032
+00:58:14,570 --> 00:58:17,209
+Oh, shit.
+
+1033
+00:58:17,390 --> 00:58:18,416
+Um... Gun.
+
+1034
+00:58:20,710 --> 00:58:21,429
+Premeditated.
+
+1035
+00:58:21,470 --> 00:58:26,074
+No, this is fucking right, by the way.
+
+1036
+00:58:32,360 --> 00:58:32,860
+I...
+
+1037
+00:58:37,110 --> 00:58:38,764
+This is all, none of this is right.
+
+1038
+00:58:39,410 --> 00:58:40,769
+You just, you know, I'm a good talker.
+
+1039
+00:58:40,830 --> 00:58:42,978
+You get the guy on that stand and I'll be able to fucking make it happen.
+
+1040
+00:58:46,070 --> 00:58:46,570
+Here we go.
+
+1041
+00:58:50,010 --> 00:58:50,510
+All rise.
+
+1042
+00:58:52,760 --> 00:58:55,031
+The Honorable Judge Lawrence Adams presiding.
+
+1043
+00:58:56,880 --> 00:58:58,582
+Day one of the trial of the case for the prosecution.
+
+1044
+00:59:05,550 --> 00:59:06,050
+There he is.
+
+1045
+00:59:06,310 --> 00:59:07,899
+There's that guilty motherfucker right there.
+
+1046
+00:59:09,730 --> 00:59:12,421
+Ladies and gentlemen, court is now in session.
+
+1047
+00:59:14,510 --> 00:59:15,982
+People may proceed with their case.
+
+1048
+00:59:16,970 --> 00:59:17,470
+Okay.
+
+1049
+00:59:17,710 --> 00:59:24,609
+Ladies and gentlemen of the jury, Tommy Woo was a pretty person with thoughts, dreams, and ideals.
+
+1050
+00:59:24,890 --> 00:59:25,744
+This is me talking.
+
+1051
+00:59:26,070 --> 00:59:27,298
+Here's Sonic the Hedgehog.
+
+1052
+00:59:29,030 --> 00:59:29,530
+Walking around.
+
+1053
+00:59:29,670 --> 00:59:33,677
+When Tommy was murdered in cold blood by the defendant, Michael Fong.
+
+1054
+00:59:35,680 --> 00:59:44,229
+You will hear in the testimony of Cindy Lee Chen how the defendant came into Hal's bar with a group of Chu Sing gang members and headed straight for Tommy Woo.
+
+1055
+00:59:45,210 --> 00:59:49,263
+You will hear how Tommy was choked with a steel cable and dragged to the floor.
+
+1056
+00:59:51,650 --> 00:59:53,807
+The defendant is charged with first-degree murder.
+
+1057
+00:59:54,190 --> 00:59:56,980
+The evidence will show he is guilty of this charge.
+
+1058
+00:59:56,980 --> 00:59:58,779
+Walking back and forth, like moving his hands around.
+
+1059
+00:59:58,840 --> 01:00:00,142
+Oh, god damn it.
+
+1060
+01:00:05,170 --> 01:00:06,573
+I can't wait to put the third disk in.
+
+1061
+01:00:16,050 --> 01:00:17,935
+By the way, what does this have to do with rats?
+
+1062
+01:00:19,860 --> 01:00:20,498
+Did I miss that?
+
+1063
+01:00:20,560 --> 01:00:23,631
+Did I miss the entire rat tattoo arc of the whole stream?
+
+1064
+01:00:26,400 --> 01:00:26,908
+I had to have.
+
+1065
+01:00:27,680 --> 01:00:30,319
+There was probably like a whole huge story about the rat tattoo.
+
+1066
+01:00:30,400 --> 01:00:32,975
+Alright, here we go.
+
+1067
+01:00:33,860 --> 01:00:34,360
+Witnesses.
+
+1068
+01:00:36,240 --> 01:00:39,337
+Alright, Cindy Chen, Dexter White, Sam Iverson, Lou Sun.
+
+1069
+01:00:39,940 --> 01:00:41,560
+Alright, this guy said he was going to help me out.
+
+1070
+01:00:41,580 --> 01:00:43,299
+Remember, he was like, I got you.
+
+1071
+01:00:43,360 --> 01:00:44,636
+He said, like, something about, like, I got you.
+
+1072
+01:00:45,000 --> 01:00:46,159
+Like, I'll see you in a few days.
+
+1073
+01:00:46,220 --> 01:00:46,849
+So it's a few days.
+
+1074
+01:00:46,890 --> 01:00:47,588
+Let's get him on the stand.
+
+1075
+01:00:47,650 --> 01:00:49,618
+The people called Dexter White to the stand.
+
+1076
+01:00:52,370 --> 01:00:53,100
+You may proceed.
+
+1077
+01:00:53,870 --> 01:00:54,210
+Thank you.
+
+1078
+01:00:54,210 --> 01:00:57,487
+Alright, he acknowledged, finished with a witness.
+
+1079
+01:00:58,010 --> 01:00:59,960
+Well, excuse me, how did you know the defendant?
+
+1080
+01:01:01,830 --> 01:01:05,945
+Mr. White, please tell the court what you heard about the Chu Sing's drug operation in Chinatown.
+
+1081
+01:01:07,250 --> 01:01:10,505
+Mr. White, please tell the court what you heard about the defendant's possession of an automatic weapon.
+
+1082
+01:01:11,510 --> 01:01:14,082
+Tell the court what you heard about the defendant's involvement in the murder of Hal's bar.
+
+1083
+01:01:15,810 --> 01:01:17,676
+What do you know about the drug operation?
+
+1084
+01:01:19,040 --> 01:01:23,993
+Mr. White, please tell the court what you heard about the Chu Sing's drug operation in Chinatown.
+
+1085
+01:01:26,700 --> 01:01:27,200
+Objection.
+
+1086
+01:01:27,680 --> 01:01:28,432
+Calls for hearsay.
+
+1087
+01:01:28,960 --> 01:01:29,460
+Fuck you.
+
+1088
+01:01:31,050 --> 01:01:32,147
+Objection sustained.
+
+1089
+01:01:32,370 --> 01:01:32,870
+What?
+
+1090
+01:01:34,530 --> 01:01:34,870
+Why?
+
+1091
+01:01:34,870 --> 01:01:38,507
+What do you know about the murder?
+
+1092
+01:01:39,090 --> 01:01:44,429
+Mr. White, please tell the court what you heard about the defendant's involvement in the murder at Hal's bar.
+
+1093
+01:01:44,610 --> 01:01:45,352
+What do you know about that?
+
+1094
+01:01:48,940 --> 01:01:51,979
+Hey, man, I told you I don't know nothing about that.
+
+1095
+01:01:52,080 --> 01:01:54,600
+Counselor, I recommend calling.
+
+1096
+01:01:54,660 --> 01:01:55,168
+What the fuck?
+
+1097
+01:01:55,860 --> 01:01:56,643
+What are you talking about?
+
+1098
+01:02:00,980 --> 01:02:01,420
+What?
+
+1099
+01:02:01,420 --> 01:02:02,527
+This guy said he was going to help me.
+
+1100
+01:02:02,970 --> 01:02:03,470
+What?
+
+1101
+01:02:04,530 --> 01:02:05,547
+He said he was going to help me.
+
+1102
+01:02:05,730 --> 01:02:06,409
+Oh, my God.
+
+1103
+01:02:06,450 --> 01:02:08,590
+Alright, Cindy Chen, get up there.
+
+1104
+01:02:08,590 --> 01:02:10,840
+People would like to call Cindy Chen to the stand.
+
+1105
+01:02:12,930 --> 01:02:13,919
+Very well, proceed.
+
+1106
+01:02:15,090 --> 01:02:16,254
+That guy was like, I'm going to help you.
+
+1107
+01:02:17,800 --> 01:02:18,969
+Alright, remember the lineup?
+
+1108
+01:02:20,460 --> 01:02:23,832
+Based on your intuition, do you see the person in the court that took the gun and shot Tommy Woo?
+
+1109
+01:02:26,100 --> 01:02:31,016
+Based on your intuition, do you see the person in court that took the gun and shot Tommy Woo?
+
+1110
+01:02:32,260 --> 01:02:32,768
+You did, didn't you?
+
+1111
+01:02:33,480 --> 01:02:33,993
+Yes, I do.
+
+1112
+01:02:34,280 --> 01:02:34,780
+Yeah?
+
+1113
+01:02:35,370 --> 01:02:35,870
+Where are they?
+
+1114
+01:02:36,990 --> 01:02:37,978
+Objection ambiguous.
+
+1115
+01:02:39,570 --> 01:02:40,070
+Wait.
+
+1116
+01:02:40,590 --> 01:02:41,590
+Objection sustained.
+
+1117
+01:02:41,590 --> 01:02:42,830
+Please rephrase the question.
+
+1118
+01:02:42,830 --> 01:02:43,869
+Oh, then it could be anybody.
+
+1119
+01:02:43,930 --> 01:02:44,814
+No, point like this.
+
+1120
+01:02:48,070 --> 01:03:05,949
+knock it off counselor why did I get like a gasp from the audience this isn't like a fucking play well what did I do I said did you see the guy that did it point to him you fucking idiot what
+
+1121
+01:03:13,800 --> 01:03:14,911
+I'm getting, like, warned.
+
+1122
+01:03:15,740 --> 01:03:16,308
+Okay, hold on.
+
+1123
+01:03:17,220 --> 01:03:22,630
+Miss Chen, independent of anything you have witnessed between the date of the shooting and today, do you see the person in the court that took the gun?
+
+1124
+01:03:22,650 --> 01:03:24,382
+No, because that's the same thing.
+
+1125
+01:03:25,550 --> 01:03:31,226
+The lineup you participated in made you more confident that the defendant was the person in the court that took the gun and shot Tommy Woo, didn't it?
+
+1126
+01:03:32,770 --> 01:03:39,088
+The lineup you participated in made you more confident that the defendant was the person in court that took the gun and shot Tommy Woo, didn't it?
+
+1127
+01:03:39,970 --> 01:03:40,523
+Yes, I do.
+
+1128
+01:03:40,850 --> 01:03:41,634
+Yes, I do, Sonic.
+
+1129
+01:03:42,880 --> 01:03:43,380
+See?
+
+1130
+01:03:43,840 --> 01:03:44,953
+Being unsuggestive.
+
+1131
+01:03:45,520 --> 01:03:45,760
+What?
+
+1132
+01:03:45,760 --> 01:03:47,219
+This guy comes up with a fucking excuse.
+
+1133
+01:03:47,260 --> 01:03:49,156
+Counselor, please rephrase the question.
+
+1134
+01:03:49,600 --> 01:03:50,425
+What the fuck?
+
+1135
+01:03:52,860 --> 01:03:53,360
+Topics.
+
+1136
+01:04:02,630 --> 01:04:03,709
+No more questions, Your Honor.
+
+1137
+01:04:03,750 --> 01:04:09,197
+Mr. Blaine?
+
+1138
+01:04:11,420 --> 01:04:12,991
+I have no questions at this time, your honor.
+
+1139
+01:04:14,260 --> 01:04:15,255
+Yeah, fuck your lawyer.
+
+1140
+01:04:15,620 --> 01:04:16,505
+You may step down.
+
+1141
+01:04:19,480 --> 01:04:20,937
+I didn't get outlawed, by the way, guys.
+
+1142
+01:04:21,240 --> 01:04:21,786
+That didn't happen.
+
+1143
+01:04:23,080 --> 01:04:23,718
+I lose son.
+
+1144
+01:04:23,780 --> 01:04:24,290
+Bring him up here.
+
+1145
+01:04:24,290 --> 01:04:26,322
+At this time, the people call Mr. Son to the stand.
+
+1146
+01:04:27,670 --> 01:04:28,370
+It was the second one?
+
+1147
+01:04:28,370 --> 01:04:28,870
+Very well.
+
+1148
+01:04:28,890 --> 01:04:29,390
+Proceed.
+
+1149
+01:04:29,510 --> 01:04:30,010
+What?
+
+1150
+01:04:32,330 --> 01:04:33,338
+Yeah, description of the event.
+
+1151
+01:04:34,710 --> 01:04:38,546
+Mr. Sun, you saw the defendant attack Tommy Woo at Hal's Bar on the night of January 24th, did you not?
+
+1152
+01:04:39,410 --> 01:04:42,419
+Mr. Sun, when did you first realize that the defendant intended to kill Tommy Woo?
+
+1153
+01:04:42,920 --> 01:04:43,568
+That's not correct.
+
+1154
+01:04:44,640 --> 01:04:45,958
+Tell the court about the incident at Hal's Bar.
+
+1155
+01:04:46,080 --> 01:04:47,314
+Tell the court about the incident.
+
+1156
+01:04:47,800 --> 01:04:52,770
+Mr. Sun, please tell the court about the incident at Hal's Bar on the evening of January 24th.
+
+1157
+01:04:52,830 --> 01:04:55,373
+Let's hear it.
+
+1158
+01:05:01,740 --> 01:05:02,608
+He's going to Fifth Amendment.
+
+1159
+01:05:02,890 --> 01:05:03,270
+Okay.
+
+1160
+01:05:03,270 --> 01:05:03,730
+What the fuck?
+
+1161
+01:05:03,730 --> 01:05:05,930
+Why is everybody... What the fuck is... You don't have to... What?
+
+1162
+01:05:05,970 --> 01:05:06,509
+Who else is left?
+
+1163
+01:05:06,530 --> 01:05:06,970
+Alright.
+
+1164
+01:05:06,970 --> 01:05:10,208
+I don't even know who Christina Travis is, but bring her up here.
+
+1165
+01:05:10,590 --> 01:05:12,150
+I don't even know who this is.
+
+1166
+01:05:12,170 --> 01:05:14,814
+Please state your name and qualifications for the record.
+
+1167
+01:05:31,740 --> 01:05:33,516
+My name is Christina Travis.
+
+1168
+01:05:34,000 --> 01:05:35,359
+I'm a criminalist for the L.A.
+
+1169
+01:05:35,460 --> 01:05:36,864
+County Police Department.
+
+1170
+01:05:38,970 --> 01:05:39,470
+Very well.
+
+1171
+01:05:39,630 --> 01:05:40,130
+Proceed.
+
+1172
+01:05:41,130 --> 01:05:41,630
+Okay.
+
+1173
+01:05:43,010 --> 01:05:43,564
+Alright.
+
+1174
+01:05:43,790 --> 01:05:45,399
+The victim's thigh tool mark ID.
+
+1175
+01:05:47,310 --> 01:05:50,062
+Are you familiar with this tool mark identification on the bruise on Tommy's thigh?
+
+1176
+01:05:51,990 --> 01:05:52,490
+No.
+
+1177
+01:05:53,710 --> 01:05:57,657
+Are you familiar with this tool mark identification on the bruise on Tommy Wu's thigh?
+
+1178
+01:05:59,520 --> 01:06:00,020
+No.
+
+1179
+01:06:00,360 --> 01:06:00,860
+Yes.
+
+1180
+01:06:01,180 --> 01:06:05,598
+The bruise was consistent with the same size and shape of the defendant from his boot.
+
+1181
+01:06:05,980 --> 01:06:06,480
+Got it.
+
+1182
+01:06:06,940 --> 01:06:08,239
+Got him nailed dead to rights.
+
+1183
+01:06:08,280 --> 01:06:08,540
+Look at him.
+
+1184
+01:06:08,540 --> 01:06:10,124
+He's fucking fidgeting around in his chair.
+
+1185
+01:06:12,630 --> 01:06:13,130
+Oh, no.
+
+1186
+01:06:16,590 --> 01:06:16,870
+Shit.
+
+1187
+01:06:16,870 --> 01:06:17,250
+It's over.
+
+1188
+01:06:17,250 --> 01:06:18,549
+The man won't tell his tale.
+
+1189
+01:06:18,650 --> 01:06:20,062
+His shoes will sing the song.
+
+1190
+01:06:21,090 --> 01:06:21,590
+Oh, fuck.
+
+1191
+01:06:21,650 --> 01:06:22,794
+We're really dead to rights.
+
+1192
+01:06:24,680 --> 01:06:25,399
+That's so funny.
+
+1193
+01:06:25,440 --> 01:06:27,816
+I got one thing correct and they're all shitting their pants.
+
+1194
+01:06:28,480 --> 01:06:29,103
+What about that watch?
+
+1195
+01:06:33,280 --> 01:06:37,395
+Can you please talk about the fingerprint analysis done on Tommy Woo's watch?
+
+1196
+01:06:38,920 --> 01:06:43,125
+Miss Travis, can you describe this fingerprint analysis done on Tommy Woo's watch?
+
+1197
+01:06:47,210 --> 01:06:50,090
+Yeah, but I don't know why you're asking about it.
+
+1198
+01:06:50,130 --> 01:06:52,117
+The results have no bearing on this case.
+
+1199
+01:06:52,820 --> 01:06:53,260
+Fuck you.
+
+1200
+01:06:53,260 --> 01:06:56,136
+I'm the courtroom guy here.
+
+1201
+01:06:56,880 --> 01:06:57,280
+It's alright.
+
+1202
+01:06:57,280 --> 01:06:57,780
+We're finished.
+
+1203
+01:06:58,220 --> 01:06:58,905
+We got him dead to rights.
+
+1204
+01:07:00,740 --> 01:07:01,424
+I'm done with this witness.
+
+1205
+01:07:02,570 --> 01:07:03,599
+No more questions, Your Honor.
+
+1206
+01:07:04,970 --> 01:07:05,768
+We already got him dead, right?
+
+1207
+01:07:05,870 --> 01:07:06,370
+Mr. Blaine?
+
+1208
+01:07:08,680 --> 01:07:10,254
+I have no questions at this time, Your Honor.
+
+1209
+01:07:10,960 --> 01:07:12,940
+The guy doesn't even have... He's just wearing frames.
+
+1210
+01:07:12,980 --> 01:07:13,815
+You may step down.
+
+1211
+01:07:14,100 --> 01:07:14,662
+He's wearing frames.
+
+1212
+01:07:17,810 --> 01:07:18,649
+Let's call the last witness.
+
+1213
+01:07:18,710 --> 01:07:19,587
+We got Sam Iverson.
+
+1214
+01:07:19,750 --> 01:07:21,975
+The people call Sam Iverson to the stand.
+
+1215
+01:07:24,200 --> 01:07:25,320
+Please state your name and quality.
+
+1216
+01:07:25,320 --> 01:07:25,660
+There he is.
+
+1217
+01:07:25,660 --> 01:07:27,079
+There's a creepy Bill Nye wannabe.
+
+1218
+01:07:27,140 --> 01:07:28,798
+My name is Sam Iverson.
+
+1219
+01:07:29,020 --> 01:07:29,890
+I am a coroner.
+
+1220
+01:07:30,720 --> 01:07:35,689
+I have an expertise in the area of forensic pathology.
+
+1221
+01:07:36,270 --> 01:07:36,770
+Nice.
+
+1222
+01:07:38,450 --> 01:07:38,982
+Is it true?
+
+1223
+01:07:39,350 --> 01:07:40,702
+Are you a fucking creep?
+
+1224
+01:07:41,570 --> 01:07:42,628
+Yes, I am a creep.
+
+1225
+01:07:42,730 --> 01:07:43,644
+I am a fucking creep.
+
+1226
+01:07:44,010 --> 01:07:44,510
+Okay.
+
+1227
+01:07:45,490 --> 01:07:47,794
+Mr. Iverson, are these photographs typical of gang-related murders?
+
+1228
+01:07:50,740 --> 01:07:51,983
+Mr. Iverson, would these photographs...
+
+1229
+01:07:54,950 --> 01:07:55,840
+Tell me about these photographs.
+
+1230
+01:07:56,790 --> 01:07:59,241
+Mr. Iverson, can you tell me about these photographs?
+
+1231
+01:08:01,350 --> 01:08:03,344
+Those are pictures I took of the deceased.
+
+1232
+01:08:04,290 --> 01:08:04,790
+Oh, no.
+
+1233
+01:08:09,010 --> 01:08:10,920
+I moved to suppress these photographs.
+
+1234
+01:08:10,980 --> 01:08:14,719
+They're being offered by the prosecutor just to inflame the passions of the jury.
+
+1235
+01:08:14,960 --> 01:08:15,460
+No.
+
+1236
+01:08:16,220 --> 01:08:16,720
+Dismiss that.
+
+1237
+01:08:17,260 --> 01:08:20,298
+Counselors, please approach the bench.
+
+1238
+01:08:20,640 --> 01:08:21,140
+What?
+
+1239
+01:08:23,160 --> 01:08:23,765
+What the fuck is this?
+
+1240
+01:08:25,800 --> 01:08:26,731
+What's your legal response?
+
+1241
+01:08:27,480 --> 01:08:28,092
+What are you talking about?
+
+1242
+01:08:28,520 --> 01:08:30,640
+I'm not trying to shock jock the fucking jury.
+
+1243
+01:08:30,680 --> 01:08:31,386
+What are you talking about?
+
+1244
+01:08:32,860 --> 01:08:34,259
+Oh no, I don't know this shit.
+
+1245
+01:08:34,360 --> 01:08:35,280
+Evidence code section 210?
+
+1246
+01:08:35,300 --> 01:08:37,122
+How the fuck am I supposed to know this?
+
+1247
+01:08:43,330 --> 01:08:45,175
+I don't want to read any legal documents.
+
+1248
+01:08:51,410 --> 01:08:52,052
+It's two, right?
+
+1249
+01:08:54,840 --> 01:08:55,381
+It's gotta be two.
+
+1250
+01:08:59,670 --> 01:09:01,239
+Literally need to be a lawyer.
+
+1251
+01:09:01,340 --> 01:09:03,816
+Yeah, it's two.
+
+1252
+01:09:04,400 --> 01:09:08,635
+Photographs which have been authenticated as accurate were admitted as evidence when relevant.
+
+1253
+01:09:10,120 --> 01:09:10,420
+Excuse me.
+
+1254
+01:09:10,420 --> 01:09:15,746
+According to People V. Bowley, the photograph should be admitted because they are relevant and authenticated as accurate.
+
+1255
+01:09:18,830 --> 01:09:19,330
+Come on.
+
+1256
+01:09:20,330 --> 01:09:23,289
+Counselor, the two photographs will not be admitted.
+
+1257
+01:09:23,490 --> 01:09:23,990
+What?!
+
+1258
+01:09:25,710 --> 01:09:26,453
+What the fuck?! !
+
+1259
+01:09:27,960 --> 01:09:28,360
+Why?
+
+1260
+01:09:28,360 --> 01:09:29,481
+Oh, my God.
+
+1261
+01:09:39,290 --> 01:09:43,690
+Mr. Iverson, Mr. Iverson, did you take this photograph during your autopsy of Tommy?
+
+1262
+01:09:43,690 --> 01:09:44,697
+I'm not getting destroyed.
+
+1263
+01:09:46,490 --> 01:09:52,309
+Yes, it's a picture I took of the contusion on the victim's left thigh, which was badly bruised.
+
+1264
+01:09:52,730 --> 01:09:54,021
+Yeah, badly bruised, huh?
+
+1265
+01:09:55,110 --> 01:09:55,610
+That's right.
+
+1266
+01:09:58,050 --> 01:09:59,114
+No more questions, your honor.
+
+1267
+01:10:03,030 --> 01:10:03,764
+Mr. Blaine?
+
+1268
+01:10:04,070 --> 01:10:05,060
+This guy never asks questions.
+
+1269
+01:10:06,050 --> 01:10:07,348
+I have no questions at this time.
+
+1270
+01:10:07,470 --> 01:10:10,360
+I just like make a smug look on my face with my frames on.
+
+1271
+01:10:10,420 --> 01:10:11,135
+You may step down.
+
+1272
+01:10:11,360 --> 01:10:16,336
+And I'm just here for like a background character to look and laugh at the player when they do a bad thing.
+
+1273
+01:10:17,600 --> 01:10:18,100
+That's it.
+
+1274
+01:10:19,420 --> 01:10:19,967
+Legal notebook.
+
+1275
+01:10:21,060 --> 01:10:21,978
+We got our case here.
+
+1276
+01:10:22,060 --> 01:10:22,685
+Our case is here.
+
+1277
+01:10:24,720 --> 01:10:25,564
+We're ready to go.
+
+1278
+01:10:26,790 --> 01:10:27,376
+I rest my case.
+
+1279
+01:10:28,690 --> 01:10:30,380
+At this time, your honor, the people rest.
+
+1280
+01:10:32,050 --> 01:10:42,499
+God, we had to put the fucking third disk in for the goddamn... They did this for, like, suspense purposes.
+
+1281
+01:10:43,600 --> 01:10:44,139
+You know that, right?
+
+1282
+01:10:44,180 --> 01:10:48,017
+It's like, oh, I wonder... Did I win?
+
+1283
+01:10:48,740 --> 01:10:51,479
+Did I beat the game?
+
+1284
+01:10:51,580 --> 01:10:52,984
+I gotta put the third disk in?
+
+1285
+01:10:57,940 --> 01:10:58,608
+Alright, let's try it.
+
+1286
+01:10:59,580 --> 01:11:03,275
+I'm going to go pee regardless and come back after this, regardless of what the fucking verdict is.
+
+1287
+01:11:04,380 --> 01:11:05,116
+This is just like the O.J.
+
+1288
+01:11:05,300 --> 01:11:07,550
+Simpson trial where everybody had their TVs on.
+
+1289
+01:11:09,720 --> 01:11:10,220
+Just like the O.J.
+
+1290
+01:11:10,360 --> 01:11:11,300
+Simpson trial, there's like 1,800.
+
+1291
+01:11:11,300 --> 01:11:14,000
+There's like 1,900 TVs on right now.
+
+1292
+01:11:14,060 --> 01:11:14,560
+Here we go.
+
+1293
+01:11:16,220 --> 01:11:21,449
+Your Honor, I would like to make a motion to dismiss this case due to the insufficiency of the evidence.
+
+1294
+01:11:22,010 --> 01:11:22,310
+No.
+
+1295
+01:11:22,310 --> 01:11:23,643
+Motion granted, Mr. Blaine.
+
+1296
+01:11:24,430 --> 01:11:26,918
+Counselor, if you aren't going to do your homework...
+
+1297
+01:11:30,510 --> 01:11:31,119
+I got fucking 0%.
+
+1298
+01:11:31,910 --> 01:11:32,410
+How?
+
+1299
+01:11:39,560 --> 01:11:41,368
+You're not even going to give me like 1% on this case?
+
+1300
+01:11:44,040 --> 01:11:44,540
+Really?
+
+1301
+01:11:44,540 --> 01:11:46,859
+Like that's... That's a goddamn shame.
+
+1302
+01:11:47,000 --> 01:11:48,954
+Oh god.
+
+1303
+01:11:49,800 --> 01:11:50,381
+Fucking break.
+
+1304
+01:11:54,030 --> 01:11:55,409
+All that guy did was make faces.
+
+1305
+01:11:55,450 --> 01:11:57,453
+He didn't even... That guy didn't present any evidence.
+
+1306
+01:12:01,620 --> 01:12:03,011
+I love the guy that has no evidence.
+
+1307
+01:12:04,100 --> 01:12:04,996
+Don't worry.
+
+1308
+01:12:05,240 --> 01:12:05,740
+Shut up.
+
+1309
+01:12:10,480 --> 01:12:12,527
+Sometimes this happens when you have a weak case.
+
+1310
+01:12:13,310 --> 01:12:15,315
+All you can do is climb back and the horse will throw you.
+
+1311
+01:12:20,950 --> 01:12:22,339
+I can't even do the other ones.
+
+1312
+01:12:24,150 --> 01:12:24,901
+What the fuck?
+
+1313
+01:12:25,550 --> 01:12:26,226
+I'm gonna go pee.
+
+1314
+01:12:26,410 --> 01:12:27,203
+I'll be right back.
+
+1315
+01:12:27,670 --> 01:12:28,719
+I'm going to the bathroom.
+
+1316
+01:12:29,910 --> 01:12:31,332
+See you guys in like two minutes.
+
+1317
+01:15:00,640 --> 01:15:02,126
+I wanted to see what these other cases are.
+
+1318
+01:15:05,520 --> 01:15:07,286
+Oh god, hold on, wait, wait, wait, wait, wait, wait, wait, wait.
+
+1319
+01:15:11,080 --> 01:15:12,860
+Uh, there was a lot of money just given.
+
+1320
+01:15:12,900 --> 01:15:13,465
+Hold on a second.
+
+1321
+01:15:15,300 --> 01:15:20,675
+Rampaging Scrub just gave a hundred bucks and he said, shhh, don't mention anything to him.
+
+1322
+01:15:22,360 --> 01:15:27,646
+Why would you not want me to know that you gave a hundred dollars with your Ultra Kappa?
+
+1323
+01:15:30,610 --> 01:15:31,110
+I got $100 for peeing.
+
+1324
+01:15:33,800 --> 01:15:34,667
+Well, thank you.
+
+1325
+01:15:36,320 --> 01:15:38,311
+Thank you for your $100, Rampaging Scrub.
+
+1326
+01:15:39,920 --> 01:15:44,890
+I wonder, can I like... Let's see if I can fucking... I want to do these other ones.
+
+1327
+01:15:44,990 --> 01:15:45,897
+Why can't I play these?
+
+1328
+01:15:47,710 --> 01:15:49,468
+I don't actually... The game is going to crash here.
+
+1329
+01:15:49,670 --> 01:15:51,212
+No, it's not.
+
+1330
+01:15:56,960 --> 01:15:58,680
+Like, look, there's like a diamond jewelry thing.
+
+1331
+01:15:58,680 --> 01:16:00,886
+This would be so, like, funny to watch the stupid cutscene.
+
+1332
+01:16:02,570 --> 01:16:04,327
+But, really, thank you so much for the hundred bucks.
+
+1333
+01:16:04,610 --> 01:16:05,617
+Even though I, uh, I found out.
+
+1334
+01:16:07,690 --> 01:16:09,789
+Uh, thank you also to the Gaming Pug for three bucks.
+
+1335
+01:16:09,850 --> 01:16:11,689
+If the glove don't fit, you must acquit.
+
+1336
+01:16:11,750 --> 01:16:14,042
+That's an old, that's an old one.
+
+1337
+01:16:15,510 --> 01:16:18,177
+Finding a donation was your best detective work so far.
+
+1338
+01:16:19,440 --> 01:16:19,987
+It really was.
+
+1339
+01:16:21,020 --> 01:16:24,300
+Uh, thank you 80 Nova for the fifteen dollars as well.
+
+1340
+01:16:24,380 --> 01:16:25,947
+Objection, shut your stupid lawyer face.
+
+1341
+01:16:29,140 --> 01:16:29,640
+I'm gonna try.
+
+1342
+01:16:29,860 --> 01:16:31,898
+Alright, I just download a save game?
+
+1343
+01:16:32,100 --> 01:16:34,448
+Where the fuck am I supposed to do that?
+
+1344
+01:16:34,970 --> 01:16:35,563
+Here we go.
+
+1345
+01:16:35,890 --> 01:16:36,566
+Whoa, whoa, whoa.
+
+1346
+01:16:36,750 --> 01:16:37,230
+Was that green?
+
+1347
+01:16:37,230 --> 01:16:42,866
+Alright, we're gonna fast track this.
+
+1348
+01:16:44,190 --> 01:16:46,067
+I need to see at least one of these.
+
+1349
+01:16:46,390 --> 01:16:47,283
+You know I have to see this.
+
+1350
+01:16:47,730 --> 01:16:48,235
+It's important.
+
+1351
+01:16:49,750 --> 01:16:51,910
+So we're going to... I'm gonna fast track this.
+
+1352
+01:16:51,950 --> 01:16:53,719
+We're just gonna skip through and just do all the right things.
+
+1353
+01:16:55,730 --> 01:16:56,289
+See if I already watched.
+
+1354
+01:16:56,310 --> 01:16:56,810
+Here we go.
+
+1355
+01:16:59,560 --> 01:17:00,243
+Restart the game?
+
+1356
+01:17:04,100 --> 01:17:04,600
+Help.
+
+1357
+01:17:05,320 --> 01:17:05,820
+No.
+
+1358
+01:17:06,550 --> 01:17:07,050
+Sound.
+
+1359
+01:17:08,590 --> 01:17:09,579
+Go to file.
+
+1360
+01:17:10,750 --> 01:17:11,979
+New game.
+
+1361
+01:17:13,390 --> 01:17:14,033
+Don't save anything.
+
+1362
+01:17:17,650 --> 01:17:23,237
+It has to be this one or something.
+
+1363
+01:17:36,040 --> 01:17:37,258
+Now the audio's all fucked up.
+
+1364
+01:17:37,380 --> 01:17:38,144
+Hold on.
+
+1365
+01:17:40,960 --> 01:17:42,767
+Um... Give me one second.
+
+1366
+01:17:43,510 --> 01:17:45,638
+Let's go back to, like, Windows 98 and, like, take a look.
+
+1367
+01:17:48,650 --> 01:17:50,189
+Let's go into, like, the fucking C drive.
+
+1368
+01:17:50,250 --> 01:17:51,158
+The fake C drive.
+
+1369
+01:17:52,430 --> 01:17:53,440
+This is a Windows 98 stream.
+
+1370
+01:17:54,370 --> 01:17:55,126
+Uh, program files.
+
+1371
+01:17:55,330 --> 01:17:58,015
+I wonder if I can just go in, like, the INI and, like, do it.
+
+1372
+01:18:00,280 --> 01:18:00,984
+Pursuit of Justice.
+
+1373
+01:18:03,460 --> 01:18:03,580
+DA1.
+
+1374
+01:18:03,580 --> 01:18:04,080
+DA2.
+
+1375
+01:18:07,180 --> 01:18:30,099
+uh what the fuck does any of this even mean justice trivia trivia three uh hold on probably explore the disk yeah nice ini stream this is very important okay um trial three can I just open it from here no that is not that is not correct
+
+1376
+01:18:37,250 --> 01:18:38,092
+None of this is even here.
+
+1377
+01:18:41,420 --> 01:18:41,840
+What is this?
+
+1378
+01:18:41,840 --> 01:18:46,449
+This is a fucking media file.
+
+1379
+01:18:51,800 --> 01:18:53,142
+Oh, you guys want to see the third trial?
+
+1380
+01:18:57,710 --> 01:18:59,947
+Should I put the second disk in?
+
+1381
+01:19:00,270 --> 01:19:01,016
+Maybe that's what it has to be.
+
+1382
+01:19:02,890 --> 01:19:03,390
+Hold on a minute.
+
+1383
+01:19:03,410 --> 01:19:04,138
+What happens if I do that?
+
+1384
+01:19:05,350 --> 01:19:06,673
+It might be like on the second disk.
+
+1385
+01:19:09,140 --> 01:19:09,651
+Let's try that.
+
+1386
+01:19:10,100 --> 01:19:10,600
+I'm curious.
+
+1387
+01:19:11,460 --> 01:19:12,663
+We're going to put like disk two in.
+
+1388
+01:19:15,970 --> 01:19:20,234
+We're going to put in disk two and see if I can open the second thing.
+
+1389
+01:19:27,700 --> 01:19:28,419
+I'm curious about that.
+
+1390
+01:19:28,460 --> 01:19:29,146
+I wonder if that happens.
+
+1391
+01:19:30,600 --> 01:19:32,059
+That made a lot of fucking awful noise.
+
+1392
+01:19:32,100 --> 01:19:32,662
+I don't know why.
+
+1393
+01:19:38,240 --> 01:19:38,924
+Okay, here we go.
+
+1394
+01:19:41,320 --> 01:19:41,820
+Let's see it.
+
+1395
+01:19:42,020 --> 01:19:43,184
+Oh, God.
+
+1396
+01:19:47,760 --> 01:19:48,807
+Play Bonzi, buddy.
+
+1397
+01:19:50,740 --> 01:19:51,999
+Yeah, this is my new computer, guys.
+
+1398
+01:19:52,040 --> 01:19:52,540
+Don't you know?
+
+1399
+01:19:57,540 --> 01:19:58,434
+I have a CD in there.
+
+1400
+01:19:58,800 --> 01:19:59,846
+Please insert any CD.
+
+1401
+01:20:02,200 --> 01:20:02,700
+It's in there.
+
+1402
+01:20:05,170 --> 01:20:06,129
+This disk too, man.
+
+1403
+01:20:06,190 --> 01:20:06,793
+What are you talking about?
+
+1404
+01:20:07,980 --> 01:20:08,502
+Shit's in there.
+
+1405
+01:20:14,180 --> 01:20:14,803
+Go play Myst.
+
+1406
+01:20:18,900 --> 01:20:19,736
+Please insert CD.
+
+1407
+01:20:19,960 --> 01:20:20,460
+Okay.
+
+1408
+01:20:22,780 --> 01:20:24,580
+Alright, we're just gonna fucking go to disk one.
+
+1409
+01:20:24,620 --> 01:20:28,250
+I'm gonna try to do this right because I want to see the other things.
+
+1410
+01:20:31,820 --> 01:20:32,586
+Something ain't right here.
+
+1411
+01:20:34,240 --> 01:20:35,399
+Looks like game sucks.
+
+1412
+01:20:35,460 --> 01:20:38,364
+No, I mean, for its time, this was actually pretty cool.
+
+1413
+01:20:42,550 --> 01:20:44,897
+Yeah, please put any CD in as long as it's CD number one.
+
+1414
+01:20:49,510 --> 01:20:50,086
+Switch games?
+
+1415
+01:20:50,230 --> 01:20:52,062
+I mean, I could switch games too.
+
+1416
+01:20:53,170 --> 01:20:53,972
+That is something I could do.
+
+1417
+01:21:00,530 --> 01:21:02,139
+Yeah, I guess it has to be this.
+
+1418
+01:21:03,970 --> 01:21:05,610
+Because this is just grayed out, unfortunately.
+
+1419
+01:21:05,630 --> 01:21:08,650
+I'm going to fast track this one time.
+
+1420
+01:21:08,690 --> 01:21:13,616
+I just want to see.
+
+1421
+01:21:16,740 --> 01:21:17,913
+Save scum questions.
+
+1422
+01:21:18,480 --> 01:21:20,074
+Alright.
+
+1423
+01:21:20,720 --> 01:21:22,819
+Obviously, I need to scan.
+
+1424
+01:21:22,920 --> 01:21:31,179
+We need to just go out to the... Let me talk to this guy first.
+
+1425
+01:21:31,400 --> 01:21:31,900
+Skip it out.
+
+1426
+01:21:31,920 --> 01:21:32,943
+We're going to speedrun this whole thing.
+
+1427
+01:21:35,510 --> 01:21:36,374
+Four days till trial.
+
+1428
+01:21:40,350 --> 01:21:43,403
+So let's go take pictures.
+
+1429
+01:21:44,890 --> 01:21:46,248
+We really need to go to the evidence room.
+
+1430
+01:21:46,430 --> 01:21:47,159
+That's like important.
+
+1431
+01:21:48,010 --> 01:21:49,029
+Police station, evidence.
+
+1432
+01:21:49,070 --> 01:21:51,530
+Shut up.
+
+1433
+01:21:51,590 --> 01:21:52,151
+Evidence room.
+
+1434
+01:22:00,540 --> 01:22:03,596
+Alright, let's take scan all this shit because this is all so important.
+
+1435
+01:22:04,480 --> 01:22:05,197
+This is how you win.
+
+1436
+01:22:05,300 --> 01:22:09,047
+You scan everything and you bring it to the person's office.
+
+1437
+01:22:10,550 --> 01:22:11,956
+And then identify the guy in the lineup.
+
+1438
+01:22:15,470 --> 01:22:17,059
+Scan the gun and get the fingerprints.
+
+1439
+01:22:18,830 --> 01:22:20,078
+And then go to trial immediately.
+
+1440
+01:22:21,910 --> 01:22:25,245
+Get the lineup, scan the fingerprints, go to trial immediately.
+
+1441
+01:22:26,370 --> 01:22:27,455
+Scan is like chapstick.
+
+1442
+01:22:30,510 --> 01:22:32,256
+Why is the butterfly knife a suspect?
+
+1443
+01:22:36,330 --> 01:22:38,627
+What is this?
+
+1444
+01:22:39,010 --> 01:22:39,844
+Like a gold chain?
+
+1445
+01:22:40,170 --> 01:22:42,621
+Scan it.
+
+1446
+01:22:44,470 --> 01:22:44,987
+Am I on a whole?
+
+1447
+01:22:45,090 --> 01:22:47,055
+No, I'm in a virtual machine right now.
+
+1448
+01:22:53,650 --> 01:22:54,457
+And there's the tattoo, right?
+
+1449
+01:22:55,890 --> 01:22:56,836
+There's the rat tattoo.
+
+1450
+01:22:59,010 --> 01:23:01,779
+I wonder what the smoking gun is here, by the way.
+
+1451
+01:23:04,990 --> 01:23:06,081
+There's some smoking gun.
+
+1452
+01:23:06,910 --> 01:23:13,040
+Thanks for the horse pudding?
+
+1453
+01:23:13,100 --> 01:23:14,077
+What are you talking about?
+
+1454
+01:23:14,240 --> 01:23:14,743
+Horse pudding?
+
+1455
+01:23:16,030 --> 01:23:18,609
+Alright, we got case constructor.
+
+1456
+01:23:18,730 --> 01:23:19,561
+Let's do this correctly.
+
+1457
+01:23:20,290 --> 01:23:22,066
+So, case for murder.
+
+1458
+01:23:22,490 --> 01:23:22,990
+Criminal act.
+
+1459
+01:23:25,100 --> 01:23:25,600
+Gun.
+
+1460
+01:23:28,520 --> 01:23:32,740
+The gun, obviously, premeditated.
+
+1461
+01:23:32,820 --> 01:23:34,568
+I mean, like, him in the parking lot, right?
+
+1462
+01:23:37,320 --> 01:23:38,198
+He's in the parking lot.
+
+1463
+01:23:38,280 --> 01:23:41,772
+This is the guy, like, killing the guy with the knife.
+
+1464
+01:23:44,000 --> 01:24:09,169
+intent to kill like I mean like we're gonna have to take that we're gonna have to get like the picture of his face that's fine what developer is that a headshot of I know right coroner's office let's get this well this is a new he's eating like pizza I went to a dinner party last night my sister-in-law my wife catches me stacking or having cocktails
+
+1465
+01:24:10,650 --> 01:24:11,690
+I want that so bad right now.
+
+1466
+01:24:11,690 --> 01:24:12,190
+I'm so hungry.
+
+1467
+01:24:12,450 --> 01:24:14,630
+That pizza is making me fucking starving.
+
+1468
+01:24:14,670 --> 01:24:15,650
+I can't wait to eat pizza.
+
+1469
+01:24:15,650 --> 01:24:16,690
+I don't even have pizza, and I want it.
+
+1470
+01:24:16,710 --> 01:24:18,149
+Alright, shut the fuck up.
+
+1471
+01:24:18,230 --> 01:24:19,465
+Like, who cares about your shitty, like, life?
+
+1472
+01:24:19,870 --> 01:24:21,773
+Nobody cares about your dumb life.
+
+1473
+01:24:35,130 --> 01:24:38,465
+I'm gonna have so many messages to listen to.
+
+1474
+01:24:39,610 --> 01:24:40,110
+Let's skip.
+
+1475
+01:24:41,030 --> 01:24:42,133
+That went very fast.
+
+1476
+01:24:44,880 --> 01:24:45,743
+Lucky rabbit's foot.
+
+1477
+01:24:49,920 --> 01:24:50,659
+Is it freezing a lot?
+
+1478
+01:24:50,680 --> 01:24:53,912
+Yeah, it's because this is like a running old FMV disk shit.
+
+1479
+01:24:55,880 --> 01:24:56,864
+Some hair.
+
+1480
+01:25:01,180 --> 01:25:22,490
+uh it's like somebody's like popped pimple that's a bullet fragment we're gonna put that in with the uh bullet with the uh intent to kill and we've also got uh what else what was this one somebody's ring okay I wish I could scan something here
+
+1481
+01:25:23,470 --> 01:25:23,930
+But I can't.
+
+1482
+01:25:23,930 --> 01:25:26,027
+I guess you're here about the Chinese kid from the bar.
+
+1483
+01:25:26,410 --> 01:25:27,516
+Yeah, I am.
+
+1484
+01:25:28,160 --> 01:25:31,938
+Alright, let's get the testicles scanned.
+
+1485
+01:25:32,280 --> 01:25:33,692
+There we go.
+
+1486
+01:25:34,540 --> 01:25:37,334
+That's the chest x-ray of the victim, Tommy Woo.
+
+1487
+01:25:38,520 --> 01:25:44,407
+You can see ribs 9 and 10 have spiral fractures consistent with the traumatic injuries he sustained.
+
+1488
+01:25:47,250 --> 01:25:49,746
+I gotta get this guy talking so he can talk a lot during the trial.
+
+1489
+01:25:50,290 --> 01:25:51,274
+That's the chest x-
+
+1490
+01:25:53,080 --> 01:25:54,109
+What else you got for me?
+
+1491
+01:25:55,480 --> 01:25:56,338
+Where were those pictures?
+
+1492
+01:25:56,420 --> 01:25:59,559
+Yeah, there.
+
+1493
+01:25:59,760 --> 01:26:07,850
+Yeah, it's the homicide.
+
+1494
+01:26:08,050 --> 01:26:08,874
+Here are the photos.
+
+1495
+01:26:12,310 --> 01:26:13,103
+Strangled to death.
+
+1496
+01:26:13,550 --> 01:26:16,523
+I'm gonna make sure I get these admitted because this is the smoking gun here.
+
+1497
+01:26:17,970 --> 01:26:18,470
+Gun.
+
+1498
+01:26:18,950 --> 01:26:19,450
+Knife.
+
+1499
+01:26:20,130 --> 01:26:21,437
+Scary photo of dead guy.
+
+1500
+01:26:21,920 --> 01:26:22,582
+Those are smoking guns.
+
+1501
+01:26:25,710 --> 01:26:27,400
+Why is my computer so loud?
+
+1502
+01:26:29,090 --> 01:26:32,281
+Okay, map.
+
+1503
+01:26:34,730 --> 01:26:37,014
+Let's go to the crime lab.
+
+1504
+01:26:39,820 --> 01:26:41,226
+Let's get all those things I scanned.
+
+1505
+01:26:44,320 --> 01:26:45,448
+Yep, get on that computer.
+
+1506
+01:26:47,080 --> 01:26:49,657
+You don't have anything for me, you piece of shit.
+
+1507
+01:26:50,120 --> 01:26:51,119
+Why do you not have anything for me?
+
+1508
+01:26:51,180 --> 01:26:51,680
+I don't know.
+
+1509
+01:26:52,900 --> 01:27:19,350
+here's a look at some red blood nice case is already ruined why would the case already be ruined what are you talking about how did I ruin it already let's go to the jail lots of times when an inmate's ready we need to speed around this this is where I'm going to talk to the prisoner sorry counselor I haven't got any prisoner requests for you today somebody tell you otherwise
+
+1510
+01:27:20,330 --> 01:27:21,780
+Those red blood cells were gray.
+
+1511
+01:27:23,330 --> 01:27:24,428
+Oh, I gotta go back.
+
+1512
+01:27:24,570 --> 01:27:25,010
+Okay.
+
+1513
+01:27:25,010 --> 01:27:25,350
+Map.
+
+1514
+01:27:25,350 --> 01:27:29,029
+Okay, where do I send in the info?
+
+1515
+01:27:29,190 --> 01:27:30,280
+From, like, my building?
+
+1516
+01:27:30,320 --> 01:27:32,639
+I don't even remember.
+
+1517
+01:27:32,720 --> 01:27:33,831
+I think it's from my office, right?
+
+1518
+01:27:34,820 --> 01:27:35,804
+Yeah, I gotta go to the order form.
+
+1519
+01:27:39,620 --> 01:27:40,040
+Oh, shit.
+
+1520
+01:27:40,040 --> 01:27:40,993
+Okay, fingerprint analysis.
+
+1521
+01:27:41,540 --> 01:27:42,257
+Submit it to the lab.
+
+1522
+01:27:42,380 --> 01:27:44,126
+Okay.
+
+1523
+01:27:47,880 --> 01:27:48,380
+Gun.
+
+1524
+01:27:48,460 --> 01:27:49,224
+Fingerprint on the gun.
+
+1525
+01:27:52,020 --> 01:27:52,991
+Fingerprint on the pen.
+
+1526
+01:27:53,760 --> 01:27:55,519
+I've got a lot of evidence now.
+
+1527
+01:27:55,580 --> 01:27:59,359
+Uh, hair and fiber analysis.
+
+1528
+01:27:59,500 --> 01:28:01,412
+Like, let me know what you got for me.
+
+1529
+01:28:02,760 --> 01:28:05,060
+Chemical and fingerprint analysis.
+
+1530
+01:28:05,080 --> 01:28:07,969
+I think somebody was drinking paint.
+
+1531
+01:28:08,350 --> 01:28:09,409
+Put that in the lab too.
+
+1532
+01:28:09,490 --> 01:28:11,789
+This is the watch.
+
+1533
+01:28:11,910 --> 01:28:12,939
+This is a lot of info.
+
+1534
+01:28:14,310 --> 01:28:15,456
+Somebody's lucky rabbit's foot.
+
+1535
+01:28:18,270 --> 01:28:19,200
+Uh, do some more hair.
+
+1536
+01:28:20,110 --> 01:28:21,393
+Hair analysis on this.
+
+1537
+01:28:24,740 --> 01:28:25,765
+Ballistics analysis.
+
+1538
+01:28:28,700 --> 01:28:32,210
+Somebody's about to work overtime at this lab, by the way.
+
+1539
+01:28:32,230 --> 01:28:32,837
+There's a neck.
+
+1540
+01:28:33,970 --> 01:28:34,999
+Tool mark identification.
+
+1541
+01:28:36,250 --> 01:28:37,789
+Okay.
+
+1542
+01:28:37,890 --> 01:28:38,390
+We good.
+
+1543
+01:28:44,780 --> 01:28:45,817
+Okay.
+
+1544
+01:28:45,980 --> 01:28:46,643
+It's probably gonna be done.
+
+1545
+01:28:50,000 --> 01:28:50,500
+Yeah, here we go.
+
+1546
+01:28:50,540 --> 01:28:51,459
+She's gonna go... That's all, folks!
+
+1547
+01:28:51,500 --> 01:28:52,502
+I'm done with those tests, you...
+
+1548
+01:28:55,590 --> 01:28:56,130
+Alright, we're good.
+
+1549
+01:28:56,130 --> 01:28:57,064
+Let's take a look.
+
+1550
+01:28:57,430 --> 01:28:58,029
+Look at all this info.
+
+1551
+01:28:58,050 --> 01:28:59,370
+Look, we only had two last time.
+
+1552
+01:28:59,390 --> 01:29:00,253
+Fingerprint knife.
+
+1553
+01:29:02,160 --> 01:29:04,238
+Uh, it's this one right here.
+
+1554
+01:29:04,500 --> 01:29:05,000
+Yep.
+
+1555
+01:29:05,560 --> 01:29:05,960
+Nope.
+
+1556
+01:29:05,960 --> 01:29:06,564
+Try again.
+
+1557
+01:29:09,080 --> 01:29:09,643
+Uh.
+
+1558
+01:29:12,640 --> 01:29:13,299
+Oh, it isn't that one.
+
+1559
+01:29:13,320 --> 01:29:13,820
+Which one is it?
+
+1560
+01:29:14,360 --> 01:29:14,860
+This one?
+
+1561
+01:29:17,280 --> 01:29:18,831
+It's so pixelated, I can't even fucking tell.
+
+1562
+01:29:20,160 --> 01:29:21,592
+It's this one.
+
+1563
+01:29:22,480 --> 01:29:23,298
+You spotted it.
+
+1564
+01:29:23,400 --> 01:29:24,239
+That's a loop print.
+
+1565
+01:29:24,280 --> 01:29:26,819
+The index finger of Michael Fong's right hand.
+
+1566
+01:29:26,920 --> 01:29:30,718
+There it is.
+
+1567
+01:29:31,060 --> 01:29:31,560
+Okay.
+
+1568
+01:29:32,300 --> 01:29:33,928
+Scan that.
+
+1569
+01:29:36,260 --> 01:29:38,026
+Let's get the gun too.
+
+1570
+01:29:39,050 --> 01:29:39,550
+Uh, there it is.
+
+1571
+01:29:39,670 --> 01:29:40,263
+Where is it?
+
+1572
+01:29:40,610 --> 01:29:41,638
+Right here.
+
+1573
+01:29:43,030 --> 01:29:43,758
+Right?
+
+1574
+01:29:44,770 --> 01:29:45,270
+Yep.
+
+1575
+01:29:45,800 --> 01:29:46,596
+That's the match.
+
+1576
+01:29:46,820 --> 01:29:49,097
+The right index fingerprint of Michael Fong.
+
+1577
+01:29:49,460 --> 01:29:51,518
+He definitely had his hands on that gun.
+
+1578
+01:29:51,700 --> 01:29:52,040
+Yes, he did.
+
+1579
+01:29:52,040 --> 01:29:57,389
+You should know that Tommy Woof's fingerprints were all over that gun too, which I guess follows since it was his weapon.
+
+1580
+01:29:57,790 --> 01:30:01,708
+Is that Dan?
+
+1581
+01:30:02,210 --> 01:30:04,109
+Is there a penalty for just clicking until you get it right?
+
+1582
+01:30:04,190 --> 01:30:04,713
+I hope not.
+
+1583
+01:30:07,430 --> 01:30:08,086
+Marking pen?
+
+1584
+01:30:08,270 --> 01:30:10,478
+This is somebody else's fingerprint.
+
+1585
+01:30:13,870 --> 01:30:14,557
+That's the one.
+
+1586
+01:30:14,860 --> 01:30:15,679
+That's an arch print.
+
+1587
+01:30:15,740 --> 01:30:18,020
+The middle finger of Michael Fong's right hand.
+
+1588
+01:30:18,020 --> 01:30:23,430
+We're going in here with so much evidence this time, guys.
+
+1589
+01:30:23,430 --> 01:30:26,388
+There's no way we're going to lose it.
+
+1590
+01:30:26,750 --> 01:30:29,907
+Hairs and fibers are frequently found at the scene of a crime.
+
+1591
+01:30:30,550 --> 01:30:33,226
+Even one strand of hair yields a wealth of information.
+
+1592
+01:30:33,810 --> 01:30:37,506
+Factors such as color, structure, pigmentation are taken into account.
+
+1593
+01:30:38,390 --> 01:30:47,079
+Still, the best I can do is to say that a sample is consistent with another example because there is no known way to positively link a strand of hair to a particular individual.
+
+1594
+01:30:48,060 --> 01:30:50,657
+But it can help you narrow down your field of suspects.
+
+1595
+01:30:51,040 --> 01:30:51,853
+So give it a try.
+
+1596
+01:30:52,320 --> 01:30:54,570
+Which example do you think best matches the sample?
+
+1597
+01:30:54,630 --> 01:30:56,345
+This one right here.
+
+1598
+01:30:56,990 --> 01:30:58,337
+Good eye, Counselor.
+
+1599
+01:30:58,800 --> 01:31:00,320
+That's a strand of Michael Fong hair.
+
+1600
+01:31:00,320 --> 01:31:01,380
+You better start counting your days, Fong.
+
+1601
+01:31:01,380 --> 01:31:09,880
+You can see by the structural similarities of the two strands that the sample which was found caught on Fong's gold chain is consistent with the exemplar that Fong provided.
+
+1602
+01:31:09,900 --> 01:31:11,473
+Scan it.
+
+1603
+01:31:12,260 --> 01:31:12,660
+I'm coming.
+
+1604
+01:31:12,660 --> 01:31:14,494
+Look, I'm gonna have a fucking... Oh.
+
+1605
+01:31:15,280 --> 01:31:17,518
+Counselor, ready or not, you're due in court ASAP.
+
+1606
+01:31:17,700 --> 01:31:18,640
+Wait, what are you talking about?
+
+1607
+01:31:18,640 --> 01:31:20,255
+I'm looking forward to hearing that justice was done.
+
+1608
+01:31:20,800 --> 01:31:22,248
+Wait, wait, wait, wait, wait, wait, wait.
+
+1609
+01:31:22,510 --> 01:31:23,010
+What?
+
+1610
+01:31:23,870 --> 01:31:24,832
+What are you talking about?
+
+1611
+01:31:28,220 --> 01:31:30,027
+I had so much more time last time.
+
+1612
+01:31:30,690 --> 01:31:31,190
+What?
+
+1613
+01:31:32,010 --> 01:31:32,766
+Oh my god.
+
+1614
+01:31:32,950 --> 01:31:33,450
+Okay.
+
+1615
+01:31:34,870 --> 01:31:35,420
+Fingerprints.
+
+1616
+01:31:35,930 --> 01:31:36,479
+Fingerprint.
+
+1617
+01:31:37,210 --> 01:31:37,757
+Marking pen.
+
+1618
+01:31:38,710 --> 01:31:39,858
+Hair and fiber ID.
+
+1619
+01:31:41,530 --> 01:31:42,416
+You gotta be shitting me.
+
+1620
+01:31:44,710 --> 01:31:46,309
+I spent three days in the lab?
+
+1621
+01:31:46,390 --> 01:31:47,794
+I spent longer than that.
+
+1622
+01:31:49,660 --> 01:31:50,398
+Oh, come on.
+
+1623
+01:31:50,460 --> 01:31:51,589
+This is fucking terrible.
+
+1624
+01:31:52,860 --> 01:31:53,419
+Gun, gun.
+
+1625
+01:31:53,440 --> 01:31:55,062
+Where's his neck?
+
+1626
+01:32:11,880 --> 01:32:26,880
+I don't understand like what the fuck happened Wrong fingerprint on the pen get this pen out of here clear it Premeditated
+
+1627
+01:32:30,880 --> 01:32:56,620
+hair sample that is really unfair now we can't just make logical connections alright uh let's just identity we need to necklace pen we don't have any pictures of him I'm not gonna fucking be able to do this shit whose tattoo is that I don't even fucking know
+
+1628
+01:33:03,440 --> 01:33:04,099
+I don't even know.
+
+1629
+01:33:04,140 --> 01:33:08,300
+I didn't have enough time to think about this.
+
+1630
+01:33:08,300 --> 01:33:09,701
+This is nothing I have pre-meditation.
+
+1631
+01:33:18,630 --> 01:33:19,628
+Let's just go to fucking trial.
+
+1632
+01:33:19,710 --> 01:33:20,210
+I don't even care.
+
+1633
+01:33:21,490 --> 01:33:21,990
+Let's go.
+
+1634
+01:33:25,710 --> 01:33:26,210
+We're done.
+
+1635
+01:33:26,790 --> 01:33:27,375
+How do I get out of here?
+
+1636
+01:33:29,010 --> 01:33:30,024
+Oh, I need to have something there.
+
+1637
+01:33:30,470 --> 01:33:31,268
+Here, premeditated.
+
+1638
+01:33:31,370 --> 01:33:33,000
+Like, you were in the fucking parking lot for a minute.
+
+1639
+01:33:33,040 --> 01:33:42,260
+Okay, there's your fucking ring.
+
+1640
+01:33:42,300 --> 01:33:43,964
+There's your hair.
+
+1641
+01:33:46,870 --> 01:33:47,474
+How do I get out of here?
+
+1642
+01:33:50,130 --> 01:33:50,693
+I don't even care.
+
+1643
+01:33:53,450 --> 01:33:53,950
+Let's go.
+
+1644
+01:33:59,950 --> 01:34:00,613
+I lost audio.
+
+1645
+01:34:04,310 --> 01:34:05,469
+There's no audio anymore.
+
+1646
+01:34:05,510 --> 01:34:07,023
+The audio's gone.
+
+1647
+01:34:07,890 --> 01:34:10,516
+We have to go by our instinct now to see if we can win.
+
+1648
+01:34:17,070 --> 01:34:18,663
+What if I insert disk 3?
+
+1649
+01:34:19,490 --> 01:34:19,990
+Will I win?
+
+1650
+01:34:24,660 --> 01:34:26,470
+I gotta go back and turn on the audio.
+
+1651
+01:34:28,400 --> 01:34:28,900
+What happened?
+
+1652
+01:34:31,950 --> 01:34:33,173
+He sat there and smiled for a minute.
+
+1653
+01:34:41,470 --> 01:34:42,453
+I didn't already lose, did I?
+
+1654
+01:34:48,150 --> 01:34:48,630
+No.
+
+1655
+01:34:48,630 --> 01:34:51,310
+I had enough evidence to put somebody on the stand.
+
+1656
+01:34:51,350 --> 01:34:51,590
+Don't I?
+
+1657
+01:34:51,590 --> 01:34:57,565
+Hopefully we get the audio back.
+
+1658
+01:34:59,590 --> 01:35:00,696
+I'm so hungry right now.
+
+1659
+01:35:01,320 --> 01:35:02,239
+It's fucking crazy.
+
+1660
+01:35:02,300 --> 01:35:09,606
+Okay, witnesses.
+
+1661
+01:35:15,010 --> 01:35:15,510
+Sound.
+
+1662
+01:35:23,290 --> 01:35:26,498
+Where's my... This audio is just gone.
+
+1663
+01:35:27,220 --> 01:35:27,720
+We don't have it.
+
+1664
+01:35:32,540 --> 01:35:33,040
+What's going on?
+
+1665
+01:35:37,830 --> 01:35:38,831
+Nobody came up to the stand.
+
+1666
+01:35:50,520 --> 01:35:51,963
+I don't even have any questions for her.
+
+1667
+01:36:01,080 --> 01:36:02,480
+I wish I could hear what anybody was saying.
+
+1668
+01:36:02,500 --> 01:36:03,653
+This is fucking stupid.
+
+1669
+01:36:04,260 --> 01:36:05,327
+I think he has a question.
+
+1670
+01:36:07,320 --> 01:36:08,545
+We're not gonna even be able to hear what it is.
+
+1671
+01:36:12,660 --> 01:36:13,613
+You want me to voice act this?
+
+1672
+01:36:14,080 --> 01:36:14,763
+It's gonna be hard.
+
+1673
+01:36:18,260 --> 01:36:18,796
+Objection.
+
+1674
+01:36:18,940 --> 01:36:19,812
+Oh yeah, something went wrong.
+
+1675
+01:36:20,420 --> 01:36:21,018
+Something for sure.
+
+1676
+01:36:21,080 --> 01:36:22,769
+Look at this smug motherfucker.
+
+1677
+01:36:24,820 --> 01:36:27,263
+Yeah, you ran out of video RAM, didn't ya?
+
+1678
+01:36:32,210 --> 01:36:32,710
+God.
+
+1679
+01:36:34,690 --> 01:36:35,809
+What do you have to say for yourself?
+
+1680
+01:36:35,850 --> 01:36:36,350
+Anything?
+
+1681
+01:36:40,160 --> 01:36:41,280
+I wasn't talking to anyone.
+
+1682
+01:36:41,300 --> 01:36:43,562
+Alright, let's get Michael Gonzalez up there.
+
+1683
+01:36:54,930 --> 01:36:55,430
+What the fuck?
+
+1684
+01:36:55,510 --> 01:36:56,389
+I can't do anything.
+
+1685
+01:36:56,430 --> 01:36:58,263
+Alright, let's talk about the knife.
+
+1686
+01:36:59,330 --> 01:37:00,191
+Let's talk about the rat tattoo.
+
+1687
+01:37:05,660 --> 01:37:07,170
+Do you recognize the tattoo in this photograph?
+
+1688
+01:37:08,720 --> 01:37:09,220
+Yeah.
+
+1689
+01:37:15,610 --> 01:37:16,110
+What?
+
+1690
+01:37:17,370 --> 01:37:18,979
+He just blinked a bunch of times and that was it.
+
+1691
+01:37:21,030 --> 01:37:22,292
+Okay, thanks for answering my question.
+
+1692
+01:37:27,160 --> 01:37:33,474
+Uh... Based on your expertise as a gang investigator, do you have any opinions on that?
+
+1693
+01:37:36,180 --> 01:37:37,207
+No, he's just going to blink at me.
+
+1694
+01:37:39,100 --> 01:37:40,380
+This guy communicates through blinking.
+
+1695
+01:37:40,400 --> 01:37:41,835
+I don't know what that means.
+
+1696
+01:37:42,320 --> 01:37:42,820
+Okay.
+
+1697
+01:37:45,370 --> 01:37:45,870
+Good.
+
+1698
+01:37:49,530 --> 01:37:50,468
+Okay, I just got an objection.
+
+1699
+01:37:50,590 --> 01:37:51,300
+Objection, your honor.
+
+1700
+01:37:51,950 --> 01:37:54,127
+We changed the white balance in the video camera.
+
+1701
+01:37:54,550 --> 01:37:56,349
+Something went wrong here and you can't say that.
+
+1702
+01:37:56,410 --> 01:37:57,596
+You can't say it's gang related.
+
+1703
+01:37:58,360 --> 01:38:00,132
+How dare you say those words.
+
+1704
+01:38:01,340 --> 01:38:01,840
+Fuck you.
+
+1705
+01:38:02,320 --> 01:38:02,820
+Fuck you.
+
+1706
+01:38:04,220 --> 01:38:04,902
+Fuck you too.
+
+1707
+01:38:08,250 --> 01:38:14,990
+I'm gonna... Here I am gonna... Oh my god.
+
+1708
+01:38:15,030 --> 01:38:17,165
+I'm not putting the third disk in.
+
+1709
+01:38:17,890 --> 01:38:18,494
+I'm not gonna do it.
+
+1710
+01:38:21,130 --> 01:38:21,630
+Nope.
+
+1711
+01:38:22,530 --> 01:38:24,755
+I'm not putting the... Wait a minute, wait a minute, wait a minute, wait a minute.
+
+1712
+01:38:26,580 --> 01:38:27,343
+Which one of these is it?
+
+1713
+01:38:32,380 --> 01:38:33,164
+I didn't lose yet.
+
+1714
+01:38:36,000 --> 01:38:38,007
+Okay, those of you guys that are lawyers, which one of these is it?
+
+1715
+01:38:41,380 --> 01:38:43,055
+Trying to outdo the Skate 3 stream.
+
+1716
+01:38:43,620 --> 01:38:44,380
+No, I wanted to play that.
+
+1717
+01:38:44,380 --> 01:38:45,382
+I'm having a good time.
+
+1718
+01:38:50,850 --> 01:38:51,350
+It's 3?
+
+1719
+01:38:54,950 --> 01:38:56,489
+I need a lawyer to tell me what it is.
+
+1720
+01:38:56,550 --> 01:39:00,028
+2.
+
+1721
+01:39:00,330 --> 01:39:00,929
+Go for the biggest.
+
+1722
+01:39:00,950 --> 01:39:02,794
+Go for the longest, most high-winded one.
+
+1723
+01:39:10,070 --> 01:39:10,550
+One.
+
+1724
+01:39:10,550 --> 01:39:10,710
+One.
+
+1725
+01:39:10,710 --> 01:39:11,957
+We're going with one.
+
+1726
+01:39:14,130 --> 01:39:14,630
+Okay.
+
+1727
+01:39:14,750 --> 01:39:15,250
+Hmm.
+
+1728
+01:39:16,520 --> 01:39:17,063
+Hmm.
+
+1729
+01:39:19,760 --> 01:39:20,260
+Hmm.
+
+1730
+01:39:22,600 --> 01:39:23,100
+Hmm.
+
+1731
+01:39:25,480 --> 01:39:25,980
+Hmm.
+
+1732
+01:39:27,460 --> 01:39:27,960
+Hmm.
+
+1733
+01:39:39,960 --> 01:39:40,460
+Hmm.
+
+1734
+01:39:42,780 --> 01:39:43,280
+Hmm.
+
+1735
+01:39:46,760 --> 01:39:53,228
+Mr. Striker, you know I'm going to allow that to be prosecuted into the case.
+
+1736
+01:39:54,450 --> 01:39:54,950
+Fuck!
+
+1737
+01:40:04,190 --> 01:40:05,154
+I think we got it right.
+
+1738
+01:40:08,570 --> 01:40:25,550
+Yeah Yeah, I mean that is one of the things you would We would put it forward if the knife was relevant It's I can't voice act this because it's it freezes every two seconds
+
+1739
+01:40:28,110 --> 01:40:29,908
+And the water next to me is a little warm.
+
+1740
+01:40:30,070 --> 01:40:36,280
+I would have appreciated a little bit colder of a temperature.
+
+1741
+01:40:36,580 --> 01:40:40,000
+But, you know, I'm not going to be complaining about that very much.
+
+1742
+01:40:40,040 --> 01:40:45,648
+I just want to let you know that I have a... It's not possible.
+
+1743
+01:40:47,410 --> 01:40:48,556
+There's nothing I can do about this.
+
+1744
+01:40:50,950 --> 01:40:53,986
+Oh, and they got Bernie Sanders sitting there contemplating the case.
+
+1745
+01:40:54,730 --> 01:40:56,806
+I wonder if this was a murder.
+
+1746
+01:40:57,390 --> 01:41:02,429
+Because if it was, I hope they go to trial and I will be on the jury for that one.
+
+1747
+01:41:02,610 --> 01:41:03,110
+I promise you.
+
+1748
+01:41:06,450 --> 01:41:07,457
+I don't know what's happening.
+
+1749
+01:41:09,210 --> 01:41:11,516
+This guy's very long-windedly talking about this.
+
+1750
+01:41:16,870 --> 01:41:18,472
+You guys wish you could know what was going on?
+
+1751
+01:41:25,540 --> 01:41:26,040
+I think I win.
+
+1752
+01:41:28,760 --> 01:41:29,260
+Did I win?
+
+1753
+01:41:30,100 --> 01:41:30,440
+I don't know.
+
+1754
+01:41:30,440 --> 01:41:32,171
+Alright, well, let's talk about the knife now.
+
+1755
+01:41:33,620 --> 01:41:36,160
+Detective Gonzalez, please tell the court what you know about butterfly knives.
+
+1756
+01:41:36,180 --> 01:41:38,295
+Are they used in gang conflicts?
+
+1757
+01:41:38,960 --> 01:41:41,109
+Can you tell when this butterfly knife was booked into evidence?
+
+1758
+01:41:43,640 --> 01:41:44,201
+Hmm.
+
+1759
+01:42:04,540 --> 01:42:10,884
+Yes, I was booked into evidence not that long ago, probably.
+
+1760
+01:42:19,350 --> 01:42:20,612
+Okay, I'm done with you.
+
+1761
+01:42:35,280 --> 01:42:37,048
+Any more witnesses for you, my friend?
+
+1762
+01:42:39,560 --> 01:42:40,416
+Okay, you're free to go.
+
+1763
+01:42:40,620 --> 01:42:41,343
+Thanks for coming over.
+
+1764
+01:42:46,380 --> 01:42:46,928
+We got one more.
+
+1765
+01:42:47,030 --> 01:42:48,095
+We got Christina Travers.
+
+1766
+01:42:50,930 --> 01:42:53,657
+I would restart this, but I feel like we have a pretty strong case right now.
+
+1767
+01:42:58,590 --> 01:43:01,754
+Christina Travers, please get up to the stand there.
+
+1768
+01:43:07,260 --> 01:43:08,067
+She came in too fast.
+
+1769
+01:43:09,740 --> 01:43:11,200
+She came in way too fast.
+
+1770
+01:43:11,220 --> 01:43:12,570
+I don't even know what she said.
+
+1771
+01:43:13,880 --> 01:43:14,380
+Who knows?
+
+1772
+01:43:14,920 --> 01:43:16,119
+Alright, we got a lot of things to say here.
+
+1773
+01:43:16,180 --> 01:43:16,844
+Fingerprint gun.
+
+1774
+01:43:19,560 --> 01:43:23,020
+Isn't the fact that the defendant wiped his fingerprints off on the murder weapon an indication of his guilt?
+
+1775
+01:43:23,080 --> 01:43:23,999
+No, that's objection.
+
+1776
+01:43:24,040 --> 01:43:24,540
+That's leading.
+
+1777
+01:43:25,920 --> 01:43:29,000
+Did you attempt a fingerprint identification on the weapon found at the crime scene?
+
+1778
+01:43:29,060 --> 01:43:29,604
+I like that one.
+
+1779
+01:43:32,020 --> 01:43:34,643
+What were the conditions under which the fingerprint identification was performed?
+
+1780
+01:43:52,660 --> 01:43:54,477
+Why does everybody give me the death stare?
+
+1781
+01:43:54,800 --> 01:43:55,300
+Objection.
+
+1782
+01:44:00,890 --> 01:44:02,102
+I don't like this very much.
+
+1783
+01:44:02,890 --> 01:44:03,500
+You watch it.
+
+1784
+01:44:04,130 --> 01:44:06,562
+You do one more mistake like that and I'm going to end the game.
+
+1785
+01:44:08,330 --> 01:44:09,130
+What the fuck did I do?
+
+1786
+01:44:09,130 --> 01:44:10,154
+I don't even understand what I did.
+
+1787
+01:44:14,350 --> 01:44:14,850
+Here.
+
+1788
+01:44:16,510 --> 01:44:18,481
+Did you attempt a fingerprint identification?
+
+1789
+01:44:19,950 --> 01:44:20,450
+I did.
+
+1790
+01:44:21,590 --> 01:44:24,018
+And I also identified that I have fucking clown hair.
+
+1791
+01:44:27,450 --> 01:44:28,805
+Yes, I do have clown hair.
+
+1792
+01:44:29,310 --> 01:44:30,922
+Oh, thank you for saying that, me.
+
+1793
+01:44:32,010 --> 01:44:32,672
+I love this.
+
+1794
+01:44:35,840 --> 01:44:38,900
+How does this fingerprint analysis damage the defendant's self?
+
+1795
+01:44:38,940 --> 01:44:40,166
+I sound like I'm shit-faced right now.
+
+1796
+01:44:42,800 --> 01:44:45,426
+Did you concur with your fingerprint analysis on the defendant's butterfly knife?
+
+1797
+01:44:51,000 --> 01:44:52,514
+RIP Yakuza 0, that's not true.
+
+1798
+01:44:53,120 --> 01:44:55,609
+I'm just waiting till I have the internal capture card.
+
+1799
+01:44:58,380 --> 01:44:59,886
+Yeah, they're listening to me talk, that's right.
+
+1800
+01:45:03,500 --> 01:45:04,284
+I'm gonna go with 2, or 3.
+
+1801
+01:45:07,900 --> 01:45:08,504
+It's either 3 or 2.
+
+1802
+01:45:11,340 --> 01:45:11,840
+I'm gonna say 3.
+
+1803
+01:45:17,870 --> 01:45:19,435
+Did you perform a fingerprint analysis?
+
+1804
+01:45:23,930 --> 01:45:27,250
+It's like not loading the next video clip after this.
+
+1805
+01:45:27,270 --> 01:45:29,490
+Like the whole game is broken, but I think that's gonna... Yes, I did.
+
+1806
+01:45:29,530 --> 01:45:30,758
+Okay.
+
+1807
+01:45:32,450 --> 01:45:33,892
+Hair and fiber ID gold chain.
+
+1808
+01:45:40,040 --> 01:45:41,732
+Please describe the analysis, please.
+
+1809
+01:45:42,960 --> 01:45:44,288
+Well, let's just pretend that she did.
+
+1810
+01:45:46,260 --> 01:45:47,418
+She just said, yes, I did twice.
+
+1811
+01:45:47,520 --> 01:45:48,020
+Okay, whatever.
+
+1812
+01:45:55,190 --> 01:45:55,932
+I don't even know what this means.
+
+1813
+01:46:02,650 --> 01:46:04,941
+No, we're going to get another objection and I'm going to get fucking thrown out of court.
+
+1814
+01:46:06,910 --> 01:46:07,700
+Don't throw me out of court.
+
+1815
+01:46:08,490 --> 01:46:08,990
+Don't do it.
+
+1816
+01:46:09,410 --> 01:46:13,277
+Don't like call me up and be like a fucking mean parent and be like an upset parent with me.
+
+1817
+01:46:14,780 --> 01:46:16,199
+I told you not to do that.
+
+1818
+01:46:16,300 --> 01:46:17,234
+Wait, no, no, no, no, no, no, no.
+
+1819
+01:46:17,660 --> 01:46:18,160
+I think I got it.
+
+1820
+01:46:18,260 --> 01:46:18,760
+I think I'm good.
+
+1821
+01:46:19,740 --> 01:46:20,240
+Yeah, I'm good.
+
+1822
+01:46:27,280 --> 01:46:28,888
+Why was the defendant holding this marking pen?
+
+1823
+01:46:31,420 --> 01:46:31,920
+She just says yes.
+
+1824
+01:46:36,540 --> 01:46:37,216
+She just says yes.
+
+1825
+01:46:37,360 --> 01:46:37,860
+Yes, I did.
+
+1826
+01:46:38,040 --> 01:46:39,036
+She's going to say yes, I did again.
+
+1827
+01:46:39,260 --> 01:46:39,760
+Yes, I did.
+
+1828
+01:46:41,680 --> 01:46:42,180
+And that's it.
+
+1829
+01:46:42,840 --> 01:46:43,340
+Okay, bye.
+
+1830
+01:46:43,580 --> 01:46:44,142
+Thanks for playing.
+
+1831
+01:46:47,050 --> 01:46:47,370
+Wait a minute.
+
+1832
+01:46:47,370 --> 01:46:48,514
+We got a fucking issue here.
+
+1833
+01:46:53,290 --> 01:46:53,807
+Oh my god.
+
+1834
+01:46:53,910 --> 01:46:54,795
+I wish I could hear anything.
+
+1835
+01:46:57,830 --> 01:46:58,764
+We got one more witness.
+
+1836
+01:46:59,150 --> 01:46:59,954
+It's Sam Iverson.
+
+1837
+01:47:03,470 --> 01:47:03,975
+This is RIP.
+
+1838
+01:47:05,650 --> 01:47:06,579
+I'm so hungry.
+
+1839
+01:47:06,640 --> 01:47:07,608
+It's going to drive me crazy.
+
+1840
+01:47:08,960 --> 01:47:10,840
+That stupid fucking pizza guy.
+
+1841
+01:47:10,860 --> 01:47:11,904
+This guy eating the pizza right here.
+
+1842
+01:47:16,640 --> 01:47:17,382
+Autopsy of the head.
+
+1843
+01:47:21,430 --> 01:47:22,336
+Tell me about these photographs.
+
+1844
+01:47:24,670 --> 01:47:25,703
+Look at how fucking happy he is.
+
+1845
+01:47:26,270 --> 01:47:27,777
+Yeah, they're really gruesome, aren't they?
+
+1846
+01:47:28,380 --> 01:47:29,664
+I love this one in particular.
+
+1847
+01:47:34,500 --> 01:47:37,220
+Now they get grossed out, and this is where I have to let them see it in court.
+
+1848
+01:47:37,260 --> 01:47:38,704
+Bernie Sanders is pissed about it.
+
+1849
+01:47:41,210 --> 01:47:44,710
+All these extras that made like 40 bucks stay in here for like 12 hours.
+
+1850
+01:47:44,770 --> 01:47:45,469
+I've done that before.
+
+1851
+01:47:45,510 --> 01:47:46,010
+It sucks.
+
+1852
+01:47:47,190 --> 01:47:48,017
+Okay, which one is it?
+
+1853
+01:47:49,610 --> 01:47:53,189
+I have to tell him why this is allowed.
+
+1854
+01:47:53,290 --> 01:47:53,790
+Which one is it?
+
+1855
+01:47:58,370 --> 01:47:59,596
+I got this wrong last time.
+
+1856
+01:48:02,150 --> 01:48:02,925
+This is the wrong one.
+
+1857
+01:48:03,170 --> 01:48:03,772
+It's one of these two.
+
+1858
+01:48:08,550 --> 01:48:16,408
+Relevant evidence means evidence including evidence relevant to the credibility of the witness having any tendency and reason to prove or disprove any disputed fact that is consequence the determined data.
+
+1859
+01:48:17,050 --> 01:48:22,030
+This is the most wordy mouthful shitty lawyer answer.
+
+1860
+01:48:22,150 --> 01:48:22,853
+So it's probably two.
+
+1861
+01:48:27,270 --> 01:48:32,270
+This one is the, this said three words in four sentences.
+
+1862
+01:48:32,390 --> 01:48:33,671
+So this is probably the correct answer.
+
+1863
+01:48:47,100 --> 01:48:48,138
+Call the lawyer and ask him.
+
+1864
+01:48:48,280 --> 01:48:48,963
+I am the lawyer.
+
+1865
+01:48:52,300 --> 01:48:53,148
+He's gonna let me keep it, right?
+
+1866
+01:48:54,360 --> 01:48:57,259
+I have no idea if we're gonna be able to tell by the look on this guy's face.
+
+1867
+01:48:57,340 --> 01:48:58,604
+If he smiles, it means we didn't get it.
+
+1868
+01:49:00,650 --> 01:49:01,542
+No, it means we didn't get it.
+
+1869
+01:49:02,130 --> 01:49:02,630
+We didn't get it.
+
+1870
+01:49:06,050 --> 01:49:07,770
+He did the condescending whistle.
+
+1871
+01:49:07,810 --> 01:49:08,310
+We didn't get it.
+
+1872
+01:49:16,310 --> 01:49:16,942
+Tell me about hair.
+
+1873
+01:49:17,350 --> 01:49:17,851
+Oh, shit!
+
+1874
+01:49:20,780 --> 01:49:21,527
+Tell me about hair.
+
+1875
+01:49:22,840 --> 01:49:23,357
+Oh, you see.
+
+1876
+01:49:23,460 --> 01:49:26,168
+Hair.
+
+1877
+01:49:26,910 --> 01:49:27,669
+He just, like, burped.
+
+1878
+01:49:27,710 --> 01:49:30,884
+Oh, my God.
+
+1879
+01:49:32,110 --> 01:49:32,610
+What's going on?
+
+1880
+01:49:32,710 --> 01:49:38,380
+I was trying... If I could hear what they're saying.
+
+1881
+01:49:38,440 --> 01:49:41,047
+He doesn't have any hair.
+
+1882
+01:49:46,280 --> 01:49:47,544
+This guy's an expert in hair.
+
+1883
+01:49:49,850 --> 01:49:51,530
+That's such a mean jab.
+
+1884
+01:49:51,570 --> 01:49:55,347
+Hey buddy, I know you're fucking bald, but hey, tell me about hair.
+
+1885
+01:49:55,910 --> 01:49:57,043
+You seem to be such an expert.
+
+1886
+01:49:57,590 --> 01:49:58,090
+What happened?
+
+1887
+01:49:59,790 --> 01:50:01,273
+I'm getting sternly talked to, I think.
+
+1888
+01:50:04,840 --> 01:50:05,938
+Did you collect this hair sample?
+
+1889
+01:50:06,080 --> 01:50:07,707
+How does this hair incriminate the defendant?
+
+1890
+01:50:10,540 --> 01:50:11,040
+Ugh.
+
+1891
+01:50:15,230 --> 01:50:16,024
+It's probably three.
+
+1892
+01:50:16,350 --> 01:50:17,222
+I don't even fucking know.
+
+1893
+01:50:17,790 --> 01:50:19,297
+I'm about to like go eat food.
+
+1894
+01:50:22,210 --> 01:50:22,757
+That's not two.
+
+1895
+01:50:23,730 --> 01:50:25,229
+Two is just so easy.
+
+1896
+01:50:25,330 --> 01:50:26,436
+Two is, it's probably, it's three.
+
+1897
+01:50:29,150 --> 01:50:30,448
+Two is just a simple question.
+
+1898
+01:50:30,570 --> 01:50:31,545
+Did you collect this hair?
+
+1899
+01:50:31,910 --> 01:50:32,410
+Yes, I did.
+
+1900
+01:50:36,740 --> 01:50:37,488
+Ask him about hair.
+
+1901
+01:50:38,620 --> 01:50:39,478
+Can we have a recess?
+
+1902
+01:50:39,600 --> 01:50:40,592
+No, I can't do that.
+
+1903
+01:50:41,220 --> 01:50:41,959
+Three is leading.
+
+1904
+01:50:42,000 --> 01:50:42,701
+Alright, whatever.
+
+1905
+01:50:47,970 --> 01:50:49,613
+Okay, hopefully that worked.
+
+1906
+01:50:53,240 --> 01:50:54,000
+Tell me about hair.
+
+1907
+01:50:54,000 --> 01:50:55,052
+Alright, finish with a witness.
+
+1908
+01:50:55,720 --> 01:50:57,589
+Let's put in disk three and fucking lose.
+
+1909
+01:50:57,690 --> 01:50:58,190
+Can't wait.
+
+1910
+01:51:04,800 --> 01:51:05,450
+Here we go, guys.
+
+1911
+01:51:06,140 --> 01:51:06,998
+Uh, you have any questions?
+
+1912
+01:51:07,080 --> 01:51:07,580
+No, you don't.
+
+1913
+01:51:08,300 --> 01:51:09,852
+I have no questions for the witness.
+
+1914
+01:51:10,880 --> 01:51:13,467
+So let's, okay, let's end the fucking trial and let me lose.
+
+1915
+01:51:14,690 --> 01:51:15,487
+Uh, there's no more witnesses.
+
+1916
+01:51:15,630 --> 01:51:18,541
+I can't, like, I didn't know that it was going to take five fucking seconds.
+
+1917
+01:51:21,110 --> 01:51:22,307
+And we're going to get zero percent again.
+
+1918
+01:51:22,490 --> 01:51:23,492
+That's, that's fantastic.
+
+1919
+01:51:27,080 --> 01:51:28,539
+Yeah, it's a Rat Movie three.
+
+1920
+01:51:28,600 --> 01:51:28,900
+Okay.
+
+1921
+01:51:28,900 --> 01:51:29,400
+Okay.
+
+1922
+01:51:37,200 --> 01:51:39,099
+I know I'm going to lose, but I better not get 1%.
+
+1923
+01:51:39,220 --> 01:51:39,741
+And here we go.
+
+1924
+01:51:53,040 --> 01:51:54,680
+Let me put a whole disk in for you to tell me I lose.
+
+1925
+01:51:54,720 --> 01:51:55,220
+That's good.
+
+1926
+01:51:57,860 --> 01:51:58,488
+What is he saying?
+
+1927
+01:51:59,520 --> 01:52:01,113
+Oh, let's dismiss the case.
+
+1928
+01:52:02,020 --> 01:52:02,998
+I'm going to dismiss the case.
+
+1929
+01:52:03,100 --> 01:52:03,639
+Yes, we are.
+
+1930
+01:52:03,680 --> 01:52:04,379
+There's no evidence.
+
+1931
+01:52:04,400 --> 01:52:05,468
+Yeah, I got you.
+
+1932
+01:52:07,020 --> 01:52:07,788
+Get fucked.
+
+1933
+01:52:08,900 --> 01:52:09,442
+Oh, you lose.
+
+1934
+01:52:11,470 --> 01:52:12,051
+It's gonna be 0% again.
+
+1935
+01:52:24,610 --> 01:52:31,005
+I just wanna... I just want... Just save this.
+
+1936
+01:52:33,130 --> 01:52:33,771
+Maybe I can like...
+
+1937
+01:52:40,360 --> 01:52:44,327
+If I knew that it was gonna take that long to scan evidence... We did better the first time.
+
+1938
+01:52:46,090 --> 01:52:47,263
+Alright, I might just go eat food.
+
+1939
+01:52:47,830 --> 01:52:48,349
+I'm gonna die.
+
+1940
+01:52:48,370 --> 01:52:50,950
+I haven't eaten anything like all day.
+
+1941
+01:52:50,990 --> 01:52:56,126
+Alright, so here's what we're gonna do.
+
+1942
+01:52:57,610 --> 01:53:01,189
+Tomorrow's stream... No, I'm not done yet.
+
+1943
+01:53:01,450 --> 01:53:02,632
+We're not done with this.
+
+1944
+01:53:07,140 --> 01:53:08,444
+Come on, give me another case.
+
+1945
+01:53:10,390 --> 01:53:35,648
+fucker I don't know why I can't do these why would the third one be available alright uh so tomorrow's stream is gonna be long I'm gonna start probably a little earlier tomorrow and go for like five hours tomorrow because this was a short stream I'm only like about two hours so I want to go for like five-ish hours tomorrow and like everything just crashed again
+
+1946
+01:53:37,930 --> 01:53:38,795
+Real life games.
+
+1947
+01:53:39,780 --> 01:53:40,407
+They're so good.
+
+1948
+01:53:41,480 --> 01:53:42,386
+Now things are all fucking up.
+
+1949
+01:53:44,760 --> 01:53:48,097
+I'll probably start tomorrow at like six instead of seven.
+
+1950
+01:53:48,580 --> 01:53:49,843
+Like five-ish, six-ish.
+
+1951
+01:53:52,570 --> 01:53:54,197
+And we will do a lot of things tomorrow.
+
+1952
+01:53:57,150 --> 01:53:59,058
+There's a couple of things I want to do in particular.
+
+1953
+01:54:01,870 --> 01:54:02,658
+Eat ass tomorrow.
+
+1954
+01:54:02,800 --> 01:54:03,300
+What?
+
+1955
+01:54:04,740 --> 01:54:06,512
+Well, I hope you enjoyed, uh, The Pursuit of Justice.
+
+1956
+01:54:07,640 --> 01:54:11,528
+It was a... Yeah, I liked that game.
+
+1957
+01:54:12,610 --> 01:54:13,335
+If I could only beat it.
+
+1958
+01:54:15,630 --> 01:54:16,567
+If I could only beat that game.
+
+1959
+01:54:16,750 --> 01:54:17,557
+That was a fun game, though.
+
+1960
+01:54:19,010 --> 01:54:19,510
+The Neverhood?
+
+1961
+01:54:19,570 --> 01:54:20,865
+I would love to stream The Neverhood.
+
+1962
+01:54:21,290 --> 01:54:22,357
+It's gonna be really hard, though.
+
+1963
+01:54:24,370 --> 01:54:25,763
+Although I do have this, like, Windows 98 shit.
+
+1964
+01:54:26,470 --> 01:54:29,316
+Just need to do some more nuances to it.
+
+1965
+01:54:31,020 --> 01:54:31,979
+It was terrible.
+
+1966
+01:54:32,040 --> 01:54:33,148
+The game was terrible.
+
+1967
+01:54:34,740 --> 01:54:35,750
+Well, how was I supposed to know?
+
+1968
+01:54:36,760 --> 01:54:40,620
+You know, sometimes we need to find out if a fucking Pursuit of Justice game is any good.
+
+1969
+01:54:40,620 --> 01:54:41,370
+It was a good game.
+
+1970
+01:54:42,100 --> 01:54:43,844
+That game came out like fucking 20 years ago.
+
+1971
+01:54:46,990 --> 01:54:48,562
+Armikrog, I beat Armikrog on stream.
+
+1972
+01:54:49,610 --> 01:54:50,532
+The same day it came out.
+
+1973
+01:54:53,800 --> 01:54:55,734
+Anyways, guys, yeah, we'll do a long stream tomorrow.
+
+1974
+01:54:56,600 --> 01:55:03,708
+Because for me to change what I'm doing right now, it's going to require me to turn the stream off.
+
+1975
+01:55:05,630 --> 01:55:09,370
+Because I have to change sources and change audio input delay and stuff.
+
+1976
+01:55:09,410 --> 01:55:10,300
+So I can't really do that.
+
+1977
+01:55:11,130 --> 01:55:11,638
+And I'm starving.
+
+1978
+01:55:12,410 --> 01:55:13,282
+So we'll go long tomorrow.
+
+1979
+01:55:13,830 --> 01:55:16,937
+We'll go for about four or five hours plus tomorrow and see where we are.
+
+1980
+01:55:17,980 --> 01:55:18,971
+But thanks, everybody, for watching.
+
+1981
+01:55:19,800 --> 01:55:20,464
+Hopefully you enjoyed it.
+
+1982
+01:55:21,650 --> 01:55:22,441
+And I'll see you guys soon.
+
+1983
+01:55:23,130 --> 01:55:23,977
+Take care, everybody, of course.
+
+1984
+01:55:25,530 --> 01:55:26,459
+And have a good rest of your night.
+
+1985
+01:55:27,630 --> 01:55:28,978
+And have a good night.
+
+1986
+01:55:29,320 --> 01:55:29,953
+And goodbye.
+
+1987
+01:55:30,260 --> 01:55:30,767
+And see you later.
+
+1988
+01:55:31,720 --> 01:55:32,220
+Night, guys.
+
+1989
+01:56:12,050 --> 01:56:12,550
+you
+
+1990
+01:56:58,580 --> 01:57:01,699
+It's also considerably the youngest of that family.
+
+1991
+01:57:01,860 --> 01:57:03,092
+It's the baby of the brass section.
+
+1992
+01:57:04,000 --> 01:57:06,966
+It wasn't around for 200 years or more after
+
+1993
+01:57:13,320 --> 01:57:16,677
+It's basically a long coiled up tube.
+
+1994
+01:57:17,160 --> 01:57:18,799
+Now, I could tell you the length of this tuber.
+
+1995
+01:57:18,900 --> 01:57:19,966
+It's about 18 feet.
+
+1996
+01:57:20,670 --> 01:57:22,450
+But I have three tubers, and they're all different lengths.

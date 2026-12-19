@@ -1,0 +1,347 @@
+1
+00:00:06,930 --> 00:00:30,520
+Hey what is going on everybody Jerma here with a Team Fortress 2 gameplay commentary and tonight gonna be playing as the soldier and a little different tonight this is the first time I've ever and this is actually was the first game I ever equipped the original and don't ask me why I just took me this long to make a video on it or this long to even put it on and use it
+
+2
+00:00:31,280 --> 00:00:34,179
+Probably because in games like this, I'm afraid of change.
+
+3
+00:00:34,280 --> 00:00:34,951
+I really am.
+
+4
+00:00:35,520 --> 00:00:43,069
+Not having it on the right shoulder like the default, because it's the exact same thing as the default, except, of course, everything comes out of the middle of the screen.
+
+5
+00:00:43,890 --> 00:00:47,367
+And I'm sure you've heard it a million times before.
+
+6
+00:00:47,910 --> 00:00:51,064
+I'm not going to say it, but we all know what this looks like, and...
+
+7
+00:00:52,290 --> 00:00:53,284
+It's pretty ridiculous.
+
+8
+00:00:53,710 --> 00:01:01,790
+So anyways, a lot of people are going to ask, do I think this setup is better than the default or the original?
+
+9
+00:01:01,810 --> 00:01:02,548
+This is going to get tough.
+
+10
+00:01:02,650 --> 00:01:04,447
+This is going to be a difficult commentary.
+
+11
+00:01:04,790 --> 00:01:07,900
+I'm going to be like, oh yeah, what do I think about the original rocket launcher?
+
+12
+00:01:07,980 --> 00:01:08,786
+No, I meant the default.
+
+13
+00:01:10,540 --> 00:01:11,040
+You know what I mean.
+
+14
+00:01:11,500 --> 00:01:17,680
+So the original, what it does when it's in the middle of your screen, it allows you to see more of the right side of your screen.
+
+15
+00:01:17,740 --> 00:01:19,927
+It's almost like playing with no view models.
+
+16
+00:01:20,750 --> 00:01:28,959
+Now a lot of Team Fortress 2 pros out there probably will tell you, they don't play with view models only because they want to see everything in its entirety.
+
+17
+00:01:29,480 --> 00:01:37,509
+And that makes total sense, especially when you want to see everything and not have anything blocking your way, not caring about the animations, you really just want to play the game.
+
+18
+00:01:38,010 --> 00:01:41,907
+But besides that, I think the original, it throws me off.
+
+19
+00:01:42,690 --> 00:01:44,179
+Not in the sense of where it's placed.
+
+20
+00:01:44,260 --> 00:01:47,600
+I mean, being in the middle, it's a little awkward, but that's not what I mean.
+
+21
+00:01:47,660 --> 00:01:49,616
+What I mean is where the rockets come from.
+
+22
+00:01:50,160 --> 00:01:56,298
+The rockets are going to come straight out of the middle of your screen, and I think I'd rather have them come out of the right side.
+
+23
+00:01:56,860 --> 00:01:59,738
+I've been trained with the trajectory of it coming out of the right.
+
+24
+00:02:00,140 --> 00:02:06,479
+My brain thinks it comes out of the right, so changing it to coming out of the middle, it's almost like drinking milk upside down.
+
+25
+00:02:06,820 --> 00:02:07,494
+You can do it.
+
+26
+00:02:07,760 --> 00:02:10,088
+Your body can do it, but it's just a little strange.
+
+27
+00:02:10,690 --> 00:02:11,904
+One thing I will say, though...
+
+28
+00:02:12,450 --> 00:02:19,370
+Is it does make aiming a little bit easier because you can kind of lead people easier, you can tell where people are going a little easier.
+
+29
+00:02:19,450 --> 00:02:22,390
+So, it's better but at the same time it's worse.
+
+30
+00:02:22,450 --> 00:02:27,450
+And I think that really is just all about changing over and getting used to it and staying with it.
+
+31
+00:02:27,450 --> 00:02:30,450
+Because if I go back- I think I talked about this in my- in the Liberty Launcher video.
+
+32
+00:02:30,450 --> 00:02:38,647
+If you stick with something for long enough and then you go back to something else, it's gonna take you a little time to recuperate and get your bearings.
+
+33
+00:02:40,230 --> 00:02:42,486
+And honestly, I think I might start using this.
+
+34
+00:02:43,130 --> 00:02:46,227
+Not because of, oh, I want to get used to the mechanics, so I want to try and do this.
+
+35
+00:02:46,690 --> 00:02:47,702
+No, the noise.
+
+36
+00:02:48,310 --> 00:02:48,816
+The sound.
+
+37
+00:02:49,140 --> 00:02:50,996
+I love the sound of this rocket launcher.
+
+38
+00:02:51,500 --> 00:02:54,377
+It is so beautiful that, like, boom, boom, boom, boom.
+
+39
+00:02:54,800 --> 00:02:57,647
+It just makes me happy every single time I hear it.
+
+40
+00:02:59,150 --> 00:03:01,667
+And the backstory, this item has a really cool backstory.
+
+41
+00:03:02,190 --> 00:03:10,030
+If you are unfamiliar with Quake, Quake was one of the first real competitive first-person shooters long time ago.
+
+42
+00:03:10,210 --> 00:03:12,365
+I'm not going to even predict when that was.
+
+43
+00:03:13,110 --> 00:03:17,338
+And the really interesting thing about Quake was it was very, very mod-friendly.
+
+44
+00:03:18,080 --> 00:03:19,540
+And a couple of guys got together.
+
+45
+00:03:19,560 --> 00:03:20,959
+They were pretty good friends, I think.
+
+46
+00:03:21,060 --> 00:03:24,558
+They decided to make a mod for Quake, and it was Team Fortress.
+
+47
+00:03:24,980 --> 00:03:29,820
+And those two guys, I think it was Robin Walker and... I can't think of the other guy's name.
+
+48
+00:03:29,860 --> 00:03:31,480
+I think there was quite a few people that worked on it.
+
+49
+00:03:31,500 --> 00:03:33,896
+But Robin Walker was pretty much the head of the whole thing.
+
+50
+00:03:34,580 --> 00:03:44,769
+And to think, some guy that made a Quake mod, like almost 15, 20 years ago, is running Team Fortress 2 and is the brains behind this huge, successful franchise.
+
+51
+00:03:45,650 --> 00:03:47,229
+That is so cool to me.
+
+52
+00:03:47,330 --> 00:03:54,580
+And the fact that they went back to their roots and they picked out the original Quake rocket launcher and they said, this is what made us what we are today.
+
+53
+00:03:54,700 --> 00:03:56,415
+Let's put this in the game for the soldier.
+
+54
+00:03:57,020 --> 00:03:57,774
+That's just really cool.
+
+55
+00:03:58,120 --> 00:04:00,833
+And that's kind of the brief history of this item.
+
+56
+00:04:02,380 --> 00:04:07,990
+It is definitely a whole lot more to that story, but I don't have the resources or really the time.
+
+57
+00:04:08,010 --> 00:04:08,789
+Let me look at my watch.
+
+58
+00:04:08,830 --> 00:04:10,305
+There's only about a minute left in this video.
+
+59
+00:04:10,830 --> 00:04:12,609
+So let's talk about the gameplay now.
+
+60
+00:04:12,670 --> 00:04:13,689
+Let's find out what's going on.
+
+61
+00:04:13,770 --> 00:04:14,459
+What am I doing?
+
+62
+00:04:15,310 --> 00:04:16,870
+Cool transition right there.
+
+63
+00:04:16,870 --> 00:04:18,030
+Actually, it was just a cross dissolve.
+
+64
+00:04:18,050 --> 00:04:19,120
+Nothing really cool about that.
+
+65
+00:04:20,290 --> 00:04:21,690
+So this is the last point right here.
+
+66
+00:04:21,690 --> 00:04:25,600
+They're pushing the cart down, and unfortunately, they are all over the place.
+
+67
+00:04:25,660 --> 00:04:27,336
+I think there was two teleporters.
+
+68
+00:04:27,740 --> 00:04:33,809
+I'm pretty sure the enemy had two teleporters, but they could come in and out from, and they were just trashing on us so bad.
+
+69
+00:04:34,350 --> 00:04:35,129
+So I get on the cart here.
+
+70
+00:04:35,150 --> 00:04:37,326
+I'm trying to defend this with my life.
+
+71
+00:04:37,850 --> 00:04:38,609
+I do pretty well.
+
+72
+00:04:38,670 --> 00:04:39,869
+I get maybe two or three kills.
+
+73
+00:04:39,910 --> 00:04:40,842
+They don't really get me.
+
+74
+00:04:41,490 --> 00:04:46,650
+And there was no medic on the team at this point, so we all really had to conserve our health and make sure nobody died.
+
+75
+00:04:46,670 --> 00:04:48,516
+And in situations like this, you gotta run away.
+
+76
+00:04:49,600 --> 00:04:52,757
+If there's no medic with you and nothing you can do about that, just turn around and run.
+
+77
+00:04:53,260 --> 00:04:55,757
+Had the equalizer, I was pretty confident I could get away from that.
+
+78
+00:04:56,260 --> 00:04:59,680
+So, pulling out the Buff Banner now, I actually do a pretty good deed right here.
+
+79
+00:04:59,680 --> 00:05:03,297
+I jump down on the cart, get rid of the heavy medic that's there.
+
+80
+00:05:03,960 --> 00:05:10,409
+But it is for naught, because I end up getting gibbed by an enemy soldier, and then a second soldier gets on the cart as well...
+
+81
+00:05:11,070 --> 00:05:12,202
+And we lose the game.
+
+82
+00:05:12,950 --> 00:05:19,068
+I guess you could call that a... It was kind of a one-life gameplay, because it really was only 40 seconds or so of that last part there.
+
+83
+00:05:19,730 --> 00:05:21,228
+So that is going to wrap it up, guys.
+
+84
+00:05:21,390 --> 00:05:22,909
+Thank you so much for watching.
+
+85
+00:05:22,950 --> 00:05:23,904
+I really do appreciate it.
+
+86
+00:05:24,270 --> 00:05:25,705
+And I will see you all next time.
+
+87
+00:05:26,170 --> 00:05:28,485
+So take care, everybody.

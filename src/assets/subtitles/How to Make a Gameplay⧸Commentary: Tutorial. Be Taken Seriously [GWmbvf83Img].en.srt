@@ -1,0 +1,711 @@
+1
+00:00:10,830 --> 00:00:11,948
+Hey everybody, what's going on?
+
+2
+00:00:12,050 --> 00:00:14,870
+Jerma here with a tutorial video today.
+
+3
+00:00:14,910 --> 00:00:20,940
+I get at least one or two messages a day asking me, Jerma, how do you record?
+
+4
+00:00:21,000 --> 00:00:21,698
+What are your settings?
+
+5
+00:00:21,760 --> 00:00:22,395
+How do you do this?
+
+6
+00:00:22,620 --> 00:00:23,419
+I'm new to YouTube.
+
+7
+00:00:23,480 --> 00:00:24,099
+Can you teach me this?
+
+8
+00:00:24,120 --> 00:00:24,705
+Can you teach me that?
+
+9
+00:00:25,390 --> 00:00:27,727
+So this is going to be a video for those people.
+
+10
+00:00:28,130 --> 00:00:31,026
+And if you just happen to stumble upon this video in a search,
+
+11
+00:00:31,770 --> 00:00:58,070
+how are you my name is Jerma and I'm going to teach you how to make a gameplay commentary this is going to be a complete comprehensive guide I'm not going to cut any corners I'm going to show you every single thing you need to know and before we get started I need to say this this is only for the pc this is not going to be a guide for the Xbox for the PS3 or for the mac I don't use mac and I don't have any consoles
+
+12
+00:00:58,610 --> 00:01:03,398
+So I'm sure you can find some other comprehensive guides out there for consoles or for a Mac version.
+
+13
+00:01:04,480 --> 00:01:06,178
+Alright, so let's jump right into this here.
+
+14
+00:01:06,320 --> 00:01:07,438
+Step one of four.
+
+15
+00:01:07,540 --> 00:01:09,155
+There's going to be four steps for this, guys.
+
+16
+00:01:09,660 --> 00:01:11,494
+Step one is equipment.
+
+17
+00:01:12,240 --> 00:01:14,279
+This is incredibly important.
+
+18
+00:01:14,360 --> 00:01:18,980
+Probably the most important part of the entire guide is the equipment.
+
+19
+00:01:19,080 --> 00:01:23,218
+And let me start by saying that you are going to need all of these things.
+
+20
+00:01:23,720 --> 00:01:27,110
+Not one of them, not two of them, not one or maybe half of one of them.
+
+21
+00:01:27,190 --> 00:01:31,528
+You're going to need all of these things to be taken seriously.
+
+22
+00:01:32,010 --> 00:01:41,170
+You see a lot of guys do gameplay commentaries out there that you kind of can tell they didn't really put a whole lot of effort into their equipment or into anything that they were doing.
+
+23
+00:01:41,230 --> 00:01:49,679
+So please, please, guys, if you want to be on a somewhat professional, somewhat serious level, you need every single one of these.
+
+24
+00:01:50,700 --> 00:01:55,677
+The first thing you're going to need is a video screen capture recording software.
+
+25
+00:01:56,500 --> 00:01:57,256
+I use Fraps.
+
+26
+00:01:57,440 --> 00:02:02,969
+There are a lot of other programs out there, but this guide is going to specify Fraps and how I use Fraps.
+
+27
+00:02:03,610 --> 00:02:05,744
+So Fraps is the number one thing you're going to need.
+
+28
+00:02:06,670 --> 00:02:10,327
+The second thing you're going to need is an audio recording program.
+
+29
+00:02:11,010 --> 00:02:12,142
+I use Audacity.
+
+30
+00:02:12,830 --> 00:02:16,908
+There are also countless amounts of audio recording softwares out there.
+
+31
+00:02:17,370 --> 00:02:20,204
+Audacity is free and it does the job well.
+
+32
+00:02:21,390 --> 00:02:46,909
+the next thing you're going to need is a video editing program now let me just very very briefly tell you guys do not use Windows Movie Maker Windows Movie Maker and iMovie are great for putting together a picture collage of your family or of your baby sister walking up and down the stairs but for gameplay commentaries you want to be able to have a lot of options and you don't want to be limited by these free
+
+33
+00:02:47,810 --> 00:02:50,006
+crappy programs, because that's really what they are.
+
+34
+00:02:50,550 --> 00:02:51,886
+Let's be honest with ourselves here.
+
+35
+00:02:52,270 --> 00:02:55,098
+They're very, very just limited crappy programs.
+
+36
+00:02:55,640 --> 00:02:58,315
+So you're going to need real video editing software.
+
+37
+00:02:59,280 --> 00:03:00,516
+So which one do you buy?
+
+38
+00:03:00,820 --> 00:03:01,671
+Which one do you pick?
+
+39
+00:03:02,360 --> 00:03:04,035
+That's the age-old question, guys.
+
+40
+00:03:04,640 --> 00:03:06,517
+People have been talking about this for years.
+
+41
+00:03:06,860 --> 00:03:09,777
+Which one of the editing programs is the best editing program?
+
+42
+00:03:10,300 --> 00:03:16,209
+There are fan bases of all these editing programs, but pretty much the top three are...
+
+43
+00:03:16,790 --> 00:03:21,947
+Final Cut, Premiere, Sony Vegas, and Avid.
+
+44
+00:03:22,710 --> 00:03:25,986
+Those are the four top editing programs for computers.
+
+45
+00:03:26,790 --> 00:03:28,366
+I recommend Adobe Premiere Pro.
+
+46
+00:03:28,810 --> 00:03:29,627
+That's what I use.
+
+47
+00:03:29,750 --> 00:03:30,840
+I've used it for years.
+
+48
+00:03:30,880 --> 00:03:31,715
+It's always been great.
+
+49
+00:03:32,020 --> 00:03:33,179
+But it really doesn't matter.
+
+50
+00:03:33,260 --> 00:03:34,854
+This just comes down to personal preference.
+
+51
+00:03:35,520 --> 00:03:39,159
+How you learn the program, some features that one has that the other doesn't.
+
+52
+00:03:39,360 --> 00:03:40,600
+It's really personal preference.
+
+53
+00:03:40,620 --> 00:03:43,827
+They're all pretty much identical programs.
+
+54
+00:03:44,910 --> 00:03:51,048
+The final thing you are going to need for equipment is, you guessed it probably, a microphone.
+
+55
+00:03:51,750 --> 00:03:57,199
+Now, let me just tell you that your laptop microphone is not going to cut it.
+
+56
+00:03:57,740 --> 00:04:01,837
+Neither is your 1997 Logitech desk microphone.
+
+57
+00:04:02,620 --> 00:04:05,395
+So don't skimp on this part guys, this is really important.
+
+58
+00:04:06,240 --> 00:04:11,516
+I found if you go into your favorite GameStop, you don't have to buy a $500 condenser microphone.
+
+59
+00:04:12,920 --> 00:04:13,793
+You really don't need to.
+
+60
+00:04:14,260 --> 00:04:15,413
+I have, this is what I have.
+
+61
+00:04:16,060 --> 00:04:19,610
+I have a CO1U USB condenser microphone.
+
+62
+00:04:19,650 --> 00:04:21,170
+That's what I do for my post commentaries.
+
+63
+00:04:21,170 --> 00:04:22,502
+That's what I'm recording on right now.
+
+64
+00:04:23,370 --> 00:04:23,870
+It's great.
+
+65
+00:04:23,970 --> 00:04:27,546
+It's about four years old, and there's a lot of other options that are probably better now.
+
+66
+00:04:28,370 --> 00:04:56,189
+if you want to buy a good expensive microphone you're probably going to have to spend somewhere around a hundred dollars now you don't have to do this it is not completely necessary if you like I said walk into gamestop your local gamestop they have turtle beach headsets there with the microphones attached and it sounds perfectly fine no one is going to know the difference you're going to be fine those headsets are only about 50 bucks as well so that's okay
+
+67
+00:04:57,050 --> 00:05:20,450
+cost now that I brought up cost let's talk about it for a second this is going to cost you real money to be able to be on the professional level on the high quality level guys you're gonna have to spend somewhere around like three or four hundred dollars that's a lot of money for some of you guys but it's a completely necessary investment if you are going to be serious about this
+
+68
+00:05:21,010 --> 00:05:35,509
+If you're going to tell yourself, okay, I want a good quality editing program, I want high quality microphone, and I want a good screen capture software, and I'm going to get serious with this because I want to be taken seriously, then you have to spend the money.
+
+69
+00:05:36,050 --> 00:05:36,982
+And here's the problem.
+
+70
+00:05:37,570 --> 00:05:43,116
+Adobe Premiere Pro, Final Cut Pro, and I think Sony Vegas 8, they're all at least $400, $500 to buy them.
+
+71
+00:05:46,600 --> 00:05:59,639
+Now, I'm not going to recommend torrenting any of these programs because a lot of people know that these are high-end, very, very well sought-after programs, and you can get yourself a pretty bad virus by doing torrenting.
+
+72
+00:06:00,200 --> 00:06:03,597
+So be careful when you try and torrent these programs if you're going to.
+
+73
+00:06:04,300 --> 00:06:11,009
+I don't recommend it, and I don't condone it either because I'd rather support the companies that are giving us these opportunities to make this great stuff.
+
+74
+00:06:12,130 --> 00:06:32,529
+but don't freak out though because these same companies make lower quality lower-end programs that are designed to do the exact same thing as their professional counterparts for instance adobe premiere pro has a version called premiere elements and that version is only ninety nine dollars rather than six hundred
+
+75
+00:06:33,330 --> 00:06:41,499
+And really, the only thing you'd be losing out on is some of the more professional, independent filmmaker-type features that you would get in the Pro version.
+
+76
+00:06:42,100 --> 00:06:46,398
+I have the Pro version, like I said, but that's only because I went to school for film and television.
+
+77
+00:06:46,880 --> 00:06:49,936
+So I kinda had to get it, and I kinda had to learn it.
+
+78
+00:06:50,660 --> 00:06:51,843
+But you really don't have to.
+
+79
+00:06:58,000 --> 00:07:05,269
+Step two now on how to become a gameplay commentator is how to actually use all this stuff we just bought or downloaded.
+
+80
+00:07:06,110 --> 00:07:06,964
+This is Fraps.
+
+81
+00:07:07,330 --> 00:07:08,628
+This is the UI of Fraps.
+
+82
+00:07:08,810 --> 00:07:11,186
+General, FPS, movies, and screenshots.
+
+83
+00:07:11,710 --> 00:07:15,247
+The only one you're going to be really concerned about is movies here, guys.
+
+84
+00:07:15,770 --> 00:07:19,318
+This is determining where everything goes and all the settings and everything like that.
+
+85
+00:07:19,960 --> 00:07:20,912
+The first setting here.
+
+86
+00:07:21,600 --> 00:07:24,318
+This is where all your movie files will be saved.
+
+87
+00:07:24,560 --> 00:07:26,617
+I have mine set for a different hard drive.
+
+88
+00:07:27,040 --> 00:07:32,718
+If you don't have two hard drives, make it somewhere you'll remember because you don't want it in some mess of other documents.
+
+89
+00:07:33,480 --> 00:07:36,037
+The next setting is video capture hotkey.
+
+90
+00:07:36,560 --> 00:07:39,578
+This is the button you press when you actually want to record.
+
+91
+00:07:40,000 --> 00:07:42,340
+And if you see in the top left corner, I set it like this.
+
+92
+00:07:42,380 --> 00:07:43,674
+It's not always going to be like this.
+
+93
+00:07:44,160 --> 00:07:47,317
+That's the frames per second that you're getting when you actually record.
+
+94
+00:07:47,780 --> 00:07:49,114
+It's red when you record.
+
+95
+00:07:49,700 --> 00:07:53,989
+Now the most important part of this UI is the capture settings.
+
+96
+00:07:54,650 --> 00:07:58,806
+Let me just tell you briefly how all this works and why you'd choose things and why you wouldn't.
+
+97
+00:07:59,790 --> 00:08:02,046
+Always pick 30 frames a second.
+
+98
+00:08:02,690 --> 00:08:05,958
+If you pick 60 frames per second and you plan on uploading to YouTube,
+
+99
+00:08:06,640 --> 00:08:11,698
+Those 60 frames will be automatically dropped down to 30 frames every single time.
+
+100
+00:08:12,260 --> 00:08:20,238
+YouTube recompresses your video, so don't spend all the time capturing 150 frames or some custom setting or 60 or 50.
+
+101
+00:08:21,100 --> 00:08:23,857
+Always pick 30 because it's not going to matter anyways.
+
+102
+00:08:24,340 --> 00:08:31,569
+Unless, of course, you're making a montage to upload somewhere other than YouTube, always have it be 30 frames per second.
+
+103
+00:08:32,370 --> 00:08:36,427
+Now onto the full screen or the half screen, half size or full size.
+
+104
+00:08:37,110 --> 00:08:46,249
+Basically what this does is if you click full size and you start recording, you're going to record the entire full size aspect ratio of your screen.
+
+105
+00:08:46,710 --> 00:08:48,737
+So if you're playing at 1920x1080, you're going to record 1920x1080.
+
+106
+00:08:52,270 --> 00:09:20,960
+if you pick half size that means that it's going to let you play at 1920 by 1080 but it's going to record the footage at half of that size this is really important if you plan on uploading for 720p and you love playing at 1080 I like to play all my games at 1080 because I like how 1080 looks so I usually record in half size and then I upscale the footage in my editing program into 720p it's actually fairly easy
+
+107
+00:09:21,680 --> 00:09:28,358
+The only real reason to record in full size is if you're playing at the aspect ratio that you want to upload to YouTube.
+
+108
+00:09:28,940 --> 00:09:31,430
+So let's say you're playing at 1280 by 720, which is 720p.
+
+109
+00:09:33,720 --> 00:09:36,335
+Then if you record full size, you're recording at 1280 by 720.
+
+110
+00:09:37,140 --> 00:09:38,280
+You don't have to upscale.
+
+111
+00:09:38,300 --> 00:09:39,492
+You don't have to do anything crazy.
+
+112
+00:09:40,220 --> 00:09:46,569
+Or if you want 1080p footage and you play at 1920 by 1080, that's another reason to use full size.
+
+113
+00:09:47,270 --> 00:09:56,149
+Keep in mind playing at full size higher than 1280 by 720 and higher than 30 frames per second will get you massive amounts of data.
+
+114
+00:09:56,850 --> 00:10:04,879
+You're going to need a huge hard drive if you plan on playing and recording in 1080 or at higher than 30 frames per second.
+
+115
+00:10:05,620 --> 00:10:06,768
+Just something to keep in mind.
+
+116
+00:10:08,420 --> 00:10:12,798
+So you've recorded your footage with Fraps and now you're ready to actually record your voice.
+
+117
+00:10:13,380 --> 00:10:14,048
+So what do you do?
+
+118
+00:10:15,000 --> 00:10:20,898
+You're going to open up Audacity, make sure your microphone is plugged in, and first do a test recording.
+
+119
+00:10:21,580 --> 00:10:26,538
+Play around with the levels, make sure your settings are okay, make sure the microphone is selected, and just talk.
+
+120
+00:10:27,180 --> 00:10:29,147
+Make sure you can actually hear yourself.
+
+121
+00:10:30,070 --> 00:10:37,248
+Once you have a good test, once you have some good levels there, minimize Audacity, and then bring up your editing program.
+
+122
+00:10:38,110 --> 00:10:46,180
+Now, unfortunately, guys, I can't give a tutorial on how to use the actual editing program because there are so many different variants.
+
+123
+00:10:46,240 --> 00:10:47,393
+There's so many different settings.
+
+124
+00:10:48,080 --> 00:10:51,157
+I only know how to use my program and maybe one others.
+
+125
+00:10:51,600 --> 00:10:58,440
+So if you have a program, let's say you have Vegas and I have Premiere, the presets and all the settings are going to be completely different.
+
+126
+00:10:58,440 --> 00:11:01,156
+And I'm not going to be able to tell you exactly where to go to find them.
+
+127
+00:11:01,880 --> 00:11:14,290
+But the number one things you need to know when you are bringing your footage into your editing program is to make sure that number one, progressive scan is selected and that it's at 30 frames per second.
+
+128
+00:11:14,670 --> 00:11:22,470
+Those are the two most important things because when you're recording off of a screen, off of a monitor, you're recording progressive scan footage.
+
+129
+00:11:22,490 --> 00:11:23,625
+It's not interlaced.
+
+130
+00:11:23,970 --> 00:11:27,949
+So when you see upper field first, lower field first, get rid of that.
+
+131
+00:11:28,110 --> 00:11:31,507
+Make sure that progressive scan, no fields is selected.
+
+132
+00:11:32,150 --> 00:11:38,088
+Now, some of these editing programs only allow you to really do that when you're exporting and rendering your footage.
+
+133
+00:11:38,710 --> 00:11:41,958
+So once you figure out all your settings, we can finally start commentating.
+
+134
+00:11:42,600 --> 00:11:45,559
+Basically, what you're going to want to do is you're going to want to come over.
+
+135
+00:11:45,700 --> 00:11:48,436
+It's pretty universal to all editing programs.
+
+136
+00:11:49,060 --> 00:11:56,218
+File, Import, and you want to navigate to your Fraps folder, and then it's the Movies folder in your Fraps folder.
+
+137
+00:11:56,880 --> 00:11:58,529
+So find your files here.
+
+138
+00:11:58,630 --> 00:12:03,448
+There might be a lot of them because Fraps breaks the files down into four gig splits.
+
+139
+00:12:04,030 --> 00:12:13,919
+So if you have a lot of footage and you record it at a high frame rate or at a high resolution, you're gonna find that there'll probably be a lot of files here broken into maybe one or two minutes each.
+
+140
+00:12:14,880 --> 00:12:17,900
+Once they're imported, grab them, drag them over to the timeline.
+
+141
+00:12:17,940 --> 00:12:21,517
+It's pretty universal, like I said before, over all these editing programs.
+
+142
+00:12:22,120 --> 00:12:31,169
+Come on down to Audacity, bring it up, hit the record button, minimize it, and then hit play on your gameplay and just start talking.
+
+143
+00:12:31,950 --> 00:12:32,881
+That's how you do it.
+
+144
+00:12:33,610 --> 00:12:35,288
+It'll all record on Audacity.
+
+145
+00:12:35,490 --> 00:12:38,208
+All you have to do is just watch the gameplay, talk about it.
+
+146
+00:12:38,550 --> 00:12:49,800
+And guys, if you screw up a little bit, if you mess a lineup, if you kind of mess it, you're like, oh, that was stupid, that kind of sucked, just stop, go back down to Audacity, hit the stop button, and start again.
+
+147
+00:12:50,280 --> 00:12:51,047
+It's unlimited.
+
+148
+00:12:51,430 --> 00:12:53,225
+And if you get halfway through a gameplay...
+
+149
+00:12:53,890 --> 00:12:58,528
+Let's say that you have six minutes of gameplay and you get to like four minutes and you screw up.
+
+150
+00:12:58,970 --> 00:13:01,367
+But those former four minutes were great.
+
+151
+00:13:01,790 --> 00:13:06,790
+Just cut the audio there, keep it, and then start from that point that you messed up.
+
+152
+00:13:06,870 --> 00:13:12,608
+You don't have to throw away an entire commentary because you screwed up one line after like four minutes.
+
+153
+00:13:13,190 --> 00:13:28,049
+so how you export a file in audacity is you simply go to file export type in what you want to name it this is just test one wave is ok it doesn't have to be mp3 wave file is fine click ok click ok again and then go back to premiere
+
+154
+00:13:28,630 --> 00:13:44,869
+we're gonna bring that audio file we just created into our timeline so import wherever you happen to put the file go find it somewhere you can easily find it by typing in what you named it test one was what I named it click OK go back to our little bin over here there it is test one
+
+155
+00:13:45,490 --> 00:13:51,409
+Drag it over into the timeline, and now we are ready to listen to ourselves talk over a gameplay.
+
+156
+00:13:51,870 --> 00:13:57,719
+Make sure, though, incredibly important, that you drop the audio of the gameplay.
+
+157
+00:13:58,340 --> 00:14:08,019
+A lot of commentators don't do this, and it really, really is abrasive on the ears, because you hear, like, bang, all these loud noises, and the person trying to struggle to talk over it.
+
+158
+00:14:08,500 --> 00:14:37,950
+drop the audio down I do minus 12 or minus 22 DB or another way to do this is in your game to drop the audio down to very very very low so you don't crush people's ears when they try and listen to a commentary so the final step step four guys is the exporting once you have everything completed once you are satisfied with how it came out you want to go over to file export a lot of it's this is very difficult for me to explain this because there's so many different variations on the editors
+
+159
+00:14:38,490 --> 00:14:40,199
+The codec that I use is H.264.
+
+160
+00:14:42,130 --> 00:14:44,550
+This is really just another thing of personal preference, guys.
+
+161
+00:14:44,590 --> 00:14:45,702
+You don't have to use H.264.
+
+162
+00:14:46,450 --> 00:14:51,249
+You can use WMV, FLV, as long as it's going to be high quality.
+
+163
+00:14:51,610 --> 00:14:54,848
+You want to match all the settings that you had from your source footage.
+
+164
+00:14:55,250 --> 00:14:59,525
+So if I want it to be 1280x720, I got to make sure right here that it says 1280x720.
+
+165
+00:15:00,950 --> 00:15:03,185
+Same thing for progressive scan and frames per second.
+
+166
+00:15:03,970 --> 00:15:08,019
+Hit the export button, sit back, relax, and then upload to YouTube.
+
+167
+00:15:08,720 --> 00:15:10,353
+And that's pretty much all she wrote, guys.
+
+168
+00:15:11,300 --> 00:15:16,569
+Hopefully this tutorial can answer some of the questions you guys had, and a lot of you guys will have as time goes.
+
+169
+00:15:17,110 --> 00:15:24,110
+This community is growing so rapidly, the gameplay commentary community, and the gameplay video community, not just commentary.
+
+170
+00:15:24,150 --> 00:15:25,348
+This will work for everything.
+
+171
+00:15:25,490 --> 00:15:27,567
+If you have questions, this should answer them.
+
+172
+00:15:27,950 --> 00:15:30,026
+If I left anything out, I'm really sorry.
+
+173
+00:15:30,470 --> 00:15:31,309
+I don't think I did.
+
+174
+00:15:31,350 --> 00:15:33,627
+I'm pretty sure I covered most of the content.
+
+175
+00:15:33,990 --> 00:15:40,948
+I wanted to keep this video down to about 15 or 16 minutes so you weren't sitting there drudging through like a 45-minute tutorial.
+
+176
+00:15:41,670 --> 00:15:43,485
+So thank you all so much for watching, guys.
+
+177
+00:15:44,130 --> 00:15:47,538
+Now get out there and make some commentaries and make some gameplays.
+
+178
+00:15:48,540 --> 00:15:49,244
+Take care, everybody.

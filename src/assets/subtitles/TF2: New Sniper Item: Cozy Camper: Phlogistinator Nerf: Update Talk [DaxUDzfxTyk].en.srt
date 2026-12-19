@@ -1,0 +1,307 @@
+1
+00:00:08,350 --> 00:00:09,605
+Hey, what is going on, everybody?
+
+2
+00:00:10,030 --> 00:00:13,419
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:13,760 --> 00:00:16,520
+And tonight, we've got a couple of things to discuss tonight.
+
+4
+00:00:16,560 --> 00:00:18,295
+Well, first of all, there's a new update.
+
+5
+00:00:18,840 --> 00:00:21,549
+And the new update brought a new sniper item.
+
+6
+00:00:21,990 --> 00:00:23,402
+Kind of weird, in my opinion.
+
+7
+00:00:24,310 --> 00:00:25,020
+Why did they do this?
+
+8
+00:00:25,690 --> 00:00:27,429
+Why not just release a bunch of stuff?
+
+9
+00:00:27,550 --> 00:00:29,210
+Why release one item?
+
+10
+00:00:29,250 --> 00:00:30,729
+Just, oh, here's an item for the sniper.
+
+11
+00:00:30,830 --> 00:00:31,270
+There you go.
+
+12
+00:00:31,270 --> 00:00:32,248
+I don't know.
+
+13
+00:00:32,330 --> 00:00:34,818
+I don't really agree with the item release schedule.
+
+14
+00:00:35,340 --> 00:00:40,518
+But regardless of all that, we did get a new item, the Cozy Camper.
+
+15
+00:00:41,040 --> 00:00:42,499
+And this is a backpack.
+
+16
+00:00:42,560 --> 00:00:44,100
+This is not like a miscellaneous item.
+
+17
+00:00:44,120 --> 00:00:45,495
+This is not like a hat or something.
+
+18
+00:00:45,960 --> 00:00:49,458
+This goes right on your back where the Razorback, where the Darwin's Danger Shield goes.
+
+19
+00:00:49,920 --> 00:00:52,236
+It's an unlockable, and it is craftable.
+
+20
+00:00:52,820 --> 00:00:55,039
+So the blueprint's gonna be on the screen right now.
+
+21
+00:00:55,180 --> 00:00:56,528
+It actually doesn't take very much.
+
+22
+00:00:56,970 --> 00:00:59,387
+So you can probably craft this right now if you have the materials.
+
+23
+00:00:59,830 --> 00:01:03,978
+But anyways, no flinching when aiming, and knockback reduced by 20% when aiming.
+
+24
+00:01:05,200 --> 00:01:07,636
+So what this means is when you are zoomed in,
+
+25
+00:01:08,260 --> 00:01:10,310
+you are not going to take flinching fire damage.
+
+26
+00:01:10,330 --> 00:01:19,019
+Because all we all know, when you get lit on fire, I'll show you in a second here, when you get lit on fire, that tick, tick, tick, tick, it makes your mouse cursor move up and down really annoyingly.
+
+27
+00:01:19,720 --> 00:01:25,357
+And when you get hit by anything, if you get hit by a rocket, if you get hit by spam, you're not going to move at all.
+
+28
+00:01:26,200 --> 00:01:32,029
+Which brings me to the bad part of this weapon, 60% slower movement speed when you're aiming.
+
+29
+00:01:32,510 --> 00:01:41,439
+So essentially when you have this thing zoomed in, you're a slug, and you cannot move really at all, and it really, really, really is very annoying.
+
+30
+00:01:42,020 --> 00:01:47,438
+Especially, ESPECIALLY if there is another sniper on the enemy team.
+
+31
+00:01:47,980 --> 00:01:52,469
+Cause when you're zoomed in with this thing, you almost stand completely still.
+
+32
+00:01:53,150 --> 00:01:59,369
+And any sniper that's paying attention will be able to kill you so easily with this on.
+
+33
+00:01:59,850 --> 00:02:02,567
+Not to mention spies, oh my god.
+
+34
+00:02:02,970 --> 00:02:05,299
+You are just a spy magnet with this thing on.
+
+35
+00:02:05,660 --> 00:02:09,618
+Cause it doesn't block anything, this does not block a backstab, this does not block anything.
+
+36
+00:02:10,160 --> 00:02:14,296
+It just gives you the ability to not flinch when you're taking damage.
+
+37
+00:02:15,240 --> 00:02:19,169
+Alright, so now that we got the bad out of the way, let's talk about the good.
+
+38
+00:02:19,730 --> 00:02:24,359
+So what this thing does, this allows you to be a more aggressive sniper.
+
+39
+00:02:24,920 --> 00:02:26,719
+You don't have to run away from fights anymore.
+
+40
+00:02:26,780 --> 00:02:27,874
+You don't have to back up.
+
+41
+00:02:28,300 --> 00:02:29,160
+Oh, he's getting too close.
+
+42
+00:02:29,180 --> 00:02:29,812
+I got to run away.
+
+43
+00:02:30,260 --> 00:02:31,414
+You don't have to do that anymore.
+
+44
+00:02:31,860 --> 00:02:38,569
+Now you can just stand where you are and plant shots on people regardless of if they are shooting you or not.
+
+45
+00:02:39,090 --> 00:02:44,348
+Because back in the day, and when I say back in the day, I mean yesterday before this update came out.
+
+46
+00:02:44,990 --> 00:02:50,308
+You had to be really, really conscious of who was shooting you, because obviously it screwed up your aim.
+
+47
+00:02:50,810 --> 00:02:58,419
+I can't tell you how many times I would be aiming as a sniper, and I would lose my aim because a scout 500 feet away was shooting me with a pistol or something.
+
+48
+00:02:59,140 --> 00:03:02,480
+That is eliminated with this setup, and I suggest you try it.
+
+49
+00:03:02,500 --> 00:03:04,834
+It doesn't take a whole lot to craft, like I said, so give it a go.
+
+50
+00:03:05,840 --> 00:03:12,059
+So anyways, the next part of this video is going to talk about the Phlogistonator and the nerf it just received.
+
+51
+00:03:12,260 --> 00:03:20,179
+And really, I don't agree with this nerf, and it's not because I don't think this weapon needs to be changed, because it really does.
+
+52
+00:03:20,780 --> 00:03:25,437
+I just don't think you can slap minus 10% damage on something and go, okay, it's fixed.
+
+53
+00:03:26,120 --> 00:03:28,928
+No, this thing needs to be totally redesigned.
+
+54
+00:03:29,610 --> 00:03:45,240
+I think if you remove the taunt invincibility and change the crit mechanic a little bit, make it so it was, you know, 8 seconds rather than 12 or 10, because right now the nerf, I didn't even tell you the nerf, the nerf is minus 10% damage and 10 seconds of crit rather than 12 seconds of crit.
+
+55
+00:03:45,860 --> 00:03:48,516
+Now that's great, but again, I said it's sort of a Band-Aid fix.
+
+56
+00:03:49,120 --> 00:03:57,250
+They need to redo this weapon, change it completely, give it a compression blast, because I don't think the no compression blast works on any of the flamethrowers.
+
+57
+00:03:57,330 --> 00:04:00,347
+It didn't work out well on the Backburner, and they got rid of it.
+
+58
+00:04:00,930 --> 00:04:01,886
+So we'll see what they do.
+
+59
+00:04:02,110 --> 00:04:07,859
+Hopefully they continue to tweak things, because they always do that anyway, so I'm confident in their tweaking abilities.
+
+60
+00:04:08,820 --> 00:04:15,050
+So now before this video is over, I want to go over my TF2 modeling adventure I've kind of gone off on.
+
+61
+00:04:15,110 --> 00:04:16,709
+Because I have got a couple of PMs.
+
+62
+00:04:16,790 --> 00:04:20,430
+People are wondering, Jerma, what's the story with your Steam Workshop stuff?
+
+63
+00:04:20,430 --> 00:04:21,182
+Are you still doing that?
+
+64
+00:04:21,730 --> 00:04:22,605
+The answer is yes, I am.
+
+65
+00:04:22,930 --> 00:04:25,489
+I'm currently talking to a pretty talented guy.
+
+66
+00:04:25,570 --> 00:04:26,445
+He's a nice dude.
+
+67
+00:04:26,750 --> 00:04:28,847
+He already has a couple things on the workshop already.
+
+68
+00:04:29,270 --> 00:04:35,368
+I'll get into that at a later date because I don't want to give away any of the potential information that we're working on.
+
+69
+00:04:35,970 --> 00:04:39,058
+So yes, I have been in contact with a modeler, and I'll give you one hint.
+
+70
+00:04:39,920 --> 00:04:42,298
+I'm going to give you guys one hint on what we're working on.
+
+71
+00:04:42,500 --> 00:04:46,217
+It is not a weapon, and it is for the heavy.
+
+72
+00:04:46,900 --> 00:04:47,477
+So there you go.
+
+73
+00:04:47,560 --> 00:04:51,356
+Let the speculation run wild as to what I'm working on right now.
+
+74
+00:04:52,180 --> 00:04:54,599
+So this is going to be the end of the video, guys.
+
+75
+00:04:54,680 --> 00:04:56,559
+Thank you all so much for watching.
+
+76
+00:04:56,640 --> 00:04:59,297
+I really do appreciate it, and I will see you guys all next time.
+
+77
+00:04:59,760 --> 00:05:02,162
+So take care, everybody.

@@ -1,0 +1,3147 @@
+1
+00:00:00,950 --> 00:00:02,889
+Hey, can't wait to get my next game on Origin.
+
+2
+00:00:02,950 --> 00:00:04,084
+Alright, be careful with this.
+
+3
+00:00:04,530 --> 00:00:07,489
+This is like a weird indie game, so be careful with the loud noise that might happen.
+
+4
+00:00:07,670 --> 00:00:09,385
+Are we not going to have to make an account for this?
+
+5
+00:00:10,010 --> 00:00:10,629
+I don't know.
+
+6
+00:00:10,650 --> 00:00:11,187
+I don't think so.
+
+7
+00:00:11,270 --> 00:00:14,429
+Alright, I'm turning my volume way down.
+
+8
+00:00:14,590 --> 00:00:15,128
+I'm just muting.
+
+9
+00:00:15,190 --> 00:00:19,460
+You're going to be muted for a second because I'm just killing all of my desktop audio.
+
+10
+00:00:19,660 --> 00:00:20,468
+Just open it and see what happens.
+
+11
+00:00:21,720 --> 00:00:29,591
+Yeah, you can tell when it's going to be a whole lot of... It's like a Unity window just popped up and just said, would you like to have run this in a window?
+
+12
+00:00:36,100 --> 00:00:36,848
+It's actually not that bad.
+
+13
+00:00:38,000 --> 00:00:38,500
+Audio-wise.
+
+14
+00:00:40,760 --> 00:00:41,545
+You need to register.
+
+15
+00:00:43,840 --> 00:00:45,623
+And it is just stuck connecting, I think.
+
+16
+00:00:50,130 --> 00:00:50,630
+Huh.
+
+17
+00:00:51,950 --> 00:00:56,329
+Well... I think this might actually be through Steam.
+
+18
+00:00:56,510 --> 00:00:58,789
+It says connecting, and the connecting is grayed out.
+
+19
+00:00:58,970 --> 00:01:00,793
+Do you see that as well?
+
+20
+00:01:12,830 --> 00:01:13,418
+Hold on.
+
+21
+00:01:14,270 --> 00:01:14,770
+Log in.
+
+22
+00:01:14,840 --> 00:01:15,537
+I think I can do it now.
+
+23
+00:01:15,680 --> 00:01:17,232
+I have to get my birthday.
+
+24
+00:01:18,180 --> 00:01:20,035
+Does this really matter?
+
+25
+00:01:20,660 --> 00:01:22,654
+Alright.
+
+26
+00:01:23,580 --> 00:01:24,678
+How come there's nothing before?
+
+27
+00:01:24,780 --> 00:01:27,163
+Oh, there it is.
+
+28
+00:01:33,570 --> 00:01:34,564
+Make a fast run.
+
+29
+00:01:35,030 --> 00:01:36,566
+Is he still with us?
+
+30
+00:01:36,970 --> 00:01:37,470
+Is that taken?
+
+31
+00:01:37,550 --> 00:01:37,730
+Okay.
+
+32
+00:01:37,730 --> 00:01:38,931
+Oh boy.
+
+33
+00:01:50,560 --> 00:01:55,398
+By the way, just to- hold on, I don't- the password is in plain text and it's not even hashed.
+
+34
+00:01:55,860 --> 00:02:05,178
+So if you have a password Etalyx that you use, do not type it in because- thank God the fucking screen was off because it is plain text password.
+
+35
+00:02:06,120 --> 00:02:09,575
+So do not write a password that you use for fucking anything.
+
+36
+00:02:10,880 --> 00:02:11,380
+Wow.
+
+37
+00:02:12,640 --> 00:02:15,387
+Good fucking thing because- Take a look at this.
+
+38
+00:02:20,760 --> 00:02:21,594
+Oh, this ain't an issue.
+
+39
+00:02:21,980 --> 00:02:22,480
+Oh, there.
+
+40
+00:02:22,580 --> 00:02:23,282
+What's my password?
+
+41
+00:02:26,530 --> 00:02:27,030
+Uh-huh.
+
+42
+00:02:27,250 --> 00:02:27,852
+I imagine.
+
+43
+00:02:33,990 --> 00:02:35,209
+Hide password.
+
+44
+00:02:35,290 --> 00:02:36,575
+Okay.
+
+45
+00:02:40,910 --> 00:02:42,806
+There's a hide pass- I'm too- I don't want to touch it.
+
+46
+00:02:43,210 --> 00:02:43,710
+Okay.
+
+47
+00:02:45,150 --> 00:02:47,977
+Why would you not have it be by default?
+
+48
+00:02:49,240 --> 00:02:51,366
+Why would there be a hide password checkbox?
+
+49
+00:02:52,930 --> 00:02:53,430
+What?
+
+50
+00:02:55,210 --> 00:02:56,400
+Who do I want to see that?
+
+51
+00:02:57,510 --> 00:02:58,010
+Okay.
+
+52
+00:02:59,130 --> 00:03:01,273
+I need to register.
+
+53
+00:03:20,490 --> 00:03:24,210
+Well, yeah guys what hey, well, where's the where is it?
+
+54
+00:03:24,290 --> 00:03:24,790
+Huh?
+
+55
+00:03:24,850 --> 00:03:25,805
+Where's my checkbox?
+
+56
+00:03:26,110 --> 00:03:27,972
+Jesus Christ Oh
+
+57
+00:03:45,770 --> 00:03:46,649
+It starts with one.
+
+58
+00:03:46,690 --> 00:03:48,987
+Did we lose Etalyx, by the way?
+
+59
+00:03:49,390 --> 00:03:50,370
+Etalyx?
+
+60
+00:03:50,390 --> 00:03:51,889
+I'm here, but I'm trying to sign up.
+
+61
+00:03:51,990 --> 00:03:53,409
+Yeah, we're both signing up.
+
+62
+00:03:53,450 --> 00:03:58,857
+Hopefully this works.
+
+63
+00:04:20,190 --> 00:04:20,690
+Okay.
+
+64
+00:04:21,330 --> 00:04:22,608
+So I'm registering right now.
+
+65
+00:04:22,790 --> 00:04:23,997
+Please don't, please tell me I don't.
+
+66
+00:04:26,410 --> 00:04:27,274
+Okay, I'm now registered.
+
+67
+00:04:28,740 --> 00:04:29,927
+Yeah, you have to activate your account.
+
+68
+00:04:32,340 --> 00:04:34,899
+It better be worth it.
+
+69
+00:04:35,100 --> 00:04:37,147
+Black screen with music right now.
+
+70
+00:04:41,260 --> 00:04:41,760
+What is that?
+
+71
+00:04:41,980 --> 00:04:43,304
+I made like a bunch of dumb accounts.
+
+72
+00:04:45,350 --> 00:04:46,674
+I'm currently waiting on a...
+
+73
+00:04:48,580 --> 00:04:50,586
+Wait, did you not get an email?
+
+74
+00:04:52,210 --> 00:04:53,280
+Is this game on Twitch?
+
+75
+00:04:54,290 --> 00:04:54,840
+I don't think so.
+
+76
+00:04:55,390 --> 00:04:55,710
+It is.
+
+77
+00:04:55,710 --> 00:04:56,243
+WolfQuest.
+
+78
+00:04:56,550 --> 00:04:57,050
+There it is.
+
+79
+00:05:02,060 --> 00:05:02,570
+Confirmation.
+
+80
+00:05:03,060 --> 00:05:03,560
+Register.
+
+81
+00:05:03,680 --> 00:05:04,576
+Thank you for registering.
+
+82
+00:05:04,820 --> 00:05:06,019
+Okay, your account's been activated.
+
+83
+00:05:06,080 --> 00:05:06,748
+You can now log in.
+
+84
+00:05:07,760 --> 00:05:10,082
+Okay, log in.
+
+85
+00:05:19,530 --> 00:05:20,095
+Alright, here we go.
+
+86
+00:05:21,990 --> 00:05:23,848
+Account info, achievements, friends.
+
+87
+00:05:24,010 --> 00:05:25,460
+Okay, what is your friend?
+
+88
+00:05:26,830 --> 00:05:27,728
+What's your name?
+
+89
+00:05:27,810 --> 00:05:31,150
+Hang on, it's activating right now.
+
+90
+00:05:31,210 --> 00:05:31,972
+Let me log in.
+
+91
+00:05:36,140 --> 00:05:37,454
+Messages, add friend.
+
+92
+00:05:38,060 --> 00:05:38,724
+We can create a pack.
+
+93
+00:05:41,620 --> 00:05:42,264
+I'll turn this audio down.
+
+94
+00:05:44,580 --> 00:05:45,678
+Audio overload.
+
+95
+00:05:45,780 --> 00:05:46,280
+Steam is back up.
+
+96
+00:05:46,500 --> 00:05:46,820
+It's too late.
+
+97
+00:05:46,820 --> 00:05:47,160
+It's too late.
+
+98
+00:05:47,160 --> 00:05:47,380
+Hold on.
+
+99
+00:05:47,380 --> 00:05:48,317
+I gotta change my title.
+
+100
+00:05:48,460 --> 00:05:52,265
+Just making the name Wolfpack.
+
+101
+00:06:18,190 --> 00:06:18,690
+What bird?
+
+102
+00:06:27,760 --> 00:06:29,830
+Okay, I see you now.
+
+103
+00:06:32,100 --> 00:06:35,408
+Oh, this game's already good.
+
+104
+00:06:36,150 --> 00:06:39,622
+Okay, are you, let's go to Ad Friend.
+
+105
+00:06:41,710 --> 00:06:42,531
+What's your name?
+
+106
+00:06:47,500 --> 00:06:48,374
+Did I scare the bird away?
+
+107
+00:06:48,780 --> 00:06:53,348
+Alright, what's your name on WolfQuest?
+
+108
+00:06:54,410 --> 00:06:55,233
+Are you here?
+
+109
+00:07:00,890 --> 00:07:02,237
+What's your name on WolfQuest, man?
+
+110
+00:07:04,910 --> 00:07:05,410
+WolfQuest.
+
+111
+00:07:05,650 --> 00:07:06,915
+Need your name on WolfQuest.
+
+112
+00:07:08,300 --> 00:07:09,293
+E-T-A-L.
+
+113
+00:07:09,840 --> 00:07:10,645
+E-T-A-L.
+
+114
+00:07:12,880 --> 00:07:16,518
+Everybody add me to your Wolfpack.
+
+115
+00:07:16,900 --> 00:07:17,808
+What?
+
+116
+00:07:19,260 --> 00:07:20,619
+E-T-A-L, add as a friend.
+
+117
+00:07:20,720 --> 00:07:21,811
+Yep.
+
+118
+00:07:22,740 --> 00:07:25,619
+If that player accepts, then we can be buddies, and then we can make a pact.
+
+119
+00:07:25,720 --> 00:07:26,980
+Mighty bike.
+
+120
+00:07:27,000 --> 00:07:28,015
+That's me, mighty bike.
+
+121
+00:07:28,340 --> 00:07:29,871
+Mm-hmm.
+
+122
+00:07:31,180 --> 00:07:31,680
+Are we friends?
+
+123
+00:07:32,400 --> 00:07:32,900
+We are.
+
+124
+00:07:33,060 --> 00:07:38,627
+You're on my friends list, so... You're at least parasocially my friend.
+
+125
+00:07:52,210 --> 00:07:55,294
+okay so let's now how do we play
+
+126
+00:08:21,970 --> 00:08:22,611
+Oh, yeah.
+
+127
+00:09:34,280 --> 00:09:34,780
+Okay.
+
+128
+00:09:37,580 --> 00:09:39,789
+So, uh, are you, uh, are we here?
+
+129
+00:09:42,460 --> 00:09:45,929
+Yeah, we're here.
+
+130
+00:09:46,350 --> 00:09:46,850
+Are you here?
+
+131
+00:09:46,990 --> 00:09:48,357
+Yeah, how do we play?
+
+132
+00:09:51,010 --> 00:09:51,510
+Multiplayer.
+
+133
+00:09:53,430 --> 00:09:55,507
+I swear to God, this shows my goddamn password.
+
+134
+00:09:55,910 --> 00:09:58,549
+We start a new game.
+
+135
+00:09:58,750 --> 00:09:59,854
+Public game, private game.
+
+136
+00:10:04,050 --> 00:10:04,701
+What do we do here?
+
+137
+00:10:05,270 --> 00:10:05,750
+I don't know.
+
+138
+00:10:05,750 --> 00:10:06,834
+I'm afraid of a public game.
+
+139
+00:10:10,850 --> 00:10:11,416
+Join game.
+
+140
+00:10:12,630 --> 00:10:17,096
+I'm trying to log into this new GeoCities account that I just got from my guild.
+
+141
+00:10:28,400 --> 00:10:29,332
+Is this servers?
+
+142
+00:10:29,920 --> 00:10:30,485
+How does this work?
+
+143
+00:10:32,260 --> 00:10:33,078
+Is that just a joint?
+
+144
+00:10:33,180 --> 00:10:34,118
+Alright, I'm gonna make my wolf.
+
+145
+00:10:34,200 --> 00:10:35,362
+This is really important.
+
+146
+00:10:46,660 --> 00:10:47,285
+Abilities?
+
+147
+00:10:49,340 --> 00:10:49,680
+Male.
+
+148
+00:10:49,680 --> 00:10:49,880
+What?
+
+149
+00:10:49,880 --> 00:10:50,416
+No, no, no.
+
+150
+00:10:50,560 --> 00:10:51,584
+Come on.
+
+151
+00:10:56,200 --> 00:10:56,975
+Canyon pack?
+
+152
+00:10:57,220 --> 00:10:58,397
+These are the same dog.
+
+153
+00:10:58,620 --> 00:11:01,470
+I mean, this one's a little different.
+
+154
+00:11:04,180 --> 00:11:06,113
+What's the difference between these two, besides the shade?
+
+155
+00:11:07,060 --> 00:11:08,265
+Life is rough, Peck.
+
+156
+00:11:09,670 --> 00:11:10,479
+And these are pigs!
+
+157
+00:11:11,550 --> 00:11:12,050
+That's a pig!
+
+158
+00:11:13,210 --> 00:11:15,215
+This one could be a dog, but the rest of these are pigs.
+
+159
+00:11:17,540 --> 00:11:19,064
+Okay, that's fine.
+
+160
+00:11:24,820 --> 00:11:27,679
+I'm already done.
+
+161
+00:11:27,780 --> 00:11:36,106
+No, we're doing our own game.
+
+162
+00:11:41,270 --> 00:11:42,264
+We're doing our own game.
+
+163
+00:11:42,690 --> 00:11:43,351
+Private game.
+
+164
+00:11:51,690 --> 00:11:53,089
+Game name and password required.
+
+165
+00:11:53,190 --> 00:11:56,256
+Okay, I'm gonna start a new game.
+
+166
+00:11:58,180 --> 00:11:58,867
+That's fine.
+
+167
+00:12:00,220 --> 00:12:00,720
+Selectable.
+
+168
+00:12:01,090 --> 00:12:01,590
+Mighty bite.
+
+169
+00:12:02,290 --> 00:12:04,328
+Hold on.
+
+170
+00:12:04,530 --> 00:12:08,303
+I gotta... Pack life?
+
+171
+00:12:10,350 --> 00:12:10,877
+Lost river.
+
+172
+00:12:11,810 --> 00:12:12,310
+Dusk.
+
+173
+00:12:13,290 --> 00:12:13,790
+Chat type.
+
+174
+00:12:14,870 --> 00:12:15,885
+Literally no text in chat.
+
+175
+00:12:16,190 --> 00:12:17,408
+Okay, pack raised pups.
+
+176
+00:12:17,550 --> 00:12:18,768
+So we're doing multiplayer, right?
+
+177
+00:12:18,890 --> 00:12:19,835
+Holy shit, huge money.
+
+178
+00:12:20,780 --> 00:12:21,696
+Yes, I believe.
+
+179
+00:12:21,920 --> 00:12:22,380
+Alright, hold on.
+
+180
+00:12:22,380 --> 00:12:23,351
+Let's just make sure we get this right.
+
+181
+00:12:24,220 --> 00:12:26,713
+I'm gonna like... I have to turn this game down.
+
+182
+00:12:28,120 --> 00:12:29,307
+I think I have to join you.
+
+183
+00:12:31,360 --> 00:12:32,539
+How do you make a character?
+
+184
+00:12:32,600 --> 00:12:35,855
+I can't believe I'm asking that question, but yes, how do you make a character?
+
+185
+00:12:36,920 --> 00:12:39,980
+You have to go to join multiplayer and then join game, and then you'll do it.
+
+186
+00:12:40,040 --> 00:12:42,775
+Give me one size at a time.
+
+187
+00:12:43,620 --> 00:12:44,999
+Sorry, I just cut you off.
+
+188
+00:12:45,060 --> 00:12:46,550
+I'm sorry about that, but hold on.
+
+189
+00:12:48,060 --> 00:12:49,259
+BasicFeral, thank you for the $100.
+
+190
+00:12:49,300 --> 00:12:51,351
+Thank you so much, dude.
+
+191
+00:12:52,980 --> 00:12:56,448
+GuildJokeBestJoke, are you going to be playing new WoW expansion?
+
+192
+00:12:57,510 --> 00:12:58,010
+I don't think so.
+
+193
+00:12:58,610 --> 00:13:01,978
+I feel like I'm so removed from the game at this point that I couldn't get back into it.
+
+194
+00:13:02,780 --> 00:13:03,830
+But it looks interesting.
+
+195
+00:13:04,800 --> 00:13:07,498
+They got rid of artifact weapons, but I don't know how the hell they're going to deal with that.
+
+196
+00:13:07,780 --> 00:13:08,568
+But that's interesting.
+
+197
+00:13:09,700 --> 00:13:12,300
+But thank you, BasicFeral, so much for the 100 bucks, dude.
+
+198
+00:13:12,340 --> 00:13:14,140
+I much appreciate that, dude.
+
+199
+00:13:14,180 --> 00:13:17,432
+I know I said dude like four times, but you get the idea.
+
+200
+00:13:19,440 --> 00:13:21,338
+Alright, so let me see.
+
+201
+00:13:21,500 --> 00:13:22,163
+If I go here...
+
+202
+00:13:26,020 --> 00:13:27,069
+Yeah, I can give you a password.
+
+203
+00:13:27,170 --> 00:13:30,600
+Can you hear me?
+
+204
+00:13:33,890 --> 00:13:35,441
+Can you hear me?
+
+205
+00:13:36,690 --> 00:13:37,190
+Can you hear me now?
+
+206
+00:13:37,780 --> 00:13:38,320
+Can you hear me now?
+
+207
+00:13:38,320 --> 00:13:45,920
+Okay, I want it to be pack life or what do you think?
+
+208
+00:13:46,020 --> 00:13:47,392
+Pack life or raise pups?
+
+209
+00:13:48,220 --> 00:13:49,088
+I'm gonna say raise pups.
+
+210
+00:13:49,290 --> 00:13:50,211
+That sounds like more interesting.
+
+211
+00:13:57,360 --> 00:13:59,456
+I mean, I did deafen him, but he should not be deafened anymore.
+
+212
+00:13:59,940 --> 00:14:01,819
+No, he deafened me this time.
+
+213
+00:14:01,880 --> 00:14:08,918
+Yeah, you gotta make the pups first.
+
+214
+00:14:09,700 --> 00:14:11,687
+Alright, I'm gonna give him the game name and password.
+
+215
+00:14:15,400 --> 00:14:17,903
+Just give us a second while we do it.
+
+216
+00:14:31,120 --> 00:14:32,332
+Alright.
+
+217
+00:14:33,080 --> 00:14:33,848
+Filtered name.
+
+218
+00:14:34,940 --> 00:14:35,440
+How?
+
+219
+00:14:37,120 --> 00:14:37,782
+That just gave me... Hold on.
+
+220
+00:14:45,680 --> 00:14:50,535
+Okay, so... Apparently that's a name I can't use.
+
+221
+00:14:51,960 --> 00:14:52,585
+Filtered name.
+
+222
+00:14:54,380 --> 00:14:54,880
+Why?
+
+223
+00:14:56,330 --> 00:14:56,920
+What's your name again?
+
+224
+00:14:57,550 --> 00:15:01,475
+I'm trying to make a game name, a private game, and all these things I'm writing are banned.
+
+225
+00:15:04,920 --> 00:15:05,420
+Huh.
+
+226
+00:15:05,440 --> 00:15:07,210
+Okay, if this is filtered, then I don't understand.
+
+227
+00:15:08,860 --> 00:15:09,502
+Huh.
+
+228
+00:15:15,680 --> 00:15:16,655
+Alright, let's see this.
+
+229
+00:15:16,980 --> 00:15:19,367
+Okay, apparently Having Fun is a filtered name.
+
+230
+00:15:20,530 --> 00:15:22,018
+The name of the game is Having Fun.
+
+231
+00:15:24,430 --> 00:15:27,410
+Are you sure you're not doing like an illegal space or character or something like that?
+
+232
+00:15:27,430 --> 00:15:27,930
+Just watch.
+
+233
+00:15:29,290 --> 00:15:30,837
+I can't, but I'll take your word for it.
+
+234
+00:15:33,950 --> 00:15:34,592
+Is it space?
+
+235
+00:15:39,170 --> 00:15:42,509
+These little tie with the... Alright, I got a game.
+
+236
+00:15:42,610 --> 00:15:43,050
+I got a game.
+
+237
+00:15:43,050 --> 00:15:43,490
+I got a game.
+
+238
+00:15:43,490 --> 00:15:43,990
+I got a game.
+
+239
+00:15:44,430 --> 00:15:44,930
+I got a game.
+
+240
+00:15:46,030 --> 00:15:46,808
+That's what I like to hear.
+
+241
+00:15:46,890 --> 00:15:47,390
+Check the box.
+
+242
+00:15:47,910 --> 00:15:48,511
+No spaces.
+
+243
+00:15:53,480 --> 00:16:15,576
+wait I gotta make my wolf first space is illegal but that's because hold on a second did you we saw game names that had spaces back in the server list what alright the password I'm just going to mute and say it to you so hold on how do we do this I'm just going to type it in Discord
+
+244
+00:16:20,460 --> 00:16:20,960
+Okay.
+
+245
+00:16:21,020 --> 00:16:22,447
+The password, I just typed it to you in Discord.
+
+246
+00:16:23,090 --> 00:16:23,590
+There it is.
+
+247
+00:16:24,510 --> 00:16:25,425
+Name of the game, you'll see it.
+
+248
+00:16:25,710 --> 00:16:27,918
+Don't worry.
+
+249
+00:16:31,370 --> 00:16:32,604
+Please wait while the game loads.
+
+250
+00:16:33,130 --> 00:16:33,814
+Thank God.
+
+251
+00:16:36,470 --> 00:16:37,680
+Survival of the fittest.
+
+252
+00:16:38,810 --> 00:16:39,130
+Wait.
+
+253
+00:16:39,130 --> 00:16:39,630
+Whoops.
+
+254
+00:16:41,210 --> 00:16:42,285
+Initializing the server.
+
+255
+00:16:42,650 --> 00:16:44,314
+Holy fuck, this is a lot of information.
+
+256
+00:16:47,060 --> 00:16:47,480
+Hello.
+
+257
+00:16:47,480 --> 00:16:47,980
+Oh, what?
+
+258
+00:16:49,040 --> 00:16:49,540
+Look for a den...
+
+259
+00:16:51,550 --> 00:16:53,309
+Oh god, hold on, I got big money here.
+
+260
+00:16:53,370 --> 00:16:58,566
+Alright, uh, yeah, it's having fun, and I gave you the password in Discord.
+
+261
+00:16:59,950 --> 00:17:01,183
+Okay, I'm gonna make my wolf.
+
+262
+00:17:01,810 --> 00:17:05,156
+Yeah, make your wolf, and I got to say hello to somebody.
+
+263
+00:17:07,580 --> 00:17:08,080
+Hey!
+
+264
+00:17:09,320 --> 00:17:13,420
+Thank you so much, MostlyLost, for the $100, $200 donations here in the room.
+
+265
+00:17:13,440 --> 00:17:13,982
+Thanks a lot, man.
+
+266
+00:17:16,410 --> 00:17:21,378
+Hey, Jeremy, I'm about to be going to Europe for six weeks, so I won't be able to catch many streams.
+
+267
+00:17:22,480 --> 00:17:26,336
+Hopefully this should cover all the stupid $100 bit jokes I would have done in that time.
+
+268
+00:17:27,240 --> 00:17:27,796
+Love you, Jeremy.
+
+269
+00:17:27,920 --> 00:17:30,438
+You're a great presence in all of our lives, so keep doing what you do.
+
+270
+00:17:30,680 --> 00:17:33,532
+Also, what's all this I hear about Dean with a V?
+
+271
+00:17:35,300 --> 00:17:39,735
+You know, thank you so much, but $100, usually I read the whole thing, but not this time.
+
+272
+00:17:41,140 --> 00:17:41,849
+Thank you so much, man.
+
+273
+00:17:42,640 --> 00:17:43,784
+Have a good trip to Europe.
+
+274
+00:17:47,840 --> 00:17:48,992
+What are you doing out there?
+
+275
+00:17:49,700 --> 00:17:50,650
+Just kind of going out there?
+
+276
+00:17:51,600 --> 00:17:52,422
+For a specific reason?
+
+277
+00:17:54,950 --> 00:17:55,616
+Thank you so much, dude.
+
+278
+00:17:57,030 --> 00:17:58,901
+I just need to make sure that he can get in here.
+
+279
+00:18:00,370 --> 00:18:01,236
+I'm also going to go like this.
+
+280
+00:18:03,430 --> 00:18:05,815
+Do I have a random shitty image here?
+
+281
+00:18:07,960 --> 00:18:11,696
+I feel like this is one of those games that doesn't give a shit about privacy.
+
+282
+00:18:12,600 --> 00:18:13,839
+I'm going to do this.
+
+283
+00:18:13,920 --> 00:18:15,264
+We're going to put Boshi down here.
+
+284
+00:18:17,030 --> 00:18:17,741
+No, let's just put here.
+
+285
+00:18:18,370 --> 00:18:19,709
+This is my webcam for tonight.
+
+286
+00:18:19,770 --> 00:18:20,270
+Okay.
+
+287
+00:18:30,980 --> 00:18:33,090
+I just want to make sure.
+
+288
+00:18:35,300 --> 00:18:36,054
+So here's the wolf.
+
+289
+00:18:36,360 --> 00:18:37,010
+Express yourself.
+
+290
+00:18:37,720 --> 00:18:41,579
+Press E to open the emotes panel where you can express yourself through accurate wolf behaviors.
+
+291
+00:18:41,840 --> 00:18:42,340
+Are you here?
+
+292
+00:18:43,840 --> 00:18:44,576
+Yeah, I'm almost done.
+
+293
+00:18:44,780 --> 00:18:45,280
+Okay.
+
+294
+00:18:45,700 --> 00:18:46,677
+So, let's see.
+
+295
+00:18:46,840 --> 00:18:47,340
+How do we do it?
+
+296
+00:18:50,870 --> 00:18:51,965
+No, here are your new emotes, guys.
+
+297
+00:18:52,350 --> 00:18:53,347
+You got this game for free.
+
+298
+00:18:53,510 --> 00:18:53,970
+No?
+
+299
+00:18:53,970 --> 00:18:54,497
+Nobody bought it.
+
+300
+00:18:55,430 --> 00:18:56,269
+Smile at each other?
+
+301
+00:18:56,330 --> 00:19:00,169
+Okay.
+
+302
+00:19:00,270 --> 00:19:01,231
+I thought this was...
+
+303
+00:19:13,370 --> 00:19:14,071
+This is bad.
+
+304
+00:19:18,540 --> 00:19:20,019
+I'm so ugly in this picture.
+
+305
+00:19:20,060 --> 00:19:24,680
+I want to let the record show that I think this is a great idea.
+
+306
+00:19:24,740 --> 00:19:25,240
+Let's do it.
+
+307
+00:19:26,060 --> 00:19:26,947
+Well, we haven't even started.
+
+308
+00:19:28,440 --> 00:19:30,653
+Look, it's not our fault that Steam went down for like 25 minutes.
+
+309
+00:19:31,840 --> 00:19:32,660
+Uh-oh.
+
+310
+00:19:32,660 --> 00:19:33,388
+Uh-oh.
+
+311
+00:19:34,420 --> 00:19:34,920
+Hold on.
+
+312
+00:19:35,540 --> 00:19:37,356
+Antivirus wants to have a word with this game.
+
+313
+00:19:37,780 --> 00:19:38,020
+Really?
+
+314
+00:19:38,020 --> 00:19:38,674
+Well, it's on Steam.
+
+315
+00:19:38,940 --> 00:19:40,743
+They don't put anything illegal on here, do they?
+
+316
+00:19:44,410 --> 00:19:45,397
+No, I have to give it permission.
+
+317
+00:19:45,820 --> 00:19:47,030
+Ugly in every picture.
+
+318
+00:19:48,300 --> 00:19:51,120
+I need to wait for you, because we need to, like, fight stuff.
+
+319
+00:19:51,120 --> 00:19:51,731
+Yeah, well, okay.
+
+320
+00:19:52,220 --> 00:19:52,720
+Hold on.
+
+321
+00:19:52,740 --> 00:19:53,000
+Is that you?
+
+322
+00:19:53,000 --> 00:19:53,828
+I'm going to put it in the info now.
+
+323
+00:19:55,040 --> 00:19:55,540
+No, I'm not in.
+
+324
+00:19:55,620 --> 00:19:56,252
+Did somebody hack it?
+
+325
+00:19:56,700 --> 00:19:57,336
+Alright.
+
+326
+00:19:57,480 --> 00:20:00,575
+Cover the left bottom portion of your screen with an image of anything.
+
+327
+00:20:01,660 --> 00:20:02,160
+Okay.
+
+328
+00:20:02,410 --> 00:20:05,130
+I'm, like, scared that it's going to be like, oh, yeah, come on down to 106.
+
+329
+00:20:05,190 --> 00:20:06,575
+How do you do that without switching?
+
+330
+00:20:10,410 --> 00:20:11,120
+Is there a password?
+
+331
+00:20:11,870 --> 00:20:12,997
+Yeah, I put it in the Discord.
+
+332
+00:20:15,110 --> 00:20:16,101
+Uh, you only wrote one thing.
+
+333
+00:20:16,910 --> 00:20:17,618
+Yeah, that's the password.
+
+334
+00:20:18,790 --> 00:20:20,406
+Oh, well, I have to know the game name, too.
+
+335
+00:20:20,810 --> 00:20:22,717
+The game name is No Spaces Having Fun.
+
+336
+00:20:26,010 --> 00:20:27,643
+Well, does it say the password on screen?
+
+337
+00:20:28,610 --> 00:20:29,361
+Um, maybe.
+
+338
+00:20:30,010 --> 00:20:30,470
+Just be careful.
+
+339
+00:20:30,470 --> 00:20:31,140
+So what are we covering?
+
+340
+00:20:31,750 --> 00:20:38,766
+Well, it says, like, it's gonna say, like, the server info in the bottom left portion of the screen, and I don't want it to say my, like, home address.
+
+341
+00:20:40,490 --> 00:20:40,990
+Uh...
+
+342
+00:20:42,750 --> 00:20:45,507
+Why am I... I'm just full... Does it take a while to load in?
+
+343
+00:20:46,090 --> 00:20:46,590
+No.
+
+344
+00:20:46,850 --> 00:20:48,644
+Just do like a full screen image of your face.
+
+345
+00:20:49,430 --> 00:20:51,399
+For like a minute while you make sure it doesn't say anything.
+
+346
+00:20:54,030 --> 00:20:54,916
+Well, because I see snow.
+
+347
+00:20:55,620 --> 00:20:56,366
+Connection failure.
+
+348
+00:20:57,980 --> 00:20:58,627
+Connection failure.
+
+349
+00:20:59,880 --> 00:21:03,714
+I'm going to try restarting the game because I had to do that like... Maybe like a firewall thing.
+
+350
+00:21:05,220 --> 00:21:06,295
+Or Steam could be down.
+
+351
+00:21:06,660 --> 00:21:07,564
+Is there a dragon in this game?
+
+352
+00:21:09,230 --> 00:21:09,730
+A dragon!
+
+353
+00:21:09,730 --> 00:21:10,440
+Look at this dragon up here.
+
+354
+00:21:11,130 --> 00:21:12,431
+It's a curled up dragon sleeping.
+
+355
+00:21:23,720 --> 00:21:24,220
+I won.
+
+356
+00:21:29,810 --> 00:21:30,701
+It's a private game.
+
+357
+00:21:31,450 --> 00:21:33,869
+Yep, private game, having fun, no spaces, no capitals.
+
+358
+00:21:33,970 --> 00:21:35,256
+It didn't save my wolf!
+
+359
+00:21:35,960 --> 00:21:36,460
+It's alright.
+
+360
+00:21:38,080 --> 00:21:39,591
+Well, I completed one of the achievements.
+
+361
+00:21:40,840 --> 00:21:42,919
+See, look on the little compass up there.
+
+362
+00:21:43,020 --> 00:21:43,923
+That's definitely a Hydra.
+
+363
+00:21:46,550 --> 00:21:48,135
+Let's go find the Hydra while we wait for Talos.
+
+364
+00:21:52,530 --> 00:21:53,709
+That just scared the shit out of me.
+
+365
+00:21:53,790 --> 00:21:55,109
+I thought that was a giant monster.
+
+366
+00:21:55,190 --> 00:21:56,825
+It was my reflection in the water.
+
+367
+00:21:57,410 --> 00:21:57,910
+Game name.
+
+368
+00:21:58,430 --> 00:21:58,930
+Haven.
+
+369
+00:21:59,610 --> 00:22:00,640
+H-A-V-I-N-G.
+
+370
+00:22:01,650 --> 00:22:01,830
+F-U-N.
+
+371
+00:22:01,830 --> 00:22:02,030
+Fun.
+
+372
+00:22:02,030 --> 00:22:07,610
+Okay, and then... Password is that password that I put in the Discord.
+
+373
+00:22:07,690 --> 00:22:09,179
+Okay.
+
+374
+00:22:10,870 --> 00:22:13,119
+Weird that you decided to choose emojis for your password.
+
+375
+00:22:13,240 --> 00:22:17,398
+This is great.
+
+376
+00:22:17,940 --> 00:22:19,195
+Makes things more complicated.
+
+377
+00:22:19,580 --> 00:22:21,324
+Like a Unity engine detected.
+
+378
+00:22:23,770 --> 00:22:24,301
+Wait, I'm in.
+
+379
+00:22:24,770 --> 00:22:25,422
+Alright.
+
+380
+00:22:25,870 --> 00:22:26,781
+What the hell is this?
+
+381
+00:22:27,470 --> 00:22:29,541
+Oh, there's 80 game controls.
+
+382
+00:22:31,310 --> 00:22:32,869
+What do you mean, cover the bottom left?
+
+383
+00:22:32,970 --> 00:22:33,779
+That's chat box.
+
+384
+00:22:34,770 --> 00:22:37,405
+Yeah, but, okay, it just gave me your personal email in there.
+
+385
+00:22:38,230 --> 00:22:38,550
+Really?
+
+386
+00:22:38,550 --> 00:22:39,801
+Whatever you used for an email.
+
+387
+00:22:40,810 --> 00:22:41,520
+What's your name?
+
+388
+00:22:42,190 --> 00:22:43,088
+Oh, no, that's just your name.
+
+389
+00:22:43,210 --> 00:22:43,710
+Okay, we're good.
+
+390
+00:22:43,710 --> 00:22:45,339
+That's just your name and your login name.
+
+391
+00:22:47,190 --> 00:22:52,606
+Okay, for a second, I thought you had your own email, like footpad at Etalyx.com.
+
+392
+00:22:54,130 --> 00:22:54,630
+No.
+
+393
+00:22:54,930 --> 00:22:57,136
+I thought that was like your... Okay, here you are.
+
+394
+00:23:01,970 --> 00:23:02,632
+So, I'm coming up to you.
+
+395
+00:23:07,370 --> 00:23:07,610
+Oh, boy.
+
+396
+00:23:07,610 --> 00:23:08,313
+We have to hunt together.
+
+397
+00:23:10,080 --> 00:23:12,516
+This is... Oh, dear.
+
+398
+00:23:13,080 --> 00:23:19,515
+For some reason, you understand... I want to make sure that we have... Actual virus game.
+
+399
+00:23:21,720 --> 00:23:22,689
+People need to understand something.
+
+400
+00:23:23,780 --> 00:23:24,873
+Uh-huh.
+
+401
+00:23:25,460 --> 00:23:31,977
+When I clicked that image to delete my facecam, that fake, shitty, dumb face, OBS crashed.
+
+402
+00:23:32,980 --> 00:23:35,030
+So I didn't turn this back on.
+
+403
+00:23:35,110 --> 00:23:36,388
+I didn't put that image back on the screen.
+
+404
+00:23:36,510 --> 00:23:37,172
+It's just back on here.
+
+405
+00:23:42,530 --> 00:23:42,750
+Okay.
+
+406
+00:23:42,750 --> 00:23:43,536
+For the love of God.
+
+407
+00:23:45,410 --> 00:23:46,550
+I'm not sure what you're trying to tell me.
+
+408
+00:23:46,570 --> 00:23:48,853
+I need to make this tiny because it's going to take over the whole screen.
+
+409
+00:23:53,180 --> 00:23:53,680
+Alright.
+
+410
+00:23:53,820 --> 00:23:55,117
+Glad I found that button first.
+
+411
+00:23:55,320 --> 00:23:56,719
+I can't, like, click that off.
+
+412
+00:23:56,800 --> 00:23:57,598
+How do you do that?
+
+413
+00:23:57,680 --> 00:24:01,789
+I want to do that.
+
+414
+00:24:02,010 --> 00:24:02,946
+No, it's me.
+
+415
+00:24:03,150 --> 00:24:03,819
+I'm the one that howls.
+
+416
+00:24:04,570 --> 00:24:05,562
+Can I, like, bite you on the neck?
+
+417
+00:24:06,230 --> 00:24:07,549
+Are you playing with a controller or with a keyboard?
+
+418
+00:24:07,650 --> 00:24:08,150
+Oh, there it is.
+
+419
+00:24:09,260 --> 00:24:14,479
+We have to do it at the same time.
+
+420
+00:24:14,900 --> 00:24:15,697
+Wait, wait, wait, wait, wait.
+
+421
+00:24:15,860 --> 00:24:16,360
+Time it, really?
+
+422
+00:24:17,080 --> 00:24:22,579
+No, because if you're with the wolves, you have to... You have to howl first, then I howl later when I hear you.
+
+423
+00:24:22,940 --> 00:24:26,376
+You know, Sam, when Sam puts the ladder in, I've made this reference before.
+
+424
+00:24:27,200 --> 00:24:28,570
+But that's from Cleverser Explains It All.
+
+425
+00:24:30,060 --> 00:24:30,560
+Okay, you ready?
+
+426
+00:24:32,750 --> 00:24:34,922
+One, two, three.
+
+427
+00:24:36,350 --> 00:24:36,850
+Woo!
+
+428
+00:24:43,110 --> 00:24:43,610
+Good game.
+
+429
+00:24:44,530 --> 00:24:46,069
+I'm rating it two thumbs up on Steam.
+
+430
+00:24:46,150 --> 00:24:49,257
+Come on, what if I bow?
+
+431
+00:24:55,210 --> 00:24:56,563
+Okay, slow down there, killer.
+
+432
+00:24:57,230 --> 00:24:57,895
+Okay.
+
+433
+00:24:59,990 --> 00:25:01,150
+Hey, let me get you an achievement.
+
+434
+00:25:01,170 --> 00:25:01,670
+Come with me.
+
+435
+00:25:03,040 --> 00:25:03,611
+Come with me.
+
+436
+00:25:04,080 --> 00:25:04,580
+Come with me.
+
+437
+00:25:06,640 --> 00:25:07,672
+Look, there's a dinosaur over here.
+
+438
+00:25:08,340 --> 00:25:09,513
+That's actually a dinosaur.
+
+439
+00:25:10,160 --> 00:25:10,660
+No, it's not.
+
+440
+00:25:11,680 --> 00:25:12,180
+What is that?
+
+441
+00:25:16,630 --> 00:25:17,339
+Oh, it's a carcass.
+
+442
+00:25:18,210 --> 00:25:18,710
+What is this?
+
+443
+00:25:19,570 --> 00:25:20,310
+What animal is this?
+
+444
+00:25:20,310 --> 00:25:21,165
+Let me just have some of that.
+
+445
+00:25:21,470 --> 00:25:21,970
+How do you eat?
+
+446
+00:25:23,830 --> 00:25:24,884
+Are you playing with what?
+
+447
+00:25:25,390 --> 00:25:26,018
+A keyboard.
+
+448
+00:25:26,890 --> 00:25:28,349
+I'm playing with the Xbox controller.
+
+449
+00:25:28,450 --> 00:25:28,930
+Are you?
+
+450
+00:25:28,930 --> 00:25:29,430
+You can do that?
+
+451
+00:25:29,510 --> 00:25:30,268
+Oh, that's much better.
+
+452
+00:25:30,370 --> 00:25:30,937
+Okay, how do you do that?
+
+453
+00:25:31,890 --> 00:25:35,616
+Uh, A. Make sure you get your dinner, Mighty Bite.
+
+454
+00:25:37,940 --> 00:25:39,643
+That elk carcass is almost gone.
+
+455
+00:25:44,390 --> 00:25:44,890
+Alright, come with me.
+
+456
+00:25:44,970 --> 00:25:45,848
+Let's go over here.
+
+457
+00:25:45,950 --> 00:25:47,299
+We have to find something to hunt.
+
+458
+00:25:48,910 --> 00:25:49,908
+I'm in Smell-O-Vision?
+
+459
+00:25:49,990 --> 00:25:51,236
+Alright.
+
+460
+00:25:52,200 --> 00:25:53,271
+That PlayStation 2 game.
+
+461
+00:25:54,180 --> 00:25:55,059
+This is the same game.
+
+462
+00:25:55,120 --> 00:25:56,098
+The guy loves that game.
+
+463
+00:25:56,200 --> 00:25:56,660
+Hang on.
+
+464
+00:25:56,660 --> 00:25:58,517
+I'm smelling you.
+
+465
+00:25:58,860 --> 00:26:00,713
+You have yellow smell puffs.
+
+466
+00:26:01,660 --> 00:26:02,160
+Yeah, you do too.
+
+467
+00:26:02,240 --> 00:26:03,628
+Some corn puffs.
+
+468
+00:26:04,010 --> 00:26:05,348
+You're leaving them behind you as you go.
+
+469
+00:26:05,510 --> 00:26:07,326
+Stop crop dusting me.
+
+470
+00:26:07,750 --> 00:26:10,175
+Alright, we need to find an animal to hunt.
+
+471
+00:26:13,000 --> 00:26:14,224
+I'm hunting you.
+
+472
+00:26:16,170 --> 00:26:16,810
+Kill or be killed.
+
+473
+00:26:16,810 --> 00:26:17,464
+Is there a sprint?
+
+474
+00:26:17,750 --> 00:26:18,210
+There we go.
+
+475
+00:26:18,210 --> 00:26:19,399
+I left a stick.
+
+476
+00:26:20,750 --> 00:26:24,181
+Is it just me or is it really dizzying to play this with a thumbstick, actually?
+
+477
+00:26:27,250 --> 00:26:27,750
+Hey, Sam.
+
+478
+00:26:31,180 --> 00:26:32,600
+Are you behind me?
+
+479
+00:26:32,600 --> 00:26:33,348
+Yeah.
+
+480
+00:26:34,380 --> 00:26:35,077
+How are your stats?
+
+481
+00:26:35,180 --> 00:26:36,206
+You know, I went with speed.
+
+482
+00:26:38,360 --> 00:26:39,331
+There are stats in this game?
+
+483
+00:26:40,120 --> 00:26:40,799
+There are stats.
+
+484
+00:26:40,840 --> 00:26:43,184
+There's speed, there's strength, and there's stamina.
+
+485
+00:26:46,410 --> 00:26:48,789
+You can also change your camera by clicking the right thumbstick.
+
+486
+00:26:48,870 --> 00:26:49,310
+Alright.
+
+487
+00:26:49,310 --> 00:26:49,887
+Don't go in the water.
+
+488
+00:26:49,990 --> 00:26:52,030
+It's going to make you throw up.
+
+489
+00:26:52,050 --> 00:26:53,027
+FOV makes me vomit.
+
+490
+00:26:53,170 --> 00:26:53,670
+How's that?
+
+491
+00:26:53,990 --> 00:26:58,684
+Now we're just... If you zoom all the way out by tilting thumbstick down, you could just play World of Warcraft.
+
+492
+00:27:00,830 --> 00:27:02,535
+God, I wish we were playing Overcooked still.
+
+493
+00:27:07,150 --> 00:27:08,266
+Is Steam actually back up?
+
+494
+00:27:08,530 --> 00:27:10,453
+Was that a joke or is it for real?
+
+495
+00:27:15,720 --> 00:27:16,220
+I don't know.
+
+496
+00:27:16,460 --> 00:27:17,793
+I think it was legitimately down.
+
+497
+00:27:18,580 --> 00:27:23,017
+Again, we're supposed to be finding a den to make our home in.
+
+498
+00:27:23,740 --> 00:27:24,574
+So we have to find a den.
+
+499
+00:27:24,900 --> 00:27:27,269
+So we can go either northeast, southeast.
+
+500
+00:27:30,020 --> 00:27:31,223
+Those are the two closest dens.
+
+501
+00:27:34,090 --> 00:27:37,410
+Which one would you like to go to in this worldwide simulator?
+
+502
+00:27:37,470 --> 00:27:38,889
+This is the biggest overworld.
+
+503
+00:27:38,950 --> 00:27:40,173
+Let's just go northeast.
+
+504
+00:27:42,920 --> 00:27:43,611
+Is there a jump button?
+
+505
+00:27:44,200 --> 00:27:44,760
+I don't think there is.
+
+506
+00:27:44,760 --> 00:27:48,931
+There's a den up here.
+
+507
+00:27:52,020 --> 00:27:52,890
+Why are you faster than me?
+
+508
+00:27:53,700 --> 00:27:55,276
+Because I put all my points in speed.
+
+509
+00:27:55,700 --> 00:27:56,527
+What the fuck?
+
+510
+00:27:58,240 --> 00:28:02,728
+I put like 80% points in speed, but I have no stamina and I'm weak.
+
+511
+00:28:04,050 --> 00:28:05,759
+go back to the last game, not next.
+
+512
+00:28:07,830 --> 00:28:08,568
+Wolves don't jump?
+
+513
+00:28:08,650 --> 00:28:09,150
+Yeah, they do.
+
+514
+00:28:11,790 --> 00:28:12,879
+Let's at least just go to the den.
+
+515
+00:28:14,130 --> 00:28:15,840
+We have to get our... How much was this game?
+
+516
+00:28:17,550 --> 00:28:20,260
+Probably more than we want to admit publicly.
+
+517
+00:28:20,340 --> 00:28:20,840
+More than $10.
+
+518
+00:28:22,540 --> 00:28:23,556
+There is a den nearby.
+
+519
+00:28:23,800 --> 00:28:25,634
+You can choose to make it your home.
+
+520
+00:28:26,400 --> 00:28:27,834
+Where you will raise your pups.
+
+521
+00:28:28,460 --> 00:28:28,960
+Sure.
+
+522
+00:28:29,640 --> 00:28:30,282
+So, where is it?
+
+523
+00:28:32,290 --> 00:28:33,399
+It's around here somewhere.
+
+524
+00:28:33,560 --> 00:28:34,146
+We have to find it.
+
+525
+00:28:35,640 --> 00:28:38,638
+Yeah, it's probably around this hill, this mountain.
+
+526
+00:28:38,920 --> 00:28:39,828
+Can we go up that mountain?
+
+527
+00:28:41,300 --> 00:28:42,384
+Do you think you can walk up the whole thing?
+
+528
+00:28:44,390 --> 00:28:45,540
+Oh, you see that mountain over there?
+
+529
+00:28:46,670 --> 00:28:47,221
+You can go there.
+
+530
+00:28:47,650 --> 00:28:48,150
+Can you, though?
+
+531
+00:28:48,350 --> 00:28:49,248
+Forget about that joke.
+
+532
+00:28:49,330 --> 00:28:49,948
+I mean, is it real?
+
+533
+00:28:50,030 --> 00:28:54,102
+Is that a den?
+
+534
+00:28:56,730 --> 00:28:58,709
+It's this pile of rocks right here.
+
+535
+00:28:58,770 --> 00:28:59,962
+Alright, make this my den.
+
+536
+00:29:00,830 --> 00:29:04,970
+This den is some distance from the elk grounds and the nearest wolf pack.
+
+537
+00:29:05,050 --> 00:29:07,377
+Alright, so can you make that your den?
+
+538
+00:29:08,360 --> 00:29:08,860
+Yeah.
+
+539
+00:29:09,180 --> 00:29:10,086
+So now this is our den.
+
+540
+00:29:12,060 --> 00:29:12,560
+Now what?
+
+541
+00:29:13,640 --> 00:29:14,360
+Mission complete.
+
+542
+00:29:14,360 --> 00:29:15,512
+Game over.
+
+543
+00:29:16,320 --> 00:29:16,820
+Save your game.
+
+544
+00:29:17,140 --> 00:29:17,970
+Mark your territory.
+
+545
+00:29:18,780 --> 00:29:19,334
+I do that already.
+
+546
+00:29:19,560 --> 00:29:20,558
+Mark your territory.
+
+547
+00:29:20,660 --> 00:29:23,804
+Press P on the keyboard.
+
+548
+00:29:28,010 --> 00:29:28,511
+Of course it's pee.
+
+549
+00:29:35,420 --> 00:29:36,424
+Until the meter is filled.
+
+550
+00:29:39,940 --> 00:29:42,106
+Your pups at risk?
+
+551
+00:29:43,450 --> 00:29:43,950
+What?
+
+552
+00:29:45,490 --> 00:29:46,307
+Our puppies are at risk?
+
+553
+00:29:46,470 --> 00:29:46,690
+Why?
+
+554
+00:29:46,690 --> 00:29:47,190
+There we go.
+
+555
+00:29:47,290 --> 00:29:47,590
+Hang on.
+
+556
+00:29:47,590 --> 00:29:48,050
+Stand still.
+
+557
+00:29:48,050 --> 00:29:50,605
+I got it.
+
+558
+00:29:51,350 --> 00:29:52,036
+I did that to you twice.
+
+559
+00:29:53,650 --> 00:29:55,881
+You have twice as much pee as you than I do on you.
+
+560
+00:29:57,850 --> 00:29:58,518
+So now what do we do?
+
+561
+00:29:59,630 --> 00:30:00,130
+Over here?
+
+562
+00:30:03,050 --> 00:30:04,758
+Making sure nobody gets close to my home.
+
+563
+00:30:05,320 --> 00:30:06,379
+Do we eat grass or something?
+
+564
+00:30:06,440 --> 00:30:08,294
+Why is there an indicator here?
+
+565
+00:30:09,140 --> 00:30:09,967
+What's the yellow indicator for?
+
+566
+00:30:11,380 --> 00:30:12,694
+No predators to get into my house.
+
+567
+00:30:13,240 --> 00:30:14,119
+Yellow indicators?
+
+568
+00:30:14,180 --> 00:30:15,674
+That's probably our territory.
+
+569
+00:30:16,320 --> 00:30:17,544
+Or where we're supposed to hunt in.
+
+570
+00:30:22,700 --> 00:30:23,438
+Just pee everywhere.
+
+571
+00:30:23,500 --> 00:30:24,699
+I'm getting plus ones for peeing.
+
+572
+00:30:24,780 --> 00:30:27,245
+I like this kind of gamification of just bodily function.
+
+573
+00:30:29,630 --> 00:30:30,678
+Should I smell out something?
+
+574
+00:30:32,110 --> 00:30:32,610
+No sense.
+
+575
+00:30:34,230 --> 00:30:35,329
+I can smell you, apparently.
+
+576
+00:30:35,390 --> 00:30:38,862
+I mean, we are the only two wolves in the game.
+
+577
+00:30:41,210 --> 00:30:44,060
+We should have made this public, and then we'd have a hundred wolves in here.
+
+578
+00:30:44,160 --> 00:30:44,877
+We'd make... You know what?
+
+579
+00:30:45,000 --> 00:30:45,711
+Copy, sweet self.
+
+580
+00:30:46,320 --> 00:30:46,976
+Don't you understand?
+
+581
+00:30:47,140 --> 00:30:49,780
+Only, like, five people... Look, I need people to use my referral code.
+
+582
+00:30:49,780 --> 00:30:51,065
+Alright.
+
+583
+00:30:55,200 --> 00:30:57,537
+We're going to run this way until we run into an invisible wall.
+
+584
+00:30:57,960 --> 00:30:58,460
+You ready?
+
+585
+00:31:00,210 --> 00:31:00,710
+Let's go.
+
+586
+00:31:01,130 --> 00:31:01,881
+Ooh, prowl.
+
+587
+00:31:02,450 --> 00:31:03,209
+Hydrate, hydrate.
+
+588
+00:31:03,250 --> 00:31:03,750
+I'm fine.
+
+589
+00:31:05,330 --> 00:31:05,830
+I'm fine.
+
+590
+00:31:06,860 --> 00:31:07,817
+Do you just have infinite pee?
+
+591
+00:31:08,000 --> 00:31:09,772
+How do you, uh... Do you have to drink, too?
+
+592
+00:31:10,980 --> 00:31:11,823
+Probably, I would assume.
+
+593
+00:31:16,420 --> 00:31:17,739
+Does pickle juice count as water?
+
+594
+00:31:17,820 --> 00:31:19,009
+No, it's full of salt, man.
+
+595
+00:31:19,150 --> 00:31:25,809
+Alright, this way.
+
+596
+00:31:26,310 --> 00:31:27,026
+Follow this way.
+
+597
+00:31:27,210 --> 00:31:27,710
+All over here.
+
+598
+00:31:30,460 --> 00:31:31,206
+Where's the edge of the world?
+
+599
+00:31:32,980 --> 00:31:33,480
+Found it.
+
+600
+00:31:36,240 --> 00:31:36,520
+Whoops.
+
+601
+00:31:36,520 --> 00:31:38,131
+See that mountain?
+
+602
+00:31:39,540 --> 00:31:41,116
+That's my Windows XP wallpaper.
+
+603
+00:31:41,520 --> 00:31:42,908
+I didn't think it was going to be that close.
+
+604
+00:31:44,800 --> 00:31:45,809
+Windows XP.
+
+605
+00:31:47,000 --> 00:31:48,083
+That didn't take very long at all.
+
+606
+00:31:53,280 --> 00:31:54,448
+There's an animal up here, though.
+
+607
+00:31:56,060 --> 00:31:56,560
+Come this way.
+
+608
+00:31:58,710 --> 00:31:59,560
+Is he on the mini map?
+
+609
+00:32:00,390 --> 00:32:04,759
+Another mini-map, the... Why does it say there's a wolf over here?
+
+610
+00:32:05,280 --> 00:32:06,187
+If we can't even go over there.
+
+611
+00:32:07,900 --> 00:32:08,400
+What about an elk?
+
+612
+00:32:08,500 --> 00:32:15,117
+Do you see the elk here in the southwest?
+
+613
+00:32:16,400 --> 00:32:18,907
+Well, you gotta make sure if you don't, you gotta sneak up on him with LT.
+
+614
+00:32:19,850 --> 00:32:20,893
+Yeah, we've gotta get there first.
+
+615
+00:32:26,990 --> 00:32:27,768
+Oh, wait a second.
+
+616
+00:32:27,850 --> 00:32:28,350
+I found a hare.
+
+617
+00:32:28,910 --> 00:32:29,492
+I'm chasing a rabbit.
+
+618
+00:32:32,440 --> 00:32:33,151
+I just killed a rabbit.
+
+619
+00:32:33,740 --> 00:32:34,711
+There's also a bear here.
+
+620
+00:32:35,580 --> 00:32:35,900
+What?
+
+621
+00:32:35,900 --> 00:32:37,073
+Why do you get to do all the fun stuff?
+
+622
+00:32:37,700 --> 00:32:39,979
+There's a bear here and he's going to try to eat my food.
+
+623
+00:32:40,040 --> 00:32:40,540
+I'm coming.
+
+624
+00:32:42,240 --> 00:32:43,049
+I got to eat it first.
+
+625
+00:32:43,980 --> 00:32:44,638
+No, kill the bear.
+
+626
+00:32:44,700 --> 00:32:51,480
+I just made sure he would not take the... I peed on the rabbit so he wouldn't take it.
+
+627
+00:32:51,560 --> 00:32:52,104
+Pee on the bear.
+
+628
+00:32:54,100 --> 00:32:54,687
+Pee on the bear.
+
+629
+00:32:55,780 --> 00:32:57,330
+I think the bear is going to try to kill me in a second.
+
+630
+00:32:57,390 --> 00:32:59,128
+You want me to pee on the bear?
+
+631
+00:32:59,330 --> 00:33:00,314
+Yes, piss on the bear.
+
+632
+00:33:04,410 --> 00:33:04,730
+Alright.
+
+633
+00:33:04,730 --> 00:33:07,598
+Well, I'm getting... That did upset him slightly.
+
+634
+00:33:08,400 --> 00:33:08,980
+But I did pee on him.
+
+635
+00:33:08,980 --> 00:33:09,992
+I'm going to stealth pee on him.
+
+636
+00:33:10,680 --> 00:33:11,859
+He's trying to eat my rabbit.
+
+637
+00:33:11,920 --> 00:33:13,835
+I'm going to take him down together.
+
+638
+00:33:14,480 --> 00:33:16,281
+I'm dead.
+
+639
+00:33:28,310 --> 00:33:28,810
+Bye.
+
+640
+00:33:29,070 --> 00:33:30,236
+He's going to eat real well tonight.
+
+641
+00:33:32,690 --> 00:33:34,000
+We can't let him get away with that.
+
+642
+00:33:34,060 --> 00:33:34,905
+We have to kill the spare.
+
+643
+00:33:37,220 --> 00:33:37,938
+Alright, respawn.
+
+644
+00:33:38,000 --> 00:33:38,723
+You ready for the strategy?
+
+645
+00:33:40,730 --> 00:33:46,047
+Is the strategy just keep trying until you eventually kill him because we're right here?
+
+646
+00:33:46,850 --> 00:33:47,710
+Yeah, he's right there.
+
+647
+00:33:47,710 --> 00:33:48,210
+Alright, sneak.
+
+648
+00:33:49,120 --> 00:33:49,620
+He's running away.
+
+649
+00:33:49,700 --> 00:33:51,784
+Just stop fighting him.
+
+650
+00:33:55,530 --> 00:33:56,608
+Chase away a grizzly bear.
+
+651
+00:33:56,710 --> 00:33:57,210
+Whoa, whoa, whoa!
+
+652
+00:33:57,270 --> 00:33:57,779
+He's fast!
+
+653
+00:33:58,390 --> 00:33:58,906
+He is fast.
+
+654
+00:33:59,030 --> 00:34:00,248
+He's not this fast.
+
+655
+00:34:00,350 --> 00:34:02,310
+Since when is a grizzly bear as fast?
+
+656
+00:34:02,350 --> 00:34:03,837
+Grizzly bears are pretty fast, man.
+
+657
+00:34:04,560 --> 00:34:05,160
+Don't let him get away.
+
+658
+00:34:05,160 --> 00:34:07,420
+Kill him.
+
+659
+00:34:07,440 --> 00:34:07,920
+And humiliate him.
+
+660
+00:34:07,920 --> 00:34:08,919
+The edge of the map is this way.
+
+661
+00:34:08,960 --> 00:34:11,518
+He just doesn't know it.
+
+662
+00:34:11,760 --> 00:34:12,260
+Fuck.
+
+663
+00:34:15,940 --> 00:34:19,346
+So, uh... We're doing something you may regret later.
+
+664
+00:34:21,350 --> 00:34:22,210
+Why is it taking so long to kill him?
+
+665
+00:34:22,210 --> 00:34:23,600
+Think about what you're doing objectively.
+
+666
+00:34:24,950 --> 00:34:25,450
+What?
+
+667
+00:34:27,190 --> 00:34:27,690
+Where is he?
+
+668
+00:34:28,150 --> 00:34:29,311
+He teleported into the tree.
+
+669
+00:34:36,400 --> 00:34:37,364
+Is there any other animals?
+
+670
+00:34:40,700 --> 00:34:41,737
+No, we have to kill an elk.
+
+671
+00:34:41,900 --> 00:34:42,400
+Follow me.
+
+672
+00:34:46,100 --> 00:34:48,066
+I can't do this much longer, by the way.
+
+673
+00:34:49,490 --> 00:34:53,989
+Uh, by this, do you mean... I mean this.
+
+674
+00:34:54,210 --> 00:34:55,254
+Oh, I mean this.
+
+675
+00:34:58,990 --> 00:35:04,248
+Let the record show, this was not my idea, but I was willing to entertain it.
+
+676
+00:35:04,970 --> 00:35:05,720
+Elk hunting ground.
+
+677
+00:35:06,530 --> 00:35:07,467
+Watch the wind direction.
+
+678
+00:35:07,610 --> 00:35:08,939
+The elk blow away.
+
+679
+00:35:10,450 --> 00:35:11,629
+Okay, we're in elk hunting ground.
+
+680
+00:35:11,690 --> 00:35:13,615
+I can't do this much longer.
+
+681
+00:35:15,880 --> 00:35:16,360
+You know what?
+
+682
+00:35:16,360 --> 00:35:17,619
+I did hear a funny story the other day.
+
+683
+00:35:17,700 --> 00:35:19,779
+What was it?
+
+684
+00:35:19,860 --> 00:35:22,579
+The funny story was that the Bigfoot game actually got an update.
+
+685
+00:35:22,720 --> 00:35:23,565
+I did hear about that too.
+
+686
+00:35:26,460 --> 00:35:27,588
+And it's a snow update.
+
+687
+00:35:29,400 --> 00:35:30,717
+In the wilderness of the Arctic.
+
+688
+00:35:30,920 --> 00:35:31,643
+Why'd the music change?
+
+689
+00:35:33,370 --> 00:35:34,153
+There's the elk.
+
+690
+00:35:37,870 --> 00:35:39,148
+Oh, they're all... Holy shit.
+
+691
+00:35:39,290 --> 00:35:40,467
+I thought these... There's a herd of them.
+
+692
+00:35:40,710 --> 00:35:41,869
+I thought these were bushes.
+
+693
+00:35:41,930 --> 00:35:43,687
+Alright, let's sneak up.
+
+694
+00:35:43,970 --> 00:35:44,948
+We're going to have to pick one.
+
+695
+00:35:45,070 --> 00:35:46,347
+Let's go for the king in the back.
+
+696
+00:35:46,590 --> 00:35:48,164
+If any of these get away, then we have to delete the game.
+
+697
+00:35:48,790 --> 00:35:50,879
+But if we kill the king, then we can get all of the dough.
+
+698
+00:35:51,020 --> 00:35:54,117
+Right, but if any of these get away, then the game has to be deleted and uninstalled.
+
+699
+00:35:54,720 --> 00:35:55,454
+Oh, I see what you're doing.
+
+700
+00:35:55,760 --> 00:35:56,898
+Yeah, that's a good plan.
+
+701
+00:35:57,040 --> 00:35:58,495
+We could definitely kill all 12 of them.
+
+702
+00:35:58,980 --> 00:35:59,480
+I think we can.
+
+703
+00:36:00,040 --> 00:36:00,540
+Ready?
+
+704
+00:36:02,560 --> 00:36:04,039
+They're going to be way faster than us.
+
+705
+00:36:04,100 --> 00:36:04,719
+They can't even see us.
+
+706
+00:36:04,740 --> 00:36:05,240
+We're stealthing.
+
+707
+00:36:07,410 --> 00:36:07,915
+Cow elk.
+
+708
+00:36:09,450 --> 00:36:10,082
+I think they see you.
+
+709
+00:36:10,510 --> 00:36:10,870
+Do they?
+
+710
+00:36:10,870 --> 00:36:11,646
+Because they're not running.
+
+711
+00:36:11,870 --> 00:36:18,055
+I mean, they're all kind of starting to... Oh, they're fighting back.
+
+712
+00:36:23,980 --> 00:36:24,596
+I'm almost dead.
+
+713
+00:36:24,760 --> 00:36:26,122
+In what world is this going to be real?
+
+714
+00:36:31,030 --> 00:36:31,812
+This one's escaping.
+
+715
+00:36:34,160 --> 00:36:35,287
+Alright, we gotta kill one.
+
+716
+00:36:35,830 --> 00:36:36,481
+I'm almost dead.
+
+717
+00:36:37,010 --> 00:36:38,056
+This one, come get this one.
+
+718
+00:36:40,550 --> 00:36:41,312
+Just get right up his ass.
+
+719
+00:36:44,500 --> 00:36:45,519
+That's the way you do it, yeah.
+
+720
+00:36:45,560 --> 00:36:46,870
+Oh, it's gonna sound the hardest difficulty.
+
+721
+00:36:48,080 --> 00:36:49,192
+Alright, okay, now I understand.
+
+722
+00:36:49,940 --> 00:36:51,939
+So we're playing on a literal survival mode.
+
+723
+00:36:52,060 --> 00:36:53,302
+How do we rip him apart?
+
+724
+00:37:24,990 --> 00:37:26,437
+What is cutting you off?
+
+725
+00:37:28,950 --> 00:37:29,981
+Alright, keep eating.
+
+726
+00:37:30,790 --> 00:37:31,714
+I'm gonna piss in your mouth.
+
+727
+00:37:32,900 --> 00:37:33,400
+Whoa.
+
+728
+00:37:34,400 --> 00:37:35,599
+Did not sign up for that.
+
+729
+00:37:35,680 --> 00:37:39,749
+We just have to... Alright.
+
+730
+00:37:40,270 --> 00:37:40,852
+Go down to eat again.
+
+731
+00:37:46,790 --> 00:37:47,290
+I'm out of piss.
+
+732
+00:37:47,350 --> 00:37:47,850
+Never mind.
+
+733
+00:37:48,590 --> 00:37:48,730
+Yeah.
+
+734
+00:37:48,730 --> 00:37:49,264
+I'm out of piss too.
+
+735
+00:37:49,510 --> 00:37:50,010
+Let's go.
+
+736
+00:37:50,110 --> 00:37:50,610
+Got some back.
+
+737
+00:37:51,990 --> 00:37:53,798
+We still have to kill 11 more.
+
+738
+00:37:56,410 --> 00:37:56,996
+Is that the goal?
+
+739
+00:37:58,510 --> 00:37:59,010
+Do we need that?
+
+740
+00:37:59,070 --> 00:38:00,089
+Do we even have pups yet?
+
+741
+00:38:00,130 --> 00:38:00,965
+We have to make some pups.
+
+742
+00:38:01,230 --> 00:38:01,965
+Oh, bacon, bacon, bacon.
+
+743
+00:38:02,190 --> 00:38:02,690
+Come on.
+
+744
+00:38:02,970 --> 00:38:03,926
+Bacon, bacon, bacon.
+
+745
+00:38:04,150 --> 00:38:06,079
+We need to go back to the den, you know?
+
+746
+00:38:08,450 --> 00:38:09,568
+Dogs don't know it's not bacon.
+
+747
+00:38:09,690 --> 00:38:10,783
+Oh, yeah, bacon, bacon.
+
+748
+00:38:11,330 --> 00:38:11,830
+Bacon!
+
+749
+00:38:12,210 --> 00:38:14,213
+It's like I think we're doing a sled.
+
+750
+00:38:20,160 --> 00:38:22,359
+We're just on a Santa sled.
+
+751
+00:38:22,480 --> 00:38:26,207
+How come we killed that so easily?
+
+752
+00:38:27,810 --> 00:38:28,468
+Because there's two of us.
+
+753
+00:38:28,550 --> 00:38:29,050
+We're a pack.
+
+754
+00:38:29,170 --> 00:38:29,670
+We're a team.
+
+755
+00:38:32,450 --> 00:38:33,237
+Hey, quick, get the other ones.
+
+756
+00:38:34,590 --> 00:38:40,500
+Wait, we have a fight here coming up?
+
+757
+00:38:40,700 --> 00:38:42,554
+Oh, what else can I do?
+
+758
+00:38:43,440 --> 00:38:44,578
+Dogs don't know it's not bacon.
+
+759
+00:38:44,700 --> 00:38:46,208
+It's bacon!
+
+760
+00:38:46,590 --> 00:38:47,752
+Bacon!
+
+761
+00:38:53,160 --> 00:38:53,899
+Are you dead?
+
+762
+00:38:53,940 --> 00:38:54,441
+No, I'm fighting.
+
+763
+00:39:01,480 --> 00:39:02,327
+It's a raid.
+
+764
+00:39:03,840 --> 00:39:04,379
+Yeah, don't you know?
+
+765
+00:39:04,420 --> 00:39:05,431
+We do this every Tuesday night.
+
+766
+00:39:06,300 --> 00:39:08,933
+Well, it's Friday.
+
+767
+00:39:10,440 --> 00:39:11,955
+This is just an off-rate period.
+
+768
+00:39:12,500 --> 00:39:16,020
+We're trying to do all the content before the expansion comes out one more time.
+
+769
+00:39:16,080 --> 00:39:18,970
+I just pissed blood all over him.
+
+770
+00:39:19,050 --> 00:39:23,208
+We're good.
+
+771
+00:39:23,630 --> 00:39:24,649
+I can't do it anymore.
+
+772
+00:39:24,730 --> 00:39:36,886
+And just like that, the facade has been ripped harshly away.
+
+773
+00:39:39,780 --> 00:39:40,511
+That had to be done.
+
+774
+00:39:41,080 --> 00:39:41,964
+Is overcooked working?
+
+775
+00:39:45,720 --> 00:39:46,438
+It did have to be done.
+
+776
+00:39:46,520 --> 00:39:49,828
+I can't delete that image, though.
+
+777
+00:39:50,430 --> 00:39:51,553
+I'm terrified to remove that image.
+
+778
+00:39:54,140 --> 00:39:54,640
+The image?
+
+779
+00:39:54,960 --> 00:39:56,139
+I have to keep this image on the screen.
+
+780
+00:39:56,220 --> 00:39:57,672
+Oh, because it crashed your dream last time?
+
+781
+00:39:58,700 --> 00:40:00,676
+Have you been playing this whole time with a fake webcam?
+
+782
+00:40:01,120 --> 00:40:02,468
+It's a pin on the screen.
+
+783
+00:40:04,340 --> 00:40:05,185
+We didn't even make pumps.
+
+784
+00:40:07,760 --> 00:40:08,570
+We didn't make the pumps.
+
+785
+00:40:09,460 --> 00:40:10,372
+We did not make pups.
+
+786
+00:40:10,920 --> 00:40:11,537
+Alright, let's try it.
+
+787
+00:40:11,640 --> 00:40:13,092
+I feel like that was a missed opportunity.

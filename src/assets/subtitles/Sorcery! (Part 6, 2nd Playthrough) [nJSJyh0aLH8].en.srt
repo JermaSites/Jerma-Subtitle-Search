@@ -1,0 +1,9403 @@
+1
+00:00:04,460 --> 00:00:06,704
+I'm going to lower the volume so it's not horrible.
+
+2
+00:00:09,890 --> 00:00:12,214
+Can one of the mods make the game sorcery?
+
+3
+00:00:20,930 --> 00:00:24,040
+It ends June 26th at 10 a.m. Oh.
+
+4
+00:00:24,160 --> 00:00:25,768
+Alright.
+
+5
+00:00:28,300 --> 00:00:30,108
+But the demos aren't going away, right?
+
+6
+00:00:30,430 --> 00:00:31,164
+If I get some more of them?
+
+7
+00:00:31,510 --> 00:00:32,089
+Or maybe they are.
+
+8
+00:00:32,130 --> 00:00:35,593
+Hey, you haven't seen this in a very long time.
+
+9
+00:00:42,600 --> 00:00:43,206
+Most of them are.
+
+10
+00:00:43,650 --> 00:00:44,676
+Some of them, but not all of them.
+
+11
+00:00:46,850 --> 00:00:47,350
+Alright.
+
+12
+00:00:48,140 --> 00:00:48,640
+So.
+
+13
+00:00:49,520 --> 00:00:50,138
+Hello, everybody.
+
+14
+00:00:50,220 --> 00:00:51,303
+Welcome back to Sorcery.
+
+15
+00:00:53,550 --> 00:00:55,457
+This is technically the third part.
+
+16
+00:00:56,380 --> 00:00:58,453
+This is episode three of Sorcery.
+
+17
+00:00:59,660 --> 00:01:00,290
+Let's go over this.
+
+18
+00:01:00,900 --> 00:01:04,434
+I think there's a lot of new viewers here over the last year.
+
+19
+00:01:05,940 --> 00:01:12,069
+I would highly recommend you go watch the Sorcery Part 1 and Part 2.
+
+20
+00:01:12,770 --> 00:01:14,298
+We're technically on the third game.
+
+21
+00:01:16,370 --> 00:01:19,559
+If you want a quick recap, I can give it to you.
+
+22
+00:01:23,530 --> 00:01:24,030
+But.
+
+23
+00:01:26,100 --> 00:01:27,950
+I need a recap too.
+
+24
+00:01:29,980 --> 00:01:31,530
+This is a choose your own adventure game.
+
+25
+00:01:33,240 --> 00:01:35,987
+It's based on a series of books by Steve Jackson.
+
+26
+00:01:37,270 --> 00:01:41,384
+Steve Jackson made a ton of Choose Your Own Adventure books.
+
+27
+00:01:43,290 --> 00:01:44,200
+This series is one of them.
+
+28
+00:01:45,030 --> 00:01:50,246
+Wildly seen as the best in all of the... Well, that's subjective.
+
+29
+00:01:51,510 --> 00:01:58,367
+But of all the books that Steve Jackson did, this is considered to be a really, the good ones, the really good ones.
+
+30
+00:01:59,690 --> 00:02:01,038
+You can buy these books.
+
+31
+00:02:02,970 --> 00:02:04,915
+These books still exist, but
+
+32
+00:02:06,740 --> 00:02:14,098
+This company, Inkle, took all the books and made them into a full, complete board game.
+
+33
+00:02:14,960 --> 00:02:16,499
+where all the choices are the same.
+
+34
+00:02:16,600 --> 00:02:19,148
+It's pretty much a one-to-one reimagining of the whole thing.
+
+35
+00:02:23,060 --> 00:02:24,095
+There's a lot of choices.
+
+36
+00:02:24,400 --> 00:02:26,328
+The choices matter a lot in this game.
+
+37
+00:02:26,690 --> 00:02:28,996
+You can screw up big time.
+
+38
+00:02:30,560 --> 00:02:33,066
+We had a thing where the amount of rewound... Who is he talking to?
+
+39
+00:02:34,610 --> 00:02:35,779
+My mother's on speaker right now.
+
+40
+00:02:35,980 --> 00:02:37,110
+She's muted.
+
+41
+00:02:38,160 --> 00:02:38,784
+But come on.
+
+42
+00:02:39,570 --> 00:02:40,237
+My mother wants to catch up.
+
+43
+00:02:41,390 --> 00:02:41,890
+Still there, ma'am?
+
+44
+00:02:43,200 --> 00:02:43,700
+Alright, yep.
+
+45
+00:02:44,220 --> 00:02:47,286
+So Ma, when you last saw
+
+46
+00:02:49,630 --> 00:02:51,119
+We were in the Baklans.
+
+47
+00:02:51,340 --> 00:02:52,128
+These are the Baklans.
+
+48
+00:02:53,320 --> 00:02:56,569
+The first two episodes are sort of spoilers, by the way, if you don't want to miss any of them.
+
+49
+00:02:56,810 --> 00:02:58,196
+If you want to see the whole thing as it played out.
+
+50
+00:02:59,180 --> 00:03:00,354
+Very high quality entertainment.
+
+51
+00:03:00,860 --> 00:03:02,834
+Really, really engaging stuff.
+
+52
+00:03:03,680 --> 00:03:04,497
+I recommend you watch it.
+
+53
+00:03:04,620 --> 00:03:07,715
+But, if you don't care, and you're just like, yeah, I just want to see the guy click on stuff.
+
+54
+00:03:08,840 --> 00:03:13,457
+The last thing that we did... We got... We are the Anilander.
+
+55
+00:03:14,320 --> 00:03:17,488
+Our goal is to go get the Crown of Kings.
+
+56
+00:03:18,310 --> 00:03:20,627
+The crown of kings is the most powerful artifact in the world.
+
+57
+00:03:21,110 --> 00:03:22,381
+It has the power to do anything.
+
+58
+00:03:23,450 --> 00:03:25,417
+Essentially, you're turning on god powers if you have the crown.
+
+59
+00:03:26,100 --> 00:03:30,717
+The Archmage, who is the main antagonist of the game, has the crown.
+
+60
+00:03:31,520 --> 00:03:32,020
+Stole it.
+
+61
+00:03:34,650 --> 00:03:35,276
+We need to get it back.
+
+62
+00:03:36,730 --> 00:03:38,402
+We went through treacherous shit.
+
+63
+00:03:39,490 --> 00:03:44,076
+We are currently going through the Backlands.
+
+64
+00:03:47,040 --> 00:03:52,768
+Interestingly enough, there are assassins now trying to kill us.
+
+65
+00:03:54,510 --> 00:03:59,104
+In episode three, in the third game, your goal is to get through all of the backlands.
+
+66
+00:04:01,310 --> 00:04:05,648
+and killing and taking the essence of all of the serpents.
+
+67
+00:04:06,130 --> 00:04:09,706
+There are seven serpents, and they are trying to kill me.
+
+68
+00:04:10,690 --> 00:04:14,545
+We have already killed one or two of them.
+
+69
+00:04:15,910 --> 00:04:16,592
+I forget who they were.
+
+70
+00:04:22,530 --> 00:04:24,534
+The Final Fantasy XVI panel is still up.
+
+71
+00:04:27,240 --> 00:04:28,736
+Sorry, Square Enix was really good to me.
+
+72
+00:04:29,140 --> 00:04:30,364
+So, they can stay.
+
+73
+00:04:35,080 --> 00:04:38,030
+Square Enix was wonderful to work with.
+
+74
+00:04:38,110 --> 00:04:39,474
+So, I mean... Anyways.
+
+75
+00:04:44,930 --> 00:04:45,430
+Anyways.
+
+76
+00:04:47,900 --> 00:04:50,385
+We're going to just see what the last few things were.
+
+77
+00:04:52,590 --> 00:04:53,797
+So we were talking to somebody.
+
+78
+00:04:54,360 --> 00:04:55,546
+There's time travel.
+
+79
+00:04:56,370 --> 00:04:56,870
+Keep up.
+
+80
+00:04:58,550 --> 00:05:03,160
+Each one of these devices, there are two full maps in this game.
+
+81
+00:05:03,280 --> 00:05:05,688
+One of them is in the past, the other one is in the present.
+
+82
+00:05:06,290 --> 00:05:09,746
+We need to go back to the past, moving these units around.
+
+83
+00:05:10,530 --> 00:05:15,137
+Wherever these units shine in that cone is in the past.
+
+84
+00:05:17,400 --> 00:05:17,900
+Can you follow?
+
+85
+00:05:17,960 --> 00:05:18,310
+Keep up.
+
+86
+00:05:18,310 --> 00:05:18,810
+Come on, Gwen.
+
+87
+00:05:20,090 --> 00:05:23,508
+We need to go find some serpents in the past.
+
+88
+00:05:23,850 --> 00:05:24,190
+Keep up.
+
+89
+00:05:24,190 --> 00:05:24,690
+Come on, Gwen.
+
+90
+00:05:28,300 --> 00:05:29,423
+The last thing that just happened.
+
+91
+00:05:31,890 --> 00:05:35,620
+Actually, let me, let me, I want to play one of the best songs ever, ever recorded.
+
+92
+00:05:35,720 --> 00:05:36,717
+So let's do that first.
+
+93
+00:05:36,880 --> 00:05:37,878
+Let's take a look at some of the spells.
+
+94
+00:05:38,020 --> 00:05:39,319
+We're just doing a recap, I know.
+
+95
+00:05:39,360 --> 00:05:41,188
+Some of you are probably like, alright, fuck this guy, I'm out of here.
+
+96
+00:05:41,590 --> 00:05:42,797
+That's alright, that's fine, we'll see you later.
+
+97
+00:05:45,170 --> 00:05:46,054
+If you're wondering where...
+
+98
+00:05:47,500 --> 00:05:48,508
+the sus command is from.
+
+99
+00:05:50,080 --> 00:05:52,027
+It's not because I'm the fucking sus guy.
+
+100
+00:05:53,050 --> 00:05:53,798
+That's not what it is.
+
+101
+00:05:54,870 --> 00:05:57,062
+This is from seven or eight years ago.
+
+102
+00:05:58,450 --> 00:05:59,536
+Sauce is a command.
+
+103
+00:06:00,380 --> 00:06:02,590
+It's a spell in sorcery.
+
+104
+00:06:04,940 --> 00:06:07,749
+There are dozens of spells that you can do.
+
+105
+00:06:08,230 --> 00:06:10,440
+In most scenarios, they give you pretty good options.
+
+106
+00:06:12,850 --> 00:06:14,461
+Stuff like... Jig.
+
+107
+00:06:15,810 --> 00:06:18,787
+When cast, the recipient will get an uncontrollable urge to dance.
+
+108
+00:06:19,330 --> 00:06:19,876
+This works.
+
+109
+00:06:20,260 --> 00:06:21,465
+You can do this to pretty much anybody.
+
+110
+00:06:24,940 --> 00:06:25,440
+There it is.
+
+111
+00:06:26,750 --> 00:06:29,439
+It's Sense Danger is the name of the spell.
+
+112
+00:06:29,680 --> 00:06:30,582
+That's where it's originally from.
+
+113
+00:06:33,410 --> 00:06:37,240
+Could you please say Steve Jackson's sorcery in your sorcery voice?
+
+114
+00:06:37,280 --> 00:06:37,780
+Yeah.
+
+115
+00:06:41,050 --> 00:06:42,315
+Ladies and gentlemen, welcome.
+
+116
+00:06:43,380 --> 00:06:49,573
+To the third episode of Steve Jackson's Sorcery.
+
+117
+00:06:52,660 --> 00:06:53,160
+There you go.
+
+118
+00:06:53,160 --> 00:06:53,963
+You can use that wherever you want.
+
+119
+00:06:58,240 --> 00:06:59,664
+I want the song to replay though.
+
+120
+00:07:05,500 --> 00:07:06,579
+Oh, we have a god, too.
+
+121
+00:07:06,660 --> 00:07:07,256
+We have spirits.
+
+122
+00:07:07,420 --> 00:07:12,058
+So, right now, you can pray to your spirit.
+
+123
+00:07:12,480 --> 00:07:13,553
+Our spirit right now is the ape.
+
+124
+00:07:14,100 --> 00:07:18,736
+If we're in a bad scenario, something bad is happening.
+
+125
+00:07:20,020 --> 00:07:21,929
+Oh my God, I don't know what to do here.
+
+126
+00:07:22,090 --> 00:07:24,383
+They give you an option to pray to your spirit.
+
+127
+00:07:25,690 --> 00:07:26,535
+Sometimes they listen.
+
+128
+00:07:27,240 --> 00:07:28,011
+Sometimes they don't.
+
+129
+00:07:28,620 --> 00:07:32,200
+Sometimes they actually think it's funny when something bad is happening to you.
+
+130
+00:07:32,240 --> 00:07:32,904
+Depends on who you have.
+
+131
+00:07:33,910 --> 00:07:36,876
+There are dozens and dozens, if not thousands, it's probably like 10.
+
+132
+00:07:38,700 --> 00:07:39,409
+We have the ape right now.
+
+133
+00:07:40,260 --> 00:07:45,997
+Strong beast, intelligent, and prudent, who takes great pride in acting faithfully to be depended on.
+
+134
+00:07:46,980 --> 00:07:48,153
+So we can depend on the ape.
+
+135
+00:07:48,840 --> 00:07:51,769
+Sometimes it's like, oh, the scorpion.
+
+136
+00:07:51,950 --> 00:07:57,285
+or the, the, uh, the, the, the Panther or, and they have different things that they do.
+
+137
+00:07:59,170 --> 00:08:00,224
+You can also pray to heal.
+
+138
+00:08:00,690 --> 00:08:01,190
+We have 29 gold.
+
+139
+00:08:01,650 --> 00:08:02,700
+I have 3 stamina.
+
+140
+00:08:03,730 --> 00:08:04,499
+Why don't we take a look at the...
+
+141
+00:08:05,510 --> 00:08:06,753
+This is the... Yeah, this is the song.
+
+142
+00:08:10,060 --> 00:08:10,560
+Clues.
+
+143
+00:08:12,530 --> 00:08:15,038
+Alright, we need to read some of these because it's been a long time.
+
+144
+00:08:15,500 --> 00:08:16,991
+The Seven Serpents' weaknesses.
+
+145
+00:08:18,180 --> 00:08:18,982
+They all have a weakness.
+
+146
+00:08:25,140 --> 00:08:32,707
+The Seven Serpents threaten your journey, but they carry a message that will warn the Archmage of your coming, but each has a weakness that if discovered will allow you to destroy them.
+
+147
+00:08:35,630 --> 00:08:36,130
+Okay.
+
+148
+00:08:36,870 --> 00:08:37,841
+I think we just start moving.
+
+149
+00:08:38,590 --> 00:08:40,636
+We... We... You know?
+
+150
+00:08:42,180 --> 00:08:43,379
+Thankfully we can see where we've been.
+
+151
+00:08:43,460 --> 00:08:49,054
+So the last thing that happened was... What was the last thing?
+
+152
+00:08:51,280 --> 00:08:51,895
+Dintenta.
+
+153
+00:08:52,080 --> 00:08:52,979
+Dintenta of the steppes.
+
+154
+00:08:53,020 --> 00:08:53,537
+Oh, they call me...
+
+155
+00:08:53,620 --> 00:08:54,545
+Wait, wasn't this a serpent?
+
+156
+00:08:55,550 --> 00:08:57,677
+I intend to kill the seven serpents who tell her, and she laughs.
+
+157
+00:08:58,480 --> 00:08:59,577
+Many have had that intention.
+
+158
+00:08:59,740 --> 00:09:01,406
+Very few know their weaknesses.
+
+159
+00:09:02,390 --> 00:09:02,958
+But you know them.
+
+160
+00:09:03,810 --> 00:09:06,898
+The Serpent's weaknesses are the most heavily guarded secrets in the whole of Mampang.
+
+161
+00:09:07,500 --> 00:09:09,069
+She replies dramatically before smiling.
+
+162
+00:09:09,230 --> 00:09:10,981
+Of course I know them, or at least I know of two.
+
+163
+00:09:12,490 --> 00:09:13,406
+Your mom's still on the phone?
+
+164
+00:09:13,670 --> 00:09:14,170
+Oh.
+
+165
+00:09:14,900 --> 00:09:15,496
+Alright, Ma, I gotta go.
+
+166
+00:09:15,640 --> 00:09:16,060
+You caught up?
+
+167
+00:09:16,060 --> 00:09:20,398
+She said yes with a smiley emoji.
+
+168
+00:09:20,880 --> 00:09:21,380
+Alright, perfect.
+
+169
+00:09:23,910 --> 00:09:24,576
+Alright, I'll talk to you soon.
+
+170
+00:09:25,100 --> 00:09:26,113
+Okay.
+
+171
+00:09:26,700 --> 00:09:27,200
+Bye, Mom.
+
+172
+00:09:28,560 --> 00:09:29,060
+Say hi to Dad.
+
+173
+00:09:30,020 --> 00:09:30,520
+Bye, Mom.
+
+174
+00:09:31,380 --> 00:09:31,880
+Okay.
+
+175
+00:09:34,080 --> 00:09:35,352
+What else do you know?
+
+176
+00:09:36,140 --> 00:09:43,068
+I know that your lack of gratitude is unbecoming and I shall transform you into a toad Tell me the sleepless Ram
+
+177
+00:09:44,670 --> 00:09:47,459
+Sleepist Ram is in Mampang Fortress, a guardian of the Archmage.
+
+178
+00:09:47,740 --> 00:09:48,240
+Alright.
+
+179
+00:09:49,680 --> 00:09:50,393
+It has a weakness.
+
+180
+00:09:50,740 --> 00:09:52,208
+Where can I find the seven serpents?
+
+181
+00:09:52,650 --> 00:09:56,067
+One goes, okay, one goes off to hide in the waters of Lake Iklala.
+
+182
+00:09:56,770 --> 00:09:58,404
+It means to pick you off as you cross.
+
+183
+00:09:59,070 --> 00:10:00,603
+but it will wait until you are alone.
+
+184
+00:10:01,450 --> 00:10:04,346
+If you travel with the ferryman, you will most likely be safe.
+
+185
+00:10:05,150 --> 00:10:05,800
+She shakes her head.
+
+186
+00:10:06,450 --> 00:10:08,562
+If that's not any help, I don't suppose it is.
+
+187
+00:10:10,030 --> 00:10:11,267
+What kind of sorceress are you?
+
+188
+00:10:11,470 --> 00:10:11,970
+You ask.
+
+189
+00:10:12,510 --> 00:10:13,010
+A busy one.
+
+190
+00:10:13,790 --> 00:10:15,586
+Why do you waste my time with stupid questions?
+
+191
+00:10:16,030 --> 00:10:18,983
+She turns to leave, begins to weave her spell around herself once more.
+
+192
+00:10:20,450 --> 00:10:22,844
+You wave her away, keen to continue your journey.
+
+193
+00:10:23,830 --> 00:10:30,219
+Dentainta becomes an ugly creature once more, and a moment later, she whisks herself away across the plains and is gone.
+
+194
+00:10:30,840 --> 00:10:32,580
+Climb is uneventful and the slopes are silent.
+
+195
+00:10:32,600 --> 00:10:33,593
+You've found three new clues.
+
+196
+00:10:34,140 --> 00:10:34,640
+Alright.
+
+197
+00:10:35,630 --> 00:10:36,130
+So.
+
+198
+00:10:37,390 --> 00:10:43,439
+We've got further up, we've got across the plain, and then we have downhill.
+
+199
+00:10:44,400 --> 00:10:47,066
+I am going to say, let's go this way.
+
+200
+00:10:49,150 --> 00:10:51,980
+Forest of... We have not... We've explored a lot of this.
+
+201
+00:10:52,100 --> 00:10:55,127
+Some of it in the past, some in the present.
+
+202
+00:10:56,510 --> 00:10:58,319
+But I think it's time to go through the Forest of Snatta.
+
+203
+00:11:00,650 --> 00:11:03,970
+So they mean to jump me in Lake Iqalala.
+
+204
+00:11:03,990 --> 00:11:04,534
+I need to remember that.
+
+205
+00:11:06,510 --> 00:11:07,010
+Let's go for it.
+
+206
+00:11:07,610 --> 00:11:08,110
+Here we go.
+
+207
+00:11:09,100 --> 00:11:09,600
+Time to begin.
+
+208
+00:11:13,620 --> 00:11:14,120
+Rick.
+
+209
+00:11:17,620 --> 00:11:19,755
+You return up the winding path at the top of the mountain.
+
+210
+00:11:20,380 --> 00:11:21,871
+Night falls and you are worn out.
+
+211
+00:11:22,980 --> 00:11:24,506
+You should try to find somewhere safe to sleep.
+
+212
+00:11:25,530 --> 00:11:29,086
+From the top of the mountain, the view across the plains in both directions is gloomy and dark.
+
+213
+00:11:29,910 --> 00:11:31,422
+But you see no way down to the east.
+
+214
+00:11:32,410 --> 00:11:35,479
+There is nowhere on the exposed peak to sleep safely.
+
+215
+00:11:35,760 --> 00:11:36,666
+You must keep walking.
+
+216
+00:11:37,290 --> 00:11:38,373
+Time to head for lower ground.
+
+217
+00:11:41,120 --> 00:11:41,964
+Alright, broken down bridge.
+
+218
+00:11:43,190 --> 00:11:43,711
+Down the steps.
+
+219
+00:11:49,560 --> 00:11:52,097
+We can go this way, but... No, let's go for it.
+
+220
+00:11:52,620 --> 00:11:53,120
+Fuck it.
+
+221
+00:11:55,200 --> 00:11:57,848
+You step onto the foot of the ruined bridge and then over.
+
+222
+00:11:58,630 --> 00:12:01,538
+You drop a few feet to the slope below in a controlled fashion.
+
+223
+00:12:02,380 --> 00:12:03,246
+And then you begin to skid.
+
+224
+00:12:03,930 --> 00:12:08,136
+Sliding and slipping down the loose stones, you are gathering speed fast.
+
+225
+00:12:10,460 --> 00:12:11,102
+You are falling.
+
+226
+00:12:13,710 --> 00:12:19,439
+Your boots shoot out from underneath you and you skid down the slope on your cloak, arms out backwards trying to keep you level.
+
+227
+00:12:19,960 --> 00:12:22,211
+You're about halfway to the thick trees below.
+
+228
+00:12:24,060 --> 00:12:27,837
+concentrate on balance, pray to the ape, or cast a spell.
+
+229
+00:12:28,460 --> 00:12:29,806
+Keep in mind, this is very important.
+
+230
+00:12:30,590 --> 00:12:33,348
+Mom, I know you're not there anymore, but it's alright.
+
+231
+00:12:33,690 --> 00:12:37,202
+Casting spells cost Stamina between 1 and 3.
+
+232
+00:12:39,450 --> 00:12:41,222
+If I cast a spell, I will die.
+
+233
+00:12:42,490 --> 00:12:44,126
+I think we do have to pray to the ape.
+
+234
+00:12:44,530 --> 00:12:45,517
+Let's see if the ape will help us.
+
+235
+00:12:47,510 --> 00:12:53,117
+To pray, you need to close your eyes despite the rushing wind, the scattering stones, the sudden precipices that come and go.
+
+236
+00:12:56,100 --> 00:12:56,606
+Close my eyes.
+
+237
+00:12:57,760 --> 00:13:00,888
+Despite the skidding rocks, you close your eyes and begin to raise a prayer to the ape.
+
+238
+00:13:01,890 --> 00:13:05,407
+You feel the stones either side slowing themselves just a little.
+
+239
+00:13:06,150 --> 00:13:10,080
+From a blur to a mere streak, the canopy approaches at speed.
+
+240
+00:13:10,100 --> 00:13:10,921
+I think it worked.
+
+241
+00:13:17,970 --> 00:13:23,076
+You hit the ground slowly and cannot help but give thanks to the ape for your salvation.
+
+242
+00:13:26,280 --> 00:13:26,780
+Good.
+
+243
+00:13:27,760 --> 00:13:28,260
+Okay.
+
+244
+00:13:28,440 --> 00:13:30,147
+I would pray for healing right now, but I want to keep...
+
+245
+00:13:33,600 --> 00:13:36,489
+If you pray for healing, they'll go away for an extended period.
+
+246
+00:13:36,850 --> 00:13:38,475
+It's kind of like a, oh shit button.
+
+247
+00:13:40,440 --> 00:13:41,178
+Sometimes it doesn't work.
+
+248
+00:13:41,280 --> 00:13:42,079
+That's actually surprising.
+
+249
+00:13:42,140 --> 00:13:42,722
+That's good that it worked.
+
+250
+00:13:45,070 --> 00:13:46,415
+Alright, let's look back.
+
+251
+00:13:47,780 --> 00:13:50,396
+You cast a look back at the mountain slope, but it is all but sheer.
+
+252
+00:13:51,120 --> 00:13:52,334
+There's no way to climb it again.
+
+253
+00:13:52,860 --> 00:13:53,925
+You'll have to move onwards.
+
+254
+00:13:54,910 --> 00:13:56,806
+You pick yourself to your feet.
+
+255
+00:13:57,290 --> 00:13:59,858
+You're on the edge of the thick trees with no discernible path forward.
+
+256
+00:14:00,420 --> 00:14:02,389
+You'll have to fight through the trees as best as you can.
+
+257
+00:14:04,660 --> 00:14:05,339
+Alright, so here we are.
+
+258
+00:14:05,380 --> 00:14:08,370
+I guess we're gonna keep heading this way.
+
+259
+00:14:11,240 --> 00:14:12,905
+You barge your way through thick trees.
+
+260
+00:14:14,350 --> 00:14:15,295
+Can you guys hear the background music?
+
+261
+00:14:18,410 --> 00:14:19,433
+Pretty sick desktop reveal.
+
+262
+00:14:21,780 --> 00:14:22,782
+Default Windows, Andy.
+
+263
+00:14:26,810 --> 00:14:27,310
+Okay.
+
+264
+00:14:28,930 --> 00:14:29,637
+Nice wallpaper.
+
+265
+00:14:30,890 --> 00:14:31,854
+I hear, yeah, I hear it.
+
+266
+00:14:33,140 --> 00:14:35,657
+Just the music gets a little loud, so just keep that in mind, I guess.
+
+267
+00:14:36,040 --> 00:14:37,427
+The mixing is a little off.
+
+268
+00:14:40,160 --> 00:14:42,464
+Nice wallpaper, default windows wallpaper.
+
+269
+00:14:46,190 --> 00:14:47,778
+Tell that wallpaper story again.
+
+270
+00:14:48,080 --> 00:14:48,833
+What, that I just don't...
+
+271
+00:14:49,200 --> 00:14:50,755
+I just make it something and don't use it?
+
+272
+00:14:51,260 --> 00:14:52,063
+I don't change it ever again?
+
+273
+00:14:53,730 --> 00:14:56,020
+Alright, you barge your way through the thick trees, pushing branches from your face.
+
+274
+00:14:56,060 --> 00:14:58,099
+Things chitter in the leaves all around.
+
+275
+00:14:58,160 --> 00:14:58,660
+Alright.
+
+276
+00:14:59,040 --> 00:14:59,849
+Uh, I'm gonna keep moving.
+
+277
+00:15:00,860 --> 00:15:02,549
+You crash on through the thick foliage.
+
+278
+00:15:04,600 --> 00:15:05,462
+Alright, only one way to go.
+
+279
+00:15:09,570 --> 00:15:14,739
+You erupt from the trees onto an old path that winds a narrow course through the forest.
+
+280
+00:15:15,440 --> 00:15:17,413
+The trees loom around you, twisted and old.
+
+281
+00:15:18,540 --> 00:15:24,078
+You explored the forest in the Xumantanti Hills when you met Aliana, but that was a mere copse.
+
+282
+00:15:24,700 --> 00:15:25,524
+in comparison to this.
+
+283
+00:15:26,790 --> 00:15:27,835
+The forest is ancient.
+
+284
+00:15:29,080 --> 00:15:32,067
+The forest of Snata is ancient, and it is a maze.
+
+285
+00:15:33,070 --> 00:15:35,766
+There are no roads through it, only twisted paths and dead ends.
+
+286
+00:15:36,350 --> 00:15:38,056
+But who knows what secrets it may hide?
+
+287
+00:15:39,080 --> 00:15:43,088
+The forest by night is a terrifying place, full of strange noises and shifting shadows.
+
+288
+00:15:43,850 --> 00:15:45,997
+You are certain something is following you.
+
+289
+00:15:46,840 --> 00:15:49,044
+But when you turn, there's nothing there.
+
+290
+00:15:51,870 --> 00:15:52,700
+I've played this game before.
+
+291
+00:15:53,530 --> 00:15:54,094
+I know what it is.
+
+292
+00:15:54,980 --> 00:15:55,490
+I know what it is.
+
+293
+00:15:56,020 --> 00:15:56,520
+I think.
+
+294
+00:15:58,720 --> 00:16:00,885
+I think I need to do this though, but do I have enough?
+
+295
+00:16:02,790 --> 00:16:05,378
+Do I have any healing potions?
+
+296
+00:16:09,230 --> 00:16:11,150
+Oh, we have a lot of goblin teeth, giant teeth.
+
+297
+00:16:11,150 --> 00:16:12,937
+We have a lot of the good magic items.
+
+298
+00:16:13,620 --> 00:16:18,328
+So most of the spells in the game you cannot cast unless you have a magical item.
+
+299
+00:16:19,650 --> 00:16:26,696
+These are kind of hard to come by and we did a really good job But I don't think I have any
+
+300
+00:16:30,660 --> 00:16:31,542
+I don't have any heals, do I?
+
+301
+00:16:41,100 --> 00:16:41,722
+I need to cook.
+
+302
+00:16:47,300 --> 00:16:48,563
+Tell the orchestra to stop!
+
+303
+00:16:51,070 --> 00:16:55,798
+That's what I mean by the mixing and the audio mixing is a little off because the music is fantastic.
+
+304
+00:16:56,680 --> 00:16:57,526
+But if I lower this.
+
+305
+00:16:59,460 --> 00:17:00,911
+then everything else will be lower.
+
+306
+00:17:02,120 --> 00:17:02,620
+It's alright.
+
+307
+00:17:03,320 --> 00:17:03,989
+And it's beautiful.
+
+308
+00:17:04,050 --> 00:17:05,653
+We're going to keep going.
+
+309
+00:17:09,160 --> 00:17:09,902
+Alright, we're going for it.
+
+310
+00:17:12,750 --> 00:17:13,355
+This is gonna be loud.
+
+311
+00:17:15,010 --> 00:17:15,836
+That part always is.
+
+312
+00:17:16,360 --> 00:17:17,084
+Just keep that in mind.
+
+313
+00:17:20,240 --> 00:17:24,630
+Alright, we can do Yaz, which is cause invisibility.
+
+314
+00:17:28,700 --> 00:17:31,570
+We can do fall, which is float in the air.
+
+315
+00:17:31,630 --> 00:17:33,335
+However, I think something's behind me.
+
+316
+00:17:38,490 --> 00:17:42,250
+There is obviously sus, which is sense danger.
+
+317
+00:17:42,310 --> 00:17:44,957
+The sun, which is create light.
+
+318
+00:17:46,280 --> 00:17:48,684
+I think we have to do it just because, right?
+
+319
+00:17:52,930 --> 00:17:55,463
+You cast the enchantment and a calm voice begins to speak to you.
+
+320
+00:17:56,790 --> 00:17:59,397
+This part of the forest is thick with Snattercats.
+
+321
+00:18:00,560 --> 00:18:03,007
+They're invisible unless they have their eyes open.
+
+322
+00:18:03,970 --> 00:18:06,590
+Their sense of smell is good enough to track you down.
+
+323
+00:18:06,630 --> 00:18:07,130
+Okay.
+
+324
+00:18:09,040 --> 00:18:09,540
+Okay.
+
+325
+00:18:14,230 --> 00:18:14,958
+I think we keep moving.
+
+326
+00:18:15,950 --> 00:18:16,632
+I have two health.
+
+327
+00:18:19,820 --> 00:18:20,729
+You pick up your pace.
+
+328
+00:18:20,830 --> 00:18:23,118
+If you walk for long enough after all, the sun will rise.
+
+329
+00:18:26,850 --> 00:18:27,533
+It's decision time.
+
+330
+00:18:28,900 --> 00:18:29,400
+Where we going?
+
+331
+00:18:30,510 --> 00:18:31,010
+VODs?
+
+332
+00:18:33,030 --> 00:18:34,066
+Put a two-minute poll up.
+
+333
+00:18:34,310 --> 00:18:37,016
+Are we going east or are we going south?
+
+334
+00:18:38,700 --> 00:18:42,428
+Very different directions, considering this is gonna have us go all over here.
+
+335
+00:18:43,190 --> 00:18:44,989
+This one's gonna have us go all over here.
+
+336
+00:18:45,090 --> 00:18:46,781
+Keep in mind, this is very important.
+
+337
+00:18:48,070 --> 00:18:49,662
+How many choices are in the game, really?
+
+338
+00:18:50,630 --> 00:18:51,954
+Uh, fuckload.
+
+339
+00:18:53,680 --> 00:18:54,445
+Uh, shitload.
+
+340
+00:18:56,940 --> 00:19:01,656
+So it's not like, oh, okay, this probably all connects to the same thing.
+
+341
+00:19:02,920 --> 00:19:03,420
+A lot.
+
+342
+00:19:13,360 --> 00:19:14,439
+That doesn't mean you can swear.
+
+343
+00:19:14,480 --> 00:19:17,616
+Oh yeah, when we play Sorcery, I gotta go PG-13 mode.
+
+344
+00:19:18,340 --> 00:19:18,840
+You're right.
+
+345
+00:19:23,300 --> 00:19:23,800
+Pretty much 50 50.
+
+346
+00:19:26,200 --> 00:19:28,445
+Every time I click out of here, you're going to see my background, but it's alright.
+
+347
+00:19:31,090 --> 00:19:31,590
+It is 50 50.
+
+348
+00:19:33,310 --> 00:19:34,593
+That means it's streamer's choice by the way.
+
+349
+00:19:41,670 --> 00:19:42,751
+50-50 is streamer's choice.
+
+350
+00:19:52,100 --> 00:19:55,669
+The game is like Elden Ring, but you're not allowed to leave the map screen.
+
+351
+00:19:55,930 --> 00:19:57,692
+Time that person out for six or seven months.
+
+352
+00:20:11,270 --> 00:20:12,589
+Alright, where are we going?
+
+353
+00:20:12,630 --> 00:20:15,856
+Maybe we'll make all the polls 60 seconds.
+
+354
+00:20:18,000 --> 00:20:19,850
+We're not gonna do a poll for every single choice.
+
+355
+00:20:19,910 --> 00:20:22,157
+I'm just, you know, showing that sometimes we do it.
+
+356
+00:20:25,950 --> 00:20:27,975
+You ever beat this one the try-hard way?
+
+357
+00:20:29,960 --> 00:20:32,696
+No, every time I've ever played Sorcery again, I kind of just casually play it.
+
+358
+00:20:33,320 --> 00:20:35,265
+I don't ever do any, like, the meta or, like...
+
+359
+00:20:36,970 --> 00:20:38,702
+I know there's a way you can get them all pretty quickly.
+
+360
+00:20:39,830 --> 00:20:40,493
+Is it still 50-50?
+
+361
+00:20:42,460 --> 00:20:43,574
+Well, something has to win.
+
+362
+00:20:44,060 --> 00:20:47,130
+There's no such thing as a tie on this Twitch poll.
+
+363
+00:20:50,300 --> 00:20:50,800
+This way.
+
+364
+00:20:51,440 --> 00:20:52,205
+Okay, south it is.
+
+365
+00:20:52,970 --> 00:20:53,470
+Thanks for playing.
+
+366
+00:20:57,290 --> 00:21:00,018
+You walk on between the trees, the dead of night is still and cold.
+
+367
+00:21:00,840 --> 00:21:02,433
+Something prowls close at hand.
+
+368
+00:21:03,320 --> 00:21:07,006
+Suddenly, you catch a pair of eyes in a low bush.
+
+369
+00:21:09,570 --> 00:21:10,289
+Look at the eyes.
+
+370
+00:21:10,330 --> 00:21:11,853
+Alright, this is a Schneider cat.
+
+371
+00:21:15,620 --> 00:21:16,726
+I think we need to just...
+
+372
+00:21:17,610 --> 00:21:18,110
+I don't know.
+
+373
+00:21:18,670 --> 00:21:19,170
+I'm gonna look.
+
+374
+00:21:23,530 --> 00:21:25,698
+The artwork is amazing in this, by the way.
+
+375
+00:21:26,140 --> 00:21:28,103
+They pull it, essentially they rip it right from the books.
+
+376
+00:21:32,550 --> 00:21:36,707
+The eyes are narrow with thin vertical pupils and orange irises.
+
+377
+00:21:37,470 --> 00:21:40,958
+A moment later, another pair of eyes appear, followed slowly by a body.
+
+378
+00:21:41,820 --> 00:21:44,515
+These creatures are becoming visible as you watch.
+
+379
+00:21:45,340 --> 00:21:46,822
+These must be Snattocats.
+
+380
+00:21:52,150 --> 00:21:53,970
+There they are.
+
+381
+00:21:53,970 --> 00:21:54,470
+Look at them.
+
+382
+00:21:54,750 --> 00:21:55,309
+Keep walking.
+
+383
+00:21:55,350 --> 00:21:56,575
+Alright, what if I just keep looking at them?
+
+384
+00:22:00,150 --> 00:22:00,955
+I'm gonna look at them more.
+
+385
+00:22:03,490 --> 00:22:07,598
+They are about the size of a large dog with ugly snub noses.
+
+386
+00:22:08,360 --> 00:22:11,368
+Their black fur is trimmed with yellow flashes.
+
+387
+00:22:12,310 --> 00:22:16,440
+One of the creatures steps out of the bushes to stand in front of you, then vanishes.
+
+388
+00:22:16,480 --> 00:22:18,586
+Oh, shit!
+
+389
+00:22:20,190 --> 00:22:20,712
+Maybe just listen.
+
+390
+00:22:23,460 --> 00:22:24,003
+You listen.
+
+391
+00:22:25,490 --> 00:22:28,749
+Footsteps across the leaves and branches cannot be disguised.
+
+392
+00:22:28,850 --> 00:22:30,872
+The cats are pacing towards you.
+
+393
+00:22:37,540 --> 00:22:38,040
+Cloud.
+
+394
+00:22:39,410 --> 00:22:40,054
+What can I do here?
+
+395
+00:22:42,690 --> 00:22:43,190
+Rock.
+
+396
+00:22:43,990 --> 00:22:44,976
+Turn to stone.
+
+397
+00:22:45,700 --> 00:22:46,622
+I don't have any stone dust.
+
+398
+00:22:50,630 --> 00:22:51,736
+Uh, gob.
+
+399
+00:22:52,480 --> 00:22:53,067
+Summon a goblin.
+
+400
+00:22:54,220 --> 00:22:55,847
+This is free, by the way.
+
+401
+00:22:56,670 --> 00:22:57,721
+This does not cost stamina.
+
+402
+00:22:58,590 --> 00:23:00,374
+We might get a goblin friend to come help us.
+
+403
+00:23:02,700 --> 00:23:04,116
+Gak is cause fear.
+
+404
+00:23:04,420 --> 00:23:05,344
+I don't have the face mask.
+
+405
+00:23:09,200 --> 00:23:10,129
+Gum is glue.
+
+406
+00:23:10,190 --> 00:23:11,169
+I don't have glue.
+
+407
+00:23:11,210 --> 00:23:14,229
+I think we have to have a goblin come out because it's free and I only have two.
+
+408
+00:23:14,310 --> 00:23:16,697
+Yeah, all these are going to cost at least one.
+
+409
+00:23:17,560 --> 00:23:18,218
+This one's three.
+
+410
+00:23:18,300 --> 00:23:18,800
+Yeah.
+
+411
+00:23:18,840 --> 00:23:19,869
+Let's see what a goblin's gonna do here.
+
+412
+00:23:21,020 --> 00:23:22,510
+I have five goblin teeth, so we're good.
+
+413
+00:23:22,550 --> 00:23:23,472
+Let's let it roll.
+
+414
+00:23:27,220 --> 00:23:31,189
+You pull a goblin tooth from your pack and drop it on the ground, casting your spell across it.
+
+415
+00:23:31,630 --> 00:23:36,518
+The tooth erupts into a column of smoke and a moment later, a goblin warrior is standing in front of you.
+
+416
+00:23:37,980 --> 00:23:41,412
+Order the goblin to attack or hide behind the goblin.
+
+417
+00:23:43,700 --> 00:23:44,200
+Attack!
+
+418
+00:23:45,500 --> 00:23:52,257
+You direct the goblin forward, ordering it to draw its sword, but the goblin is stupid and does not realize the Snaticat is even there.
+
+419
+00:23:53,560 --> 00:23:56,276
+A moment later, your little champion is dead in the mud.
+
+420
+00:23:56,900 --> 00:23:58,707
+It's little throat slit.
+
+421
+00:23:59,510 --> 00:24:02,317
+The body disappears in a puff of smoke and you draw your sword.
+
+422
+00:24:03,640 --> 00:24:04,140
+I should have...
+
+423
+00:24:04,810 --> 00:24:05,452
+Okay, this is bad.
+
+424
+00:24:09,060 --> 00:24:10,430
+So there is combat in this game.
+
+425
+00:24:10,470 --> 00:24:13,817
+For those of you that need to understand how this works, I will give a very brief overview.
+
+426
+00:24:15,260 --> 00:24:21,429
+It's just, like, bluffing the video game, because I have a stamina bar that's 9 points.
+
+427
+00:24:22,270 --> 00:24:24,157
+Snaticat has a stamina bar that's 7 points.
+
+428
+00:24:25,060 --> 00:24:29,716
+No, it's also it's probably eight because look at how big it is.
+
+429
+00:24:31,020 --> 00:24:36,188
+So how this works is if I hit defend, I won't do anything.
+
+430
+00:24:37,210 --> 00:24:40,295
+If this character attacks, I will always take one damage.
+
+431
+00:24:42,960 --> 00:24:44,529
+I will, yeah, this is health.
+
+432
+00:24:44,770 --> 00:24:45,969
+Stamina is health in this game.
+
+433
+00:24:46,050 --> 00:24:47,263
+This is like a different bar.
+
+434
+00:24:47,870 --> 00:24:50,640
+So, some people's bars are this tall, some people have
+
+435
+00:24:50,780 --> 00:24:53,214
+this big and some people this isn't gonna be hard.
+
+436
+00:24:54,260 --> 00:24:59,557
+So again, I have to make sure that if I am going to do this,
+
+437
+00:25:00,460 --> 00:25:03,276
+that it will be higher than what they do.
+
+438
+00:25:04,000 --> 00:25:05,925
+So if I go, okay, I'm gonna go 4.1 for strength.
+
+439
+00:25:07,530 --> 00:25:13,525
+and the Snaticat does 4.2, I lose and I take damage and it'll kill me because it's going to do like three or four damage.
+
+440
+00:25:15,570 --> 00:25:19,838
+If I defend, it'll always be one damage I take if they attack too.
+
+441
+00:25:20,620 --> 00:25:23,933
+Now, here's a very important thing for you to realize.
+
+442
+00:25:25,560 --> 00:25:31,276
+If I go full blast, it'll be fine, but then my bar is zero.
+
+443
+00:25:32,880 --> 00:25:36,388
+When the bar- it takes a few turns to recharge this.
+
+444
+00:25:37,530 --> 00:25:39,339
+So you can really get yourself in a lot of trouble.
+
+445
+00:25:41,350 --> 00:25:42,854
+Uh, I'm gonna say it's 1v1.
+
+446
+00:25:45,020 --> 00:25:46,312
+It's gonna be, I'm going full blast.
+
+447
+00:25:47,120 --> 00:25:53,889
+And it was a stupid idea because I just burnt almost my whole stamina bar and I did nothing.
+
+448
+00:25:54,910 --> 00:25:55,912
+Because the cat's invisible.
+
+449
+00:26:01,320 --> 00:26:02,303
+You can't even see it.
+
+450
+00:26:04,310 --> 00:26:07,140
+The Snaticat stares hard at you then closes its eyes and vanishes.
+
+451
+00:26:07,180 --> 00:26:08,899
+You take a risk and charge head on.
+
+452
+00:26:08,960 --> 00:26:11,570
+Okay.
+
+453
+00:26:13,940 --> 00:26:14,663
+I'm dead in one hit.
+
+454
+00:26:18,140 --> 00:26:25,738
+Your caution pays off as the slavering cat appears suddenly diving for your blood, eyes wide open, now staring with murderous intent.
+
+455
+00:26:26,400 --> 00:26:28,536
+You react on instinct, dodging behind a tree for cover.
+
+456
+00:26:29,140 --> 00:26:30,370
+You're shaken but mostly unharmed.
+
+457
+00:26:31,520 --> 00:26:33,213
+The Snattercat closes its eyes once more.
+
+458
+00:26:34,060 --> 00:26:36,272
+You see it is tensing, preparing to pounce.
+
+459
+00:26:37,780 --> 00:26:38,772
+I gotta go full blast on this.
+
+460
+00:26:39,500 --> 00:26:40,002
+Yep, got it.
+
+461
+00:26:42,790 --> 00:26:43,290
+Good.
+
+462
+00:26:45,130 --> 00:26:45,430
+OK.
+
+463
+00:26:45,430 --> 00:26:45,930
+I am.
+
+464
+00:26:45,990 --> 00:26:46,653
+I need to pray to the
+
+465
+00:26:51,270 --> 00:26:51,770
+We're good.
+
+466
+00:26:51,770 --> 00:26:52,400
+Alright.
+
+467
+00:26:52,400 --> 00:26:53,328
+I got five health from that.
+
+468
+00:26:54,780 --> 00:26:56,889
+He's gonna go away now, but I prayed to the ape.
+
+469
+00:26:57,210 --> 00:26:57,715
+Everything's good.
+
+470
+00:26:59,410 --> 00:26:59,934
+I have more health.
+
+471
+00:27:02,150 --> 00:27:04,620
+If something bad happens later, then that's just the way it is.
+
+472
+00:27:04,640 --> 00:27:05,451
+Alright, what did he do last?
+
+473
+00:27:06,180 --> 00:27:06,680
+Like, four?
+
+474
+00:27:08,140 --> 00:27:08,972
+How much bar does he have?
+
+475
+00:27:09,520 --> 00:27:10,020
+I'm going...
+
+476
+00:27:11,220 --> 00:27:11,720
+Okay.
+
+477
+00:27:13,910 --> 00:27:15,320
+This is going to be a huge full bar attack.
+
+478
+00:27:16,810 --> 00:27:19,630
+Snaticat does not reappear and your blade finds only empty air.
+
+479
+00:27:19,690 --> 00:27:20,356
+Alright, now I defend.
+
+480
+00:27:21,870 --> 00:27:22,370
+Oh, okay.
+
+481
+00:27:24,100 --> 00:27:25,740
+Nothing else happens.
+
+482
+00:27:25,780 --> 00:27:26,260
+You wait.
+
+483
+00:27:26,260 --> 00:27:27,656
+Eyes fixed on the empty air.
+
+484
+00:27:27,980 --> 00:27:28,480
+Again.
+
+485
+00:27:28,860 --> 00:27:29,360
+Yep.
+
+486
+00:27:31,700 --> 00:27:32,200
+Okay.
+
+487
+00:27:34,130 --> 00:27:35,086
+Snaticat runs for your throat.
+
+488
+00:27:35,310 --> 00:27:38,090
+Quick as a flash, you leap out of the way, but you cannot defend forever.
+
+489
+00:27:38,130 --> 00:27:42,282
+Alright, Snaticat just used full stamina bar.
+
+490
+00:27:44,810 --> 00:27:45,310
+I'm gonna defend.
+
+491
+00:27:49,970 --> 00:27:50,715
+You stay crouched.
+
+492
+00:27:51,540 --> 00:27:53,099
+You sense the Snaticat prowling.
+
+493
+00:27:53,220 --> 00:27:54,418
+It is somewhere very close.
+
+494
+00:27:54,580 --> 00:27:56,686
+You can almost feel its hot, wet breath.
+
+495
+00:27:58,390 --> 00:27:58,957
+You think it appears?
+
+496
+00:28:00,050 --> 00:28:00,769
+I'm going all in.
+
+497
+00:28:00,810 --> 00:28:01,310
+Got it.
+
+498
+00:28:09,070 --> 00:28:14,187
+You bring all your strength to bear on the creature's hide, the Staticat turns on the spot, prowling the space between you.
+
+499
+00:28:15,170 --> 00:28:17,638
+Snatic head fades from view as it turns about on the spot.
+
+500
+00:28:18,260 --> 00:28:18,786
+I'm going in again.
+
+501
+00:28:20,140 --> 00:28:20,640
+See you later.
+
+502
+00:28:21,570 --> 00:28:22,348
+Only one damage?
+
+503
+00:28:22,430 --> 00:28:22,930
+What?
+
+504
+00:28:25,640 --> 00:28:27,487
+Its fur seems to bristle with electricity.
+
+505
+00:28:28,110 --> 00:28:30,817
+You turn your grip about for a wild attack and the blow lands deep.
+
+506
+00:28:31,820 --> 00:28:37,487
+The Snaticat wails in agony with a keening, almost human sound.
+
+507
+00:28:40,250 --> 00:28:40,750
+Do I dare?
+
+508
+00:28:42,570 --> 00:28:43,070
+Oh, I did it!
+
+509
+00:28:43,290 --> 00:28:44,876
+With .1 damage.
+
+510
+00:28:46,000 --> 00:28:46,480
+I got it.
+
+511
+00:28:46,480 --> 00:28:46,980
+Nice.
+
+512
+00:28:48,950 --> 00:28:51,498
+You risk a swipe, your sword plunges deep into the creature's throat.
+
+513
+00:28:52,140 --> 00:28:56,127
+It drops to the ground and those delicate, powerful eyelids close.
+
+514
+00:28:57,510 --> 00:28:58,010
+Continue.
+
+515
+00:28:59,290 --> 00:29:03,250
+The other Snaticats prowl closer, slowly circling around you.
+
+516
+00:29:03,350 --> 00:29:03,850
+Uh-oh.
+
+517
+00:29:04,630 --> 00:29:05,653
+Did I gotta do this a few times?
+
+518
+00:29:08,320 --> 00:29:10,712
+Do I continue or do I fight or do I just try to get out?
+
+519
+00:29:12,360 --> 00:29:12,899
+Fight the next one.
+
+520
+00:29:12,940 --> 00:29:13,440
+Let's go.
+
+521
+00:29:15,590 --> 00:29:17,945
+You pick the next closest creature and ready your attack.
+
+522
+00:29:18,710 --> 00:29:20,504
+The remaining Snaticats look between each other.
+
+523
+00:29:21,350 --> 00:29:22,817
+Then close their eyes and vanish from view.
+
+524
+00:29:23,360 --> 00:29:25,690
+The leaves rustle as they disappear into the trees.
+
+525
+00:29:27,860 --> 00:29:28,504
+Oh, cowards.
+
+526
+00:29:30,820 --> 00:29:32,366
+Pry loose the dead cat's teeth.
+
+527
+00:29:33,310 --> 00:29:34,735
+Yeah, there's probably going to be magical items here.
+
+528
+00:29:36,400 --> 00:29:39,837
+Working with the tip of your blade, you pry free the creature's front two incisor teeth.
+
+529
+00:29:40,500 --> 00:29:43,848
+It's bloody work, and once done, that grass underfoot is sodden.
+
+530
+00:29:44,850 --> 00:29:45,822
+Then there's nothing more to do.
+
+531
+00:29:46,490 --> 00:29:48,797
+You walk away, wiping invisible blood from your blade.
+
+532
+00:29:49,640 --> 00:29:52,786
+Something massive looms between the trees south of here.
+
+533
+00:29:55,110 --> 00:29:58,306
+You must continue your journey, but you are weaker than you realize.
+
+534
+00:29:59,110 --> 00:30:03,425
+Perhaps you should simply rest here for a few hours and regain some strength.
+
+535
+00:30:04,990 --> 00:30:05,490
+Yeah.
+
+536
+00:30:08,210 --> 00:30:12,679
+gratefully you seat yourself and enter the meditative state taught to you by your masters.
+
+537
+00:30:13,380 --> 00:30:15,511
+A sensation of great peace enters your body.
+
+538
+00:30:17,320 --> 00:30:17,906
+Hours pass.
+
+539
+00:30:19,260 --> 00:30:20,847
+In the distance, the sun breaks over the horizon.
+
+540
+00:30:21,510 --> 00:30:24,105
+You've been awake all night and are weaker for it.
+
+541
+00:30:24,930 --> 00:30:25,952
+You stand once more.
+
+542
+00:30:29,440 --> 00:30:30,640
+Day 8, in the forest.
+
+543
+00:30:30,660 --> 00:30:35,510
+During the past day, you reached the forest of Snata and you defeated the Moon Serpent, the first of the seven serpents.
+
+544
+00:30:35,590 --> 00:30:37,859
+We did beat the Moon Serpent.
+
+545
+00:30:37,980 --> 00:30:38,100
+Okay.
+
+546
+00:30:38,100 --> 00:30:38,600
+Okay.
+
+547
+00:30:41,740 --> 00:30:42,840
+Did it take my stamina away?
+
+548
+00:30:42,860 --> 00:30:43,860
+Alright.
+
+549
+00:30:43,860 --> 00:30:45,190
+Well, obviously we're going to keep going south.
+
+550
+00:30:45,230 --> 00:30:46,192
+We're not going to go back up that way.
+
+551
+00:30:49,180 --> 00:30:52,877
+You follow what might be a path, and it might be an old river, through the trees of the forest.
+
+552
+00:30:53,520 --> 00:30:55,587
+As the morning moves on, the wind begins to rise.
+
+553
+00:30:56,610 --> 00:31:02,487
+you are standing in the shadow of some colossal stone structure that rises up from the trees and disappears into the clouds.
+
+554
+00:31:03,350 --> 00:31:04,122
+You stride forward.
+
+555
+00:31:04,670 --> 00:31:08,646
+You must reach Iklala and the road to lower Zamin.
+
+556
+00:31:09,590 --> 00:31:10,973
+Every passing day brings danger.
+
+557
+00:31:18,850 --> 00:31:20,658
+That bird is fucking loud.
+
+558
+00:31:23,190 --> 00:31:24,844
+Things rustle in the branches all around.
+
+559
+00:31:25,510 --> 00:31:29,106
+As the sun climbs towards Zenith, the wind picks up.
+
+560
+00:31:29,990 --> 00:31:33,078
+You emerge into something of a clearing with a stone pillar at its heart.
+
+561
+00:31:33,940 --> 00:31:36,213
+Not a tower, but one leg of an enormous arch,
+
+562
+00:31:37,540 --> 00:31:38,867
+built such an incredible thing.
+
+563
+00:31:39,570 --> 00:31:40,889
+And how long ago was it done?
+
+564
+00:31:40,950 --> 00:31:45,995
+Cool.
+
+565
+00:31:51,360 --> 00:31:56,197
+The trees are thinner, replaced by climbing weeds and shrubs that grow in and around the broken stones of the bridge.
+
+566
+00:31:56,940 --> 00:31:59,106
+You make your way to a point where the path splits.
+
+567
+00:32:00,530 --> 00:32:01,238
+Look up at the arch.
+
+568
+00:32:02,310 --> 00:32:04,284
+You crane your neck back to look at the stone pillar.
+
+569
+00:32:05,130 --> 00:32:09,318
+Made of bricks, each one of a normal size, but thousands upon thousands in number.
+
+570
+00:32:10,180 --> 00:32:16,015
+They climb up into the air in a stack no wider than a tree, but three times taller than the tallest in the forest.
+
+571
+00:32:17,780 --> 00:32:18,280
+Look higher.
+
+572
+00:32:20,250 --> 00:32:26,559
+Then, almost beyond what you can see, the stone begins to form a curve, branching into the beginning of an arch.
+
+573
+00:32:27,560 --> 00:32:29,306
+But the rest of the arch has crumbled into ruin.
+
+574
+00:32:30,490 --> 00:32:32,063
+And this single leg is all that remains.
+
+575
+00:32:32,970 --> 00:32:37,417
+The pillar might be climbable, otherwise several paths lead into the trees.
+
+576
+00:32:38,940 --> 00:32:41,289
+Alright, this is where it's going to get funky.
+
+577
+00:32:44,220 --> 00:32:46,333
+Uh, we're not, we're not leaving.
+
+578
+00:32:47,440 --> 00:32:49,344
+Climb the pillar, but where's that going to put us?
+
+579
+00:32:52,050 --> 00:32:52,714
+So we started here.
+
+580
+00:32:53,860 --> 00:32:54,651
+We couldn't go across.
+
+581
+00:32:55,360 --> 00:32:56,609
+This will get us on the top of the bridge.
+
+582
+00:32:58,260 --> 00:32:59,871
+Is there anything on the top of the bridge that's important?
+
+583
+00:33:01,220 --> 00:33:03,403
+Or do we just simply go down here?
+
+584
+00:33:07,970 --> 00:33:08,755
+Pray to the ape.
+
+585
+00:33:09,440 --> 00:33:10,223
+I can't, I already did.
+
+586
+00:33:12,330 --> 00:33:13,573
+Uh, yeah, whatever, let's climb it.
+
+587
+00:33:17,100 --> 00:33:20,476
+Intrigued, you approach one of the brick pillars to see if it might be climbable.
+
+588
+00:33:21,260 --> 00:33:25,157
+Indeed, the stones are worn and filled with pock-marked holes in finger grips.
+
+589
+00:33:25,960 --> 00:33:28,815
+But you cannot seem to manage the climb up while holding your sword.
+
+590
+00:33:29,760 --> 00:33:33,186
+You will have to unbuckle your blade if you want to climb up.
+
+591
+00:33:35,450 --> 00:33:36,260
+What do I have for a weapon?
+
+592
+00:33:37,150 --> 00:33:39,033
+Because if I lose this, I'm going to be fucking really mad.
+
+593
+00:33:43,300 --> 00:33:44,864
+Okay, I have a hewing axe.
+
+594
+00:33:50,360 --> 00:33:53,025
+I don't want to lose any items.
+
+595
+00:33:55,310 --> 00:33:57,517
+Thank you.
+
+596
+00:34:01,610 --> 00:34:02,780
+It's alright, it's just a generic sword.
+
+597
+00:34:03,910 --> 00:34:05,294
+I think the axe is the more important one though.
+
+598
+00:34:07,540 --> 00:34:08,040
+Alright, let's go.
+
+599
+00:34:08,400 --> 00:34:08,900
+Fine.
+
+600
+00:34:11,750 --> 00:34:18,187
+You unbuckle your weapon and leave them in a tidy pile at the foot of the pillar, covering them up with large leaves.
+
+601
+00:34:19,110 --> 00:34:19,856
+Then you begin to climb.
+
+602
+00:34:21,590 --> 00:34:26,258
+The going is tough, and once you start, you begin to understand quite how tall the stone pillar is.
+
+603
+00:34:27,300 --> 00:34:30,348
+You've barely reached the forest canopy when you need to stop for breath.
+
+604
+00:34:31,170 --> 00:34:34,377
+And at the same time, you are not even a third of the way to the top of the arch.
+
+605
+00:34:36,040 --> 00:34:37,365
+I have an opportunity to stop doing this.
+
+606
+00:34:41,380 --> 00:34:42,457
+Uh, we don't have the ape anymore.
+
+607
+00:34:42,680 --> 00:34:43,183
+Keep that in mind.
+
+608
+00:34:45,980 --> 00:34:47,767
+You keep climbing after five more minutes.
+
+609
+00:34:48,670 --> 00:34:53,307
+Your arms are aching with the effort, but you have an incredible view across the forest.
+
+610
+00:34:54,070 --> 00:34:57,559
+It fills this basin from the mountains in the east to those in the west.
+
+611
+00:34:58,040 --> 00:35:01,528
+Its canopy so tightly self-entwined, it is almost like a sea.
+
+612
+00:35:02,570 --> 00:35:04,589
+The top of the bridge is still some distance above you.
+
+613
+00:35:04,670 --> 00:35:07,817
+Okay.
+
+614
+00:35:09,500 --> 00:35:10,000
+Let's go.
+
+615
+00:35:13,520 --> 00:35:16,928
+You climb even higher until your arms begin to scream with pain.
+
+616
+00:35:17,650 --> 00:35:22,198
+You are so high up now that to drop would not simply be fatal,
+
+617
+00:35:23,040 --> 00:35:25,807
+It would be enough to bury you six feet into the Earth.
+
+618
+00:35:26,850 --> 00:35:30,802
+Before your arms give out, you swing yourself into one of the bridge's levels to rest.
+
+619
+00:35:33,430 --> 00:35:34,661
+Some wily coyote shit.
+
+620
+00:35:35,670 --> 00:35:37,257
+I'm losing stamina too, that's not good.
+
+621
+00:35:37,800 --> 00:35:38,300
+Alright, rest.
+
+622
+00:35:40,610 --> 00:35:43,846
+This is a lower roadway, one layer down from the top of the bridge.
+
+623
+00:35:44,570 --> 00:35:47,738
+Perhaps this was used for servants or goods trucks.
+
+624
+00:35:48,480 --> 00:35:50,011
+When the road above was for nobles,
+
+625
+00:35:51,220 --> 00:35:56,947
+At any rate, there seems to be no stairs or ramps to the higher level, but the view is incredible.
+
+626
+00:35:59,630 --> 00:36:00,130
+Maybe the bridge.
+
+627
+00:36:03,980 --> 00:36:11,438
+You pause to admire the arches holding up the layer above, graceful giant stones stacked with unerring precision.
+
+628
+00:36:12,280 --> 00:36:17,976
+Whoever built this must have been three times the size of the largest hill giant, and yet as dexterous as a weaver.
+
+629
+00:36:19,260 --> 00:36:21,252
+Scratched into the stone, you see a small insignia.
+
+630
+00:36:22,460 --> 00:36:27,311
+The wind blasts through the arches for a moment, making a fluting, moaning sound.
+
+631
+00:36:31,300 --> 00:36:31,800
+Whoa.
+
+632
+00:36:32,790 --> 00:36:33,290
+Looking.
+
+633
+00:36:40,340 --> 00:36:41,082
+Okay, what does it say?
+
+634
+00:36:44,310 --> 00:36:46,987
+The emblem forms the shape of a jagged peak.
+
+635
+00:36:47,510 --> 00:36:49,404
+You recognize it, of course, from your training.
+
+636
+00:36:50,150 --> 00:36:56,118
+It is the jagged rocks of High Zamen, on which stands the fortress of the Archmage.
+
+637
+00:36:57,360 --> 00:36:59,667
+These stones were set by Xamin magic then.
+
+638
+00:37:00,810 --> 00:37:04,958
+It is said the Archmage is old, but surely not so old as to have overseen this.
+
+639
+00:37:05,940 --> 00:37:07,485
+Something rustles in the weeds nearby.
+
+640
+00:37:08,870 --> 00:37:09,372
+What are the weeds?
+
+641
+00:37:11,960 --> 00:37:13,334
+You approach the bushes, then freeze.
+
+642
+00:37:13,880 --> 00:37:15,399
+A pair of eyes is staring back.
+
+643
+00:37:15,460 --> 00:37:15,960
+Uh-oh.
+
+644
+00:37:22,170 --> 00:37:23,893
+J- jump off the bridge?
+
+645
+00:37:27,640 --> 00:37:29,872
+But what if it- okay, what if it's not a Snaticat?
+
+646
+00:37:31,520 --> 00:37:32,563
+Jump off the bridge, I dare you.
+
+647
+00:37:35,230 --> 00:37:36,126
+You are trapped up here.
+
+648
+00:37:36,330 --> 00:37:37,870
+No way to escape and no way to fight.
+
+649
+00:37:37,890 --> 00:37:39,263
+There is little choice but to jump.
+
+650
+00:37:40,010 --> 00:37:43,718
+So without thinking too hard, you turn and fling yourself over the side.
+
+651
+00:37:44,560 --> 00:37:46,043
+It is a long way to fall.
+
+652
+00:37:53,720 --> 00:37:55,746
+You hit the ground with a neck-twisting thump.
+
+653
+00:37:56,990 --> 00:37:58,218
+You have fallen to your death.
+
+654
+00:37:58,580 --> 00:37:59,080
+Game over.
+
+655
+00:38:06,170 --> 00:38:07,096
+Alright, that was for fun.
+
+656
+00:38:07,640 --> 00:38:08,566
+That was for a joke.
+
+657
+00:38:10,520 --> 00:38:11,020
+We go back.
+
+658
+00:38:14,010 --> 00:38:15,353
+We're going back to here.
+
+659
+00:38:18,560 --> 00:38:19,622
+There is a rewind feature.
+
+660
+00:38:23,670 --> 00:38:24,388
+No rewinds.
+
+661
+00:38:24,490 --> 00:38:25,095
+Yeah, we...
+
+662
+00:38:25,740 --> 00:38:26,240
+Okay.
+
+663
+00:38:27,610 --> 00:38:29,628
+What's the rule for this playthrough here?
+
+664
+00:38:29,850 --> 00:38:30,270
+I forgot.
+
+665
+00:38:30,270 --> 00:38:30,871
+I think it was three.
+
+666
+00:38:34,300 --> 00:38:35,287
+Three per stream, right?
+
+667
+00:38:37,100 --> 00:38:37,560
+Doesn't matter.
+
+668
+00:38:37,560 --> 00:38:41,490
+Alright, so let's get back to where we were.
+
+669
+00:38:41,690 --> 00:38:43,696
+It was I searched the weeds.
+
+670
+00:38:45,240 --> 00:38:46,499
+There's a pair of eyes staring back.
+
+671
+00:38:46,540 --> 00:38:47,518
+But what kind of eyes?
+
+672
+00:38:47,640 --> 00:38:48,140
+Do I know?
+
+673
+00:38:48,140 --> 00:38:50,929
+A pair of eyes is staring back.
+
+674
+00:38:51,190 --> 00:38:51,981
+This could be a person.
+
+675
+00:38:52,590 --> 00:38:53,659
+This could be a different animal.
+
+676
+00:38:53,820 --> 00:38:54,320
+I'm gonna listen.
+
+677
+00:38:56,610 --> 00:38:57,777
+You've listened intently.
+
+678
+00:38:58,360 --> 00:39:01,857
+Something is crawling on its belly towards trying to stay hidden.
+
+679
+00:39:02,560 --> 00:39:04,702
+Whatever is lurking there, it is crawling closer.
+
+680
+00:39:12,910 --> 00:39:13,855
+Yeah, probably snake.
+
+681
+00:39:16,790 --> 00:39:17,290
+Curious.
+
+682
+00:39:23,590 --> 00:39:24,090
+Mud.
+
+683
+00:39:27,340 --> 00:39:28,639
+I could throw a fireball in there.
+
+684
+00:39:28,680 --> 00:39:32,089
+I could just whip a fireball in there.
+
+685
+00:39:32,530 --> 00:39:33,193
+But I don't know what it is.
+
+686
+00:39:36,850 --> 00:39:38,634
+Uh, walk is shield.
+
+687
+00:39:41,400 --> 00:39:44,340
+Wall, I believe it's wall, is create an invisible wall.
+
+688
+00:39:44,380 --> 00:39:45,881
+Too much stamina.
+
+689
+00:39:55,090 --> 00:39:55,692
+Float in the air.
+
+690
+00:39:57,540 --> 00:39:58,236
+Shield is probably good.
+
+691
+00:39:58,420 --> 00:39:58,920
+Yeah.
+
+692
+00:40:01,690 --> 00:40:04,184
+Walk is only one, but it does require something, doesn't it?
+
+693
+00:40:05,170 --> 00:40:06,974
+Requires one stamina and one gold piece.
+
+694
+00:40:09,320 --> 00:40:11,355
+Yeah, let's do it.
+
+695
+00:40:12,060 --> 00:40:13,490
+You place a gold piece on your...
+
+696
+00:40:13,550 --> 00:40:14,203
+I have 28 gold.
+
+697
+00:40:14,590 --> 00:40:15,090
+Plenty of money.
+
+698
+00:40:15,650 --> 00:40:18,647
+You place a gold piece on your wrist and cast a spell, and a moment later, the coin is gone.
+
+699
+00:40:19,150 --> 00:40:21,798
+You feel the weight of an invisible shield on your arm.
+
+700
+00:40:22,480 --> 00:40:23,854
+At least you will be somewhat defended.
+
+701
+00:40:24,440 --> 00:40:25,862
+The shape moves nearer still.
+
+702
+00:40:31,610 --> 00:40:34,585
+You go over to the bushes and spread them apart with one arm.
+
+703
+00:40:35,490 --> 00:40:40,558
+Lying a shadow inside shadow is a human figure on its front.
+
+704
+00:40:41,600 --> 00:40:44,545
+It looks up at you with eyes just visible through a cloth mask.
+
+705
+00:40:47,530 --> 00:40:50,995
+Now there is a face I have not forgotten.
+
+706
+00:41:00,230 --> 00:41:01,555
+I almost... That's not...
+
+707
+00:41:02,820 --> 00:41:03,462
+It's Flanker!
+
+708
+00:41:06,190 --> 00:41:07,008
+You stare in surprise.
+
+709
+00:41:07,090 --> 00:41:07,797
+It's Flanker.
+
+710
+00:41:09,110 --> 00:41:10,318
+Okay, we almost killed Flanker.
+
+711
+00:41:10,580 --> 00:41:11,484
+I almost threw a fireball at him.
+
+712
+00:41:12,730 --> 00:41:16,158
+The assassin jumps ably to his feet and then brushes himself down.
+
+713
+00:41:17,300 --> 00:41:17,800
+Well met.
+
+714
+00:41:19,880 --> 00:41:20,930
+Okay, we need some context.
+
+715
+00:41:21,960 --> 00:41:26,139
+Flanker is an assassin who tried to kill us in the first game.
+
+716
+00:41:26,360 --> 00:41:28,079
+Spoilers go watch or go play.
+
+717
+00:41:28,180 --> 00:41:31,134
+It's a go play it don't even watch it go
+
+718
+00:41:32,300 --> 00:41:39,878
+go buy this whole series and just get a cup of cocoa dim the lights a little
+
+719
+00:41:40,720 --> 00:41:41,309
+and play it.
+
+720
+00:41:42,000 --> 00:41:44,946
+It's such a wonderful experience.
+
+721
+00:41:46,750 --> 00:41:47,595
+It is so worth it.
+
+722
+00:41:48,580 --> 00:41:50,815
+This is, people that ask, what's your favorite game of all time?
+
+723
+00:41:51,600 --> 00:41:52,407
+This is like top five.
+
+724
+00:41:52,770 --> 00:41:54,365
+Sorcery, the whole series is like top five.
+
+725
+00:41:54,930 --> 00:42:00,196
+This one and the fourth game get kind of really hard and annoying in some places, but still I wouldn't take it off that list.
+
+726
+00:42:03,320 --> 00:42:04,573
+Sorcery, without a doubt.
+
+727
+00:42:05,320 --> 00:42:06,086
+This is probably top five.
+
+728
+00:42:06,510 --> 00:42:07,010
+Ever.
+
+729
+00:42:13,970 --> 00:42:15,680
+Unreal bad taste.
+
+730
+00:42:17,290 --> 00:42:23,407
+Steve Jackson is like the inspiration for a shitload of things that you probably play right now.
+
+731
+00:42:24,530 --> 00:42:32,510
+I'm just telling you, Steve Jackson's fantasy book series, they're the road that has been paved.
+
+732
+00:42:32,610 --> 00:42:33,421
+He paved the road.
+
+733
+00:42:34,030 --> 00:42:35,215
+This shit was made in like the 70s.
+
+734
+00:42:38,610 --> 00:42:39,129
+Ban that guy?
+
+735
+00:42:39,170 --> 00:42:39,670
+No.
+
+736
+00:42:39,900 --> 00:42:40,400
+No.
+
+737
+00:42:40,540 --> 00:42:41,470
+We're not gonna ban anybody.
+
+738
+00:42:42,440 --> 00:42:43,646
+I don't want to ban that person.
+
+739
+00:42:44,590 --> 00:42:47,749
+I want that person to say, hey, wait a minute.
+
+740
+00:42:47,890 --> 00:42:48,634
+Let me give this a chance.
+
+741
+00:42:49,960 --> 00:42:50,460
+They're already gone.
+
+742
+00:42:54,100 --> 00:42:56,864
+No, I'm telling you, it's a wonderful franchise.
+
+743
+00:43:00,310 --> 00:43:01,562
+No, I'm not banned for that.
+
+744
+00:43:02,470 --> 00:43:03,134
+That's an opinion.
+
+745
+00:43:04,060 --> 00:43:05,179
+You think that I have bad taste?
+
+746
+00:43:05,240 --> 00:43:05,776
+That's your opinion.
+
+747
+00:43:05,900 --> 00:43:07,889
+And that you, you can have that.
+
+748
+00:43:10,400 --> 00:43:14,454
+And I'm gonna do some unbearable voice acting, so it's actually probably a good thing that you left.
+
+749
+00:43:16,220 --> 00:43:17,024
+Alright, what are you doing here?
+
+750
+00:43:20,320 --> 00:43:23,535
+Oh, I'm making my way to High Salmon, where I'm needed.
+
+751
+00:43:24,660 --> 00:43:27,370
+You can see the wilds of the Backlands have been harsh on the assassin.
+
+752
+00:43:27,450 --> 00:43:30,154
+His eyes burn with a hollow fire.
+
+753
+00:43:34,360 --> 00:43:35,087
+How did you get here?
+
+754
+00:43:36,360 --> 00:43:37,065
+To this bridge?
+
+755
+00:43:39,460 --> 00:43:41,188
+I leapt across the batterback gorge.
+
+756
+00:43:41,730 --> 00:43:45,878
+I climbed the batterback ridge and used my climbing hooks to descend into the trees.
+
+757
+00:43:46,980 --> 00:43:51,748
+I've killed seven Snattercats before I found this bridge in which to shelter.
+
+758
+00:43:52,790 --> 00:43:53,881
+How have you made the journey?
+
+759
+00:43:54,770 --> 00:43:56,154
+I forget how Jorah Mormont talks.
+
+760
+00:43:58,540 --> 00:44:02,255
+It's supposed to be Jorah Mormont and it was way better like seven years ago.
+
+761
+00:44:03,460 --> 00:44:05,606
+I haven't seen any Game of Thrones in a long time.
+
+762
+00:44:07,050 --> 00:44:07,550
+Okay.
+
+763
+00:44:07,830 --> 00:44:08,937
+How have you made the journey?
+
+764
+00:44:11,050 --> 00:44:11,937
+Uh, I'll tell them about the beacons.
+
+765
+00:44:13,670 --> 00:44:14,755
+By means of the beacons.
+
+766
+00:44:15,920 --> 00:44:16,467
+The beacons?
+
+767
+00:44:17,420 --> 00:44:19,086
+You've used all the magic of the Archmage?
+
+768
+00:44:20,010 --> 00:44:23,585
+Then no doubt he's sending bird-men as we speak to have your head.
+
+769
+00:44:24,890 --> 00:44:30,535
+as he speaks he draws his sword and runs two gloved fingertips along its length honing the edge
+
+770
+00:44:36,900 --> 00:44:37,445
+I had no choice.
+
+771
+00:44:39,060 --> 00:44:40,506
+There is always a further choice.
+
+772
+00:44:41,370 --> 00:44:44,394
+You are reckless, Anilander, and foolish.
+
+773
+00:44:48,320 --> 00:44:49,725
+Will you travel with me?
+
+774
+00:44:51,050 --> 00:44:51,574
+I will not.
+
+775
+00:44:52,500 --> 00:44:54,007
+You are the target of the Archmage.
+
+776
+00:44:54,730 --> 00:44:56,716
+You're of the most powerful enemy in the land.
+
+777
+00:44:57,940 --> 00:45:00,187
+Anor Lander, I do not mean to kill you.
+
+778
+00:45:01,350 --> 00:45:02,729
+I would have done that in episode one.
+
+779
+00:45:02,790 --> 00:45:07,116
+I do not mean you ill, but time spent with you is dangerous.
+
+780
+00:45:10,100 --> 00:45:11,083
+Help me before you go.
+
+781
+00:45:13,030 --> 00:45:14,614
+Remember, you are in my debt.
+
+782
+00:45:16,940 --> 00:45:19,054
+In truth, I know something that may be of use.
+
+783
+00:45:19,960 --> 00:45:23,756
+A black elf whom I killed for her supplies told me that the goddess Throth...
+
+784
+00:45:24,660 --> 00:45:28,608
+is the mortal enemy of the Earth serpent, and can help you defeat him.
+
+785
+00:45:29,790 --> 00:45:31,417
+It may be true, it may not be.
+
+786
+00:45:32,040 --> 00:45:32,783
+I cannot be sure.
+
+787
+00:45:34,910 --> 00:45:43,588
+With a final salute, Two Fingers drawn across the neck in the manner of his guild, Flanker straps his sword to his back and swings himself onto a pillar.
+
+788
+00:45:44,570 --> 00:45:48,607
+With enviable speed, he scrambles up to the top of the bridge.
+
+789
+00:45:49,390 --> 00:45:52,714
+The last you see of him is a figure in black leaping away to the east.
+
+790
+00:45:56,920 --> 00:45:58,043
+Well, good to see a flanker.
+
+791
+00:46:00,690 --> 00:46:01,529
+Yeah, flanker is.
+
+792
+00:46:01,590 --> 00:46:03,962
+This game allows you to have.
+
+793
+00:46:05,430 --> 00:46:07,823
+a handful of characters that
+
+794
+00:46:09,130 --> 00:46:11,924
+you can party up with, if you want to call it that.
+
+795
+00:46:13,110 --> 00:46:14,778
+They all have their own stories, they all have their own stuff.
+
+796
+00:46:15,200 --> 00:46:16,048
+They all can die.
+
+797
+00:46:17,200 --> 00:46:18,671
+They all can die very early.
+
+798
+00:46:19,920 --> 00:46:20,869
+It's a wonderful franchise.
+
+799
+00:46:20,930 --> 00:46:21,430
+Just try it.
+
+800
+00:46:21,430 --> 00:46:22,746
+That's all I'm asking you to do.
+
+801
+00:46:23,030 --> 00:46:23,530
+Try it.
+
+802
+00:46:24,620 --> 00:46:29,856
+Some of you guys tell me that you sit down in the living room with your whole family and watch this stream.
+
+803
+00:46:31,260 --> 00:46:33,527
+Whoever's doing that right now, turn me off now.
+
+804
+00:46:34,590 --> 00:46:35,636
+Go get sorcery.
+
+805
+00:46:36,260 --> 00:46:38,510
+And the whole family can do this.
+
+806
+00:46:40,660 --> 00:46:41,806
+Sit down with your whole family.
+
+807
+00:46:42,550 --> 00:46:43,528
+You do that right now anyways.
+
+808
+00:46:43,610 --> 00:46:44,726
+Sit the whole family down.
+
+809
+00:46:45,010 --> 00:46:45,592
+Make some muffins.
+
+810
+00:46:48,360 --> 00:46:49,383
+Alright, let's climb.
+
+811
+00:46:54,820 --> 00:46:56,747
+How much is Sorcery on Steam?
+
+812
+00:46:57,610 --> 00:46:58,646
+I think each episode is like $5.
+
+813
+00:46:58,870 --> 00:46:59,370
+Maybe.
+
+814
+00:47:07,110 --> 00:47:08,540
+It's like $4 for one of these.
+
+815
+00:47:09,970 --> 00:47:11,792
+It's 15 bucks, like 15 for all of them.
+
+816
+00:47:17,380 --> 00:47:19,363
+There's like a hundred hours worth of content, by the way.
+
+817
+00:47:24,850 --> 00:47:26,316
+13 for 1 and 2, 10 for 3, and 10 for 4.
+
+818
+00:47:29,430 --> 00:47:31,701
+27 for all of them is worth it.
+
+819
+00:47:33,590 --> 00:47:36,198
+Alright, let's look down at the forest.
+
+820
+00:47:36,680 --> 00:47:37,527
+Let's really take it in.
+
+821
+00:47:39,220 --> 00:47:43,228
+Looking down at the forest, you can make out a tower through the treetops to the southeast.
+
+822
+00:47:44,250 --> 00:47:45,598
+Brass shines from its top.
+
+823
+00:47:45,920 --> 00:47:51,248
+Looking southwest, you see a flash of fire through the trees, squirming and moving in a curious way.
+
+824
+00:47:52,870 --> 00:47:59,099
+And in the northeast, you see curling smoke rising as though from a chimney stack, though you cannot see a house.
+
+825
+00:48:00,040 --> 00:48:02,432
+The giant stone pillars cast long shadows.
+
+826
+00:48:03,980 --> 00:48:04,480
+Interesting.
+
+827
+00:48:04,520 --> 00:48:05,020
+Let's go.
+
+828
+00:48:06,150 --> 00:48:08,856
+You look out at the side of the bridge for handholds to the top
+
+829
+00:48:10,840 --> 00:48:12,487
+but can find nothing that looks safe enough.
+
+830
+00:48:13,310 --> 00:48:16,836
+It seems this is as high as you will be able to climb.
+
+831
+00:48:19,180 --> 00:48:20,684
+Oh, maybe I should have casted a spell.
+
+832
+00:48:22,610 --> 00:48:23,110
+Float.
+
+833
+00:48:24,770 --> 00:48:25,270
+Shit.
+
+834
+00:48:30,970 --> 00:48:36,259
+Turning your eyes to the eastern mountains, you spy the end of the bridge, jutting a short way over the valley.
+
+835
+00:48:37,060 --> 00:48:38,692
+And beyond it, you catch the flash of water.
+
+836
+00:48:39,740 --> 00:48:40,965
+Lake Iklala.
+
+837
+00:48:42,310 --> 00:48:46,264
+Somehow then, you must climb those summits if you mean to continue your journey.
+
+838
+00:48:47,930 --> 00:48:49,817
+Birds wheel and turn between the stones above.
+
+839
+00:48:50,560 --> 00:48:53,056
+You swing yourself back off the bridge, onto the pillar,
+
+840
+00:48:53,700 --> 00:48:54,200
+Okay.
+
+841
+00:49:04,750 --> 00:49:05,631
+I'm not jumping, right?
+
+842
+00:49:11,560 --> 00:49:12,060
+Alright.
+
+843
+00:49:22,950 --> 00:49:24,309
+Go through the forest of Snata.
+
+844
+00:49:24,350 --> 00:49:25,713
+We know what is possible there.
+
+845
+00:49:28,840 --> 00:49:31,948
+Or head over towards this little pond?
+
+846
+00:49:32,570 --> 00:49:33,070
+Lake?
+
+847
+00:49:34,640 --> 00:49:36,671
+This also is one of those time travel beams.
+
+848
+00:49:38,340 --> 00:49:42,410
+It's going to be able to be aimed like this pretty much in any direction.
+
+849
+00:49:42,510 --> 00:49:48,095
+I think if it were me, I would want to head over here and activate this because we can probably go back in time and fix the bridge.
+
+850
+00:49:54,200 --> 00:49:55,070
+I think that's where I'm going.
+
+851
+00:49:55,920 --> 00:49:56,441
+Streamer's choice.
+
+852
+00:50:03,820 --> 00:50:05,544
+You head away from the bridge and into the forest.
+
+853
+00:50:07,730 --> 00:50:08,230
+Very cool.
+
+854
+00:50:10,570 --> 00:50:12,906
+The path winds torturously through the forest.
+
+855
+00:50:13,530 --> 00:50:15,258
+Your shield shimmers out of existence.
+
+856
+00:50:15,740 --> 00:50:16,687
+Oh, I still had the shield.
+
+857
+00:50:18,440 --> 00:50:19,270
+Ooh, alright, okay.
+
+858
+00:50:20,160 --> 00:50:22,267
+The sun has reached its highest point now.
+
+859
+00:50:23,390 --> 00:50:25,278
+The hot sun is shaded by the trees all around.
+
+860
+00:50:25,860 --> 00:50:28,704
+The smell of rotting leaf mulch fills your nostrils.
+
+861
+00:50:33,330 --> 00:50:34,312
+I think I wanna turn this on.
+
+862
+00:50:39,260 --> 00:50:40,552
+Oh, we can see the movements.
+
+863
+00:50:41,380 --> 00:50:42,590
+We know where you are.
+
+864
+00:50:43,840 --> 00:50:47,633
+As Flanker told us, we know where you are.
+
+865
+00:50:49,560 --> 00:50:50,222
+Yeah, I'm going easy.
+
+866
+00:50:56,100 --> 00:50:57,372
+You walk on between the trees.
+
+867
+00:50:58,180 --> 00:50:59,406
+The afternoon is starting to draw on.
+
+868
+00:51:00,190 --> 00:51:04,043
+The forest path curves past the shore of a deep, flat pool.
+
+869
+00:51:05,970 --> 00:51:09,518
+Forage for food, look across the water, cast a spell, make a move.
+
+870
+00:51:10,440 --> 00:51:11,063
+Forage for food.
+
+871
+00:51:12,630 --> 00:51:15,498
+You take a moment to forage through the nearby bushes for edible looking plants.
+
+872
+00:51:16,060 --> 00:51:18,292
+You find a couple of mushrooms and a handful of nuts.
+
+873
+00:51:19,760 --> 00:51:21,519
+Take the nuts or try a mushroom.
+
+874
+00:51:21,620 --> 00:51:22,463
+This is going to be drugs.
+
+875
+00:51:24,610 --> 00:51:27,372
+And I'm gonna like fucking pass out into the water.
+
+876
+00:51:36,060 --> 00:51:39,648
+You tear off one corner of the mushroom and put it into your tongue.
+
+877
+00:51:40,550 --> 00:51:41,352
+It tastes well enough.
+
+878
+00:51:45,060 --> 00:51:46,673
+You stuff the rest of the mushroom into your mouth.
+
+879
+00:51:47,520 --> 00:51:51,449
+A moment later, you find the corners of your vision are popping and discoloring.
+
+880
+00:51:52,130 --> 00:51:53,118
+It must be tiredness.
+
+881
+00:51:54,530 --> 00:51:55,417
+Drink some water.
+
+882
+00:51:55,820 --> 00:51:56,466
+Out of the pond?
+
+883
+00:51:57,900 --> 00:51:59,643
+You go to drink some water and collapse?
+
+884
+00:52:04,190 --> 00:52:05,642
+I just said it was going to happen.
+
+885
+00:52:06,570 --> 00:52:07,298
+Why did I do that?
+
+886
+00:52:08,310 --> 00:52:11,218
+You go to drink some water and collapse face down in the pool.
+
+887
+00:52:11,760 --> 00:52:13,579
+You feel unable to push yourself upright.
+
+888
+00:52:13,680 --> 00:52:16,147
+Strange things happen as you begin to drown.
+
+889
+00:52:17,450 --> 00:52:18,341
+Loud noises!
+
+890
+00:52:19,110 --> 00:52:23,219
+Explosions are going off close by your ears, making you jump from side to side.
+
+891
+00:52:23,780 --> 00:52:27,469
+The explosions match the rhythm of your heartbeat almost, but not quite precisely.
+
+892
+00:52:27,990 --> 00:52:28,653
+But that's not all.
+
+893
+00:52:30,280 --> 00:52:37,598
+fat worm made of firecrackers, seems to be crawling out of one of your eyes and crossing the bridge of your nose into your other eye.
+
+894
+00:52:38,500 --> 00:52:41,447
+It leaves a slime trail of pink fire in its wake.
+
+895
+00:52:42,670 --> 00:52:45,956
+You remember your mother, but she appears to have been a goldfish.
+
+896
+00:52:48,360 --> 00:52:53,109
+Strange, shadowy creatures, bats perhaps, have removed the top of your head.
+
+897
+00:52:53,870 --> 00:52:58,659
+One by one, they take out your memories, polish them and organize them into a better pattern within your skull.
+
+898
+00:52:59,100 --> 00:53:00,366
+Oh, thanks.
+
+899
+00:53:01,190 --> 00:53:03,176
+The dreams, Coletsins.
+
+900
+00:53:04,260 --> 00:53:06,067
+You are overcome by a vision of your future.
+
+901
+00:53:06,970 --> 00:53:09,517
+You stand in a clearing, halfway up a mountainside.
+
+902
+00:53:10,400 --> 00:53:12,026
+In the middle of the clearing is a tombstone.
+
+903
+00:53:12,910 --> 00:53:15,638
+You stand beside it with a vial of water in your hand.
+
+904
+00:53:16,440 --> 00:53:17,082
+What is happening?
+
+905
+00:53:19,210 --> 00:53:20,887
+Look at the vial or the water.
+
+906
+00:53:21,190 --> 00:53:21,690
+Stand back.
+
+907
+00:53:29,380 --> 00:53:29,880
+Look at the vial.
+
+908
+00:53:32,630 --> 00:53:36,822
+You look down at the vial to see that it shimmers with a strange internal glow.
+
+909
+00:53:39,530 --> 00:53:40,030
+pour it out.
+
+910
+00:53:40,870 --> 00:53:44,887
+You pour the water onto the Earth, and it seeps down through the soil.
+
+911
+00:53:45,690 --> 00:53:47,074
+There is magic in the air.
+
+912
+00:53:48,880 --> 00:53:51,266
+Something punches the Earth below where you stand.
+
+913
+00:53:52,570 --> 00:53:53,070
+Wait.
+
+914
+00:53:54,110 --> 00:54:00,128
+You wait, and a moment later, a skeletal hand erupts through the soil and grabs you around the ankle.
+
+915
+00:54:00,790 --> 00:54:04,927
+Something is hauling itself up from the ground, using your leg for purchase.
+
+916
+00:54:05,690 --> 00:54:06,408
+The vision fades.
+
+917
+00:54:06,490 --> 00:54:07,190
+The sun is sinking.
+
+918
+00:54:07,190 --> 00:54:07,996
+It will be dark soon.
+
+919
+00:54:09,710 --> 00:54:10,353
+My head hurts.
+
+920
+00:54:13,590 --> 00:54:20,778
+You stagger up to your feet, head beating and stomach feeling wretched, to find you have thrown up while you were unconscious.
+
+921
+00:54:22,120 --> 00:54:24,394
+Lucky that no animal has been attracted by the smell.
+
+922
+00:54:25,420 --> 00:54:28,470
+You quickly bathe your face and hands in the pool and get ready to move on.
+
+923
+00:54:31,320 --> 00:54:39,369
+I think I'll take a bite of this weird mushroom.
+
+924
+00:54:40,130 --> 00:54:43,378
+And then my eyes just roll in the back of my head and I fall face first into a pond.
+
+925
+00:54:44,120 --> 00:54:44,627
+I'm thirsty.
+
+926
+00:54:45,600 --> 00:54:46,462
+That was really stupid.
+
+927
+00:54:49,190 --> 00:54:53,578
+The water extends away to the southeast, towards the dark shadows of the next range of mountains.
+
+928
+00:54:54,360 --> 00:54:58,956
+It's not quite a lake, but large for a pool, and who knows how deep it is.
+
+929
+00:54:59,960 --> 00:55:02,045
+On the far side, you see another stone tower.
+
+930
+00:55:04,270 --> 00:55:04,773
+The ape here.
+
+931
+00:55:05,740 --> 00:55:06,240
+Ooh!
+
+932
+00:55:06,640 --> 00:55:07,182
+The ape is back.
+
+933
+00:55:09,850 --> 00:55:11,217
+Good old, good old ape.
+
+934
+00:55:13,590 --> 00:55:14,211
+Test the water?
+
+935
+00:55:19,540 --> 00:55:20,930
+What do I have access to?
+
+936
+00:55:22,400 --> 00:55:25,120
+I'm going to go in that water and I'm going to drop a bunch of fucking items.
+
+937
+00:55:25,180 --> 00:55:25,903
+I'm going to lose everything.
+
+938
+00:55:29,560 --> 00:55:30,060
+How?
+
+939
+00:55:30,610 --> 00:55:31,386
+Find safe passage.
+
+940
+00:55:31,590 --> 00:55:32,553
+Maybe it'll give me a good place to go.
+
+941
+00:55:37,310 --> 00:55:38,048
+Zen is hover.
+
+942
+00:55:38,150 --> 00:55:39,314
+I don't have the item.
+
+943
+00:55:41,140 --> 00:55:42,679
+Zip is teleport.
+
+944
+00:55:42,800 --> 00:55:43,630
+I don't have the ring.
+
+945
+00:55:44,460 --> 00:55:46,429
+By the way, all the games are connected.
+
+946
+00:55:49,020 --> 00:55:51,207
+So if you're wondering, what do you mean you need to have that item?
+
+947
+00:55:52,130 --> 00:55:56,420
+At some point over the first two parts of the campaign, you can get this.
+
+948
+00:55:56,480 --> 00:55:57,684
+You can also lose it too.
+
+949
+00:56:02,240 --> 00:56:02,742
+I don't know how.
+
+950
+00:56:04,290 --> 00:56:04,979
+How is cheap, right?
+
+951
+00:56:05,850 --> 00:56:06,350
+Yeah.
+
+952
+00:56:10,210 --> 00:56:14,707
+Looking to the constellations above, you craft the spell and a quiet voice speaks into your thoughts.
+
+953
+00:56:15,550 --> 00:56:16,702
+The voice tells you calmly,
+
+954
+00:56:17,550 --> 00:56:21,536
+that the water is too deep to walk through, but could be safely swum.
+
+955
+00:56:23,940 --> 00:56:26,789
+Okay, test the water.
+
+956
+00:56:30,000 --> 00:56:33,527
+The water must be freezing cold, but if you had to swim, you could probably survive it.
+
+957
+00:56:35,170 --> 00:56:36,333
+I don't want to lose anything though.
+
+958
+00:56:43,330 --> 00:56:44,972
+If I go across this, it's possible I lose items.
+
+959
+00:56:52,400 --> 00:56:55,855
+You stride down to the edge of the water, take a deep breath, and dive in.
+
+960
+00:56:56,880 --> 00:57:00,736
+Of course, all your water-damageable possessions have been ruined.
+
+961
+00:57:01,760 --> 00:57:04,128
+Thankfully, the pages of your spell book are protected.
+
+962
+00:57:04,890 --> 00:57:05,572
+What does that mean?
+
+963
+00:57:07,980 --> 00:57:08,582
+What did I have?
+
+964
+00:57:14,060 --> 00:57:15,643
+Did I have anything important that got ruined?
+
+965
+00:57:19,370 --> 00:57:21,676
+I don't know
+
+966
+00:57:23,120 --> 00:57:31,595
+I think I have everything still.
+
+967
+00:57:34,100 --> 00:57:35,402
+It was dude, the iPhone.
+
+968
+00:57:46,800 --> 00:57:47,280
+I think I'm OK.
+
+969
+00:57:47,280 --> 00:57:50,022
+I don't think I lost anything important.
+
+970
+00:57:59,730 --> 00:58:01,925
+You swim across the water and pull yourself up on the other shore.
+
+971
+00:58:02,570 --> 00:58:03,964
+The sun has all but gone.
+
+972
+00:58:04,550 --> 00:58:05,237
+Soon it will be dark.
+
+973
+00:58:06,470 --> 00:58:09,458
+Nestled in a curve of the eastern cliffs is a stone tower.
+
+974
+00:58:10,240 --> 00:58:16,734
+It is heavily overgrown with thorny branches, and its base is almost obscured by shrubs and tangled weeds.
+
+975
+00:58:19,520 --> 00:58:20,020
+Okay.
+
+976
+00:58:22,380 --> 00:58:22,880
+Let's take a look.
+
+977
+00:58:23,620 --> 00:58:28,128
+Looking up at the tower, it looks similar to the others you've seen, built from the same giant-sized blocks of stone.
+
+978
+00:58:28,930 --> 00:58:36,267
+The only differences are the tree branches that spill out through cracks in the mortar and the leaf canopy that erupts from the top.
+
+979
+00:58:37,770 --> 00:58:39,027
+Remember, your cigarettes are ruined.
+
+980
+00:58:39,270 --> 00:58:39,770
+It's alright.
+
+981
+00:58:41,460 --> 00:58:42,493
+I don't have the ape.
+
+982
+00:58:43,000 --> 00:58:43,833
+I don't have very much health.
+
+983
+00:58:44,240 --> 00:58:45,209
+So I'm just going to try to go through.
+
+984
+00:58:46,320 --> 00:58:50,797
+You have your hewing axe and cleave quickly through the branches that surround the base of the tower.
+
+985
+00:58:51,440 --> 00:58:57,198
+The axe's keen edge makes short work of the thorns, and you have soon cut a path to the tower's door.
+
+986
+00:58:57,740 --> 00:58:58,240
+Cool.
+
+987
+00:59:00,600 --> 00:59:03,242
+Something seems to rustle and move just inside the tower door.
+
+988
+00:59:12,310 --> 00:59:13,798
+He's finally playing Tears of the Kingdom.
+
+989
+00:59:16,050 --> 00:59:21,547
+You step up to the tower door and step inside into the shadows to be met by a soft,
+
+990
+00:59:22,370 --> 00:59:23,539
+Damp smell.
+
+991
+00:59:23,620 --> 00:59:25,610
+Tower.
+
+992
+00:59:27,700 --> 00:59:30,007
+You step into the dark interior of the tower.
+
+993
+00:59:31,050 --> 00:59:34,158
+Shadows loom from all sides, and though you can see nothing,
+
+994
+00:59:34,960 --> 00:59:37,665
+there is the sense that something dominates the space.
+
+995
+00:59:45,200 --> 00:59:47,446
+Feel my way forward or wait for my eyes to adjust.
+
+996
+00:59:48,870 --> 00:59:49,370
+Wait.
+
+997
+00:59:51,660 --> 00:59:54,007
+You hold back, waiting for your eyes to adjust.
+
+998
+00:59:55,110 --> 00:59:56,504
+Slowly, details filter in.
+
+999
+00:59:57,170 --> 00:59:59,257
+You're standing at the base of a gigantic tree.
+
+1000
+01:00:00,100 --> 01:00:01,745
+By the girth it must be at least 500 years old.
+
+1001
+01:00:03,290 --> 01:00:06,055
+A wooden staircase winds around the trunk and disappears into the canopy.
+
+1002
+01:00:08,940 --> 01:00:13,048
+The tree is wider than your outstretched arms and has thick branches and leaves despite the dark.
+
+1003
+01:00:13,830 --> 01:00:16,265
+Somewhere up above used by a metallic glint.
+
+1004
+01:00:17,110 --> 01:00:17,693
+Time to explore.
+
+1005
+01:00:19,120 --> 01:00:19,620
+Okay, we're good.
+
+1006
+01:00:23,720 --> 01:00:26,768
+You climb the spiraling wooden stairs, picking your way through and over branches.
+
+1007
+01:00:27,650 --> 01:00:31,124
+Someone has carved something into the bark of the tree here.
+
+1008
+01:00:32,570 --> 01:00:33,070
+What's it say?
+
+1009
+01:00:34,880 --> 01:00:35,380
+Whoa.
+
+1010
+01:00:37,660 --> 01:00:40,067
+You regard the carving with some interest.
+
+1011
+01:00:41,010 --> 01:00:44,397
+It is triangle formed from three stars, a spell.
+
+1012
+01:00:45,560 --> 01:00:50,517
+Using your spell book as a reference, you match the stars and the carving to those you know until you have the spell memorized.
+
+1013
+01:00:51,300 --> 01:00:53,306
+This is the SSS spell.
+
+1014
+01:00:54,870 --> 01:01:03,219
+though from what you can make out of its alignment, it would need a focus to work, a ring most likely, with a curious coiled fashion, snake-like.
+
+1015
+01:01:04,460 --> 01:01:06,671
+The SSS spell has been recorded in your spellbook.
+
+1016
+01:01:08,400 --> 01:01:08,900
+Really?
+
+1017
+01:01:16,620 --> 01:01:17,120
+Oh shit.
+
+1018
+01:01:25,910 --> 01:01:27,552
+Thank you.
+
+1019
+01:01:36,720 --> 01:01:37,660
+Six most useful spells.
+
+1020
+01:01:37,680 --> 01:01:40,410
+Okay, so I need to get the ring.
+
+1021
+01:01:40,490 --> 01:01:42,031
+Whatever that is.
+
+1022
+01:01:50,840 --> 01:01:51,355
+Is shrimps?
+
+1023
+01:01:51,520 --> 01:01:52,020
+Is bugs?
+
+1024
+01:01:52,710 --> 01:01:53,170
+Um, no.
+
+1025
+01:01:53,170 --> 01:01:54,421
+It's like a crustacean or some shit.
+
+1026
+01:01:55,390 --> 01:01:59,545
+Alright, you emerge onto a stone walkway built in a ring that allows the tree to grow through.
+
+1027
+01:02:00,950 --> 01:02:04,290
+Resting in its branches is a brass contraption much like the ones you've already seen.
+
+1028
+01:02:04,330 --> 01:02:08,404
+Its gears and bearing carefully enmeshed between the limbs of the tree.
+
+1029
+01:02:09,950 --> 01:02:13,802
+As leaves gust back and forth, something else brass glints from within.
+
+1030
+01:02:16,330 --> 01:02:16,830
+What is it?
+
+1031
+01:02:18,840 --> 01:02:24,058
+You reach out to bend in the branch from which the gleam is coming.
+
+1032
+01:02:24,640 --> 01:02:25,140
+It is a ring.
+
+1033
+01:02:25,900 --> 01:02:27,153
+Slipped over the tip of the branch.
+
+1034
+01:02:27,800 --> 01:02:32,295
+The wood has grown into the metal somewhat, suggesting the ring was placed here when the tree was somewhat younger.
+
+1035
+01:02:33,680 --> 01:02:34,283
+Is it a snake ring?
+
+1036
+01:02:37,160 --> 01:02:39,295
+You stand on tiptoes to peer at the ring.
+
+1037
+01:02:40,020 --> 01:02:42,368
+It is some kind of marking but you cannot quite make it out.
+
+1038
+01:02:45,820 --> 01:02:46,320
+Take it.
+
+1039
+01:02:48,430 --> 01:02:53,030
+You try to work the ring back up the branch but it's too firmly ingrown.
+
+1040
+01:02:53,130 --> 01:02:54,555
+You cannot get it to move at all.
+
+1041
+01:02:56,100 --> 01:02:56,600
+Break the branch.
+
+1042
+01:02:59,030 --> 01:03:01,426
+The wood is still alive, so breaking it is hard work.
+
+1043
+01:03:01,950 --> 01:03:04,365
+But in the end, the branch gives, snapping violently in two.
+
+1044
+01:03:05,190 --> 01:03:08,859
+The ring pings off the end and disappears into the nearby trees.
+
+1045
+01:03:09,280 --> 01:03:09,780
+Shit.
+
+1046
+01:03:11,600 --> 01:03:12,100
+Climb down.
+
+1047
+01:03:18,640 --> 01:03:19,829
+Make your way quickly to the wooden walkway.
+
+1048
+01:03:19,970 --> 01:03:20,672
+Look for the drop ring.
+
+1049
+01:03:22,820 --> 01:03:29,229
+The undergrowth here is quite thick, and despite thrashing at the bushes, you cannot see any hint of the ring that fell from the tower.
+
+1050
+01:03:30,170 --> 01:03:32,464
+It may not even have fallen this close to the tower's base.
+
+1051
+01:03:33,430 --> 01:03:36,236
+So it's most likely at the bottom of the pool by now.
+
+1052
+01:03:38,420 --> 01:03:38,920
+No it's not.
+
+1053
+01:03:40,480 --> 01:03:41,341
+I'll use magic.
+
+1054
+01:03:48,150 --> 01:03:48,977
+See the future.
+
+1055
+01:03:50,630 --> 01:03:55,166
+I need to know what fucking bet to put on what football team.
+
+1056
+01:03:56,270 --> 01:03:57,390
+Alright, see the future?
+
+1057
+01:03:57,410 --> 01:04:03,241
+I still- I do have a crystal orb.
+
+1058
+01:04:08,250 --> 01:04:08,795
+Xanus hover.
+
+1059
+01:04:10,450 --> 01:04:11,156
+I could probably float.
+
+1060
+01:04:12,750 --> 01:04:13,872
+Force field.
+
+1061
+01:04:25,870 --> 01:04:26,785
+I guess I can only do force.
+
+1062
+01:04:27,070 --> 01:04:27,570
+I can only.
+
+1063
+01:04:28,410 --> 01:04:28,975
+I can see the future.
+
+1064
+01:04:30,750 --> 01:04:31,252
+Let's go for it.
+
+1065
+01:04:32,880 --> 01:04:33,944
+I'm going to see the future.
+
+1066
+01:04:38,480 --> 01:04:42,268
+You settle into a sitting position by the roots of a tree and take out the Orb of Crystal.
+
+1067
+01:04:43,370 --> 01:04:47,197
+You weave the starlight into your design around you and suddenly you find yourself somewhere quite new.
+
+1068
+01:04:49,100 --> 01:04:56,529
+The world seems to disappear, replaced by a vision, a ring of tall, shadowy stones in a desolate waste.
+
+1069
+01:04:57,650 --> 01:05:04,308
+You stand at their center, holding above your head a long yellow feather taken from some colossal bird.
+
+1070
+01:05:05,210 --> 01:05:08,058
+You are casting a spell of curious power.
+
+1071
+01:05:12,390 --> 01:05:12,890
+See what happens.
+
+1072
+01:05:16,130 --> 01:05:21,038
+The spell begins to take hold and the feather erupts into flame, as though you held a fiery sword.
+
+1073
+01:05:21,940 --> 01:05:27,408
+The fire reaches down your arm and into your bones and you feel yourself swelling with great strength.
+
+1074
+01:05:28,550 --> 01:05:29,236
+The vision fades.
+
+1075
+01:05:30,670 --> 01:05:32,304
+Darkness closes in and you are exhausted.
+
+1076
+01:05:33,010 --> 01:05:34,895
+You need to rest, especially after going all day without eating.
+
+1077
+01:05:36,900 --> 01:05:37,400
+Shit.
+
+1078
+01:05:39,870 --> 01:05:44,054
+Shit!
+
+1079
+01:05:51,420 --> 01:05:51,920
+Damn it.
+
+1080
+01:05:53,680 --> 01:05:54,481
+Can I not get the ring?
+
+1081
+01:06:01,330 --> 01:06:01,989
+I need to eat something.
+
+1082
+01:06:02,030 --> 01:06:02,692
+I don't have any food.
+
+1083
+01:06:10,650 --> 01:06:11,150
+Rewind.
+
+1084
+01:06:16,610 --> 01:06:17,511
+How far back do I need to go?
+
+1085
+01:06:23,600 --> 01:06:25,371
+Okay, look at the brass glint.
+
+1086
+01:06:26,820 --> 01:06:27,442
+Look at the ring.
+
+1087
+01:06:29,490 --> 01:06:30,072
+Take the ring.
+
+1088
+01:06:35,090 --> 01:06:35,794
+Break the branch.
+
+1089
+01:06:36,800 --> 01:06:37,300
+Leave it?
+
+1090
+01:06:40,430 --> 01:06:40,930
+Shit.
+
+1091
+01:06:47,310 --> 01:06:48,714
+Let's activate the... shit.
+
+1092
+01:06:54,430 --> 01:06:55,355
+I think I have to break it.
+
+1093
+01:06:56,180 --> 01:06:59,545
+Maybe time rewind time first tree won't be grown.
+
+1094
+01:07:02,950 --> 01:07:03,793
+Wait, so leave it.
+
+1095
+01:07:05,480 --> 01:07:07,389
+Oh, you're very smart.
+
+1096
+01:07:09,920 --> 01:07:10,546
+Leave it there.
+
+1097
+01:07:11,920 --> 01:07:13,467
+We're going to go back into the past.
+
+1098
+01:07:14,270 --> 01:07:14,842
+Is that going to work?
+
+1099
+01:07:15,250 --> 01:07:16,547
+That's actually pretty smart.
+
+1100
+01:07:16,770 --> 01:07:17,699
+Alright, I'm going to let's just do it.
+
+1101
+01:07:17,780 --> 01:07:18,303
+Let's activate it.
+
+1102
+01:07:21,520 --> 01:07:22,184
+Scan the forest.
+
+1103
+01:07:24,900 --> 01:07:25,687
+Look at the mountains.
+
+1104
+01:07:27,300 --> 01:07:27,720
+Yep.
+
+1105
+01:07:27,720 --> 01:07:28,100
+Okay.
+
+1106
+01:07:28,100 --> 01:07:28,702
+Activate the beacon.
+
+1107
+01:07:31,010 --> 01:07:31,510
+Here we go.
+
+1108
+01:07:38,470 --> 01:07:40,694
+I can aim at... Hmm.
+
+1109
+01:07:44,180 --> 01:07:45,058
+I could go right here.
+
+1110
+01:07:45,160 --> 01:07:47,845
+I wonder if that helps.
+
+1111
+01:07:50,570 --> 01:07:51,070
+Oh!
+
+1112
+01:07:51,650 --> 01:07:53,988
+No, this is going to work because I will pull it off.
+
+1113
+01:07:54,270 --> 01:07:56,046
+We're in the present right now.
+
+1114
+01:07:56,550 --> 01:07:58,735
+It'll pop off and land over on the ground over there.
+
+1115
+01:08:01,120 --> 01:08:05,877
+You adjust the contraption's position and focus carefully, watching the lens shift and change under its light as you make your adjustment.
+
+1116
+01:08:06,600 --> 01:08:07,100
+Finally,
+
+1117
+01:08:08,620 --> 01:08:13,028
+Satisfied you set the lantern into one of the things and step back.
+
+1118
+01:08:14,050 --> 01:08:14,550
+Okay.
+
+1119
+01:08:18,350 --> 01:08:21,333
+So now I have to... Can I pull it off now?
+
+1120
+01:08:27,340 --> 01:08:28,545
+Do I have to pull it off first?
+
+1121
+01:08:32,500 --> 01:08:33,423
+I may have done it in the wrong order.
+
+1122
+01:08:39,680 --> 01:08:45,012
+pronounce the word crenellations, crenellations.
+
+1123
+01:08:48,400 --> 01:08:49,645
+Uh, let's climb down and see.
+
+1124
+01:08:53,140 --> 01:08:53,842
+Outside the tower.
+
+1125
+01:08:57,130 --> 01:08:58,052
+Okay, make a move.
+
+1126
+01:09:01,540 --> 01:09:02,215
+I don't think so.
+
+1127
+01:09:02,460 --> 01:09:03,639
+I think I have to do it in the other order.
+
+1128
+01:09:03,680 --> 01:09:06,168
+I think I have to pull it off first, and then I go back.
+
+1129
+01:09:10,260 --> 01:09:11,646
+Shine beam, then do the ring.
+
+1130
+01:09:12,750 --> 01:09:13,866
+Alright, what if I go back up the tower?
+
+1131
+01:09:14,130 --> 01:09:15,009
+Will it give me the option to do it?
+
+1132
+01:09:15,050 --> 01:09:17,773
+Okay, climb up.
+
+1133
+01:09:23,620 --> 01:09:25,156
+Shit, I lost the opportunity to do it.
+
+1134
+01:09:25,580 --> 01:09:27,750
+Let me see what happens if I pull it off and then do this.
+
+1135
+01:09:27,810 --> 01:09:30,678
+Yeah, because I want to know because I've never gotten this ring before.
+
+1136
+01:09:31,480 --> 01:09:32,519
+Maybe I did in my other playthrough.
+
+1137
+01:09:32,600 --> 01:09:33,100
+I don't know.
+
+1138
+01:09:40,100 --> 01:09:41,144
+Okay, eyes adjust.
+
+1139
+01:09:42,610 --> 01:09:43,192
+Make a move.
+
+1140
+01:09:45,760 --> 01:09:47,639
+Very loose with the rewinds this run.
+
+1141
+01:09:47,720 --> 01:09:48,808
+Yeah, I know.
+
+1142
+01:09:50,620 --> 01:09:51,276
+Look at the carving.
+
+1143
+01:09:51,420 --> 01:09:51,920
+Yep.
+
+1144
+01:09:52,260 --> 01:09:54,165
+Now we know the snake spell.
+
+1145
+01:09:55,730 --> 01:09:56,230
+Go up.
+
+1146
+01:09:58,460 --> 01:09:58,960
+Okay.
+
+1147
+01:09:59,860 --> 01:10:00,964
+Look at the brass glint.
+
+1148
+01:10:02,370 --> 01:10:02,913
+Take the ring.
+
+1149
+01:10:06,410 --> 01:10:06,910
+Look at the ring.
+
+1150
+01:10:08,740 --> 01:10:09,403
+Break the branch.
+
+1151
+01:10:13,520 --> 01:10:14,807
+Alright, branch is broken.
+
+1152
+01:10:15,330 --> 01:10:15,994
+Activate the beam.
+
+1153
+01:10:17,100 --> 01:10:20,027
+adjust the beam, get rid of the water.
+
+1154
+01:10:21,030 --> 01:10:25,278
+So now the thought, the theory is that this will be probably like right outside, just sitting here.
+
+1155
+01:10:26,580 --> 01:10:27,080
+Let's take a look.
+
+1156
+01:10:30,890 --> 01:10:31,529
+Okay, climb down.
+
+1157
+01:10:31,570 --> 01:10:36,136
+Does that do it?
+
+1158
+01:10:38,760 --> 01:10:39,882
+Look for the dropped ring.
+
+1159
+01:10:44,970 --> 01:10:45,470
+Shit.
+
+1160
+01:10:49,280 --> 01:10:51,802
+It's, it's, yeah, it's, it's, I can't activate it here.
+
+1161
+01:11:02,190 --> 01:11:03,031
+Let's go see if it's out here.
+
+1162
+01:11:10,020 --> 01:11:11,282
+Alright, cross the pool.
+
+1163
+01:11:15,290 --> 01:11:20,046
+You splash through the water, but after a while it seems to dry up, leaving only dry rock.
+
+1164
+01:11:21,150 --> 01:11:22,823
+You make your way easily to the other side.
+
+1165
+01:11:23,670 --> 01:11:30,027
+In all directions, the forest has been replaced by marsh, except for here, a small, bald plain of rock
+
+1166
+01:11:31,030 --> 01:11:36,757
+A little way to the southeast, a little... At least the stone tower still rises though it is dwarfed by the violent mountains behind.
+
+1167
+01:11:39,360 --> 01:11:39,860
+Shit.
+
+1168
+01:11:41,760 --> 01:11:45,400
+Uh... Alright, I know, I know, I know, I know.
+
+1169
+01:11:45,460 --> 01:11:46,559
+Rewind, rewind, Andy.
+
+1170
+01:11:46,620 --> 01:11:47,666
+I know, I know, I know, I know, I know.
+
+1171
+01:11:48,230 --> 01:11:49,395
+I know, I know, I know, I know, I know.
+
+1172
+01:11:53,330 --> 01:11:53,902
+How do I get this?
+
+1173
+01:11:54,250 --> 01:11:55,158
+Do I need that item?
+
+1174
+01:11:56,530 --> 01:11:56,990
+Alright.
+
+1175
+01:11:56,990 --> 01:11:57,776
+Get it in your playthrough.
+
+1176
+01:11:58,400 --> 01:11:58,900
+I don't need it.
+
+1177
+01:12:05,250 --> 01:12:05,895
+Beacon first.
+
+1178
+01:12:08,110 --> 01:12:09,175
+Okay, beacon first.
+
+1179
+01:12:10,340 --> 01:12:12,655
+Which should be, like, where should I aim it?
+
+1180
+01:12:13,460 --> 01:12:14,183
+Just to cover the water?
+
+1181
+01:12:17,800 --> 01:12:18,741
+I think that makes sense.
+
+1182
+01:12:32,450 --> 01:12:33,034
+Touch the crystal.
+
+1183
+01:12:34,040 --> 01:12:37,367
+So when we touch the crystal, we can teleport to another beacon.
+
+1184
+01:12:39,070 --> 01:12:41,225
+So let's actually...
+
+1185
+01:12:41,930 --> 01:12:42,430
+Hold on.
+
+1186
+01:12:46,810 --> 01:12:47,415
+Can I aim?
+
+1187
+01:12:48,040 --> 01:12:49,571
+No, I don't have any other one unlocked.
+
+1188
+01:12:50,800 --> 01:12:52,966
+Because sometimes if you have another one, you can aim it at the tower.
+
+1189
+01:12:54,510 --> 01:12:55,309
+Point another beacon at it.
+
+1190
+01:12:55,370 --> 01:12:55,972
+Yeah, I don't have any.
+
+1191
+01:12:58,360 --> 01:13:01,643
+I have to get this probably one here, like down here that I can aim up this way.
+
+1192
+01:13:10,830 --> 01:13:11,330
+Hmm.
+
+1193
+01:13:11,410 --> 01:13:11,910
+Okay.
+
+1194
+01:13:14,290 --> 01:13:14,790
+It's alright.
+
+1195
+01:13:16,050 --> 01:13:16,592
+It's alright.
+
+1196
+01:13:18,660 --> 01:13:21,191
+This is not as funny as the Jerma compilations on YouTube.
+
+1197
+01:13:23,380 --> 01:13:23,880
+Um...
+
+1198
+01:13:28,040 --> 01:13:29,684
+I mean, I'm just streaming, man.
+
+1199
+01:13:32,570 --> 01:13:35,314
+The whole stream can't be a funny moments compilation.
+
+1200
+01:13:39,040 --> 01:13:40,674
+That compilation is probably like eight minutes.
+
+1201
+01:13:41,420 --> 01:13:42,685
+I've been live for five hours.
+
+1202
+01:13:43,750 --> 01:13:48,233
+There's probably like two times during this whole stream where one of those clips would come from.
+
+1203
+01:13:56,860 --> 01:13:58,807
+Maybe one of those happens a stream.
+
+1204
+01:13:59,610 --> 01:14:00,110
+Maybe.
+
+1205
+01:14:00,610 --> 01:14:01,070
+Sometimes.
+
+1206
+01:14:01,070 --> 01:14:02,489
+I'm not so sure.
+
+1207
+01:14:02,550 --> 01:14:05,413
+Sometimes I'm not so sure.
+
+1208
+01:14:13,500 --> 01:14:14,766
+Turn the wacky dial up.
+
+1209
+01:14:15,730 --> 01:14:16,230
+No.
+
+1210
+01:14:16,650 --> 01:14:18,677
+No, we don't turn the wacky dial up during sorcery.
+
+1211
+01:14:22,510 --> 01:14:24,873
+Well, let's make a funny moment for the clip compilations, right?
+
+1212
+01:14:39,570 --> 01:14:40,312
+That was kind of funny.
+
+1213
+01:14:43,680 --> 01:14:44,180
+Okay.
+
+1214
+01:14:47,460 --> 01:14:47,982
+I wanna fix the...
+
+1215
+01:14:50,310 --> 01:14:50,955
+I wanna fix the bridge.
+
+1216
+01:14:52,950 --> 01:14:54,410
+Because I want to go over there.
+
+1217
+01:14:54,430 --> 01:14:56,843
+I want to go back here and walk across it.
+
+1218
+01:14:58,130 --> 01:14:59,091
+I need two of these though.
+
+1219
+01:15:05,000 --> 01:15:05,921
+Can I get the whole thing in one go?
+
+1220
+01:15:11,890 --> 01:15:12,458
+I don't think so.
+
+1221
+01:15:13,330 --> 01:15:14,012
+I'll get the first part.
+
+1222
+01:15:19,450 --> 01:15:21,074
+Now let's teleport here.
+
+1223
+01:15:23,340 --> 01:15:25,683
+And I'm going to come over this way because I want to see the public something here.
+
+1224
+01:15:38,430 --> 01:15:39,434
+OK, adjust the beam.
+
+1225
+01:15:41,040 --> 01:15:42,082
+I'm going to aim this one.
+
+1226
+01:15:50,080 --> 01:15:50,580
+This way.
+
+1227
+01:15:56,800 --> 01:15:57,100
+Alright.
+
+1228
+01:15:57,100 --> 01:15:57,743
+So we are here.
+
+1229
+01:15:59,430 --> 01:16:02,260
+You adjust the beam around its track, sweeping the glow across the land.
+
+1230
+01:16:02,400 --> 01:16:04,356
+Tie rope ladder to battlement.
+
+1231
+01:16:04,780 --> 01:16:05,280
+What?
+
+1232
+01:16:09,020 --> 01:16:13,368
+You turn about on the spot, taking in the view in all directions.
+
+1233
+01:16:14,730 --> 01:16:18,326
+The fissure in the land is now to the south and rushes with water.
+
+1234
+01:16:19,350 --> 01:16:22,480
+And where the light from the cylinder falls, all is bright and green.
+
+1235
+01:16:22,540 --> 01:16:24,824
+The effect makes your eyes water.
+
+1236
+01:16:27,690 --> 01:16:28,239
+Should I tie a rope?
+
+1237
+01:16:28,320 --> 01:16:29,121
+I have a rope.
+
+1238
+01:16:37,190 --> 01:16:38,194
+Maybe I should just do it.
+
+1239
+01:16:39,960 --> 01:16:40,460
+Let's try it.
+
+1240
+01:16:41,680 --> 01:16:46,086
+You fasten the end of the rope ladder to the battlements of the tower and then toss the rungs over the side.
+
+1241
+01:16:48,850 --> 01:16:49,350
+Alright, let's go.
+
+1242
+01:16:52,550 --> 01:16:53,050
+What did that do?
+
+1243
+01:16:53,050 --> 01:17:01,590
+I don't know.
+
+1244
+01:17:01,590 --> 01:17:04,659
+The inside of the tower is cavernous and empty, but for a stone staircase.
+
+1245
+01:17:05,120 --> 01:17:05,664
+Why did I do that?
+
+1246
+01:17:07,540 --> 01:17:08,305
+I want my rope back.
+
+1247
+01:17:09,030 --> 01:17:09,791
+Yeah, I want my rope back.
+
+1248
+01:17:17,780 --> 01:17:19,331
+Alright, actually time the people out saying muted.
+
+1249
+01:17:20,480 --> 01:17:21,664
+That's a joke from like fucking 2016.
+
+1250
+01:17:23,750 --> 01:17:24,433
+Come on, guys.
+
+1251
+01:17:25,780 --> 01:17:26,901
+That's not going in the compilation.
+
+1252
+01:17:36,430 --> 01:17:36,930
+Okay.
+
+1253
+01:17:43,620 --> 01:17:45,064
+Alright, so now I wanna go back this way.
+
+1254
+01:17:47,010 --> 01:17:49,579
+Over here, because I want to see what happens here.
+
+1255
+01:17:49,880 --> 01:17:50,380
+What happens?
+
+1256
+01:17:50,560 --> 01:17:51,719
+Can I like jump off maybe?
+
+1257
+01:17:51,760 --> 01:17:52,930
+I have no idea.
+
+1258
+01:17:52,930 --> 01:17:53,691
+Let's go find out.
+
+1259
+01:17:58,880 --> 01:17:59,799
+Alright, follow an old road.
+
+1260
+01:17:59,840 --> 01:18:00,559
+Dark just closes in.
+
+1261
+01:18:00,600 --> 01:18:02,728
+You need to rest, especially after going all the way without eating.
+
+1262
+01:18:03,230 --> 01:18:04,816
+I need to go to a town or something.
+
+1263
+01:18:08,450 --> 01:18:08,989
+This is where I was.
+
+1264
+01:18:09,010 --> 01:18:09,553
+That's where I started.
+
+1265
+01:18:12,590 --> 01:18:13,617
+The cold night lingers on.
+
+1266
+01:18:15,670 --> 01:18:16,472
+Alright, here we go.
+
+1267
+01:18:19,080 --> 01:18:20,063
+The bridge is now here.
+
+1268
+01:18:22,990 --> 01:18:27,214
+He lost a little gold, met Flanker once more, and found one new clue.
+
+1269
+01:18:33,060 --> 01:18:33,938
+Ever played 80 Days?
+
+1270
+01:18:34,040 --> 01:18:35,092
+Same people who made Sorcery.
+
+1271
+01:18:35,800 --> 01:18:36,538
+I have, actually.
+
+1272
+01:18:36,620 --> 01:18:37,120
+Long time ago.
+
+1273
+01:18:38,000 --> 01:18:38,648
+That one's really good, too.
+
+1274
+01:18:39,680 --> 01:18:42,326
+I like sorcery more because I feel like it's a little more involved.
+
+1275
+01:18:43,890 --> 01:18:45,219
+But 80 days is very good too.
+
+1276
+01:18:47,010 --> 01:18:47,510
+Okay.
+
+1277
+01:18:48,090 --> 01:18:50,418
+You return up the winding path to the top of the mountain.
+
+1278
+01:18:50,920 --> 01:18:52,995
+In the distance, the sun breaks over the horizon.
+
+1279
+01:18:53,660 --> 01:18:55,493
+You've been awake all night and are weaker for it.
+
+1280
+01:18:56,440 --> 01:19:00,709
+At the peak of the mountain is a sudden plateau looking down across a fetid swampy valley to the east.
+
+1281
+01:19:01,410 --> 01:19:06,638
+but you may not need to tramp through them as a magnificent stone bridge spans outwards from its peak.
+
+1282
+01:19:08,040 --> 01:19:08,748
+Let's watch for a second.
+
+1283
+01:19:09,900 --> 01:19:19,429
+Altered by some sixth sense, you hesitate behind a rocky outcrop, just a figure shambles, just a figure shambles into view, emerging from a small hut
+
+1284
+01:19:20,030 --> 01:19:20,692
+Beside the bridge.
+
+1285
+01:19:23,420 --> 01:19:24,262
+Uh, look at the figure.
+
+1286
+01:19:28,630 --> 01:19:30,224
+You stare at the hunched figure.
+
+1287
+01:19:30,870 --> 01:19:38,004
+He is aged, leaning heavily on a wizened stick, with one eye much larger than the other, and a hunch on his back.
+
+1288
+01:19:41,070 --> 01:19:45,655
+The figure shambles onto the first stone of the bridge, sighing at the effort.
+
+1289
+01:19:50,040 --> 01:19:50,924
+Wait for him to cross.
+
+1290
+01:19:52,510 --> 01:19:53,612
+I think I want to announce myself.
+
+1291
+01:20:04,210 --> 01:20:04,892
+You get to your feet.
+
+1292
+01:20:08,140 --> 01:20:10,446
+The figure turns to you, leaning heavily on its stick.
+
+1293
+01:20:12,170 --> 01:20:14,465
+An ugly sort, what brings you here?
+
+1294
+01:20:15,270 --> 01:20:20,437
+If Vankes bridge you wish to cross, prepared be for dismay and fear.
+
+1295
+01:20:22,580 --> 01:20:23,347
+You are Vancass.
+
+1296
+01:20:24,760 --> 01:20:25,584
+You're Vancass.
+
+1297
+01:20:27,090 --> 01:20:28,603
+Vancass is my name, it's true.
+
+1298
+01:20:29,390 --> 01:20:31,277
+I give you that, what good it do?
+
+1299
+01:20:35,090 --> 01:20:36,214
+What lies in the valley below?
+
+1300
+01:20:37,680 --> 01:20:39,387
+Martian murder tower death.
+
+1301
+01:20:40,110 --> 01:20:43,175
+Above it all, a drop to catch the breath.
+
+1302
+01:20:46,080 --> 01:20:47,804
+Approach the bridge.
+
+1303
+01:20:55,160 --> 01:20:56,210
+You approach the bridge.
+
+1304
+01:20:57,340 --> 01:20:58,333
+This is my bridge.
+
+1305
+01:20:58,880 --> 01:20:59,806
+It spans a rift.
+
+1306
+01:21:00,490 --> 01:21:02,557
+To pass you must provide a gift.
+
+1307
+01:21:03,560 --> 01:21:06,908
+The sudden image of the Orb of Crystal pops into your head.
+
+1308
+01:21:12,200 --> 01:21:13,264
+You want my Orb of Crystal.
+
+1309
+01:21:17,840 --> 01:21:18,669
+We can do better than that.
+
+1310
+01:21:19,640 --> 01:21:21,146
+Your prize is too much, Rogue.
+
+1311
+01:21:22,370 --> 01:21:24,023
+VanCast shakes his head without interest.
+
+1312
+01:21:24,910 --> 01:21:26,575
+Then the hunchback looks up sharply.
+
+1313
+01:21:28,300 --> 01:21:31,080
+Unless a simpler price you'd gladly pay.
+
+1314
+01:21:31,120 --> 01:21:36,492
+An arm, a leg, finger, pray.
+
+1315
+01:21:39,960 --> 01:21:41,693
+Take my leg, take a finger.
+
+1316
+01:21:42,580 --> 01:21:42,820
+No.
+
+1317
+01:21:42,820 --> 01:21:47,547
+No.
+
+1318
+01:21:49,390 --> 01:21:50,017
+You shake your head.
+
+1319
+01:21:50,260 --> 01:21:51,029
+VanCast shrugs.
+
+1320
+01:21:52,020 --> 01:21:52,805
+Just as you please.
+
+1321
+01:21:53,670 --> 01:21:55,836
+Patience is some man's disease.
+
+1322
+01:21:57,040 --> 01:21:59,616
+With a thought, he gently reminds you of the original price.
+
+1323
+01:22:00,260 --> 01:22:00,760
+The Orb.
+
+1324
+01:22:11,010 --> 01:22:11,510
+Fuck away.
+
+1325
+01:22:12,240 --> 01:22:13,880
+Your heart, you find, is pounding.
+
+1326
+01:22:13,920 --> 01:22:15,565
+You turn and leave to the mountaintop.
+
+1327
+01:22:20,600 --> 01:22:21,100
+God damn it.
+
+1328
+01:22:30,660 --> 01:22:31,080
+Hold on.
+
+1329
+01:22:31,080 --> 01:22:35,583
+I want to wait one.
+
+1330
+01:22:45,190 --> 01:22:45,690
+Okay, we're good.
+
+1331
+01:22:51,690 --> 01:22:52,853
+Rewind Ronald.
+
+1332
+01:22:55,160 --> 01:22:56,739
+Yeah, but I know.
+
+1333
+01:22:56,860 --> 01:22:57,844
+We don't have any rules today.
+
+1334
+01:23:01,300 --> 01:23:09,377
+Look, there cannot be rewind rules when it's the first time I've played in the middle of an episode a year later.
+
+1335
+01:23:10,660 --> 01:23:11,327
+We'll do that next time.
+
+1336
+01:23:12,660 --> 01:23:13,422
+Okay, announce myself.
+
+1337
+01:23:16,390 --> 01:23:17,181
+You are Vancass.
+
+1338
+01:23:17,810 --> 01:23:18,754
+It's me, okay.
+
+1339
+01:23:20,060 --> 01:23:21,217
+What lies in the valley below?
+
+1340
+01:23:21,400 --> 01:23:22,056
+Martian mud.
+
+1341
+01:23:22,220 --> 01:23:23,383
+Approach the bridge.
+
+1342
+01:23:26,090 --> 01:23:26,590
+Cast a spell.
+
+1343
+01:23:32,260 --> 01:23:32,760
+Okay.
+
+1344
+01:23:35,130 --> 01:23:35,630
+I could zap.
+
+1345
+01:23:36,230 --> 01:23:37,558
+I could literally just fucking zap.
+
+1346
+01:23:37,960 --> 01:23:38,460
+I could zap.
+
+1347
+01:23:41,210 --> 01:23:42,116
+That's the meme one.
+
+1348
+01:23:42,780 --> 01:23:43,866
+Pop is throw a grenade.
+
+1349
+01:23:44,650 --> 01:23:45,252
+I don't have a pebble.
+
+1350
+01:23:52,350 --> 01:23:53,832
+Uh, this is magic protection.
+
+1351
+01:23:59,920 --> 01:24:01,505
+Dim is cause stupidity.
+
+1352
+01:24:03,230 --> 01:24:03,730
+Let's try it.
+
+1353
+01:24:07,250 --> 01:24:14,088
+You weave the starlight into your design around you, but VanCast raises one arm, on which is a huge bone bracelet.
+
+1354
+01:24:15,050 --> 01:24:17,882
+He utters something under his breath and a moment later your spell has evaporated.
+
+1355
+01:24:19,890 --> 01:24:27,438
+Curses like chickens will round yon head be flocked, Lest you learn that every spell you cast Is by another blocked.
+
+1356
+01:24:29,460 --> 01:24:34,749
+You recognize the spell he cast, so then the spell of stupidity is negated by that of illusion.
+
+1357
+01:24:35,390 --> 01:24:36,714
+You've learned a new counter spell.
+
+1358
+01:24:38,820 --> 01:24:39,421
+Oh, okay, well...
+
+1359
+01:24:48,350 --> 01:24:49,274
+I think I'm gonna give him a finger.
+
+1360
+01:24:50,840 --> 01:24:51,426
+Should I give him a leg?
+
+1361
+01:24:52,680 --> 01:24:53,180
+Zap?
+
+1362
+01:24:54,380 --> 01:24:54,880
+Fine.
+
+1363
+01:24:59,480 --> 01:24:59,980
+See what happened.
+
+1364
+01:25:03,750 --> 01:25:04,250
+Zap.
+
+1365
+01:25:09,510 --> 01:25:15,759
+gathering a bolt of lightning in your palm, but VanCast pulls out some kind of jeweled medallion in return and begins to hover up into the air.
+
+1366
+01:25:16,520 --> 01:25:19,673
+A moment later, he is on the ground, and the lightning in your palm is gone.
+
+1367
+01:25:21,520 --> 01:25:24,996
+If you will not learn the rule, you must expect to be taken for a cretin.
+
+1368
+01:25:26,000 --> 01:25:27,209
+This spell is familiar to you.
+
+1369
+01:25:27,290 --> 01:25:30,463
+It seems the magic of lightning counters the pattern of levitation.
+
+1370
+01:25:32,270 --> 01:25:32,770
+Okay.
+
+1371
+01:25:37,720 --> 01:25:38,489
+He wants the orb.
+
+1372
+01:25:39,520 --> 01:25:40,351
+I could give him a finger.
+
+1373
+01:25:40,980 --> 01:25:42,243
+I would rather lose a finger.
+
+1374
+01:25:44,650 --> 01:25:45,150
+Take a finger.
+
+1375
+01:25:47,190 --> 01:25:48,483
+Finger, you reply boldly.
+
+1376
+01:25:49,130 --> 01:25:49,647
+Very good.
+
+1377
+01:25:49,750 --> 01:25:50,616
+The price is made.
+
+1378
+01:25:51,180 --> 01:25:53,247
+The littlest one now conveyed.
+
+1379
+01:25:54,210 --> 01:25:55,524
+And he does not seem to do anything.
+
+1380
+01:25:56,070 --> 01:26:00,059
+But the little finger on your sword hand bends backwards until it snaps with a click.
+
+1381
+01:26:00,560 --> 01:26:02,257
+and then detaches falling to the dirt.
+
+1382
+01:26:02,600 --> 01:26:03,564
+You howl in pain.
+
+1383
+01:26:04,750 --> 01:26:05,299
+And that is that.
+
+1384
+01:26:05,970 --> 01:26:12,015
+With a last clear nod, the hunchback steps from the bridge and back into his hut, leaving the way clear for you to pass.
+
+1385
+01:26:18,100 --> 01:26:18,600
+Hey.
+
+1386
+01:26:24,630 --> 01:26:26,517
+You step onto the bridge, the air moves a little.
+
+1387
+01:26:27,160 --> 01:26:28,410
+Still icy, but fresh.
+
+1388
+01:26:29,640 --> 01:26:34,188
+The flagstones laid along the bridge top form the straightest, smoothest road you've ever seen.
+
+1389
+01:26:35,150 --> 01:26:37,121
+Finer even than the King's Road of Anorland.
+
+1390
+01:26:38,890 --> 01:26:39,390
+Look down.
+
+1391
+01:26:40,480 --> 01:26:43,997
+You cast a look over the side of the walkway and your head immediately begins to swim.
+
+1392
+01:26:44,580 --> 01:26:47,268
+The drop is immense, the ground lost far below in mist.
+
+1393
+01:26:48,090 --> 01:26:49,182
+How was this bridge built?
+
+1394
+01:26:49,850 --> 01:26:50,992
+How could it ever be repaired?
+
+1395
+01:26:59,790 --> 01:27:00,290
+Ooh.
+
+1396
+01:27:02,080 --> 01:27:03,875
+The rising winds pull at your hair and cloak.
+
+1397
+01:27:04,460 --> 01:27:07,528
+You reach the middle of the bridge, and the stones begin to shimmer and ripple.
+
+1398
+01:27:08,370 --> 01:27:15,859
+The smooth white flagstones become cracked and old, pocked with holes and puddles, some of which have burrowed right through the path.
+
+1399
+01:27:16,720 --> 01:27:20,256
+The grand pillars left and right are now broken, and up ahead you see something worse.
+
+1400
+01:27:21,020 --> 01:27:21,520
+A gap.
+
+1401
+01:27:26,410 --> 01:27:26,931
+The edge.
+
+1402
+01:27:32,960 --> 01:27:35,440
+You pick your way to the broken edge through the thin clouds.
+
+1403
+01:27:35,460 --> 01:27:38,005
+You can make out the canopy of a forest far below.
+
+1404
+01:27:40,570 --> 01:27:42,258
+Ooh, I can use the ladder here.
+
+1405
+01:27:45,050 --> 01:27:45,550
+Look down.
+
+1406
+01:27:46,160 --> 01:27:49,665
+You look over the edge, but there's nothing to be seen, merely fallen rocks and empty air.
+
+1407
+01:27:53,390 --> 01:27:55,173
+I don't want to lose a gold piece for no reason.
+
+1408
+01:27:59,820 --> 01:28:02,246
+I'm going to use the... Because this would be a good way to get back up.
+
+1409
+01:28:04,070 --> 01:28:04,190
+Oh.
+
+1410
+01:28:04,190 --> 01:28:04,690
+Uh...
+
+1411
+01:28:11,840 --> 01:28:14,368
+Toss a gold piece over the edge.
+
+1412
+01:28:15,210 --> 01:28:17,005
+It turns and turns in the air and eventually disappears.
+
+1413
+01:28:17,590 --> 01:28:18,544
+The drop is dizzying.
+
+1414
+01:28:18,910 --> 01:28:20,472
+Well, I just wasted a fucking gold piece.
+
+1415
+01:28:25,200 --> 01:28:25,700
+Damn it.
+
+1416
+01:28:27,810 --> 01:28:28,873
+Well, I can't rewind for that.
+
+1417
+01:28:31,100 --> 01:28:31,621
+What about over here?
+
+1418
+01:28:37,490 --> 01:28:39,178
+Oh, this is so I can, okay.
+
+1419
+01:28:41,790 --> 01:28:44,561
+This is, I can climb down here again.
+
+1420
+01:28:46,750 --> 01:28:47,741
+I need the bridge to be complete.
+
+1421
+01:28:48,590 --> 01:28:55,301
+Alright, I'm gonna teleport back over here.
+
+1422
+01:29:00,870 --> 01:29:01,874
+You lost a finger for this.
+
+1423
+01:29:03,500 --> 01:29:07,106
+Yeah, well, when I come back, when I can do this again, I wanted to pay Two Fingers.
+
+1424
+01:29:09,950 --> 01:29:15,159
+Feeling like Herm, god of cloud cover, who walks the heavens as the day rolls by.
+
+1425
+01:29:15,600 --> 01:29:19,926
+It's a great pity whoever built this did not think to build a bridge all the way across Lake Iqalala.
+
+1426
+01:29:22,850 --> 01:29:24,495
+Alright, I'm just gonna get back here and we'll teleport.
+
+1427
+01:29:26,420 --> 01:29:26,920
+Back to here.
+
+1428
+01:29:28,030 --> 01:29:28,530
+And then...
+
+1429
+01:29:29,230 --> 01:29:30,013
+I want to go down here.
+
+1430
+01:29:31,600 --> 01:29:32,339
+There's a town here.
+
+1431
+01:29:32,380 --> 01:29:34,609
+I need to buy food and stuff.
+
+1432
+01:29:34,890 --> 01:29:36,594
+Yeah, I'm gonna... Let's go this way.
+
+1433
+01:29:42,590 --> 01:29:43,090
+Okay.
+
+1434
+01:29:43,890 --> 01:29:44,475
+Look in the hut.
+
+1435
+01:29:46,230 --> 01:29:48,406
+Overcome by curiosity, you approach the hut.
+
+1436
+01:29:48,950 --> 01:29:51,556
+It takes two circles to find there is no apparent door at all.
+
+1437
+01:29:53,660 --> 01:29:54,806
+Uh, call out for VanCast.
+
+1438
+01:29:55,730 --> 01:29:59,784
+You call out for VanCast, but there's no reply, and your voice is carried away by the endless wind.
+
+1439
+01:30:01,730 --> 01:30:02,397
+Knock on the hut.
+
+1440
+01:30:03,570 --> 01:30:08,847
+You tap once, then quickly stop, as you feel your skin sticking to the hut walls.
+
+1441
+01:30:09,650 --> 01:30:12,177
+There are now grazed patches on your knuckles.
+
+1442
+01:30:13,280 --> 01:30:15,587
+Looking more closely, you see the hut itself seems to not
+
+1443
+01:30:16,650 --> 01:30:20,000
+be not canvas but a thick layer of skin.
+
+1444
+01:30:23,490 --> 01:30:23,990
+Okay.
+
+1445
+01:30:25,600 --> 01:30:27,746
+That's a little gross.
+
+1446
+01:30:29,410 --> 01:30:31,452
+Head back into the forest of Snato.
+
+1447
+01:30:38,100 --> 01:30:39,058
+I could also go.
+
+1448
+01:30:39,160 --> 01:30:41,607
+Here now we did a lot of this already.
+
+1449
+01:30:42,750 --> 01:30:44,160
+Some of this up here was not explored, but.
+
+1450
+01:30:45,590 --> 01:30:46,090
+We can come back.
+
+1451
+01:30:49,820 --> 01:30:51,607
+Play this with your family, Jerma said earlier.
+
+1452
+01:30:54,680 --> 01:30:56,735
+You climb down the mountain and join the old road.
+
+1453
+01:30:57,440 --> 01:30:59,916
+Clouds rumble as they roll across the inky sky.
+
+1454
+01:31:00,560 --> 01:31:01,325
+It will be night soon.
+
+1455
+01:31:02,010 --> 01:31:04,828
+Suddenly the ground beneath you rumbles and begins to slide into itself.
+
+1456
+01:31:05,150 --> 01:31:06,369
+There's no time for a spell.
+
+1457
+01:31:06,430 --> 01:31:08,618
+Your arms are wide trying to maintain your balance.
+
+1458
+01:31:09,300 --> 01:31:09,800
+Jump.
+
+1459
+01:31:10,810 --> 01:31:14,898
+You try to jump clear, but gain no decent purchase on the shifting sand.
+
+1460
+01:31:15,780 --> 01:31:18,649
+Meanwhile, the ground is moving away faster and faster from under your feet.
+
+1461
+01:31:18,990 --> 01:31:21,908
+You fall backwards, spreading out your legs to reduce your pressure on the sand.
+
+1462
+01:31:22,290 --> 01:31:25,616
+Then you scramble back as fast as possible, trying to escape the growing pit.
+
+1463
+01:31:27,500 --> 01:31:28,000
+God damn it.
+
+1464
+01:31:37,430 --> 01:31:38,039
+Summon a giant.
+
+1465
+01:31:38,810 --> 01:31:39,595
+Giant can probably carry me.
+
+1466
+01:31:41,670 --> 01:31:43,217
+Uh... Zip.
+
+1467
+01:31:44,040 --> 01:31:45,287
+I don't have the ring to teleport.
+
+1468
+01:31:47,740 --> 01:31:48,405
+I could float.
+
+1469
+01:31:50,640 --> 01:31:51,162
+Float in air.
+
+1470
+01:31:56,320 --> 01:31:57,605
+Wall is making visible wall.
+
+1471
+01:31:58,730 --> 01:31:59,900
+Or walk is make a shield.
+
+1472
+01:32:01,070 --> 01:32:01,692
+I'm going to say.
+
+1473
+01:32:07,350 --> 01:32:07,951
+Did we get the giant?
+
+1474
+01:32:17,200 --> 01:32:18,518
+Float is probably the simplest one.
+
+1475
+01:32:18,640 --> 01:32:20,208
+I want to save the giant's teeth.
+
+1476
+01:32:20,530 --> 01:32:21,030
+Let's float.
+
+1477
+01:32:24,330 --> 01:32:28,508
+There's no time to waste to cast the spell lightening your body weight to a mere fraction of normal.
+
+1478
+01:32:28,950 --> 01:32:30,376
+Should you fall, you'll be safe.
+
+1479
+01:32:31,280 --> 01:32:32,493
+but the spell won't last long.
+
+1480
+01:32:33,180 --> 01:32:39,088
+But though you are now floating above the ground, the ground is still moving downwards, and so are you.
+
+1481
+01:32:40,190 --> 01:32:46,104
+As the ground slips further away, forming a pit in the ground, you slide helplessly in to where something is waiting.
+
+1482
+01:32:48,670 --> 01:32:51,810
+Slowly fell very, very comfortably.
+
+1483
+01:32:51,830 --> 01:32:53,731
+Uh...
+
+1484
+01:33:05,220 --> 01:33:05,360
+I.
+
+1485
+01:33:05,360 --> 01:33:09,110
+Let's get a giant.
+
+1486
+01:33:13,000 --> 01:33:16,708
+Consulting the stars, you bind the magic, throwing a giant's tooth into the pit before you.
+
+1487
+01:33:17,490 --> 01:33:19,485
+For a moment, there's a strong calling of smoke.
+
+1488
+01:33:20,230 --> 01:33:23,844
+And a moment later, a giant is floundering in the quicksand in front of you.
+
+1489
+01:33:25,570 --> 01:33:26,859
+Uh, climb onto the giant.
+
+1490
+01:33:28,590 --> 01:33:33,978
+You scramble up onto the giant's shoulders and then onto its head until you are clear of the quicksand below.
+
+1491
+01:33:35,140 --> 01:33:41,446
+Whatever is underneath is clearly finding the giant difficult to swallow because the land slip slows in speed.
+
+1492
+01:33:44,950 --> 01:33:45,450
+Jump clear.
+
+1493
+01:33:46,330 --> 01:33:47,914
+You jump clear of the landslip.
+
+1494
+01:33:50,600 --> 01:33:51,100
+Watch.
+
+1495
+01:33:53,390 --> 01:33:56,599
+At a safe distance, you watch as the sand trap continues to swirl.
+
+1496
+01:33:56,860 --> 01:33:59,568
+A moment later, a creature has erupted from the surface.
+
+1497
+01:34:00,110 --> 01:34:01,472
+It is a badu beetle.
+
+1498
+01:34:14,190 --> 01:34:14,791
+Where's the giant?
+
+1499
+01:34:21,160 --> 01:34:22,587
+cause lively dancing.
+
+1500
+01:34:23,090 --> 01:34:23,994
+I don't need to see any others.
+
+1501
+01:34:27,550 --> 01:34:29,357
+You pull out your pipe and begin to play.
+
+1502
+01:34:30,180 --> 01:34:32,388
+The beetle freezes at its advance from the pit.
+
+1503
+01:34:32,790 --> 01:34:40,488
+then rears up onto its back legs and begins to wave its front legs in the air in a rhythmic cycling motion.
+
+1504
+01:34:41,450 --> 01:34:44,415
+The sand underneath the beetle begins to slide back down into the pit.
+
+1505
+01:34:46,960 --> 01:34:47,584
+Play slower?
+
+1506
+01:34:48,590 --> 01:34:49,090
+I wonder.
+
+1507
+01:34:49,250 --> 01:34:50,013
+I'm gonna play slower.
+
+1508
+01:34:51,840 --> 01:34:54,890
+You begin to play more slowly, and the Baidu Beetle responds.
+
+1509
+01:34:55,030 --> 01:34:57,757
+The speed of its flailing becomes a stately crawl.
+
+1510
+01:34:58,920 --> 01:35:06,417
+As its legs slow down, it can no longer hold itself up in the sandpit, and it begins to slide quietly out of sight.
+
+1511
+01:35:07,700 --> 01:35:08,302
+Time to move on.
+
+1512
+01:35:10,950 --> 01:35:11,713
+Well, that was dangerous.
+
+1513
+01:35:13,460 --> 01:35:13,960
+OK.
+
+1514
+01:35:18,230 --> 01:35:21,118
+Yeah, we kind of sacrificed the giant to the quicksand.
+
+1515
+01:35:21,640 --> 01:35:22,401
+That was kind of terrible.
+
+1516
+01:35:28,070 --> 01:35:28,570
+Alright.
+
+1517
+01:35:29,630 --> 01:35:30,130
+Back up.
+
+1518
+01:35:30,920 --> 01:35:31,566
+We're going to teleport.
+
+1519
+01:35:33,140 --> 01:35:36,169
+I will probably move this to somewhere better as well.
+
+1520
+01:35:39,580 --> 01:35:40,681
+There's actually a good place to sleep.
+
+1521
+01:35:47,150 --> 01:35:48,738
+You settle down expecting a peaceful night.
+
+1522
+01:35:49,240 --> 01:35:52,218
+You've eaten nothing today but there is nothing you can do to abate your hunger.
+
+1523
+01:35:52,580 --> 01:35:53,986
+I have raw meat but I can't cook it.
+
+1524
+01:35:55,010 --> 01:35:55,510
+Let's go to bed.
+
+1525
+01:35:57,130 --> 01:35:58,688
+You lie back and try to forget your troubles.
+
+1526
+01:35:58,910 --> 01:36:00,477
+You feel untouched by danger here.
+
+1527
+01:36:01,180 --> 01:36:02,866
+And your slumber is unbroken by dreams.
+
+1528
+01:36:06,780 --> 01:36:13,026
+You lost significant stamina, lost a bit of gold, walked on the ancient backlands bridge and found no new clues.
+
+1529
+01:36:16,390 --> 01:36:16,890
+Okay.
+
+1530
+01:36:17,970 --> 01:36:18,470
+Do this.
+
+1531
+01:36:24,850 --> 01:36:26,717
+Adjust the beam to be, um...
+
+1532
+01:36:30,510 --> 01:36:33,738
+Do I want to change it from the Forest of Snata to whatever it would be?
+
+1533
+01:36:34,440 --> 01:36:35,163
+I'll leave it as it is.
+
+1534
+01:36:37,290 --> 01:36:37,790
+Did I do that?
+
+1535
+01:36:40,460 --> 01:36:41,481
+Have I done this town over here?
+
+1536
+01:36:47,650 --> 01:36:48,150
+I don't think so.
+
+1537
+01:36:49,250 --> 01:36:49,771
+Didn't remember.
+
+1538
+01:36:53,400 --> 01:36:53,921
+Let's go check it out.
+
+1539
+01:37:00,860 --> 01:37:02,025
+I don't remember going up that high.
+
+1540
+01:37:05,860 --> 01:37:08,039
+I feel like there's just so many possibilities to go from this section.
+
+1541
+01:37:08,100 --> 01:37:08,779
+Where do you even begin?
+
+1542
+01:37:08,820 --> 01:37:11,730
+That's some of the most fun of this game.
+
+1543
+01:37:14,420 --> 01:37:16,599
+OK, rest here for a few hours to regain.
+
+1544
+01:37:16,700 --> 01:37:17,602
+Yeah, let me actually do that.
+
+1545
+01:37:21,910 --> 01:37:22,410
+OK, yeah.
+
+1546
+01:37:23,130 --> 01:37:24,234
+Got some stamina back, I'm alright.
+
+1547
+01:37:25,980 --> 01:37:26,786
+Let's go up here.
+
+1548
+01:37:28,840 --> 01:37:29,499
+It's a little hot here.
+
+1549
+01:37:29,520 --> 01:37:30,605
+I think I've been to the hut.
+
+1550
+01:37:33,720 --> 01:37:36,090
+It's also easier to be fair if you haven't taken a 297 day break.
+
+1551
+01:37:36,130 --> 01:37:36,630
+That's true.
+
+1552
+01:37:48,570 --> 01:37:49,458
+Alright, let's sit up to that top.
+
+1553
+01:37:50,830 --> 01:37:53,656
+Okay.
+
+1554
+01:37:55,600 --> 01:37:56,100
+Alright.
+
+1555
+01:37:58,080 --> 01:37:59,339
+No, I don't think I have not been up here.
+
+1556
+01:37:59,380 --> 01:38:00,966
+Let's go.
+
+1557
+01:38:04,940 --> 01:38:07,689
+You pick your way carefully over the rocks to the edge of a road.
+
+1558
+01:38:07,910 --> 01:38:09,646
+The wind picks up as the evening draws on.
+
+1559
+01:38:10,090 --> 01:38:10,752
+Soon it will be dark.
+
+1560
+01:38:17,970 --> 01:38:18,470
+it.
+
+1561
+01:38:20,540 --> 01:38:23,667
+The path winds up through low foothills towards an open area in the mountains.
+
+1562
+01:38:24,810 --> 01:38:27,526
+As you approach the foothills, you see a wooden palisade.
+
+1563
+01:38:28,230 --> 01:38:30,898
+spiked trunks planted to form a fence with a single gate.
+
+1564
+01:38:31,780 --> 01:38:33,826
+From beyond comes the sound of chatting and banter,
+
+1565
+01:38:35,150 --> 01:38:35,758
+And dogs.
+
+1566
+01:38:36,650 --> 01:38:39,360
+This must be the village the shepherd boy mentioned.
+
+1567
+01:38:39,420 --> 01:38:40,179
+Remember that?
+
+1568
+01:38:40,220 --> 01:38:41,765
+300 days ago?
+
+1569
+01:38:46,100 --> 01:38:50,928
+The shepherd boy told us about this town up here, right?
+
+1570
+01:38:51,990 --> 01:38:52,956
+Only a few weeks ago.
+
+1571
+01:38:55,410 --> 01:38:57,226
+Seems to be a bustling, busy place.
+
+1572
+01:38:57,730 --> 01:39:01,318
+Presumably this village owns the fields and farmland through which you have been walking.
+
+1573
+01:39:02,020 --> 01:39:03,868
+You could go in or skirt around it.
+
+1574
+01:39:06,820 --> 01:39:07,320
+We're going in.
+
+1575
+01:39:10,670 --> 01:39:11,845
+You pause on the other side of the gate.
+
+1576
+01:39:12,210 --> 01:39:16,098
+One hand on your sword hilt should anyone be foolish enough to spring a trap.
+
+1577
+01:39:17,320 --> 01:39:17,820
+Nothing un...
+
+1578
+01:39:18,630 --> 01:39:19,421
+Nothing weird happens.
+
+1579
+01:39:20,090 --> 01:39:21,253
+Nothing untoward happens.
+
+1580
+01:39:23,780 --> 01:39:28,188
+The village is a small collection of wooden huts built into a basin within the mountains at its back.
+
+1581
+01:39:29,050 --> 01:39:31,578
+In the center is a fire pit surrounded by tables and benches.
+
+1582
+01:39:32,200 --> 01:39:33,362
+Several groups are sitting and eating.
+
+1583
+01:39:42,100 --> 01:39:44,897
+Pleasant smells drift over from the kitchen hut.
+
+1584
+01:39:45,480 --> 01:39:47,331
+The sun is now in the lowest quarter of the sky.
+
+1585
+01:39:48,880 --> 01:39:49,380
+Oh boy.
+
+1586
+01:39:50,780 --> 01:39:51,280
+Alright.
+
+1587
+01:39:51,880 --> 01:39:53,951
+The fire, the kitchens.
+
+1588
+01:39:55,780 --> 01:39:56,733
+Wait for nightfall.
+
+1589
+01:39:57,280 --> 01:39:59,850
+I'm gonna go... ...to the kitchens.
+
+1590
+01:39:59,910 --> 01:40:01,236
+Because I need food.
+
+1591
+01:40:02,160 --> 01:40:02,660
+Bad.
+
+1592
+01:40:05,110 --> 01:40:06,865
+In one corner of the village is a cook's hut.
+
+1593
+01:40:07,390 --> 01:40:09,298
+Inside, a lady is stirring a deep cauldron.
+
+1594
+01:40:09,860 --> 01:40:11,696
+She looks up and nods to you through the doorway.
+
+1595
+01:40:12,200 --> 01:40:12,700
+One second.
+
+1596
+01:40:20,780 --> 01:40:23,090
+You step inside, greet the cook, look into the cauldron.
+
+1597
+01:40:23,150 --> 01:40:23,675
+Let's greet the cook.
+
+1598
+01:40:25,190 --> 01:40:26,601
+Greetings, you declare.
+
+1599
+01:40:27,730 --> 01:40:28,256
+You're welcome.
+
+1600
+01:40:29,510 --> 01:40:30,456
+If there's something you want.
+
+1601
+01:40:31,080 --> 01:40:32,572
+If you don't want anything, there's the door.
+
+1602
+01:40:33,640 --> 01:40:36,231
+The chef goes over to a shelf to collect some herbs from a jar.
+
+1603
+01:40:38,240 --> 01:40:38,986
+Look into the cauldron.
+
+1604
+01:40:40,540 --> 01:40:42,293
+You look into the cauldron, the cook is stirring.
+
+1605
+01:40:43,200 --> 01:40:43,747
+Meat broth!
+
+1606
+01:40:44,880 --> 01:40:48,993
+But if it looks like there isn't any meat, it's because it's Snaticat.
+
+1607
+01:40:51,320 --> 01:40:52,242
+And they are invisible.
+
+1608
+01:40:55,590 --> 01:40:57,277
+When they have their eyes closed, that's right.
+
+1609
+01:40:58,180 --> 01:41:03,068
+And since some close their eyes when they die, you could end up with invisible meat.
+
+1610
+01:41:04,250 --> 01:41:07,377
+Everyone says it tastes nicer than the invisible kind.
+
+1611
+01:41:08,560 --> 01:41:09,249
+I'm not so sure.
+
+1612
+01:41:10,060 --> 01:41:11,486
+It's certainly harder to cook right.
+
+1613
+01:41:12,510 --> 01:41:15,901
+The lady pours a little oil into the soup from a flask above the cauldron.
+
+1614
+01:41:18,470 --> 01:41:19,216
+Ask about the village.
+
+1615
+01:41:20,810 --> 01:41:22,818
+Call... What call you?
+
+1616
+01:41:23,220 --> 01:41:24,867
+What can you tell me of this village you are?
+
+1617
+01:41:27,860 --> 01:41:30,934
+This is Karima, the main village in the fields of Ishtara.
+
+1618
+01:41:32,180 --> 01:41:34,745
+Where are you from, if you don't know that already?
+
+1619
+01:41:36,930 --> 01:41:37,756
+I am stupid.
+
+1620
+01:41:38,420 --> 01:41:40,132
+You tell her lying unskillfully.
+
+1621
+01:41:41,380 --> 01:41:43,607
+The chef raises an eyebrow but does not reply.
+
+1622
+01:41:44,730 --> 01:41:46,782
+A thin smell of smoke wafts into the tent.
+
+1623
+01:41:48,150 --> 01:41:51,926
+Oh, by through, the cook curses and disappears through a flap at the back.
+
+1624
+01:41:52,790 --> 01:41:54,056
+For a moment, you are alone.
+
+1625
+01:41:57,310 --> 01:41:58,842
+I mean, I'm taking a fucking free bowl of soup.
+
+1626
+01:41:59,890 --> 01:42:02,306
+While she is gone, you fill a bowl with soup and begin to eat.
+
+1627
+01:42:02,930 --> 01:42:05,472
+But it's too hot to finish all of it before she returns.
+
+1628
+01:42:13,260 --> 01:42:13,760
+Eat it.
+
+1629
+01:42:13,920 --> 01:42:14,593
+You keep eating.
+
+1630
+01:42:14,960 --> 01:42:16,566
+She stares at you with surprise.
+
+1631
+01:42:17,830 --> 01:42:18,822
+You did not pay for that!
+
+1632
+01:42:19,470 --> 01:42:20,011
+She remarks.
+
+1633
+01:42:24,920 --> 01:42:25,468
+Say nothing?
+
+1634
+01:42:26,260 --> 01:42:26,760
+No.
+
+1635
+01:42:31,050 --> 01:42:32,180
+I have- I gotta pay for it.
+
+1636
+01:42:33,270 --> 01:42:33,770
+Here.
+
+1637
+01:42:34,060 --> 01:42:35,470
+Throw her four gold pieces.
+
+1638
+01:42:36,920 --> 01:42:38,673
+You throw down four gold pieces.
+
+1639
+01:42:39,540 --> 01:42:42,447
+She takes them, but looks clearly quite unhappy.
+
+1640
+01:42:43,810 --> 01:42:45,299
+There's nothing more of interest here.
+
+1641
+01:42:45,400 --> 01:42:47,915
+You nod to the chef, then turn and leave the hut.
+
+1642
+01:42:48,700 --> 01:42:50,309
+The sun is now in the lowest quarter of the sky.
+
+1643
+01:42:50,430 --> 01:42:50,935
+It'll be dark.
+
+1644
+01:42:52,270 --> 01:42:52,989
+Alright, well, whatever.
+
+1645
+01:42:53,030 --> 01:42:53,530
+I'm
+
+1646
+01:42:55,850 --> 01:42:59,437
+food I'm fine go to the fire
+
+1647
+01:43:05,450 --> 01:43:07,025
+The fire pit is in the center of the village.
+
+1648
+01:43:07,570 --> 01:43:08,695
+You walk past low huts.
+
+1649
+01:43:09,620 --> 01:43:11,814
+A few figures glance at you, but they show little interest.
+
+1650
+01:43:12,740 --> 01:43:16,368
+Fire is kept low and smoldering, ready to be reignited in the evening.
+
+1651
+01:43:17,110 --> 01:43:19,033
+A few people surrounded watching and talking.
+
+1652
+01:43:22,920 --> 01:43:23,824
+Cook my raw food.
+
+1653
+01:43:25,050 --> 01:43:28,819
+You unwrap the portions of raw meat and fish you have been carrying and roast them in the fire.
+
+1654
+01:43:29,400 --> 01:43:29,900
+Save it.
+
+1655
+01:43:31,620 --> 01:43:32,120
+Um...
+
+1656
+01:43:43,350 --> 01:43:44,320
+That's really good, actually.
+
+1657
+01:43:44,360 --> 01:43:48,687
+I might just pass it on because is that...
+
+1658
+01:43:50,610 --> 01:43:57,419
+Would they see that as, wow, that's really nice of you, because food is probably kind of scarce, or why did you refuse food, you piece of shit?
+
+1659
+01:43:58,420 --> 01:43:58,920
+I'm gonna eat it.
+
+1660
+01:43:59,780 --> 01:44:00,430
+You take a bite.
+
+1661
+01:44:01,140 --> 01:44:07,748
+the meat is black and sooty but rich with flavors and spices eat the rest
+
+1662
+01:44:09,310 --> 01:44:09,918
+Uh, I'm gonna pass it.
+
+1663
+01:44:10,930 --> 01:44:14,938
+Having taken your share, you pass the joint onto the next person.
+
+1664
+01:44:16,060 --> 01:44:17,383
+Let's see what you did there, Steve Jackson.
+
+1665
+01:44:19,950 --> 01:44:28,366
+um let's introduce introduce myself greetings you declare to the people nearby they look up at you with some curiosity
+
+1666
+01:44:30,410 --> 01:44:33,260
+The lounging woman answers.
+
+1667
+01:44:35,990 --> 01:44:43,185
+Then they seem to lose interest in you, and return to staring at the fire and talking to each other in low voices.
+
+1668
+01:44:45,510 --> 01:44:46,589
+Throw a stick on the fire.
+
+1669
+01:44:46,630 --> 01:44:47,935
+I don't want to fuck with the fire.
+
+1670
+01:44:49,080 --> 01:44:50,550
+Because this is their domain here.
+
+1671
+01:44:52,140 --> 01:44:55,312
+In the base of the smoldering fire pit are a few pebbles and some sand.
+
+1672
+01:44:57,300 --> 01:44:59,085
+Hmm, hold on a second here.
+
+1673
+01:45:04,720 --> 01:45:05,623
+Ebbels are for grenades.
+
+1674
+01:45:07,390 --> 01:45:08,311
+What is sand for?
+
+1675
+01:45:16,820 --> 01:45:18,169
+I see pebbles for pop.
+
+1676
+01:45:19,820 --> 01:45:22,816
+Is it for quicksand?
+
+1677
+01:45:23,680 --> 01:45:24,382
+Ah.
+
+1678
+01:45:27,770 --> 01:45:29,655
+I feel like both of these can be pretty effective.
+
+1679
+01:45:34,670 --> 01:45:36,095
+But I think I'm taking the pebbles.
+
+1680
+01:45:37,300 --> 01:45:37,800
+Take a pebble.
+
+1681
+01:45:38,600 --> 01:45:40,239
+You move to reach into the pit and then pause.
+
+1682
+01:45:40,320 --> 01:45:42,269
+There's still plenty of heat coming from the fire.
+
+1683
+01:45:44,900 --> 01:45:45,400
+Take another one.
+
+1684
+01:45:46,270 --> 01:45:49,398
+You reach in and close your fist around a pebble, but it is burning hot.
+
+1685
+01:45:50,080 --> 01:45:52,528
+Snatch your hand back, a heavy red burn on your palm.
+
+1686
+01:45:53,190 --> 01:45:57,359
+It's not only painful, but since this is your sword arm, it will lower your ability to fight.
+
+1687
+01:45:57,940 --> 01:45:58,687
+And I don't have a finger.
+
+1688
+01:46:00,160 --> 01:46:00,660
+Ranger!
+
+1689
+01:46:01,320 --> 01:46:02,265
+One of the villagers declares.
+
+1690
+01:46:03,270 --> 01:46:04,341
+We were having a discussion.
+
+1691
+01:46:05,290 --> 01:46:08,246
+Who would be most likely to best the other in a fight?
+
+1692
+01:46:08,970 --> 01:46:10,397
+A goblin or a wolf?
+
+1693
+01:46:13,310 --> 01:46:14,395
+I have seen such a fight.
+
+1694
+01:46:15,620 --> 01:46:16,224
+Surely the wolf.
+
+1695
+01:46:16,990 --> 01:46:17,490
+The goblin.
+
+1696
+01:46:21,320 --> 01:46:21,820
+Um...
+
+1697
+01:46:22,620 --> 01:46:23,203
+It's probably the wolf.
+
+1698
+01:46:24,770 --> 01:46:28,938
+Surely the wolf, you answered cheerfully, that has wild strength and claws.
+
+1699
+01:46:30,320 --> 01:46:32,586
+For a goblin has cunning and swordsmanship.
+
+1700
+01:46:33,990 --> 01:46:34,954
+I have killed many of both.
+
+1701
+01:46:36,460 --> 01:46:37,913
+Wolves are fearful creatures at heart.
+
+1702
+01:46:38,740 --> 01:46:39,463
+You'll have to try it.
+
+1703
+01:46:41,090 --> 01:46:42,373
+I have killed many of both.
+
+1704
+01:46:45,920 --> 01:46:53,737
+We will ask the archmage to deliver one of each, decides the villager with a sigh, in the name of learning and scholarship.
+
+1705
+01:46:55,060 --> 01:46:55,560
+Uh-oh.
+
+1706
+01:46:56,500 --> 01:46:59,590
+These are Archmage enthusiasts.
+
+1707
+01:47:02,540 --> 01:47:03,845
+What is north of this village?
+
+1708
+01:47:08,140 --> 01:47:08,640
+One replies.
+
+1709
+01:47:08,640 --> 01:47:09,869
+A few others look uncomfortable.
+
+1710
+01:47:11,280 --> 01:47:11,903
+There are tunnels.
+
+1711
+01:47:13,510 --> 01:47:14,673
+We don't go in there.
+
+1712
+01:47:17,120 --> 01:47:17,620
+Why not?
+
+1713
+01:47:20,450 --> 01:47:21,435
+Because there's no need.
+
+1714
+01:47:22,500 --> 01:47:24,024
+And there are some dangers.
+
+1715
+01:47:25,890 --> 01:47:26,423
+Wolves?
+
+1716
+01:47:26,730 --> 01:47:27,317
+Goblins?
+
+1717
+01:47:28,330 --> 01:47:28,830
+Wolves?
+
+1718
+01:47:32,600 --> 01:47:33,639
+Something lives there.
+
+1719
+01:47:33,700 --> 01:47:36,476
+There's no danger here in Karayama.
+
+1720
+01:47:37,180 --> 01:47:38,646
+The Archmage keeps us quite safe.
+
+1721
+01:47:39,570 --> 01:47:40,897
+But under the mountain well...
+
+1722
+01:47:43,550 --> 01:47:46,515
+They say magic doesn't work under the mountain.
+
+1723
+01:47:49,480 --> 01:47:50,427
+Where do the tunnels lead?
+
+1724
+01:47:52,360 --> 01:47:56,827
+The villagers shake their heads, one point sharply downwards, but beyond that they do not answer.
+
+1725
+01:47:58,810 --> 01:47:59,655
+Enough questions.
+
+1726
+01:48:00,480 --> 01:48:01,914
+Please don't go to the tunnels.
+
+1727
+01:48:02,460 --> 01:48:04,307
+We have no wish to send you to your doom.
+
+1728
+01:48:07,900 --> 01:48:08,400
+Okay.
+
+1729
+01:48:09,090 --> 01:48:09,675
+Talk to someone.
+
+1730
+01:48:11,250 --> 01:48:13,238
+You sit down beside the woman who spoke earlier.
+
+1731
+01:48:13,840 --> 01:48:15,584
+She nods in acknowledgment, but says nothing.
+
+1732
+01:48:22,380 --> 01:48:29,817
+The woman smiles, and then pauses to tighten a bootlace, a movement which casually flashes the marriage band on her wrist.
+
+1733
+01:48:30,980 --> 01:48:31,610
+Thank you, stranger.
+
+1734
+01:48:32,280 --> 01:48:33,070
+We all welcome you.
+
+1735
+01:48:33,920 --> 01:48:36,605
+This village is Karayama, the most beautiful village in Ishtara.
+
+1736
+01:48:39,150 --> 01:48:39,813
+Enough talk.
+
+1737
+01:48:41,460 --> 01:48:43,362
+Give me that thing to drink wicked fast!
+
+1738
+01:48:49,090 --> 01:48:51,017
+How might one cross the horns of Iqalala?
+
+1739
+01:48:54,810 --> 01:48:56,456
+You are so eager to leave already.
+
+1740
+01:48:57,480 --> 01:48:58,132
+There's the bridge.
+
+1741
+01:48:58,560 --> 01:49:02,447
+You'll have to pay the bridgekeeper his toll, of course, but he rarely asks too much.
+
+1742
+01:49:04,510 --> 01:49:05,072
+Is there another way?
+
+1743
+01:49:06,800 --> 01:49:08,052
+I've heard it said that there are tunnels.
+
+1744
+01:49:08,960 --> 01:49:10,846
+But they were all blocked up because of the pests.
+
+1745
+01:49:11,970 --> 01:49:12,470
+What pests?
+
+1746
+01:49:13,590 --> 01:49:16,745
+Invisible creatures, they came in the night and stole our goats.
+
+1747
+01:49:17,850 --> 01:49:19,276
+She kicks at the fire with one foot.
+
+1748
+01:49:20,360 --> 01:49:20,991
+You talk a lot.
+
+1749
+01:49:21,500 --> 01:49:22,625
+Is that normal where you're from?
+
+1750
+01:49:25,880 --> 01:49:27,128
+I rarely see people.
+
+1751
+01:49:27,410 --> 01:49:29,499
+I'm just trying to get in my social meter up a little.
+
+1752
+01:49:31,990 --> 01:49:34,685
+Uh... You're all strangely quiet.
+
+1753
+01:49:35,530 --> 01:49:36,558
+Or so it seems to me.
+
+1754
+01:49:38,230 --> 01:49:39,262
+We are a small village.
+
+1755
+01:49:40,010 --> 01:49:41,380
+We see each other every day.
+
+1756
+01:49:41,440 --> 01:49:43,753
+There's not that much to discuss.
+
+1757
+01:49:44,920 --> 01:49:45,562
+You travel alone?
+
+1758
+01:49:49,030 --> 01:49:49,530
+Uh...
+
+1759
+01:49:53,120 --> 01:49:53,620
+I do.
+
+1760
+01:49:57,250 --> 01:49:59,697
+Well, you are amongst us, should you wish to stay.
+
+1761
+01:50:00,760 --> 01:50:02,411
+Ishtara is the center of the world.
+
+1762
+01:50:03,840 --> 01:50:05,107
+We will survive forever.
+
+1763
+01:50:07,600 --> 01:50:08,390
+I do not think so.
+
+1764
+01:50:09,240 --> 01:50:11,459
+You reply thinking of the empty wastes you have already seen.
+
+1765
+01:50:11,520 --> 01:50:15,108
+The woman looks at you curiously but does not reply.
+
+1766
+01:50:16,050 --> 01:50:17,044
+Yeah, because this is back in the past.
+
+1767
+01:50:17,470 --> 01:50:18,558
+So I know it's a wasteland now.
+
+1768
+01:50:20,050 --> 01:50:20,624
+Survive.
+
+1769
+01:50:20,870 --> 01:50:22,155
+Come on, I'm talking a lot.
+
+1770
+01:50:23,600 --> 01:50:24,584
+What can you tell me about the backlands?
+
+1771
+01:50:26,390 --> 01:50:26,936
+Backlands?
+
+1772
+01:50:28,230 --> 01:50:29,873
+That name seems unfamiliar to her.
+
+1773
+01:50:33,200 --> 01:50:33,540
+Oh, right.
+
+1774
+01:50:33,540 --> 01:50:34,390
+Okay.
+
+1775
+01:50:34,410 --> 01:50:35,238
+It is of no importance.
+
+1776
+01:50:36,450 --> 01:50:38,783
+It seems wherever you are, this place is far removed from Kakabad.
+
+1777
+01:50:39,950 --> 01:50:40,692
+At least for these people.
+
+1778
+01:50:43,420 --> 01:50:44,385
+I'll throw a stick on the fire.
+
+1779
+01:50:45,470 --> 01:50:48,740
+You toss a nearby stick into the fire and it begins to gently smoke and smolder.
+
+1780
+01:50:48,800 --> 01:50:50,470
+There's a great sense of peace here.
+
+1781
+01:50:52,060 --> 01:50:54,454
+Stand and nod to the woman as you head away from the fireside.
+
+1782
+01:50:55,540 --> 01:50:57,965
+The sun is almost set and the sky has turned a deep purple.
+
+1783
+01:51:00,050 --> 01:51:01,154
+Okay.
+
+1784
+01:51:02,660 --> 01:51:04,153
+We've eaten, got a lot of rations.
+
+1785
+01:51:04,980 --> 01:51:05,480
+Let's wait.
+
+1786
+01:51:06,570 --> 01:51:13,343
+You pass a few hours in idling around the village until the sun dips behind the towering mountains and the air grows cold.
+
+1787
+01:51:16,670 --> 01:51:17,331
+Sleeping Hut.
+
+1788
+01:51:21,620 --> 01:51:24,107
+You head towards the large hut that is filled with mattresses and cots.
+
+1789
+01:51:25,250 --> 01:51:28,946
+Seems to be not an inn, but a communal sleeping place.
+
+1790
+01:51:29,870 --> 01:51:31,414
+A few people are already asleep here.
+
+1791
+01:51:33,960 --> 01:51:35,214
+I feel like this is potentially dangerous.
+
+1792
+01:51:35,780 --> 01:51:37,947
+Like someone's going to steal something or attack me.
+
+1793
+01:51:38,790 --> 01:51:40,033
+But I think I take my chances.
+
+1794
+01:51:42,780 --> 01:51:44,106
+You choose a mattress and settle down.
+
+1795
+01:51:44,850 --> 01:51:49,598
+You lie still for a while with your eyes closed, listening to the murmured conversations of other people in the hut.
+
+1796
+01:51:50,860 --> 01:51:53,776
+Amidst sundries about village life, one in particular stands out.
+
+1797
+01:51:54,500 --> 01:51:59,953
+A young girl, murmuring to her friend, At least one of the tunnels is still open.
+
+1798
+01:52:02,700 --> 01:52:05,629
+Don't be a fool, Mia, the other replies.
+
+1799
+01:52:06,110 --> 01:52:07,117
+Why would there be tunnels?
+
+1800
+01:52:07,600 --> 01:52:09,028
+So the goblins can come in?
+
+1801
+01:52:11,320 --> 01:52:12,902
+Another voice nearby hisses at them to be quiet.
+
+1802
+01:52:19,570 --> 01:52:21,076
+What do you kids know about tunnels?
+
+1803
+01:52:24,890 --> 01:52:27,461
+You rise from your cot and find the one called Mia.
+
+1804
+01:52:29,410 --> 01:52:31,645
+My apologies for overhearing your conversation.
+
+1805
+01:52:32,330 --> 01:52:34,259
+These tunnels sound most interesting.
+
+1806
+01:52:36,430 --> 01:52:38,597
+Do not be afraid, you assure her.
+
+1807
+01:52:39,380 --> 01:52:40,970
+I'm merely an interested traveler.
+
+1808
+01:52:42,720 --> 01:52:46,334
+The girl's friend has rolled over and is pretending to have been asleep all this time.
+
+1809
+01:52:47,900 --> 01:52:49,447
+I don't know anything about tunnels.
+
+1810
+01:52:50,070 --> 01:52:50,751
+Please leave me alone.
+
+1811
+01:52:55,260 --> 01:52:55,904
+I'm sorry.
+
+1812
+01:52:57,050 --> 01:52:57,510
+I have money.
+
+1813
+01:52:57,510 --> 01:52:59,112
+It's important that you tell me.
+
+1814
+01:53:12,770 --> 01:53:13,270
+I have money.
+
+1815
+01:53:14,190 --> 01:53:15,756
+I can pay you for information, you tell her.
+
+1816
+01:53:16,860 --> 01:53:18,310
+Her eyes grow round with fear.
+
+1817
+01:53:19,880 --> 01:53:20,380
+Who are you?
+
+1818
+01:53:20,580 --> 01:53:21,303
+What are you doing here?
+
+1819
+01:53:23,430 --> 01:53:26,540
+I am a sorcerer of great power.
+
+1820
+01:53:29,370 --> 01:53:30,614
+Are you working for the goblins?
+
+1821
+01:53:32,320 --> 01:53:33,311
+Are you a goblin?
+
+1822
+01:53:34,100 --> 01:53:35,219
+Are you leading an invasion?
+
+1823
+01:53:35,280 --> 01:53:36,479
+What?
+
+1824
+01:53:36,560 --> 01:53:37,060
+No.
+
+1825
+01:53:39,520 --> 01:53:40,844
+Is an invasion expected?
+
+1826
+01:53:42,530 --> 01:53:46,899
+My parents say the only reason we're still alive is that the mountains are tall and goblins are short.
+
+1827
+01:53:47,580 --> 01:53:50,366
+But goblins dig, so they'll get us in the end.
+
+1828
+01:53:52,450 --> 01:53:53,757
+Why are you asking about the tunnels?
+
+1829
+01:53:56,290 --> 01:53:57,641
+I wish to protect the village.
+
+1830
+01:53:58,670 --> 01:54:01,402
+The tunnels are a weakness that must be defended.
+
+1831
+01:54:03,350 --> 01:54:06,346
+Okay, I'll take you tomorrow.
+
+1832
+01:54:07,050 --> 01:54:07,781
+She kicks her friend.
+
+1833
+01:54:08,370 --> 01:54:09,138
+I'll take both of you.
+
+1834
+01:54:10,290 --> 01:54:11,494
+You nod and return to your cot.
+
+1835
+01:54:13,360 --> 01:54:13,860
+There we go.
+
+1836
+01:54:15,280 --> 01:54:15,988
+I'll eat something.
+
+1837
+01:54:17,100 --> 01:54:19,090
+You eat a hunk of cooked meat and feel a little better.
+
+1838
+01:54:19,130 --> 01:54:20,602
+Alright, now we're doing better.
+
+1839
+01:54:21,490 --> 01:54:22,522
+Then you stretch out and rest.
+
+1840
+01:54:23,210 --> 01:54:25,635
+You are unharmed here, and you do not dream.
+
+1841
+01:54:28,160 --> 01:54:30,123
+Alright, we're going to get some information to go through tunnels.
+
+1842
+01:54:34,250 --> 01:54:39,083
+You gained provisions, lost some gold, entered the village of Karayama, and found no new clues.
+
+1843
+01:54:41,610 --> 01:54:42,733
+Follow them.
+
+1844
+01:54:49,470 --> 01:54:52,395
+You follow them out of the hut and through the northern gate of the village.
+
+1845
+01:54:55,420 --> 01:54:55,920
+Oh dear.
+
+1846
+01:54:59,830 --> 01:55:01,375
+I hope I can protect these two.
+
+1847
+01:55:02,820 --> 01:55:09,156
+The girl Mia leads you up to a tunnel mouth a short distance above the village, carefully hidden behind an outcrop of stone.
+
+1848
+01:55:10,600 --> 01:55:11,786
+This used to be a mine.
+
+1849
+01:55:12,730 --> 01:55:14,939
+Only they had to stop mining on account of the things.
+
+1850
+01:55:17,570 --> 01:55:19,125
+You tell her.
+
+1851
+01:55:19,610 --> 01:55:20,616
+The girl only shakes her head.
+
+1852
+01:55:22,810 --> 01:55:25,417
+You think you're the first idiot with a sword to go in there?
+
+1853
+01:55:26,460 --> 01:55:29,107
+But if you see my dog, give it a tickle for me.
+
+1854
+01:55:30,210 --> 01:55:31,594
+Your dog?
+
+1855
+01:55:34,020 --> 01:55:35,404
+Your dog lives in there?
+
+1856
+01:55:37,850 --> 01:55:39,958
+My dog ran away in there, she says.
+
+1857
+01:55:40,400 --> 01:55:41,216
+She never came back.
+
+1858
+01:55:41,440 --> 01:55:42,958
+She sits down on a nearby rock.
+
+1859
+01:55:43,100 --> 01:55:44,098
+Well, that's what I did.
+
+1860
+01:55:44,180 --> 01:55:46,087
+I said it out loud.
+
+1861
+01:55:46,770 --> 01:55:47,270
+Well?
+
+1862
+01:55:52,680 --> 01:55:53,180
+OK.
+
+1863
+01:55:56,830 --> 01:55:57,371
+Into the tunnel.
+
+1864
+01:56:00,600 --> 01:56:03,356
+You approach the tunnel mouth and lift away the covering of vines.
+
+1865
+01:56:04,100 --> 01:56:08,185
+The passage descends dank and dark into the bowels of the mountains beyond.
+
+1866
+01:56:12,310 --> 01:56:13,439
+I think I need to strike a light here.
+
+1867
+01:56:13,520 --> 01:56:14,887
+I have Tinder, don't I?
+
+1868
+01:56:17,340 --> 01:56:17,840
+Yep.
+
+1869
+01:56:18,260 --> 01:56:19,867
+Your tinderbox can provide a spark.
+
+1870
+01:56:20,450 --> 01:56:22,179
+You look through your pack for something to catch a light.
+
+1871
+01:56:24,210 --> 01:56:24,955
+Not doing that.
+
+1872
+01:56:25,760 --> 01:56:26,871
+Burn the spell book.
+
+1873
+01:56:27,700 --> 01:56:29,549
+By the way, it's gone forever and you can't get it back.
+
+1874
+01:56:31,600 --> 01:56:33,029
+Why would I burn my snow?
+
+1875
+01:56:33,170 --> 01:56:34,018
+Do something else.
+
+1876
+01:56:34,260 --> 01:56:35,699
+That's so stupid that you can do that.
+
+1877
+01:56:35,780 --> 01:56:36,280
+I love it.
+
+1878
+01:56:42,470 --> 01:56:43,228
+Oh, I can't see.
+
+1879
+01:56:43,310 --> 01:56:46,782
+Might as well burn the most important item in my backpack.
+
+1880
+01:56:48,970 --> 01:56:50,289
+You cannot burn the spell book.
+
+1881
+01:56:50,330 --> 01:56:51,596
+You'll have to find some other fuel.
+
+1882
+01:56:52,620 --> 01:56:53,638
+Or go without flame.
+
+1883
+01:56:53,740 --> 01:56:54,240
+Just go.
+
+1884
+01:56:55,520 --> 01:56:56,285
+I think I have a sun jewel.
+
+1885
+01:56:58,460 --> 01:57:00,527
+The mountains overhead create an imposing sight.
+
+1886
+01:57:01,370 --> 01:57:03,563
+You walk as though into an ancient tomb.
+
+1887
+01:57:04,670 --> 01:57:06,664
+Even the air smells musty and old.
+
+1888
+01:57:07,490 --> 01:57:08,676
+But there is a breeze on your hand.
+
+1889
+01:57:09,380 --> 01:57:10,719
+Does that mean that there is a way through?
+
+1890
+01:57:10,760 --> 01:57:13,926
+Okay.
+
+1891
+01:57:16,090 --> 01:57:16,590
+Below ground.
+
+1892
+01:57:18,960 --> 01:57:20,447
+Magic doesn't work under here.
+
+1893
+01:57:21,030 --> 01:57:21,592
+Oh, that's right.
+
+1894
+01:57:24,440 --> 01:57:28,268
+You make your way slowly through the narrow entrance and into the cool dark of the tunnel.
+
+1895
+01:57:29,070 --> 01:57:30,838
+You hold out a hand to feel your way forward.
+
+1896
+01:57:33,310 --> 01:57:33,859
+Cast a spell.
+
+1897
+01:57:34,550 --> 01:57:40,059
+You raise your eyes up, but it seems this deep below the mountain, the presence of the starlight, kid.
+
+1898
+01:57:40,920 --> 01:57:41,627
+Cannot reach you.
+
+1899
+01:57:42,820 --> 01:57:43,702
+You powerless dude.
+
+1900
+01:57:47,230 --> 01:57:49,015
+You try to make out something of the tunnel walls.
+
+1901
+01:57:50,740 --> 01:57:51,885
+But the darkness is absolute.
+
+1902
+01:57:55,780 --> 01:57:56,280
+Call out.
+
+1903
+01:57:57,570 --> 01:57:58,335
+Is anyone there?
+
+1904
+01:58:00,430 --> 01:58:01,146
+There's no response.
+
+1905
+01:58:01,330 --> 01:58:01,953
+Not even an echo.
+
+1906
+01:58:03,280 --> 01:58:05,609
+You follow the cold stone with your fingertips.
+
+1907
+01:58:08,280 --> 01:58:08,924
+I'm gonna get out of here.
+
+1908
+01:58:11,820 --> 01:58:14,007
+You stumble onwards, squinting in the gloom.
+
+1909
+01:58:15,150 --> 01:58:20,618
+The tunnel winds on a steady course, with occasional branches that lead to dead ends.
+
+1910
+01:58:21,680 --> 01:58:23,775
+It becomes clear this is not a natural cavern.
+
+1911
+01:58:24,420 --> 01:58:29,528
+wooden pillars line the walls creaking under the weight of stone test the pillars
+
+1912
+01:58:31,230 --> 01:58:33,100
+You test one of the pillars for strength, applying a little pressure.
+
+1913
+01:58:33,100 --> 01:58:39,288
+It responds with a crunching, cracking sound, and dust rains down in a spill.
+
+1914
+01:58:41,070 --> 01:58:42,096
+Am I going to crush my head?
+
+1915
+01:58:42,840 --> 01:58:43,403
+Push the pillar.
+
+1916
+01:58:45,050 --> 01:58:47,145
+You put your weight against the pillar and heave.
+
+1917
+01:58:47,930 --> 01:58:52,027
+The ancient wood cracks gratefully and rocks begin to tumble from the roof overhead.
+
+1918
+01:58:52,670 --> 01:58:54,374
+You dash madly through the tunnel.
+
+1919
+01:58:56,920 --> 01:58:59,214
+No, rewind, rewind, rewind, rewind.
+
+1920
+01:59:00,200 --> 01:59:00,741
+That doesn't count.
+
+1921
+01:59:04,470 --> 01:59:05,178
+Test the pillars.
+
+1922
+01:59:06,270 --> 01:59:07,255
+OK, press on.
+
+1923
+01:59:10,530 --> 01:59:11,030
+Deeper.
+
+1924
+01:59:17,230 --> 01:59:18,698
+Being careful not to lean on the pillar.
+
+1925
+01:59:20,990 --> 01:59:25,199
+You keep one hand on the wall to your left and allow it to guide you.
+
+1926
+01:59:25,860 --> 01:59:27,265
+Then your foot strikes something hard.
+
+1927
+01:59:28,850 --> 01:59:29,419
+Not a rock.
+
+1928
+01:59:30,170 --> 01:59:31,514
+A length of metal, perhaps.
+
+1929
+01:59:33,220 --> 01:59:33,720
+Reach for it.
+
+1930
+01:59:35,270 --> 01:59:36,824
+You reach down and feel for the object.
+
+1931
+01:59:37,510 --> 01:59:40,098
+A long metal spike with a wooden pole at its center.
+
+1932
+01:59:40,860 --> 01:59:41,368
+A pickaxe.
+
+1933
+01:59:42,180 --> 01:59:43,586
+Someone has been mining down here.
+
+1934
+01:59:44,610 --> 01:59:49,747
+A few steps further on, you collide into a wooden wall that reaches from knee height to neck height.
+
+1935
+01:59:50,610 --> 01:59:51,540
+It appears to be on wheels.
+
+1936
+01:59:52,390 --> 01:59:53,015
+A minecart, then.
+
+1937
+01:59:54,810 --> 01:59:55,576
+Feel inside the cart.
+
+1938
+01:59:57,230 --> 02:00:00,366
+You reach over and into the cart, hoping to find some treasure or valuable metal.
+
+1939
+02:00:01,150 --> 02:00:01,774
+But it is empty.
+
+1940
+02:00:02,640 --> 02:00:04,066
+There's not even any discarded rock.
+
+1941
+02:00:07,520 --> 02:00:08,020
+Let's push it.
+
+1942
+02:00:09,840 --> 02:00:12,548
+You push at the cart, but it must have been here for an age.
+
+1943
+02:00:13,450 --> 02:00:15,757
+It moves an inch and then the wheels stick fast.
+
+1944
+02:00:16,620 --> 02:00:19,773
+The squeal of rusted iron echoes in the chamber like a scream.
+
+1945
+02:00:21,640 --> 02:00:22,140
+Let's go.
+
+1946
+02:00:23,040 --> 02:00:25,307
+You put your shoulder to the card and push hard.
+
+1947
+02:00:26,090 --> 02:00:29,158
+It overcomes whatever was catching on the wheel and begins to roll quickly forward.
+
+1948
+02:00:30,020 --> 02:00:32,655
+A moment later, it strikes something in the darkness.
+
+1949
+02:00:33,520 --> 02:00:34,907
+One of the support pillars, perhaps?
+
+1950
+02:00:35,510 --> 02:00:37,154
+Dust begins to trickle from the ceiling.
+
+1951
+02:00:39,800 --> 02:00:40,487
+Wait to see what happens.
+
+1952
+02:00:41,760 --> 02:00:46,448
+You stand frozen to the spot as the cavern echoes with ship-like yawns and creaks.
+
+1953
+02:00:47,630 --> 02:00:50,157
+The stone shifts and fractures overhead and then falls silent
+
+1954
+02:00:51,120 --> 02:00:57,851
+The roof does not collapse this time You inch on through the darkness moving more cautiously now We're good
+
+1955
+02:01:03,040 --> 02:01:06,100
+You make your way slowly through the dark, soon your hand feels nothing but air.
+
+1956
+02:01:06,140 --> 02:01:07,563
+A side passage.
+
+1957
+02:01:11,730 --> 02:01:12,372
+At the passage.
+
+1958
+02:01:14,340 --> 02:01:16,224
+Empty darkness leads in three directions.
+
+1959
+02:01:18,550 --> 02:01:19,050
+Is the ape here?
+
+1960
+02:01:19,750 --> 02:01:20,272
+The ape is here.
+
+1961
+02:01:22,780 --> 02:01:26,510
+toss a stone into the passage, shout out or pray to the ape.
+
+1962
+02:01:30,300 --> 02:01:31,650
+Okay, this is very clearly...
+
+1963
+02:01:33,000 --> 02:01:34,686
+This is a boss room, right?
+
+1964
+02:01:35,750 --> 02:01:36,905
+There's a fog door here.
+
+1965
+02:01:37,250 --> 02:01:39,999
+This is a...
+
+1966
+02:01:40,180 --> 02:01:40,899
+I'm going to go in there.
+
+1967
+02:01:40,920 --> 02:01:41,420
+That's it.
+
+1968
+02:01:41,770 --> 02:01:44,955
+You know, let's pray.
+
+1969
+02:01:47,640 --> 02:01:48,342
+Pray for protection.
+
+1970
+02:01:51,310 --> 02:01:53,116
+You close your eyes and raise a prayer to the ape.
+
+1971
+02:01:54,280 --> 02:01:54,924
+Nothing happens.
+
+1972
+02:01:56,110 --> 02:01:57,279
+Have you been forgotten in the dark?
+
+1973
+02:01:58,770 --> 02:02:04,442
+But as your eyes adjust, you notice something dimly glowing at the end of the side passage.
+
+1974
+02:02:08,010 --> 02:02:08,510
+Is it the ape?
+
+1975
+02:02:14,430 --> 02:02:15,635
+Move towards the glowing object.
+
+1976
+02:02:16,680 --> 02:02:19,405
+You edge down the passage, your footsteps muffled by thick sand.
+
+1977
+02:02:28,220 --> 02:02:30,306
+You trip over more abandoned and broken tools.
+
+1978
+02:02:31,470 --> 02:02:35,098
+Then you're close enough to see a curved, golden object pointing from a pile of rubble.
+
+1979
+02:02:36,060 --> 02:02:39,528
+This is the source of the light, which is pulsing softly.
+
+1980
+02:02:40,510 --> 02:02:43,975
+Beside the pile of rubble are two large shapes that look like jars.
+
+1981
+02:02:47,000 --> 02:02:47,500
+Scream.
+
+1982
+02:02:48,260 --> 02:02:49,722
+Open up one of the jars and scream into it.
+
+1983
+02:02:55,650 --> 02:02:56,150
+Uh...
+
+1984
+02:02:59,070 --> 02:03:01,057
+Get a closer look at the artifact.
+
+1985
+02:03:04,910 --> 02:03:09,299
+You edge around the jars as you get closer to the artifact.
+
+1986
+02:03:09,900 --> 02:03:10,587
+It is a horn.
+
+1987
+02:03:11,860 --> 02:03:16,408
+The dim glow makes the rest of the cavern dark, and you trip and stumble as you approach.
+
+1988
+02:03:17,530 --> 02:03:22,979
+Whatever it is, it is clear it is infused with magic and must be quite valuable.
+
+1989
+02:03:23,880 --> 02:03:27,135
+but it seems to have been only halfway freed from the rock.
+
+1990
+02:03:28,180 --> 02:03:32,148
+The wall feels smoother in places, like you're feeling a built wall instead of a tunnel.
+
+1991
+02:03:32,870 --> 02:03:34,516
+The ground here also feels different.
+
+1992
+02:03:38,030 --> 02:03:39,995
+I'm gonna grab the horn, it's gonna be attached to something.
+
+1993
+02:03:45,470 --> 02:03:46,113
+Shift the rocks?
+
+1994
+02:03:49,310 --> 02:03:50,336
+Move the jars aside.
+
+1995
+02:03:52,670 --> 02:03:53,275
+Shift the rocks.
+
+1996
+02:03:55,150 --> 02:03:59,947
+You squat down and move some rocks away from the artifact, all but dazzled by its light.
+
+1997
+02:04:00,870 --> 02:04:03,664
+The glow is only gentle, but down here it is blinding.
+
+1998
+02:04:04,950 --> 02:04:05,473
+It's pull it free.
+
+1999
+02:04:06,720 --> 02:04:07,648
+It's going to be attached to something.
+
+2000
+02:04:08,960 --> 02:04:14,118
+You grab the part of the horn that protrudes from the wall and pull, but it is firmly stuck.
+
+2001
+02:04:14,600 --> 02:04:15,100
+Yank it.
+
+2002
+02:04:16,020 --> 02:04:21,237
+You haul a little harder and it comes free suddenly, sending you sprawling back across the sandy floor.
+
+2003
+02:04:22,340 --> 02:04:23,203
+Blow the horn.
+
+2004
+02:04:25,510 --> 02:04:26,878
+Let's not do that immediately.
+
+2005
+02:04:27,260 --> 02:04:27,884
+Let's look at it.
+
+2006
+02:04:30,780 --> 02:04:32,410
+You waste no time in examining the horn.
+
+2007
+02:04:32,490 --> 02:04:36,918
+It's hard to see any details as the glow blinds you in the darkness.
+
+2008
+02:04:37,760 --> 02:04:42,757
+but you do make out some blocky script carved into it in a language you don't recognize.
+
+2009
+02:04:43,740 --> 02:04:45,524
+The horn is also slightly warm to the touch.
+
+2010
+02:04:47,870 --> 02:04:48,572
+Blow the horn.
+
+2011
+02:04:50,920 --> 02:04:52,992
+You put the horn to your lips and blow.
+
+2012
+02:04:54,440 --> 02:04:55,103
+Nothing happens.
+
+2013
+02:04:56,390 --> 02:04:57,761
+It is as though the horn is blocked.
+
+2014
+02:04:58,990 --> 02:05:02,446
+As you tip it up to empty it, you notice the nearest clay jar wobbling.
+
+2015
+02:05:03,330 --> 02:05:05,418
+It rocks back and forth faster and faster.
+
+2016
+02:05:06,000 --> 02:05:07,271
+Then the lid shoots off.
+
+2017
+02:05:08,280 --> 02:05:08,780
+Cover my head.
+
+2018
+02:05:09,570 --> 02:05:14,679
+You cover your head, but the lid strikes the low roof with such force it turns to powder.
+
+2019
+02:05:15,340 --> 02:05:16,793
+But the real danger is just beginning.
+
+2020
+02:05:17,500 --> 02:05:22,736
+Sand rushes out of the jar with tremendous force, whipping around the cavern, tripping you to the ground.
+
+2021
+02:05:24,060 --> 02:05:24,560
+Scramble back.
+
+2022
+02:05:26,560 --> 02:05:32,478
+You scramble backwards across the ground trying to get away as the sand forms into a whirlpool-like shape.
+
+2023
+02:05:33,320 --> 02:05:39,029
+Two deep black vortices appear in its sides and roam queasily across the surface until they reach the top.
+
+2024
+02:05:39,790 --> 02:05:43,135
+There they swivel, widen, and seem to focus on you.
+
+2025
+02:05:46,440 --> 02:05:46,940
+Attack.
+
+2026
+02:05:47,990 --> 02:05:52,439
+You deftly leap forward and swing your sword but it passes clean through the monster.
+
+2027
+02:05:53,020 --> 02:05:54,028
+It barely even notices.
+
+2028
+02:05:55,460 --> 02:05:56,322
+Uh, look for something to use.
+
+2029
+02:05:59,190 --> 02:05:59,690
+The pickaxe.
+
+2030
+02:06:00,990 --> 02:06:04,475
+You cast About looking for some advantage and your eye lands on a discarded pickaxe.
+
+2031
+02:06:07,420 --> 02:06:08,999
+I can't hurt... That's not gonna do anything.
+
+2032
+02:06:09,120 --> 02:06:09,620
+I gotta run.
+
+2033
+02:06:10,850 --> 02:06:12,826
+Surely a pickaxe cannot harm this thing.
+
+2034
+02:06:13,290 --> 02:06:15,778
+You turn, intending to run, and the creature follows you.
+
+2035
+02:06:16,500 --> 02:06:24,299
+The vortex passes the discarded pickaxe and gathers it up until handle and head swirling around inside of its body at violent speed
+
+2036
+02:06:24,840 --> 02:06:28,436
+before being smashed to pieces and spraying in all directions.
+
+2037
+02:06:29,200 --> 02:06:30,896
+The sand vortex is very close now.
+
+2038
+02:06:31,280 --> 02:06:32,766
+It is cornering you against a pillar.
+
+2039
+02:06:33,950 --> 02:06:37,159
+Looking around wildly in the dark, you can't think of anything.
+
+2040
+02:06:37,660 --> 02:06:40,410
+You take a few steps back and feel hard stone at your back.
+
+2041
+02:06:40,490 --> 02:06:41,524
+The creature expands.
+
+2042
+02:06:41,950 --> 02:06:42,814
+Is this how it ends?
+
+2043
+02:06:44,340 --> 02:06:44,945
+Shield yourself.
+
+2044
+02:06:46,560 --> 02:06:54,309
+You cover your head expecting the fatal blow, but before the creature can strike, the tunnel rumbles with holy vengeance.
+
+2045
+02:06:55,190 --> 02:06:57,418
+Rocks crash down from the ceiling, burying it.
+
+2046
+02:06:57,820 --> 02:06:59,090
+You've been saved by the ape!
+
+2047
+02:07:00,440 --> 02:07:01,524
+But the tunnel rumble...
+
+2048
+02:07:03,050 --> 02:07:04,456
+But the rumble is still there.
+
+2049
+02:07:05,580 --> 02:07:09,589
+A few more boulders crash, narrowly, just barely missing your ass.
+
+2050
+02:07:10,190 --> 02:07:11,734
+The tunnel is collapsing with you in it.
+
+2051
+02:07:14,140 --> 02:07:14,683
+Good thing we prayed.
+
+2052
+02:07:18,300 --> 02:07:18,800
+Run.
+
+2053
+02:07:20,510 --> 02:07:22,718
+You dodge aside as rocks crash down around you.
+
+2054
+02:07:23,120 --> 02:07:27,289
+The creature is close behind, but then the ceiling caves in at your heels, burying it.
+
+2055
+02:07:27,790 --> 02:07:28,401
+In your haste,
+
+2056
+02:07:28,870 --> 02:07:31,840
+You trip on a broken cart and the glowing horn goes flying.
+
+2057
+02:07:31,920 --> 02:07:34,308
+It lands nearby, but the tunnel is still rumbling.
+
+2058
+02:07:34,870 --> 02:07:35,415
+I have to get it.
+
+2059
+02:07:36,950 --> 02:07:38,978
+You leap towards the horn, landing on your knees.
+
+2060
+02:07:39,360 --> 02:07:44,228
+You reach out, but not before a massive rock slams on it, grinding the horn into fine powder.
+
+2061
+02:07:45,350 --> 02:07:45,850
+What?
+
+2062
+02:07:46,340 --> 02:07:49,629
+Whatever secrets the miners were looking for will have to stay buried now.
+
+2063
+02:07:50,170 --> 02:07:51,604
+There's no time for disappointment.
+
+2064
+02:07:52,210 --> 02:07:53,656
+Though as the ceiling is still caving in.
+
+2065
+02:07:54,700 --> 02:07:55,160
+What?
+
+2066
+02:07:55,160 --> 02:07:55,660
+Ro left.
+
+2067
+02:07:56,600 --> 02:07:58,839
+You wince as the ceiling crashes down, missing you by inches.
+
+2068
+02:07:58,960 --> 02:08:00,447
+Dust settles and you can't hear anything.
+
+2069
+02:08:01,050 --> 02:08:01,989
+There's no turning back now.
+
+2070
+02:08:02,050 --> 02:08:03,012
+You're trapped in the dark.
+
+2071
+02:08:07,140 --> 02:08:08,024
+Snort the powder.
+
+2072
+02:08:11,820 --> 02:08:13,294
+I have to have whatever secrets it is.
+
+2073
+02:08:13,940 --> 02:08:19,912
+You slam your head as hard as you can into the ground and breathe in as deeply with your nostrils as possible.
+
+2074
+02:08:24,060 --> 02:08:26,110
+A sense of wind fills inside of your stomach.
+
+2075
+02:08:28,340 --> 02:08:28,840
+Uh, okay.
+
+2076
+02:08:30,140 --> 02:08:30,909
+Can I still get a no?
+
+2077
+02:08:31,900 --> 02:08:32,400
+It's over.
+
+2078
+02:08:35,860 --> 02:08:36,871
+You are in pitch darkness.
+
+2079
+02:08:37,780 --> 02:08:39,990
+Whether it is night or day, it is impossible to tell.
+
+2080
+02:08:40,090 --> 02:08:41,512
+The air is freezing cold.
+
+2081
+02:08:45,820 --> 02:08:46,376
+Strike a light.
+
+2082
+02:08:46,520 --> 02:08:47,765
+I'm not gonna burn my spell book.
+
+2083
+02:08:49,050 --> 02:08:50,874
+You feel about until you find the tunnel wall.
+
+2084
+02:08:54,260 --> 02:08:54,832
+Cast a spell?
+
+2085
+02:08:55,180 --> 02:08:56,563
+I can't cast spells down here.
+
+2086
+02:09:00,170 --> 02:09:00,953
+I need to just follow.
+
+2087
+02:09:03,120 --> 02:09:06,913
+You follow the rough stone wall, stumbling and tripping until you come to a blockage.
+
+2088
+02:09:08,800 --> 02:09:09,407
+Feel the stones.
+
+2089
+02:09:10,520 --> 02:09:15,489
+You feel your way across the stones, hoping to find a chinker hole, but there's nothing.
+
+2090
+02:09:16,270 --> 02:09:18,640
+The sound of something groaning echoes down the tunnel length.
+
+2091
+02:09:21,190 --> 02:09:21,755
+Strike a light.
+
+2092
+02:09:23,470 --> 02:09:24,415
+I'm not burning the spell book.
+
+2093
+02:09:27,090 --> 02:09:27,990
+You cannot burn the spell book.
+
+2094
+02:09:27,990 --> 02:09:29,006
+You'll have to find some other fuel.
+
+2095
+02:09:29,230 --> 02:09:29,730
+Alright.
+
+2096
+02:09:30,240 --> 02:09:30,740
+The other way.
+
+2097
+02:09:30,740 --> 02:09:31,503
+Am I stuck down here?
+
+2098
+02:09:33,290 --> 02:09:34,189
+You trace the wall the other way.
+
+2099
+02:09:34,230 --> 02:09:35,690
+The passageway curves and bends.
+
+2100
+02:09:35,710 --> 02:09:38,238
+The going is difficult with lots of dead ends.
+
+2101
+02:09:38,760 --> 02:09:40,598
+Then finally, a chunk of daylight appears.
+
+2102
+02:09:40,860 --> 02:09:42,527
+It is like water after a long thirst.
+
+2103
+02:09:43,250 --> 02:09:45,017
+You've found the tunnel mouth.
+
+2104
+02:09:48,110 --> 02:09:48,610
+Leave the tunnel.
+
+2105
+02:09:50,350 --> 02:09:52,329
+You hurried gratefully out of the tunnel into the soft, damp air.
+
+2106
+02:09:52,410 --> 02:09:52,910
+Where are you?
+
+2107
+02:09:54,070 --> 02:09:54,714
+Outside.
+
+2108
+02:09:57,190 --> 02:09:57,690
+Ah!
+
+2109
+02:10:00,760 --> 02:10:02,584
+This is- you can get up through this way, okay.
+
+2110
+02:10:08,940 --> 02:10:10,222
+I want that horn so bad.
+
+2111
+02:10:14,910 --> 02:10:15,410
+Oh, well.
+
+2112
+02:10:16,610 --> 02:10:21,327
+You emerge, blinking from the underground tunnel to find yourself on the edge of a vast, deep forest.
+
+2113
+02:10:22,190 --> 02:10:25,384
+From the position of the sun, you can see that you are on the other side of the Baadu Bak Ridge.
+
+2114
+02:10:26,630 --> 02:10:28,035
+Only one way forward into the trees.
+
+2115
+02:10:31,910 --> 02:10:32,604
+You could go this way.
+
+2116
+02:10:32,930 --> 02:10:34,463
+You could also go all the way up here and do all this.
+
+2117
+02:10:35,230 --> 02:10:36,004
+Didn't get the horn.
+
+2118
+02:10:36,330 --> 02:10:37,066
+That's disappointing.
+
+2119
+02:10:37,230 --> 02:10:38,756
+I wonder if there's anything else I missed up here.
+
+2120
+02:10:39,620 --> 02:10:41,445
+But it is what it is.
+
+2121
+02:10:43,030 --> 02:10:43,805
+The ape saved us.
+
+2122
+02:10:44,050 --> 02:10:44,653
+Probably would have died.
+
+2123
+02:10:45,800 --> 02:10:46,300
+So.
+
+2124
+02:10:47,640 --> 02:10:48,140
+Very cool.
+
+2125
+02:10:52,010 --> 02:10:53,029
+Can't go back to the village either.
+
+2126
+02:10:53,070 --> 02:10:55,355
+We're going to move on this way.
+
+2127
+02:10:58,100 --> 02:10:59,047
+I'm going to go check this out.
+
+2128
+02:11:01,000 --> 02:11:05,065
+Very big town here.
+
+2129
+02:11:09,150 --> 02:11:09,650
+Okay.
+
+2130
+02:11:10,280 --> 02:11:10,780
+This way.
+
+2131
+02:11:12,400 --> 02:11:20,397
+no horn and no dog yeah I didn't find the dog and I didn't um I didn't get the horn either
+
+2132
+02:11:21,980 --> 02:11:27,858
+Forest turns to marsh, the ground underfoot turns to slop, until you are sinking a few fingers deep with every step.
+
+2133
+02:11:28,660 --> 02:11:30,531
+The smell of rotten decay fills the air.
+
+2134
+02:11:32,060 --> 02:11:32,560
+Let's keep going.
+
+2135
+02:11:33,220 --> 02:11:35,605
+You keep up your pace, hoping the ground will grow firmer further on.
+
+2136
+02:11:37,950 --> 02:11:40,213
+So we're going back to the present.
+
+2137
+02:11:45,180 --> 02:11:46,017
+And no ring either.
+
+2138
+02:11:46,140 --> 02:11:46,640
+I know.
+
+2139
+02:11:47,040 --> 02:11:47,540
+What a failure.
+
+2140
+02:11:50,650 --> 02:11:51,673
+So this was in the past.
+
+2141
+02:11:53,660 --> 02:11:55,045
+And now we're back into the present.
+
+2142
+02:11:56,570 --> 02:11:57,453
+So what is this?
+
+2143
+02:11:59,320 --> 02:12:01,744
+No horn, no dog, no ring, no finger.
+
+2144
+02:12:11,680 --> 02:12:12,821
+Uh, no.
+
+2145
+02:12:20,590 --> 02:12:21,901
+I just spilled all over myself.
+
+2146
+02:12:23,010 --> 02:12:23,510
+Okay.
+
+2147
+02:12:25,380 --> 02:12:28,607
+You wade on through the marsh, which changes to firmer Earth beneath your feet.
+
+2148
+02:12:29,710 --> 02:12:33,258
+Trees grow up around you, and suddenly you find yourself in the forest once more.
+
+2149
+02:12:34,300 --> 02:12:36,374
+The sun has reached its highest point now.
+
+2150
+02:12:37,320 --> 02:12:39,327
+Out of the shade, the air is baking hot.
+
+2151
+02:12:40,370 --> 02:12:44,398
+By day the forest is still not a hospitable place, but it's beautiful in its own way.
+
+2152
+02:12:45,240 --> 02:12:47,357
+Water drips down the leaves and along twisted vines.
+
+2153
+02:12:47,800 --> 02:12:50,848
+Birds flutter through the bracken-like canopy.
+
+2154
+02:12:51,670 --> 02:12:52,941
+Everything is moist and damp.
+
+2155
+02:12:53,950 --> 02:12:56,057
+The path is winding and frequently disappears.
+
+2156
+02:12:56,800 --> 02:12:59,524
+Perhaps it has been made by animals and not by people.
+
+2157
+02:13:02,990 --> 02:13:03,516
+Let's climb a tree.
+
+2158
+02:13:04,890 --> 02:13:08,279
+You find a suitable looking tree close at hand and swing yourself onto the lower branch.
+
+2159
+02:13:08,840 --> 02:13:12,834
+From there, it is a reasonably straightforward climb up into the canopy.
+
+2160
+02:13:14,460 --> 02:13:14,960
+Okay.
+
+2161
+02:13:18,310 --> 02:13:20,497
+You reach the top of the tree, but there is no view.
+
+2162
+02:13:21,260 --> 02:13:24,648
+From here, you can see nothing but more trees, stretching away into the distance.
+
+2163
+02:13:25,330 --> 02:13:34,266
+The only exception is to the south where the stone arch of the bridge rises up in a dizzying height into the air There is little else to be done up here Look at the ground
+
+2164
+02:13:36,490 --> 02:13:40,858
+You glance down the tree towards the ground just as something moves past on the path below.
+
+2165
+02:13:41,800 --> 02:13:43,206
+Leave Ster, the shape is gone.
+
+2166
+02:13:44,330 --> 02:13:49,566
+You make your way carefully back down to the ground, but halfway down, one of the branches cracks under your weight.
+
+2167
+02:13:50,690 --> 02:13:51,190
+Cling on.
+
+2168
+02:13:52,230 --> 02:13:54,997
+You cling on to the branch overhead as your foothold disappears.
+
+2169
+02:13:56,020 --> 02:13:57,985
+For a moment you are dangling free.
+
+2170
+02:13:59,710 --> 02:14:00,781
+Swing to a branch.
+
+2171
+02:14:01,630 --> 02:14:02,729
+Moving like a monkey.
+
+2172
+02:14:02,790 --> 02:14:04,684
+Thank you, ape.
+
+2173
+02:14:05,530 --> 02:14:10,238
+You swing backwards and forwards until you have enough arc to try and catch another branch with your feet.
+
+2174
+02:14:11,100 --> 02:14:16,206
+You hook yourself into position, and then move one of your hands closer until you are steadily placed once more.
+
+2175
+02:14:19,690 --> 02:14:20,856
+You take a moment to gather your breath.
+
+2176
+02:14:21,660 --> 02:14:24,691
+In the pause, the branch underneath you breaks and you fall.
+
+2177
+02:14:27,220 --> 02:14:27,720
+Of course.
+
+2178
+02:14:29,900 --> 02:14:32,788
+You hit the ground with a thump, but the Earth is soft.
+
+2179
+02:14:33,430 --> 02:14:35,016
+You are fortunately unhurt.
+
+2180
+02:14:36,200 --> 02:14:40,027
+Near the foot of the tree is a broken branch and a slightly bruised Bumba fruit.
+
+2181
+02:14:41,450 --> 02:14:41,950
+Ooh.
+
+2182
+02:14:43,350 --> 02:14:45,005
+You must have knocked it from the tree when you fell.
+
+2183
+02:14:45,630 --> 02:14:47,155
+It's a little bruised, but still seems edible.
+
+2184
+02:14:48,940 --> 02:14:49,440
+Uh, yeah.
+
+2185
+02:14:49,980 --> 02:14:50,480
+Thank you.
+
+2186
+02:14:51,740 --> 02:14:55,548
+Bomba fruit are particularly nutritious, and this one is in good shape despite its fall.
+
+2187
+02:14:56,370 --> 02:14:57,274
+Pick it up and put it in your pack.
+
+2188
+02:14:58,720 --> 02:14:59,805
+You are beginning to feel hungry.
+
+2189
+02:15:02,820 --> 02:15:03,320
+I'm just gonna eat it.
+
+2190
+02:15:07,610 --> 02:15:09,735
+Let's eat it.
+
+2191
+02:15:12,160 --> 02:15:15,264
+Actually, maybe I should eat the meat first so it doesn't go bad.
+
+2192
+02:15:26,580 --> 02:15:27,771
+Fruit will go bad sooner than meat?
+
+2193
+02:15:28,740 --> 02:15:29,240
+Uh, oh well.
+
+2194
+02:15:30,900 --> 02:15:35,229
+You trace what might be a path and might be an old river, though, through the trees of the forest.
+
+2195
+02:15:35,970 --> 02:15:37,743
+Slowly the sun begins to lower in the sky.
+
+2196
+02:15:38,750 --> 02:15:40,557
+The trees are alive with movement.
+
+2197
+02:15:41,500 --> 02:15:44,574
+You catch a glimpse of a bright red snake through the trees.
+
+2198
+02:15:45,920 --> 02:15:46,862
+It seems to be watching you.
+
+2199
+02:15:50,490 --> 02:15:51,155
+Approach the snake.
+
+2200
+02:15:53,210 --> 02:15:56,198
+You approach the snake, but it slips away between the trees.
+
+2201
+02:15:57,140 --> 02:16:01,653
+A pile of boulders here is topped by a patch of curious bright yellow moss.
+
+2202
+02:16:04,300 --> 02:16:04,906
+Gather the moss.
+
+2203
+02:16:06,340 --> 02:16:08,055
+Intrigued, you grab a fistful of the moss.
+
+2204
+02:16:08,640 --> 02:16:11,050
+It is juicy and extremely pungent.
+
+2205
+02:16:13,360 --> 02:16:21,677
+Smell it, taste it, stash it, toss it, pop it, twist it, smell it, taste it, toss it, stash it.
+
+2206
+02:16:23,260 --> 02:16:24,503
+Uh, what do I do?
+
+2207
+02:16:26,830 --> 02:16:28,074
+I think I have a memory of this.
+
+2208
+02:16:33,090 --> 02:16:35,377
+I feel like this is an incorrect one to do here.
+
+2209
+02:16:36,500 --> 02:16:37,000
+I'm gonna...
+
+2210
+02:16:37,280 --> 02:16:37,780
+I'll taste it.
+
+2211
+02:16:38,880 --> 02:16:41,608
+You taste the moss with a tentative tongue.
+
+2212
+02:16:42,510 --> 02:16:45,703
+The flavor is not pleasant, but it does not appear acrid.
+
+2213
+02:16:47,290 --> 02:16:48,694
+Perhaps it is not poisonous.
+
+2214
+02:16:50,780 --> 02:16:51,280
+Smell it.
+
+2215
+02:16:52,410 --> 02:16:54,597
+You put your nose deep into the moss.
+
+2216
+02:16:55,600 --> 02:16:56,668
+Why would you go that close?
+
+2217
+02:16:58,360 --> 02:17:03,748
+The scent is like lemons and strong cheese and manure, all rolled together.
+
+2218
+02:17:04,710 --> 02:17:07,765
+It reminds you of the smell of drinking water in Kare.
+
+2219
+02:17:08,670 --> 02:17:09,692
+The effect is heady.
+
+2220
+02:17:18,770 --> 02:17:19,437
+I'll stash it.
+
+2221
+02:17:19,680 --> 02:17:20,206
+I'll stash it.
+
+2222
+02:17:21,380 --> 02:17:24,319
+You stole the moss in your pack but it quickly dries and crumbles to dust.
+
+2223
+02:17:24,460 --> 02:17:24,960
+What?
+
+2224
+02:17:25,770 --> 02:17:26,270
+Rewind.
+
+2225
+02:17:41,060 --> 02:17:41,886
+Okay, eat it.
+
+2226
+02:17:43,660 --> 02:17:46,808
+Feeling bolder, you put the clump of moss into your mouth and chew.
+
+2227
+02:17:47,610 --> 02:17:49,744
+Thick yellow juices run down your chin.
+
+2228
+02:17:50,550 --> 02:17:56,579
+Swallowing the thick clump is hard, but almost as soon as you do you feel a great warmth spreading up from your stomach.
+
+2229
+02:17:57,500 --> 02:17:59,452
+Whatever this moss is, it seems to be most beneficial.
+
+2230
+02:18:00,720 --> 02:18:01,220
+Ooh.
+
+2231
+02:18:02,290 --> 02:18:04,152
+Good thing I, um, save scummed.
+
+2232
+02:18:10,620 --> 02:18:17,277
+Yeah, how we usually do it, I know it doesn't really matter, but typically I'll give myself like three or four rewinds a stream.
+
+2233
+02:18:18,380 --> 02:18:18,880
+Makes it more fun.
+
+2234
+02:18:20,900 --> 02:18:22,690
+Also, it is a feature of the game.
+
+2235
+02:18:22,710 --> 02:18:23,210
+That's right.
+
+2236
+02:18:25,250 --> 02:18:25,932
+Depends how I'm feeling.
+
+2237
+02:18:28,480 --> 02:18:30,076
+Things move in the canopy all around you.
+
+2238
+02:18:30,480 --> 02:18:31,807
+The sun is dropping down to the west.
+
+2239
+02:18:32,390 --> 02:18:33,179
+It will be night soon.
+
+2240
+02:18:34,190 --> 02:18:36,417
+You emerge from the trees into a clearing by a low hill.
+
+2241
+02:18:37,320 --> 02:18:38,673
+This is an exposed place.
+
+2242
+02:18:39,340 --> 02:18:41,044
+You would be unwise to stay long.
+
+2243
+02:18:43,470 --> 02:18:45,012
+Uh huh.
+
+2244
+02:18:52,760 --> 02:18:54,535
+You skirt around the north side of the hillock.
+
+2245
+02:18:55,180 --> 02:18:56,867
+There's something quite artificial about its shape.
+
+2246
+02:18:57,650 --> 02:18:59,334
+Its sides are almost perfectly smooth.
+
+2247
+02:19:01,380 --> 02:19:01,880
+Look around.
+
+2248
+02:19:03,790 --> 02:19:05,917
+There is definitely something strange about this hill.
+
+2249
+02:19:06,640 --> 02:19:09,655
+You decide to make a full circuit to see what you can find.
+
+2250
+02:19:10,600 --> 02:19:17,868
+As you pass the southeast side of the hillock, you come across an incongruous wooden doorway set into the curvature of the hill.
+
+2251
+02:19:19,410 --> 02:19:19,977
+Look at the door.
+
+2252
+02:19:21,130 --> 02:19:23,457
+You step over to the doorway to examine it more closely.
+
+2253
+02:19:27,930 --> 02:19:29,257
+Wouldn't you like to know what's in there?
+
+2254
+02:19:31,490 --> 02:19:34,657
+Wouldn't you be intrigued to know what could be inside of this?
+
+2255
+02:19:35,720 --> 02:19:37,424
+What troubles do we see?
+
+2256
+02:19:39,550 --> 02:19:43,357
+What difficulties do you imagine?
+
+2257
+02:19:50,270 --> 02:19:50,770
+Mods?
+
+2258
+02:19:51,640 --> 02:19:52,383
+Put a pole up, please.
+
+2259
+02:19:54,270 --> 02:19:54,770
+Uh...
+
+2260
+02:19:57,780 --> 02:19:58,504
+Into the stream voice.
+
+2261
+02:19:59,770 --> 02:20:00,624
+Don't cliffhanger it.
+
+2262
+02:20:00,970 --> 02:20:01,833
+I'm going to cliffhanger it.
+
+2263
+02:20:03,900 --> 02:20:07,347
+I'm going to cliffhanger it because if you're interested, that means you'll come back.
+
+2264
+02:20:13,900 --> 02:20:15,060
+The whole screen shifting?
+
+2265
+02:20:15,080 --> 02:20:16,264
+Yeah, it's because I have... Yeah, there we go.
+
+2266
+02:20:18,190 --> 02:20:18,774
+Alright, here's a pole.
+
+2267
+02:20:21,170 --> 02:20:22,664
+I really want to continue playing this.
+
+2268
+02:20:23,270 --> 02:20:25,876
+I also really want to continue playing Final Fantasy 16.
+
+2269
+02:20:31,590 --> 02:20:40,121
+On Monday, would you prefer Final Fantasy 16 or Sorcery?
+
+2270
+02:20:46,670 --> 02:20:47,519
+Could also do both.
+
+2271
+02:20:48,490 --> 02:20:49,071
+That's true.
+
+2272
+02:20:53,300 --> 02:20:55,138
+That's actually accurate.
+
+2273
+02:20:55,300 --> 02:20:55,962
+Could just do both.
+
+2274
+02:20:58,630 --> 02:20:59,130
+Yeah.
+
+2275
+02:20:59,430 --> 02:21:00,245
+No, don't even do a pull.
+
+2276
+02:21:00,530 --> 02:21:01,052
+Not even necessary.
+
+2277
+02:21:03,020 --> 02:21:04,888
+We'll play Final Fantasy 16 for...
+
+2278
+02:21:07,700 --> 02:21:11,834
+a little while, maybe like same thing, like two or three hours and then come over to here for two or three hours.
+
+2279
+02:21:13,500 --> 02:21:18,687
+Plus, I think sorcery also is a fun, kind of more chilled out experience where I just kind of read.
+
+2280
+02:21:20,890 --> 02:21:22,114
+That can happen later on in the nighttime.
+
+2281
+02:21:27,450 --> 02:21:28,778
+Yeah, we don't even have to do a poll.
+
+2282
+02:21:29,140 --> 02:21:29,685
+Both works.
+
+2283
+02:21:31,460 --> 02:21:32,084
+Two or three hours each.
+
+2284
+02:21:34,880 --> 02:21:36,129
+Everybody's playing Final Fantasy 16.
+
+2285
+02:21:37,760 --> 02:21:38,424
+Yeah, but I...
+
+2286
+02:21:39,390 --> 02:21:41,412
+If I don't play it on stream, I'm gonna play it off stream.
+
+2287
+02:21:49,780 --> 02:21:50,822
+Yeah, we'll do both.
+
+2288
+02:21:56,130 --> 02:21:57,729
+Only 5% want well here.
+
+2289
+02:21:57,810 --> 02:21:58,973
+Well, I'll wait, wait, wait, wait.
+
+2290
+02:22:01,600 --> 02:22:02,889
+I feel like all the people that are here.
+
+2291
+02:22:04,520 --> 02:22:05,309
+want sorcery.
+
+2292
+02:22:06,300 --> 02:22:10,078
+All the people that would want Final Fantasy 16 are probably not here right now.
+
+2293
+02:22:10,500 --> 02:22:11,041
+But, you know.
+
+2294
+02:22:18,860 --> 02:22:19,426
+I love this game.
+
+2295
+02:22:20,720 --> 02:22:25,967
+Sorry it took me 295 days to come back to play it, but we're going to continue it on Monday.
+
+2296
+02:22:38,120 --> 02:22:38,626
+What do you guys think?
+
+2297
+02:22:39,900 --> 02:22:45,416
+I know you got kind of dropped right in the middle of that, but... What do you guys think?
+
+2298
+02:22:46,900 --> 02:22:49,230
+For those of you that was your first experience seeing it.
+
+2299
+02:22:49,270 --> 02:22:51,989
+I think it's...
+
+2300
+02:22:52,110 --> 02:22:53,858
+I think it's cool.
+
+2301
+02:22:56,370 --> 02:22:58,576
+I will tell you that I'm a little sad that you
+
+2302
+02:23:00,160 --> 02:23:02,727
+You're involved in the third game.
+
+2303
+02:23:04,070 --> 02:23:08,463
+Because I think the second game is like in top
+
+2304
+02:23:10,630 --> 02:23:12,301
+It's the best one, without a doubt.
+
+2305
+02:23:13,670 --> 02:23:20,547
+But if you like the characters, which the characters are all really cool, the third game just kind of keeps expanding on places to go.
+
+2306
+02:23:21,630 --> 02:23:25,619
+I think there's more to see in the third game, but the second game I think has a lot more.
+
+2307
+02:23:25,960 --> 02:23:26,947
+I like the second game the most.
+
+2308
+02:23:28,820 --> 02:23:29,999
+I still very much enjoy them.
+
+2309
+02:23:30,040 --> 02:23:32,787
+Third is probably up there, close to number two.
+
+2310
+02:23:37,560 --> 02:23:38,246
+Yeah, we'll see you Monday.
+
+2311
+02:23:39,880 --> 02:23:41,350
+Have a great rest of your weekend.
+
+2312
+02:23:41,410 --> 02:23:42,439
+There's not much left of it, but...
+
+2313
+02:23:43,670 --> 02:23:44,170
+Enjoy it.
+
+2314
+02:23:45,940 --> 02:23:47,087
+I'll be here Monday around 4.
+
+2315
+02:23:49,320 --> 02:23:51,328
+And then somewhere around like six to seven.
+
+2316
+02:23:51,890 --> 02:23:52,900
+Maybe like around six-ish.
+
+2317
+02:23:53,910 --> 02:23:55,472
+We'll do some chill sorcery vibes.
+
+2318
+02:24:00,580 --> 02:24:03,219
+You actually like the second game more or do you just get burnt out by?
+
+2319
+02:24:03,380 --> 02:24:05,027
+No, this I don't get burnt out from this game.
+
+2320
+02:24:07,900 --> 02:24:10,408
+Part 2 is genuinely the best out of all of them, without a doubt.
+
+2321
+02:24:10,930 --> 02:24:11,518
+Kari is just...
+
+2322
+02:24:12,430 --> 02:24:14,152
+There's so much going on in Kari.
+
+2323
+02:24:20,340 --> 02:24:22,466
+So we'll start for Final Fantasy 16.
+
+2324
+02:24:23,950 --> 02:24:25,976
+And then we'll move to sorcery around like six or seven.
+
+2325
+02:24:27,140 --> 02:24:28,288
+Or chill sorcery vibes.
+
+2326
+02:24:30,060 --> 02:24:30,590
+Have a great night.
+
+2327
+02:24:31,080 --> 02:24:31,500
+See you later.
+
+2328
+02:24:31,500 --> 02:24:32,324
+See you in a couple days.
+
+2329
+02:24:35,400 --> 02:24:36,143
+Have a great one.
+
+2330
+02:24:37,950 --> 02:24:38,450
+Call your mother?
+
+2331
+02:24:42,090 --> 02:24:43,359
+Eat a couple green vegetables today.
+
+2332
+02:24:43,460 --> 02:24:45,270
+You know.
+
+2333
+02:24:47,020 --> 02:24:49,249
+Substitute out the bacon for, you know, some greens.
+
+2334
+02:24:49,530 --> 02:24:49,870
+Just today.
+
+2335
+02:24:49,870 --> 02:24:51,295
+You know, once or twice a week.
+
+2336
+02:24:55,090 --> 02:24:56,293
+Have a glass of water if you haven't had one.
+
+2337
+02:24:58,760 --> 02:24:59,260
+Get some sleep.
+
+2338
+02:25:06,880 --> 02:25:07,380
+You know.
+
+2339
+02:25:11,420 --> 02:25:12,385
+I'm eating bacon right now.
+
+2340
+02:25:15,520 --> 02:25:16,759
+Why would I eat vegetables right now?
+
+2341
+02:25:16,800 --> 02:25:17,758
+It's like 1 AM.
+
+2342
+02:25:17,840 --> 02:25:18,492
+It's midnight here.
+
+2343
+02:25:18,920 --> 02:25:19,420
+It's 1 AM.
+
+2344
+02:25:23,640 --> 02:25:24,920
+It's really windy where you are.
+
+2345
+02:25:24,940 --> 02:25:25,400
+Yeah, it is.
+
+2346
+02:25:25,400 --> 02:25:27,390
+Alright.
+
+2347
+02:25:27,430 --> 02:25:27,830
+Take care, guys.
+
+2348
+02:25:27,830 --> 02:25:28,330
+See you soon.
+
+2349
+02:25:29,950 --> 02:25:41,886
+Have a good rest of your night.
+
+2350
+02:25:45,810 --> 02:25:46,310
+you
+
+2351
+02:26:20,670 --> 02:26:21,170
+you

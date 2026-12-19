@@ -2,14 +2,20 @@ import os
 import re
 import sys
 import copy
+import json
 import shutil
-import ffmpeg
 import logging
 import warnings
 import argparse
 from yt_dlp import YoutubeDL
-from write_subtitles_json import write_json
+from write_videos_json import write_json
 from argparse import ArgumentDefaultsHelpFormatter
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from subtitle_utils import Cue, clean_title, parse_srt, parse_subtitle_filename, subtitle_filename, write_srt
+
+# files named after their video ID, as written by yt-dlp/WhisperX before being renamed to their final name
+id_named_subtitle_pattern = re.compile(r'^(?P<id>[A-Za-z0-9_-]{11})\.en(?:-(?P<extra>[^.]+))?\.srt$')
 
 warnings.filterwarnings('ignore', category=SyntaxWarning)
 warnings.filterwarnings('ignore', category=UserWarning, module='pyannote.*')
@@ -70,10 +76,9 @@ def get_subtitles(urls: list, cookies_path: str, subs_path: str, prefer_existing
 		'download_archive': 'downloaded.txt',
 		'force_write_download_archive': True,
 		'js_runtimes': {'bun': {'path': shutil.which('bun')}},
-		'outtmpl': '%(title)s.%(ext)s',
+		'outtmpl': '%(id)s.%(ext)s',
 		'paths': {'home': subs_path},
 		'remote_components': ['ejs:npm'],
-		'restrictfilenames': True,
 		'simulate': False,
 		'writeinfojson': True
 	}
@@ -88,7 +93,7 @@ def get_subtitles(urls: list, cookies_path: str, subs_path: str, prefer_existing
 	subtitle_only_args = copy.deepcopy(common_args)
 	subtitle_only_args.update({
 		'logger': logger,
-		'postprocessors': [{'format': 'lrc', 'key': 'FFmpegSubtitlesConvertor', 'when': 'before_dl'}],
+		'postprocessors': [{'format': 'srt', 'key': 'FFmpegSubtitlesConvertor', 'when': 'before_dl'}],
 		'skip_download': True,
 		'subtitleslangs': ['en.*'],
 		'writesubtitles': True,
@@ -101,20 +106,17 @@ def get_subtitles(urls: list, cookies_path: str, subs_path: str, prefer_existing
 		with YoutubeDL(subtitle_only_args) as ydl:
 			ydl.download(urls)
 
-			subtitle_files = [f for f in os.listdir(subs_path) if f.endswith('.lrc')]
-			pattern = re.compile(r'^(?P<title>.+)\.en(?:-(?P<extra>.+))?\.lrc$')
-			files_by_title = {}
+			files_by_id = {}
 
-			for file in subtitle_files:
-				if match := pattern.match(file):
-					files_by_title.setdefault(match.group('title'), []).append(file)
+			for file in os.listdir(subs_path):
+				if match := id_named_subtitle_pattern.match(file):
+					files_by_id.setdefault(match.group('id'), []).append(file)
 
-			for title, files in files_by_title.items():
-				if len(files) == 1:
-					continue
-
-				manual = [f for f in files if '-' in f and 'orig' not in f]
-				keep = min(manual) if manual else f'{title}.en.lrc'
+			for video_id, files in files_by_id.items():
+				manual = [f for f in files if id_named_subtitle_pattern.match(f).group('extra') and 'orig' not in f]
+				keep = min(manual) if manual else f'{video_id}.en.srt'
+				if keep not in files:
+					keep = min(files)
 
 				for f in files:
 					if f != keep:
@@ -133,7 +135,7 @@ def get_subtitles(urls: list, cookies_path: str, subs_path: str, prefer_existing
 			ydl.download(videos_with_no_subs_urls)
 		logger.close()
 
-	audio_files = [f for f in os.listdir(subs_path) if f.endswith(('.m4a', '.mp4', '.opus', '.webm'))]
+	audio_files = [f for f in os.listdir(subs_path) if f.endswith(('.m4a', '.mp4', '.opus', '.webm', '.mkv'))]
 
 	if audio_files:
 		warnings.simplefilter('ignore', category=UserWarning)
@@ -176,43 +178,36 @@ def get_subtitles(urls: list, cookies_path: str, subs_path: str, prefer_existing
 			aligned_result = whisperx.align(result['segments'], model_a, metadata, audio, whisper_device, return_char_alignments=False)
 			aligned_result['language'] = result['language']
 			subtitle_writer(aligned_result, 'output.srt', {'max_line_width': None, 'max_line_count': None, 'highlight_words': False})
-			ffmpeg.input('output.srt').output(os.path.join(subs_path, f'{os.path.splitext(filename)[0]}.en.lrc')).overwrite_output().run()
+			shutil.move('output.srt', os.path.join(subs_path, f'{os.path.splitext(filename)[0]}.en.srt'))
 			shutil.move(audio_path, os.path.join(processed_dir, filename))
-		os.remove('output.srt')
 
 def rename_files(subs_path: str):
-	ext_pattern = re.compile(r'^(.*)\.en(?:_.*)?\.lrc$', re.IGNORECASE)
-	prefix_pattern = re.compile(r'^(?:Old_)?(?:Jerma(?:985)?(?:_s)?|Livestream)_(?!and|tries)(?:Full_Stream|Stream(?:s)?)?(?:_with_Chat)?[_-]*', flags=re.IGNORECASE)
-	seperator_pattern = re.compile(r'[-+_]+')
-	suffix_pattern = re.compile(r'(?:_with_Chat)?(?:_v\d+)?(?:_reuploade?d?)?(?=\.)', flags=re.IGNORECASE)
-	year_pattern = re.compile(r'(?=\d)0_s')
-	_s_pattern = re.compile(r'_s(?=[_.])')
-	_S_pattern = re.compile(r'_S(?=[_.])')
-
+	"""Renames subtitles named after their video ID (<id>.en.srt) to '<title> [<id>].en.srt', using the title from <id>.info.json."""
 	for filename in os.listdir(subs_path):
-		new_filename = prefix_pattern.sub('', filename)
-		new_filename = suffix_pattern.sub('', new_filename)
-		new_filename = seperator_pattern.sub('_', new_filename)
-		new_filename = year_pattern.sub('0s', new_filename)
-		new_filename = _s_pattern.sub('s', new_filename)
-		new_filename = _S_pattern.sub('S', new_filename)
-		new_filename = new_filename.replace('You_re', 'Youre')
+		match = id_named_subtitle_pattern.match(filename)
+		if not match:
+			continue
 
-		match_ext = ext_pattern.match(new_filename)
-		if match_ext:
-			new_filename = f"{match_ext.group(1)}.en.lrc"
+		video_id = match.group('id')
+		info_path = os.path.join(subs_path, f'{video_id}.info.json')
+		if not os.path.exists(info_path):
+			info_path = os.path.join(subs_path, 'processed', f'{video_id}.info.json')
+		if not os.path.exists(info_path):
+			print(f'No info file for {filename}, not renaming it.')
+			continue
 
-		if new_filename != filename:
-			print(f'Renamed {filename} -> {new_filename}')
-			dest_path = os.path.join(subs_path, new_filename)
-			src_path = os.path.join(subs_path, filename)
-			if os.path.exists(dest_path):
-				os.remove(dest_path)
-			os.rename(src_path, dest_path)
+		with open(info_path, 'r', encoding='utf-8') as f:
+			title = clean_title(json.load(f)['title'])
+
+		new_filename = subtitle_filename(title, video_id)
+		print(f'Renamed {filename} -> {new_filename}')
+		os.replace(os.path.join(subs_path, filename), os.path.join(subs_path, new_filename))
 
 def refine_subtitles(subs_path: str):
-	processed_files = set()
-	timestamp_pattern = re.compile(r'^(\[\d+:\d+(?:\.\d+)?\])\s*(.*)$')
+	"""Applies the replacements below to subtitles that haven't been refined yet (tracked by video ID in refined_subtitles.txt)."""
+	processed_ids = set()
+	cue_separator = '\x1e'  # cue texts are joined with this so each replacement only runs once per file
+	leading_junk_pattern = re.compile(r'^[\s​]*(?:-\s+)?')
 	replacement_counts = {}
 
 	def replace(pattern: str, replacement: str, string: str, flags=0):
@@ -234,13 +229,16 @@ def refine_subtitles(subs_path: str):
 	if os.path.exists('refined_subtitles.txt'):
 		with open('refined_subtitles.txt', 'r', encoding='utf-8', newline='\n') as log_file:
 			for line in log_file.read().splitlines():
-				processed_files.add(line)
+				processed_ids.add(line)
 
-	for filename in os.listdir(subs_path):
-		if filename.endswith('.lrc') and filename not in processed_files:
+	for filename in sorted(os.listdir(subs_path)):
+		parsed_filename = parse_subtitle_filename(filename)
+		if parsed_filename and parsed_filename[1] not in processed_ids:
+			video_id = parsed_filename[1]
 			with open(os.path.join(subs_path, filename), 'r', encoding='utf-8') as f:
 				print(f'Processing {filename}...')
-				file_content = f.read()
+				cues = parse_srt(f.read())
+				file_content = cue_separator.join(cue.text for cue in cues)
 
 				abbreviations_ending_with_periods_replacements = {
 					'dr': 'Dr.',
@@ -259,7 +257,6 @@ def refine_subtitles(subs_path: str):
 					'<I>': '', '</I>': '',
 					'<B>': '', '</B>': '',
 					'<U>': '', '</U>': '',
-					']​​​ ': ']', ']​​ ': ']', ']​': ']',
 					'​ ​​': '', ' ​​': '',
 					'…': '...',
 					'>> ': '',
@@ -278,8 +275,6 @@ def refine_subtitles(subs_path: str):
 					'[\\h__\\h]': '🤬',
 					'[Applause]': '👏',
 					'[Music]': '🎶',
-					']​​​ ​': ']',
-					']- ': ']',
 					'♪♪': '',
 					'1080p': '1080p',
 					'1440p': '1440p',
@@ -3331,30 +3326,23 @@ def refine_subtitles(subs_path: str):
 					file_content, count = replace(pattern, v, file_content)
 					replacement_counts[f'{k} -> {v}'] = replacement_counts.get(f'{k} -> {v}', 0) + count
 
-				file_content = re.sub(r'\][ \t]+', ']', file_content)
+				texts = file_content.split(cue_separator)
+				if len(texts) != len(cues):
+					raise RuntimeError(f'A replacement added or removed a cue separator in {filename}')
 
-				lines = file_content.splitlines()
+			refined_cues = []
+			for cue, text in zip(cues, texts):
+				text_lines = [leading_junk_pattern.sub('', line).strip() for line in text.split('\n')]
+				text = '\n'.join(line for line in text_lines if line)
+				if text:
+					refined_cues.append(Cue(cue.start, cue.end, text))
 
-			new_lines = []
+			write_srt(os.path.join(subs_path, filename), refined_cues)
 
-			for line in lines:
-				match = timestamp_pattern.match(line.strip())
-				if match:
-					ts = match.group(1)
-					text_after_ts = match.group(2).strip()
-					if not text_after_ts:
-						continue
-					new_lines.append(f'{ts}{text_after_ts}\n')
-				else:
-					new_lines.append(line.rstrip('\r\n') + '\n')
-
-			with open(os.path.join(subs_path, filename), 'w', encoding='utf-8', newline='\n') as f:
-				f.writelines(new_lines)
-
-			processed_files.add(filename)
+			processed_ids.add(video_id)
 
 	with open('refined_subtitles.txt', 'w', encoding='utf-8', newline='\n') as f:
-		f.write('\n'.join(sorted(processed_files)))
+		f.write('\n'.join(sorted(processed_ids)))
 
 	print('Replacements made:')
 	for key, count in sorted(replacement_counts.items(), key=lambda item: item[1], reverse=True):
@@ -3362,13 +3350,14 @@ def refine_subtitles(subs_path: str):
 			print(f'[{count}] {key}')
 
 if __name__ == '__main__':
-	parser = argparse.ArgumentParser(formatter_class=ArgumentDefaultsHelpFormatter, description='Downloads/generates subtitles for a set of URLs in .lrc format using yt-dlp, WhisperX and ffmpeg. Requires ffmpeg to be installed and available on path for subtitle format conversion. Requires cuBLAS and cuDNN for WhisperX GPU execution (see: https://github.com/m-bain/whisperX#setup-%EF%B8%8F)')
+	parser = argparse.ArgumentParser(formatter_class=ArgumentDefaultsHelpFormatter, description='Downloads/generates .srt subtitles for a set of URLs using yt-dlp and WhisperX. Requires ffmpeg to be installed and available on path. Requires cuBLAS and cuDNN for WhisperX GPU execution (see: https://github.com/m-bain/whisperX#setup-%EF%B8%8F)')
 	parser.add_argument('--urls', type=str, nargs='+', default=[
 		# 'https://youtube.com/channel/UCK3kaNXbB57CLcyhtccV_yw',                       # Jerma985 channel
+		# 'https://www.youtube.com/channel/UC2oWuUSd3t3t5O3Vxp4lgAA',                   # Jerma Stream Archive channel
 		# 'https://youtube.com/playlist?list=PLd4kmFVnghOiWHL8EStIzMXwySWm-7K1f',       # Jerma Streams in Chronological Order
-		'https://youtube.com/playlist?list=PLLZVyAYonIO5Wlrf5-i8iXKmWYl6h0yx9',         # More Jerma content, by me (create an issue if you'd like me to add videos)
-		'https://youtube.com/playlist?list=PLiwPsPm4ewgv5dPbkSRBzjJ4SjAOXXxZH',         # Jerma animations by Corax
-		'https://youtube.com/playlist?list=PL9wV0Fmo7N_g5X64TzZUY-eQyoZ4xvAf2',         # JermAnimated playlist on 2ndJerma
+		  'https://youtube.com/playlist?list=PLLZVyAYonIO5Wlrf5-i8iXKmWYl6h0yx9',       # More Jerma content, by me (create an issue if you'd like me to add videos)
+		# 'https://youtube.com/playlist?list=PLiwPsPm4ewgv5dPbkSRBzjJ4SjAOXXxZH',       # Jerma animations by Corax
+		# 'https://youtube.com/playlist?list=PL9wV0Fmo7N_g5X64TzZUY-eQyoZ4xvAf2',       # JermAnimated playlist on 2ndJerma
 		# 'https://youtube.com/playlist?list=PL9haG0G7kUOiKVQ-Iw7LO7fgQUG3xx2L9',       # Jerma Deleted Videos / Lost Content
 		# 'https://youtube.com/playlist?list=PL_ahY5c4jVEAkFbpd6GniDf8g9pKRYHt-',       # Borderlands 2 Let's Play w/ Drak
 		# 'https://youtube.com/playlist?list=PLLZVyAYonIO5rXV9M7VseHyHbt8E1QkH0',       # Jerma + Boo
@@ -3383,7 +3372,7 @@ if __name__ == '__main__':
 	], help='List of URLs to obtain subtitles for.')
 	parser.add_argument('--cookies-path', type=str, default='cookies.txt', help='Netscape formatted file to read cookies from, can be obtained with: yt-dlp --cookies-from-browser firefox --cookies cookies.txt')
 	parser.add_argument('--generate-missing', action='store_true', default=True, help='Generate subtitles for videos with no available subtitles. Only works if --prefer-existing is set.')
-	parser.add_argument('--json-path', type=str, default='../../assets/Subtitles.json', help='Path to save JSON file to.')
+	parser.add_argument('--json-path', type=str, default='../../assets/videos.json', help='Path to videos.json.')
 	parser.add_argument('--prefer-existing', action='store_true', default=False, help='Prefer autogenerated subtitles over doing transcription.')
 	parser.add_argument('--subs-path', type=str, default='../../assets/subtitles', help='Path to save files to.')
 	parser.add_argument('--whisper-batch-size', type=int, default=8, help='Batch size to use for WhisperX transcription. Lower this if you run out of VRAM.')
@@ -3397,5 +3386,5 @@ if __name__ == '__main__':
 	rename_files(args.subs_path)
 	print('\nRefining subtitles...')
 	refine_subtitles(args.subs_path)
-	print('\nWriting JSON...')
+	print('\nUpdating videos.json...')
 	write_json(args.subs_path, args.json_path)

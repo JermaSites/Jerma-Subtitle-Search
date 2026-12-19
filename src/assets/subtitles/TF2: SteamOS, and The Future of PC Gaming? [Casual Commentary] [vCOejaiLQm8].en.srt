@@ -1,0 +1,311 @@
+1
+00:00:08,840 --> 00:00:10,175
+Hey, what is going on, everybody?
+
+2
+00:00:10,580 --> 00:00:14,248
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:14,950 --> 00:00:26,330
+And tonight, I'm gonna be playing as the Demoman with the Lock and Load, the shield that protects you from flames, and the Eyelander, and the half-Satoichi.
+
+4
+00:00:26,390 --> 00:00:30,850
+I take off the Eyelander like halfway through this video because it just wasn't helping me at all.
+
+5
+00:00:30,930 --> 00:00:33,947
+It was actually making things worse for me because I was getting killed.
+
+6
+00:00:34,570 --> 00:00:37,589
+Anyways, we've got some stuff to talk about today.
+
+7
+00:00:37,670 --> 00:00:43,160
+We've got something very important, very, very huge announcement from Valve, and it's ongoing.
+
+8
+00:00:43,220 --> 00:00:45,020
+It is concurrently happening.
+
+9
+00:00:45,060 --> 00:00:50,940
+There is three announcements they are doing, and it's all going to be about this new Steam operating system.
+
+10
+00:00:51,040 --> 00:00:51,750
+Now, this is something...
+
+11
+00:00:52,440 --> 00:00:55,259
+that I was talking about with friends for a long time.
+
+12
+00:00:55,400 --> 00:01:02,889
+I really, truly... Well, first of all, before I get into that, Valve has announced that they are making their own operating system.
+
+13
+00:01:03,390 --> 00:01:08,149
+Just like Windows and OS X, 10, or Macintosh.
+
+14
+00:01:08,290 --> 00:01:13,389
+They're trying to get into the hardware market with their own operating system.
+
+15
+00:01:13,790 --> 00:01:16,025
+And what a lot of people assume is going to be their own...
+
+16
+00:01:16,810 --> 00:01:25,280
+Console the Steam console with their Steam operating system based on Linux That's why they've been pushing the whole Linux thing for a while now.
+
+17
+00:01:25,400 --> 00:01:28,677
+They have ported a lot of their games to Linux They've been working closely with Linux.
+
+18
+00:01:29,280 --> 00:01:33,276
+It's going to be their own console now the reason why this is a big deal is
+
+19
+00:01:34,280 --> 00:01:37,516
+is mainly because of one very, very important thing.
+
+20
+00:01:38,420 --> 00:01:41,636
+PC gaming is in the minority right now.
+
+21
+00:01:42,420 --> 00:01:51,598
+Not very many people have capable PCs that they can run powerful games on and get 60 frames per second, sick graphics, smooth gameplay.
+
+22
+00:01:52,580 --> 00:01:54,335
+It's an expensive thing, right?
+
+23
+00:01:54,860 --> 00:01:56,498
+But it's the best platform.
+
+24
+00:01:56,640 --> 00:02:05,479
+Like PC games, if you run your computer and you play a game on PC, and then you go and do the same thing on a console, it is drastically different.
+
+25
+00:02:05,760 --> 00:02:10,869
+It is so different sometimes that it hurts your head to go back and play it on a console.
+
+26
+00:02:11,370 --> 00:02:22,059
+Most console games run at like 25 to 30 frames per second, which if you're a PC gamer and you have a high-end machine and you're used to running games at over 60 frames per second,
+
+27
+00:02:22,660 --> 00:02:24,079
+It's a very noticeable difference.
+
+28
+00:02:24,140 --> 00:02:31,119
+It's very noticeable, especially when you're trying to do sharp turns in a car or whip around really fast in an FPS.
+
+29
+00:02:31,380 --> 00:02:35,298
+It's very, like, blindingly different when you play on the different platforms.
+
+30
+00:02:35,720 --> 00:02:45,309
+So Valve wants to try to get this minority that, oh, if you don't have a $1,500 machine and a giant space on the wall of one of your rooms...
+
+31
+00:02:45,970 --> 00:02:47,480
+You can't play PC games.
+
+32
+00:02:48,890 --> 00:02:50,244
+I think they're trying to get rid of that.
+
+33
+00:02:50,850 --> 00:03:01,809
+I think they're trying to make it so they can build an affordable living room console Steam machine to be able to run all these games at the best settings that they possibly can run at.
+
+34
+00:03:02,590 --> 00:03:11,608
+And on top of that, it's been clearly stated by Valve's different executives, by Gabe Newell, by a lot of people, that they don't like Windows 8.
+
+35
+00:03:12,410 --> 00:03:17,940
+Gabe Newell actually said in an interview a while ago that he thinks Windows 8 is a catastrophe.
+
+36
+00:03:18,020 --> 00:03:18,833
+That's a direct quote.
+
+37
+00:03:19,280 --> 00:03:22,219
+So I can kind of agree with that to an extent.
+
+38
+00:03:22,380 --> 00:03:23,595
+I'm not a big fan of Windows 8.
+
+39
+00:03:23,980 --> 00:03:27,918
+I don't like the tiles, the touchscreen metro system that they're trying to go towards.
+
+40
+00:03:28,420 --> 00:03:29,271
+I'm not a big fan of it.
+
+41
+00:03:30,000 --> 00:03:30,971
+So with that being said...
+
+42
+00:03:31,800 --> 00:03:36,498
+Why wouldn't Valve make their own gaming enthusiast-centered operating system?
+
+43
+00:03:37,060 --> 00:03:43,649
+If all these operating systems that they're typically used to are kind of going in the wrong directions in their opinion, why wouldn't they do this?
+
+44
+00:03:44,170 --> 00:03:47,706
+It's a great idea, and I'm so glad to see this because I foresee
+
+45
+00:03:48,690 --> 00:04:08,229
+in the next five to ten years people won't be playing pc games on windows 10 like or windows 11. if if Microsoft's going to take their direction that they're going to take and they're going to move towards the tablet-based computer and the touch screens if they're going to abandon sort of the keyboard and mouse which I don't think they ever will but if they ever do decide to do that
+
+46
+00:04:08,950 --> 00:04:11,820
+Valve's Linux operating system is gonna be there.
+
+47
+00:04:11,940 --> 00:04:17,419
+It's gonna be there for us to enjoy, it's gonna be here for a long time, and this is really just a prototype.
+
+48
+00:04:17,820 --> 00:04:30,339
+This Steam box, you know, SteamOS, bring Steam to your living room, this is very much a beta, and they're testing out a lot of things, they're doing a lot of experiments, and it's incredibly exciting to see this, because we could be witnessing
+
+49
+00:04:31,120 --> 00:04:33,070
+a change in the paradigm.
+
+50
+00:04:33,130 --> 00:04:39,449
+We could be witnessing, I almost want to say a split in what the personal computer is designed to do.
+
+51
+00:04:39,690 --> 00:04:46,580
+The personal computer back in the day was never designed for all this, was never designed for you to be playing video games on it.
+
+52
+00:04:46,920 --> 00:04:48,033
+It was only until the last
+
+53
+00:04:48,620 --> 00:05:02,659
+Decade really this past millennium when people started to see it was possible and started to really put a lot of effort into punching into PC gaming So I think right now you're gonna see a split the computer is good The PC could personal computer is going to split off into two different ways.
+
+54
+00:05:03,080 --> 00:05:09,800
+It used to be one entity now It's splitting off like a fucking jellyfish that just got cut in half.
+
+55
+00:05:09,900 --> 00:05:10,400
+You know what I mean?
+
+56
+00:05:10,400 --> 00:05:13,949
+There's gonna be the PC gaming technology enthusiast side
+
+57
+00:05:14,490 --> 00:05:18,448
+that I think is gonna gravitate towards Steam and towards Linux and towards all that stuff.
+
+58
+00:05:18,890 --> 00:05:25,460
+And then you got the other side, which is gravitating towards the tablets and the touchscreens and the Microsoft Word and the personal computer.
+
+59
+00:05:25,720 --> 00:05:27,192
+It's becoming a split.
+
+60
+00:05:28,180 --> 00:05:34,770
+And it makes perfect sense because for the longest time, people were so afraid to get a PC and do PC gaming.
+
+61
+00:05:35,110 --> 00:05:38,689
+The keyboard and mouse, the, uh, what folder am I installing this in?
+
+62
+00:05:38,790 --> 00:05:39,769
+What, where, where is it?
+
+63
+00:05:39,810 --> 00:05:40,688
+Where's the CD key?
+
+64
+00:05:40,810 --> 00:05:42,324
+I don't know what, I don't know how to turn it on.
+
+65
+00:05:42,950 --> 00:05:49,680
+People were always afraid because it wasn't a box that sat in your living room that you put a disk in and then hit play.
+
+66
+00:05:49,900 --> 00:05:52,320
+Like, it's very easy to play on a console.
+
+67
+00:05:52,380 --> 00:05:53,706
+It's not really that difficult at all.
+
+68
+00:05:54,470 --> 00:05:58,428
+but it's really exciting news nonetheless, and that's really gonna wrap up the video, guys.
+
+69
+00:05:58,890 --> 00:06:03,130
+If you don't know what the hell I'm talking about, then just check the link in the description.
+
+70
+00:06:03,150 --> 00:06:05,246
+There's gonna be some info there on the SteamOS.
+
+71
+00:06:05,730 --> 00:06:06,809
+Still a couple of announcements.
+
+72
+00:06:06,850 --> 00:06:08,758
+They have still, like, two announcements to make.
+
+73
+00:06:09,280 --> 00:06:15,519
+I don't know what they're going to be, but they're gonna be related to the Steam In Your Living Room, quote, project, and I'm gonna leave it there.
+
+74
+00:06:15,800 --> 00:06:16,840
+So, exciting stuff.
+
+75
+00:06:16,840 --> 00:06:19,680
+Let me know what you think in the comment section, guys, and I'll see you guys all next time.
+
+76
+00:06:19,700 --> 00:06:20,640
+Thank you so much for watching.
+
+77
+00:06:20,660 --> 00:06:22,185
+I really do appreciate it, and of course...
+
+78
+00:06:23,650 --> 00:06:24,611
+Take care, everybody.

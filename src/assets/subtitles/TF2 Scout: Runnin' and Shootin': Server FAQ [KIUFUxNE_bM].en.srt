@@ -1,0 +1,371 @@
+1
+00:00:06,920 --> 00:00:10,009
+Hey, what's up everybody?
+
+2
+00:00:10,450 --> 00:00:14,586
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,610 --> 00:00:22,450
+And tonight, gonna be playing as the Scout with the default Scattergun, the Crit-a-Cola, and the Candy Cane.
+
+4
+00:00:22,470 --> 00:00:23,019
+Yeah, the Candy Cane.
+
+5
+00:00:23,750 --> 00:00:25,699
+And in this gameplay, it's on King of the Hill Harvest.
+
+6
+00:00:25,820 --> 00:00:27,574
+This is on my new server.
+
+7
+00:00:28,340 --> 00:00:30,860
+The IP of which will be in the description.
+
+8
+00:00:30,900 --> 00:00:32,256
+Go check it out, go play on it.
+
+9
+00:00:32,600 --> 00:00:35,457
+There's no reserve slots or no admins really there yet.
+
+10
+00:00:35,900 --> 00:00:40,829
+Except for me and I think BooStealth and Burgaboy are the admins at this point right now.
+
+11
+00:00:41,290 --> 00:00:42,363
+But there will be more.
+
+12
+00:00:42,910 --> 00:00:44,128
+I don't know how I'm gonna do this, guys.
+
+13
+00:00:44,250 --> 00:00:48,450
+I'm trying to figure out a way to get people reserve slots without giving out a million of them.
+
+14
+00:00:48,470 --> 00:00:50,024
+Because what I don't want to have happen is this.
+
+15
+00:00:50,650 --> 00:00:56,399
+I don't want to give out 50 reserve slots and have the same 50 people the only ones that can play in the server.
+
+16
+00:00:57,040 --> 00:01:00,070
+I don't want that to happen, so I might not even do reserve slots.
+
+17
+00:01:00,130 --> 00:01:03,127
+I'm still going back and forth in my brain, trying to figure it out.
+
+18
+00:01:03,690 --> 00:01:04,727
+But there will be admins.
+
+19
+00:01:04,910 --> 00:01:05,879
+You can get admin.
+
+20
+00:01:05,960 --> 00:01:07,393
+I don't know how that's going to work, though.
+
+21
+00:01:08,200 --> 00:01:11,480
+I will make that very clear in a future video, so don't worry.
+
+22
+00:01:11,520 --> 00:01:13,407
+If you're trying to figure that out, do not worry.
+
+23
+00:01:14,230 --> 00:01:19,448
+So another thing, a really important thing about the server, I want to answer a couple of frequently asked questions about this server.
+
+24
+00:01:20,110 --> 00:01:22,567
+And I'll start right now, right off the bat, while this game plays in the background.
+
+25
+00:01:23,010 --> 00:01:24,375
+So, it is a 24-7 server.
+
+26
+00:01:25,760 --> 00:01:28,540
+It is not 8 to 8 in the morning or something.
+
+27
+00:01:28,580 --> 00:01:29,467
+It is all 24-7 dedicated.
+
+28
+00:01:31,040 --> 00:01:33,579
+It's not like sitting right here in my backyard or something.
+
+29
+00:01:33,740 --> 00:01:34,953
+It is in New York City.
+
+30
+00:01:35,580 --> 00:01:37,588
+I think it also says New Jersey on it too.
+
+31
+00:01:38,010 --> 00:01:39,885
+I'm not exactly sure where the town is.
+
+32
+00:01:40,510 --> 00:01:44,708
+But if you live in New York City or around there, you're probably going to have like two ping.
+
+33
+00:01:45,230 --> 00:01:46,181
+So that's pretty cool.
+
+34
+00:01:46,990 --> 00:01:53,779
+Second thing that I get all the time is what are the custom mods and the plugins you're going to add and all that stuff eventually.
+
+35
+00:01:54,340 --> 00:01:55,554
+So let me start with my favorite one.
+
+36
+00:01:56,100 --> 00:02:00,138
+Eventually on that server there is going to be the Friendly Fire Spawn Kill mod.
+
+37
+00:02:00,620 --> 00:02:01,759
+I have no idea what it's called.
+
+38
+00:02:01,800 --> 00:02:02,660
+All I know is I want it.
+
+39
+00:02:02,680 --> 00:02:06,918
+There's something about just the pure chaos in the setup time of a game.
+
+40
+00:02:07,320 --> 00:02:09,389
+People just destroying each other in the spawns.
+
+41
+00:02:09,610 --> 00:02:11,104
+I think that will be there at some point.
+
+42
+00:02:11,730 --> 00:02:14,084
+Another thing that's going to be there at some point is probably...
+
+43
+00:02:15,050 --> 00:02:17,390
+Something like HLStats or GameStats.
+
+44
+00:02:17,430 --> 00:02:19,026
+One of those stat tracking programs.
+
+45
+00:02:19,370 --> 00:02:23,559
+Because I used to love, when I had a favorite server in Team Fortress, I would always do slash rank.
+
+46
+00:02:23,900 --> 00:02:25,997
+Wanted to see where I was compared to everybody else.
+
+47
+00:02:26,340 --> 00:02:29,818
+And I think that's an innate thing that we all love to do as Team Fortress players.
+
+48
+00:02:30,160 --> 00:02:31,877
+And even just FPS players in general.
+
+49
+00:02:32,240 --> 00:02:34,717
+You always love to see where you are in regards to other people.
+
+50
+00:02:35,100 --> 00:02:36,398
+So that will be there soon.
+
+51
+00:02:36,520 --> 00:02:37,813
+Probably HLStatsX.
+
+52
+00:02:38,540 --> 00:02:41,148
+Only because that's the one I'm the most familiar with.
+
+53
+00:02:41,650 --> 00:02:52,699
+And when all these things get installed, once I do all these mods and once I do all these different plugins and stuff like that, we're going to have to really experiment because I have no idea if they're ever going to work.
+
+54
+00:02:53,360 --> 00:02:58,708
+I might turn the server on one day, install one of these plugins, and it's like, oh, Jerma, the server exploded.
+
+55
+00:02:59,770 --> 00:03:00,270
+Whoops.
+
+56
+00:03:01,530 --> 00:03:02,549
+So I don't want that to happen.
+
+57
+00:03:02,590 --> 00:03:10,619
+I want to slowly, gradually get these things installed to have the least amount of headaches and the least amount of downtime that I could possibly have.
+
+58
+00:03:11,780 --> 00:03:15,698
+So, one of the last things that people asked me and people wanted to make sure was theirs.
+
+59
+00:03:16,160 --> 00:03:18,499
+There are no random criticals on that server.
+
+60
+00:03:18,640 --> 00:03:19,594
+I turned them off tonight.
+
+61
+00:03:20,040 --> 00:03:22,288
+Well, tonight, my goodness, it's like 3 in the morning.
+
+62
+00:03:22,690 --> 00:03:25,750
+So, earlier tonight, I turned them off.
+
+63
+00:03:25,810 --> 00:03:26,347
+We tested it.
+
+64
+00:03:26,430 --> 00:03:26,930
+It worked.
+
+65
+00:03:27,270 --> 00:03:29,646
+So, there are no more random crits on that server.
+
+66
+00:03:30,290 --> 00:03:32,258
+There is still damage spread, though.
+
+67
+00:03:32,780 --> 00:03:34,274
+I'm not going to turn off damage spread.
+
+68
+00:03:34,900 --> 00:03:37,020
+I'm also not going to turn off Pellet Spread.
+
+69
+00:03:37,040 --> 00:03:41,958
+I'm going to keep it all as the defaults, all as out-of-the-box TF2, except for the no-crits.
+
+70
+00:03:42,440 --> 00:03:50,339
+And the reason why I'm doing that is I just feel like new players, when you're in a no-crits server and no-spread everything, it's very hard to do well if you're new.
+
+71
+00:03:50,880 --> 00:03:52,950
+So I just wanted to keep it as default as I can.
+
+72
+00:03:53,010 --> 00:03:55,522
+And I guess you could say that those are my reasons.
+
+73
+00:03:57,090 --> 00:04:05,560
+So that is the end of the server talk and one thing I wanted to bring up before that this video is over is I tried to get a stipulation match tonight and I couldn't do it.
+
+74
+00:04:05,720 --> 00:04:12,049
+I think the item servers are down for Team Fortress or at least they were for like a good long two or three four hour period when I was trying to play.
+
+75
+00:04:12,690 --> 00:04:17,690
+So if those item servers come back, that's probably the next video you're going to see is a stipulation match.
+
+76
+00:04:17,710 --> 00:04:23,139
+I'm not going to tell you which class and what stipulation it is, because I know a lot of you guys like to be surprised by that.
+
+77
+00:04:23,840 --> 00:04:25,700
+So I will keep my lips sealed.
+
+78
+00:04:25,720 --> 00:04:26,751
+I'll keep that a secret.
+
+79
+00:04:27,580 --> 00:04:29,100
+And one last thing before... I forgot this.
+
+80
+00:04:29,120 --> 00:04:29,929
+Oh my goodness, I forgot.
+
+81
+00:04:30,070 --> 00:04:32,306
+Diablo 3 comes out in like three days.
+
+82
+00:04:32,870 --> 00:04:47,160
+I already have the thing pre-purchased it's gonna own my life and you're gonna see a lot of content on Diablo 3 and my question for this video to you guys please let me know in the comments section what type of videos do you think you would like to watch
+
+83
+00:04:47,880 --> 00:04:49,053
+If you were to watch Diablo 3.
+
+84
+00:04:49,620 --> 00:04:51,376
+Do you want to see class breakdowns?
+
+85
+00:04:51,840 --> 00:04:53,499
+Do you want to see kind of like more of a let's play?
+
+86
+00:04:53,580 --> 00:04:54,217
+Like highlights?
+
+87
+00:04:54,320 --> 00:04:54,911
+Boss kills?
+
+88
+00:04:55,440 --> 00:04:58,678
+What do you think you guys would like to see in Diablo 3 for videos?
+
+89
+00:04:59,040 --> 00:05:00,819
+That is my question of the video guys.
+
+90
+00:05:00,880 --> 00:05:02,299
+Thank you all so much for watching.
+
+91
+00:05:02,340 --> 00:05:03,294
+I really do appreciate it.
+
+92
+00:05:03,740 --> 00:05:04,773
+And I'll see you guys all soon.
+
+93
+00:05:05,380 --> 00:05:07,904
+So take care everybody.

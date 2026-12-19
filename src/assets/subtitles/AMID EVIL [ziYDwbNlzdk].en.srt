@@ -1,0 +1,6451 @@
+1
+00:00:03,300 --> 00:00:03,800
+Okay.
+
+2
+00:00:06,580 --> 00:00:08,503
+This is a little loud, so I'll turn it down.
+
+3
+00:00:13,050 --> 00:00:13,969
+Horde announcer?
+
+4
+00:00:14,010 --> 00:00:14,549
+Should I put that on?
+
+5
+00:00:14,570 --> 00:00:17,793
+What does that mean?
+
+6
+00:00:24,560 --> 00:00:25,501
+Horde announcer.
+
+7
+00:00:32,170 --> 00:00:33,609
+Is my OBS about to crash?
+
+8
+00:00:33,710 --> 00:00:34,277
+Don't do it to me.
+
+9
+00:00:35,310 --> 00:00:36,107
+Don't do it to me.
+
+10
+00:00:36,230 --> 00:00:36,752
+Don't you dare.
+
+11
+00:00:40,870 --> 00:00:41,611
+Don't you do it.
+
+12
+00:00:48,480 --> 00:00:48,980
+Oh, thank God.
+
+13
+00:00:49,040 --> 00:00:49,540
+Alright.
+
+14
+00:00:50,180 --> 00:00:50,640
+Horde announcer.
+
+15
+00:00:50,640 --> 00:00:51,383
+Horde announcer.
+
+16
+00:00:55,700 --> 00:00:56,654
+Resolution is fine, right?
+
+17
+00:00:57,100 --> 00:00:57,636
+1920 by 1080.
+
+18
+00:00:57,780 --> 00:00:58,280
+That's good.
+
+19
+00:00:58,320 --> 00:00:59,046
+Borderless, yeah.
+
+20
+00:01:00,620 --> 00:01:01,134
+1920 by 1080.
+
+21
+00:01:01,380 --> 00:01:01,880
+That's the one.
+
+22
+00:01:05,340 --> 00:01:06,040
+Resolution scale.
+
+23
+00:01:06,040 --> 00:01:07,057
+This is probably... FOV.
+
+24
+00:01:07,240 --> 00:01:07,837
+That's got to change.
+
+25
+00:01:07,960 --> 00:01:08,460
+Oh, wait.
+
+26
+00:01:10,900 --> 00:01:11,888
+No, no, no.
+
+27
+00:01:13,400 --> 00:01:13,580
+90... 92?
+
+28
+00:01:13,580 --> 00:01:14,080
+92.
+
+29
+00:01:14,080 --> 00:01:14,583
+Sounds good to me.
+
+30
+00:01:16,980 --> 00:01:17,517
+Movement Bob.
+
+31
+00:01:17,620 --> 00:01:18,120
+Nope.
+
+32
+00:01:18,440 --> 00:01:18,860
+Auto run.
+
+33
+00:01:18,860 --> 00:01:19,532
+That's fine.
+
+34
+00:01:19,940 --> 00:01:21,759
+Strafe tiltings.
+
+35
+00:01:21,820 --> 00:01:22,322
+What does that mean?
+
+36
+00:01:24,370 --> 00:01:25,232
+Strafe tiltings?
+
+37
+00:01:28,460 --> 00:01:52,940
+don't know what that is uh hud scale that's probably fine alright we'll take a look quest codex this is by the same company that published dusk same uh group of people I guess let's do quest main campaign hordes of evil uh let's do main campaign
+
+38
+00:01:56,810 --> 00:02:02,417
+That was a medieval game I think it is Will you fail?
+
+39
+00:02:26,570 --> 00:02:44,529
+now pick up this gun with mouse scroll alright hold on speaking of mouse scroll this looks pretty awesome uh input sensitivity let's bring this down to like 15. uh what what is going on here uh
+
+40
+00:02:54,160 --> 00:02:56,848
+Why is left and right different than up and down?
+
+41
+00:03:00,740 --> 00:03:01,686
+Lock to respect?
+
+42
+00:03:03,980 --> 00:03:04,836
+Lock to aspect.
+
+43
+00:03:05,020 --> 00:03:05,520
+Oh.
+
+44
+00:03:07,540 --> 00:03:10,504
+Doesn't matter, does it?
+
+45
+00:03:14,730 --> 00:03:15,324
+Alright.
+
+46
+00:03:15,570 --> 00:03:17,294
+So, uh, I got an axe.
+
+47
+00:03:23,550 --> 00:03:24,301
+So I got infinite health?
+
+48
+00:03:24,870 --> 00:03:25,545
+How does the movement work?
+
+49
+00:03:25,750 --> 00:03:26,374
+Pretty cool.
+
+50
+00:03:27,340 --> 00:03:28,527
+Gateway of the Ancients.
+
+51
+00:03:30,560 --> 00:03:31,499
+Gateway of the Ancients.
+
+52
+00:03:31,540 --> 00:03:32,139
+Alright, let's go.
+
+53
+00:03:32,160 --> 00:03:35,987
+Might have to lower it a little bit more.
+
+54
+00:03:43,720 --> 00:03:46,158
+Easy difficulty, less enemies, more pickups.
+
+55
+00:03:46,500 --> 00:03:47,000
+Uh, no.
+
+56
+00:03:48,740 --> 00:03:51,164
+Medium difficulty, normal enemies and pickups.
+
+57
+00:03:55,550 --> 00:03:55,970
+Hard.
+
+58
+00:03:55,970 --> 00:03:56,518
+More enemies.
+
+59
+00:03:56,640 --> 00:03:57,384
+Normal pickups.
+
+60
+00:04:00,700 --> 00:04:01,200
+Alright.
+
+61
+00:04:01,660 --> 00:04:02,164
+Uh, I'll do hard.
+
+62
+00:04:04,400 --> 00:04:04,926
+I'll do loud.
+
+63
+00:04:06,240 --> 00:04:08,799
+Alright, here we go.
+
+64
+00:04:08,880 --> 00:04:13,433
+Let's do, uh, how hard is hard, I wonder.
+
+65
+00:04:16,140 --> 00:04:17,803
+Let's do it.
+
+66
+00:04:22,290 --> 00:04:23,416
+It's quite hard, okay.
+
+67
+00:04:26,110 --> 00:04:26,614
+He's gonna kill me?
+
+68
+00:04:28,490 --> 00:04:29,416
+Yeah, well, I missed.
+
+69
+00:04:31,690 --> 00:04:33,159
+You are not worthy turn back.
+
+70
+00:04:35,110 --> 00:04:35,889
+Best to lose the game.
+
+71
+00:04:35,950 --> 00:04:38,562
+Huh?
+
+72
+00:04:40,310 --> 00:04:49,666
+Can I just jump across?
+
+73
+00:04:51,710 --> 00:04:54,453
+No, alright, you have to, you have to actually, you have to jump, like, twice.
+
+74
+00:05:00,540 --> 00:05:23,995
+not worthy you go very fast in this game this is a this is a long call away from the thing I was just doing oh man you the momentum is so fast this is like walking your grandmother across a fucking road and then now you have to fly an airplane by the way walking your grandmother across the road takes an hour and a half
+
+75
+00:05:32,000 --> 00:05:32,500
+Can I get up here?
+
+76
+00:05:34,480 --> 00:05:34,980
+Oh, I see.
+
+77
+00:05:36,760 --> 00:05:37,260
+Or do I see?
+
+78
+00:05:37,300 --> 00:05:37,800
+No.
+
+79
+00:05:43,750 --> 00:05:44,933
+Am I just not worthy right now?
+
+80
+00:05:51,730 --> 00:05:52,210
+Oh, I see.
+
+81
+00:05:52,210 --> 00:05:52,710
+Okay.
+
+82
+00:05:53,070 --> 00:05:54,132
+Okay.
+
+83
+00:05:59,320 --> 00:06:02,367
+He lost 200 viewers coming off of a hand simulator.
+
+84
+00:06:03,710 --> 00:06:04,263
+It's alright.
+
+85
+00:06:04,530 --> 00:06:05,950
+Whatever.
+
+86
+00:06:05,950 --> 00:06:07,608
+Evil has overrun our sacred lands.
+
+87
+00:06:07,790 --> 00:06:08,290
+Free them.
+
+88
+00:06:10,810 --> 00:06:13,109
+Visit the two worlds to proceed.
+
+89
+00:06:13,210 --> 00:06:14,472
+Okay.
+
+90
+00:06:20,860 --> 00:06:23,895
+Travel to Astral Equinox to pass this gate.
+
+91
+00:06:24,900 --> 00:06:25,400
+Alright.
+
+92
+00:06:27,170 --> 00:06:29,450
+It's kind of like an open environment where I can go wherever.
+
+93
+00:06:29,490 --> 00:06:35,630
+What's up here?
+
+94
+00:06:35,670 --> 00:06:37,907
+I see.
+
+95
+00:06:38,330 --> 00:06:39,829
+Return to difficulty selection.
+
+96
+00:06:39,930 --> 00:06:40,489
+I don't want to do that.
+
+97
+00:06:40,530 --> 00:06:43,790
+Should I just jump over?
+
+98
+00:06:43,830 --> 00:06:52,942
+Oh no.
+
+99
+00:06:59,110 --> 00:07:03,000
+Fall off the- God damn it, I shouldn't have even walked grandma across the street.
+
+100
+00:07:03,000 --> 00:07:04,613
+I should have called an Uber for grandma.
+
+101
+00:07:05,540 --> 00:07:07,996
+Then this would- I should have just started with this.
+
+102
+00:07:08,680 --> 00:07:11,402
+Instead of walking grandma across the street for a fucking hour.
+
+103
+00:07:22,510 --> 00:07:23,572
+It's actually pretty tricky.
+
+104
+00:07:29,420 --> 00:07:31,767
+Damn, the fucking forward momentum is so much.
+
+105
+00:07:36,320 --> 00:07:37,045
+Okay, so where do I go?
+
+106
+00:07:39,480 --> 00:07:40,079
+This doesn't open.
+
+107
+00:07:40,120 --> 00:07:40,862
+Is it over here?
+
+108
+00:07:43,370 --> 00:07:44,047
+Portal to Al.
+
+109
+00:07:44,170 --> 00:07:44,808
+This is where we're going.
+
+110
+00:07:44,870 --> 00:07:45,370
+Alright.
+
+111
+00:07:46,270 --> 00:07:47,528
+Press tab for portal load.
+
+112
+00:07:47,690 --> 00:07:48,537
+Well, that would have been nice.
+
+113
+00:07:49,990 --> 00:07:50,994
+Domain of the Sentinels.
+
+114
+00:07:52,460 --> 00:07:53,899
+Astral Equinox, which is going to go here.
+
+115
+00:07:53,940 --> 00:07:54,440
+Alright.
+
+116
+00:07:59,840 --> 00:08:00,340
+Autosave.
+
+117
+00:08:00,720 --> 00:08:01,264
+Stronghold.
+
+118
+00:08:03,740 --> 00:08:08,091
+This is not like a, the guy's gonna fall off and he fell off the edge joke, right?
+
+119
+00:08:11,600 --> 00:08:12,100
+I don't think so.
+
+120
+00:08:12,890 --> 00:08:13,614
+Ways for me to drop down?
+
+121
+00:08:16,910 --> 00:08:19,349
+Is this a fall off the edge, like, joke thing?
+
+122
+00:08:19,530 --> 00:08:20,386
+Like, you know, laugh?
+
+123
+00:08:20,570 --> 00:08:21,070
+Secret area.
+
+124
+00:08:22,070 --> 00:08:22,893
+Ooh, I have mana?
+
+125
+00:08:28,190 --> 00:08:28,690
+Is he going to kill me?
+
+126
+00:08:29,630 --> 00:08:30,070
+No.
+
+127
+00:08:30,070 --> 00:08:30,570
+Alright.
+
+128
+00:08:34,660 --> 00:08:35,160
+Here we go.
+
+129
+00:08:37,000 --> 00:08:40,757
+Okay, well I'm getting my ass kicked.
+
+130
+00:08:41,320 --> 00:08:42,326
+What's the range on this thing?
+
+131
+00:08:44,880 --> 00:08:45,910
+Picked up a tiny soul.
+
+132
+00:08:46,960 --> 00:08:47,702
+Increase the FOV.
+
+133
+00:08:50,050 --> 00:08:50,550
+Should I do that?
+
+134
+00:08:53,990 --> 00:08:54,490
+Where is it?
+
+135
+00:08:54,590 --> 00:08:55,090
+Game...
+
+136
+00:08:56,890 --> 00:09:18,747
+auto run input where is it hud I have to like sit I have to like go five feet back from my in my on my desk to see it video down here for no that's frame limit actually by the way red set fov right here okay anything more than 95 will make me probably throw up
+
+137
+00:09:31,370 --> 00:09:31,870
+I'll try 95.
+
+138
+00:09:32,230 --> 00:09:35,350
+Yeah, that's kind of pushing it already.
+
+139
+00:09:35,370 --> 00:09:40,859
+Alright, what is health?
+
+140
+00:09:41,180 --> 00:09:41,803
+These red globes?
+
+141
+00:09:46,080 --> 00:09:47,839
+Press tab to see level stats.
+
+142
+00:09:47,900 --> 00:09:51,198
+5 out of 80.
+
+143
+00:09:51,620 --> 00:09:52,240
+Secrets 109 in time.
+
+144
+00:09:52,240 --> 00:09:52,740
+Okay.
+
+145
+00:09:57,130 --> 00:10:08,444
+uh time get off the screen and go over 100 health from these sacred waters the azure orb was formed oh it's ranged does it hit the sick mana ah this is kind of cool
+
+146
+00:10:29,710 --> 00:10:34,120
+The way forward... The way forward lies both... I can't even read this font.
+
+147
+00:10:34,220 --> 00:10:35,299
+Both left and right.
+
+148
+00:10:35,340 --> 00:10:36,023
+Okay.
+
+149
+00:10:37,930 --> 00:10:39,757
+You need the gold key, you need the silver key.
+
+150
+00:10:42,950 --> 00:10:53,544
+Alright, let's go over here.
+
+151
+00:11:15,620 --> 00:11:17,088
+Oh my god, I'm getting overwhelmed.
+
+152
+00:11:19,500 --> 00:11:24,269
+I feel like I'm gonna throw up.
+
+153
+00:11:24,590 --> 00:11:25,090
+I'm not kidding.
+
+154
+00:11:25,470 --> 00:11:26,729
+It's like the screen flashes.
+
+155
+00:11:26,790 --> 00:11:27,612
+Can he turn those off?
+
+156
+00:11:30,580 --> 00:11:31,423
+I really think I'm going to puke.
+
+157
+00:11:35,720 --> 00:11:36,220
+Where is it?
+
+158
+00:11:37,930 --> 00:11:38,605
+Soul Glow?
+
+159
+00:11:38,850 --> 00:11:39,350
+Is that it?
+
+160
+00:11:46,930 --> 00:11:47,528
+Crosshair stuff.
+
+161
+00:11:47,590 --> 00:11:48,309
+Show Crosshair.
+
+162
+00:11:48,350 --> 00:11:49,114
+Okay, that's fine.
+
+163
+00:11:50,300 --> 00:11:50,825
+HUD Scale.
+
+164
+00:11:52,560 --> 00:11:53,106
+That's kind of big.
+
+165
+00:11:54,540 --> 00:11:55,040
+Let's do this.
+
+166
+00:11:58,100 --> 00:11:58,601
+Did that help?
+
+167
+00:12:05,160 --> 00:12:12,089
+Soul, that's... What do you mean blind?
+
+168
+00:12:13,090 --> 00:12:14,722
+I asked if it was soul glow.
+
+169
+00:12:15,910 --> 00:12:16,873
+And everyone said yes.
+
+170
+00:12:23,130 --> 00:12:24,031
+Show crosshair?
+
+171
+00:12:31,280 --> 00:12:31,780
+Screen...
+
+172
+00:12:35,350 --> 00:12:37,303
+I swear to god, it's hard to read this font.
+
+173
+00:12:38,250 --> 00:12:39,210
+It's like a different language.
+
+174
+00:12:39,230 --> 00:12:50,805
+That feels a little better.
+
+175
+00:12:55,060 --> 00:12:55,916
+Oh, that's so much better.
+
+176
+00:12:56,140 --> 00:12:57,561
+Okay, now I can actually pay attention.
+
+177
+00:13:10,290 --> 00:13:11,416
+What do you guys want me to do now?
+
+178
+00:13:13,870 --> 00:13:14,551
+Go to video?
+
+179
+00:13:20,200 --> 00:13:21,267
+Turn down the FOV.
+
+180
+00:13:23,400 --> 00:13:24,238
+Message size?
+
+181
+00:13:24,320 --> 00:13:32,996
+I feel like there's a lot you have to do to get this to be at a decent viewable state.
+
+182
+00:13:35,500 --> 00:13:36,803
+Alternative message font?
+
+183
+00:13:44,660 --> 00:13:57,818
+V-sync friendly all anti blah blah blah anti where is it is it hud alternative message font yeah it doesn't change the menu though
+
+184
+00:14:22,410 --> 00:14:23,707
+Bring the soul glow on.
+
+185
+00:14:23,970 --> 00:14:24,370
+Should I?
+
+186
+00:14:24,370 --> 00:14:25,714
+This looks like a different enemy.
+
+187
+00:14:31,690 --> 00:14:32,347
+Wait, yes!
+
+188
+00:14:32,470 --> 00:14:43,905
+Let's just go back to hand simulator.
+
+189
+00:14:53,430 --> 00:14:54,967
+Maybe I should take out the axes?
+
+190
+00:14:55,190 --> 00:15:02,735
+You have a lot of health.
+
+191
+00:15:09,360 --> 00:15:12,366
+Alright, there's the gold key.
+
+192
+00:15:19,420 --> 00:15:20,784
+These have a little bit of homing on them, don't they?
+
+193
+00:15:22,610 --> 00:15:23,135
+They do.
+
+194
+00:15:24,570 --> 00:15:25,873
+Alright, gold key was back down here.
+
+195
+00:15:33,670 --> 00:15:34,090
+Where was it?
+
+196
+00:15:34,090 --> 00:15:36,379
+It's the same kind of system as Dusk, huh?
+
+197
+00:15:36,580 --> 00:15:41,779
+I didn't get... Oh, I didn't... Wait.
+
+198
+00:15:42,060 --> 00:15:43,579
+I left... Okay, gold key, right?
+
+199
+00:15:43,620 --> 00:15:47,665
+Oh, shit.
+
+200
+00:15:52,210 --> 00:15:58,336
+And then you go up here.
+
+201
+00:16:01,860 --> 00:16:03,604
+Plus, alt fire to engage soul power.
+
+202
+00:16:11,380 --> 00:16:11,880
+Holy shit.
+
+203
+00:16:17,380 --> 00:16:17,880
+Uhhh.
+
+204
+00:16:20,150 --> 00:16:20,650
+Uhhh!
+
+205
+00:16:21,640 --> 00:16:22,618
+How long does this last?
+
+206
+00:16:22,740 --> 00:16:28,138
+I picked up medium green mana.
+
+207
+00:16:28,720 --> 00:16:29,962
+Okay, what was that thing that I just picked up?
+
+208
+00:16:39,720 --> 00:16:40,606
+I'm almost dead.
+
+209
+00:16:42,840 --> 00:16:44,702
+Souls are hard to see because you turn the glow off.
+
+210
+00:16:50,710 --> 00:16:59,969
+I'll try it.
+
+211
+00:17:00,450 --> 00:17:01,160
+Is there a quick save?
+
+212
+00:17:01,830 --> 00:17:05,020
+I feel like I'm gonna- I had one save point and now I'm fucking terrified.
+
+213
+00:17:05,040 --> 00:17:08,038
+I gotta do this.
+
+214
+00:17:08,400 --> 00:17:12,573
+Alright, what is this?
+
+215
+00:17:14,960 --> 00:17:15,020
+F6?
+
+216
+00:17:15,020 --> 00:17:18,466
+Let's do a hard save here.
+
+217
+00:17:20,590 --> 00:17:21,293
+Uhhh, new save.
+
+218
+00:17:24,670 --> 00:17:25,170
+Let's see.
+
+219
+00:17:27,140 --> 00:17:50,040
+input change bindings crouch is c run is left shift but it's toggling walk move forward wsd next weapon mouse wheel quick save f5 okay axe is one so I'm sure there's probably a reason why you wouldn't use the stick versus the axe
+
+220
+00:17:57,780 --> 00:18:00,813
+Fire upon the red rune.
+
+221
+00:18:02,620 --> 00:18:03,140
+Yes, I will.
+
+222
+00:18:16,230 --> 00:18:16,773
+Save it.
+
+223
+00:18:18,080 --> 00:18:18,580
+Axe?
+
+224
+00:18:19,020 --> 00:18:19,550
+Oh, fuck.
+
+225
+00:18:20,080 --> 00:18:21,638
+I'm dead.
+
+226
+00:18:21,820 --> 00:18:22,322
+Does he come down here?
+
+227
+00:18:28,280 --> 00:18:29,920
+I feel like this is gonna do a lot of damage, but I'm scared.
+
+228
+00:18:29,920 --> 00:18:30,922
+I don't know how much damage it's doing.
+
+229
+00:18:35,830 --> 00:18:36,395
+Ow, fuck.
+
+230
+00:18:38,310 --> 00:18:38,833
+That does a lot.
+
+231
+00:18:42,370 --> 00:18:46,358
+Alright, there's the silver key.
+
+232
+00:18:47,560 --> 00:18:51,948
+And, uh, you picked up a huge soul and a mo- what are the souls- what are the souls for?
+
+233
+00:18:58,320 --> 00:18:59,380
+Push that and bring that back up here.
+
+234
+00:18:59,380 --> 00:19:00,501
+Wait, was there another door or anything?
+
+235
+00:19:08,070 --> 00:19:09,529
+So it was for the rapid fire thing.
+
+236
+00:19:09,570 --> 00:19:09,730
+Okay.
+
+237
+00:19:09,730 --> 00:19:10,982
+Alright.
+
+238
+00:19:11,810 --> 00:19:12,310
+Let's go.
+
+239
+00:19:15,770 --> 00:19:16,270
+Whoa!
+
+240
+00:19:23,790 --> 00:19:24,494
+Wait, he's still alive?
+
+241
+00:19:27,130 --> 00:19:27,847
+Locking the ship?
+
+242
+00:19:27,970 --> 00:19:28,955
+Alright, motherfucker, let's go.
+
+243
+00:19:31,930 --> 00:19:34,679
+Uh-oh.
+
+244
+00:19:38,290 --> 00:19:41,090
+Got him.
+
+245
+00:19:41,110 --> 00:19:43,517
+These things are throwing grenades at me.
+
+246
+00:19:48,470 --> 00:19:50,087
+Alright, quick save.
+
+247
+00:19:50,390 --> 00:19:50,890
+Let's go.
+
+248
+00:19:51,490 --> 00:19:52,031
+Can I make this jump?
+
+249
+00:20:01,590 --> 00:20:02,349
+Oh, it's down there.
+
+250
+00:20:02,390 --> 00:20:03,511
+Uh, let's go this way first.
+
+251
+00:20:11,220 --> 00:20:13,274
+You got a weapon?
+
+252
+00:20:14,120 --> 00:20:15,132
+Shit.
+
+253
+00:20:15,820 --> 00:20:16,629
+What is this thing?
+
+254
+00:20:17,720 --> 00:20:18,722
+Ooh, that's kinda cool.
+
+255
+00:20:22,490 --> 00:20:24,069
+Holy fuck, there's a lot of people.
+
+256
+00:20:24,150 --> 00:20:32,364
+Couldn't even get the health.
+
+257
+00:20:35,970 --> 00:20:37,029
+I feel like this is better for these guys.
+
+258
+00:20:37,110 --> 00:20:44,758
+Yeah, it is.
+
+259
+00:20:46,300 --> 00:20:46,805
+By a lot.
+
+260
+00:20:48,500 --> 00:20:49,420
+Alright, big guy's still up there.
+
+261
+00:20:49,420 --> 00:20:50,199
+I'm maxing the big guy.
+
+262
+00:20:50,260 --> 00:20:56,049
+Is he dead?
+
+263
+00:20:57,010 --> 00:20:57,518
+Alright, easy.
+
+264
+00:20:58,210 --> 00:20:59,530
+Use the Whisper's Edge wisely.
+
+265
+00:20:59,550 --> 00:21:01,069
+It may strike many foes at once.
+
+266
+00:21:01,110 --> 00:21:02,011
+So we can go through people.
+
+267
+00:21:11,360 --> 00:21:12,387
+Alright, what do I want to go from here?
+
+268
+00:21:12,810 --> 00:21:13,310
+This way.
+
+269
+00:21:14,830 --> 00:21:15,563
+Should I go that way?
+
+270
+00:21:15,950 --> 00:21:16,729
+Maybe I should go that way.
+
+271
+00:21:16,790 --> 00:21:17,392
+That's probably a key.
+
+272
+00:21:20,220 --> 00:21:20,741
+Um, no, no.
+
+273
+00:21:39,300 --> 00:21:39,800
+Oh, alright.
+
+274
+00:21:39,840 --> 00:21:40,620
+I see what you're trying to do here.
+
+275
+00:21:40,620 --> 00:21:41,198
+You're trying to kill me.
+
+276
+00:21:41,260 --> 00:21:49,636
+I have a lot of mana.
+
+277
+00:21:51,840 --> 00:21:52,545
+What should I use it for?
+
+278
+00:21:54,660 --> 00:21:55,160
+Picked up.
+
+279
+00:21:55,260 --> 00:21:55,680
+Press alt.
+
+280
+00:21:55,680 --> 00:21:56,100
+Okay.
+
+281
+00:21:56,100 --> 00:21:56,669
+Soul power.
+
+282
+00:21:57,360 --> 00:21:57,660
+Not yet.
+
+283
+00:21:57,660 --> 00:21:59,148
+Not yet.
+
+284
+00:22:01,280 --> 00:22:01,600
+Not yet.
+
+285
+00:22:01,600 --> 00:22:01,900
+Not yet.
+
+286
+00:22:01,900 --> 00:22:02,280
+Go back.
+
+287
+00:22:02,280 --> 00:22:02,500
+Go back.
+
+288
+00:22:02,500 --> 00:22:02,760
+Go back.
+
+289
+00:22:02,760 --> 00:22:03,000
+Go back.
+
+290
+00:22:03,000 --> 00:22:03,561
+Go back.
+
+291
+00:22:12,000 --> 00:22:14,050
+Does Soul Power do anything with the axe, dude?
+
+292
+00:22:14,150 --> 00:22:14,795
+I'm sure it does.
+
+293
+00:22:16,730 --> 00:22:18,788
+That hurt.
+
+294
+00:22:18,990 --> 00:22:20,355
+Yeah.
+
+295
+00:22:24,730 --> 00:22:25,847
+Yeah, man, that is just ammo.
+
+296
+00:22:26,030 --> 00:22:28,489
+And these take different types of... Okay, I see.
+
+297
+00:22:28,610 --> 00:22:29,110
+Cool.
+
+298
+00:22:38,130 --> 00:22:38,635
+Pretty sick!
+
+299
+00:22:40,090 --> 00:22:41,112
+Ooh, shoot this!
+
+300
+00:22:50,650 --> 00:22:51,631
+Are there bosses in this game?
+
+301
+00:22:58,080 --> 00:22:59,041
+Ooh, are there?
+
+302
+00:23:07,390 --> 00:23:08,298
+Fuck.
+
+303
+00:23:09,710 --> 00:23:11,149
+Oh fuck, oh fuck, oh fuck, this is a different guy.
+
+304
+00:23:11,190 --> 00:23:12,296
+No it's not.
+
+305
+00:23:14,730 --> 00:23:15,406
+What is this?
+
+306
+00:23:15,570 --> 00:23:17,214
+Oh, the thing I activated, right?
+
+307
+00:23:23,610 --> 00:23:24,343
+Use Soul Power?
+
+308
+00:23:24,730 --> 00:23:26,120
+Not yet, hold on.
+
+309
+00:23:27,590 --> 00:23:29,512
+Platform to Bastion of the Blue Moon.
+
+310
+00:23:36,120 --> 00:23:36,914
+Can you alt-fire?
+
+311
+00:23:37,240 --> 00:23:40,169
+Alt-firing does... Does super move.
+
+312
+00:23:43,900 --> 00:23:44,445
+Oh, what was that?
+
+313
+00:23:46,140 --> 00:23:47,344
+What the fuck was on the ceiling?
+
+314
+00:23:52,620 --> 00:23:54,238
+You guys remember when he was walking his grandma?
+
+315
+00:23:54,400 --> 00:23:54,900
+I do.
+
+316
+00:24:03,080 --> 00:24:04,829
+Bastion of the Blue Moon.
+
+317
+00:24:04,970 --> 00:24:05,512
+Let's go.
+
+318
+00:24:10,070 --> 00:24:11,140
+Eight and a nine secrets found?
+
+319
+00:24:12,210 --> 00:24:12,710
+Not quite.
+
+320
+00:24:16,760 --> 00:24:17,660
+There's no bunny hopping in this?
+
+321
+00:24:17,680 --> 00:24:18,207
+I don't think there is.
+
+322
+00:24:19,200 --> 00:24:19,781
+Doesn't look like it.
+
+323
+00:24:28,620 --> 00:24:29,592
+I like the soul power of this.
+
+324
+00:24:30,280 --> 00:24:31,703
+Why even use any of the weapons?
+
+325
+00:24:38,540 --> 00:24:39,560
+It's Dusk without guns.
+
+326
+00:24:39,560 --> 00:24:41,126
+Sort of.
+
+327
+00:24:44,700 --> 00:24:45,779
+Like, don't just blow through everything.
+
+328
+00:24:45,840 --> 00:24:47,134
+I need to be able to... I need to see what I'm doing.
+
+329
+00:24:47,700 --> 00:24:48,981
+Ooh, what's this?
+
+330
+00:24:57,430 --> 00:24:58,765
+The other weapon's soul power is a good two?
+
+331
+00:24:59,250 --> 00:24:59,750
+Sick.
+
+332
+00:25:04,420 --> 00:25:04,920
+Okay.
+
+333
+00:25:10,920 --> 00:25:11,420
+That's pretty good.
+
+334
+00:25:17,930 --> 00:25:19,049
+Are we doing like a wand battle?
+
+335
+00:25:19,110 --> 00:25:21,069
+Okay, it's blocked.
+
+336
+00:25:21,170 --> 00:25:21,711
+It does block it.
+
+337
+00:25:28,500 --> 00:25:29,499
+What Skyrim mod is this?
+
+338
+00:25:29,540 --> 00:25:33,157
+It's called Into the Abyss 1.1.
+
+339
+00:25:33,860 --> 00:25:36,664
+What was that?
+
+340
+00:25:41,410 --> 00:25:43,132
+That is almost quick save though, Into the Soft Block.
+
+341
+00:25:48,540 --> 00:25:49,731
+What the fuck was next to me?
+
+342
+00:25:50,780 --> 00:25:52,345
+Alright, don't, don't, don't, don't, don't, don't, slow down.
+
+343
+00:25:56,520 --> 00:25:57,739
+Alright, I have a question.
+
+344
+00:25:57,800 --> 00:25:58,988
+I have a question!
+
+345
+00:26:00,800 --> 00:26:01,867
+Is it like Pokémon?
+
+346
+00:26:04,020 --> 00:26:07,300
+Do green enemies take more damage from something else?
+
+347
+00:26:07,360 --> 00:26:09,228
+Does red enemies take more damage from blue?
+
+348
+00:26:12,240 --> 00:26:12,929
+Or does it not matter?
+
+349
+00:26:13,780 --> 00:26:16,854
+Does it not matter?
+
+350
+00:26:18,140 --> 00:26:20,808
+Because I have red, green, blue.
+
+351
+00:26:21,370 --> 00:26:22,200
+Does it matter?
+
+352
+00:26:22,970 --> 00:26:25,199
+You can enslave them in a cube.
+
+353
+00:26:27,970 --> 00:26:28,470
+What?
+
+354
+00:26:31,780 --> 00:26:36,917
+Wait, he'll... Can I jump to this?
+
+355
+00:26:37,920 --> 00:26:45,650
+What do you guys think?
+
+356
+00:26:45,670 --> 00:26:47,692
+Ahhhh.
+
+357
+00:26:56,020 --> 00:27:01,629
+Yeah, this is like magician dust.
+
+358
+00:27:08,560 --> 00:27:09,554
+Doesn't seem to be a health cap.
+
+359
+00:27:09,980 --> 00:27:13,843
+Uh-oh.
+
+360
+00:27:21,910 --> 00:27:24,498
+The levels are stranded together, so yes, this is a strand game.
+
+361
+00:27:28,790 --> 00:27:29,290
+Why?
+
+362
+00:27:29,510 --> 00:27:30,010
+Why?
+
+363
+00:27:30,210 --> 00:27:31,652
+Strand game.
+
+364
+00:27:51,910 --> 00:27:52,993
+Dammit, I took way too many hits.
+
+365
+00:28:00,050 --> 00:28:02,272
+Alright, let me- I wanna try out the super move for this.
+
+366
+00:28:09,820 --> 00:28:10,569
+But, not yet.
+
+367
+00:28:10,670 --> 00:28:14,356
+It's gonna be more than one person to sprint.
+
+368
+00:28:23,210 --> 00:28:24,139
+Engage the Soul Power?
+
+369
+00:28:24,240 --> 00:28:24,740
+Eventually.
+
+370
+00:28:25,420 --> 00:28:26,533
+I will defi- Ooh, what?
+
+371
+00:28:27,160 --> 00:28:27,660
+Look.
+
+372
+00:28:30,260 --> 00:28:30,760
+Can't pick this up.
+
+373
+00:28:33,000 --> 00:28:33,858
+What's the big cube for?
+
+374
+00:28:33,940 --> 00:28:38,750
+Dude, there's a huge cube over there.
+
+375
+00:28:38,810 --> 00:28:40,170
+There's a fucking huge cube.
+
+376
+00:28:40,170 --> 00:28:46,747
+Do I have full mana?
+
+377
+00:28:48,050 --> 00:28:48,550
+Yeah, I do.
+
+378
+00:28:50,860 --> 00:28:51,360
+Oh, okay.
+
+379
+00:28:55,460 --> 00:28:57,251
+It looks like two fifties of max for everything.
+
+380
+00:28:58,660 --> 00:29:00,058
+Probably, yeah.
+
+381
+00:29:00,200 --> 00:29:01,051
+Probably, yup.
+
+382
+00:29:01,740 --> 00:29:02,298
+Maybe, yeah.
+
+383
+00:29:02,360 --> 00:29:10,349
+Alright, I'm going for it.
+
+384
+00:29:11,350 --> 00:29:12,645
+Oh, fuck, this is pretty cool.
+
+385
+00:29:13,090 --> 00:29:16,859
+Um... They just bounce around?
+
+386
+00:29:21,330 --> 00:29:21,830
+Sacred?
+
+387
+00:29:24,640 --> 00:29:25,236
+Turn it off!
+
+388
+00:29:25,380 --> 00:29:25,897
+Turn it off!
+
+389
+00:29:25,980 --> 00:29:26,480
+Turn it off!
+
+390
+00:29:36,670 --> 00:29:38,079
+I like the wand the best so far.
+
+391
+00:29:38,180 --> 00:29:42,946
+It reminds me of Arcane Missiles in World of Warcraft.
+
+392
+00:29:57,260 --> 00:29:58,443
+If I see another -2, I will delete you!
+
+393
+00:30:06,640 --> 00:30:08,126
+Those who would worship the sun are blind.
+
+394
+00:30:11,760 --> 00:30:13,042
+Those who would worship the sun...
+
+395
+00:30:27,250 --> 00:30:27,917
+No, don't do it.
+
+396
+00:30:29,230 --> 00:30:34,119
+I was gonna... I was gonna say it.
+
+397
+00:30:34,500 --> 00:30:39,507
+I walked Grandma across the street for an hour and a half earlier, so I can't... I gotta start to pull this back together.
+
+398
+00:30:52,670 --> 00:30:53,437
+Do I have a soul thing yet?
+
+399
+00:30:54,890 --> 00:30:56,170
+They're throwing grenades from below.
+
+400
+00:30:56,170 --> 00:30:57,113
+Alright, I'm going this way.
+
+401
+00:31:01,590 --> 00:31:02,090
+Oh, fuck.
+
+402
+00:31:02,310 --> 00:31:03,389
+Oh, never mind, never mind, never mind.
+
+403
+00:31:03,430 --> 00:31:05,233
+Give me this.
+
+404
+00:31:16,730 --> 00:31:17,611
+Wish I had it now!
+
+405
+00:31:30,080 --> 00:31:30,684
+Alright, I got it back.
+
+406
+00:31:33,420 --> 00:31:34,270
+Should I do the Axis time?
+
+407
+00:31:34,270 --> 00:31:35,235
+Let me see what the Axis power is.
+
+408
+00:31:38,090 --> 00:31:43,888
+What was that?
+
+409
+00:31:44,590 --> 00:31:49,414
+Somebody's, like, flying around over there.
+
+410
+00:31:56,660 --> 00:31:57,761
+I got the gold key.
+
+411
+00:32:06,070 --> 00:32:07,860
+Does anyone remember where the gold door is?
+
+412
+00:32:09,490 --> 00:32:09,930
+I don't.
+
+413
+00:32:09,930 --> 00:32:13,702
+Where's the gold door?
+
+414
+00:32:16,370 --> 00:32:16,870
+I don't know.
+
+415
+00:32:16,950 --> 00:32:17,490
+Down here?
+
+416
+00:32:17,490 --> 00:32:22,163
+Does it back down this way?
+
+417
+00:32:24,610 --> 00:32:25,460
+This isn't gonna kill me, isn't it?
+
+418
+00:32:26,250 --> 00:32:27,364
+If I drop from here, will this hurt?
+
+419
+00:32:27,810 --> 00:32:28,451
+How bad will it hurt?
+
+420
+00:32:35,000 --> 00:32:35,542
+Not terribly.
+
+421
+00:32:38,290 --> 00:32:39,013
+Alright, gold door.
+
+422
+00:32:43,270 --> 00:32:44,053
+Did I go this way yet?
+
+423
+00:32:45,560 --> 00:32:46,060
+Yeah.
+
+424
+00:32:46,140 --> 00:32:46,803
+Was it back in here?
+
+425
+00:32:50,620 --> 00:32:52,843
+This is the... those are the works towards the sun.
+
+426
+00:33:08,840 --> 00:33:09,300
+Where was it?
+
+427
+00:33:09,300 --> 00:33:13,050
+I feel like we don't have to go back that far for this.
+
+428
+00:33:16,660 --> 00:33:19,184
+Gold door, gold door, gold door, gold door.
+
+429
+00:33:23,150 --> 00:33:23,653
+Gold door?
+
+430
+00:33:26,450 --> 00:33:28,332
+Not a gold door, but some secret, I guess.
+
+431
+00:33:34,920 --> 00:33:35,420
+Okay.
+
+432
+00:33:41,660 --> 00:33:42,204
+Not that way.
+
+433
+00:33:44,080 --> 00:33:44,580
+Shit.
+
+434
+00:33:44,840 --> 00:33:45,446
+Where's this thing?
+
+435
+00:33:46,780 --> 00:33:47,280
+Is it up there?
+
+436
+00:33:56,560 --> 00:33:57,060
+Gold.
+
+437
+00:33:58,460 --> 00:34:00,703
+Looking for gold, looking for gold, looking for gold.
+
+438
+00:34:05,010 --> 00:34:05,673
+No, get off screen.
+
+439
+00:34:10,290 --> 00:34:11,959
+Back to hand simulator door.
+
+440
+00:34:12,060 --> 00:34:15,462
+Alright, that looks like something I haven't seen.
+
+441
+00:34:26,690 --> 00:34:27,190
+Gold ore?
+
+442
+00:34:33,850 --> 00:34:34,699
+Gold ore!
+
+443
+00:34:35,810 --> 00:34:36,452
+Where's gold ore?
+
+444
+00:34:42,190 --> 00:34:44,009
+Well, I found a green door.
+
+445
+00:34:44,090 --> 00:34:46,712
+Can I open this?
+
+446
+00:34:57,240 --> 00:35:03,120
+Is this more obvious than I'm... This is water.
+
+447
+00:35:03,180 --> 00:35:08,865
+Ummm...
+
+448
+00:35:13,690 --> 00:35:14,669
+I've been down here.
+
+449
+00:35:14,710 --> 00:35:26,000
+Did I look at it?
+
+450
+00:35:26,400 --> 00:35:26,900
+What?
+
+451
+00:35:32,450 --> 00:35:33,211
+Into the water?
+
+452
+00:35:57,230 --> 00:35:57,730
+There it is.
+
+453
+00:35:57,970 --> 00:35:58,520
+That's a gold, right?
+
+454
+00:35:58,520 --> 00:35:58,840
+Gold!
+
+455
+00:35:58,840 --> 00:35:59,060
+Right?
+
+456
+00:35:59,060 --> 00:36:04,167
+3, 2, 1, GO!
+
+457
+00:36:16,720 --> 00:36:18,019
+You just turn into a meat grinder.
+
+458
+00:36:18,060 --> 00:36:18,639
+This is ridiculous.
+
+459
+00:36:18,680 --> 00:36:20,068
+You gotta get close to people though.
+
+460
+00:36:22,180 --> 00:36:22,929
+I'm not sure I like it.
+
+461
+00:36:23,010 --> 00:36:35,209
+Come on, hit him.
+
+462
+00:36:35,850 --> 00:36:36,573
+Hit him with something.
+
+463
+00:36:41,550 --> 00:36:44,809
+Alright, give me the green door.
+
+464
+00:36:44,990 --> 00:36:53,498
+Why the fuck are you still alive?
+
+465
+00:36:55,160 --> 00:36:57,692
+Alright.
+
+466
+00:36:59,380 --> 00:37:03,012
+Now what?
+
+467
+00:37:05,620 --> 00:37:06,291
+What's the game's name?
+
+468
+00:37:06,800 --> 00:37:07,771
+It's called Greendoor.
+
+469
+00:37:08,520 --> 00:37:12,103
+G-R-E-E-N-D-O-A-R.
+
+470
+00:37:20,450 --> 00:37:20,950
+Sneak out.
+
+471
+00:37:20,970 --> 00:37:22,088
+Ooh, this is how you get over here.
+
+472
+00:37:22,210 --> 00:37:22,710
+Cool.
+
+473
+00:37:35,550 --> 00:37:48,367
+Let me just keep using the best item in the game.
+
+474
+00:37:52,730 --> 00:37:53,849
+Joop, found the door.
+
+475
+00:37:53,910 --> 00:37:55,008
+Joop, I found the door.
+
+476
+00:37:55,130 --> 00:37:56,623
+Did you find it?
+
+477
+00:37:57,350 --> 00:37:57,850
+Nice, dude!
+
+478
+00:37:57,970 --> 00:37:58,870
+Did you actually find it?
+
+479
+00:37:58,890 --> 00:37:59,940
+That's fucking sick.
+
+480
+00:38:01,030 --> 00:38:01,530
+Nice work.
+
+481
+00:38:03,150 --> 00:38:05,880
+But you might be lying to me though, did you find it?
+
+482
+00:38:05,940 --> 00:38:07,843
+I don't know man, you might be lying to me.
+
+483
+00:38:35,290 --> 00:38:35,650
+Now where?
+
+484
+00:38:35,650 --> 00:38:36,469
+Now where do I go?
+
+485
+00:38:36,530 --> 00:38:37,010
+Now where do I go?
+
+486
+00:38:37,010 --> 00:38:37,470
+Where do I go?
+
+487
+00:38:37,470 --> 00:38:37,970
+Where do I go?
+
+488
+00:38:43,090 --> 00:38:43,590
+Oh shit.
+
+489
+00:38:43,750 --> 00:38:44,250
+I hate this.
+
+490
+00:38:50,280 --> 00:38:50,806
+He hates it.
+
+491
+00:38:51,980 --> 00:38:53,143
+No, not that kind of hate.
+
+492
+00:38:59,340 --> 00:39:00,963
+Okay, anything else in here besides this?
+
+493
+00:39:09,060 --> 00:39:21,877
+alright alright passes to the vaults of midnight okay cool okay very cool new weapon torch power-up no no no no no no go back down
+
+494
+00:39:40,270 --> 00:39:40,869
+This is gonna kill me.
+
+495
+00:39:40,910 --> 00:39:41,948
+I just jumped at the wrong time.
+
+496
+00:39:42,050 --> 00:39:42,550
+Okay.
+
+497
+00:39:53,280 --> 00:39:53,872
+What is down here?
+
+498
+00:39:54,240 --> 00:39:55,021
+Is that a pitchfork?
+
+499
+00:40:00,070 --> 00:40:00,661
+Oh, shit.
+
+500
+00:40:01,190 --> 00:40:03,260
+Voltride's secret power reveals with overkill.
+
+501
+00:40:05,450 --> 00:40:06,295
+Ooh, this is fun.
+
+502
+00:40:09,030 --> 00:40:10,569
+No, no, no, no, no, no, no, no.
+
+503
+00:40:10,690 --> 00:40:10,970
+Damn it.
+
+504
+00:40:10,970 --> 00:40:11,834
+I didn't mean to right click.
+
+505
+00:40:14,930 --> 00:40:15,485
+That's really cool.
+
+506
+00:40:15,650 --> 00:40:16,150
+Fuck.
+
+507
+00:40:18,230 --> 00:40:19,131
+Where's the elevator?
+
+508
+00:40:29,280 --> 00:40:29,780
+It's all good.
+
+509
+00:40:29,860 --> 00:40:30,340
+It's alright.
+
+510
+00:40:30,340 --> 00:40:30,640
+It's alright.
+
+511
+00:40:30,640 --> 00:40:31,636
+You get it back really quickly.
+
+512
+00:40:31,880 --> 00:40:32,875
+Now we can leave the game, right?
+
+513
+00:40:33,240 --> 00:40:34,382
+It's the end of the level.
+
+514
+00:40:46,100 --> 00:40:46,600
+One secret.
+
+515
+00:40:46,900 --> 00:40:47,400
+It's alright.
+
+516
+00:40:53,080 --> 00:40:53,580
+Devs here?
+
+517
+00:40:56,380 --> 00:40:56,680
+Really?
+
+518
+00:40:56,680 --> 00:40:58,284
+What's up?
+
+519
+00:41:04,640 --> 00:41:05,402
+They chain together.
+
+520
+00:41:13,900 --> 00:41:14,575
+That's pretty cool.
+
+521
+00:41:14,780 --> 00:41:15,280
+I like it.
+
+522
+00:41:15,380 --> 00:41:16,824
+But not as much as I like this weapon.
+
+523
+00:41:22,900 --> 00:41:24,204
+He's playing the game terribly.
+
+524
+00:41:26,430 --> 00:41:27,100
+No, no, no, no.
+
+525
+00:41:27,710 --> 00:41:31,447
+Let's let the devs of Greendor be able to tell us what they think.
+
+526
+00:41:32,130 --> 00:41:33,271
+You don't have to put words in their mouth.
+
+527
+00:41:44,760 --> 00:41:45,743
+There's Poseidon's staff.
+
+528
+00:41:52,440 --> 00:41:54,300
+Die, die, die, die, die, die, die, die, die, die.
+
+529
+00:41:54,300 --> 00:41:58,939
+What does it say?
+
+530
+00:41:59,160 --> 00:42:01,988
+Our leader, guardian of the moon, he now dreams of death and pain.
+
+531
+00:42:06,220 --> 00:42:07,021
+Alright, hold on.
+
+532
+00:42:23,880 --> 00:42:35,240
+Alright, pay attention, pay attention, pay attention, pay attention.
+
+533
+00:42:35,400 --> 00:42:39,639
+I don't wanna fuck this up.
+
+534
+00:42:39,760 --> 00:42:41,186
+Ooh!
+
+535
+00:42:42,150 --> 00:42:43,245
+Got ya.
+
+536
+00:42:43,570 --> 00:42:45,437
+Zap him!
+
+537
+00:42:48,930 --> 00:42:49,430
+Chain him.
+
+538
+00:42:50,130 --> 00:42:59,010
+Guy coming around.
+
+539
+00:42:59,170 --> 00:42:59,836
+Not that effective.
+
+540
+00:43:01,450 --> 00:43:03,034
+Sword actually, I think, is pretty effective.
+
+541
+00:43:08,630 --> 00:43:10,812
+Uh, guys, is there any leveling up in this game?
+
+542
+00:43:18,920 --> 00:43:22,008
+What's this say?
+
+543
+00:43:26,740 --> 00:43:37,795
+says uh midnight moonlight not today I gotta get over there uh
+
+544
+00:43:58,960 --> 00:44:00,922
+Imagine having the scroll wheel as a game.
+
+545
+00:44:08,910 --> 00:44:09,628
+I have to get in here.
+
+546
+00:44:09,710 --> 00:44:11,996
+Just go, go, go, go, go, go, go, go, go, go, go.
+
+547
+00:44:13,660 --> 00:44:14,275
+Go, go, kill.
+
+548
+00:44:14,460 --> 00:44:15,117
+Go, go, kill.
+
+549
+00:44:15,220 --> 00:44:15,888
+Wait, don't touch that.
+
+550
+00:44:16,960 --> 00:44:18,903
+I'm gonna activate Super Machine Gun.
+
+551
+00:44:31,560 --> 00:44:32,088
+Now grab this.
+
+552
+00:44:32,860 --> 00:44:34,343
+Ooh, I got it twice!
+
+553
+00:44:41,480 --> 00:44:41,740
+See?
+
+554
+00:44:41,740 --> 00:44:42,421
+I timed it.
+
+555
+00:44:53,110 --> 00:44:53,933
+Unlimited Zap.
+
+556
+00:44:59,170 --> 00:45:00,535
+He wants to play Hand Simulator?
+
+557
+00:45:02,120 --> 00:45:02,620
+I do.
+
+558
+00:45:04,660 --> 00:45:05,160
+No, I do.
+
+559
+00:45:07,260 --> 00:45:07,781
+You're not wrong.
+
+560
+00:45:15,240 --> 00:45:21,634
+But playing hand simulator gets the same reaction as to if I took a dump on my desk on camera.
+
+561
+00:45:24,540 --> 00:45:25,219
+It would be the same.
+
+562
+00:45:25,260 --> 00:45:27,446
+You could open up the chat and it would be the same thing.
+
+563
+00:45:32,720 --> 00:45:33,770
+Get this out of here!
+
+564
+00:45:34,760 --> 00:45:36,969
+What the fuck reported this suck?
+
+565
+00:45:39,760 --> 00:45:40,488
+Disgusting!
+
+566
+00:45:40,650 --> 00:45:47,870
+Get rid of him!
+
+567
+00:45:47,870 --> 00:45:48,330
+Where do I go?
+
+568
+00:45:48,330 --> 00:45:57,863
+How about this way?
+
+569
+00:46:04,620 --> 00:46:05,100
+What is this?
+
+570
+00:46:05,100 --> 00:46:08,755
+Like a grenade launcher?
+
+571
+00:46:09,980 --> 00:46:11,049
+Don't use a planet launcher.
+
+572
+00:46:11,110 --> 00:46:12,558
+They only have 15 bullets.
+
+573
+00:46:14,790 --> 00:46:15,290
+How do I get up there?
+
+574
+00:46:15,330 --> 00:46:23,499
+I need something with mana.
+
+575
+00:46:24,680 --> 00:46:25,180
+This...
+
+576
+00:46:37,400 --> 00:46:37,900
+Oh shit.
+
+577
+00:46:42,860 --> 00:46:43,829
+Evil, evil, evil.
+
+578
+00:46:45,060 --> 00:46:53,397
+Oh boy, get off.
+
+579
+00:46:54,920 --> 00:46:55,420
+Where you going?
+
+580
+00:46:55,440 --> 00:46:58,940
+10 community subs just came in from a Wild Merrill.
+
+581
+00:46:58,980 --> 00:46:59,642
+Thank you, Wild Merrill.
+
+582
+00:47:02,090 --> 00:47:02,733
+Thanks for the subs.
+
+583
+00:47:04,460 --> 00:47:07,523
+And, uh, grats to everybody that just got one.
+
+584
+00:47:15,550 --> 00:47:20,350
+Wait, don't leave yet.
+
+585
+00:47:20,370 --> 00:47:21,898
+What do we got here?
+
+586
+00:47:22,300 --> 00:47:23,823
+Okay, cool, cool, cool, cool, cool, cool, cool.
+
+587
+00:47:28,190 --> 00:47:28,690
+What did that do?
+
+588
+00:47:28,890 --> 00:47:30,189
+That opened up the middle portion.
+
+589
+00:47:30,270 --> 00:47:33,357
+Too hard to get sneakies in there.
+
+590
+00:47:39,310 --> 00:47:39,909
+Down even.
+
+591
+00:47:39,930 --> 00:47:40,574
+Alright, get that.
+
+592
+00:47:41,460 --> 00:47:41,988
+What does that do?
+
+593
+00:47:42,740 --> 00:47:43,240
+I missed.
+
+594
+00:47:50,340 --> 00:47:50,840
+Shit.
+
+595
+00:47:53,700 --> 00:47:54,200
+What?
+
+596
+00:47:56,740 --> 00:47:57,865
+Does it have to be one of the balls?
+
+597
+00:48:01,500 --> 00:48:02,442
+Oh, damn it.
+
+598
+00:48:07,710 --> 00:48:09,406
+Oh, damn it.
+
+599
+00:48:09,770 --> 00:48:10,498
+That's a health orb?
+
+600
+00:48:11,490 --> 00:48:12,729
+Oh, okay.
+
+601
+00:48:12,790 --> 00:48:13,419
+I don't know.
+
+602
+00:48:14,190 --> 00:48:18,733
+I just wanted to see if you knew.
+
+603
+00:48:28,800 --> 00:48:29,675
+Full blue mana.
+
+604
+00:48:30,000 --> 00:48:30,200
+Nice.
+
+605
+00:48:30,200 --> 00:48:31,201
+I'll take out the electricity.
+
+606
+00:48:46,030 --> 00:48:47,169
+Full mana, empty brain.
+
+607
+00:48:47,250 --> 00:48:51,710
+Wait, didn't everything drop honey?
+
+608
+00:48:51,710 --> 00:48:54,536
+Where is it?
+
+609
+00:49:01,150 --> 00:49:02,499
+By the moon, I feel worried.
+
+610
+00:49:04,250 --> 00:49:04,750
+You're good.
+
+611
+00:49:05,330 --> 00:49:06,665
+What's that?
+
+612
+00:49:07,090 --> 00:49:07,590
+Secret?
+
+613
+00:49:22,740 --> 00:49:24,092
+Is the stream title Innuendo?
+
+614
+00:49:24,960 --> 00:49:25,725
+What is the stream title?
+
+615
+00:49:28,160 --> 00:49:29,888
+Oh, it's still something about hand simulator.
+
+616
+00:49:32,360 --> 00:49:33,718
+Chillin' out with my hands.
+
+617
+00:49:33,860 --> 00:49:34,360
+Right, right.
+
+618
+00:49:34,400 --> 00:49:34,880
+Okay.
+
+619
+00:49:34,880 --> 00:49:35,680
+That doesn't make any sense.
+
+620
+00:49:35,680 --> 00:49:36,505
+Well, I guess it sort of does.
+
+621
+00:49:38,740 --> 00:49:40,934
+Like, I'm... I guess I am.
+
+622
+00:49:41,840 --> 00:49:42,340
+I don't know.
+
+623
+00:49:43,000 --> 00:49:43,848
+It's too late to change it now.
+
+624
+00:49:45,240 --> 00:49:46,715
+Is there a torch upgrade?
+
+625
+00:49:47,260 --> 00:49:48,825
+Where's the torch thing?
+
+626
+00:49:50,550 --> 00:49:53,808
+You know what?
+
+627
+00:49:54,150 --> 00:49:56,864
+Let's go.
+
+628
+00:49:57,930 --> 00:49:59,233
+Just bounce this shit around everywhere.
+
+629
+00:50:01,780 --> 00:50:02,483
+That'll hit somebody.
+
+630
+00:50:06,580 --> 00:50:15,989
+Okay, now we... Can we light, light, light, light, please?
+
+631
+00:50:16,970 --> 00:50:18,652
+Oh, I think it has activated something.
+
+632
+00:50:27,400 --> 00:50:28,364
+Oh, no, no, no.
+
+633
+00:50:31,780 --> 00:50:32,280
+Wait.
+
+634
+00:50:33,200 --> 00:50:33,280
+No.
+
+635
+00:50:33,280 --> 00:50:36,237
+Alright, I'm just going to go up.
+
+636
+00:50:36,860 --> 00:50:37,360
+Wait.
+
+637
+00:50:37,720 --> 00:50:42,649
+I'm going to put the planet gun, which I haven't even used once.
+
+638
+00:50:42,910 --> 00:50:44,015
+Let's try it.
+
+639
+00:50:47,610 --> 00:50:48,518
+It's pretty great, actually.
+
+640
+00:50:49,830 --> 00:50:50,697
+Absolutely worth using.
+
+641
+00:50:52,330 --> 00:50:52,830
+Never.
+
+642
+00:50:53,940 --> 00:50:54,845
+Only when I'm in danger.
+
+643
+00:50:57,700 --> 00:50:58,976
+What's this?
+
+644
+00:50:59,300 --> 00:51:00,301
+Nothing.
+
+645
+00:51:10,370 --> 00:51:11,601
+I'm not using the melee at all.
+
+646
+00:51:12,550 --> 00:51:13,729
+I don't feel like I shouldn't even have to.
+
+647
+00:51:13,770 --> 00:51:19,279
+Don't get killed.
+
+648
+00:51:26,210 --> 00:51:27,671
+Don't get killed now, don't get killed.
+
+649
+00:51:36,220 --> 00:51:36,660
+Bingo!
+
+650
+00:51:36,660 --> 00:51:42,167
+How loud do you think I can get as I can say bingo without actually springing?
+
+651
+00:51:56,000 --> 00:51:59,485
+Like, not like... No, no, not like... No.
+
+652
+00:52:03,110 --> 00:52:07,073
+Like... Without actually screaming, screaming.
+
+653
+00:52:15,400 --> 00:52:16,160
+I can probably go pretty loud.
+
+654
+00:52:16,160 --> 00:52:18,845
+Alright, I'm going back this way.
+
+655
+00:52:26,280 --> 00:52:27,500
+That just now was not screaming.
+
+656
+00:52:27,500 --> 00:52:28,121
+Yeah, that's what I'm saying.
+
+657
+00:52:32,930 --> 00:52:33,437
+Just keep going up?
+
+658
+00:52:34,390 --> 00:52:34,890
+Lord!
+
+659
+00:52:42,530 --> 00:52:43,173
+Homing missile time.
+
+660
+00:52:47,370 --> 00:52:48,473
+Bing sellout stream.
+
+661
+00:52:50,800 --> 00:52:51,300
+Bing.
+
+662
+00:52:54,890 --> 00:52:58,579
+When was the last time you guys opened up Google to use Bing?
+
+663
+00:52:59,000 --> 00:52:59,440
+No, not Google.
+
+664
+00:52:59,440 --> 00:53:00,160
+That's not a web browser.
+
+665
+00:53:00,160 --> 00:53:01,303
+When was the last time you opened up Bing?
+
+666
+00:53:07,460 --> 00:53:08,479
+You've never even opened it?
+
+667
+00:53:08,520 --> 00:53:09,020
+Yes, you have.
+
+668
+00:53:10,220 --> 00:53:13,364
+You've at least opened Bing to see what it was all about.
+
+669
+00:53:25,500 --> 00:53:26,000
+I have.
+
+670
+00:53:27,460 --> 00:53:35,666
+It's better... I'm not even going to read that.
+
+671
+00:53:40,410 --> 00:53:44,678
+It's not... I... I can't read what you just said.
+
+672
+00:53:45,860 --> 00:53:46,701
+Please forgive me!
+
+673
+00:54:01,280 --> 00:54:01,902
+This game's pretty fun.
+
+674
+00:54:08,580 --> 00:54:10,196
+I'm only here for the loud bingo.
+
+675
+00:54:10,640 --> 00:54:12,179
+Well, put on a seatbelt.
+
+676
+00:54:12,220 --> 00:54:13,019
+This is gonna be a while.
+
+677
+00:54:13,060 --> 00:54:23,890
+Ten community!
+
+678
+00:54:23,890 --> 00:54:24,350
+Ten community!
+
+679
+00:54:24,350 --> 00:54:24,850
+Ten community!
+
+680
+00:54:24,870 --> 00:54:25,370
+Ten community!
+
+681
+00:54:25,410 --> 00:54:25,910
+Ten community!
+
+682
+00:54:25,930 --> 00:54:26,430
+Ten community!
+
+683
+00:54:26,450 --> 00:54:26,930
+Ten community!
+
+684
+00:54:26,930 --> 00:54:27,430
+Ten community!
+
+685
+00:54:27,910 --> 00:54:28,410
+Subs!
+
+686
+00:54:29,840 --> 00:54:30,697
+From Nearshoe.
+
+687
+00:54:30,840 --> 00:54:32,784
+Thank you, 10 community subs from Nearshoe.
+
+688
+00:54:41,820 --> 00:54:43,960
+Did a lot of 10 sub drops today.
+
+689
+00:54:44,000 --> 00:54:48,400
+10 community subs, 10 com- Thank you, seriously.
+
+690
+00:54:48,460 --> 00:54:49,682
+Alright, uh, looking for Silver Door.
+
+691
+00:54:55,010 --> 00:54:55,697
+Is that a Silver Door?
+
+692
+00:54:56,970 --> 00:54:57,511
+Help me, guys.
+
+693
+00:55:04,490 --> 00:55:10,278
+that's not a silver door you lied to me
+
+694
+00:55:28,610 --> 00:55:29,225
+Our leader!
+
+695
+00:55:29,410 --> 00:55:29,938
+The guardian!
+
+696
+00:55:30,710 --> 00:55:31,736
+It's opening slowly?
+
+697
+00:55:32,320 --> 00:55:32,640
+What?
+
+698
+00:55:32,640 --> 00:55:37,213
+Are you s- What the heck?
+
+699
+00:55:39,540 --> 00:55:40,040
+Oh, I did it.
+
+700
+00:55:42,420 --> 00:55:42,920
+One.
+
+701
+00:55:43,460 --> 00:55:44,701
+I'll always get one secret, it's fine.
+
+702
+00:55:51,770 --> 00:55:53,189
+That was so condescending.
+
+703
+00:55:53,230 --> 00:55:54,845
+No, it wasn't meant to be condescending.
+
+704
+00:55:55,390 --> 00:55:56,933
+It was meant- I'm just saying words.
+
+705
+00:56:00,280 --> 00:56:01,960
+It's not meant to be condescending.
+
+706
+00:56:01,960 --> 00:56:03,152
+I'm just saying words.
+
+707
+00:56:03,880 --> 00:56:04,602
+I'm just talking.
+
+708
+00:56:11,260 --> 00:56:15,138
+This is a, uh... Boss room.
+
+709
+00:56:15,480 --> 00:56:16,555
+This is definitely a boss room.
+
+710
+00:56:16,900 --> 00:56:17,925
+No way it's not a boss room.
+
+711
+00:56:20,660 --> 00:56:24,449
+I will eat fucking dinner tonight if this is not a boss room.
+
+712
+00:56:25,010 --> 00:56:26,478
+And I will... Whatever, you know what I'm saying.
+
+713
+00:56:28,610 --> 00:56:29,110
+I knew it.
+
+714
+00:56:30,760 --> 00:56:31,479
+Moon Guardian.
+
+715
+00:56:31,520 --> 00:56:32,020
+Here we go.
+
+716
+00:56:34,500 --> 00:56:35,107
+On camera?
+
+717
+00:56:35,330 --> 00:56:35,830
+Nope.
+
+718
+00:56:37,590 --> 00:56:38,402
+Watch out for those spinning.
+
+719
+00:56:38,970 --> 00:56:39,470
+Ow.
+
+720
+00:56:41,020 --> 00:56:41,539
+I didn't save it.
+
+721
+00:56:41,580 --> 00:56:49,030
+I have to win.
+
+722
+00:57:03,260 --> 00:57:04,039
+It's not doing that much damage.
+
+723
+00:57:04,080 --> 00:57:11,340
+Got it.
+
+724
+00:57:11,460 --> 00:57:14,830
+17 health.
+
+725
+00:57:14,970 --> 00:57:15,470
+Oh, got it.
+
+726
+00:57:25,990 --> 00:57:26,470
+What the fuck?
+
+727
+00:57:26,470 --> 00:57:28,205
+I'm so fucking mad right now.
+
+728
+00:57:28,810 --> 00:57:30,410
+I'm seriously fucking so pissed off.
+
+729
+00:57:30,450 --> 00:57:35,599
+That boss took me five to ten tries to beat and he did it in one try?
+
+730
+00:57:36,060 --> 00:57:37,819
+I'm so fucking pissed off right now.
+
+731
+00:57:37,880 --> 00:57:44,171
+You know how many times I've actually seen that message?
+
+732
+00:57:49,200 --> 00:57:50,943
+At least like five times.
+
+733
+00:57:56,010 --> 00:57:56,542
+Fuck this.
+
+734
+00:57:56,910 --> 00:57:58,005
+He just beat that boss.
+
+735
+00:57:58,370 --> 00:57:59,868
+It took me like an hour to beat that guy.
+
+736
+00:58:00,070 --> 00:58:00,788
+Fuck this stream.
+
+737
+00:58:00,870 --> 00:58:01,408
+I'm out of here.
+
+738
+00:58:01,470 --> 00:58:06,056
+Alright, we're good.
+
+739
+00:58:09,400 --> 00:58:09,900
+Touch it.
+
+740
+00:58:11,200 --> 00:58:11,700
+Full health.
+
+741
+00:58:15,600 --> 00:58:16,710
+You've never seen that?
+
+742
+00:58:17,820 --> 00:58:18,320
+Yes, I have.
+
+743
+00:58:21,940 --> 00:58:23,259
+Oh, I sealed the ceiling.
+
+744
+00:58:23,320 --> 00:58:23,820
+Okay, cool.
+
+745
+00:58:38,620 --> 00:58:40,863
+More than -2 doesn't count, so sorry, that's not going to work.
+
+746
+00:58:45,530 --> 00:58:46,338
+I didn't even get a secret here.
+
+747
+00:58:47,510 --> 00:58:48,010
+What was it?
+
+748
+00:58:50,050 --> 00:58:50,748
+Don't ever do that again.
+
+749
+00:58:50,810 --> 00:58:53,577
+I'll make sure to do that five to ten more times before I die.
+
+750
+00:58:58,590 --> 00:58:59,550
+I'm gonna be- don't ever do that.
+
+751
+00:58:59,570 --> 00:59:00,550
+I'm gonna be on my deathbed.
+
+752
+00:59:00,570 --> 00:59:03,658
+I'm gonna be fucking- I'm gonna be 97 years old.
+
+753
+00:59:04,260 --> 00:59:05,149
+I'm on my deathbed.
+
+754
+00:59:06,180 --> 00:59:21,160
+And I'm gonna just fucking go lean into all my loved ones and go- It's the last thing I'm gonna do before I die.
+
+755
+00:59:22,650 --> 00:59:23,490
+Press tab for portal.
+
+756
+00:59:23,510 --> 00:59:24,915
+Alright, we did that, so now we can do this.
+
+757
+00:59:29,450 --> 00:59:30,479
+This one was gonna open, right?
+
+758
+00:59:30,580 --> 00:59:36,599
+If we did... yeah.
+
+759
+00:59:36,760 --> 00:59:38,562
+Portal to the Domain of the Sentinels.
+
+760
+00:59:48,570 --> 00:59:52,450
+Oh, we start over again, huh?
+
+761
+00:59:52,490 --> 00:59:52,990
+Okay.
+
+762
+00:59:53,620 --> 00:59:54,060
+Makes sense.
+
+763
+00:59:54,060 --> 00:59:55,412
+It's like that way in Dusk 2, isn't it?
+
+764
+00:59:56,380 --> 00:59:57,282
+Oh!
+
+765
+01:00:06,560 --> 01:00:08,605
+Damn, you take a lot of hits.
+
+766
+01:00:15,320 --> 01:00:15,820
+Give me that!
+
+767
+01:00:22,340 --> 01:00:31,220
+Give me that.
+
+768
+01:00:31,440 --> 01:00:32,582
+Oh, these guys are gonna come alive, aren't they?
+
+769
+01:00:38,350 --> 01:00:52,349
+small green small green small green small green small green okay cool who's left anybody in there am I using using cheats what are you talking about
+
+770
+01:01:17,700 --> 01:01:18,905
+This is gonna be a miserable failure.
+
+771
+01:01:20,350 --> 01:01:20,850
+Wait.
+
+772
+01:01:21,950 --> 01:01:23,681
+This is the, uh, silver door?
+
+773
+01:01:25,210 --> 01:01:25,690
+What's up here?
+
+774
+01:01:25,690 --> 01:01:26,394
+Gold door up this way?
+
+775
+01:01:29,670 --> 01:01:30,170
+No.
+
+776
+01:01:34,330 --> 01:01:34,999
+Alright, here we go.
+
+777
+01:01:35,890 --> 01:01:36,873
+Time to lose.
+
+778
+01:01:41,810 --> 01:01:43,047
+Is there a way I can sneak in there?
+
+779
+01:01:43,290 --> 01:01:45,847
+I got the silver key.
+
+780
+01:01:46,310 --> 01:01:46,810
+Uh oh.
+
+781
+01:01:49,540 --> 01:01:50,259
+Are they getting crushed?
+
+782
+01:01:50,300 --> 01:01:51,121
+I think they are.
+
+783
+01:01:59,390 --> 01:01:59,890
+Good.
+
+784
+01:02:03,910 --> 01:02:04,776
+Back up to the silver.
+
+785
+01:02:06,690 --> 01:02:07,548
+Cookies and cream ice cream?
+
+786
+01:02:07,630 --> 01:02:08,130
+That's pretty good.
+
+787
+01:02:10,030 --> 01:02:10,573
+I like that stuff.
+
+788
+01:02:14,010 --> 01:02:14,490
+Ow.
+
+789
+01:02:14,490 --> 01:02:14,990
+He hurt.
+
+790
+01:02:15,150 --> 01:02:15,911
+A lot.
+
+791
+01:02:25,020 --> 01:02:25,520
+Where are you?
+
+792
+01:02:25,740 --> 01:02:26,537
+Is that you over there?
+
+793
+01:02:26,660 --> 01:02:33,805
+Nope.
+
+794
+01:02:39,850 --> 01:02:40,350
+Almost.
+
+795
+01:02:40,670 --> 01:02:41,248
+Have I got 61 health?
+
+796
+01:02:41,310 --> 01:02:41,430
+Fuck!
+
+797
+01:02:41,430 --> 01:02:49,861
+There's somebody else up there.
+
+798
+01:03:04,140 --> 01:03:04,879
+Okay, what's over there?
+
+799
+01:03:04,900 --> 01:03:08,436
+Anywhere else?
+
+800
+01:03:09,240 --> 01:03:11,340
+Okay, why are there people over there?
+
+801
+01:03:11,360 --> 01:03:15,983
+Alright, I opened them.
+
+802
+01:03:25,210 --> 01:03:26,600
+I'm gonna have to use Stars in the Axe.
+
+803
+01:03:28,090 --> 01:03:28,991
+Which I don't want to do.
+
+804
+01:03:43,850 --> 01:03:44,350
+Oh, fuck.
+
+805
+01:03:44,650 --> 01:03:45,820
+Alright, I gotta just keep moving.
+
+806
+01:03:47,010 --> 01:04:01,850
+That guy is still alive up there.
+
+807
+01:04:02,520 --> 01:04:03,203
+Ow.
+
+808
+01:04:06,480 --> 01:04:06,860
+Who's left?
+
+809
+01:04:06,860 --> 01:04:07,160
+Who's left?
+
+810
+01:04:07,160 --> 01:04:07,480
+Who's left?
+
+811
+01:04:07,480 --> 01:04:07,860
+Who's left?
+
+812
+01:04:07,860 --> 01:04:08,320
+Up there?
+
+813
+01:04:08,320 --> 01:04:08,820
+No?
+
+814
+01:04:08,880 --> 01:04:09,380
+No.
+
+815
+01:04:14,740 --> 01:04:15,599
+They're in a smoke bleed.
+
+816
+01:04:15,660 --> 01:04:17,400
+What are you guys talking about in here?
+
+817
+01:04:17,440 --> 01:04:19,302
+Can I jump?
+
+818
+01:04:34,090 --> 01:04:35,055
+No.
+
+819
+01:04:37,810 --> 01:04:38,438
+What is this doing?
+
+820
+01:04:39,410 --> 01:04:39,910
+No.
+
+821
+01:04:47,710 --> 01:04:48,210
+OH!
+
+822
+01:04:49,350 --> 01:04:50,732
+Alright, I know, okay, I get it, I get it.
+
+823
+01:05:04,830 --> 01:05:06,933
+Shh, fuck, I thought I had it, I was so confident.
+
+824
+01:05:19,230 --> 01:05:19,730
+One at a time.
+
+825
+01:05:20,650 --> 01:05:21,610
+Wait, I can't even do one at a time.
+
+826
+01:05:21,630 --> 01:05:23,833
+I have to go, like, now.
+
+827
+01:05:28,140 --> 01:05:28,644
+Yeah, okay.
+
+828
+01:05:30,400 --> 01:05:30,620
+Again.
+
+829
+01:05:30,620 --> 01:05:35,906
+Alright, something just came out of there.
+
+830
+01:05:39,330 --> 01:05:39,790
+What is in there?
+
+831
+01:05:39,790 --> 01:05:44,790
+Uh, nothing, I don't think.
+
+832
+01:05:44,850 --> 01:05:46,232
+I guess nothing.
+
+833
+01:06:01,860 --> 01:06:03,576
+Alright.
+
+834
+01:06:04,020 --> 01:06:05,099
+Come through this way.
+
+835
+01:06:05,180 --> 01:06:06,055
+There's a button to press.
+
+836
+01:06:06,380 --> 01:06:08,133
+Here comes the enemies, I think.
+
+837
+01:06:09,120 --> 01:06:09,620
+I think.
+
+838
+01:06:11,500 --> 01:06:11,740
+No?
+
+839
+01:06:11,740 --> 01:06:12,401
+It was an elevator.
+
+840
+01:06:22,540 --> 01:06:26,339
+This brings me back up here.
+
+841
+01:06:26,440 --> 01:06:26,996
+Through the glass?
+
+842
+01:06:27,140 --> 01:06:31,727
+Okay, well I have the electricity gun now.
+
+843
+01:06:34,150 --> 01:06:34,745
+Did I get a key?
+
+844
+01:06:34,970 --> 01:06:38,153
+Did I remember if I got a key?
+
+845
+01:06:45,460 --> 01:06:45,983
+I don't think I did.
+
+846
+01:06:49,000 --> 01:06:49,561
+Not yet, at least.
+
+847
+01:06:59,430 --> 01:06:59,930
+That's a lot.
+
+848
+01:07:00,150 --> 01:07:06,766
+Let's... Okay... Still dead?
+
+849
+01:07:08,530 --> 01:07:09,158
+Is he alive?
+
+850
+01:07:09,300 --> 01:07:09,800
+Ow.
+
+851
+01:07:18,720 --> 01:07:23,675
+Alright.
+
+852
+01:07:25,160 --> 01:07:25,660
+Uh...
+
+853
+01:07:30,150 --> 01:07:30,674
+That's gonna open.
+
+854
+01:07:32,750 --> 01:07:33,170
+What is that?
+
+855
+01:07:33,170 --> 01:07:36,337
+I don't like this room.
+
+856
+01:07:37,480 --> 01:07:38,118
+This is a new weapon.
+
+857
+01:07:38,200 --> 01:07:38,854
+What is it, crystal?
+
+858
+01:07:39,140 --> 01:07:40,086
+Star of Torment.
+
+859
+01:07:42,140 --> 01:07:43,165
+Ooh, I actually like this.
+
+860
+01:07:46,440 --> 01:07:51,025
+What was that?
+
+861
+01:07:55,110 --> 01:07:55,610
+Uh...
+
+862
+01:07:59,750 --> 01:08:00,971
+Holy shit, this thing's amazing.
+
+863
+01:08:08,300 --> 01:08:08,982
+Damn, this is great.
+
+864
+01:08:11,930 --> 01:08:15,669
+This might be better than the, um... What's its super move, I wonder?
+
+865
+01:08:15,970 --> 01:08:20,676
+Let's try it.
+
+866
+01:08:32,300 --> 01:08:32,680
+What do we got?
+
+867
+01:08:32,680 --> 01:08:33,180
+Anybody?
+
+868
+01:08:33,500 --> 01:08:34,178
+Bounce some shit around?
+
+869
+01:08:34,240 --> 01:08:40,587
+Alright, I gotta slow down.
+
+870
+01:08:42,990 --> 01:08:43,717
+How are my bones?
+
+871
+01:08:44,950 --> 01:08:45,835
+Uh, they're alright.
+
+872
+01:08:48,510 --> 01:08:49,711
+Well, actually, that might not even be true.
+
+873
+01:08:56,700 --> 01:08:57,443
+What the fuck hit me?
+
+874
+01:09:02,380 --> 01:09:04,723
+Um... What did I just do?
+
+875
+01:09:09,250 --> 01:09:10,114
+Bad bones.
+
+876
+01:09:13,930 --> 01:09:15,541
+Well, I might have costal chondritis.
+
+877
+01:09:16,830 --> 01:09:18,727
+Which is, my ribs are fucked up.
+
+878
+01:09:19,050 --> 01:09:21,140
+And my, like, cartilage in my ribs is inflamed.
+
+879
+01:09:23,370 --> 01:09:24,858
+Well, that sucks, but, you know, whatever.
+
+880
+01:09:27,090 --> 01:09:28,260
+Perfection is power!
+
+881
+01:09:29,490 --> 01:09:30,332
+Order is perfection.
+
+882
+01:09:33,700 --> 01:09:34,200
+Okay.
+
+883
+01:09:41,730 --> 01:09:43,957
+Uh, where do I... I just opened something here, didn't I?
+
+884
+01:09:48,430 --> 01:09:49,917
+Secret area, I guess that's what I opened.
+
+885
+01:09:52,690 --> 01:09:54,383
+Or is there something I can do over here?
+
+886
+01:09:55,290 --> 01:09:55,790
+What's going on?
+
+887
+01:09:57,270 --> 01:09:57,770
+No?
+
+888
+01:10:05,660 --> 01:10:06,883
+Wasn't I just looking down in this area?
+
+889
+01:10:13,740 --> 01:10:14,824
+Wait a minute, I went all the way around.
+
+890
+01:10:19,700 --> 01:10:25,586
+Uh... Does the dream please wake up?
+
+891
+01:10:29,550 --> 01:10:31,786
+No, I have a fucking hernia.
+
+892
+01:10:32,310 --> 01:10:32,810
+And...
+
+893
+01:10:34,270 --> 01:10:38,102
+I also think I have fucking costochondritis, which essentially is your rib bones.
+
+894
+01:10:40,750 --> 01:10:43,778
+It's just like, your rib cage just hurts.
+
+895
+01:10:44,780 --> 01:10:46,015
+That's pretty much what it is.
+
+896
+01:10:46,400 --> 01:10:47,022
+That's pretty much it.
+
+897
+01:10:51,540 --> 01:10:58,554
+When your testicle goes up into your stomach, you need to read a few medicine books.
+
+898
+01:11:01,320 --> 01:11:01,948
+What that is.
+
+899
+01:11:02,880 --> 01:11:04,460
+By the way, where the fuck have I gone?
+
+900
+01:11:04,500 --> 01:11:05,841
+I remember I pressed a button here.
+
+901
+01:11:15,070 --> 01:11:15,732
+Where am I going?
+
+902
+01:11:23,190 --> 01:11:24,152
+I don't think I've been over this way.
+
+903
+01:11:31,790 --> 01:11:32,290
+Oh, there we go.
+
+904
+01:11:33,790 --> 01:11:35,789
+I... Whoa, wait, wait, wait, wait!
+
+905
+01:11:35,850 --> 01:11:36,435
+Let me on, let me on.
+
+906
+01:11:38,230 --> 01:11:39,929
+Do I just keep moving fast, I think?
+
+907
+01:11:40,050 --> 01:11:40,450
+Probably?
+
+908
+01:11:40,450 --> 01:11:42,753
+Alright, I did it.
+
+909
+01:11:54,990 --> 01:11:58,816
+Alright, I gotta switch.
+
+910
+01:12:00,880 --> 01:12:01,931
+This is the best weapon in the game.
+
+911
+01:12:02,740 --> 01:12:03,571
+It kills them instantly.
+
+912
+01:12:04,240 --> 01:12:11,718
+One hit on these guys and they're dead.
+
+913
+01:12:12,760 --> 01:12:13,581
+120, 120, 130, 130, 140, 140, 120, 120.
+
+914
+01:12:12,920 --> 01:12:14,547
+Alright, I'm gonna... I got 20 of these shots.
+
+915
+01:12:17,420 --> 01:12:18,562
+Alright, what's next?
+
+916
+01:12:29,020 --> 01:12:29,520
+Another button?
+
+917
+01:12:30,020 --> 01:12:31,368
+Oh, no, another elevator.
+
+918
+01:12:33,580 --> 01:12:34,020
+Turmeric?
+
+919
+01:12:34,020 --> 01:12:37,487
+Yeah, I've kind of been on that train.
+
+920
+01:12:43,540 --> 01:12:44,523
+Turmeric tease!
+
+921
+01:12:47,290 --> 01:12:51,261
+Depending on if that's really what's going on, I might have to go get, like, an injection.
+
+922
+01:12:54,510 --> 01:12:55,610
+I've looked up a bunch of stuff.
+
+923
+01:12:55,630 --> 01:13:02,980
+Trust me, I mean, the last three or four days has been pretty much only me looking up what the fuck any of this stuff even means.
+
+924
+01:13:10,900 --> 01:13:11,907
+Injury injection.
+
+925
+01:13:13,840 --> 01:13:15,060
+Not necessarily.
+
+926
+01:13:15,080 --> 01:13:16,043
+No, no.
+
+927
+01:13:18,250 --> 01:13:18,852
+Oh my god!
+
+928
+01:13:25,650 --> 01:13:26,150
+Who's left?
+
+929
+01:13:27,830 --> 01:13:28,554
+Sequence complete.
+
+930
+01:13:31,410 --> 01:13:36,697
+Alright, wait, don't leave anything behind here.
+
+931
+01:13:47,090 --> 01:13:47,754
+Oh shit, that was it.
+
+932
+01:13:50,730 --> 01:13:51,551
+50% of the secrets completed.
+
+933
+01:13:58,720 --> 01:13:59,669
+Is the bitrate suffering?
+
+934
+01:14:00,820 --> 01:14:03,217
+Is it the way that the game is encoded into Twitch?
+
+935
+01:14:03,640 --> 01:14:04,140
+Let me see.
+
+936
+01:14:04,240 --> 01:14:05,241
+What's it going at right now?
+
+937
+01:14:12,350 --> 01:14:13,312
+Yeah, I'm at 6,000 up.
+
+938
+01:14:16,340 --> 01:14:17,487
+I think it just looks like that.
+
+939
+01:14:19,600 --> 01:14:20,481
+Yeah, it just looks like that.
+
+940
+01:14:30,990 --> 01:14:31,554
+This game is 3D.
+
+941
+01:14:33,650 --> 01:14:34,090
+Yeah, I know.
+
+942
+01:14:34,090 --> 01:14:34,590
+It's pretty good.
+
+943
+01:14:37,790 --> 01:14:38,449
+Thanks a lot, Jeremy.
+
+944
+01:14:38,470 --> 01:14:39,434
+Now I have boomer eyes.
+
+945
+01:14:43,090 --> 01:14:43,590
+You'll be alright.
+
+946
+01:14:44,270 --> 01:14:44,770
+Trust me.
+
+947
+01:14:48,930 --> 01:14:49,618
+Do you even trust me?
+
+948
+01:14:50,670 --> 01:14:52,534
+Does anybody in this chat actually trust me?
+
+949
+01:14:55,280 --> 01:14:55,780
+Do you trust me?
+
+950
+01:14:55,820 --> 01:15:06,992
+Alright, so if we were doing an experiment where I stood behind you and you had to close your eyes and put your hands across your chest and fall backwards and I catch you, do you think I would catch you?
+
+951
+01:15:13,900 --> 01:15:14,400
+You don't.
+
+952
+01:15:24,610 --> 01:15:25,717
+Well, I would, okay?
+
+953
+01:15:27,610 --> 01:15:28,110
+Think about it.
+
+954
+01:15:29,950 --> 01:15:30,956
+And then I would make a decision.
+
+955
+01:15:33,570 --> 01:15:34,271
+How do I get this to go down?
+
+956
+01:15:46,460 --> 01:15:47,944
+Oh, shit.
+
+957
+01:15:50,670 --> 01:15:52,354
+Chaos begets destruction.
+
+958
+01:15:58,390 --> 01:15:58,730
+Sure.
+
+959
+01:15:58,730 --> 01:16:06,608
+Did I get him?
+
+960
+01:16:07,270 --> 01:16:09,187
+Got him.
+
+961
+01:16:09,530 --> 01:16:10,010
+Got him too.
+
+962
+01:16:10,010 --> 01:16:11,624
+Alright, I gotta go up.
+
+963
+01:16:12,310 --> 01:16:13,228
+Do I have to jump around?
+
+964
+01:16:13,310 --> 01:16:15,073
+Nice dodge.
+
+965
+01:16:18,520 --> 01:16:19,619
+It's safer to fall forward.
+
+966
+01:16:19,680 --> 01:16:24,386
+Yeah, but that's not the... The whole point of the test is to see if you trust me that I will catch you if you fall backwards.
+
+967
+01:16:27,170 --> 01:16:28,689
+Would it actually be safer if you fell forward?
+
+968
+01:16:28,730 --> 01:16:29,529
+What if you didn't get caught?
+
+969
+01:16:29,570 --> 01:16:31,692
+You'd smash your fucking mouth on the ground.
+
+970
+01:16:40,000 --> 01:16:43,235
+It's either lose all your teeth or smash the back of your head.
+
+971
+01:16:44,180 --> 01:16:44,680
+What's worse?
+
+972
+01:16:50,820 --> 01:16:51,330
+Oh, please.
+
+973
+01:16:51,820 --> 01:16:54,016
+Come on.
+
+974
+01:16:54,560 --> 01:16:55,328
+What the fuck just hit me?
+
+975
+01:16:56,440 --> 01:16:56,940
+Oh, fuck.
+
+976
+01:16:56,940 --> 01:16:57,440
+I'm gonna die.
+
+977
+01:16:57,900 --> 01:16:58,756
+No, no, no, no, no, no, no, no.
+
+978
+01:16:58,980 --> 01:16:59,717
+No, not fall damage.
+
+979
+01:16:59,840 --> 01:17:00,340
+I'm fine.
+
+980
+01:17:02,140 --> 01:17:02,640
+I need health.
+
+981
+01:17:03,680 --> 01:17:04,503
+Oh, fuck you.
+
+982
+01:17:09,540 --> 01:17:10,782
+There's two of these motherfuckers.
+
+983
+01:17:16,450 --> 01:17:16,950
+Health.
+
+984
+01:17:17,830 --> 01:17:18,330
+Please.
+
+985
+01:17:20,070 --> 01:17:20,570
+Thank you.
+
+986
+01:17:20,870 --> 01:17:21,662
+I can't reach this.
+
+987
+01:17:22,150 --> 01:17:22,689
+Oh, please.
+
+988
+01:17:22,710 --> 01:17:23,210
+Yes, I can.
+
+989
+01:17:27,160 --> 01:17:31,997
+Alright, we're good.
+
+990
+01:17:32,880 --> 01:17:33,802
+For now.
+
+991
+01:17:38,110 --> 01:17:40,488
+Through, through, through, through, through.
+
+992
+01:17:40,790 --> 01:17:41,210
+You!
+
+993
+01:17:41,210 --> 01:17:43,513
+Bunch of dicks.
+
+994
+01:17:49,400 --> 01:17:51,794
+I bet you have a severe case of gamer neck right now.
+
+995
+01:17:52,800 --> 01:17:54,310
+No, I have to be aware of my gamer neck.
+
+996
+01:17:55,900 --> 01:17:56,426
+Oh boy.
+
+997
+01:17:57,640 --> 01:17:58,310
+What do I do here?
+
+998
+01:17:58,940 --> 01:17:59,519
+What do I do here?
+
+999
+01:17:59,540 --> 01:18:01,128
+Fuck.
+
+1000
+01:18:03,320 --> 01:18:03,640
+I'm dead.
+
+1001
+01:18:03,640 --> 01:18:03,890
+I'm dead.
+
+1002
+01:18:03,890 --> 01:18:04,070
+I'm dead.
+
+1003
+01:18:04,070 --> 01:18:05,150
+I'm dead.
+
+1004
+01:18:05,150 --> 01:18:05,610
+Oh no.
+
+1005
+01:18:05,610 --> 01:18:06,555
+When was the last time I saved?
+
+1006
+01:18:09,610 --> 01:18:10,110
+I don't know.
+
+1007
+01:18:11,790 --> 01:18:12,290
+I have no idea.
+
+1008
+01:18:14,090 --> 01:18:14,992
+It's been a while, I think.
+
+1009
+01:18:21,810 --> 01:18:22,315
+Not that long.
+
+1010
+01:18:23,710 --> 01:18:31,977
+You know, I really do have to be aware of my posture and stuff.
+
+1011
+01:18:35,580 --> 01:18:39,210
+Because the more strain I put on my ribcage, the worse this can get.
+
+1012
+01:18:39,270 --> 01:18:49,504
+I'm so scared of these guys, they don't have very much health.
+
+1013
+01:18:57,490 --> 01:19:13,950
+Save it here But I'll tell you it's been a real pain in the ass So hopefully over the next few weeks or a couple months or so start to figure out ways to alleviate it
+
+1014
+01:19:17,940 --> 01:19:24,138
+Because damn is it really irritating just having like a painful... all of your ribs just hurt every day.
+
+1015
+01:19:24,920 --> 01:19:25,471
+Like that sucks.
+
+1016
+01:19:25,920 --> 01:19:26,421
+That's not cool.
+
+1017
+01:19:42,330 --> 01:19:45,382
+Originally we thought it was something to do with my intestinal problems, but nope.
+
+1018
+01:19:47,590 --> 01:19:48,242
+Apparently not.
+
+1019
+01:19:48,670 --> 01:19:49,382
+Apparently not.
+
+1020
+01:19:49,870 --> 01:19:52,235
+Alright, easy.
+
+1021
+01:19:59,650 --> 01:20:00,375
+Okay.
+
+1022
+01:20:02,590 --> 01:20:08,729
+One more, one more.
+
+1023
+01:20:09,030 --> 01:20:10,733
+Where, where, where, where, where, where, where, where, where, where, where?
+
+1024
+01:20:19,350 --> 01:20:19,830
+Is that good?
+
+1025
+01:20:19,830 --> 01:20:21,359
+I think so.
+
+1026
+01:20:23,370 --> 01:20:24,074
+Alright, save it.
+
+1027
+01:20:26,930 --> 01:20:28,250
+Somebody fill me in on what he's talking about.
+
+1028
+01:20:28,270 --> 01:20:30,939
+Uh, alright, we'll go, we'll break it down a little bit here.
+
+1029
+01:20:31,140 --> 01:20:36,700
+Alright, so, like a year ago, I started to get this weird, like, back pain.
+
+1030
+01:20:36,740 --> 01:20:38,593
+It was on the right side of my back.
+
+1031
+01:20:39,540 --> 01:20:41,986
+And it was kind of flanking around the right side of my abdomen.
+
+1032
+01:20:43,890 --> 01:20:45,469
+Uh, what the fuck's wrong with you?
+
+1033
+01:20:45,530 --> 01:20:46,399
+So obviously he went to the doctor.
+
+1034
+01:20:47,570 --> 01:20:48,070
+Well, I don't know.
+
+1035
+01:20:48,750 --> 01:20:50,107
+And then my, like, stomach started to hurt.
+
+1036
+01:20:50,390 --> 01:20:52,587
+My, like, chest started to hurt, too.
+
+1037
+01:20:52,930 --> 01:20:53,479
+Like, my sternum.
+
+1038
+01:20:54,130 --> 01:21:00,510
+So my, like, whole abdomen and all wrapping around the right side of my back just fucking, just was hurting all the time.
+
+1039
+01:21:00,510 --> 01:21:01,459
+I couldn't do anything about it.
+
+1040
+01:21:01,600 --> 01:21:02,128
+I never turned off.
+
+1041
+01:21:02,980 --> 01:21:04,592
+It never got worse, and it never got better.
+
+1042
+01:21:05,560 --> 01:21:06,698
+So we did colonoscopy.
+
+1043
+01:21:06,840 --> 01:21:09,018
+Maybe it's something to do with your colitis.
+
+1044
+01:21:09,220 --> 01:21:12,736
+You have, like, you've had a irritable bowel disease for pretty much the last 12 years.
+
+1045
+01:21:13,660 --> 01:21:14,160
+Maybe it's that.
+
+1046
+01:21:14,540 --> 01:21:15,040
+Nope.
+
+1047
+01:21:15,120 --> 01:21:15,935
+That's doing just fine.
+
+1048
+01:21:16,200 --> 01:21:18,273
+Well, as fine as that can be doing, right?
+
+1049
+01:21:19,400 --> 01:21:20,290
+Alright, well, let's try this.
+
+1050
+01:21:20,290 --> 01:21:20,847
+Let's test with this.
+
+1051
+01:21:20,950 --> 01:21:21,468
+Test with that.
+
+1052
+01:21:21,530 --> 01:21:23,283
+Test, test, test, test, test, test, test, test, test, test.
+
+1053
+01:21:24,170 --> 01:21:27,770
+And then I had a... This is three days ago now.
+
+1054
+01:21:27,770 --> 01:21:32,239
+I had an upper endoscopy done, where they looked at my stomach and everything, and they said, you have a hernia.
+
+1055
+01:21:32,860 --> 01:21:33,453
+That's number one.
+
+1056
+01:21:33,800 --> 01:21:34,477
+That might be causing it.
+
+1057
+01:21:34,600 --> 01:21:37,139
+And then number two, I think you have this.
+
+1058
+01:21:37,220 --> 01:21:38,399
+I think it's your ribcage.
+
+1059
+01:21:38,480 --> 01:21:39,939
+I'm like, alright, you think it's my ribcage?
+
+1060
+01:21:40,040 --> 01:21:40,400
+You sure?
+
+1061
+01:21:40,400 --> 01:21:41,043
+Give me some evidence.
+
+1062
+01:21:42,510 --> 01:21:43,665
+And he said, I don't have any.
+
+1063
+01:21:44,010 --> 01:21:44,594
+I'm not a doctor.
+
+1064
+01:21:45,580 --> 01:21:46,666
+We're in my garage right now.
+
+1065
+01:21:48,940 --> 01:21:49,440
+And I went, oh.
+
+1066
+01:21:50,480 --> 01:21:51,210
+Right, right, right.
+
+1067
+01:21:51,960 --> 01:21:52,481
+You're Larry.
+
+1068
+01:22:08,470 --> 01:22:10,030
+The hernia is going to fuck you up pretty bad.
+
+1069
+01:22:10,050 --> 01:22:12,388
+Hopefully the rib fucks are a false alarm.
+
+1070
+01:22:12,610 --> 01:22:13,324
+Yeah, I know.
+
+1071
+01:22:13,650 --> 01:22:14,442
+It just sucks.
+
+1072
+01:22:14,930 --> 01:22:19,405
+Because if you have a high-end hernia, mine's apparently not that bad.
+
+1073
+01:22:20,930 --> 01:22:22,218
+But it doesn't go away.
+
+1074
+01:22:24,350 --> 01:22:28,528
+You just have to manage it and keep an eye on it and change your lifestyle a little bit.
+
+1075
+01:22:28,890 --> 01:22:29,816
+More healthy eating.
+
+1076
+01:22:30,360 --> 01:22:31,518
+Don't eat before bed.
+
+1077
+01:22:31,660 --> 01:22:33,358
+And you have to have surgery.
+
+1078
+01:22:33,600 --> 01:22:35,498
+You have to have laryngoscopic surgery.
+
+1079
+01:22:35,740 --> 01:22:36,295
+It's a damn thing.
+
+1080
+01:22:36,480 --> 01:22:37,021
+So it's annoying.
+
+1081
+01:22:40,230 --> 01:22:46,107
+But, apparently it's not that serious.
+
+1082
+01:22:47,230 --> 01:22:49,801
+It's just kind of annoying.
+
+1083
+01:22:51,770 --> 01:22:54,032
+That's pretty much it.
+
+1084
+01:23:03,040 --> 01:23:04,187
+I feel like the eye- no, they didn't.
+
+1085
+01:23:06,260 --> 01:23:07,935
+You had a hernia before and they were fucking painful?
+
+1086
+01:23:08,500 --> 01:23:09,248
+Yeah!
+
+1087
+01:23:10,400 --> 01:23:12,228
+It's just... How do I get that?
+
+1088
+01:23:15,040 --> 01:23:19,050
+But I'm not certain of a... I'm certain, obviously, they did an endoscopy.
+
+1089
+01:23:19,110 --> 01:23:19,724
+You have a hernia.
+
+1090
+01:23:19,970 --> 01:23:21,076
+It's like, that's clear as day.
+
+1091
+01:23:23,810 --> 01:23:25,662
+And the rib cage thing would make sense.
+
+1092
+01:23:26,970 --> 01:23:27,470
+It just would.
+
+1093
+01:23:27,530 --> 01:23:29,033
+It just would.
+
+1094
+01:23:32,340 --> 01:23:33,100
+So, whatever.
+
+1095
+01:23:33,100 --> 01:23:34,760
+I'm just gonna keep doing it.
+
+1096
+01:23:34,800 --> 01:23:35,100
+Whatever.
+
+1097
+01:23:35,100 --> 01:23:35,600
+Keep going.
+
+1098
+01:23:36,320 --> 01:23:36,820
+Figure it out.
+
+1099
+01:23:37,680 --> 01:23:38,100
+Manage it.
+
+1100
+01:23:38,100 --> 01:23:38,657
+What do I need to do?
+
+1101
+01:23:38,740 --> 01:23:39,297
+Let's do that.
+
+1102
+01:23:39,400 --> 01:23:39,720
+Fine.
+
+1103
+01:23:39,720 --> 01:23:40,220
+Alright.
+
+1104
+01:23:43,930 --> 01:23:45,238
+He ripped me out of the wood.
+
+1105
+01:23:47,230 --> 01:23:48,509
+They feel like it sometimes.
+
+1106
+01:23:48,590 --> 01:23:54,718
+Give me the key.
+
+1107
+01:24:08,540 --> 01:24:09,689
+They creak as you breathe.
+
+1108
+01:24:11,020 --> 01:24:17,237
+Like, if I lean back, and I put my fingers, like, on my sternum, and I, like, kind of lean back and pull a little, somebody's kind of following me.
+
+1109
+01:24:18,500 --> 01:24:19,603
+It's just like, oh!
+
+1110
+01:24:21,690 --> 01:24:32,769
+And I have said to random doctors before, you know, if I just, like, could pull, pick up my ribcage and, like, pull it apart by, like, 10%, I feel like my whole problem would go away.
+
+1111
+01:24:33,330 --> 01:24:34,578
+I've said that out loud before.
+
+1112
+01:24:36,650 --> 01:25:02,689
+so it I don't know maybe it's pressure and inflammation in the rib cage I don't know I'm not a doctor I have the key now silver key was back here it was down or was it I remember seeing it I remember looking at it the doctor goes well no no Jeremy that's not that's not a good idea
+
+1113
+01:25:14,510 --> 01:25:15,916
+Are you spawning, bro?
+
+1114
+01:25:19,350 --> 01:25:21,701
+I'd like to not use, but where are you?
+
+1115
+01:25:23,490 --> 01:25:24,391
+Who the fuck are you?
+
+1116
+01:25:36,180 --> 01:25:38,085
+That's what I wanted, just that.
+
+1117
+01:25:40,390 --> 01:25:43,132
+Ooh, it's so precise, but ooh, so got it.
+
+1118
+01:25:52,020 --> 01:25:56,098
+I remember initially, this is the, okay, a lot of you guys can probably relate to this, I'm sure.
+
+1119
+01:25:56,460 --> 01:25:57,789
+I'm sure most people can relate to this.
+
+1120
+01:25:59,380 --> 01:26:07,328
+But, when this all started, it's like, you know when you're like certain of something?
+
+1121
+01:26:09,810 --> 01:26:15,178
+And you're like, this has to, I thought I had lime to be completely upfront.
+
+1122
+01:26:16,520 --> 01:26:19,638
+Which is like, I read a, you know, test me for lime, you don't have lime.
+
+1123
+01:26:20,000 --> 01:26:21,387
+Fuck, well what is wrong with me then?
+
+1124
+01:26:24,020 --> 01:26:25,528
+I think I might have a bacterial infection.
+
+1125
+01:26:25,990 --> 01:26:26,430
+Check it.
+
+1126
+01:26:26,430 --> 01:26:26,930
+Nope, you don't.
+
+1127
+01:26:27,070 --> 01:26:27,570
+Fuck!
+
+1128
+01:26:29,230 --> 01:26:29,864
+What do you think I have?
+
+1129
+01:26:30,150 --> 01:26:30,968
+We can test for this, too.
+
+1130
+01:26:31,050 --> 01:26:34,448
+Maybe you have this inflammatory arthritis disease.
+
+1131
+01:26:34,730 --> 01:26:35,230
+Alright, do it.
+
+1132
+01:26:35,250 --> 01:26:35,660
+Please.
+
+1133
+01:26:35,660 --> 01:26:36,160
+Is this it?
+
+1134
+01:26:37,380 --> 01:26:39,433
+Nope.
+
+1135
+01:26:40,640 --> 01:26:42,162
+What the fuck is going on?
+
+1136
+01:26:57,620 --> 01:27:02,278
+Turns out my stomach is pushing up into my diaphragm in my hiatal esophageal area.
+
+1137
+01:27:02,920 --> 01:27:06,019
+That's problem number one.
+
+1138
+01:27:06,100 --> 01:27:06,859
+Unfortunately.
+
+1139
+01:27:06,880 --> 01:27:11,168
+Surgery is the only way to get rid of it, and mine's apparently not bad enough to have surgery on.
+
+1140
+01:27:11,950 --> 01:27:13,113
+So... Fuck!
+
+1141
+01:27:20,970 --> 01:27:21,509
+So now what?
+
+1142
+01:27:21,550 --> 01:27:22,713
+Now what do you do?
+
+1143
+01:27:26,040 --> 01:27:30,804
+You just have to, I don't know, you just have to keep doing whatever you're doing to try to figure out what the fuck is wrong with you.
+
+1144
+01:27:38,130 --> 01:27:38,630
+I need health.
+
+1145
+01:27:39,290 --> 01:27:40,491
+That's most important.
+
+1146
+01:27:48,640 --> 01:27:49,579
+The human body sucks.
+
+1147
+01:27:49,640 --> 01:27:52,324
+Yeah, one of you is gonna replace all of my, like, our parts.
+
+1148
+01:27:56,430 --> 01:27:57,978
+I want to go to a car mechanic.
+
+1149
+01:27:58,340 --> 01:27:59,787
+For me to get like a new rib cage.
+
+1150
+01:28:02,260 --> 01:28:03,374
+Just let me lie on my back.
+
+1151
+01:28:03,840 --> 01:28:06,535
+Put me on one of those things that lift you all the way up into the air.
+
+1152
+01:28:07,500 --> 01:28:08,261
+At the car mechanic.
+
+1153
+01:28:12,910 --> 01:28:13,904
+And just look under there.
+
+1154
+01:28:14,330 --> 01:28:15,249
+And open up my back.
+
+1155
+01:28:15,310 --> 01:28:17,622
+Because there will be a panel back there.
+
+1156
+01:28:19,170 --> 01:28:19,807
+Power me down.
+
+1157
+01:28:19,930 --> 01:28:21,373
+And then just start replacing stuff.
+
+1158
+01:28:29,450 --> 01:28:30,119
+What's gonna open here?
+
+1159
+01:28:30,990 --> 01:28:31,490
+That.
+
+1160
+01:28:34,570 --> 01:28:35,618
+We need a new engine.
+
+1161
+01:28:37,250 --> 01:28:40,973
+Imagine if we ran- imagine if we ran on gasoline, you'd just chug gasoline.
+
+1162
+01:28:51,960 --> 01:28:56,083
+You went- you went to the tank instead of your car, you just like put your mouth on the nozzle and just like
+
+1163
+01:29:04,550 --> 01:29:05,447
+We've run on food.
+
+1164
+01:29:05,610 --> 01:29:13,260
+Yeah, but I mean if you had like an engine in your body... You could pull your cord like five times to like start again.
+
+1165
+01:29:21,800 --> 01:29:23,508
+How loud would the world be?
+
+1166
+01:29:25,960 --> 01:29:27,842
+I'm talking like... It would be horrible.
+
+1167
+01:29:36,910 --> 01:29:41,010
+That's all you'd be- it'd be like a swarm of bees everywhere, in every single neighborhood, in every single spot.
+
+1168
+01:29:41,030 --> 01:29:43,477
+I need a gold key for this.
+
+1169
+01:29:47,890 --> 01:29:48,933
+Everything would stink.
+
+1170
+01:29:51,860 --> 01:29:52,360
+Yeah, it would.
+
+1171
+01:29:52,540 --> 01:29:55,710
+Everything would be- it would smell like gasoline everywhere.
+
+1172
+01:29:58,800 --> 01:30:01,639
+You'd have to wa- yeah, you mute on your ear- yeah, you- no, not mute on your ears.
+
+1173
+01:30:01,860 --> 01:30:02,847
+Your ears are still your ears.
+
+1174
+01:30:03,350 --> 01:30:04,151
+You just run on gas.
+
+1175
+01:30:15,970 --> 01:30:17,639
+You wouldn't be able to ever have a phone call.
+
+1176
+01:30:19,690 --> 01:30:26,756
+But we wouldn't even need phone calls, because at that point you'd just be communicating through your... brain... I don't know, like, whatever Facebook is in a hundred years.
+
+1177
+01:30:31,440 --> 01:30:31,940
+Nothing else?
+
+1178
+01:30:32,680 --> 01:30:33,180
+This is key.
+
+1179
+01:30:38,120 --> 01:30:41,208
+Gold key, gold key, gold key.
+
+1180
+01:30:46,140 --> 01:30:46,640
+I don't know.
+
+1181
+01:30:46,960 --> 01:30:47,460
+Up there?
+
+1182
+01:30:48,140 --> 01:30:48,640
+Found it.
+
+1183
+01:30:53,090 --> 01:30:53,788
+How do I get up there?
+
+1184
+01:30:53,870 --> 01:30:56,750
+How do I get up there?
+
+1185
+01:30:56,810 --> 01:30:57,449
+How do I get up there?
+
+1186
+01:30:57,470 --> 01:30:58,013
+How do I get up here?
+
+1187
+01:31:01,410 --> 01:31:01,730
+Shit.
+
+1188
+01:31:01,730 --> 01:31:02,251
+How do I get up there?
+
+1189
+01:31:08,540 --> 01:31:09,864
+There's a little bridge over here?
+
+1190
+01:31:14,560 --> 01:31:15,690
+Oh, come on, I heard you.
+
+1191
+01:31:16,900 --> 01:31:26,410
+Is somebody invisible?
+
+1192
+01:31:26,530 --> 01:31:27,030
+No.
+
+1193
+01:31:30,850 --> 01:31:31,759
+Alright, get me up here.
+
+1194
+01:31:32,770 --> 01:31:35,976
+Speaking of hearing things, uh, I...
+
+1195
+01:31:38,140 --> 01:31:39,485
+I think I just heard Otto bark.
+
+1196
+01:31:40,650 --> 01:31:43,666
+He might need to... I might need to take care of him.
+
+1197
+01:31:44,490 --> 01:31:45,603
+I need to let him out or something.
+
+1198
+01:31:46,190 --> 01:31:47,149
+Can I actually rob him?
+
+1199
+01:31:47,210 --> 01:31:47,650
+No, no, no.
+
+1200
+01:31:47,650 --> 01:31:49,134
+Wait, wait, wait, wait, wait.
+
+1201
+01:31:51,360 --> 01:31:52,178
+He's over there.
+
+1202
+01:31:52,280 --> 01:31:53,123
+I'm gonna cross this way.
+
+1203
+01:31:57,660 --> 01:31:58,803
+This was the actual way.
+
+1204
+01:32:01,830 --> 01:32:08,015
+Mm-hmm, mm-hmm, mm-hmm, mm-hmm, mm-hmm.
+
+1205
+01:32:13,740 --> 01:32:14,638
+Yeah, I found it.
+
+1206
+01:32:14,720 --> 01:32:15,220
+Alright, cool.
+
+1207
+01:32:15,300 --> 01:32:15,800
+What's this?
+
+1208
+01:32:17,880 --> 01:32:18,599
+Purple mana?
+
+1209
+01:32:18,640 --> 01:32:19,605
+Do I even have anything purple?
+
+1210
+01:32:22,340 --> 01:32:23,365
+I don't think I have anything purple.
+
+1211
+01:32:26,260 --> 01:32:26,824
+Oh, shit.
+
+1212
+01:32:28,860 --> 01:32:33,370
+Oops.
+
+1213
+01:32:38,020 --> 01:32:39,659
+Utilize, utilize, utilize, utilize.
+
+1214
+01:32:39,720 --> 01:32:44,185
+Whoa, I'm going so fast.
+
+1215
+01:32:48,650 --> 01:32:50,765
+Why do these games have a tip wiggle when you move left and right?
+
+1216
+01:32:51,390 --> 01:32:51,890
+Realism.
+
+1217
+01:32:54,850 --> 01:32:55,475
+Let's get that key.
+
+1218
+01:32:57,310 --> 01:32:57,872
+Which is this way.
+
+1219
+01:33:00,760 --> 01:33:01,260
+I almost fell off.
+
+1220
+01:33:04,410 --> 01:33:05,586
+Easy, easy, easy.
+
+1221
+01:33:05,850 --> 01:33:06,350
+Ayy!
+
+1222
+01:33:07,190 --> 01:33:09,093
+Well, I guess we're going down.
+
+1223
+01:33:13,860 --> 01:33:14,360
+Save it here.
+
+1224
+01:33:17,740 --> 01:33:18,421
+Oh, shit!
+
+1225
+01:33:24,870 --> 01:33:26,055
+Our reality is the truth.
+
+1226
+01:33:29,310 --> 01:33:29,918
+Whatever you say.
+
+1227
+01:33:30,850 --> 01:33:31,441
+Show auto.
+
+1228
+01:33:31,890 --> 01:33:32,572
+Show auto.
+
+1229
+01:33:35,340 --> 01:33:36,204
+Our truth is all.
+
+1230
+01:33:39,700 --> 01:33:40,200
+Jesus.
+
+1231
+01:33:45,630 --> 01:33:46,374
+Three swings.
+
+1232
+01:33:49,610 --> 01:33:50,247
+Free Otto.
+
+1233
+01:33:50,370 --> 01:33:52,800
+Otto's just hanging out downstairs.
+
+1234
+01:33:55,310 --> 01:33:56,270
+Alright, alright, alright.
+
+1235
+01:33:56,290 --> 01:33:57,010
+Let me go free Otto.
+
+1236
+01:33:57,010 --> 01:33:57,954
+I'm gonna see what he wants.
+
+1237
+01:34:01,310 --> 01:34:02,149
+I will be right back.
+
+1238
+01:34:02,190 --> 01:34:03,985
+Give me two seconds.
+
+1239
+01:34:04,590 --> 01:34:05,225
+I'm gonna introduce you.
+
+1240
+01:34:05,430 --> 01:34:08,274
+You know, go get yourself a snack.
+
+1241
+01:36:32,070 --> 01:36:46,609
+okay and he was saying feed me I said okay it's time for him to eat pretty much anyway so feed Otto yeah he's nice and fed okay where the hell was I going
+
+1242
+01:37:04,900 --> 01:37:06,583
+Did I get a key?
+
+1243
+01:37:15,120 --> 01:37:19,354
+I did.
+
+1244
+01:37:21,200 --> 01:37:21,929
+What did you feed him?
+
+1245
+01:37:22,860 --> 01:37:23,360
+He's dog food.
+
+1246
+01:37:23,520 --> 01:37:26,887
+Dog food.
+
+1247
+01:37:33,700 --> 01:37:34,200
+Ouch.
+
+1248
+01:37:34,320 --> 01:37:34,840
+Alright, hold on.
+
+1249
+01:37:34,840 --> 01:37:36,149
+Do I have a thing?
+
+1250
+01:37:37,640 --> 01:37:38,140
+Shit.
+
+1251
+01:37:40,020 --> 01:37:40,685
+I eat that.
+
+1252
+01:37:42,460 --> 01:37:43,136
+Ooh, dog food.
+
+1253
+01:37:43,280 --> 01:37:43,640
+Good.
+
+1254
+01:37:43,640 --> 01:37:44,658
+That's what I had today, too.
+
+1255
+01:37:44,760 --> 01:37:48,135
+What the fuck?
+
+1256
+01:37:49,180 --> 01:37:49,680
+Why?
+
+1257
+01:37:55,100 --> 01:37:56,134
+All has its place.
+
+1258
+01:37:56,540 --> 01:37:59,265
+I need to... I gotta change... I gotta change weapons.
+
+1259
+01:38:07,220 --> 01:38:08,638
+Oh, what kind of dog food did you give him?
+
+1260
+01:38:08,760 --> 01:38:09,626
+That's my favorite.
+
+1261
+01:38:11,560 --> 01:38:12,270
+Don't die.
+
+1262
+01:38:13,000 --> 01:38:13,722
+Don't!
+
+1263
+01:38:16,970 --> 01:38:17,190
+No.
+
+1264
+01:38:17,190 --> 01:38:17,690
+Yes.
+
+1265
+01:38:18,150 --> 01:38:32,749
+Do you guys want to know what Otto's dog food is?
+
+1266
+01:38:39,390 --> 01:38:40,909
+Okay.
+
+1267
+01:38:40,990 --> 01:38:44,205
+I didn't know this is some big thing we needed to know.
+
+1268
+01:38:45,290 --> 01:38:52,016
+Otto eats blue buffalo, the chicken, and brown rice formula.
+
+1269
+01:38:56,580 --> 01:38:57,461
+That's his favorite.
+
+1270
+01:39:06,410 --> 01:39:08,113
+I think this is gonna be something that comes out of this door.
+
+1271
+01:39:12,400 --> 01:39:13,716
+Wait, is it chicken and rice?
+
+1272
+01:39:14,080 --> 01:39:14,732
+No, wait, no, it's not.
+
+1273
+01:39:15,200 --> 01:39:15,400
+Is it?
+
+1274
+01:39:15,400 --> 01:39:17,189
+Maybe it's sweet potato.
+
+1275
+01:39:19,240 --> 01:39:20,225
+It's the blue bag.
+
+1276
+01:39:23,300 --> 01:39:23,800
+What do I do?
+
+1277
+01:39:24,390 --> 01:39:25,857
+I'm going to use my super move.
+
+1278
+01:39:28,450 --> 01:39:28,750
+Where is it?
+
+1279
+01:39:28,750 --> 01:39:30,004
+What number is it?
+
+1280
+01:39:30,530 --> 01:39:31,030
+Five?
+
+1281
+01:39:31,230 --> 01:39:31,730
+Yeah, it's five.
+
+1282
+01:39:31,750 --> 01:39:32,250
+Okay.
+
+1283
+01:39:32,810 --> 01:39:33,873
+Fifty of these fucking things.
+
+1284
+01:39:36,240 --> 01:39:36,757
+Chicken and rice.
+
+1285
+01:39:36,840 --> 01:39:37,792
+Okay, yeah, I got it right.
+
+1286
+01:39:38,420 --> 01:39:38,938
+So, up there.
+
+1287
+01:39:39,000 --> 01:39:41,250
+I guess I'm going up there.
+
+1288
+01:39:43,420 --> 01:39:44,970
+Doesn't even know it's dog's favorite food.
+
+1289
+01:39:46,480 --> 01:39:46,980
+I do.
+
+1290
+01:39:48,470 --> 01:39:48,770
+I do.
+
+1291
+01:39:48,770 --> 01:39:52,027
+Alright, how do we get over- Is this button I gotta press somewhere?
+
+1292
+01:39:52,570 --> 01:39:53,599
+I saw it, where was it?
+
+1293
+01:39:54,890 --> 01:39:55,390
+Shit.
+
+1294
+01:39:57,150 --> 01:39:58,920
+Oh, I gotta step on one of those buttons.
+
+1295
+01:40:00,690 --> 01:40:01,190
+Dammit.
+
+1296
+01:40:01,450 --> 01:40:02,165
+I saw it too.
+
+1297
+01:40:02,430 --> 01:40:03,588
+I know where I saw it.
+
+1298
+01:40:03,750 --> 01:40:04,272
+Where was it?
+
+1299
+01:40:09,390 --> 01:40:10,315
+It was one of these buttons.
+
+1300
+01:40:13,170 --> 01:40:13,670
+Shit.
+
+1301
+01:40:24,120 --> 01:40:24,620
+There it is.
+
+1302
+01:40:27,530 --> 01:40:28,374
+All has its place.
+
+1303
+01:40:31,710 --> 01:40:33,164
+Pressed the blue button.
+
+1304
+01:40:33,770 --> 01:40:34,552
+Blue button low.
+
+1305
+01:40:43,590 --> 01:40:44,090
+Bullshit.
+
+1306
+01:40:50,040 --> 01:40:50,579
+Button low.
+
+1307
+01:40:50,620 --> 01:40:51,176
+I'm so sorry.
+
+1308
+01:40:51,320 --> 01:40:52,119
+Zero secrets.
+
+1309
+01:40:52,160 --> 01:40:54,200
+I might as well fucking just never stream again.
+
+1310
+01:40:54,240 --> 01:40:58,410
+Thank god you stopped playing the hand game.
+
+1311
+01:40:58,450 --> 01:40:59,769
+That was a long time ago.
+
+1312
+01:40:59,830 --> 01:41:02,792
+That was at least like an hour and 40 minutes ago.
+
+1313
+01:41:12,380 --> 01:41:13,486
+Hand simulator.
+
+1314
+01:41:16,320 --> 01:41:18,734
+But remember, this is an extra stream this week.
+
+1315
+01:41:19,660 --> 01:41:20,220
+This doesn't count.
+
+1316
+01:41:20,220 --> 01:41:21,263
+This is not an actual stream.
+
+1317
+01:41:23,790 --> 01:41:24,591
+This is a fake stream.
+
+1318
+01:41:36,540 --> 01:41:37,342
+Because tomorrow...
+
+1319
+01:41:39,750 --> 01:41:42,159
+Joel and I are gonna play Halo Reach.
+
+1320
+01:41:45,390 --> 01:41:59,649
+And after that, it's gonna be another co-op experience.
+
+1321
+01:42:00,860 --> 01:42:01,928
+This is like the week of co-op.
+
+1322
+01:42:03,680 --> 01:42:05,651
+And hand simula- I had to- look.
+
+1323
+01:42:07,200 --> 01:42:12,569
+I know a lot of people are gonna say, dude, what the fuck, I had Simulator, but I had to play that once.
+
+1324
+01:42:13,130 --> 01:42:13,590
+I had to.
+
+1325
+01:42:13,590 --> 01:42:18,144
+Do you know how long I've had Hand Simulator 4 in my Steam inventory?
+
+1326
+01:42:20,010 --> 01:42:20,390
+Since 2016.
+
+1327
+01:42:20,390 --> 01:42:27,036
+I had to play it, and I'm not playing that by myself.
+
+1328
+01:42:32,400 --> 01:42:33,364
+You didn't have to at all.
+
+1329
+01:42:37,780 --> 01:42:38,898
+Nobody forced you to play it.
+
+1330
+01:42:39,020 --> 01:42:39,520
+I did.
+
+1331
+01:42:41,100 --> 01:42:43,320
+I forced myself to play it once.
+
+1332
+01:42:43,340 --> 01:42:44,859
+Because I needed to know.
+
+1333
+01:42:44,980 --> 01:42:48,816
+There's so much talk about how fucking fun it is and how funny and cool it is.
+
+1334
+01:42:49,820 --> 01:42:50,470
+I had to try it.
+
+1335
+01:42:51,160 --> 01:42:52,454
+And there was my one opportunity.
+
+1336
+01:42:53,040 --> 01:42:57,407
+The secret stream that's not a stream is the perfect opportunity for that.
+
+1337
+01:42:59,730 --> 01:43:01,693
+You think I'm going to use a real stream for that game?
+
+1338
+01:43:15,160 --> 01:43:15,380
+Let's go.
+
+1339
+01:43:15,380 --> 01:43:15,958
+Come on, come on, come on.
+
+1340
+01:43:16,020 --> 01:43:16,920
+More, more, more, more, more.
+
+1341
+01:43:16,940 --> 01:43:17,320
+Where are they?
+
+1342
+01:43:17,320 --> 01:43:27,517
+There's another full one here.
+
+1343
+01:43:29,300 --> 01:43:30,256
+What's the other co-op game?
+
+1344
+01:43:30,500 --> 01:43:34,619
+Uh, we're gonna try to play the game called Tools Up.
+
+1345
+01:43:34,940 --> 01:43:35,645
+Just came out today.
+
+1346
+01:43:37,540 --> 01:43:41,206
+It's local only, but we're gonna try to use that Steam Remote Play thing?
+
+1347
+01:43:49,720 --> 01:43:52,770
+We're going to test and see if that thing works.
+
+1348
+01:43:52,790 --> 01:43:56,117
+That's the plan.
+
+1349
+01:44:01,670 --> 01:44:03,581
+Okay, give me the thing.
+
+1350
+01:44:05,030 --> 01:44:07,216
+I want to use... Let's try this.
+
+1351
+01:44:11,770 --> 01:44:15,898
+Okay, that's pretty cool, but I feel like I'm wasting it.
+
+1352
+01:44:21,510 --> 01:44:24,469
+Anybody have any experience with the Steam remote play?
+
+1353
+01:44:24,550 --> 01:44:25,134
+Does it actually work?
+
+1354
+01:44:27,690 --> 01:44:28,827
+It works, but it could be a little weird.
+
+1355
+01:44:28,990 --> 01:44:29,497
+Oh, okay.
+
+1356
+01:44:30,390 --> 01:44:30,890
+How so?
+
+1357
+01:44:32,460 --> 01:44:32,960
+It's alright.
+
+1358
+01:44:37,010 --> 01:44:38,119
+Or would you get horrendous ping?
+
+1359
+01:44:39,410 --> 01:44:45,627
+Um, I don't think so, because it's gonna be me, Star, and then probably Talos.
+
+1360
+01:44:46,750 --> 01:44:49,519
+And Talos and I have the same deck.
+
+1361
+01:44:49,860 --> 01:44:52,462
+So I don't think it'll be an issue.
+
+1362
+01:45:04,410 --> 01:45:05,582
+A game called Tools Up.
+
+1363
+01:45:06,390 --> 01:45:08,724
+Okay, it's like Star was telling me earlier.
+
+1364
+01:45:09,610 --> 01:45:12,350
+And this is, I don't know, he's a salty bastard, isn't he?
+
+1365
+01:45:12,390 --> 01:45:14,124
+Look at how salty this is.
+
+1366
+01:45:14,910 --> 01:45:18,418
+He said it reminds him of Viscifer Cleanup Detail, but an actual video game.
+
+1367
+01:45:19,220 --> 01:45:20,629
+And I was like, God, that's salty.
+
+1368
+01:45:22,320 --> 01:45:22,820
+It's true.
+
+1369
+01:45:28,520 --> 01:45:30,043
+But that's not even, that's salty.
+
+1370
+01:45:34,350 --> 01:45:38,665
+I don't think I've ever met anybody that hated visceral cleanup detail.
+
+1371
+01:45:40,290 --> 01:45:40,988
+You know what I'm saying?
+
+1372
+01:45:41,050 --> 01:45:42,143
+Like, he hated it.
+
+1373
+01:45:42,710 --> 01:45:43,941
+He didn't like it.
+
+1374
+01:45:45,030 --> 01:45:45,975
+Is that even possible?
+
+1375
+01:45:46,960 --> 01:45:50,252
+Is it possible to not like visceral cleanup detail?
+
+1376
+01:45:52,320 --> 01:45:54,430
+I feel like that's saying Super Mario sucks.
+
+1377
+01:45:56,720 --> 01:45:58,560
+It's like, you can't, that's not true.
+
+1378
+01:45:58,560 --> 01:45:59,482
+Super Mario is cool.
+
+1379
+01:46:03,910 --> 01:46:09,339
+Like, you would never find yourself saying, I hope Super Mario gets hit by a bus.
+
+1380
+01:46:10,040 --> 01:46:11,676
+You would never find yourself saying that.
+
+1381
+01:46:12,100 --> 01:46:12,600
+Would you?
+
+1382
+01:46:18,210 --> 01:46:22,119
+What is this?
+
+1383
+01:46:26,650 --> 01:46:27,315
+Holy shit.
+
+1384
+01:46:29,390 --> 01:46:30,812
+It kills everything instantly on the screen?
+
+1385
+01:46:43,070 --> 01:46:44,589
+I love Viscera Cleanup Detail.
+
+1386
+01:46:44,630 --> 01:46:45,732
+It's like the best game.
+
+1387
+01:46:55,710 --> 01:46:56,291
+Oh shit.
+
+1388
+01:47:00,920 --> 01:47:01,260
+You know what?
+
+1389
+01:47:01,260 --> 01:47:03,253
+I wish every game was Viscera Cleanup Detail.
+
+1390
+01:47:04,380 --> 01:47:06,345
+In fact, I should just play Viscera Cleanup Detail.
+
+1391
+01:47:08,410 --> 01:47:11,954
+Like, the next week or something, because I like it so much.
+
+1392
+01:47:17,700 --> 01:47:18,335
+Why aren't I?
+
+1393
+01:47:18,540 --> 01:47:19,040
+I don't know.
+
+1394
+01:47:22,460 --> 01:47:24,300
+Because I played Hand Simulator instead.
+
+1395
+01:47:24,340 --> 01:47:30,507
+What do you mean, right now?
+
+1396
+01:47:32,610 --> 01:47:33,608
+No, not yet.
+
+1397
+01:47:33,710 --> 01:47:35,596
+Hold on, I'm playing a medieval!
+
+1398
+01:47:40,110 --> 01:47:43,810
+No, I can't play that right now, because I'll get stuck for like seven more hours.
+
+1399
+01:47:43,890 --> 01:47:49,149
+Do it now.
+
+1400
+01:47:49,410 --> 01:47:49,690
+What?
+
+1401
+01:47:49,690 --> 01:47:51,513
+Hold on, relax.
+
+1402
+01:48:03,370 --> 01:48:04,481
+I want to fight another boss.
+
+1403
+01:48:05,470 --> 01:48:06,594
+Oh man, guys.
+
+1404
+01:48:11,410 --> 01:48:16,117
+Okay, did I just show you all the Christmas presents in the closet?
+
+1405
+01:48:17,960 --> 01:48:21,372
+Like, I said, oh, hey, hey, hey, little Johnny, come here for a second.
+
+1406
+01:48:23,420 --> 01:48:28,115
+See, this is where your mom and dad and I, we keep your presents here.
+
+1407
+01:48:29,580 --> 01:48:30,695
+Oh, yeah.
+
+1408
+01:48:31,080 --> 01:48:31,580
+Oh, but look!
+
+1409
+01:48:31,920 --> 01:48:32,716
+And then close it real quick.
+
+1410
+01:48:32,940 --> 01:48:34,777
+So that might have been like a PS4 in there.
+
+1411
+01:48:35,140 --> 01:48:37,540
+That might have been like a SpongeBob character.
+
+1412
+01:48:37,580 --> 01:48:38,917
+You might have glimpsed it, and then I close it.
+
+1413
+01:48:39,140 --> 01:48:40,667
+And I say, no, you can't go in there.
+
+1414
+01:48:43,400 --> 01:48:44,003
+Did I just do that?
+
+1415
+01:48:46,880 --> 01:48:47,467
+PS4 in 2019?
+
+1416
+01:48:48,520 --> 01:48:49,290
+Yeah, what a deal.
+
+1417
+01:48:50,060 --> 01:48:50,360
+It's like $116.
+
+1418
+01:48:50,360 --> 01:48:50,997
+I don't know.
+
+1419
+01:48:51,120 --> 01:48:52,420
+How much is a PS4 now?
+
+1420
+01:48:52,420 --> 01:48:53,380
+How much is a PS4 right now?
+
+1421
+01:48:53,400 --> 01:48:56,424
+Like $112?
+
+1422
+01:49:14,020 --> 01:49:16,413
+Had to.
+
+1423
+01:49:17,760 --> 01:49:18,497
+Pull or riot.
+
+1424
+01:49:18,640 --> 01:49:19,406
+Pull or riot.
+
+1425
+01:49:21,400 --> 01:49:25,787
+Guys, are we actually going to do the coveted three games in one stream?
+
+1426
+01:49:27,550 --> 01:49:28,152
+Is that going to happen?
+
+1427
+01:49:32,650 --> 01:49:33,752
+Just let me get to another boss.
+
+1428
+01:49:44,450 --> 01:49:45,716
+Yeah, I'm gonna fight the boss.
+
+1429
+01:49:48,850 --> 01:49:50,080
+Viscera Cleanup Detail.
+
+1430
+01:49:51,290 --> 01:49:53,678
+Am I really gonna switch to Viscera Cleanup Detail?
+
+1431
+01:49:57,170 --> 01:50:00,760
+It is a PS4, because you guys have already played the PS4.
+
+1432
+01:50:04,570 --> 01:50:05,997
+Somebody said LUL PS4 in 2019.
+
+1433
+01:50:06,660 --> 01:50:08,560
+I'm gonna play Viscera Cleanup Detail.
+
+1434
+01:50:08,560 --> 01:50:10,346
+That game came out like six years ago.
+
+1435
+01:50:11,430 --> 01:50:12,526
+So you are playing the PS4.
+
+1436
+01:50:12,830 --> 01:50:14,275
+You are getting the PS4 for Christmas.
+
+1437
+01:50:18,870 --> 01:50:19,591
+Oh no, another one of these.
+
+1438
+01:50:27,720 --> 01:50:28,389
+Didn't I already do that?
+
+1439
+01:50:29,260 --> 01:50:30,224
+I'm so confused right now.
+
+1440
+01:50:31,810 --> 01:50:32,310
+What happened?
+
+1441
+01:50:32,310 --> 01:50:32,670
+Where am I?
+
+1442
+01:50:32,670 --> 01:50:33,718
+Do I have the gold key?
+
+1443
+01:50:35,430 --> 01:50:36,349
+I have the gold key, right?
+
+1444
+01:50:36,410 --> 01:50:38,940
+I have no idea.
+
+1445
+01:50:41,610 --> 01:50:44,519
+Not playing Viscera is like chokeslamming us off of Hell in a Cell.
+
+1446
+01:50:44,980 --> 01:50:54,440
+What the fuck are you talking about?
+
+1447
+01:50:54,460 --> 01:50:55,232
+I need to focus.
+
+1448
+01:50:55,720 --> 01:50:56,785
+It was up here, right, okay.
+
+1449
+01:51:00,180 --> 01:51:01,692
+I will tell you though, I have...
+
+1450
+01:51:02,760 --> 01:51:05,150
+I have something coming that I'm gonna use.
+
+1451
+01:51:05,210 --> 01:51:07,089
+It might not be tomorrow or the next day.
+
+1452
+01:51:07,190 --> 01:51:07,690
+Maybe.
+
+1453
+01:51:08,290 --> 01:51:12,283
+I have a device that I cannot wait to play with on stream.
+
+1454
+01:51:14,470 --> 01:51:15,259
+It'll be here soon.
+
+1455
+01:51:15,380 --> 01:51:19,756
+I don't know exactly when you're gonna see it, but you'll see it as a device.
+
+1456
+01:51:21,020 --> 01:51:23,554
+And it is the coolest fucking device I think I've ever seen.
+
+1457
+01:51:24,720 --> 01:51:25,225
+If it works.
+
+1458
+01:51:25,670 --> 01:51:26,732
+I don't know if it's gonna work or not.
+
+1459
+01:51:36,890 --> 01:51:38,597
+Stone unhewn has no purpose.
+
+1460
+01:51:41,650 --> 01:51:43,593
+It's a mop.
+
+1461
+01:51:52,830 --> 01:51:53,474
+It's a mop.
+
+1462
+01:51:56,210 --> 01:51:58,819
+Jeez, you say the word device, and all of a sudden...
+
+1463
+01:52:01,730 --> 01:52:03,747
+I gotta get the bread and butter out here.
+
+1464
+01:52:04,110 --> 01:52:04,450
+No.
+
+1465
+01:52:04,450 --> 01:52:04,950
+Where is it?
+
+1466
+01:52:05,030 --> 01:52:05,530
+No.
+
+1467
+01:52:05,590 --> 01:52:06,090
+Actually, no.
+
+1468
+01:52:07,090 --> 01:52:13,935
+Actually, this... Yeah.
+
+1469
+01:52:20,940 --> 01:52:22,916
+I'm not even gonna... I'm gonna... It's gonna be a surprise.
+
+1470
+01:52:23,340 --> 01:52:24,118
+It's gonna appear.
+
+1471
+01:52:24,200 --> 01:52:25,492
+By the way, it's gonna be on cam.
+
+1472
+01:52:26,380 --> 01:52:26,880
+So...
+
+1473
+01:52:31,800 --> 01:52:32,300
+Boss!
+
+1474
+01:52:32,740 --> 01:52:33,240
+No.
+
+1475
+01:52:35,670 --> 01:52:36,769
+Shit, I'm taking a lot of damage.
+
+1476
+01:52:36,830 --> 01:52:37,110
+Back up.
+
+1477
+01:52:37,110 --> 01:52:42,074
+Do you have the remote control thing from Adam Sandler?
+
+1478
+01:52:48,680 --> 01:52:51,769
+No, I don't have the remote control thing from Adam Sandler.
+
+1479
+01:52:55,480 --> 01:53:00,514
+Everybody talks a lot of shit about Adam Sandler, and I know at least a thousand of you liked that movie.
+
+1480
+01:53:02,800 --> 01:53:06,464
+You were about to say, and then you squished your face and you got wicked red.
+
+1481
+01:53:12,890 --> 01:53:13,489
+Two more to go.
+
+1482
+01:53:13,510 --> 01:53:16,555
+I probably shouldn't be doing this.
+
+1483
+01:53:25,050 --> 01:53:25,550
+Perfection.
+
+1484
+01:53:27,010 --> 01:53:28,650
+You've never seen an Adam Sandler movie?
+
+1485
+01:53:28,690 --> 01:53:29,392
+How is that possible?
+
+1486
+01:53:33,340 --> 01:53:34,114
+He's made like 60.
+
+1487
+01:53:34,420 --> 01:53:38,014
+You've never accidentally just stumbled upon one just on TV one day?
+
+1488
+01:53:39,400 --> 01:53:46,580
+What did that do?
+
+1489
+01:53:46,620 --> 01:53:51,968
+What do you mean TV?
+
+1490
+01:53:53,510 --> 01:53:54,845
+Oh my goodness, this is bad.
+
+1491
+01:53:55,350 --> 01:53:57,614
+I might just... No fall damage, good.
+
+1492
+01:54:05,450 --> 01:54:07,750
+Oh, not good, not good, not good, not good, not good.
+
+1493
+01:54:07,790 --> 01:54:10,480
+He's gonna die for the second time only tonight in this game.
+
+1494
+01:54:10,540 --> 01:54:13,489
+Not everybody has a TV.
+
+1495
+01:54:17,020 --> 01:54:19,242
+Did you have a TV before?
+
+1496
+01:54:26,250 --> 01:54:26,750
+You coming down?
+
+1497
+01:54:26,810 --> 01:54:27,310
+Let's go.
+
+1498
+01:54:31,730 --> 01:54:32,230
+Come down.
+
+1499
+01:54:41,310 --> 01:54:42,979
+Did I just hit one person with that?
+
+1500
+01:54:45,170 --> 01:54:45,707
+Wait a minute.
+
+1501
+01:54:45,810 --> 01:54:46,310
+Wait a minute.
+
+1502
+01:54:46,450 --> 01:54:47,732
+How is that possum?
+
+1503
+01:55:04,650 --> 01:55:05,192
+Come on, chain it.
+
+1504
+01:55:09,350 --> 01:55:10,438
+I'm dead.
+
+1505
+01:55:12,230 --> 01:55:12,908
+Nah, just kill me.
+
+1506
+01:55:12,990 --> 01:55:14,191
+I've wasted too much health points.
+
+1507
+01:55:22,400 --> 01:55:23,753
+Give me the thing that I like to use.
+
+1508
+01:55:24,420 --> 01:55:24,920
+No.
+
+1509
+01:55:25,320 --> 01:55:25,820
+No.
+
+1510
+01:55:26,660 --> 01:55:27,160
+No.
+
+1511
+01:55:28,080 --> 01:55:28,580
+This.
+
+1512
+01:55:31,180 --> 01:55:32,304
+If you don't get hit, you don't die.
+
+1513
+01:55:36,420 --> 01:55:37,402
+What kind of concept is that?
+
+1514
+01:55:42,730 --> 01:55:43,989
+The dev said you stink.
+
+1515
+01:55:44,030 --> 01:55:53,739
+I have to drop you.
+
+1516
+01:55:54,280 --> 01:55:54,780
+Drop!
+
+1517
+01:55:57,380 --> 01:55:57,880
+Wait.
+
+1518
+01:55:59,440 --> 01:55:59,940
+This health.
+
+1519
+01:56:01,060 --> 01:56:05,489
+Alright.
+
+1520
+01:56:05,810 --> 01:56:06,310
+Drop!
+
+1521
+01:56:13,070 --> 01:56:16,153
+One at a time.
+
+1522
+01:56:24,720 --> 01:56:25,542
+No, no, no.
+
+1523
+01:56:32,120 --> 01:56:33,756
+Fucking one HP, man!
+
+1524
+01:56:34,180 --> 01:56:34,680
+One!
+
+1525
+01:56:43,210 --> 01:56:44,051
+Alright, where's those heals?
+
+1526
+01:56:50,320 --> 01:56:53,478
+No, I need... I need health.
+
+1527
+01:56:53,920 --> 01:56:55,262
+This can't work without health.
+
+1528
+01:57:01,250 --> 01:57:07,270
+Not playing Viscera is equal to you slamming my head into a glass table 32 times and doing my face as a bloody bruised pulp.
+
+1529
+01:57:07,410 --> 01:57:08,132
+Please, stop.
+
+1530
+01:57:16,010 --> 01:57:17,176
+Jesus Christ.
+
+1531
+01:57:20,110 --> 01:57:20,980
+How did I read that?
+
+1532
+01:57:21,020 --> 01:57:21,628
+I don't know.
+
+1533
+01:57:22,560 --> 01:57:23,120
+It was there.
+
+1534
+01:57:23,120 --> 01:57:23,682
+It was available.
+
+1535
+01:57:29,280 --> 01:57:30,778
+What map have I not done?
+
+1536
+01:57:30,980 --> 01:57:32,463
+Alright, can this please come down?
+
+1537
+01:57:35,930 --> 01:57:36,928
+I'm afraid to hit F5.
+
+1538
+01:57:37,050 --> 01:57:39,772
+What did I miss up here?
+
+1539
+01:57:48,260 --> 01:57:50,426
+You play games like I use the bathroom, very messily.
+
+1540
+01:57:55,140 --> 01:57:57,145
+Uh, that's like a dig on you, not me.
+
+1541
+01:58:03,860 --> 01:58:05,190
+Okay, there's health over here.
+
+1542
+01:58:05,250 --> 01:58:11,667
+That should be okay.
+
+1543
+01:58:12,650 --> 01:58:17,078
+Now press the button, which activated another thing.
+
+1544
+01:58:23,210 --> 01:58:24,401
+Projectiles are way better than mine.
+
+1545
+01:58:25,310 --> 01:58:28,374
+In fact, give me the sword.
+
+1546
+01:58:40,730 --> 01:58:41,615
+They're raining hell.
+
+1547
+01:58:44,030 --> 01:58:44,530
+Are we dead?
+
+1548
+01:58:51,840 --> 01:58:52,619
+I'm not sure if it's hitting me.
+
+1549
+01:58:52,660 --> 01:58:53,260
+Yeah, no, it's hitting.
+
+1550
+01:58:53,260 --> 01:58:53,540
+It's hitting.
+
+1551
+01:58:53,540 --> 01:58:54,040
+Somebody died.
+
+1552
+01:59:04,210 --> 01:59:04,710
+Hmm.
+
+1553
+01:59:09,790 --> 01:59:10,030
+Got it.
+
+1554
+01:59:10,030 --> 01:59:10,530
+Alright.
+
+1555
+01:59:11,470 --> 01:59:11,970
+Five.
+
+1556
+01:59:13,570 --> 01:59:14,812
+Let's jump and then jump.
+
+1557
+01:59:18,680 --> 01:59:19,180
+No, I can't.
+
+1558
+01:59:19,420 --> 01:59:19,920
+Hit this.
+
+1559
+01:59:22,200 --> 01:59:22,700
+Ah, I see.
+
+1560
+01:59:27,520 --> 01:59:30,567
+You love watching Jerma985 while balancing chemical equations.
+
+1561
+01:59:31,990 --> 01:59:33,540
+Good luck on your history.
+
+1562
+01:59:35,130 --> 01:59:35,630
+Homework.
+
+1563
+01:59:37,430 --> 01:59:38,269
+That you're going to do next.
+
+1564
+01:59:38,330 --> 01:59:41,282
+Because you're not doing that now.
+
+1565
+01:59:43,070 --> 01:59:47,057
+Did it.
+
+1566
+01:59:48,420 --> 01:59:48,780
+Damn it.
+
+1567
+01:59:48,780 --> 01:59:50,685
+I tried to make everybody laugh.
+
+1568
+01:59:55,960 --> 01:59:56,497
+No secrets.
+
+1569
+01:59:56,580 --> 01:59:57,178
+You are terrible.
+
+1570
+01:59:57,240 --> 01:59:57,700
+No secrets.
+
+1571
+01:59:57,700 --> 01:59:58,228
+You're not even good.
+
+1572
+01:59:59,000 --> 01:59:59,500
+No secrets.
+
+1573
+02:00:00,200 --> 02:00:00,716
+Get out of here.
+
+1574
+02:00:00,860 --> 02:00:01,370
+No secrets.
+
+1575
+02:00:01,840 --> 02:00:02,220
+Stupid.
+
+1576
+02:00:02,220 --> 02:00:02,720
+No secrets.
+
+1577
+02:00:03,500 --> 02:00:04,537
+Play Viscifer Cleanup.
+
+1578
+02:00:04,740 --> 02:00:05,241
+No secrets.
+
+1579
+02:00:14,440 --> 02:00:15,182
+This is the boss level?
+
+1580
+02:00:18,990 --> 02:00:19,470
+Damn it.
+
+1581
+02:00:19,470 --> 02:00:20,100
+Oh nooo!
+
+1582
+02:00:20,730 --> 02:00:21,030
+It is.
+
+1583
+02:00:21,030 --> 02:00:26,557
+Okay, it's called the s- Hmmmmmmm.
+
+1584
+02:00:43,910 --> 02:00:44,914
+Hehehehehe.
+
+1585
+02:00:46,460 --> 02:00:53,173
+I did it. I did it. I did it. I did it. I did it.
+
+1586
+02:00:57,000 --> 02:00:57,776
+You didn't do it.
+
+1587
+02:00:58,000 --> 02:01:00,847
+Cause I. Fucking did it.
+
+1588
+02:01:06,000 --> 02:01:09,075
+Secret? Where?
+
+1589
+02:01:06,000 --> 02:01:09,075
+Secret? Where?
+
+1590
+02:01:10,000 --> 02:01:10,918
+For cleanup.
+
+1591
+02:01:11,000 --> 02:01:11,521
+Wait!
+
+1592
+02:01:15,670 --> 02:01:16,498
+Just wait a second.
+
+1593
+02:01:17,770 --> 02:01:18,150
+Jeez.
+
+1594
+02:01:18,150 --> 02:01:21,733
+Where's the secret?
+
+1595
+02:01:31,020 --> 02:01:31,632
+Mr. Cleanup.
+
+1596
+02:01:32,020 --> 02:01:33,578
+I'm not even sure I still have the game installed.
+
+1597
+02:01:33,740 --> 02:01:34,549
+Just give me a moment.
+
+1598
+02:01:35,580 --> 02:01:37,188
+We're going for the try stream.
+
+1599
+02:01:39,600 --> 02:01:40,556
+Well, the first game doesn't count.
+
+1600
+02:01:40,760 --> 02:01:41,260
+I agree.
+
+1601
+02:01:41,440 --> 02:01:43,823
+But... But who cares?
+
+1602
+02:01:50,510 --> 02:01:51,515
+I feel like I'm missing something.
+
+1603
+02:01:54,950 --> 02:01:56,570
+People are gonna laugh at me when I don't get 100%.
+
+1604
+02:01:56,570 --> 02:02:06,683
+Oh well.
+
+1605
+02:02:15,640 --> 02:02:30,415
+okay there are three secrets in this level you'd be kidding me that seems like a lot killer award for killing all enemies yeah this is kind of this game's fun I like this game welcome back champion
+
+1606
+02:02:47,760 --> 02:02:48,568
+This is level three.
+
+1607
+02:02:49,860 --> 02:02:51,669
+Portals... So this is... How many portals have I done?
+
+1608
+02:02:51,830 --> 02:02:52,330
+Two?
+
+1609
+02:02:52,890 --> 02:02:54,809
+I got one, two, three, four more... Four portals?
+
+1610
+02:02:54,870 --> 02:02:55,370
+Three portals?
+
+1611
+02:02:55,410 --> 02:03:02,340
+Something like that?
+
+1612
+02:03:08,910 --> 02:03:09,390
+Viscera.
+
+1613
+02:03:09,390 --> 02:03:10,133
+Alright, hold on.

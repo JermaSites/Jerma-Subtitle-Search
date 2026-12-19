@@ -1,0 +1,631 @@
+1
+00:00:06,960 --> 00:00:09,989
+Hey, what is going on everybody?
+
+2
+00:00:10,330 --> 00:00:12,887
+Jerma here with Surgeon Simulator 2013.
+
+3
+00:00:13,370 --> 00:00:20,070
+And if you're wondering why I'm already laughing in this video, it's because this game is absolutely insane.
+
+4
+00:00:20,110 --> 00:00:23,130
+It's one of the most hysterical games I've ever played in my life.
+
+5
+00:00:23,190 --> 00:00:28,199
+I just did a trial run like two seconds ago to kind of know what I was getting myself into.
+
+6
+00:00:28,800 --> 00:00:39,070
+And, holy, everybody that has a PC, this game is free, it's for the Global Game Jam, uh, for this past week, and holy shit, guys, you gotta go play this game right now.
+
+7
+00:00:39,190 --> 00:00:41,006
+So, let me try to explain what's going on here.
+
+8
+00:00:41,450 --> 00:00:44,207
+So, what you have to do is you have to perform a heart surgery.
+
+9
+00:00:44,630 --> 00:00:53,130
+Now, that might sound like a pretty standard game, there's a lot of games like that within the surgery-type, uh, genre, but this is unlike any other you've ever played in your life.
+
+10
+00:00:53,170 --> 00:00:54,317
+If you've ever played QWOP,
+
+11
+00:00:54,840 --> 00:00:56,579
+This is just like the game Co-op.
+
+12
+00:00:56,640 --> 00:01:01,980
+You are given a task to do, and the game just mulls it all up for you.
+
+13
+00:01:02,000 --> 00:01:03,636
+You have to, like for instance, look at my left hand.
+
+14
+00:01:04,020 --> 00:01:08,449
+My left hand is A-W-E-R space, and that's to move my fingers.
+
+15
+00:01:09,030 --> 00:01:16,839
+And then on my right hand, it's the mouse, so left mouse button lowers the hand, and right mouse button is gonna rotate the hand, and the mouse of course moves my hand around.
+
+16
+00:01:17,340 --> 00:01:20,636
+So the goal here is you have to perform an open-heart surgery on this dude.
+
+17
+00:01:21,380 --> 00:01:26,898
+And I don't know how you can play- how you can do this without screwing it up, but I'm gonna show you right now.
+
+18
+00:01:27,500 --> 00:01:28,000
+Here we go.
+
+19
+00:01:28,520 --> 00:01:29,631
+Surgeon Simulator 2013, baby.
+
+20
+00:01:30,500 --> 00:01:31,000
+Let's do it.
+
+21
+00:01:31,400 --> 00:01:32,653
+Perform a heart transplant.
+
+22
+00:01:33,300 --> 00:01:35,333
+Okay, got my fingers all in check and let's go.
+
+23
+00:01:36,420 --> 00:01:37,280
+Don't mind me, sir.
+
+24
+00:01:37,300 --> 00:01:39,071
+I'm just gonna like remove this off your body.
+
+25
+00:01:40,420 --> 00:01:42,966
+No, give me it.
+
+26
+00:01:44,490 --> 00:01:49,010
+I can't even- I'm having trouble getting the guy's, like, friggin', like, Jimmy cloth off.
+
+27
+00:01:49,030 --> 00:01:49,969
+Whatever the hell this thing is.
+
+28
+00:01:50,010 --> 00:01:52,409
+Alright, I don't want to, like, mess up the desk.
+
+29
+00:01:52,490 --> 00:01:52,930
+Hold on.
+
+30
+00:01:52,930 --> 00:01:53,676
+Put this over here.
+
+31
+00:01:55,330 --> 00:01:56,389
+Why is my arm rotated?
+
+32
+00:01:56,430 --> 00:01:57,143
+I didn't even do anything.
+
+33
+00:01:57,550 --> 00:01:58,050
+Alright.
+
+34
+00:01:58,230 --> 00:01:58,570
+You know what?
+
+35
+00:01:58,570 --> 00:01:59,070
+Just go!
+
+36
+00:01:59,110 --> 00:02:01,963
+Get- Oh no, my tools!
+
+37
+00:02:03,410 --> 00:02:04,438
+I need those tools!
+
+38
+00:02:06,130 --> 00:02:08,296
+No, come- Get over here!
+
+39
+00:02:09,740 --> 00:02:13,028
+Get this stupid drape off the goddamn table!
+
+40
+00:02:13,850 --> 00:02:15,923
+Get the- I just threw, like, the radio down.
+
+41
+00:02:17,070 --> 00:02:17,570
+Alright.
+
+42
+00:02:17,910 --> 00:02:18,410
+Success.
+
+43
+00:02:18,570 --> 00:02:20,505
+I have moved the drape off the table.
+
+44
+00:02:21,170 --> 00:02:22,795
+Alright, we gotta get- we gotta get to the guy's heart.
+
+45
+00:02:24,280 --> 00:02:26,352
+Uh... Alright, let's go with the bone saw.
+
+46
+00:02:27,720 --> 00:02:28,180
+Come here.
+
+47
+00:02:28,180 --> 00:02:31,546
+No, don't- I don't wanna rotate my hand.
+
+48
+00:02:33,430 --> 00:02:34,927
+No, that's the guy's heart.
+
+49
+00:02:35,150 --> 00:02:36,827
+That's the second heart I have to put in.
+
+50
+00:02:37,150 --> 00:02:39,602
+Can I not move this and get out of the way?
+
+51
+00:02:41,090 --> 00:02:43,241
+Seriously, get out of the freaking way.
+
+52
+00:02:45,050 --> 00:02:47,339
+Alright, I'm going to saw his bones off.
+
+53
+00:02:47,480 --> 00:02:48,434
+We're going to get to his heart.
+
+54
+00:02:48,880 --> 00:02:49,380
+Here we go.
+
+55
+00:02:51,200 --> 00:02:53,094
+This does not seem to be doing anything.
+
+56
+00:02:54,000 --> 00:02:54,300
+You know what?
+
+57
+00:02:54,300 --> 00:02:54,854
+Just throw it.
+
+58
+00:02:55,080 --> 00:02:55,592
+Get rid of it.
+
+59
+00:02:55,920 --> 00:02:56,648
+No, his heart.
+
+60
+00:02:57,640 --> 00:02:59,413
+He's going to sharp object him with his heart now.
+
+61
+00:03:00,300 --> 00:03:01,070
+Let's go with the hammer.
+
+62
+00:03:01,090 --> 00:03:02,740
+Alright, I'm just breaking in.
+
+63
+00:03:04,470 --> 00:03:04,970
+Give me this!
+
+64
+00:03:05,150 --> 00:03:05,859
+Give me the hammer!
+
+65
+00:03:06,790 --> 00:03:07,210
+Come on!
+
+66
+00:03:07,210 --> 00:03:10,235
+Give me the hammer!
+
+67
+00:03:12,800 --> 00:03:13,733
+Oh, I'm sorry, dude.
+
+68
+00:03:14,200 --> 00:03:15,689
+I really do apologize about this.
+
+69
+00:03:17,400 --> 00:03:17,900
+Break it!
+
+70
+00:03:18,600 --> 00:03:19,270
+Just break in!
+
+71
+00:03:19,880 --> 00:03:20,724
+Just smash it!
+
+72
+00:03:21,970 --> 00:03:22,968
+Get me into his heart!
+
+73
+00:03:23,050 --> 00:03:23,996
+Get me into his lungs!
+
+74
+00:03:26,030 --> 00:03:38,868
+They need to rename this game like lawsuit 2013 because if you were a doctor and you did this to somebody oh my god Welcome to like a legal battle that you would be in for like six weeks.
+
+75
+00:03:40,150 --> 00:03:41,035
+Oh I got it nice
+
+76
+00:03:43,650 --> 00:03:44,764
+Alright, I... Okay.
+
+77
+00:03:45,270 --> 00:03:45,770
+Got it.
+
+78
+00:03:46,210 --> 00:03:46,729
+Roger that.
+
+79
+00:03:46,770 --> 00:03:47,701
+The guy's okay.
+
+80
+00:03:48,470 --> 00:03:49,338
+Just get out of the way.
+
+81
+00:03:50,590 --> 00:03:54,080
+Get me... His bones are literally everywhere.
+
+82
+00:03:54,120 --> 00:03:55,693
+I feel so bad for this dude right now.
+
+83
+00:03:56,500 --> 00:03:58,235
+Why is my middle... You know what?
+
+84
+00:03:58,800 --> 00:03:59,394
+Oh, I got... Hey.
+
+85
+00:03:59,640 --> 00:04:00,140
+Hey, buddy.
+
+86
+00:04:00,700 --> 00:04:01,200
+Sorry.
+
+87
+00:04:01,720 --> 00:04:02,930
+Middle finger, baby.
+
+88
+00:04:04,060 --> 00:04:07,098
+Alright, that was really immature.
+
+89
+00:04:07,500 --> 00:04:08,439
+Now my wrist is broken.
+
+90
+00:04:08,480 --> 00:04:10,300
+Alright, let's go get this heart.
+
+91
+00:04:10,340 --> 00:04:11,190
+Where are my hands?
+
+92
+00:04:12,120 --> 00:04:12,620
+Okay.
+
+93
+00:04:14,540 --> 00:04:15,040
+Got it.
+
+94
+00:04:15,400 --> 00:04:16,067
+Under control.
+
+95
+00:04:17,340 --> 00:04:19,609
+It's all under control.
+
+96
+00:04:22,600 --> 00:04:23,571
+Get his heart out of there.
+
+97
+00:04:24,360 --> 00:04:26,100
+Get these friggin' bones out.
+
+98
+00:04:26,140 --> 00:04:26,640
+There we go.
+
+99
+00:04:27,090 --> 00:04:27,958
+There we go.
+
+100
+00:04:29,310 --> 00:04:29,967
+Alright, here we go.
+
+101
+00:04:30,070 --> 00:04:32,921
+Now I need my, uh, scalpel to cut him out.
+
+102
+00:04:35,250 --> 00:04:36,465
+Let's, you know, just bring them all.
+
+103
+00:04:36,890 --> 00:04:38,129
+Bring every scalpel in.
+
+104
+00:04:38,210 --> 00:04:39,897
+Oh, shit.
+
+105
+00:04:42,870 --> 00:04:44,114
+Am I even gripping this correct?
+
+106
+00:04:45,640 --> 00:04:47,373
+I don't even know what I'm trying to aim at right now.
+
+107
+00:04:48,240 --> 00:04:48,849
+Get down there.
+
+108
+00:04:49,540 --> 00:04:50,787
+Slice open his ventricle.
+
+109
+00:04:52,940 --> 00:04:55,491
+I can't even, like, get this thing to do what it's supposed to do.
+
+110
+00:04:57,520 --> 00:04:57,980
+Here we go.
+
+111
+00:04:57,980 --> 00:04:58,320
+No.
+
+112
+00:04:58,320 --> 00:04:58,780
+No.
+
+113
+00:04:58,780 --> 00:04:59,280
+Not quite.
+
+114
+00:04:59,600 --> 00:05:00,100
+Not quite.
+
+115
+00:05:00,880 --> 00:05:01,905
+Do I have to get rid of the bones?
+
+116
+00:05:02,990 --> 00:05:03,739
+Oh, shit.
+
+117
+00:05:04,570 --> 00:05:05,899
+Well, I dropped that one in there, too.
+
+118
+00:05:07,510 --> 00:05:10,189
+Uh... A-W-E-R.
+
+119
+00:05:10,290 --> 00:05:10,730
+Here we go.
+
+120
+00:05:10,730 --> 00:05:11,230
+Alright.
+
+121
+00:05:11,750 --> 00:05:12,286
+Oh, man.
+
+122
+00:05:12,410 --> 00:05:13,981
+This is the most awkward thing ever.
+
+123
+00:05:15,270 --> 00:05:17,282
+This is literally so freaking awkward.
+
+124
+00:05:18,690 --> 00:05:22,124
+Hey, you need like a- a freaking- Let's take a look at your chart.
+
+125
+00:05:23,550 --> 00:05:24,050
+Oh no!
+
+126
+00:05:25,920 --> 00:05:26,966
+That was the heart!
+
+127
+00:05:29,540 --> 00:05:31,449
+That was the heart I needed to replace!
+
+128
+00:05:33,980 --> 00:05:34,548
+It's over!
+
+129
+00:05:35,400 --> 00:05:36,990
+Dude, I- I lost the game!
+
+130
+00:05:38,480 --> 00:05:39,545
+I can't do anything now!
+
+131
+00:05:42,380 --> 00:05:46,536
+I just chucked the guy's transplant heart across the room.
+
+132
+00:05:47,580 --> 00:05:48,957
+Well... Oh, there we go.
+
+133
+00:05:49,180 --> 00:05:50,609
+I was supposed to turn my wrist.
+
+134
+00:05:52,400 --> 00:05:53,858
+Well, you don't got a heart now, man.
+
+135
+00:05:53,980 --> 00:05:54,480
+Sorry.
+
+136
+00:05:56,050 --> 00:05:56,640
+Sorry.
+
+137
+00:05:57,250 --> 00:05:58,229
+Why is this not cutting?
+
+138
+00:05:58,270 --> 00:06:02,205
+I feel like I'm, like, shit-faced.
+
+139
+00:06:03,650 --> 00:06:04,227
+Alright, I got it.
+
+140
+00:06:04,330 --> 00:06:04,830
+It's done.
+
+141
+00:06:06,170 --> 00:06:06,670
+Pick it up.
+
+142
+00:06:07,270 --> 00:06:07,770
+Pick it up.
+
+143
+00:06:08,050 --> 00:06:09,183
+Just rip it out of him.
+
+144
+00:06:09,830 --> 00:06:10,349
+Hey, you know what?
+
+145
+00:06:10,370 --> 00:06:11,376
+You know what I gotta say about that?
+
+146
+00:06:12,020 --> 00:06:13,145
+Get out of here, yeah!
+
+147
+00:06:14,390 --> 00:06:15,987
+Well, I absolutely, I lost the game.
+
+148
+00:06:16,310 --> 00:06:19,404
+I seriously cannot go get the heart that's over here, so I lose.
+
+149
+00:06:20,890 --> 00:06:22,559
+Well, that's Surgeon Simulator 2013, guys.
+
+150
+00:06:24,430 --> 00:06:30,118
+If you can do this without destroying your everything... Wow, that's kind of crazy that I can do that.
+
+151
+00:06:31,180 --> 00:06:32,876
+Link is in the description for this game, guys.
+
+152
+00:06:33,300 --> 00:06:34,480
+You have to go check it out.
+
+153
+00:06:34,500 --> 00:06:35,313
+You have to go play it.
+
+154
+00:06:35,780 --> 00:06:37,440
+Anyways, thank you so much for watching, everybody.
+
+155
+00:06:37,460 --> 00:06:38,295
+I really do appreciate it.
+
+156
+00:06:38,560 --> 00:06:39,799
+And I'll see you guys all next time.
+
+157
+00:06:39,860 --> 00:06:42,218
+And of course, take care, everybody.
+
+158
+00:06:42,480 --> 00:06:42,980
+Out!

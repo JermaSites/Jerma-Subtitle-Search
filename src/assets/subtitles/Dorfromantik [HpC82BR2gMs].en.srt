@@ -1,0 +1,1503 @@
+1
+00:00:01,090 --> 00:00:02,832
+If I can get to it, that would be great.
+
+2
+00:00:08,820 --> 00:00:10,894
+That was my time at Portia.
+
+3
+00:00:11,880 --> 00:00:12,428
+And it was pretty fun.
+
+4
+00:00:13,280 --> 00:00:13,956
+It was actually really fun.
+
+5
+00:00:14,120 --> 00:00:14,840
+This game's a chill game.
+
+6
+00:00:14,840 --> 00:00:15,721
+We're not going to play it for too long.
+
+7
+00:00:28,370 --> 00:00:29,370
+But it's supposed to be a chill game.
+
+8
+00:00:29,390 --> 00:00:30,032
+We'll find out, right?
+
+9
+00:00:33,580 --> 00:00:34,080
+What?
+
+10
+00:00:34,620 --> 00:00:35,201
+I can just decline it?
+
+11
+00:01:06,620 --> 00:01:06,860
+What?
+
+12
+00:01:06,860 --> 00:01:08,743
+Okay, I didn't think that was gonna- I thought it was gonna close the game.
+
+13
+00:01:13,110 --> 00:01:15,561
+Alright, click and drag left mouse button to move the camera.
+
+14
+00:01:17,390 --> 00:01:18,514
+W, A, S, D. Alright.
+
+15
+00:01:20,320 --> 00:01:22,272
+Drag the right mouse button to rotate the camera.
+
+16
+00:01:23,660 --> 00:01:26,256
+Okay, or Q and E. Okay, makes sense.
+
+17
+00:01:26,940 --> 00:01:29,477
+While hovering over the background with your mouse, scroll the wheel to zoom.
+
+18
+00:01:29,880 --> 00:01:30,542
+Oh, dude, there's a zoom.
+
+19
+00:01:33,230 --> 00:01:36,543
+In Dorf Romantic, you build landscapes out of hexagonal tiles.
+
+20
+00:01:38,410 --> 00:01:41,756
+Click on one of the empty tile slots around you with the left mouse button to place your tile.
+
+21
+00:01:50,410 --> 00:01:51,258
+Oh, so I can... I get it.
+
+22
+00:01:52,450 --> 00:01:58,719
+You can form groups of elements like forests or villages, place tiles next to each other, and connect their colored edges to form a forest spanning at least five tiles.
+
+23
+00:01:59,780 --> 00:02:00,541
+Oh!
+
+24
+00:02:21,380 --> 00:02:21,780
+There it is.
+
+25
+00:02:21,780 --> 00:02:22,368
+Alright, cool.
+
+26
+00:02:23,340 --> 00:02:26,148
+The tile count on the bottom right shows you the amount of tiles in your stack.
+
+27
+00:02:26,710 --> 00:02:28,329
+Once it reaches zero, the session ends.
+
+28
+00:02:28,450 --> 00:02:29,871
+Place three tiles to continue.
+
+29
+00:02:38,640 --> 00:02:40,339
+You gain tiles by fulfilling quests.
+
+30
+00:02:40,440 --> 00:02:42,773
+This place looks like a fucking awful.
+
+31
+00:02:43,900 --> 00:02:48,766
+Indicated by the speech bubbles, to complete this quest, add at least six additional houses to the colored edges.
+
+32
+00:03:04,950 --> 00:03:07,666
+Connect exactly two fields to the quest tile.
+
+33
+00:03:08,310 --> 00:03:10,954
+The symbol in the corner of the speech bubble hints to a follow-up task.
+
+34
+00:03:15,720 --> 00:03:17,104
+Connect exactly two fields.
+
+35
+00:03:23,200 --> 00:03:24,161
+What's a field look like?
+
+36
+00:03:33,050 --> 00:03:33,728
+What do you mean by field?
+
+37
+00:03:33,790 --> 00:03:34,780
+I don't know what it means by field.
+
+38
+00:03:35,810 --> 00:03:36,653
+Like an open space?
+
+39
+00:03:38,400 --> 00:03:40,431
+Connect two fields to the quest tile.
+
+40
+00:03:41,960 --> 00:03:42,460
+Okay.
+
+41
+00:03:43,900 --> 00:03:45,064
+Um, but how do I do that?
+
+42
+00:03:49,800 --> 00:03:51,386
+Fee- What does it mean by fields?
+
+43
+00:03:52,530 --> 00:03:54,844
+Oh, fee- Okay, I thought- Okay, alright, alright, alright.
+
+44
+00:03:55,870 --> 00:03:57,646
+I thought that field was a different tile type.
+
+45
+00:03:58,110 --> 00:03:59,634
+I didn't know that field was this yellow shit.
+
+46
+00:04:01,640 --> 00:04:03,650
+I'm thinking of, like, a green field.
+
+47
+00:04:05,860 --> 00:04:06,362
+Alright, so let's go.
+
+48
+00:04:11,540 --> 00:04:12,040
+Okay.
+
+49
+00:04:19,140 --> 00:04:19,702
+How is that wrong?
+
+50
+00:04:24,280 --> 00:04:24,780
+I don't get it.
+
+51
+00:04:29,380 --> 00:04:31,205
+There can only be two fields on it?
+
+52
+00:04:33,230 --> 00:04:34,403
+I have no idea what the fuck just happened.
+
+53
+00:04:35,090 --> 00:04:36,234
+Exactly two, alright.
+
+54
+00:04:40,970 --> 00:04:42,579
+Okay, I'll get it, just wait.
+
+55
+00:04:44,430 --> 00:04:46,463
+Okay, a flag just spawned.
+
+56
+00:04:47,610 --> 00:04:51,077
+Which indicates its group can be closed to gain extra points and tiles.
+
+57
+00:04:52,480 --> 00:04:55,113
+This field group is closed when it cannot be expanded anymore.
+
+58
+00:04:56,420 --> 00:04:59,294
+Hover over a flag to hide the remaining open edges and place the tiles there.
+
+59
+00:05:00,560 --> 00:05:02,222
+So close the edges here.
+
+60
+00:05:09,050 --> 00:05:12,730
+So just go around it and close it.
+
+61
+00:05:12,810 --> 00:05:15,074
+Does it matter what I use?
+
+62
+00:05:18,780 --> 00:05:19,862
+Or just close this out.
+
+63
+00:05:32,800 --> 00:05:35,723
+Did I do it?
+
+64
+00:05:43,290 --> 00:05:43,875
+What's happening?
+
+65
+00:05:44,520 --> 00:05:45,653
+Oh, I made way- Oh.
+
+66
+00:05:46,260 --> 00:05:46,943
+I made way too many.
+
+67
+00:05:51,240 --> 00:05:51,944
+Okay, I get it.
+
+68
+00:05:55,000 --> 00:05:58,005
+I made way too many- Mobile game ad!
+
+69
+00:06:00,590 --> 00:06:02,846
+I just made way too many- I didn't- Okay, listen.
+
+70
+00:06:03,470 --> 00:06:07,837
+I did not know that a field was that- What the fuck is that?! !
+
+71
+00:06:09,360 --> 00:06:10,830
+I didn't know that that's what they meant by field, okay?
+
+72
+00:06:12,360 --> 00:06:16,246
+That looks to me like... like a haystack, okay?
+
+73
+00:06:25,400 --> 00:06:26,561
+I thought it was like a haystack.
+
+74
+00:06:34,330 --> 00:06:37,083
+Train tracks and river tiles have placement restrictions.
+
+75
+00:06:38,410 --> 00:06:41,117
+Their ends cannot lead into different types of tiles.
+
+76
+00:06:42,300 --> 00:06:42,800
+Okay.
+
+77
+00:06:44,560 --> 00:06:45,722
+So we'll put some train tracks on.
+
+78
+00:07:12,810 --> 00:07:15,394
+I feel like somebody hit me in the head with a hammer before I started this.
+
+79
+00:07:18,720 --> 00:07:21,652
+I just got dinged in the back of the head with a frying pan before I turned this on.
+
+80
+00:07:23,500 --> 00:07:24,015
+Okay, alright.
+
+81
+00:07:24,200 --> 00:07:25,102
+I just need to start over.
+
+82
+00:07:28,710 --> 00:07:29,090
+Collect 100 points.
+
+83
+00:07:29,090 --> 00:07:29,590
+You got it.
+
+84
+00:07:42,730 --> 00:07:43,291
+Oh, fuck off.
+
+85
+00:07:51,830 --> 00:07:52,330
+Okay.
+
+86
+00:07:54,870 --> 00:07:58,388
+If all six edges of a tile match its neighbors, it counts as a perfect placement.
+
+87
+00:07:58,710 --> 00:07:59,210
+Ooh!
+
+88
+00:08:05,300 --> 00:08:05,780
+Let's go!
+
+89
+00:08:05,780 --> 00:08:07,619
+To be honest, you don't like this?
+
+90
+00:08:07,740 --> 00:08:09,218
+No, I actually really do like this.
+
+91
+00:08:09,420 --> 00:08:09,920
+Quiet.
+
+92
+00:08:10,380 --> 00:08:10,898
+Alright, let's go.
+
+93
+00:08:10,960 --> 00:08:11,684
+This is where we start.
+
+94
+00:08:12,730 --> 00:08:13,423
+Everybody relax.
+
+95
+00:08:13,830 --> 00:08:14,995
+I've had my two donuts.
+
+96
+00:08:18,810 --> 00:08:19,310
+Let's do it.
+
+97
+00:08:23,320 --> 00:08:24,441
+I want to have the village be this way.
+
+98
+00:08:33,390 --> 00:08:34,895
+And the fields can be over here.
+
+99
+00:08:39,370 --> 00:08:41,574
+Yeah, a nice big village town here.
+
+100
+00:08:49,390 --> 00:08:49,936
+I don't like that.
+
+101
+00:08:51,250 --> 00:08:51,890
+Maybe one over here?
+
+102
+00:08:51,890 --> 00:08:54,728
+Ah, I don't like that.
+
+103
+00:08:55,090 --> 00:08:55,590
+It's alright.
+
+104
+00:09:05,700 --> 00:09:06,423
+That's not terrible.
+
+105
+00:09:10,320 --> 00:09:11,239
+That's kind of near the trees.
+
+106
+00:09:11,300 --> 00:09:11,800
+Pog.
+
+107
+00:09:12,400 --> 00:09:12,900
+Pog.
+
+108
+00:09:39,050 --> 00:09:39,995
+Alright, we got a river here.
+
+109
+00:09:42,970 --> 00:09:43,667
+Oh, yes!
+
+110
+00:09:43,770 --> 00:09:46,173
+The river's gonna go right through town.
+
+111
+00:10:03,430 --> 00:10:04,162
+Is this gonna work here?
+
+112
+00:10:04,690 --> 00:10:05,190
+Kind of.
+
+113
+00:10:05,230 --> 00:10:05,730
+Not really, though.
+
+114
+00:10:07,590 --> 00:10:08,812
+I'll make a little small town over here.
+
+115
+00:10:23,580 --> 00:10:24,080
+Shit.
+
+116
+00:10:25,780 --> 00:10:30,528
+That's alright.
+
+117
+00:10:31,410 --> 00:10:31,870
+That's okay.
+
+118
+00:10:31,870 --> 00:10:34,042
+That's fine.
+
+119
+00:10:35,390 --> 00:10:36,046
+Hey, wake up!
+
+120
+00:10:36,190 --> 00:10:36,690
+Wake up.
+
+121
+00:10:36,750 --> 00:10:37,250
+Wake up.
+
+122
+00:10:46,080 --> 00:10:46,997
+Water tile coming in.
+
+123
+00:10:47,180 --> 00:10:47,640
+Windmill.
+
+124
+00:10:47,640 --> 00:10:48,161
+Alright.
+
+125
+00:11:16,840 --> 00:11:17,340
+Not bad.
+
+126
+00:11:20,360 --> 00:11:20,700
+Not bad.
+
+127
+00:11:20,700 --> 00:11:21,743
+Alright, I'm gonna put that one in here.
+
+128
+00:11:24,090 --> 00:11:24,590
+What?
+
+129
+00:11:41,840 --> 00:11:42,340
+Oh, perfect.
+
+130
+00:11:42,460 --> 00:11:43,602
+Look at this placement here.
+
+131
+00:11:59,220 --> 00:11:59,724
+Check that out.
+
+132
+00:12:01,680 --> 00:12:02,348
+This is cute.
+
+133
+00:12:03,460 --> 00:12:04,164
+This is cute.
+
+134
+00:12:07,080 --> 00:12:07,779
+Good placement there.
+
+135
+00:12:07,820 --> 00:12:09,729
+Little lake.
+
+136
+00:12:12,040 --> 00:12:13,090
+Little lake that goes over here.
+
+137
+00:12:14,120 --> 00:12:14,620
+Cute.
+
+138
+00:12:25,510 --> 00:12:26,010
+Ignore them?
+
+139
+00:12:26,050 --> 00:12:26,909
+Oh, I'm ignoring them.
+
+140
+00:12:26,970 --> 00:12:28,155
+They're being hard ignored.
+
+141
+00:12:29,420 --> 00:12:29,680
+Oh, wait.
+
+142
+00:12:29,680 --> 00:12:31,201
+Okay, we need to finish this up.
+
+143
+00:12:40,390 --> 00:12:41,035
+Can I connect them all?
+
+144
+00:12:43,130 --> 00:12:43,630
+I can.
+
+145
+00:12:47,070 --> 00:12:47,894
+That connects everybody, right?
+
+146
+00:12:50,910 --> 00:12:51,417
+This is beautiful.
+
+147
+00:12:52,430 --> 00:12:53,914
+This game is really cool.
+
+148
+00:12:55,800 --> 00:12:56,682
+Perfect placement there.
+
+149
+00:13:03,700 --> 00:13:04,140
+That's it?
+
+150
+00:13:04,140 --> 00:13:04,662
+Right for the flag?
+
+151
+00:13:06,910 --> 00:13:07,410
+What's missing?
+
+152
+00:13:09,190 --> 00:13:09,690
+Right there.
+
+153
+00:13:17,070 --> 00:13:17,570
+Quest fulfilled.
+
+154
+00:13:22,240 --> 00:13:23,158
+How much further do I have to go?
+
+155
+00:13:23,240 --> 00:13:23,802
+Uh-uh.
+
+156
+00:13:30,540 --> 00:13:31,121
+It doesn't like that.
+
+157
+00:13:39,710 --> 00:13:42,046
+I don't know if I can do much with the train track shit here.
+
+158
+00:13:42,610 --> 00:13:43,166
+Oh yeah, I can.
+
+159
+00:13:43,310 --> 00:13:43,690
+Look at that.
+
+160
+00:13:43,690 --> 00:13:54,959
+Um... I'm in trouble here, but it's fine.
+
+161
+00:13:56,100 --> 00:13:56,806
+Can I put this anywhere?
+
+162
+00:13:58,500 --> 00:13:59,000
+Shit.
+
+163
+00:13:59,420 --> 00:14:00,043
+I think I screwed it up.
+
+164
+00:14:03,720 --> 00:14:04,220
+It's okay.
+
+165
+00:14:04,580 --> 00:14:05,086
+It can be right here.
+
+166
+00:14:06,200 --> 00:14:07,385
+It's not going to be pretty, but it'll be fine.
+
+167
+00:14:08,430 --> 00:14:11,554
+It's good enough.
+
+168
+00:14:31,560 --> 00:14:32,540
+Yeah, this single house over here.
+
+169
+00:14:32,560 --> 00:14:33,060
+I gotta connect it.
+
+170
+00:14:40,940 --> 00:14:42,669
+This one person's surrounded by water?
+
+171
+00:14:42,850 --> 00:14:43,350
+It's alright.
+
+172
+00:14:53,050 --> 00:14:53,652
+Another windmill.
+
+173
+00:14:56,140 --> 00:14:56,967
+I wish I could put it right there.
+
+174
+00:14:58,680 --> 00:14:59,180
+Put it here.
+
+175
+00:15:18,910 --> 00:15:19,410
+That works?
+
+176
+00:15:22,810 --> 00:15:23,310
+Uh-oh.
+
+177
+00:15:33,310 --> 00:15:34,055
+Where should I put this one?
+
+178
+00:15:36,470 --> 00:15:36,950
+That's not fast.
+
+179
+00:15:36,950 --> 00:15:38,152
+I'm gonna give it, like, a cabin over here.
+
+180
+00:15:57,820 --> 00:15:58,580
+I'm still going.
+
+181
+00:15:58,580 --> 00:15:59,681
+This is still just rolling.
+
+182
+00:16:07,070 --> 00:16:08,392
+It looks kind of like shit over here though.
+
+183
+00:16:28,860 --> 00:16:30,756
+Um, that's gonna go up this way, I think.
+
+184
+00:16:31,240 --> 00:16:45,499
+Yep.
+
+185
+00:16:46,950 --> 00:16:47,450
+I did it!
+
+186
+00:17:06,310 --> 00:17:07,230
+I'm just... I'm rolling here.
+
+187
+00:17:07,250 --> 00:17:08,055
+This is... Zoom out?
+
+188
+00:17:10,290 --> 00:17:11,712
+I'm okay with... I gotta stay zoomed in.
+
+189
+00:17:18,660 --> 00:17:19,921
+I think I'm screwing it up, though, over here.
+
+190
+00:17:29,530 --> 00:17:32,190
+This fucking train... There's a goal?
+
+191
+00:17:32,230 --> 00:17:34,381
+Oh!
+
+192
+00:17:36,230 --> 00:17:36,811
+Well, let's head that way.
+
+193
+00:18:07,660 --> 00:18:08,160
+I did it!
+
+194
+00:18:09,380 --> 00:18:09,880
+Wait.
+
+195
+00:18:11,700 --> 00:18:16,625
+Was I not supposed to... Oh, I was just trying to get to the tile.
+
+196
+00:18:20,690 --> 00:18:21,190
+Oops.
+
+197
+00:18:31,350 --> 00:18:31,850
+I fucked it up.
+
+198
+00:18:33,330 --> 00:18:34,192
+For the goal in the top right.
+
+199
+00:18:38,160 --> 00:18:41,536
+Form a body of water with at least 15 water segments.
+
+200
+00:18:42,300 --> 00:18:43,027
+This is getting there.
+
+201
+00:18:44,260 --> 00:18:45,889
+Place down 100 tiles in total, okay.
+
+202
+00:18:48,020 --> 00:18:50,002
+Finish five sessions with a score of at least 5,000.
+
+203
+00:18:57,090 --> 00:18:59,143
+I thought that was going to be the end of the level or something.
+
+204
+00:19:00,150 --> 00:19:00,835
+That's why I did all that.
+
+205
+00:19:02,750 --> 00:19:03,665
+I think it's eligible.
+
+206
+00:19:04,010 --> 00:19:04,510
+It's eligible.
+
+207
+00:19:04,510 --> 00:19:08,478
+It's fine.
+
+208
+00:19:14,230 --> 00:19:15,254
+Where's this last segment?
+
+209
+00:19:19,850 --> 00:19:23,190
+Highlighted edges where... Right here?
+
+210
+00:19:23,250 --> 00:19:23,971
+Shit!
+
+211
+00:19:45,990 --> 00:19:47,292
+It'll end if you have ti- oh.
+
+212
+00:20:08,280 --> 00:20:08,620
+Alright.
+
+213
+00:20:08,620 --> 00:20:10,765
+We're good.
+
+214
+00:20:13,370 --> 00:20:13,870
+I'm fine.
+
+215
+00:20:18,600 --> 00:20:19,815
+Yeah, this is my first time playing.
+
+216
+00:20:20,200 --> 00:20:21,151
+I get it, but I don't get it.
+
+217
+00:20:21,960 --> 00:20:22,768
+I'll get it eventually.
+
+218
+00:20:23,960 --> 00:20:24,460
+Oh, fuck.
+
+219
+00:20:24,700 --> 00:20:25,200
+Uh-oh.
+
+220
+00:20:25,940 --> 00:20:26,440
+No, I'm alright.
+
+221
+00:20:31,520 --> 00:20:32,642
+I have to close these edges.
+
+222
+00:20:38,830 --> 00:20:39,472
+Like, close it.
+
+223
+00:20:44,630 --> 00:20:46,047
+I wish the highlight was a little more strong.
+
+224
+00:20:46,310 --> 00:20:47,576
+I can't even see what I'm looking at.
+
+225
+00:20:50,870 --> 00:20:51,692
+Where's this highlighting?
+
+226
+00:21:00,050 --> 00:21:00,744
+Can you see anything?
+
+227
+00:21:01,010 --> 00:21:01,681
+Oh, it's right there.
+
+228
+00:21:02,230 --> 00:21:02,879
+It's hard to see that.
+
+229
+00:21:02,940 --> 00:21:09,374
+There we go.
+
+230
+00:21:11,900 --> 00:21:12,437
+That fucked up.
+
+231
+00:21:12,540 --> 00:21:13,350
+This is all fucked up.
+
+232
+00:21:14,160 --> 00:21:15,264
+I think I understand it, though.
+
+233
+00:21:19,080 --> 00:21:20,264
+I'm probably going to have to turn the stream off soon.
+
+234
+00:21:22,290 --> 00:21:23,210
+I think I'm evolving.
+
+235
+00:21:23,230 --> 00:21:38,170
+I can't place this here.
+
+236
+00:21:47,740 --> 00:21:53,148
+Oh, for those of you that have no idea what I'm talking about, Holly has COVID, and I probably do too.
+
+237
+00:21:54,430 --> 00:21:59,605
+So I've been testing negative the last two days or so, a little more than that.
+
+238
+00:22:01,250 --> 00:22:09,859
+And I took a PCR yesterday, so I'm kind of possibly about to be in it.
+
+239
+00:22:11,260 --> 00:22:13,131
+But I feel like she's got a mild case.
+
+240
+00:22:14,600 --> 00:22:15,080
+I feel fine.
+
+241
+00:22:15,080 --> 00:22:15,380
+I'm fine.
+
+242
+00:22:15,380 --> 00:22:15,860
+Don't worry.
+
+243
+00:22:15,860 --> 00:22:19,507
+I'll be good.
+
+244
+00:22:21,210 --> 00:22:22,598
+I almost have the water one done.
+
+245
+00:22:24,550 --> 00:22:25,794
+Biome lavender?
+
+246
+00:22:27,860 --> 00:22:30,188
+So does this just keep going until I place all the tiles?
+
+247
+00:22:34,040 --> 00:22:35,339
+See, I screwed it all up.
+
+248
+00:22:35,380 --> 00:22:38,080
+I was fine here, but then when I was like, oh, that's the goal.
+
+249
+00:22:38,140 --> 00:22:39,119
+I just have to get to the goal.
+
+250
+00:22:39,160 --> 00:22:40,409
+I thought it was going to end the level.
+
+251
+00:22:42,020 --> 00:22:42,658
+That's my own fault.
+
+252
+00:22:42,720 --> 00:22:43,040
+That's fine.
+
+253
+00:22:43,040 --> 00:22:48,815
+I don't know where I can put this now.
+
+254
+00:22:50,740 --> 00:22:51,301
+Must be over here.
+
+255
+00:22:58,850 --> 00:23:00,378
+Okay, I got a boat.
+
+256
+00:23:02,690 --> 00:23:03,190
+Cool.
+
+257
+00:23:21,790 --> 00:23:22,571
+I have to close this?
+
+258
+00:23:29,080 --> 00:23:30,201
+The level ends when I get 100 points.
+
+259
+00:23:38,230 --> 00:23:38,937
+I need water.
+
+260
+00:23:40,370 --> 00:23:41,332
+That actually might do it right there.
+
+261
+00:23:52,250 --> 00:23:52,750
+Shit.
+
+262
+00:23:54,920 --> 00:23:55,420
+Damn it.
+
+263
+00:23:55,980 --> 00:23:56,480
+Not quite.
+
+264
+00:23:58,000 --> 00:23:58,938
+That doesn't close that out?
+
+265
+00:23:59,060 --> 00:24:00,031
+I need houses.
+
+266
+00:24:00,780 --> 00:24:01,180
+Ah, whatever.
+
+267
+00:24:01,180 --> 00:24:01,680
+I don't care.
+
+268
+00:24:03,740 --> 00:24:04,639
+I need to end that anyways.
+
+269
+00:24:04,680 --> 00:24:14,213
+Did I do the quest?
+
+270
+00:24:21,110 --> 00:24:21,661
+What's the music?
+
+271
+00:24:22,070 --> 00:24:23,427
+Uh, yeah, it's whatever the same music is.
+
+272
+00:24:23,650 --> 00:24:33,219
+You can come out that way, that's fine.
+
+273
+00:24:34,080 --> 00:24:35,021
+Alright, 38 more tiles.
+
+274
+00:25:04,340 --> 00:25:04,840
+No.
+
+275
+00:25:05,880 --> 00:25:07,292
+It's alright.
+
+276
+00:25:08,260 --> 00:25:09,203
+That's okay.
+
+277
+00:25:14,140 --> 00:25:15,800
+I don't know where the hell this is supposed to be going.
+
+278
+00:25:15,840 --> 00:25:24,091
+I'm just trying to get the achievement.
+
+279
+00:25:43,220 --> 00:25:45,453
+I have to connect this or stop it or something.
+
+280
+00:25:46,600 --> 00:25:47,581
+I just keep making it bigger.
+
+281
+00:26:20,020 --> 00:26:20,520
+Ah.
+
+282
+00:26:23,740 --> 00:26:24,261
+Oh, come on.
+
+283
+00:26:27,390 --> 00:26:28,555
+What happened here?
+
+284
+00:26:31,770 --> 00:26:32,270
+Drain.
+
+285
+00:26:38,810 --> 00:26:42,674
+Nothing says one million followers like a crisp Cuban cigar.
+
+286
+00:26:47,440 --> 00:26:48,259
+I love that comment.
+
+287
+00:26:48,300 --> 00:26:48,800
+That's funny.
+
+288
+00:26:56,620 --> 00:26:57,842
+Crisp Cuban cigar.
+
+289
+00:27:16,450 --> 00:27:17,853
+Try to complete this over here if I can.
+
+290
+00:27:25,830 --> 00:27:26,466
+Screw that up.
+
+291
+00:27:26,610 --> 00:27:27,992
+Wait, I can close this now.
+
+292
+00:27:32,540 --> 00:27:34,297
+This is like a little kid's train.
+
+293
+00:27:34,660 --> 00:27:35,499
+There's a little park here.
+
+294
+00:27:35,540 --> 00:27:38,555
+There's a carousel, there's a little train that goes in a circle.
+
+295
+00:27:39,560 --> 00:27:43,276
+And then there's... Like a petting zoo and stuff.
+
+296
+00:27:44,320 --> 00:27:45,230
+That's not a real train track.
+
+297
+00:27:46,120 --> 00:27:50,025
+That's fine.
+
+298
+00:28:02,550 --> 00:28:04,144
+At exactly two houses.
+
+299
+00:28:04,770 --> 00:28:05,695
+At at least 42 houses.
+
+300
+00:28:06,520 --> 00:28:10,245
+Dude, how am I supposed to do that?
+
+301
+00:28:31,700 --> 00:28:32,312
+Does that not count?
+
+302
+00:28:32,700 --> 00:28:33,948
+That's not... Ah, it's three.
+
+303
+00:28:36,000 --> 00:28:36,500
+Shit!
+
+304
+00:28:37,700 --> 00:28:38,341
+There's two right here.
+
+305
+00:28:44,910 --> 00:28:45,437
+No!
+
+306
+00:28:46,430 --> 00:28:46,930
+Yes!
+
+307
+00:28:56,770 --> 00:28:57,491
+Yes!
+
+308
+00:29:09,230 --> 00:29:09,991
+Perfect, hell yeah.
+
+309
+00:29:31,880 --> 00:29:32,614
+Oh, fuck it, I can't.
+
+310
+00:29:32,960 --> 00:29:37,327
+This is a map of Disney World.
+
+311
+00:29:39,410 --> 00:29:39,910
+Did I lose?
+
+312
+00:29:41,190 --> 00:29:42,879
+Oh, it's just a session.
+
+313
+00:29:43,020 --> 00:29:43,520
+Okay.
+
+314
+00:29:45,740 --> 00:29:46,240
+That's fun.
+
+315
+00:29:46,440 --> 00:29:47,143
+That's actually pretty cool.
+
+316
+00:29:50,960 --> 00:29:52,199
+I'm only 251,000 in the world.
+
+317
+00:29:52,260 --> 00:29:55,012
+Alright, that's it.
+
+318
+00:29:56,680 --> 00:29:57,180
+I should probably go.
+
+319
+00:29:59,200 --> 00:30:00,657
+That was Dwarf Mantic.
+
+320
+00:30:00,960 --> 00:30:02,339
+I might actually play this off stream and just hang out.
+
+321
+00:30:02,380 --> 00:30:03,702
+That's actually really cool.
+
+322
+00:30:09,030 --> 00:30:32,406
+are other modes I probably it's on iPad because I really kind of want it yeah I gotta I was only gonna stream for like three hours but here we are now very important incredibly important before I go green screen submissions are due tonight you've only got about three or four more hours from right this very moment to get a submission in go to the Discord go check it out go read the rules
+
+323
+00:30:38,610 --> 00:30:42,625
+Also, we are playing Multiversus on Tuesday.
+
+324
+00:30:43,810 --> 00:30:44,707
+It's going to be sponsored.
+
+325
+00:30:44,890 --> 00:30:45,803
+It's going to be lit.
+
+326
+00:30:46,310 --> 00:30:47,122
+I'm going to have a ton of fun.
+
+327
+00:30:47,690 --> 00:30:51,410
+I would be there if I were you to watch some fucking Skilled Bugs Bunny gameplay.
+
+328
+00:30:51,450 --> 00:30:52,097
+You know I'm the guy.
+
+329
+00:30:53,190 --> 00:30:53,690
+I would be there.
+
+330
+00:30:57,000 --> 00:30:58,328
+So, that was cool.
+
+331
+00:31:00,140 --> 00:31:01,408
+July... That's July 19th.
+
+332
+00:31:03,300 --> 00:31:06,639
+Green Screen Movie Night will be probably only a few days after that.
+
+333
+00:31:06,760 --> 00:31:07,564
+So, probably on...
+
+334
+00:31:08,850 --> 00:31:12,369
+Thursday or Friday, potentially, depending on how fast we... Alright.
+
+335
+00:31:12,610 --> 00:31:13,110
+Okay.
+
+336
+00:31:21,680 --> 00:31:22,180
+Okay.
+
+337
+00:31:23,820 --> 00:31:24,600
+I will see you guys later.
+
+338
+00:31:24,600 --> 00:31:27,213
+I'm not going to say very much anymore.
+
+339
+00:31:28,760 --> 00:31:29,260
+Take care.
+
+340
+00:31:29,480 --> 00:31:29,980
+See you.
+
+341
+00:31:30,020 --> 00:31:30,650
+Thanks for watching.
+
+342
+00:31:31,240 --> 00:31:32,474
+I'll talk to you guys on Tuesday.
+
+343
+00:31:32,980 --> 00:31:34,887
+I hope I'm not fucked up on Tuesday.
+
+344
+00:31:38,580 --> 00:31:39,744
+I hope I'm not fucked up on Tuesday.
+
+345
+00:31:41,770 --> 00:31:42,270
+Okay.
+
+346
+00:31:43,730 --> 00:31:44,500
+Alright, I'll see you later.
+
+347
+00:31:45,270 --> 00:31:45,670
+Good night.
+
+348
+00:31:45,670 --> 00:31:47,615
+I'm gonna sleep all day tomorrow, I promise.
+
+349
+00:31:53,350 --> 00:31:57,667
+Crossed a million... A million subs.
+
+350
+00:31:58,470 --> 00:31:59,212
+That would be crazy.
+
+351
+00:32:02,040 --> 00:32:04,549
+Yeah, the last 45 minutes or so, it really started to hit me.
+
+352
+00:32:07,640 --> 00:32:08,451
+What time on Tuesday?
+
+353
+00:32:09,060 --> 00:32:12,187
+Um, to be determined, but probably around same time in the afternoon.
+
+354
+00:32:13,830 --> 00:32:14,330
+I'm good.
+
+355
+00:32:16,790 --> 00:32:18,069
+No, thanks for a million followers, guys.
+
+356
+00:32:18,110 --> 00:32:18,957
+Seriously, it's insane.
+
+357
+00:32:20,390 --> 00:32:21,213
+I'll see you guys on Tuesday.
+
+358
+00:32:23,240 --> 00:32:23,784
+I'm crying.
+
+359
+00:32:26,280 --> 00:32:26,891
+No, seriously.
+
+360
+00:32:27,380 --> 00:32:27,887
+That means a lot.
+
+361
+00:32:28,860 --> 00:32:30,344
+I... Thank you.
+
+362
+00:32:32,670 --> 00:32:33,170
+I'm going to go.
+
+363
+00:32:33,970 --> 00:32:35,446
+This is not going to be much of an outro.
+
+364
+00:32:35,870 --> 00:32:36,370
+Good night.
+
+365
+00:32:36,450 --> 00:32:36,960
+See you Tuesday.
+
+366
+00:32:37,450 --> 00:32:38,049
+Multiversus.
+
+367
+00:32:38,090 --> 00:32:38,598
+I'm excited.
+
+368
+00:32:38,700 --> 00:32:39,140
+Let's go.
+
+369
+00:32:39,140 --> 00:32:39,520
+Let's go.
+
+370
+00:32:39,520 --> 00:32:40,000
+Let's go.
+
+371
+00:32:40,000 --> 00:32:40,500
+See you soon.
+
+372
+00:32:40,600 --> 00:32:42,441
+Good night.
+
+373
+00:32:54,990 --> 00:32:55,490
+Thank you.
+
+374
+00:33:30,340 --> 00:33:30,840
+So,
+
+375
+00:34:09,390 --> 00:34:10,151
+Thank you.
+
+376
+00:34:44,270 --> 00:34:44,770
+you

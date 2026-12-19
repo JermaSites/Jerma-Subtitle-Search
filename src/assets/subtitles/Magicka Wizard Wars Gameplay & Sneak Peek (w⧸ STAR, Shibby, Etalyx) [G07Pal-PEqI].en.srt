@@ -1,0 +1,255 @@
+1
+00:00:00,820 --> 00:00:25,950
+I am the rocket man they talk about I jump from star to star I'll walk it out hey what's going on guys my name is shibby and today we have a magical wizard wars preview so enjoy the gameplay I'm very excited for this upcoming title from paradox studios if you want to sign up for the alpha the link is in the video description so it's right down there anyways guys enjoy the video and I'll just uh... see you guys during that
+
+2
+00:00:26,970 --> 00:00:29,629
+Turning to the gameplay, this is how each match starts.
+
+3
+00:00:29,710 --> 00:00:33,207
+Remember, this is alpha or probably pre-alpha footage.
+
+4
+00:00:33,770 --> 00:00:37,870
+The rock wall falls, and then you and your team go to the cap points.
+
+5
+00:00:37,890 --> 00:00:39,489
+There are three cap points on the map.
+
+6
+00:00:39,610 --> 00:00:40,996
+The mini map is bottom left.
+
+7
+00:00:41,980 --> 00:00:46,020
+The three cap points are located top left, top right, and bottom middle.
+
+8
+00:00:46,100 --> 00:00:47,995
+A couple of my League of Legends friends
+
+9
+00:00:48,660 --> 00:00:55,258
+who saw some gameplay, or actually were there, said, hey Shibby, this kind of reminds me of a Dominion-style map.
+
+10
+00:00:55,920 --> 00:01:06,630
+And being an FPS player and a mobile player, it reminds me of playing Domination, where you cap the points and you help drive the other enemy team tickets down.
+
+11
+00:01:07,110 --> 00:01:15,469
+You will see the tickets are right above the mini-map on the left bottom side, and once they are to zero, the enemy team does not lose right away.
+
+12
+00:01:15,910 --> 00:01:17,929
+they need to be completely wiped off the map.
+
+13
+00:01:17,990 --> 00:01:21,110
+So it can be zero, and their four guys can still be running around.
+
+14
+00:01:21,150 --> 00:01:25,829
+You need to take them to zero tickets and kill them all because there is a revive feature.
+
+15
+00:01:26,090 --> 00:01:29,267
+As you will see, bottom middle, there is sort of like a skill bar.
+
+16
+00:01:29,930 --> 00:01:33,139
+I believe they called this your super bar or super meter.
+
+17
+00:01:33,640 --> 00:01:35,195
+Anyways, it doesn't really matter what it's called.
+
+18
+00:01:35,760 --> 00:01:44,239
+As you gather points for either capping objectives, defending, killing enemies, you will get your skill points, or basically your bar, will progress.
+
+19
+00:01:44,720 --> 00:01:52,079
+So the one option is your haste, the two option is revive, the three option is the Grim Reaper, and the four option is a meteor strike.
+
+20
+00:01:52,600 --> 00:01:56,880
+Say you're on the Grim Reaper, so that'd be the three option, you use it, your whole bar goes away.
+
+21
+00:01:56,900 --> 00:01:58,719
+It doesn't go down like just one.
+
+22
+00:01:58,780 --> 00:02:00,508
+That's one thing that is very important.
+
+23
+00:02:00,890 --> 00:02:07,388
+For those of you who have never played Magicka before, I bet you you are very confused about what you're watching, so let's try to go over it very quickly.
+
+24
+00:02:07,990 --> 00:02:13,339
+As you will see, once again, bottom middle, next to my super bar or skill bar, there are eight elements.
+
+25
+00:02:13,920 --> 00:02:16,134
+That would be on my Q button, W, etc.
+
+26
+00:02:17,040 --> 00:02:18,848
+So, obviously we're playing on PC.
+
+27
+00:02:19,190 --> 00:02:20,544
+Hopefully that's pretty clear.
+
+28
+00:02:21,070 --> 00:02:26,668
+Anyways, you can queue up three spells and there's around 100 plus spell combinations at the moment.
+
+29
+00:02:27,230 --> 00:02:34,239
+Right now you cannot do your spells on your weapons like you could in the first game, that just wouldn't make sense, but once again it's alpha, things can change.
+
+30
+00:02:34,880 --> 00:02:40,720
+I believe I am showing you guys some death features, so just kind of where you respawn, and also what happens when you revive.
+
+31
+00:02:40,780 --> 00:02:45,149
+So I just called in a meteor strike, the meteors come down and just kind of blow everyone up.
+
+32
+00:02:45,850 --> 00:02:54,170
+But, one thing you guys need to remember is there is friendly fire, so you can do some serious trolling, and that goes without saying that you can just kill yourself straight out.
+
+33
+00:02:54,250 --> 00:02:55,464
+That does work too.
+
+34
+00:02:55,950 --> 00:03:00,108
+Alright, so we're going to be respawning here and then jumping towards the later half of the game.
+
+35
+00:03:00,450 --> 00:03:02,389
+Let's talk about the shielding for the second.
+
+36
+00:03:02,450 --> 00:03:05,458
+That kind of makes it like the fighting style of like counter, counter, counter.
+
+37
+00:03:06,260 --> 00:03:11,199
+As you can see, on the ground I casted a half arcane and half fire shield.
+
+38
+00:03:11,560 --> 00:03:20,850
+That means I'm going to get a 50% fire reduction from all fire spells and 50% damage reduction from all arcane or death spells.
+
+39
+00:03:20,870 --> 00:03:21,969
+So that's pretty nice.
+
+40
+00:03:22,010 --> 00:03:23,949
+It's kind of my default spell shield.
+
+41
+00:03:24,010 --> 00:03:27,046
+I kind of like that because being lit on fire is never fun.
+
+42
+00:03:27,750 --> 00:03:29,079
+We can also self-heal.
+
+43
+00:03:29,160 --> 00:03:29,818
+That's something you do.
+
+44
+00:03:29,880 --> 00:03:32,696
+You just do the middle mouse button and that would be a self-cast.
+
+45
+00:03:33,300 --> 00:03:41,370
+As we're capping this point, the dragon or the snake or whatever that is in the ground spawns and there's two minions that just sit there and kind of defend.
+
+46
+00:03:41,450 --> 00:03:42,583
+So that's kind of what's going on there.
+
+47
+00:03:43,250 --> 00:03:46,319
+As you see, the tickets for the enemy team is dropping really low.
+
+48
+00:03:46,840 --> 00:03:50,258
+I'm gonna go for the last cap point because you need a point to respawn.
+
+49
+00:03:50,700 --> 00:03:51,733
+And here's the last enemy.
+
+50
+00:03:52,300 --> 00:03:58,830
+I then take him out there, and pretty much I'm gonna cap out this point, and I believe there are still two enemies left on the mini-map.
+
+51
+00:03:58,910 --> 00:04:01,266
+As you can see, bottom left, or there's still three.
+
+52
+00:04:01,810 --> 00:04:05,569
+So I'm gonna be dropping mines here, trying to take him out, and close out the game.
+
+53
+00:04:05,810 --> 00:04:10,030
+Now, if you guys are thinking in a traditional MOBA sense, there is no leveling during the game.
+
+54
+00:04:10,030 --> 00:04:12,880
+You just have all the spells available to you, and you just kind of do that.
+
+55
+00:04:13,000 --> 00:04:17,140
+However, I do believe there will be profile leveling and all that kind of good stuff.
+
+56
+00:04:17,200 --> 00:04:17,938
+We end up winning here.
+
+57
+00:04:18,000 --> 00:04:20,876
+I go seven and three, top scoring on my team like a boss.
+
+58
+00:04:21,660 --> 00:04:23,020
+And yeah, that's some gameplay, guys.
+
+59
+00:04:23,040 --> 00:04:23,848
+It's going to be free to play.
+
+60
+00:04:24,030 --> 00:04:24,542
+Once again, sign up.
+
+61
+00:04:24,910 --> 00:04:26,767
+Link for the alpha in the description.
+
+62
+00:04:27,130 --> 00:04:32,330
+If you guys want to see more Magicka gameplay, feel free to stick around on Machinima Realm or come check out my channel.
+
+63
+00:04:32,370 --> 00:04:33,380
+That is Shibby2142.
+
+64
+00:04:33,400 --> 00:04:36,604
+Thanks for watching, guys, and hopefully I'll see you next time.

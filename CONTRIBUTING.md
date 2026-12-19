@@ -62,7 +62,10 @@ While these technically fall into the categories mentioned [here](#examples-of-v
 
 If you find something that needs editing while using the site you can use the edit buttons that appear when hovering a line to edit it on GitHub.
 
-When creating new lines timestamps don't have to be _super_ accurate - just make sure it's within ~2 seconds, preferably too early than too late.
+Subtitles use the [SRT format](https://en.wikipedia.org/wiki/SubRip#Format).
+
+When creating new subtitles timestamps don't have to be _super_ accurate - just make sure they're within ~2 seconds, preferably too early than too late.
+The numbers don't need to be updated when adding or removing subtitles, any number works.
 
 If you want to make a lot of edits, have a look at [detect_hallucinations.py](/src/scripts/detect_hallucinations.py) to aid in finding lines that need editing.
 
@@ -113,16 +116,11 @@ Sometimes after Jerma says goodbye at the end of a stream or video a few words/s
 
 ## Video Info Editing
 
-If you want to edit [Subtitles.json](https://subtitlefiles.jerma.io/file/jerma-subtitles/Subtitles.json) [open an issue](https://github.com/JermaSites/Jerma-Subtitle-Search/issues/new?template=video-info-edit-request.yml).
+Video info is stored in [videos.json](/src/assets/videos.json), which can be edited the same way as subtitles, or you can [open an issue](https://github.com/JermaSites/Jerma-Subtitle-Search/issues/new?template=video-info-edit-request.yml).
 
 ### Adding stream dates & titles
 
 Most old streams might not have stream titles or accurate dates available.
-
-### Overwriting thumbnails
-
-A lot of stream VOD thumbnails are just screenshots from random moments.  
-The only prerequisites are: thumbnails should be 16:9 and SFW.
 
 > Contributions that don't fit into any of these categories are welcome too.
 

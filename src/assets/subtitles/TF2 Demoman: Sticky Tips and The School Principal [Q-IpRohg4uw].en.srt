@@ -1,0 +1,339 @@
+1
+00:00:06,950 --> 00:00:10,288
+Hey, what is going on, everybody?
+
+2
+00:00:10,710 --> 00:00:14,727
+Jerma here with a Team Fortress 2 gameplay commentary.
+
+3
+00:00:15,370 --> 00:00:30,300
+And tonight, gonna be playing as the Demoman, using the Sticky Bomb Launcher, of course, the half-Zatoichi and the Lock and Load, which has become my default Demoman setup ever since I got the strange Lock and Load a few days ago.
+
+4
+00:00:31,000 --> 00:00:34,960
+Now, this video, I want to really bring up something very, very important about the Demoman.
+
+5
+00:00:35,020 --> 00:00:42,570
+I want to give you a couple of tips, a couple of strategies to use, because I've never done a Demoman tip video.
+
+6
+00:00:42,630 --> 00:00:50,119
+I think I said one or two things maybe a long time ago about it, but I want to give you some real strategies, at least with the Sticky Launcher.
+
+7
+00:00:50,880 --> 00:00:56,078
+Because with the lock and load and with the default grenade launcher, it's kind of spam.
+
+8
+00:00:56,660 --> 00:00:58,376
+You get lucky sometimes with air shots.
+
+9
+00:00:58,780 --> 00:01:00,979
+You have to time it, you have to lead your targets, that type of thing.
+
+10
+00:01:01,040 --> 00:01:05,979
+But the sticky launcher can be a real pain in the butt for a lot of people.
+
+11
+00:01:06,320 --> 00:01:07,715
+And I'm here to save the day.
+
+12
+00:01:08,200 --> 00:01:09,380
+Jerma saves the day.
+
+13
+00:01:09,380 --> 00:01:10,280
+Hold on just one second.
+
+14
+00:01:10,280 --> 00:01:10,908
+Excuse me, hold on one.
+
+15
+00:01:11,780 --> 00:01:14,978
+You think you're going to be teaching anyone something without me here?
+
+16
+00:01:15,400 --> 00:01:15,948
+Who the hell are you?
+
+17
+00:01:16,740 --> 00:01:17,793
+I'm the principal.
+
+18
+00:01:18,420 --> 00:01:19,519
+of the local school.
+
+19
+00:01:19,600 --> 00:01:21,386
+Oh, okay.
+
+20
+00:01:22,830 --> 00:01:24,848
+I mean, this is a Team Fortress 2 video.
+
+21
+00:01:25,070 --> 00:01:28,549
+I don't think you really, I mean, I don't think you need to be here.
+
+22
+00:01:28,650 --> 00:01:30,510
+It's not like really math or anything.
+
+23
+00:01:30,510 --> 00:01:31,721
+How dare you?
+
+24
+00:01:32,690 --> 00:01:34,917
+I am the school principal.
+
+25
+00:01:35,700 --> 00:01:37,535
+That means what I say goes.
+
+26
+00:01:38,200 --> 00:01:42,138
+And if you don't like that, then I'm gonna give you a math problem to screw with your brain.
+
+27
+00:01:42,520 --> 00:01:43,316
+2 plus 2 is 4.
+
+28
+00:01:43,540 --> 00:01:44,380
+4 plus 4 is 8.
+
+29
+00:01:44,400 --> 00:01:45,799
+Stop, stop, stop, stop, stop, stop.
+
+30
+00:01:45,900 --> 00:01:46,859
+Okay, I understand.
+
+31
+00:01:46,920 --> 00:01:47,852
+You're the school principal.
+
+32
+00:01:48,500 --> 00:01:52,179
+And if there's one thing I know about principals, they don't like this chant.
+
+33
+00:01:52,300 --> 00:01:53,075
+You better not do it.
+
+34
+00:01:53,360 --> 00:01:54,379
+Homework sucks.
+
+35
+00:01:54,460 --> 00:01:54,920
+No, stop.
+
+36
+00:01:54,920 --> 00:01:55,759
+Homework sucks.
+
+37
+00:01:55,800 --> 00:01:56,300
+Stop it.
+
+38
+00:01:56,300 --> 00:01:57,200
+Homework sucks.
+
+39
+00:01:57,220 --> 00:01:57,380
+Stop it.
+
+40
+00:01:57,380 --> 00:01:57,920
+My only weakness.
+
+41
+00:01:57,920 --> 00:01:58,673
+Homework sucks.
+
+42
+00:01:59,080 --> 00:01:59,957
+Homework sucks.
+
+43
+00:02:00,140 --> 00:02:01,359
+Homework sucks.
+
+44
+00:02:01,420 --> 00:02:02,336
+You did it.
+
+45
+00:02:02,560 --> 00:02:03,060
+He's gone.
+
+46
+00:02:04,200 --> 00:02:04,733
+Well, for now.
+
+47
+00:02:05,020 --> 00:02:05,692
+He's gone for now.
+
+48
+00:02:06,100 --> 00:02:08,499
+And is this even a Team Fortress video anymore?
+
+49
+00:02:08,580 --> 00:02:11,470
+This turned into, like, Outer Space Adventures with Jerma.
+
+50
+00:02:11,530 --> 00:02:12,443
+What the hell is going on?
+
+51
+00:02:12,950 --> 00:02:16,066
+Anyways, so Demoman sticky bump tips.
+
+52
+00:02:16,830 --> 00:02:18,997
+Without that guy here anymore, we can get into this, so...
+
+53
+00:02:20,040 --> 00:02:21,314
+The sticky launcher.
+
+54
+00:02:21,840 --> 00:02:27,969
+So what you want to do with this thing, the most important thing about the sticky launcher, is setting traps for people.
+
+55
+00:02:28,430 --> 00:02:34,529
+And that does not necessarily mean hiding behind a corner with five stickies on a doorway.
+
+56
+00:02:34,850 --> 00:02:38,246
+When I say sticky trap, I mean real-time sticky traps.
+
+57
+00:02:39,090 --> 00:02:44,819
+Think of a landmine system where you're dropping landmines where you know people are going to walk.
+
+58
+00:02:45,300 --> 00:02:51,229
+And if somebody's chasing you, especially if it is a pyro, you are going to see this at least two or three times in this video.
+
+59
+00:02:51,670 --> 00:02:55,919
+A pyro will be chasing me or any close quarters, like a scout or something like that.
+
+60
+00:02:56,460 --> 00:03:01,077
+drop the stickies where they are running, kind of like a breadcrumb trail to you.
+
+61
+00:03:01,900 --> 00:03:09,949
+So pretend you're Hansel and Gretel, and the person chasing you is the witch, and you're dropping the stickies down, so when they walk over the trail, you can detonate it.
+
+62
+00:03:10,390 --> 00:03:17,928
+And it might not kill them for the first sticky, or even the second sticky, but a lot of times it only takes two or three, and for the most part, people will still chase you.
+
+63
+00:03:18,610 --> 00:03:22,680
+So definitely check out the breadcrumb trail in quotes.
+
+64
+00:03:22,740 --> 00:03:23,627
+I guess that could be what it is.
+
+65
+00:03:25,280 --> 00:03:31,239
+But the second technique I want to talk about is one that a lot of people do anyways, but I want to cover it just because some people still don't do it.
+
+66
+00:03:31,720 --> 00:03:33,435
+It is the blind fire technique.
+
+67
+00:03:33,980 --> 00:03:40,649
+And that is where if you know there are people around a corner, don't try and make a trap on the right side or wait for them to come around.
+
+68
+00:03:41,210 --> 00:03:46,640
+Just shoot in a space across the corner or around the corner where you know people are going to be.
+
+69
+00:03:46,720 --> 00:03:49,596
+Because think about every single choke point in Team Fortress.
+
+70
+00:03:50,260 --> 00:03:56,649
+there's always going to be a ton of people around certain corners, especially on payload and especially on control point.
+
+71
+00:03:57,270 --> 00:04:10,160
+So once you get the knowledge of the maps, definitely use this blind fire technique, and that follows up with another technique, and it's not even really a technique, but still there are people that don't have this, and I was one of those people that originally I did not have this enabled.
+
+72
+00:04:10,740 --> 00:04:12,736
+Turn on hit sounds.
+
+73
+00:04:13,200 --> 00:04:14,418
+You go to advanced options.
+
+74
+00:04:14,580 --> 00:04:17,177
+This is also, by the way, how to turn on the numbers, the damage numbers.
+
+75
+00:04:17,640 --> 00:04:24,029
+So go to advanced options, turn on play as sound when an enemy is hit, it's something like that, and the damage numbers as text.
+
+76
+00:04:24,490 --> 00:04:35,159
+You want both of those, especially the first one, because what this allows you to do is blind fire around corners and get the ding sound and know, okay, there's people there, let me shoot more and kill four people.
+
+77
+00:04:35,820 --> 00:04:39,220
+And it did take me a long time to turn those on, and I really don't know why.
+
+78
+00:04:39,280 --> 00:04:40,809
+I think I just didn't like change.
+
+79
+00:04:42,740 --> 00:04:44,538
+But this is going to wrap up the video, guys.
+
+80
+00:04:44,700 --> 00:04:46,310
+Thank you so much for watching.
+
+81
+00:04:46,370 --> 00:04:47,285
+I really do appreciate it.
+
+82
+00:04:47,610 --> 00:04:48,825
+Hopefully you got something out of this.
+
+83
+00:04:49,270 --> 00:04:53,248
+I know there's a bunch more tips I can give, but these are just the ones that I like to use.
+
+84
+00:04:53,630 --> 00:04:55,305
+These are the ones that help me the most.
+
+85
+00:04:55,910 --> 00:04:59,773
+So yeah, I'll catch you guys all next time, and take care, everybody.

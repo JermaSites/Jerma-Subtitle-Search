@@ -1,0 +1,359 @@
+1
+00:00:08,950 --> 00:00:10,124
+Hey, what is going on everybody?
+
+2
+00:00:10,570 --> 00:00:24,779
+Jermock here with a Team Fortress 2 gameplay commentary, and tonight I'm going to be playing as the Spy with the L'étranger, the Conniver's Kunai, and the default sapper, not the rewind weirdo one.
+
+3
+00:00:25,640 --> 00:00:30,177
+Also using the Dead Ringer, going back to my favorite watch out of all three.
+
+4
+00:00:30,840 --> 00:00:32,319
+But this video's gonna talk about a couple things.
+
+5
+00:00:32,420 --> 00:00:34,295
+First of all, it's gonna talk about keybindings.
+
+6
+00:00:34,980 --> 00:00:43,289
+And the reason why I'm bringing up keybindings in this video is because, very specifically, in about ten seconds, I do something horrible.
+
+7
+00:00:43,770 --> 00:00:48,329
+I actually open up the menu for the server, like the map info button.
+
+8
+00:00:48,690 --> 00:00:50,129
+And it ruins my whole tear.
+
+9
+00:00:50,210 --> 00:00:51,389
+I'm on a little tear right here.
+
+10
+00:00:51,430 --> 00:00:53,325
+I get like three, four, maybe five kills in a row.
+
+11
+00:00:53,970 --> 00:00:59,319
+And then it all goes to complete hell when I accidentally hit I instead of nine.
+
+12
+00:00:59,900 --> 00:01:05,340
+I was trying to disguise as an enemy spy, and my fat fingers hit I instead of nine.
+
+13
+00:01:05,400 --> 00:01:06,499
+And it really was horrible.
+
+14
+00:01:06,580 --> 00:01:09,117
+See, right here, it's just, oh, here's the map info.
+
+15
+00:01:09,520 --> 00:01:10,438
+And it gets me killed.
+
+16
+00:01:10,520 --> 00:01:12,199
+And it really screwed up my routine.
+
+17
+00:01:12,260 --> 00:01:13,894
+And that's why I want to bring up key bindings.
+
+18
+00:01:14,620 --> 00:01:22,559
+and how it's really, really important to make your keybindings exactly how you want them right when you install a game.
+
+19
+00:01:23,080 --> 00:01:24,919
+And also, the same thing can be said for sensitivity.
+
+20
+00:01:25,000 --> 00:01:28,109
+I'm gonna give you my sensitivity, because I get this asked more often than not.
+
+21
+00:01:28,650 --> 00:01:29,789
+What is my mouse sensitivity?
+
+22
+00:01:29,850 --> 00:01:30,598
+I'll say that right off the bat.
+
+23
+00:01:31,670 --> 00:01:33,766
+It is 3.56 in Team Fortress 2.
+
+24
+00:01:34,310 --> 00:01:35,985
+Now, it changes from game to game.
+
+25
+00:01:36,590 --> 00:01:43,220
+Now, what I have for sensitivity in TF2 is not going to be the same that I'm going to have in something like Call of Duty or something like Tribes.
+
+26
+00:01:43,340 --> 00:01:45,837
+I always change my sensitivity in FPS games.
+
+27
+00:01:46,260 --> 00:01:47,203
+But for TF2, it is 3.56.
+
+28
+00:01:49,470 --> 00:01:52,770
+I tend to gravitate towards middle-of-the-road sensitivity.
+
+29
+00:01:52,850 --> 00:01:56,020
+So if it's not middle-of-the-road, then it's gonna be pretty low.
+
+30
+00:01:56,160 --> 00:02:00,538
+Because, I mean, in FPS games at least, I move my hands around all the time like a freak show.
+
+31
+00:02:00,960 --> 00:02:02,414
+So I gotta have it middle to low.
+
+32
+00:02:03,040 --> 00:02:06,837
+Now, that might not be good for you, but that's the thing about sensitivity, guys.
+
+33
+00:02:07,540 --> 00:02:10,808
+Me telling you my sensitivity is like telling you who my doctor is.
+
+34
+00:02:11,690 --> 00:02:12,886
+It's kind of irrelevant.
+
+35
+00:02:13,210 --> 00:02:15,747
+You don't really care about that because it's completely different for you.
+
+36
+00:02:16,190 --> 00:02:21,950
+My doctor that diagnosed me with something like Crohn's disease... I mean, if you don't have Crohn's disease, you don't need to see that doctor.
+
+37
+00:02:22,090 --> 00:02:25,788
+So unless we both have Crohn's disease, I can't... This is a bad analogy.
+
+38
+00:02:26,170 --> 00:02:27,057
+So I'm going to just move on.
+
+39
+00:02:28,770 --> 00:02:29,643
+But you get the idea, though.
+
+40
+00:02:30,070 --> 00:02:32,630
+Sensitivity is all about personal preference.
+
+41
+00:02:32,690 --> 00:02:33,380
+It's all about you.
+
+42
+00:02:34,070 --> 00:02:36,019
+And it doesn't really have anything to do with anybody else.
+
+43
+00:02:36,220 --> 00:02:36,787
+Let's put it that way.
+
+44
+00:02:37,800 --> 00:02:44,749
+But going back to keybindings, which is the whole topic of this video and why it's very important, because you need to get away from situations like the thing you just saw.
+
+45
+00:02:45,290 --> 00:02:56,650
+I've had that happen a bunch of times in games where I don't put my stuff correctly, and I have buttons that are all over the map and in places where they really shouldn't be that are not convenient for me, and I get myself killed.
+
+46
+00:02:56,730 --> 00:03:03,999
+That's happened in at least five games, I could probably name you right now, but it's probably every major FPS I've played in the last year.
+
+47
+00:03:04,960 --> 00:03:10,149
+So talking about keybindings, talking about what kind of keybindings you should have, I'm going to completely recommend this right now.
+
+48
+00:03:10,790 --> 00:03:16,368
+If you do not have a mouse that has extra buttons on it, you gotta get one.
+
+49
+00:03:16,890 --> 00:03:18,509
+It is like night and day, guys.
+
+50
+00:03:18,610 --> 00:03:21,798
+If you can get something like a death adder, like the Razer DeathAdder, it's what I use.
+
+51
+00:03:22,460 --> 00:03:27,940
+or really any mouse that has buttons on it, as long as it's not one of those crazy mice that has like 30 buttons on it.
+
+52
+00:03:27,960 --> 00:03:29,014
+I don't know how people use those.
+
+53
+00:03:29,440 --> 00:03:31,557
+They just get in my head and I get a headache from looking at them.
+
+54
+00:03:31,900 --> 00:03:40,599
+But if you have at least two or three buttons on your mouse, on near your thumb or near your ring finger or something like that, it can change your whole gaming world.
+
+55
+00:03:41,280 --> 00:03:44,977
+Specifically in TF2, my thumb, where my hand sits,
+
+56
+00:03:45,660 --> 00:03:48,258
+My first button on my mouse is for melee.
+
+57
+00:03:48,540 --> 00:03:49,507
+That's to switch to melee.
+
+58
+00:03:50,010 --> 00:03:52,547
+And the bottom button on my mouse is to pull up the disguise menu.
+
+59
+00:03:52,990 --> 00:03:54,304
+It's specifically set there for spy.
+
+60
+00:03:54,810 --> 00:03:57,680
+Middle mouse button for me is to switch between two different weapons.
+
+61
+00:03:57,800 --> 00:03:58,651
+Previous and the next.
+
+62
+00:03:59,380 --> 00:04:00,312
+So what this does...
+
+63
+00:04:00,960 --> 00:04:06,487
+is this frees up my left hand from having to hit something like Q or E or R or like 3 or 4.
+
+64
+00:04:08,690 --> 00:04:13,739
+It lets me keep my hand on WASD and my thumb on space, and I don't have to move it.
+
+65
+00:04:14,140 --> 00:04:20,009
+I have all total control over those weird situational things with my thumb on my right hand.
+
+66
+00:04:20,670 --> 00:04:23,289
+It is completely and totally unbelievable.
+
+67
+00:04:23,470 --> 00:04:24,929
+I highly recommend it, guys.
+
+68
+00:04:24,990 --> 00:04:25,965
+You will get so used to it.
+
+69
+00:04:26,330 --> 00:04:38,140
+And anything from MMOs to MOBAs, having those extra buttons to map to certain things really helps you be a lot less clunky and clumsy in a lot of situations where you would have been clumsy and clunky.
+
+70
+00:04:38,680 --> 00:04:40,853
+Just from changing over, I've been using the same mouse for...
+
+71
+00:04:41,980 --> 00:04:47,090
+over a year now, but before I used to use it, my key bindings were so screwy-louy.
+
+72
+00:04:47,210 --> 00:04:50,789
+I'd have my, like, F key and R and T for certain things.
+
+73
+00:04:50,910 --> 00:04:52,297
+Now it's just all on my right hand.
+
+74
+00:04:52,820 --> 00:04:53,698
+I don't gotta worry about it.
+
+75
+00:04:53,800 --> 00:04:54,477
+It's just right there.
+
+76
+00:04:54,600 --> 00:04:55,080
+Click, click.
+
+77
+00:04:55,080 --> 00:04:58,356
+I can click it, does it, everything I want it to, and I highly recommend it.
+
+78
+00:04:59,240 --> 00:05:02,168
+So before this video ends, I want to bring up one more time and reiterate it.
+
+79
+00:05:02,710 --> 00:05:03,985
+Check your key bindings.
+
+80
+00:05:04,450 --> 00:05:06,589
+Make sure they're in a very convenient place for you.
+
+81
+00:05:06,670 --> 00:05:13,029
+Make sure everything, every key, is either unbound or you have it set to exactly where you want it.
+
+82
+00:05:13,510 --> 00:05:18,519
+And do something like the concise spy menu, which is what I change to after this video, believe it or not.
+
+83
+00:05:19,000 --> 00:05:20,319
+And stuff like that.
+
+84
+00:05:20,380 --> 00:05:22,955
+But really just research your game and find out what works for you.
+
+85
+00:05:23,740 --> 00:05:25,896
+Just get yourself in the keybind mindset.
+
+86
+00:05:26,380 --> 00:05:28,053
+But that's going to wrap up the video, guys.
+
+87
+00:05:28,880 --> 00:05:29,738
+Thank you so much for watching.
+
+88
+00:05:29,820 --> 00:05:30,834
+I really do appreciate it.
+
+89
+00:05:31,240 --> 00:05:32,319
+And I'll see you guys all soon.
+
+90
+00:05:32,360 --> 00:05:34,586
+And of course, take care, everybody.

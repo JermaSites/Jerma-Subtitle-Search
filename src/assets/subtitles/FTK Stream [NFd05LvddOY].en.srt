@@ -1,0 +1,9227 @@
+1
+00:00:02,710 --> 00:00:03,253
+Hello!
+
+2
+00:00:06,570 --> 00:00:09,099
+We're an hour and ten minutes late, but who cares?
+
+3
+00:00:12,110 --> 00:00:13,549
+Good, good, good, good, good.
+
+4
+00:00:13,610 --> 00:00:14,293
+Hi, how are you?
+
+5
+00:00:16,300 --> 00:00:18,891
+I am as excited... Get these people away from me, by the way.
+
+6
+00:00:21,080 --> 00:00:23,811
+If you're within like a ten second radius of the king.
+
+7
+00:00:26,180 --> 00:00:27,834
+We have a little bit of... We have some problems.
+
+8
+00:00:28,580 --> 00:00:29,478
+We're trying to get through.
+
+9
+00:00:29,600 --> 00:00:31,835
+There are currently, I think, two or three hundred people on the server right now.
+
+10
+00:00:32,560 --> 00:00:35,890
+Welcome to FTK, the first alpha test of FTK.
+
+11
+00:00:39,020 --> 00:00:40,034
+It's a 10 second race.
+
+12
+00:00:40,440 --> 00:00:41,400
+I'm Jerma, how are you?
+
+13
+00:00:41,420 --> 00:00:41,920
+Good to see you.
+
+14
+00:00:42,740 --> 00:00:45,753
+We've been debugging back and forth.
+
+15
+00:00:47,220 --> 00:00:51,027
+But the kingdom is currently full with people at the moment.
+
+16
+00:00:52,370 --> 00:00:53,495
+Some of which I don't know where they are.
+
+17
+00:00:56,750 --> 00:00:58,907
+Early access, early access, yes.
+
+18
+00:00:59,250 --> 00:01:00,454
+Yes, very much so.
+
+19
+00:01:02,540 --> 00:01:04,980
+This is the first he killed three people.
+
+20
+00:01:05,040 --> 00:01:06,214
+I didn't kill anybody, okay?
+
+21
+00:01:06,680 --> 00:01:08,131
+I've been debugging his server!
+
+22
+00:01:09,380 --> 00:01:10,830
+Well, I haven't, but there's been some devs.
+
+23
+00:01:12,360 --> 00:01:15,980
+If you're in the game right now, a couple of very important things.
+
+24
+00:01:16,040 --> 00:01:17,268
+Actually, I need to tweet this.
+
+25
+00:01:17,590 --> 00:01:19,602
+I don't even know where the fuck is my phone.
+
+26
+00:01:21,050 --> 00:01:23,120
+I have no idea where my phone is.
+
+27
+00:01:25,110 --> 00:01:28,604
+Way more people were interested in this than I thought were.
+
+28
+00:01:30,270 --> 00:01:31,563
+There is no whitelist.
+
+29
+00:01:32,330 --> 00:01:38,730
+We had to can that last second because there was a lot of API problems that we had to work around.
+
+30
+00:01:38,870 --> 00:01:42,179
+But no shit, Sherlock.
+
+31
+00:01:42,580 --> 00:01:44,310
+Look, I know, I know, I know.
+
+32
+00:01:45,940 --> 00:01:46,830
+It's a new video game.
+
+33
+00:01:47,640 --> 00:01:55,720
+Look, I'm outside right now and I got a fucking paddle and I'm in a boat and we're just rowing.
+
+34
+00:01:55,920 --> 00:01:57,159
+We're just rowing in the water.
+
+35
+00:01:57,200 --> 00:01:58,784
+No one's ever done anything like this before.
+
+36
+00:02:00,770 --> 00:02:02,277
+We're charting new territory!
+
+37
+00:02:05,370 --> 00:02:05,870
+Show us?
+
+38
+00:02:07,970 --> 00:02:09,076
+Oh, we can show you right now.
+
+39
+00:02:11,970 --> 00:02:13,058
+It's an eight-year-old game.
+
+40
+00:02:14,690 --> 00:02:25,170
+Little did Jerma985 think that 5,000 people all trying to connect to the same server at the same time, even with like three servers and a bunch of shit in place.
+
+41
+00:02:25,210 --> 00:02:26,507
+I mean, he's just a fucking idiot.
+
+42
+00:02:26,730 --> 00:02:29,084
+That's all you need to know.
+
+43
+00:02:30,170 --> 00:02:33,156
+Anyways, I'm surprised no one's tried to attack me as the king.
+
+44
+00:02:34,820 --> 00:02:37,433
+But if you can see the screen here, I'm not sure if we can see anything.
+
+45
+00:02:38,820 --> 00:02:39,382
+This is the kingdom.
+
+46
+00:02:43,520 --> 00:02:44,148
+Welcome, everybody.
+
+47
+00:02:45,080 --> 00:02:47,069
+There are currently fucking hundreds of people in here.
+
+48
+00:02:49,400 --> 00:02:50,388
+And you know how this game works.
+
+49
+00:02:51,920 --> 00:02:55,379
+So if anyone gets too close... I'm going to my throne room.
+
+50
+00:02:55,560 --> 00:02:57,623
+I'm like, guards, stay with me.
+
+51
+00:03:03,110 --> 00:03:05,001
+If anybody tries anything, just get rid of him.
+
+52
+00:03:06,610 --> 00:03:07,314
+Push him off.
+
+53
+00:03:10,390 --> 00:03:12,429
+This is my bedroom, if you wanted to see.
+
+54
+00:03:12,490 --> 00:03:14,940
+There's a ton of people in my... I don't feel safe right now.
+
+55
+00:03:15,040 --> 00:03:15,968
+We look like crazy.
+
+56
+00:03:17,440 --> 00:03:18,790
+Oh, and there's the music!
+
+57
+00:03:20,040 --> 00:03:22,104
+Welcome, everybody, to Fuck the King!
+
+58
+00:03:24,930 --> 00:03:26,208
+Oh, it's because they're all children.
+
+59
+00:03:26,370 --> 00:03:27,937
+Right, okay, I get it.
+
+60
+00:03:30,850 --> 00:03:31,804
+Somebody just punched me.
+
+61
+00:03:32,170 --> 00:03:33,022
+Somebody just punched me.
+
+62
+00:03:33,590 --> 00:03:34,188
+I don't know who it was.
+
+63
+00:03:34,250 --> 00:03:36,875
+Alright, I'm gonna go down to my throne.
+
+64
+00:03:39,980 --> 00:03:41,474
+The server actually is stable.
+
+65
+00:03:42,160 --> 00:03:42,899
+You gotta be kidding me.
+
+66
+00:03:42,940 --> 00:03:44,612
+I'm so happy right now the server's stable.
+
+67
+00:03:45,640 --> 00:03:46,682
+We were getting fucking screwed.
+
+68
+00:03:51,230 --> 00:03:51,992
+If you are under...
+
+69
+00:03:59,250 --> 00:04:02,766
+If you are under the age of five, you can't mine.
+
+70
+00:04:03,670 --> 00:04:05,589
+So that's why everyone, get away from me.
+
+71
+00:04:05,650 --> 00:04:06,456
+I'm gonna punch this person.
+
+72
+00:04:08,250 --> 00:04:09,109
+Wait, are you a mod?
+
+73
+00:04:09,170 --> 00:04:16,728
+Alright, this is the dining room.
+
+74
+00:04:17,750 --> 00:04:19,713
+You can't mine until you're five years old.
+
+75
+00:04:24,380 --> 00:04:26,187
+I can't believe, why is nobody trying to kill me?
+
+76
+00:04:26,970 --> 00:04:27,638
+This is the throne.
+
+77
+00:04:27,860 --> 00:04:31,359
+Alright, if you're on the throne... You just killed that person.
+
+78
+00:04:31,460 --> 00:04:32,783
+Okay, that person's dead.
+
+79
+00:04:39,500 --> 00:04:41,824
+Don't let anybody on the throne.
+
+80
+00:04:45,830 --> 00:04:47,096
+Somebody got killed.
+
+81
+00:04:50,410 --> 00:04:53,159
+Ladies and gentlemen, please welcome to the kingdom, all of you.
+
+82
+00:04:56,830 --> 00:04:57,736
+What did you throw to me?
+
+83
+00:04:58,280 --> 00:04:59,148
+The king needs to eat.
+
+84
+00:05:00,520 --> 00:05:01,619
+Get the fuck out of here!
+
+85
+00:05:01,700 --> 00:05:03,064
+Go exist in the kingdom!
+
+86
+00:05:08,360 --> 00:05:09,866
+Why are you all standing here?
+
+87
+00:05:13,360 --> 00:05:16,005
+Why are there a hundred of you standing in front of the throne?
+
+88
+00:05:18,690 --> 00:05:19,737
+Get out of my castle!
+
+89
+00:05:21,870 --> 00:05:22,760
+Okay, alright.
+
+90
+00:05:23,730 --> 00:05:30,358
+If the throne room has anyone in it in the next 15 seconds, you will die.
+
+91
+00:05:32,340 --> 00:05:46,879
+One, two, three, four, five, six, seven, eight, nine, 10, 11, 12, 13, 14,
+
+92
+00:05:53,950 --> 00:05:54,480
+Fifteen.
+
+93
+00:05:54,970 --> 00:05:56,284
+Oh, you just made it out.
+
+94
+00:05:56,830 --> 00:05:57,674
+Go exist!
+
+95
+00:06:00,910 --> 00:06:03,435
+My gods will protect me from all this bullshit.
+
+96
+00:06:05,920 --> 00:06:07,004
+Oh, this food is delicious.
+
+97
+00:06:10,920 --> 00:06:12,470
+You know, there's an entire kingdom.
+
+98
+00:06:13,900 --> 00:06:16,315
+In fact, it's so good to see you.
+
+99
+00:06:17,180 --> 00:06:19,852
+I may, in fact, have a song that I would like to sing.
+
+100
+00:06:21,680 --> 00:06:23,164
+It's so good to see everyone.
+
+101
+00:06:29,540 --> 00:06:30,932
+You're all so wonderful.
+
+102
+00:06:31,880 --> 00:06:33,892
+This is the first stream of the kingdom.
+
+103
+00:06:35,220 --> 00:06:37,159
+I think I have a song coming on.
+
+104
+00:06:37,220 --> 00:06:45,497
+What a little town.
+
+105
+00:06:46,960 --> 00:06:49,250
+What a quiet little village.
+
+106
+00:06:51,420 --> 00:06:57,837
+Every day, like the day before, absolutely beautiful.
+
+107
+00:06:58,900 --> 00:07:00,109
+There's so many people here.
+
+108
+00:07:01,460 --> 00:07:04,291
+Come with me.
+
+109
+00:07:06,760 --> 00:07:07,620
+What a quiet village.
+
+110
+00:07:07,640 --> 00:07:16,628
+The castle, and all of its participants, the hundreds of them.
+
+111
+00:07:18,570 --> 00:07:20,164
+I just have one thing to say to you.
+
+112
+00:07:20,930 --> 00:07:21,602
+Bonjour!
+
+113
+00:07:22,010 --> 00:07:22,510
+Bonjour!
+
+114
+00:07:22,850 --> 00:07:23,350
+Bonjour!
+
+115
+00:07:25,500 --> 00:07:28,776
+There goes the baker with his tray like always.
+
+116
+00:07:29,560 --> 00:07:30,144
+Don't hit me!
+
+117
+00:07:32,440 --> 00:07:33,727
+Every day it's just the same.
+
+118
+00:07:34,170 --> 00:07:35,545
+In the kingdom, just the same.
+
+119
+00:07:35,970 --> 00:07:36,543
+Alright, kill them!
+
+120
+00:07:36,870 --> 00:07:37,370
+Kill them!
+
+121
+00:07:37,830 --> 00:07:38,310
+Kill them!
+
+122
+00:07:38,310 --> 00:07:38,836
+They're attacking!
+
+123
+00:07:39,990 --> 00:07:40,490
+Kill them!
+
+124
+00:07:43,670 --> 00:07:46,636
+I'm going back to my castle!
+
+125
+00:07:48,300 --> 00:07:49,573
+I can't sprint!
+
+126
+00:07:50,220 --> 00:07:51,521
+Kill everyone!
+
+127
+00:08:01,310 --> 00:08:04,168
+We shouldn't have attacked them!
+
+128
+00:08:04,570 --> 00:08:09,270
+Okay, let's get back to the castle, because we just deleted like 30 people.
+
+129
+00:08:09,290 --> 00:08:11,670
+By the way, uh, this is the first ever test, uh, of FTK, sir.
+
+130
+00:08:11,710 --> 00:08:12,730
+There's no way I'm gonna die.
+
+131
+00:08:12,750 --> 00:08:14,012
+I am not gonna die.
+
+132
+00:08:33,150 --> 00:08:34,309
+Those are all babies.
+
+133
+00:08:34,350 --> 00:08:35,074
+How old were they?
+
+134
+00:08:36,360 --> 00:08:38,792
+Somebody just wrote, what am I supposed to do?
+
+135
+00:08:40,460 --> 00:08:41,148
+Kill this guy!
+
+136
+00:08:42,160 --> 00:08:43,158
+No, don't, don't, don't, don't.
+
+137
+00:08:43,260 --> 00:08:55,258
+A day like always, we check the garden and the stalls.
+
+138
+00:08:56,240 --> 00:08:57,559
+Every morning, just the same.
+
+139
+00:08:57,640 --> 00:09:04,746
+Me and my guards, we have to tame all the crazy people that will try to jump to the server at the same time that 5,000 connections crash the server.
+
+140
+00:09:09,370 --> 00:09:14,644
+Get them away from me.
+
+141
+00:09:16,730 --> 00:09:17,577
+Okay, let's... let's...
+
+142
+00:09:19,190 --> 00:09:21,928
+Delete the music from Beauty and the Pig.
+
+143
+00:09:22,190 --> 00:09:26,539
+Because we will get the vomit claimed in less than five minutes.
+
+144
+00:09:27,220 --> 00:09:28,990
+So we should probably get rid of it.
+
+145
+00:09:30,880 --> 00:09:31,869
+There goes the baker.
+
+146
+00:09:33,200 --> 00:09:38,468
+The vomit is going to be defucking deleted if you do not kill this music.
+
+147
+00:09:39,850 --> 00:09:41,205
+What a beautiful garden.
+
+148
+00:09:41,650 --> 00:09:42,944
+What a wonderful garden.
+
+149
+00:09:43,510 --> 00:09:45,349
+I couldn't think of any that have a random garden.
+
+150
+00:09:45,450 --> 00:09:47,209
+Thank you for your participation.
+
+151
+00:09:47,290 --> 00:09:49,450
+Thank you everyone for joining the server.
+
+152
+00:09:49,490 --> 00:09:52,013
+Where's the castle?
+
+153
+00:09:58,380 --> 00:10:00,773
+My trusted guards, let's go over them one by one.
+
+154
+00:10:02,040 --> 00:10:04,172
+Cad, the video game developer.
+
+155
+00:10:05,740 --> 00:10:06,240
+We're ready.
+
+156
+00:10:07,520 --> 00:10:08,020
+Destroyer.
+
+157
+00:10:08,840 --> 00:10:10,789
+Fresh-baked flakes, the cereal worker.
+
+158
+00:10:13,140 --> 00:10:14,039
+Are you a guard?
+
+159
+00:10:14,080 --> 00:10:15,205
+I don't know.
+
+160
+00:10:18,180 --> 00:10:20,494
+Supressor, the suit-based guard.
+
+161
+00:10:21,460 --> 00:10:22,606
+He doesn't know his own kingdom.
+
+162
+00:10:25,100 --> 00:10:28,040
+We must find... You have to eat food or you can't participate.
+
+163
+00:10:28,060 --> 00:10:29,450
+The king needs to get back to his castle.
+
+164
+00:10:29,510 --> 00:10:33,038
+Will one of the guards please show him how to get back to the castle?
+
+165
+00:10:34,180 --> 00:10:36,550
+And by the way, there is no whitelist on this server.
+
+166
+00:10:36,670 --> 00:10:40,620
+You are going to be manually landed because this fucking API was fucked!
+
+167
+00:10:44,490 --> 00:10:44,990
+My kingdom.
+
+168
+00:10:45,370 --> 00:10:46,998
+I'm currently in the Outer Lands right now.
+
+169
+00:10:49,470 --> 00:10:50,849
+TP me to the castle.
+
+170
+00:10:50,910 --> 00:10:52,595
+The king requires a TP to the castle.
+
+171
+00:10:54,220 --> 00:10:56,607
+Because he's stupid and doesn't know where his own shit is.
+
+172
+00:11:01,360 --> 00:11:02,499
+TP me to the castle.
+
+173
+00:11:02,580 --> 00:11:03,444
+I don't know where it is.
+
+174
+00:11:04,510 --> 00:11:06,052
+The king can cheat if he wants to.
+
+175
+00:11:11,380 --> 00:11:15,816
+Can I just say, oh, and there's the throne room.
+
+176
+00:11:16,920 --> 00:11:17,979
+My beautiful throne.
+
+177
+00:11:18,020 --> 00:11:23,640
+Nice fail RP, somebody said in the chat room.
+
+178
+00:11:23,660 --> 00:11:25,045
+Well, that person can fuck off.
+
+179
+00:11:29,180 --> 00:11:30,385
+Currently in my throne room.
+
+180
+00:11:31,670 --> 00:11:35,163
+The king will exist here until someone just punched me.
+
+181
+00:11:36,850 --> 00:11:38,245
+Get that person out of here.
+
+182
+00:11:38,730 --> 00:11:40,349
+I don't want them in my kingdom.
+
+183
+00:11:40,410 --> 00:11:41,613
+I don't want them near my throne.
+
+184
+00:11:47,390 --> 00:11:48,899
+Currently 31 years old.
+
+185
+00:11:50,910 --> 00:11:54,218
+And if we could start to... I know at least 30 people died right there.
+
+186
+00:11:54,900 --> 00:11:58,812
+If we could bring some more people into the server, it would be fantastic for you.
+
+187
+00:12:01,680 --> 00:12:05,465
+It's been one year, and the harvest has been completely fruitful.
+
+188
+00:12:18,640 --> 00:12:18,920
+Why?
+
+189
+00:12:18,920 --> 00:12:20,599
+Why did this happen?
+
+190
+00:12:20,720 --> 00:12:21,220
+Fuck.
+
+191
+00:12:29,830 --> 00:12:31,845
+I would like to address the crowd, if I may.
+
+192
+00:12:32,550 --> 00:12:33,956
+I'm going to go up to my balcony.
+
+193
+00:12:37,410 --> 00:12:38,716
+Whoops, that's a wall.
+
+194
+00:12:41,830 --> 00:12:45,898
+Remember, there are up to two, three, four hundred people in the server at the same time.
+
+195
+00:12:46,720 --> 00:12:48,312
+In my kingdom, in my journey.
+
+196
+00:12:49,340 --> 00:12:50,464
+There's nothing in this chest.
+
+197
+00:12:55,180 --> 00:12:57,444
+I'm going to go visit the outskirts.
+
+198
+00:13:00,710 --> 00:13:03,256
+I see only about 10 people in the courtyard.
+
+199
+00:13:08,910 --> 00:13:14,727
+The king has been drinking for the last hour and a half, because the king was not sure this server was going to turn on.
+
+200
+00:13:15,610 --> 00:13:19,075
+So he's a little tipsy at the moment, if we can just be very Frank.
+
+201
+00:13:22,280 --> 00:13:29,727
+My subjects, some of you which are not even present at the moment, how have none of you started to eat?
+
+202
+00:13:33,310 --> 00:13:36,318
+Here, take a few chickens on me, your king.
+
+203
+00:13:40,430 --> 00:13:42,164
+In fact, have a few mutton, too.
+
+204
+00:13:42,990 --> 00:13:43,747
+I'm a good king.
+
+205
+00:13:43,890 --> 00:13:44,915
+You don't want to get rid of me.
+
+206
+00:13:47,750 --> 00:13:48,735
+I'm a good king.
+
+207
+00:13:52,010 --> 00:13:53,750
+How many people are here right now?
+
+208
+00:13:53,790 --> 00:13:58,106
+Where are all of my subjects in the kingdom of Germelonia?
+
+209
+00:13:59,350 --> 00:13:59,900
+Yes, that's correct.
+
+210
+00:14:00,490 --> 00:14:02,105
+That's the name of this whole thing.
+
+211
+00:14:02,610 --> 00:14:03,962
+I just came up with that right now.
+
+212
+00:14:04,790 --> 00:14:05,290
+Jim Maloney.
+
+213
+00:14:07,850 --> 00:14:09,189
+Are you dying of starvation yet?
+
+214
+00:14:09,290 --> 00:14:10,782
+I somehow have de-aged.
+
+215
+00:14:11,810 --> 00:14:12,818
+I have gone back a year.
+
+216
+00:14:14,190 --> 00:14:15,195
+I was 31 and now I'm 30.
+
+217
+00:14:17,990 --> 00:14:27,907
+My loyal subjects, if you could please do something for your very, very, very noble king,
+
+218
+00:14:29,970 --> 00:14:44,970
+I require a gold block statue of my likeness in the middle of the outlined courtyard within the next 30 minutes, or I will execute 50 people.
+
+219
+00:14:47,490 --> 00:14:51,255
+I want a gold dick that's representative of my life.
+
+220
+00:14:54,660 --> 00:14:55,278
+I will show you.
+
+221
+00:14:55,360 --> 00:14:57,823
+Wait, I don't want to fall off the edge because I deleted.
+
+222
+00:15:02,830 --> 00:15:03,489
+Why don't I have this?
+
+223
+00:15:03,530 --> 00:15:05,243
+Here, take this, you fucking peasant!
+
+224
+00:15:06,190 --> 00:15:09,509
+I say that in a very noble way.
+
+225
+00:15:09,710 --> 00:15:10,894
+Would anyone like a piece of bread?
+
+226
+00:15:15,510 --> 00:15:23,825
+By the way, my loyal servant, my loyal guard, if anyone comes up these stairs, kill them instantly.
+
+227
+00:15:26,970 --> 00:15:29,845
+I want a gold statue of me, and I'll show you where it is.
+
+228
+00:15:30,790 --> 00:15:31,809
+I'll show you where I want it.
+
+229
+00:15:31,890 --> 00:15:32,638
+Guards, come with me.
+
+230
+00:15:33,850 --> 00:15:35,120
+Set the castle on fire.
+
+231
+00:15:36,430 --> 00:15:37,289
+Set the castle on fire.
+
+232
+00:15:37,330 --> 00:15:37,830
+Good luck.
+
+233
+00:15:44,120 --> 00:15:45,505
+I'm getting lost in my own castle.
+
+234
+00:15:49,360 --> 00:15:50,112
+Who is this person?
+
+235
+00:15:50,600 --> 00:15:51,324
+Why are they in here?
+
+236
+00:15:53,840 --> 00:15:54,897
+Oh, bread for the king.
+
+237
+00:15:55,060 --> 00:15:55,818
+Thank you so much.
+
+238
+00:15:55,880 --> 00:15:56,786
+I appreciate it.
+
+239
+00:15:58,760 --> 00:15:59,946
+You're doing a very good thing.
+
+240
+00:16:00,830 --> 00:16:01,601
+Thank you for the bread.
+
+241
+00:16:02,210 --> 00:16:02,893
+Let me show you.
+
+242
+00:16:07,490 --> 00:16:08,005
+Follow me.
+
+243
+00:16:08,190 --> 00:16:08,690
+I'll show you.
+
+244
+00:16:09,010 --> 00:16:09,818
+Somebody just punched me.
+
+245
+00:16:11,130 --> 00:16:11,883
+Who just punched me?
+
+246
+00:16:12,310 --> 00:16:13,426
+I'd like to know who it was.
+
+247
+00:16:13,710 --> 00:16:15,221
+Oh, I'm going a little too far.
+
+248
+00:16:16,450 --> 00:16:17,193
+The common people.
+
+249
+00:16:21,110 --> 00:16:22,429
+This bread is just no good.
+
+250
+00:16:22,490 --> 00:16:25,616
+Here, someone else eat this.
+
+251
+00:16:27,940 --> 00:16:29,203
+How did you make 64 bread?
+
+252
+00:16:31,830 --> 00:16:32,854
+That was impossible!
+
+253
+00:16:34,680 --> 00:16:35,257
+Don't let them in!
+
+254
+00:16:35,340 --> 00:16:35,990
+Don't let them in!
+
+255
+00:16:36,580 --> 00:16:37,080
+Get these!
+
+256
+00:16:37,500 --> 00:16:38,000
+Fishes!
+
+257
+00:16:39,200 --> 00:16:39,700
+What?
+
+258
+00:16:39,700 --> 00:16:40,844
+I will shower you with love!
+
+259
+00:16:42,810 --> 00:16:50,000
+Keep following me!
+
+260
+00:17:03,020 --> 00:17:04,377
+Shit.
+
+261
+00:17:04,620 --> 00:17:06,815
+I'm away from everybody.
+
+262
+00:17:07,480 --> 00:17:08,595
+I don't have any cards.
+
+263
+00:17:08,980 --> 00:17:09,825
+This is a mistake.
+
+264
+00:17:12,540 --> 00:17:13,162
+Where are my cards?
+
+265
+00:17:16,150 --> 00:17:17,569
+I would like the gold statue.
+
+266
+00:17:17,650 --> 00:17:18,799
+By the way, I'm not kidding.
+
+267
+00:17:20,110 --> 00:17:22,640
+If there's not a gold block statue right here.
+
+268
+00:17:25,450 --> 00:17:25,950
+Right here.
+
+269
+00:17:26,810 --> 00:17:30,185
+Where I'm standing in 30 minutes from right now, I will execute 50 people.
+
+270
+00:17:31,290 --> 00:17:31,790
+Good luck.
+
+271
+00:17:32,430 --> 00:17:32,951
+Start the timer now.
+
+272
+00:17:42,430 --> 00:17:55,387
+We can't mine.
+
+273
+00:18:04,740 --> 00:18:09,377
+If you're outside of the red border, you can do whatever you want.
+
+274
+00:18:10,240 --> 00:18:14,077
+Inside of the red border is where you cannot do anything.
+
+275
+00:18:14,860 --> 00:18:17,329
+You can do whatever you want outside as long as you were five years old.
+
+276
+00:18:17,550 --> 00:18:18,540
+Okay, good luck.
+
+277
+00:18:19,630 --> 00:18:20,717
+How is this already done?
+
+278
+00:18:22,750 --> 00:18:24,099
+Where did this person get the gold blocks?
+
+279
+00:18:25,650 --> 00:18:26,372
+Is this person cheating?
+
+280
+00:18:29,580 --> 00:18:30,357
+How did they get gold?
+
+281
+00:18:30,480 --> 00:18:32,019
+No, there's no way they have that many gold blocks.
+
+282
+00:18:32,080 --> 00:18:36,564
+Kill them.
+
+283
+00:18:42,590 --> 00:18:49,920
+How many people?
+
+284
+00:18:59,040 --> 00:19:00,639
+There's a lot of people in here.
+
+285
+00:19:00,700 --> 00:19:10,296
+What was the explosion?
+
+286
+00:19:12,420 --> 00:19:14,187
+I heard a fucking explosion.
+
+287
+00:19:17,440 --> 00:19:19,940
+Who has- Who has creative mode?
+
+288
+00:19:20,000 --> 00:19:20,998
+That shouldn't be a thing.
+
+289
+00:19:21,080 --> 00:19:23,489
+Nobody should have TNT.
+
+290
+00:19:23,850 --> 00:19:26,710
+Okay, there's like 300 people here.
+
+291
+00:19:26,750 --> 00:19:27,591
+Where the fuck are they?
+
+292
+00:19:43,660 --> 00:19:44,804
+I'm actually getting kind of nervous.
+
+293
+00:19:46,690 --> 00:19:47,488
+Oh my god.
+
+294
+00:19:47,570 --> 00:19:52,806
+Okay, somebody just punched me.
+
+295
+00:19:54,050 --> 00:19:54,691
+Somebody punched me.
+
+296
+00:20:01,700 --> 00:20:02,297
+You know what?
+
+297
+00:20:02,400 --> 00:20:03,839
+I'm gonna go into my town.
+
+298
+00:20:03,900 --> 00:20:06,640
+You can get whatever the hell you want out here.
+
+299
+00:20:06,700 --> 00:20:07,259
+I don't matter.
+
+300
+00:20:07,280 --> 00:20:08,496
+Oh, is that Chino?
+
+301
+00:20:08,840 --> 00:20:09,340
+Oh, Chino.
+
+302
+00:20:17,490 --> 00:20:18,126
+What age am I?
+
+303
+00:20:18,270 --> 00:20:20,012
+I'm 31, what age are you?
+
+304
+00:20:28,620 --> 00:20:32,019
+I'm two, six, seven, two, I'm two.
+
+305
+00:20:32,140 --> 00:20:40,228
+Yeah, maybe eventually some of you plebs, because that's what you actually are.
+
+306
+00:20:42,870 --> 00:20:46,195
+I'm gonna go enjoy my fountain.
+
+307
+00:20:50,200 --> 00:20:51,204
+Don't let anybody in here.
+
+308
+00:20:54,700 --> 00:20:56,471
+If you come inside, you are dead.
+
+309
+00:20:58,040 --> 00:20:59,219
+Do not let anyone inside.
+
+310
+00:20:59,260 --> 00:21:06,186
+I have things to do.
+
+311
+00:21:11,430 --> 00:21:13,096
+Like exist in my throne room.
+
+312
+00:21:17,210 --> 00:21:18,514
+What happened to the throne room?
+
+313
+00:21:20,360 --> 00:21:22,429
+Why is my throne room flooded?
+
+314
+00:21:25,100 --> 00:21:27,305
+I want you to find who did this and I want you to kill them.
+
+315
+00:21:29,190 --> 00:21:29,690
+Someone.
+
+316
+00:21:38,170 --> 00:21:38,831
+Oh!
+
+317
+00:21:46,740 --> 00:21:48,862
+Don't let anyone in the front gates, no matter what.
+
+318
+00:22:00,450 --> 00:22:03,253
+I'm age seven, yet I still have mining fatigue, too.
+
+319
+00:22:11,600 --> 00:22:12,705
+I think, you know what I'd like to do?
+
+320
+00:22:15,760 --> 00:22:17,019
+Is this Colgate Island?
+
+321
+00:22:17,120 --> 00:22:17,620
+What?
+
+322
+00:22:20,960 --> 00:22:22,389
+I'd like to meet my loyal subjects.
+
+323
+00:22:22,610 --> 00:22:23,854
+Let's go explore the town a little bit.
+
+324
+00:22:28,790 --> 00:22:29,290
+Come on.
+
+325
+00:22:36,980 --> 00:22:37,527
+What's the matter?
+
+326
+00:22:38,620 --> 00:22:39,582
+What are you all doing out here?
+
+327
+00:22:43,190 --> 00:22:44,199
+Don't you have things to do?
+
+328
+00:22:45,330 --> 00:22:46,080
+You need food.
+
+329
+00:22:46,770 --> 00:22:47,495
+You need food.
+
+330
+00:22:49,590 --> 00:22:50,677
+Join voice chat.
+
+331
+00:22:51,260 --> 00:22:51,660
+Why?
+
+332
+00:22:51,660 --> 00:22:52,257
+What does that mean?
+
+333
+00:22:52,360 --> 00:22:53,301
+Join voice chat.
+
+334
+00:23:24,470 --> 00:23:25,979
+Oh, I just went into the voice chat.
+
+335
+00:23:27,790 --> 00:23:28,811
+There's screaming.
+
+336
+00:23:35,800 --> 00:23:37,080
+I live in the castle.
+
+337
+00:23:37,100 --> 00:23:37,643
+No, you don't.
+
+338
+00:23:40,400 --> 00:23:42,458
+Somebody said they killed Fortnite guy.
+
+339
+00:23:42,640 --> 00:23:44,706
+Hey, excuse me.
+
+340
+00:23:49,840 --> 00:23:50,687
+Thank you for that ladder.
+
+341
+00:23:52,280 --> 00:23:52,957
+Please, food.
+
+342
+00:23:53,060 --> 00:23:53,908
+Go get food!
+
+343
+00:23:55,060 --> 00:23:55,560
+Fine!
+
+344
+00:23:56,400 --> 00:23:58,692
+Listen, this is the only time you're gonna get a handout like this.
+
+345
+00:24:00,240 --> 00:24:00,763
+Fight for it!
+
+346
+00:24:04,240 --> 00:24:04,740
+Go get it!
+
+347
+00:24:08,360 --> 00:24:08,860
+Don't!
+
+348
+00:24:09,220 --> 00:24:09,720
+Don't let them in!
+
+349
+00:24:10,460 --> 00:24:11,640
+Get rid of them!
+
+350
+00:24:11,640 --> 00:24:12,140
+Get rid of them!
+
+351
+00:24:14,100 --> 00:24:14,662
+How dare you!
+
+352
+00:24:19,400 --> 00:24:20,268
+I'm starving.
+
+353
+00:24:21,460 --> 00:24:22,579
+Well, then make some food!
+
+354
+00:24:22,640 --> 00:24:24,310
+I can't be the one that provides everything!
+
+355
+00:24:24,390 --> 00:24:39,170
+I didn't anticipate... Somebody came in the server and said, What is this?
+
+356
+00:24:41,500 --> 00:24:44,644
+Dude, you're gonna fucking die.
+
+357
+00:25:02,210 --> 00:25:03,165
+Are there no animals?
+
+358
+00:25:03,470 --> 00:25:03,991
+There should be.
+
+359
+00:25:10,450 --> 00:25:12,409
+Someone give me the coordinates of the town.
+
+360
+00:25:12,550 --> 00:25:13,353
+I'm lost.
+
+361
+00:25:17,150 --> 00:25:19,333
+There is no food.
+
+362
+00:25:30,970 --> 00:25:31,598
+Oh my god.
+
+363
+00:25:32,470 --> 00:25:33,947
+This is fucking so stupid.
+
+364
+00:25:34,230 --> 00:25:36,001
+There's no way no one's gonna kill me.
+
+365
+00:25:37,390 --> 00:25:38,734
+I am never going to die.
+
+366
+00:25:41,060 --> 00:25:42,619
+No, there's not a chance in hell.
+
+367
+00:25:42,700 --> 00:25:44,923
+Even if three, four, five hundred of you work together, no way.
+
+368
+00:25:51,310 --> 00:25:53,373
+The guards are too strong.
+
+369
+00:25:59,060 --> 00:26:01,551
+My king, I would like to offer my jester services.
+
+370
+00:26:03,720 --> 00:26:04,220
+Okay.
+
+371
+00:26:04,840 --> 00:26:05,525
+Psychostatic.
+
+372
+00:26:07,420 --> 00:26:08,658
+You are dressed like a jester.
+
+373
+00:26:08,760 --> 00:26:09,519
+Let's get you in here.
+
+374
+00:26:09,540 --> 00:26:10,248
+That'll be fun.
+
+375
+00:26:11,400 --> 00:26:13,023
+Psychostatic is allowed inside the king.
+
+376
+00:26:23,200 --> 00:26:24,583
+Yes, very, very, very funny.
+
+377
+00:26:31,360 --> 00:26:32,583
+Absolutely hilarious!
+
+378
+00:26:36,190 --> 00:26:36,691
+Now kill him.
+
+379
+00:26:55,950 --> 00:26:57,274
+Why is he still here?
+
+380
+00:26:58,980 --> 00:27:01,303
+I gave a specific order to my subordinates.
+
+381
+00:27:28,040 --> 00:27:29,498
+Why are my crafts dirty?
+
+382
+00:27:29,640 --> 00:27:30,433
+You don't!
+
+383
+00:27:30,880 --> 00:27:32,092
+You just pick it up, man!
+
+384
+00:27:32,900 --> 00:27:33,726
+You just pick it up!
+
+385
+00:27:35,760 --> 00:27:48,129
+Okay, I need to... Oh, ow!
+
+386
+00:27:48,970 --> 00:27:49,310
+Hey!
+
+387
+00:27:49,310 --> 00:27:52,348
+You have to take a look outside!
+
+388
+00:27:52,630 --> 00:27:53,316
+Get out of my way!
+
+389
+00:27:54,810 --> 00:27:55,210
+Here, look!
+
+390
+00:27:55,210 --> 00:27:55,710
+Go look!
+
+391
+00:27:55,830 --> 00:27:56,330
+Food!
+
+392
+00:27:59,120 --> 00:27:59,902
+Alright, let's go this way.
+
+393
+00:28:03,950 --> 00:28:04,450
+Follow me.
+
+394
+00:28:20,760 --> 00:28:23,559
+I would like to go fishing, please, if I could get a fishing rod.
+
+395
+00:28:23,640 --> 00:28:24,819
+Watch these people behind me.
+
+396
+00:28:24,880 --> 00:28:27,026
+They look like they could be degenerates.
+
+397
+00:28:32,320 --> 00:28:32,983
+What's a command?
+
+398
+00:28:36,980 --> 00:28:40,323
+Excuse me, I'd like to go fishing in my pond, if that would be nice, please.
+
+399
+00:28:49,390 --> 00:28:50,191
+Yeah, go, go get it.
+
+400
+00:28:58,600 --> 00:28:59,661
+Fuck this warden.
+
+401
+00:29:05,890 --> 00:29:06,988
+I need a fishing rod.
+
+402
+00:29:07,110 --> 00:29:07,610
+No.
+
+403
+00:29:30,560 --> 00:29:34,285
+Everyone thought I was gonna die in five minutes.
+
+404
+00:29:38,030 --> 00:29:39,333
+Do I have a fishing rod yet?
+
+405
+00:29:45,810 --> 00:29:48,338
+Wait, the guards are in creative mode?
+
+406
+00:29:49,120 --> 00:29:50,922
+Get these guards out of creative mode!
+
+407
+00:30:04,310 --> 00:30:06,520
+Excuse me, I'm trying to fish at my pond, please.
+
+408
+00:30:08,650 --> 00:30:23,060
+If you don't back off in five seconds, you're... Wait, what?
+
+409
+00:30:23,220 --> 00:30:23,742
+Oh!
+
+410
+00:30:28,320 --> 00:30:28,720
+Oh!
+
+411
+00:30:28,720 --> 00:30:29,734
+Kill him!
+
+412
+00:30:30,140 --> 00:30:30,810
+Kill that person!
+
+413
+00:30:31,500 --> 00:30:32,000
+Help me!
+
+414
+00:30:35,280 --> 00:30:36,583
+Help the king, goddammit!
+
+415
+00:30:39,650 --> 00:30:40,256
+Protect me!
+
+416
+00:30:40,620 --> 00:30:41,741
+Protect me at all costs!
+
+417
+00:31:18,540 --> 00:31:19,305
+Are you still live?
+
+418
+00:31:21,360 --> 00:31:22,241
+We're still live, right?
+
+419
+00:31:33,070 --> 00:31:34,355
+Oh my god, what a shitshow.
+
+420
+00:31:38,070 --> 00:31:38,667
+What happened?
+
+421
+00:31:38,790 --> 00:31:40,112
+I don't even know what happened.
+
+422
+00:31:47,340 --> 00:31:48,062
+How did I die?
+
+423
+00:31:50,310 --> 00:31:52,614
+Hold on, I wanna see, am I through the stream right now?
+
+424
+00:32:01,110 --> 00:32:03,113
+We have two different calls going, what happened?
+
+425
+00:33:29,990 --> 00:33:30,875
+I don't understand.
+
+426
+00:33:33,270 --> 00:33:34,161
+Sword killed me.
+
+427
+00:33:34,910 --> 00:33:37,130
+A stone fucking sword killed me.
+
+428
+00:33:37,170 --> 00:33:37,888
+No way, what?
+
+429
+00:33:37,970 --> 00:33:39,452
+I have diamond armor on.
+
+430
+00:33:44,440 --> 00:33:45,198
+Doesn't make any sense.
+
+431
+00:33:45,260 --> 00:33:49,588
+What do you mean, no, I didn't?
+
+432
+00:33:55,460 --> 00:33:56,229
+I was naked.
+
+433
+00:33:57,140 --> 00:33:59,185
+What do you mean, I was naked?
+
+434
+00:34:04,960 --> 00:34:05,698
+Who killed me?
+
+435
+00:34:05,760 --> 00:34:07,715
+I got hit three times.
+
+436
+00:34:08,440 --> 00:34:08,940
+What?
+
+437
+00:34:11,260 --> 00:34:12,504
+I didn't have any armor.
+
+438
+00:34:14,150 --> 00:34:14,843
+I get another life.
+
+439
+00:34:15,250 --> 00:34:15,670
+Let's go.
+
+440
+00:34:15,670 --> 00:34:18,077
+I'm not stopping.
+
+441
+00:34:22,250 --> 00:34:22,750
+Wait, what?
+
+442
+00:34:29,670 --> 00:34:30,721
+How did I die?
+
+443
+00:34:31,630 --> 00:34:32,309
+Who has a clip?
+
+444
+00:34:32,350 --> 00:34:32,850
+I want to see it.
+
+445
+00:34:35,370 --> 00:34:37,617
+I had like five people with diamond armor around me.
+
+446
+00:34:38,400 --> 00:34:38,900
+Where is it?
+
+447
+00:34:39,440 --> 00:34:39,820
+Let me see.
+
+448
+00:34:39,820 --> 00:34:43,540
+We're going again.
+
+449
+00:34:43,540 --> 00:34:44,040
+We're going again.
+
+450
+00:34:44,080 --> 00:34:51,290
+New people.
+
+451
+00:35:05,080 --> 00:35:06,421
+I can't fucking believe I died.
+
+452
+00:35:18,610 --> 00:35:19,583
+Nobody even did anything.
+
+453
+00:35:20,130 --> 00:35:21,469
+I went fishing and got killed.
+
+454
+00:35:21,530 --> 00:35:29,510
+I didn't have a single piece of armor on.
+
+455
+00:35:29,650 --> 00:35:31,272
+That's not supposed to be real.
+
+456
+00:35:38,220 --> 00:35:39,138
+He's so bad.
+
+457
+00:35:39,220 --> 00:35:41,062
+I thought I had armor on.
+
+458
+00:35:47,590 --> 00:35:49,181
+He doesn't know how to play Minecraft.
+
+459
+00:35:50,450 --> 00:35:50,950
+Yes, I do.
+
+460
+00:35:51,050 --> 00:35:56,736
+I thought I had armor on.
+
+461
+00:36:00,200 --> 00:36:00,763
+God damn it.
+
+462
+00:36:04,560 --> 00:36:05,435
+I'm going to do a new game.
+
+463
+00:36:05,700 --> 00:36:08,960
+I'm going to do a new game.
+
+464
+00:36:09,040 --> 00:36:10,229
+What does a command block do?
+
+465
+00:36:10,310 --> 00:36:18,461
+I don't know what that does.
+
+466
+00:36:31,160 --> 00:36:33,875
+Oh, this is fucking... This is fucking funny.
+
+467
+00:36:34,680 --> 00:36:36,625
+Somebody said, bro, please let me in.
+
+468
+00:36:38,550 --> 00:36:40,948
+Somebody set fire to a tree.
+
+469
+00:36:41,150 --> 00:36:42,209
+Can we like deal with this?
+
+470
+00:36:42,270 --> 00:36:44,254
+There's a fucking forest fire.
+
+471
+00:36:47,440 --> 00:36:50,760
+There's a legit full forest fire right now.
+
+472
+00:36:50,800 --> 00:36:55,646
+Alright, give me one second.
+
+473
+00:37:43,190 --> 00:37:43,971
+I am in there now.
+
+474
+00:38:07,960 --> 00:38:09,925
+Bro, please let me in, bro.
+
+475
+00:38:12,090 --> 00:38:13,321
+I'm just so happy it works.
+
+476
+00:38:14,350 --> 00:38:16,772
+There was a really high chance that this was not even going to work.
+
+477
+00:38:25,200 --> 00:38:28,190
+We had a lot of hoops that we had to jump through before this could turn on.
+
+478
+00:38:31,340 --> 00:38:32,166
+Fucking hilarious.
+
+479
+00:38:34,220 --> 00:39:03,639
+don't have any armor I will I will have armor next time you better guarantee it I gotta I get two lives I love it when a plan falls apart well this is like the alpha yeah okay now I got gear okay now I'm good now I do alright I didn't have armor last time someone's always trying to already trying to kill me what
+
+480
+00:39:06,230 --> 00:39:06,949
+34, by the way?
+
+481
+00:39:06,970 --> 00:39:07,430
+What's that mean?
+
+482
+00:39:07,430 --> 00:39:09,266
+I'm moving to 34.
+
+483
+00:39:09,770 --> 00:39:10,270
+Why is it 34?
+
+484
+00:39:10,890 --> 00:39:11,796
+I don't get it.
+
+485
+00:39:14,130 --> 00:39:15,409
+Oh, I was 34 when I died.
+
+486
+00:39:15,450 --> 00:39:19,570
+Oh, I get it.
+
+487
+00:39:19,570 --> 00:39:19,750
+Okay.
+
+488
+00:39:19,750 --> 00:39:24,730
+Alright.
+
+489
+00:39:24,750 --> 00:39:26,209
+The floodgates are going to open here soon.
+
+490
+00:39:26,310 --> 00:39:29,605
+Remember, there is no whitelisting right now on this server.
+
+491
+00:39:30,690 --> 00:39:31,717
+This time, I'm not dying.
+
+492
+00:39:33,670 --> 00:39:35,569
+I'm not gonna go out and be with the people.
+
+493
+00:39:35,650 --> 00:39:36,150
+No, no, no.
+
+494
+00:39:36,430 --> 00:39:36,930
+Fuck that.
+
+495
+00:39:37,630 --> 00:39:38,504
+I'm staying in my castle.
+
+496
+00:39:38,850 --> 00:39:39,350
+Good luck.
+
+497
+00:39:51,570 --> 00:39:52,258
+I think we're ready, yeah.
+
+498
+00:39:53,250 --> 00:39:54,495
+I think once we get everybody in.
+
+499
+00:39:55,980 --> 00:39:57,899
+We've seen some reopen people and we're good.
+
+500
+00:39:58,040 --> 00:39:58,837
+I'm gonna be my throne.
+
+501
+00:39:58,980 --> 00:40:00,022
+This is where I belong.
+
+502
+00:40:05,210 --> 00:40:07,161
+Somebody said the cameraman's a furry.
+
+503
+00:40:08,750 --> 00:40:10,069
+I'm on a webcam, Mike?
+
+504
+00:40:10,150 --> 00:40:10,707
+No, I'm not.
+
+505
+00:40:10,790 --> 00:40:15,376
+I'm not on a webcam.
+
+506
+00:40:32,760 --> 00:40:35,731
+Can we just take a look at the castle before we bring everybody in?
+
+507
+00:40:38,300 --> 00:40:39,965
+Look at how fucking cool this place is.
+
+508
+00:40:41,610 --> 00:40:42,348
+Fix my mic?
+
+509
+00:40:42,450 --> 00:40:43,372
+What's wrong with my mic?
+
+510
+00:40:50,970 --> 00:40:53,734
+And make sure all the mods are not in creative.
+
+511
+00:40:58,020 --> 00:40:58,746
+What do you mean Trump?
+
+512
+00:41:00,540 --> 00:41:01,157
+What are you talking about?
+
+513
+00:41:01,280 --> 00:41:02,444
+Why is everybody saying that?
+
+514
+00:41:04,450 --> 00:41:06,509
+Mr. Trump, I don't understand.
+
+515
+00:41:06,610 --> 00:41:07,589
+Why is everybody saying Trump?
+
+516
+00:41:07,650 --> 00:41:08,512
+I don't get it.
+
+517
+00:41:12,260 --> 00:41:13,636
+Somebody said, ew, stop.
+
+518
+00:41:13,960 --> 00:41:14,715
+Oh, well, I'm sorry.
+
+519
+00:41:14,980 --> 00:41:15,480
+Didn't mean to.
+
+520
+00:41:25,890 --> 00:41:27,075
+My mic sucks.
+
+521
+00:41:30,950 --> 00:41:32,068
+The assassin is back?
+
+522
+00:41:32,190 --> 00:41:32,690
+Alright, let's go!
+
+523
+00:41:35,100 --> 00:41:35,616
+Round two.
+
+524
+00:41:35,740 --> 00:41:36,638
+This time I'm not dying.
+
+525
+00:41:36,720 --> 00:41:37,919
+I'll stream for ten hours.
+
+526
+00:41:37,960 --> 00:41:38,460
+I don't care.
+
+527
+00:41:39,450 --> 00:41:40,088
+I'm not dying.
+
+528
+00:41:40,150 --> 00:41:41,033
+Good luck, babies.
+
+529
+00:41:46,770 --> 00:41:47,697
+I'm not leaving this seat.
+
+530
+00:41:49,610 --> 00:41:50,991
+Hey, give me a diamond sword, too, please.
+
+531
+00:41:59,180 --> 00:41:59,680
+There we go.
+
+532
+00:42:05,580 --> 00:42:07,491
+Watch the back of the castle while you're at it.
+
+533
+00:42:09,200 --> 00:42:10,265
+The mic is fucked.
+
+534
+00:42:11,470 --> 00:42:20,041
+What's wrong with the mic?
+
+535
+00:42:51,810 --> 00:43:11,886
+Mike Mike is it shouldn't be Jeremy's paranoid well I have to be there's like hundreds of people trying to kill me how many people are in the server right now like 300 my mic is fine so what the why would you do that to me why would you tell me that
+
+536
+00:43:23,130 --> 00:43:24,180
+It's literally not.
+
+537
+00:43:25,190 --> 00:43:26,020
+It's actually not.
+
+538
+00:43:26,810 --> 00:43:27,310
+What?
+
+539
+00:43:31,570 --> 00:43:32,589
+Zero people in the server?
+
+540
+00:43:32,650 --> 00:43:33,209
+That's not true.
+
+541
+00:43:33,230 --> 00:43:34,165
+There's like fucking 300.
+
+542
+00:43:34,450 --> 00:43:39,279
+Discord's fucking it up though.
+
+543
+00:43:39,740 --> 00:43:40,477
+Get more RAM.
+
+544
+00:43:40,620 --> 00:43:41,727
+I got, I got like 120 gigs of RAM.
+
+545
+00:43:43,860 --> 00:43:44,478
+Who is this person?
+
+546
+00:43:44,560 --> 00:43:45,060
+Oh, that's you.
+
+547
+00:43:45,260 --> 00:43:46,742
+Oh, that's like, okay, you just don't have a skin.
+
+548
+00:43:53,950 --> 00:43:55,384
+Alright, are we good to go?
+
+549
+00:43:55,950 --> 00:43:57,115
+How many people have we got in the server right now?
+
+550
+00:44:00,330 --> 00:44:01,169
+This is the real game.
+
+551
+00:44:01,230 --> 00:44:02,130
+That was the test game.
+
+552
+00:44:02,150 --> 00:44:02,909
+This is the real one.
+
+553
+00:44:02,930 --> 00:44:03,870
+This is the actual game.
+
+554
+00:44:03,890 --> 00:44:04,390
+You ready?
+
+555
+00:44:09,740 --> 00:44:11,495
+What have we got in the server?
+
+556
+00:44:12,080 --> 00:44:13,722
+How many people?
+
+557
+00:44:22,390 --> 00:44:40,704
+uh I I see the most important player is Jerm of feet I mean that's the number one just kill that person find them and kill them yeah just whoever that person is just find them and kill them I don't know I don't want them in the server oh I just got kicked
+
+558
+00:44:56,940 --> 00:45:04,877
+Remember when people were gonna make towns and stuff and go outside the city limits and make houses and shit?
+
+559
+00:45:06,460 --> 00:45:11,624
+No, we're just gonna follow them around till we have an opportunity for me to kill them with a stone sword.
+
+560
+00:45:19,090 --> 00:45:22,810
+Just follow them around till we have an opportunity to kill them with an iron sword.
+
+561
+00:45:22,830 --> 00:45:23,811
+Oh, it's iron, okay.
+
+562
+00:45:33,000 --> 00:45:34,280
+Alright, servers open back up again.
+
+563
+00:45:34,300 --> 00:45:35,326
+We're gonna try round two.
+
+564
+00:45:37,540 --> 00:45:38,539
+It's hard when you get kicked.
+
+565
+00:45:38,600 --> 00:45:39,441
+Fuck.
+
+566
+00:45:52,210 --> 00:45:54,114
+I'm just so happy we actually could get this to run.
+
+567
+00:45:57,020 --> 00:45:58,209
+Why is one of the guards on fire?
+
+568
+00:45:59,540 --> 00:46:01,983
+You die at age 100 if you do not die on the server.
+
+569
+00:46:15,170 --> 00:46:16,247
+Alright, are we good to start?
+
+570
+00:46:16,450 --> 00:46:16,950
+Are we good to go?
+
+571
+00:46:16,950 --> 00:46:21,196
+Alright.
+
+572
+00:46:24,200 --> 00:46:25,574
+Every morning, just the same.
+
+573
+00:46:26,100 --> 00:46:27,476
+Every morning, just the same.
+
+574
+00:46:27,820 --> 00:46:28,457
+Wanna do that again?
+
+575
+00:46:28,580 --> 00:46:30,259
+Just turn it on.
+
+576
+00:46:30,320 --> 00:46:31,141
+Put it on.
+
+577
+00:46:45,030 --> 00:46:46,539
+Oh, what a glorious day.
+
+578
+00:46:48,450 --> 00:46:49,609
+What a beautiful morning.
+
+579
+00:46:49,670 --> 00:46:56,997
+Oh, what a quiet little town we're in.
+
+580
+00:46:59,940 --> 00:47:01,726
+My town, my beautiful town.
+
+581
+00:47:06,160 --> 00:47:11,290
+Oh, poncho, poncho.
+
+582
+00:47:16,140 --> 00:47:17,643
+I can't hear the music anymore.
+
+583
+00:47:22,010 --> 00:47:24,000
+Bonjour, bonjour.
+
+584
+00:47:26,090 --> 00:47:29,639
+There goes the baker with his tray of bakeries.
+
+585
+00:47:30,200 --> 00:47:32,214
+Save old bread and rolls to sell.
+
+586
+00:47:33,100 --> 00:47:36,139
+Every morning just the same, every morning just the same.
+
+587
+00:47:36,240 --> 00:47:38,979
+Since the morning that we came into this house.
+
+588
+00:47:39,100 --> 00:47:43,228
+Oh, hello, hello there, yes, how are you?
+
+589
+00:47:44,130 --> 00:47:46,733
+No, no, no, don't, I'm not going out, I'm not going out.
+
+590
+00:47:54,260 --> 00:47:55,399
+What's going on?
+
+591
+00:47:55,440 --> 00:47:56,573
+Someone's back in the throne!
+
+592
+00:47:57,180 --> 00:47:57,827
+Someone's hiding!
+
+593
+00:47:59,020 --> 00:48:01,459
+This'll be a king kill right here, I'll show you, ready?
+
+594
+00:48:01,620 --> 00:48:02,691
+Oh, you think you, oh, where you going?
+
+595
+00:48:03,540 --> 00:48:04,040
+You, oh, hi there!
+
+596
+00:48:04,270 --> 00:48:07,624
+You thought you were gonna be able to get behind the king?
+
+597
+00:48:09,090 --> 00:48:11,974
+Don't let him.
+
+598
+00:48:25,020 --> 00:48:25,559
+Take my what?
+
+599
+00:48:25,580 --> 00:48:26,401
+Oh, okay.
+
+600
+00:48:34,330 --> 00:48:35,849
+Look, you guys have to go mine.
+
+601
+00:48:35,910 --> 00:48:37,969
+Do you see what I'm wearing right now?
+
+602
+00:48:38,030 --> 00:48:41,350
+I have full diamond armor.
+
+603
+00:48:41,390 --> 00:48:42,359
+You're not going to get in here.
+
+604
+00:48:43,550 --> 00:48:46,640
+In fact, if you step one more foot forward, you're dead.
+
+605
+00:48:46,740 --> 00:48:50,513
+Don't get stuck.
+
+606
+00:48:52,540 --> 00:48:53,040
+Excuse me.
+
+607
+00:48:53,160 --> 00:48:53,987
+You're getting too close.
+
+608
+00:48:55,500 --> 00:48:56,244
+I'm getting John.
+
+609
+00:48:58,880 --> 00:48:59,380
+John.
+
+610
+00:48:59,420 --> 00:49:00,422
+John.
+
+611
+00:49:05,950 --> 00:49:07,285
+Every morning just the same.
+
+612
+00:49:07,710 --> 00:49:12,194
+Since the morning that we came to kill the guy Chad Striding into my view.
+
+613
+00:49:19,960 --> 00:49:21,759
+How do I wall run?
+
+614
+00:49:21,900 --> 00:49:22,401
+You can't.
+
+615
+00:49:27,410 --> 00:49:28,668
+We got all diamond armor!
+
+616
+00:49:28,790 --> 00:49:30,504
+Go be a citizen, for God's sake!
+
+617
+00:49:31,250 --> 00:49:39,670
+Alright, I want to go on an adventure.
+
+618
+00:49:39,690 --> 00:49:40,190
+Let's go.
+
+619
+00:49:42,390 --> 00:49:43,431
+Get these people away from me.
+
+620
+00:49:49,520 --> 00:49:51,867
+I would like a mine to be built down here.
+
+621
+00:49:55,880 --> 00:49:57,052
+Do we have any pickaxes?
+
+622
+00:49:57,800 --> 00:49:58,892
+I would like you to do it for me.
+
+623
+00:49:59,600 --> 00:50:00,100
+Go down.
+
+624
+00:50:00,100 --> 00:50:00,721
+Dig down here.
+
+625
+00:50:06,870 --> 00:50:07,648
+Turn off the music.
+
+626
+00:50:07,730 --> 00:50:08,448
+I'm going crazy.
+
+627
+00:50:08,530 --> 00:50:09,572
+Get this person away from me.
+
+628
+00:50:18,870 --> 00:50:19,517
+Somebody naked?
+
+629
+00:50:20,850 --> 00:50:22,369
+This person looks like a dick when they walk by.
+
+630
+00:50:22,410 --> 00:50:24,653
+Get rid of them.
+
+631
+00:50:29,700 --> 00:50:30,150
+Thank you.
+
+632
+00:50:30,150 --> 00:50:32,817
+I want to go find diamond blocks.
+
+633
+00:50:34,220 --> 00:50:35,502
+I'd like to do it before anybody else.
+
+634
+00:51:00,490 --> 00:51:02,509
+Someone's dropping sand on here.
+
+635
+00:51:02,590 --> 00:51:03,070
+Okay.
+
+636
+00:51:03,070 --> 00:51:03,640
+Ow, that hurts.
+
+637
+00:51:04,230 --> 00:51:04,550
+That hurts.
+
+638
+00:51:04,550 --> 00:51:05,716
+Somebody's fucking doing crazy.
+
+639
+00:51:08,490 --> 00:51:09,629
+They're throwing shit at us.
+
+640
+00:51:09,690 --> 00:51:13,448
+This is bad.
+
+641
+00:51:13,950 --> 00:51:14,450
+I want out.
+
+642
+00:51:14,830 --> 00:51:15,708
+I want out of here.
+
+643
+00:51:15,790 --> 00:51:16,290
+I want out.
+
+644
+00:51:16,990 --> 00:51:17,490
+This is bad.
+
+645
+00:51:19,590 --> 00:51:20,435
+Do I even have an axe?
+
+646
+00:51:21,360 --> 00:51:22,161
+I don't have a pickaxe.
+
+647
+00:51:45,320 --> 00:51:46,518
+Long live the king.
+
+648
+00:51:46,640 --> 00:51:47,140
+That's right.
+
+649
+00:51:49,830 --> 00:51:52,581
+Don't dig straight down, my brethren.
+
+650
+00:51:54,750 --> 00:51:55,989
+Somebody died from falling.
+
+651
+00:51:56,050 --> 00:51:56,851
+I just saw it in the chat.
+
+652
+00:52:05,860 --> 00:52:06,819
+I ain't going that way.
+
+653
+00:52:06,860 --> 00:52:09,599
+I'm not going to get killed by a creeper.
+
+654
+00:52:09,700 --> 00:52:10,200
+Somebody else go.
+
+655
+00:52:10,360 --> 00:52:11,098
+Vec, you go first.
+
+656
+00:52:11,160 --> 00:52:12,563
+I'm not doing it.
+
+657
+00:52:21,220 --> 00:52:22,698
+Do we have any torches?
+
+658
+00:52:22,840 --> 00:52:26,386
+I need to eat.
+
+659
+00:52:28,730 --> 00:52:32,386
+King Jerma, I come from a faraway land to offer some of my wrestling talent to you.
+
+660
+00:52:33,170 --> 00:52:36,333
+You come nearer, you're dead.
+
+661
+00:52:43,380 --> 00:52:44,951
+Don't even come within 10 feet of me.
+
+662
+00:52:46,180 --> 00:52:47,305
+Okay, at this point now...
+
+663
+00:52:48,430 --> 00:52:55,179
+At this point in the game, guards, if anyone comes within five feet of me, kill them.
+
+664
+00:52:56,240 --> 00:52:57,284
+Do not let them survive.
+
+665
+00:53:01,020 --> 00:53:04,687
+We cannot have an opportunity where somebody comes in with a diamond axe and kills them.
+
+666
+00:53:06,230 --> 00:53:07,047
+What's five feet?
+
+667
+00:53:07,210 --> 00:53:07,710
+I'll show you.
+
+668
+00:53:09,310 --> 00:53:10,129
+This is five feet.
+
+669
+00:53:10,190 --> 00:53:13,854
+1.5 blocks.
+
+670
+00:53:18,500 --> 00:53:28,433
+Can we open the server back up again for more people to come in?
+
+671
+00:53:33,670 --> 00:53:34,708
+Somebody said iPhone mic.
+
+672
+00:53:34,830 --> 00:53:37,004
+I don't even know what you're talking about.
+
+673
+00:53:38,010 --> 00:53:38,920
+iPhone mic.
+
+674
+00:53:39,790 --> 00:53:40,351
+Shit mic.
+
+675
+00:53:49,720 --> 00:53:51,293
+People aren't getting kicked when they die.
+
+676
+00:53:52,060 --> 00:53:52,560
+Yeah, I know.
+
+677
+00:53:52,960 --> 00:53:54,862
+We got a lot of systems we're trying to fix.
+
+678
+00:54:01,050 --> 00:54:02,377
+It's a Game Boy mic.
+
+679
+00:54:04,890 --> 00:54:05,528
+Why did I get hurt?
+
+680
+00:54:05,610 --> 00:54:10,298
+Why are you on fire?
+
+681
+00:54:11,260 --> 00:54:11,760
+You alright?
+
+682
+00:54:14,460 --> 00:54:15,478
+It's a webcam mic.
+
+683
+00:54:15,600 --> 00:54:16,921
+It's not a webcam mic!
+
+684
+00:54:29,150 --> 00:54:30,417
+I hear, uh, growling.
+
+685
+00:54:32,630 --> 00:54:33,691
+How many people we got in the server now?
+
+686
+00:54:48,800 --> 00:54:50,599
+Alright, let's load like another hundred people in.
+
+687
+00:54:50,680 --> 00:54:55,060
+Nobody can join, you're only playing with guards.
+
+688
+00:54:55,140 --> 00:54:55,759
+That's not true!
+
+689
+00:54:55,800 --> 00:54:57,562
+There's like, sick, there's like ten guards!
+
+690
+00:55:05,190 --> 00:55:05,885
+I see iron.
+
+691
+00:55:06,130 --> 00:55:06,868
+I'm not gonna mine it.
+
+692
+00:55:06,950 --> 00:55:07,953
+Somebody else mine it for me.
+
+693
+00:55:13,210 --> 00:55:13,710
+Alright, 150 now.
+
+694
+00:55:19,210 --> 00:55:19,921
+Give me food.
+
+695
+00:55:20,550 --> 00:55:21,532
+No, get your own food!
+
+696
+00:55:25,100 --> 00:55:26,062
+Watch that exit here.
+
+697
+00:55:33,740 --> 00:55:34,347
+Now, you know what?
+
+698
+00:55:35,440 --> 00:55:36,499
+Whoa, whoa, whoa, whoa, whoa, whoa.
+
+699
+00:55:36,560 --> 00:55:37,138
+Watch the water.
+
+700
+00:55:37,200 --> 00:55:37,700
+Watch the water.
+
+701
+00:55:37,720 --> 00:55:39,798
+Watch the water.
+
+702
+00:55:40,080 --> 00:55:40,839
+Guards, get out of here.
+
+703
+00:55:40,860 --> 00:55:42,350
+This is stupid for us to be doing.
+
+704
+00:55:43,980 --> 00:55:47,124
+I would like 50 citizens to dig up the rest of this cave for us, please.
+
+705
+00:55:52,910 --> 00:55:54,961
+There will be four stakes on the ground.
+
+706
+00:55:56,530 --> 00:55:57,449
+That's a diamond pickaxe.
+
+707
+00:55:57,510 --> 00:56:00,979
+Give me that.
+
+708
+00:56:01,260 --> 00:56:03,750
+I don't want to do this anymore, this is fucking too long.
+
+709
+00:56:03,810 --> 00:56:05,203
+Bring in like 50 people to dig this first.
+
+710
+00:56:05,950 --> 00:56:07,430
+Until we find a cool cave and find gold.
+
+711
+00:56:07,430 --> 00:56:19,800
+If you take the gold back, you're dead.
+
+712
+00:56:20,440 --> 00:56:21,394
+Who is this person?
+
+713
+00:56:21,840 --> 00:56:22,340
+You know what?
+
+714
+00:56:22,480 --> 00:56:23,416
+I'm killing this person.
+
+715
+00:56:23,640 --> 00:56:24,511
+Like, just kill this person.
+
+716
+00:56:25,200 --> 00:56:26,565
+Look at how menacing that is.
+
+717
+00:56:30,720 --> 00:56:31,820
+Okay, why am I on fire?
+
+718
+00:56:31,840 --> 00:56:32,877
+Why am I on fire?
+
+719
+00:56:33,080 --> 00:56:33,591
+Why am I on fire?
+
+720
+00:56:33,980 --> 00:56:34,619
+Why am I on fire?
+
+721
+00:56:34,640 --> 00:56:35,505
+Why am I on fire?
+
+722
+00:56:37,980 --> 00:56:42,146
+Stop hitting me!
+
+723
+00:56:45,090 --> 00:56:47,069
+Don't- Someone's gonna drop a fucking anvil on us.
+
+724
+00:56:47,130 --> 00:56:53,274
+Alright, all the guard- Watch it, watch it, watch out for this Chad guy.
+
+725
+00:57:01,160 --> 00:57:01,898
+Don't let him get away.
+
+726
+00:57:01,980 --> 00:57:02,480
+Kill him, please.
+
+727
+00:57:08,650 --> 00:57:09,773
+PS2 Mike.
+
+728
+00:57:17,230 --> 00:57:18,609
+Is the stamina system working?
+
+729
+00:57:18,670 --> 00:57:25,735
+I can't see anything.
+
+730
+00:57:32,240 --> 00:57:33,784
+Dermot, I can't eat anything.
+
+731
+00:57:35,730 --> 00:57:37,136
+That sounds like a you problem.
+
+732
+00:57:40,830 --> 00:57:41,691
+Ow, my stomach.
+
+733
+00:57:53,570 --> 00:57:54,734
+Wait, people in the castle?
+
+734
+00:57:56,580 --> 00:57:57,080
+Since when?
+
+735
+00:57:59,570 --> 00:58:00,797
+We have mining fatigue.
+
+736
+00:58:03,090 --> 00:58:04,091
+I gotta get to the castle.
+
+737
+00:58:10,960 --> 00:58:12,450
+Okay, I need to stop laughing.
+
+738
+00:58:13,900 --> 00:58:16,137
+You can only eat cooked food, guys.
+
+739
+00:58:16,520 --> 00:58:17,339
+Wait, I need my guards.
+
+740
+00:58:17,400 --> 00:58:17,900
+There's people here.
+
+741
+00:58:22,040 --> 00:58:23,258
+The castle's getting griefed?
+
+742
+00:58:23,400 --> 00:58:23,900
+What?
+
+743
+00:58:29,480 --> 00:58:30,383
+Cards to me, please.
+
+744
+00:58:32,810 --> 00:58:33,889
+The whitelist is broken.
+
+745
+00:58:33,930 --> 00:58:34,525
+Oh, I know.
+
+746
+00:58:34,710 --> 00:58:35,526
+It's fucked.
+
+747
+00:58:35,730 --> 00:58:36,369
+The whole thing's fucked.
+
+748
+00:58:36,410 --> 00:58:37,634
+Get Chad away from me!
+
+749
+00:58:42,510 --> 00:58:43,135
+Sergeant Flakes.
+
+750
+00:58:43,800 --> 00:58:44,300
+Good work.
+
+751
+00:58:46,860 --> 00:58:47,418
+It's bread.
+
+752
+00:58:47,480 --> 00:58:51,098
+How do I cook... Kill him!
+
+753
+00:58:51,440 --> 00:58:51,940
+Kill him!
+
+754
+00:58:52,140 --> 00:58:53,279
+You don't cook bread.
+
+755
+00:58:53,360 --> 00:58:55,602
+You just eat it.
+
+756
+00:59:07,990 --> 00:59:09,351
+What happened to the throne?
+
+757
+00:59:17,980 --> 00:59:19,973
+Alright, if... Let me give you this.
+
+758
+00:59:21,020 --> 00:59:21,805
+Citizens of Earth!
+
+759
+00:59:23,940 --> 00:59:35,328
+If there is not 100 iron bars given to the front of the castle in 15 minutes,
+
+760
+00:59:37,670 --> 00:59:38,861
+50 people are going to die.
+
+761
+00:59:39,790 --> 00:59:40,497
+At random.
+
+762
+00:59:41,910 --> 00:59:42,591
+Starting now.
+
+763
+00:59:48,620 --> 00:59:49,205
+100 iron bars.
+
+764
+00:59:50,860 --> 00:59:52,065
+There's like 200 of you here.
+
+765
+00:59:55,940 --> 00:59:57,079
+I want it at the front of the castle.
+
+766
+00:59:57,120 --> 00:59:57,729
+Nobody pick it up.
+
+767
+00:59:58,480 --> 00:59:59,478
+Or I will execute 50 people.
+
+768
+00:59:59,620 --> 01:00:01,488
+At random.
+
+769
+01:00:04,380 --> 01:00:05,078
+Nobody pick them up.
+
+770
+01:00:05,160 --> 01:00:05,823
+Nobody touch them.
+
+771
+01:00:07,630 --> 01:00:08,408
+We can't mine.
+
+772
+01:00:08,510 --> 01:00:10,392
+We're babies.
+
+773
+01:00:18,000 --> 01:00:18,500
+Good luck.
+
+774
+01:00:19,140 --> 01:00:20,403
+We can't even eat yet.
+
+775
+01:00:23,110 --> 01:00:25,006
+Okay, listen, listen, very important.
+
+776
+01:00:25,510 --> 01:00:26,010
+Listen to me.
+
+777
+01:00:27,340 --> 01:00:54,419
+inside of the red area where the town is you can't do anything outside of the city limits outside of the town the red line you can do whatever you want you can as long as you're over the age of five you can mine you can place blocks you can eat you just inside the city limits child labor
+
+778
+01:00:56,020 --> 01:01:02,528
+It's not child labor if they're... How old are they?
+
+779
+01:01:04,610 --> 01:01:05,989
+There's twelve people in the server.
+
+780
+01:01:06,090 --> 01:01:11,556
+There's like two or three hundred people in the server.
+
+781
+01:01:15,740 --> 01:01:18,203
+I don't see any gold, uh, any iron bars up here.
+
+782
+01:01:33,320 --> 01:01:34,925
+The whitelist is broken, open it back up!
+
+783
+01:01:39,400 --> 01:01:41,080
+Open, open the first server up, let's go!
+
+784
+01:01:41,100 --> 01:01:51,809
+How does it feel to be number two Minecraft streamer on Twitch?
+
+785
+01:01:53,150 --> 01:01:54,512
+Um... Oh.
+
+786
+01:01:59,420 --> 01:01:59,920
+Yes.
+
+787
+01:02:03,390 --> 01:02:04,720
+We don't even have one iron bar.
+
+788
+01:02:05,930 --> 01:02:06,951
+I'm still waiting till age five.
+
+789
+01:02:17,360 --> 01:02:18,905
+Chad, please, I'm starving.
+
+790
+01:02:23,300 --> 01:02:24,982
+It's all baby population.
+
+791
+01:02:33,270 --> 01:02:34,023
+I'm the only person.
+
+792
+01:02:34,410 --> 01:02:36,009
+Everyone's a literal child.
+
+793
+01:02:36,110 --> 01:02:40,254
+Nobody can do anything.
+
+794
+01:02:46,400 --> 01:02:48,066
+The whitelist is fucked.
+
+795
+01:02:51,640 --> 01:02:53,084
+King of the Kindergarten.
+
+796
+01:02:58,420 --> 01:02:59,473
+Alright, I got an idea.
+
+797
+01:03:00,040 --> 01:03:00,540
+I got an idea.
+
+798
+01:03:00,580 --> 01:03:02,064
+Hey, hey, hey, hey, hey, hey, hey, kill him!
+
+799
+01:03:03,890 --> 01:03:04,428
+I got an idea.
+
+800
+01:03:04,490 --> 01:03:05,239
+I got an idea.
+
+801
+01:03:06,130 --> 01:03:07,445
+Age everybody to 15.
+
+802
+01:03:07,890 --> 01:03:08,270
+Go.
+
+803
+01:03:08,270 --> 01:03:08,630
+Do it.
+
+804
+01:03:08,630 --> 01:03:09,130
+Let's go.
+
+805
+01:03:29,780 --> 01:03:31,065
+Somebody just died from a skeleton.
+
+806
+01:03:32,150 --> 01:03:32,892
+I'm sorry to hear that.
+
+807
+01:03:38,810 --> 01:03:40,940
+Please don't steal two years of my life.
+
+808
+01:03:41,040 --> 01:03:42,699
+Stealing years of my life, you king.
+
+809
+01:03:42,780 --> 01:03:43,280
+I'm dying.
+
+810
+01:03:43,320 --> 01:03:44,334
+I'm trapped in a building.
+
+811
+01:03:44,760 --> 01:03:46,055
+Jerma, if you're eating this, fuck you.
+
+812
+01:03:46,500 --> 01:03:47,137
+Food, please.
+
+813
+01:03:47,260 --> 01:03:48,736
+I still have fucking mining fatigue.
+
+814
+01:03:49,120 --> 01:03:50,756
+At age 15, you've got mining fatigue.
+
+815
+01:03:51,180 --> 01:03:51,680
+15, you heard him.
+
+816
+01:03:51,680 --> 01:03:53,884
+I was only three weeks in front of me to be aged.
+
+817
+01:04:01,820 --> 01:04:05,044
+Mining fatigue.
+
+818
+01:04:10,730 --> 01:04:12,311
+This is how it was back in the day?
+
+819
+01:04:23,320 --> 01:04:24,314
+I'm gonna pee my pants.
+
+820
+01:04:24,700 --> 01:04:26,613
+Somebody said, mic fatigue.
+
+821
+01:04:27,600 --> 01:04:28,439
+Alright, hold on, wait.
+
+822
+01:04:28,500 --> 01:04:30,444
+Alright, guards, important guards.
+
+823
+01:04:33,410 --> 01:04:34,318
+Protect me, I have to pee.
+
+824
+01:04:35,810 --> 01:04:37,499
+Do not let me die, I actually have to go pee.
+
+825
+01:04:39,370 --> 01:04:42,234
+Let a shitload of people on the server and fucking put everybody at age 15.
+
+826
+01:07:16,380 --> 01:07:16,700
+Where am I?
+
+827
+01:07:16,700 --> 01:07:17,303
+Where am I?
+
+828
+01:07:21,100 --> 01:07:26,726
+Where the fuck am I?
+
+829
+01:07:30,210 --> 01:07:31,087
+You put me in a box?
+
+830
+01:07:31,250 --> 01:07:31,510
+Why?
+
+831
+01:07:31,510 --> 01:07:34,687
+Alright, well get me out of here.
+
+832
+01:07:35,290 --> 01:07:35,930
+How do I get out of here?
+
+833
+01:07:35,930 --> 01:07:39,275
+Oh, it's nighttime.
+
+834
+01:07:42,240 --> 01:07:44,445
+So why are there people still in front of the castle gates?
+
+835
+01:07:51,920 --> 01:07:53,472
+Uh-oh.
+
+836
+01:07:54,580 --> 01:07:54,840
+Uh-oh.
+
+837
+01:07:54,840 --> 01:07:59,300
+I think the whole thing's dead.
+
+838
+01:07:59,320 --> 01:08:03,706
+Yeah, it crashed.
+
+839
+01:08:06,230 --> 01:08:08,349
+I have to execute 50 people now.
+
+840
+01:08:08,470 --> 01:08:17,750
+We're good.
+
+841
+01:08:17,830 --> 01:08:18,371
+Just come back in.
+
+842
+01:08:22,800 --> 01:08:26,418
+I want to see some of the cool things that people have done on the outside of the town.
+
+843
+01:08:26,760 --> 01:08:27,440
+I'm going for it.
+
+844
+01:08:27,440 --> 01:08:28,021
+I'm gonna go look.
+
+845
+01:08:34,810 --> 01:08:35,779
+Just whitelist everyone?
+
+846
+01:08:36,890 --> 01:08:37,759
+Oh yeah, everything's broken.
+
+847
+01:08:38,890 --> 01:08:39,390
+Yeah.
+
+848
+01:08:40,090 --> 01:08:42,680
+We... You know what?
+
+849
+01:08:42,780 --> 01:08:43,280
+Kill the music.
+
+850
+01:08:43,520 --> 01:08:44,727
+Kill the music.
+
+851
+01:08:46,840 --> 01:08:47,688
+Let's talk real talk here.
+
+852
+01:08:49,100 --> 01:08:53,516
+So the whitelisting server had some API issues.
+
+853
+01:08:54,600 --> 01:08:56,415
+So we can't implement that now.
+
+854
+01:08:57,000 --> 01:09:01,178
+So what we've done is just said, fuck it, and open the whole thing up.
+
+855
+01:09:01,660 --> 01:09:06,493
+And sometimes when you do that, you open up to thousands of connections at the same time.
+
+856
+01:09:09,240 --> 01:09:10,185
+I'm still alive, though.
+
+857
+01:09:12,940 --> 01:09:13,846
+128 RAM is not enough.
+
+858
+01:09:16,000 --> 01:09:17,542
+There's like three servers here.
+
+859
+01:09:23,010 --> 01:09:23,470
+You died?
+
+860
+01:09:23,470 --> 01:09:24,609
+I did not die before.
+
+861
+01:09:24,670 --> 01:09:25,693
+That was not real.
+
+862
+01:09:30,890 --> 01:09:33,268
+I just found diamond and now I can't rejoin.
+
+863
+01:09:33,570 --> 01:09:34,070
+Fuck!
+
+864
+01:09:42,070 --> 01:09:42,738
+I'm a cheater.
+
+865
+01:09:43,650 --> 01:09:44,449
+Somebody just punched me.
+
+866
+01:09:44,490 --> 01:09:45,111
+I don't know who it was.
+
+867
+01:09:51,640 --> 01:09:54,700
+Alright, let's drop the whitelist server again.
+
+868
+01:09:54,720 --> 01:09:57,590
+Open up the floodgates for like five minutes or so.
+
+869
+01:09:57,670 --> 01:09:58,317
+A couple minutes.
+
+870
+01:09:59,530 --> 01:10:00,654
+Get a bunch of people in here, close it up.
+
+871
+01:10:05,190 --> 01:10:08,409
+I've been trying to mine wood for ten years so I don't starve to death.
+
+872
+01:10:08,570 --> 01:10:09,091
+Please help.
+
+873
+01:10:18,400 --> 01:10:19,203
+That's so funny.
+
+874
+01:10:20,970 --> 01:10:22,068
+How do I get a shield?
+
+875
+01:10:22,190 --> 01:10:26,359
+Alright, I want to go look outside.
+
+876
+01:10:27,040 --> 01:10:28,599
+Now that we have... There's a ton of people in here now.
+
+877
+01:10:28,640 --> 01:10:29,843
+Alright, you ready?
+
+878
+01:10:37,260 --> 01:10:38,219
+I want to go look outside.
+
+879
+01:10:38,280 --> 01:10:44,380
+I'm going this way.
+
+880
+01:10:44,520 --> 01:10:45,542
+Please follow me, guards.
+
+881
+01:10:50,370 --> 01:10:51,534
+I'm going outside the city limits.
+
+882
+01:10:53,600 --> 01:10:55,428
+Every time you say open up a server, it goes down.
+
+883
+01:10:58,320 --> 01:10:58,947
+It's all good.
+
+884
+01:11:00,140 --> 01:11:01,738
+I'm surprised that people are just following.
+
+885
+01:11:01,920 --> 01:11:04,803
+I guess they're not old enough to attack me.
+
+886
+01:11:12,550 --> 01:11:13,067
+Oh, pog.
+
+887
+01:11:13,150 --> 01:11:14,007
+I'm 15 now.
+
+888
+01:11:14,150 --> 01:11:14,650
+Good.
+
+889
+01:11:15,760 --> 01:11:18,154
+Yeah, I would just make everybody 15 and get rid of the mining fatigue.
+
+890
+01:11:19,200 --> 01:11:20,482
+I heard an explosion somehow.
+
+891
+01:11:26,170 --> 01:11:26,949
+I don't know what that was.
+
+892
+01:11:27,010 --> 01:11:35,862
+Alright, we're almost outside the... Did anybody have anything interesting out here that I can see?
+
+893
+01:11:43,410 --> 01:11:44,071
+Somebody has.
+
+894
+01:11:48,040 --> 01:12:05,759
+crafting table and a furnace nobody can do anything alright get him get him please get him don't let him do that alright most people are 15 now you shouldn't have mining fatigue anymore
+
+895
+01:12:16,770 --> 01:12:18,574
+Where's all the cool stuff in my kingdom?
+
+896
+01:12:21,920 --> 01:12:23,953
+I'm too funny face.
+
+897
+01:12:25,040 --> 01:12:25,540
+What is this?
+
+898
+01:12:25,580 --> 01:12:29,248
+This is cool.
+
+899
+01:12:30,310 --> 01:12:32,149
+How did you make this out of fucking fences?
+
+900
+01:12:32,230 --> 01:12:32,936
+Let's break it.
+
+901
+01:12:34,670 --> 01:12:36,174
+What does it take you like five years to make?
+
+902
+01:12:42,730 --> 01:12:43,907
+Alright, no, no, stop, stop, stop.
+
+903
+01:12:44,090 --> 01:12:44,609
+Don't break it.
+
+904
+01:12:44,650 --> 01:12:45,238
+That's not nice.
+
+905
+01:12:46,090 --> 01:12:46,590
+That's mean.
+
+906
+01:12:46,730 --> 01:12:47,230
+That's mean.
+
+907
+01:12:47,270 --> 01:12:47,914
+Let's keep moving.
+
+908
+01:12:50,350 --> 01:12:51,661
+Here comes the heel turn.
+
+909
+01:12:52,670 --> 01:12:54,221
+Oh, look, somebody has a house out here.
+
+910
+01:12:55,530 --> 01:12:56,510
+This is what I'm talking about.
+
+911
+01:12:56,530 --> 01:12:57,390
+Watch out for that creeper.
+
+912
+01:12:57,410 --> 01:12:57,910
+Kill that.
+
+913
+01:13:02,050 --> 01:13:02,858
+Whose house is this?
+
+914
+01:13:04,030 --> 01:13:04,530
+What's it say?
+
+915
+01:13:05,250 --> 01:13:06,439
+Noodle's communal house.
+
+916
+01:13:06,520 --> 01:13:07,649
+No rebels here.
+
+917
+01:13:09,120 --> 01:13:12,510
+Just doing a quick inspection to make sure nothing is out of the ordinary.
+
+918
+01:13:12,570 --> 01:13:13,990
+What do you have in here?
+
+919
+01:13:14,010 --> 01:13:16,478
+I'll take those trees and your, take that too.
+
+920
+01:13:20,210 --> 01:13:20,710
+Okay.
+
+921
+01:13:22,070 --> 01:13:23,279
+That's a nice little house you have there.
+
+922
+01:13:24,710 --> 01:13:25,210
+Taxes?
+
+923
+01:13:25,270 --> 01:13:26,912
+No, not yet.
+
+924
+01:13:31,960 --> 01:13:32,460
+One house.
+
+925
+01:13:35,460 --> 01:13:37,095
+Taxation equals theft.
+
+926
+01:13:37,580 --> 01:13:39,068
+Taxation equals theft.
+
+927
+01:13:41,220 --> 01:13:42,181
+How many players we got in the server?
+
+928
+01:13:54,230 --> 01:13:54,996
+Can we open it up again?
+
+929
+01:13:56,910 --> 01:14:01,486
+I would open it up again, try to get to 200 and just get rid of all the limitations.
+
+930
+01:14:02,510 --> 01:14:03,768
+Why is there an Enderman in here?
+
+931
+01:14:03,910 --> 01:14:04,883
+Why is there an Enderman?
+
+932
+01:14:05,370 --> 01:14:06,264
+Why is there an Enderman?
+
+933
+01:14:06,650 --> 01:14:08,096
+There's an Enderman in the server.
+
+934
+01:14:11,870 --> 01:14:13,191
+I don't think that's supposed to be here.
+
+935
+01:14:21,080 --> 01:14:22,188
+Maybe for a second.
+
+936
+01:14:23,740 --> 01:14:27,066
+Maybe bring in like 50 more people, 100 more people, maybe.
+
+937
+01:14:29,730 --> 01:14:32,270
+Why are you telling people to be creative when you'll ruin their creations?
+
+938
+01:14:32,310 --> 01:14:33,109
+I didn't ruin anything.
+
+939
+01:14:33,170 --> 01:14:34,273
+I just deleted a couple blocks.
+
+940
+01:14:40,110 --> 01:14:40,893
+Nothing else over here.
+
+941
+01:14:44,930 --> 01:14:45,594
+We opened it up.
+
+942
+01:14:47,930 --> 01:14:48,430
+Oh, shit.
+
+943
+01:14:48,870 --> 01:14:49,857
+Somebody wrote, I'm in.
+
+944
+01:14:51,670 --> 01:14:52,957
+Can anyone else not break blocks?
+
+945
+01:14:55,250 --> 01:14:59,081
+When you get in the server, we're going to open it up so you don't have to worry about being a baby anymore.
+
+946
+01:15:02,190 --> 01:15:02,690
+What is this?
+
+947
+01:15:04,530 --> 01:15:05,092
+Why is this here?
+
+948
+01:15:07,340 --> 01:15:07,840
+Cut this down.
+
+949
+01:15:07,880 --> 01:15:08,641
+I don't like that.
+
+950
+01:15:18,880 --> 01:15:19,871
+There's 150, almost 200 people here.
+
+951
+01:15:20,620 --> 01:15:22,653
+I'm trying to see if we can see anything.
+
+952
+01:15:23,840 --> 01:15:25,002
+I want to go check out the community.
+
+953
+01:15:37,480 --> 01:15:38,999
+Yeah, you guys have been babies for so long.
+
+954
+01:15:39,060 --> 01:15:44,236
+Everyone's been a baby.
+
+955
+01:15:45,360 --> 01:15:47,392
+Wait, does that mean that I've been killing babies?
+
+956
+01:15:48,880 --> 01:15:49,421
+Is that what that means?
+
+957
+01:15:54,270 --> 01:15:54,770
+Oh, shit.
+
+958
+01:15:54,850 --> 01:15:57,502
+I've been killing actual babies this whole time.
+
+959
+01:15:59,410 --> 01:16:02,687
+So the guy that was Chad striding, he was a baby.
+
+960
+01:16:03,270 --> 01:16:04,135
+Yes, I'm a monster.
+
+961
+01:16:05,020 --> 01:16:05,641
+I'm not, though.
+
+962
+01:16:09,770 --> 01:16:10,656
+Well, what are you doing?
+
+963
+01:16:11,180 --> 01:16:13,822
+If you're a baby, why would you walk into the front door?
+
+964
+01:16:21,850 --> 01:16:23,506
+Why would you come into the front door of the tower?
+
+965
+01:16:23,870 --> 01:16:24,516
+You're dead.
+
+966
+01:16:26,170 --> 01:16:27,569
+Because he's a baby, he didn't know.
+
+967
+01:16:27,630 --> 01:16:29,594
+Yes, they did.
+
+968
+01:16:38,630 --> 01:16:39,425
+Babies don't know.
+
+969
+01:16:39,690 --> 01:16:40,298
+Yes, they do.
+
+970
+01:16:41,130 --> 01:16:42,139
+Babies don't have logic.
+
+971
+01:16:42,260 --> 01:16:43,804
+No, they just can't mine blocks.
+
+972
+01:16:50,460 --> 01:16:51,403
+People are killing each other.
+
+973
+01:16:53,750 --> 01:16:54,948
+Alright, we've got to be careful.
+
+974
+01:16:55,110 --> 01:16:56,272
+We shouldn't roam too far.
+
+975
+01:17:05,530 --> 01:17:07,729
+King Jerma, I'm starving three-year-old.
+
+976
+01:17:07,870 --> 01:17:08,437
+Help me, please.
+
+977
+01:17:09,450 --> 01:17:09,950
+Okay.
+
+978
+01:17:11,370 --> 01:17:11,870
+Yeah.
+
+979
+01:17:12,890 --> 01:17:13,390
+I'll help you.
+
+980
+01:17:14,350 --> 01:17:14,896
+Where are you?
+
+981
+01:17:16,290 --> 01:17:17,269
+I'm a man of the people.
+
+982
+01:17:17,330 --> 01:17:17,830
+Where are you?
+
+983
+01:17:19,290 --> 01:17:19,846
+Jerma, please.
+
+984
+01:17:19,990 --> 01:17:20,410
+Food.
+
+985
+01:17:20,410 --> 01:17:20,910
+Food.
+
+986
+01:17:21,450 --> 01:17:21,950
+I'll help you.
+
+987
+01:17:22,250 --> 01:17:22,750
+What is this?
+
+988
+01:17:23,760 --> 01:17:24,264
+What is that thing?
+
+989
+01:17:26,140 --> 01:17:26,829
+What the hell was that?
+
+990
+01:17:27,680 --> 01:17:28,322
+What the fuck was that?
+
+991
+01:17:33,320 --> 01:17:33,903
+What was that?
+
+992
+01:17:35,210 --> 01:17:36,744
+I'm lost, scared, please guide me.
+
+993
+01:17:37,390 --> 01:17:38,329
+I don't know where I am.
+
+994
+01:17:38,390 --> 01:17:40,294
+Alright, let's go back.
+
+995
+01:17:48,030 --> 01:17:48,777
+I'm starving.
+
+996
+01:17:50,030 --> 01:17:50,796
+Well, go get food.
+
+997
+01:17:52,450 --> 01:17:54,453
+You have the whole Outer Bounds to look through.
+
+998
+01:17:59,820 --> 01:18:00,763
+There's food everywhere.
+
+999
+01:18:03,070 --> 01:18:03,689
+Please feed us.
+
+1000
+01:18:03,730 --> 01:18:04,347
+You're my king.
+
+1001
+01:18:04,450 --> 01:18:05,089
+Please feed us.
+
+1002
+01:18:05,110 --> 01:18:05,929
+People are starving.
+
+1003
+01:18:05,970 --> 01:18:11,869
+I don't think that's a... You should... Where are the animals?
+
+1004
+01:18:12,190 --> 01:18:13,549
+I have a pig in front of me right now!
+
+1005
+01:18:13,630 --> 01:18:16,450
+I have three pigs in front of me.
+
+1006
+01:18:16,510 --> 01:18:21,670
+Alright, can one of the guards please show me back to the castle?
+
+1007
+01:18:21,710 --> 01:18:22,773
+I have no idea where the fuck we are.
+
+1008
+01:18:28,030 --> 01:18:30,755
+And can we get the music back on too so I can fucking jam?
+
+1009
+01:18:39,770 --> 01:18:40,717
+That was a little scuffed.
+
+1010
+01:18:42,590 --> 01:18:43,090
+Ooh!
+
+1011
+01:18:47,880 --> 01:18:48,467
+Little town.
+
+1012
+01:18:49,500 --> 01:18:50,928
+It's a quiet little village.
+
+1013
+01:18:52,900 --> 01:18:54,399
+Every day like the one before.
+
+1014
+01:18:54,440 --> 01:18:59,146
+It's so full of people here.
+
+1015
+01:19:02,970 --> 01:19:04,138
+So many things to see.
+
+1016
+01:19:05,910 --> 01:19:07,392
+So many people to talk to.
+
+1017
+01:19:12,840 --> 01:19:17,144
+It's my kingdom.
+
+1018
+01:19:23,470 --> 01:19:24,142
+Oh, bonjour.
+
+1019
+01:19:24,570 --> 01:19:26,723
+Bonjour, bonjour, bonjour.
+
+1020
+01:19:27,770 --> 01:19:31,219
+There goes the baker with his tray of groceries.
+
+1021
+01:19:31,620 --> 01:19:34,076
+The only person following the guards and me.
+
+1022
+01:19:34,760 --> 01:19:35,955
+Every morning it's the same.
+
+1023
+01:19:36,320 --> 01:19:40,527
+The server can't handle more than a hundred people and there's no way we can do the game we wanted.
+
+1024
+01:19:42,610 --> 01:19:43,164
+Is that Belle?
+
+1025
+01:19:43,410 --> 01:19:44,230
+No, it's not Belle.
+
+1026
+01:19:44,250 --> 01:19:45,292
+It's another person, Gerber.
+
+1027
+01:19:54,630 --> 01:19:56,542
+Lots of groceries.
+
+1028
+01:19:57,910 --> 01:20:01,065
+I can't wait to... Where is the fucking capital?
+
+1029
+01:20:02,090 --> 01:20:02,694
+Where's the capital?
+
+1030
+01:20:03,640 --> 01:20:04,407
+I don't know where we are.
+
+1031
+01:20:05,900 --> 01:20:07,531
+I have bread in my... What does that mean?
+
+1032
+01:20:08,760 --> 01:20:09,626
+Someone's punching me.
+
+1033
+01:20:11,740 --> 01:20:12,407
+Where's the capital?
+
+1034
+01:20:13,720 --> 01:20:14,443
+I don't know where we are.
+
+1035
+01:20:19,440 --> 01:20:19,860
+This way?
+
+1036
+01:20:19,860 --> 01:20:21,898
+Alright, alright.
+
+1037
+01:20:22,100 --> 01:20:22,937
+We saw one house.
+
+1038
+01:20:23,060 --> 01:20:23,560
+Good.
+
+1039
+01:20:30,180 --> 01:20:31,526
+Don't die falling down.
+
+1040
+01:20:34,340 --> 01:20:40,049
+Someone's fucking punching me.
+
+1041
+01:20:46,780 --> 01:20:48,738
+Is this the server?
+
+1042
+01:20:49,000 --> 01:20:50,507
+Am I in the right one?
+
+1043
+01:20:53,620 --> 01:20:54,419
+I can't, man.
+
+1044
+01:20:54,460 --> 01:20:58,688
+This is fucking so... Watch these people.
+
+1045
+01:20:59,470 --> 01:21:01,558
+Where's all the wheat?
+
+1046
+01:21:04,750 --> 01:21:09,574
+Where's all my stuff?
+
+1047
+01:21:15,760 --> 01:21:17,636
+All the crops are gone.
+
+1048
+01:21:18,040 --> 01:21:22,619
+My lord, there's no food in here.
+
+1049
+01:21:22,760 --> 01:21:24,885
+People are trying to plant new food.
+
+1050
+01:21:26,710 --> 01:21:31,997
+People are desperately trying to replace the food.
+
+1051
+01:21:50,750 --> 01:21:53,454
+I think I'm gonna starve.
+
+1052
+01:22:16,960 --> 01:22:22,119
+Timon, please sign my loaf of bread.
+
+1053
+01:22:22,260 --> 01:22:23,088
+Okay, hold on.
+
+1054
+01:22:24,340 --> 01:22:29,447
+How many people are on the server now?
+
+1055
+01:22:49,030 --> 01:22:51,023
+Nobody can kill me because nobody can eat me.
+
+1056
+01:22:52,030 --> 01:22:53,400
+Everyone's starving to death.
+
+1057
+01:22:54,710 --> 01:22:58,466
+There was a whole huge wheat farm right there and it's gone.
+
+1058
+01:22:59,290 --> 01:23:00,241
+It's empty.
+
+1059
+01:23:00,970 --> 01:23:02,280
+It's fucking empty.
+
+1060
+01:23:03,550 --> 01:23:10,055
+People are desperately planting new crops and I'm walking around and nobody can even join.
+
+1061
+01:23:16,880 --> 01:23:18,766
+Oh my god, my fucking stomach hurts.
+
+1062
+01:23:23,300 --> 01:23:25,238
+It's my kingdom too- Alright, okay.
+
+1063
+01:23:25,420 --> 01:23:26,563
+I'm gonna plant some seeds.
+
+1064
+01:23:29,050 --> 01:23:30,170
+Isn't everybody still alive?
+
+1065
+01:23:30,190 --> 01:23:41,079
+What do you mean there's people in the throne room doing things to my throne?
+
+1066
+01:23:42,800 --> 01:23:43,702
+Guards with me, please.
+
+1067
+01:23:50,620 --> 01:23:51,298
+Get out of my way.
+
+1068
+01:23:51,380 --> 01:23:56,628
+What do you mean there's people doing things on my throne?
+
+1069
+01:23:57,790 --> 01:23:58,299
+What does that mean?
+
+1070
+01:23:58,890 --> 01:24:00,407
+The castle is full of skeletons.
+
+1071
+01:24:00,670 --> 01:24:01,170
+No, it's not.
+
+1072
+01:24:04,250 --> 01:24:04,750
+Get in there.
+
+1073
+01:24:07,840 --> 01:24:09,027
+Oh, my fucking chest.
+
+1074
+01:24:11,280 --> 01:24:15,687
+The second I saw the person with the, like, one wall built of their house...
+
+1075
+01:24:23,980 --> 01:24:26,911
+Somebody had like one wall of wood and that was their house.
+
+1076
+01:24:29,560 --> 01:24:30,443
+What's wrong?
+
+1077
+01:24:36,200 --> 01:24:36,700
+Okay.
+
+1078
+01:24:36,910 --> 01:24:37,410
+What?
+
+1079
+01:24:39,250 --> 01:24:39,610
+Help me!
+
+1080
+01:24:39,610 --> 01:24:39,830
+Help!
+
+1081
+01:24:39,830 --> 01:24:40,030
+Help!
+
+1082
+01:24:40,030 --> 01:24:40,410
+Help!
+
+1083
+01:24:40,410 --> 01:24:40,770
+Help!
+
+1084
+01:24:40,770 --> 01:24:41,110
+Help!
+
+1085
+01:24:41,110 --> 01:24:41,430
+Help!
+
+1086
+01:24:41,430 --> 01:24:41,930
+Help!
+
+1087
+01:24:42,390 --> 01:24:42,890
+Help me!
+
+1088
+01:24:46,670 --> 01:24:47,130
+I need light!
+
+1089
+01:24:47,130 --> 01:24:47,630
+We need light!
+
+1090
+01:24:47,790 --> 01:24:48,290
+Chad!
+
+1091
+01:24:48,370 --> 01:24:48,670
+Chad!
+
+1092
+01:24:48,670 --> 01:24:49,307
+Put light down here.
+
+1093
+01:24:49,430 --> 01:24:51,328
+We need light!
+
+1094
+01:24:51,550 --> 01:24:52,051
+We need light!
+
+1095
+01:24:58,450 --> 01:24:59,900
+Uh, someone's sleeping in my bed?
+
+1096
+01:24:59,960 --> 01:25:00,877
+They're dead.
+
+1097
+01:25:01,020 --> 01:25:02,700
+Whoever's in my bed is fucking dead.
+
+1098
+01:25:02,740 --> 01:25:09,389
+You're gonna sleep in the king's bed, for Christ's sake?
+
+1099
+01:25:31,670 --> 01:25:34,999
+Get out of my bed!
+
+1100
+01:25:35,540 --> 01:25:36,151
+How dare you.
+
+1101
+01:25:36,700 --> 01:25:38,063
+I'm going to sleep.
+
+1102
+01:25:46,540 --> 01:25:48,246
+Watch out, watch out, watch out, he's trying to kill me.
+
+1103
+01:25:49,250 --> 01:25:51,313
+Hey, you got any torches?
+
+1104
+01:26:04,280 --> 01:26:05,216
+Air for sale?
+
+1105
+01:26:05,460 --> 01:26:07,539
+You can't sell air in my kingdom, guys.
+
+1106
+01:26:07,640 --> 01:26:08,180
+Give me a bottle.
+
+1107
+01:26:08,180 --> 01:26:09,349
+I'm gonna start sniping people.
+
+1108
+01:26:09,470 --> 01:26:09,810
+Fuck it.
+
+1109
+01:26:09,810 --> 01:26:10,310
+Let's go.
+
+1110
+01:26:18,810 --> 01:26:20,000
+Don't you fucking... Seriously?
+
+1111
+01:26:21,110 --> 01:26:21,610
+Who did that?
+
+1112
+01:26:25,720 --> 01:26:27,688
+Really?
+
+1113
+01:26:30,640 --> 01:26:31,258
+Get away from me.
+
+1114
+01:26:31,320 --> 01:26:31,780
+Get away from me.
+
+1115
+01:26:31,780 --> 01:26:32,280
+Don't come near me.
+
+1116
+01:26:33,100 --> 01:26:33,758
+Don't come near me.
+
+1117
+01:26:33,840 --> 01:26:34,374
+Don't come near me.
+
+1118
+01:26:34,580 --> 01:26:35,080
+Don't come near me.
+
+1119
+01:26:37,060 --> 01:26:39,947
+Don't come near me.
+
+1120
+01:26:41,430 --> 01:26:42,942
+The baby... This is the baby rush?
+
+1121
+01:26:44,030 --> 01:26:45,778
+The babies have just been sitting in the bed.
+
+1122
+01:26:48,450 --> 01:26:49,879
+Jerma, my sire, you need a queen.
+
+1123
+01:26:50,060 --> 01:26:51,048
+Allow me to service you.
+
+1124
+01:26:52,460 --> 01:26:52,960
+Who's that?
+
+1125
+01:27:03,620 --> 01:27:04,640
+I'm sitting on the throne.
+
+1126
+01:27:04,660 --> 01:27:06,726
+I'm almost 50 years old, guys.
+
+1127
+01:27:11,140 --> 01:27:13,380
+I'm not going to say that out loud.
+
+1128
+01:27:13,400 --> 01:27:14,007
+I don't know what that is.
+
+1129
+01:27:15,260 --> 01:27:16,722
+I will suck you for bread.
+
+1130
+01:27:28,020 --> 01:27:29,179
+Get them away from my throne.
+
+1131
+01:27:29,220 --> 01:27:30,484
+I don't want them even near me.
+
+1132
+01:27:36,160 --> 01:27:38,583
+Get out of here, you disgusting peasants!
+
+1133
+01:27:54,150 --> 01:27:55,486
+Cad the Brave, V.R.
+
+1134
+01:27:55,870 --> 01:28:03,299
+Josh the Virtual, and the person that just showed the escape route, Will Sarcasm,
+
+1135
+01:28:04,320 --> 01:28:05,391
+The comedy comedian.
+
+1136
+01:28:06,320 --> 01:28:10,194
+I'd like for you to go out and find the pub inside of the kingdom.
+
+1137
+01:28:11,760 --> 01:28:15,634
+Go find the kingdom and take yourselves out of creative mode.
+
+1138
+01:28:17,260 --> 01:28:20,422
+I want to know more about this pub and I'd like to know if it's kosher.
+
+1139
+01:28:31,810 --> 01:28:32,310
+Request.
+
+1140
+01:28:33,220 --> 01:28:35,157
+Go on and find this pub that's been created.
+
+1141
+01:28:35,540 --> 01:28:37,506
+I've heard a pub has been created in my name.
+
+1142
+01:28:38,570 --> 01:28:39,752
+I'd like to maybe have a drink there.
+
+1143
+01:28:49,790 --> 01:28:50,886
+I'm dying, please.
+
+1144
+01:28:51,130 --> 01:28:51,994
+You'll figure it out.
+
+1145
+01:28:53,080 --> 01:28:53,580
+Scum.
+
+1146
+01:29:05,200 --> 01:29:05,700
+What was that?
+
+1147
+01:29:08,080 --> 01:29:10,432
+Watch the back entrance, make sure no one can get in the back.
+
+1148
+01:29:12,160 --> 01:29:13,167
+Someone took my bed.
+
+1149
+01:29:14,860 --> 01:29:19,236
+Get, Greg from NVIDIA, get out of the castle or you will die in 10 seconds.
+
+1150
+01:29:20,200 --> 01:29:33,230
+Two, nine, hey Morty, eight, seven, six, five, four, three, two, okay, they're okay.
+
+1151
+01:29:33,310 --> 01:29:34,052
+They're okay.
+
+1152
+01:29:37,200 --> 01:29:39,059
+RDM, RDM admin, he killed me.
+
+1153
+01:29:39,200 --> 01:29:39,700
+Good luck.
+
+1154
+01:29:43,880 --> 01:29:44,881
+No, nobody liked that one.
+
+1155
+01:29:50,830 --> 01:29:54,666
+A nice bed that doesn't exist anymore.
+
+1156
+01:29:55,710 --> 01:29:56,729
+Oh, somebody took it.
+
+1157
+01:29:56,790 --> 01:29:58,685
+Somebody stole the bed.
+
+1158
+01:29:59,250 --> 01:30:01,199
+Now that's just interesting.
+
+1159
+01:30:03,430 --> 01:30:03,930
+Okay.
+
+1160
+01:30:05,590 --> 01:30:08,748
+Are they trying to... Did they find a way behind?
+
+1161
+01:30:09,170 --> 01:30:10,269
+What is this?
+
+1162
+01:30:10,350 --> 01:30:12,884
+Can we get some light in here?
+
+1163
+01:30:13,970 --> 01:30:14,470
+What is this?
+
+1164
+01:30:16,870 --> 01:30:18,260
+Secret little hiding room?
+
+1165
+01:30:19,790 --> 01:30:20,710
+Get the fuck out of here.
+
+1166
+01:30:20,710 --> 01:30:21,956
+There's like diamonds back here.
+
+1167
+01:30:25,070 --> 01:30:26,133
+How do I hold the torch out?
+
+1168
+01:30:31,630 --> 01:30:33,321
+What the fuck is going on over here?
+
+1169
+01:30:34,830 --> 01:30:35,663
+I didn't make this.
+
+1170
+01:30:36,110 --> 01:30:37,034
+Investigate this, please.
+
+1171
+01:30:38,500 --> 01:30:40,558
+Someone was trying to kill me when I lied down to go to sleep.
+
+1172
+01:30:40,800 --> 01:30:41,807
+I need to eat food!
+
+1173
+01:30:43,700 --> 01:30:45,849
+The king has not eaten in like two days.
+
+1174
+01:30:48,340 --> 01:30:49,098
+And watch this!
+
+1175
+01:30:49,160 --> 01:30:50,791
+This is kind of bull- this is ridiculous.
+
+1176
+01:30:52,220 --> 01:30:53,564
+Somebody got in here and made this.
+
+1177
+01:30:59,620 --> 01:31:00,408
+Who made that?
+
+1178
+01:31:01,660 --> 01:31:02,316
+I need food.
+
+1179
+01:31:02,480 --> 01:31:02,720
+Oh, no.
+
+1180
+01:31:02,720 --> 01:31:03,100
+I got it.
+
+1181
+01:31:03,100 --> 01:31:03,440
+I got it.
+
+1182
+01:31:03,440 --> 01:31:04,402
+I got it.
+
+1183
+01:31:08,150 --> 01:31:08,650
+Food.
+
+1184
+01:31:08,790 --> 01:31:11,010
+Well, let me just tell you guys something.
+
+1185
+01:31:11,030 --> 01:31:14,378
+If you're going to go for an assassination attempt, don't remove the bed.
+
+1186
+01:31:19,270 --> 01:31:20,208
+Don't get rid of the bed.
+
+1187
+01:31:20,290 --> 01:31:21,109
+That's like a giveaway.
+
+1188
+01:31:21,170 --> 01:31:22,894
+Why would you take the bed?
+
+1189
+01:31:29,490 --> 01:31:30,776
+Sorry, we have found the pub.
+
+1190
+01:31:31,720 --> 01:31:32,246
+What's in the pub?
+
+1191
+01:31:33,400 --> 01:31:33,900
+Where is it?
+
+1192
+01:31:37,200 --> 01:31:38,803
+I'd like to go have a drink at this pub.
+
+1193
+01:31:43,110 --> 01:31:43,765
+Okay, let's go.
+
+1194
+01:31:43,970 --> 01:31:45,049
+Somebody lead me to the pub.
+
+1195
+01:31:45,130 --> 01:31:46,875
+I'd like to have a drink at this new pub.
+
+1196
+01:31:51,770 --> 01:31:52,210
+Watch out.
+
+1197
+01:31:52,210 --> 01:31:52,710
+Watch out.
+
+1198
+01:31:52,830 --> 01:31:53,190
+Watch out.
+
+1199
+01:31:53,190 --> 01:31:53,550
+Watch out.
+
+1200
+01:31:53,550 --> 01:31:53,870
+Watch out.
+
+1201
+01:31:53,870 --> 01:31:54,210
+Watch out.
+
+1202
+01:31:54,210 --> 01:31:54,710
+Please help me.
+
+1203
+01:31:56,750 --> 01:31:57,573
+Somebody just rushed.
+
+1204
+01:31:59,880 --> 01:32:00,501
+Fuck them.
+
+1205
+01:32:10,650 --> 01:32:11,514
+Hold on, I need a sword.
+
+1206
+01:32:14,950 --> 01:32:15,849
+Cowardly king?
+
+1207
+01:32:15,910 --> 01:32:17,405
+Do you want me to die?
+
+1208
+01:32:17,910 --> 01:32:18,550
+I'm 51 years old.
+
+1209
+01:32:18,550 --> 01:32:19,709
+I'm going to live forever.
+
+1210
+01:32:19,770 --> 01:32:22,665
+Alright, I'm coming.
+
+1211
+01:32:23,610 --> 01:32:24,891
+I would like a drink at the pub, please.
+
+1212
+01:32:35,240 --> 01:32:35,944
+What are they calling me?
+
+1213
+01:32:38,620 --> 01:32:39,423
+A boomer king.
+
+1214
+01:32:41,590 --> 01:32:43,527
+Alright, the next person that writes that in chat is dead.
+
+1215
+01:32:43,850 --> 01:32:45,233
+Just slash kill them.
+
+1216
+01:32:48,200 --> 01:32:49,728
+Watch my back and watch the front.
+
+1217
+01:32:51,900 --> 01:32:54,279
+I mean, like, seriously, just slash kill whoever's in front.
+
+1218
+01:32:54,360 --> 01:32:55,779
+Doesn't matter.
+
+1219
+01:32:55,840 --> 01:32:56,775
+Three of them.
+
+1220
+01:32:57,060 --> 01:32:57,560
+Fuck.
+
+1221
+01:33:01,600 --> 01:33:01,960
+Watch out!
+
+1222
+01:33:01,960 --> 01:33:02,618
+Watch out in front of me!
+
+1223
+01:33:02,680 --> 01:33:03,563
+Greg from NVIDIA, kill him.
+
+1224
+01:33:06,110 --> 01:33:07,629
+Oh, Greg from NVIDIA, huh?
+
+1225
+01:33:07,710 --> 01:33:09,029
+You're not powering this stream.
+
+1226
+01:33:09,130 --> 01:33:10,731
+We're on AMD, motherfucker.
+
+1227
+01:33:24,060 --> 01:33:27,020
+I would like to be served a drink by the owner of the pub.
+
+1228
+01:33:27,060 --> 01:33:27,902
+Is that possible?
+
+1229
+01:33:31,350 --> 01:33:32,143
+Why did you kill that?
+
+1230
+01:33:32,530 --> 01:33:35,890
+Why did you kill... Fighting over food.
+
+1231
+01:33:35,950 --> 01:33:40,940
+He's like, I need to eat this.
+
+1232
+01:33:41,000 --> 01:33:41,988
+I'm sorry.
+
+1233
+01:33:43,500 --> 01:33:44,839
+No, no, no, don't fight each other.
+
+1234
+01:33:44,900 --> 01:33:46,315
+Look, look, let me help you out here.
+
+1235
+01:33:46,840 --> 01:33:47,340
+Here.
+
+1236
+01:33:47,340 --> 01:33:48,917
+Somebody have a cooked t-shirt.
+
+1237
+01:33:49,240 --> 01:33:50,214
+Whatever the fuck this is.
+
+1238
+01:33:50,680 --> 01:33:51,180
+You here.
+
+1239
+01:33:51,660 --> 01:33:53,751
+We're a good king and kingsman.
+
+1240
+01:33:55,540 --> 01:33:56,502
+Have a cooked t-shirt.
+
+1241
+01:34:03,400 --> 01:34:04,622
+Actual North Korea.
+
+1242
+01:34:10,270 --> 01:34:10,991
+I could use a drink.
+
+1243
+01:34:15,220 --> 01:34:41,238
+I heard a bow okay guards be on the lookout seriously I heard bow I heard like the dung somebody tried to shoot at me I heard somebody shoot a bow why is there an enderman someone's trying to snipe me right now I I stand in front of me okay kill that guy kill the default Minecraft Steve guy okay good see you later
+
+1244
+01:34:43,800 --> 01:34:45,286
+Guards going for me.
+
+1245
+01:34:48,600 --> 01:34:49,581
+In front of me and behind me.
+
+1246
+01:34:56,410 --> 01:34:57,563
+I'm so nervous.
+
+1247
+01:34:58,210 --> 01:34:58,987
+This is the pub.
+
+1248
+01:34:59,110 --> 01:35:01,122
+Why is this the only structure?
+
+1249
+01:35:02,370 --> 01:35:03,248
+Poverty of the king.
+
+1250
+01:35:03,370 --> 01:35:04,218
+That's right, it is.
+
+1251
+01:35:04,380 --> 01:35:05,979
+But there seems to be too many people.
+
+1252
+01:35:06,100 --> 01:35:07,364
+I'm going to die if I...
+
+1253
+01:35:11,960 --> 01:35:12,914
+That's not a pub.
+
+1254
+01:35:13,360 --> 01:35:14,715
+That's a human box.
+
+1255
+01:35:15,220 --> 01:35:15,735
+There's nothing.
+
+1256
+01:35:15,900 --> 01:35:16,775
+I can't get in there.
+
+1257
+01:35:17,080 --> 01:35:17,850
+Make it bigger.
+
+1258
+01:35:18,560 --> 01:35:19,772
+I'm not going in there until it's bigger.
+
+1259
+01:35:20,660 --> 01:35:21,160
+It's a trap.
+
+1260
+01:35:21,360 --> 01:35:21,921
+I'm not going in.
+
+1261
+01:35:28,310 --> 01:35:29,333
+Smashing windows.
+
+1262
+01:35:35,950 --> 01:35:36,450
+Okay.
+
+1263
+01:35:36,450 --> 01:35:36,950
+What's he doing?
+
+1264
+01:35:40,200 --> 01:35:41,599
+I'm not going in until everyone's out.
+
+1265
+01:35:41,680 --> 01:35:42,180
+Everyone get out.
+
+1266
+01:35:43,790 --> 01:35:46,155
+Jeremy, how does it feel to have the worst stream on Twitch?
+
+1267
+01:35:53,410 --> 01:35:54,082
+I'm going in.
+
+1268
+01:35:54,530 --> 01:35:57,609
+Okay, everyone get out.
+
+1269
+01:35:57,730 --> 01:35:58,296
+Okay, everyone.
+
+1270
+01:35:58,660 --> 01:36:00,329
+Why are there animals in here?
+
+1271
+01:36:02,580 --> 01:36:03,889
+Why are there animals in here?
+
+1272
+01:36:05,640 --> 01:36:09,183
+I think the server crashed.
+
+1273
+01:36:17,970 --> 01:36:18,991
+I just wanted a drink.
+
+1274
+01:36:31,710 --> 01:36:32,789
+Are we still actually live?
+
+1275
+01:36:32,870 --> 01:36:35,314
+The chicken spawns grass.
+
+1276
+01:36:38,660 --> 01:36:41,491
+Oh my god, I'm fucking- I've like been laughing too much.
+
+1277
+01:36:43,680 --> 01:36:44,874
+Wait, wait, where- okay, wait.
+
+1278
+01:36:45,400 --> 01:36:46,893
+I'm sending too many packets.
+
+1279
+01:36:47,740 --> 01:36:48,968
+What the fuck are you talking about?
+
+1280
+01:36:50,700 --> 01:36:51,200
+Alright, we're good.
+
+1281
+01:36:51,260 --> 01:36:51,540
+We're good.
+
+1282
+01:36:51,540 --> 01:36:51,820
+We're good.
+
+1283
+01:36:51,820 --> 01:36:52,320
+Okay.
+
+1284
+01:36:53,840 --> 01:36:54,381
+Here's the shop.
+
+1285
+01:37:00,030 --> 01:37:00,903
+Beer parent.
+
+1286
+01:37:01,330 --> 01:37:01,895
+Oh, interesting.
+
+1287
+01:37:03,470 --> 01:37:05,409
+I will take one of your finest beers.
+
+1288
+01:37:05,470 --> 01:37:09,424
+I would like to not get punched in the face.
+
+1289
+01:37:11,150 --> 01:37:12,708
+Potion of fire resistance.
+
+1290
+01:37:12,870 --> 01:37:13,514
+What is this?
+
+1291
+01:37:15,990 --> 01:37:16,971
+I don't think you made this.
+
+1292
+01:37:22,880 --> 01:37:23,380
+What's that?
+
+1293
+01:37:24,120 --> 01:37:24,620
+Ooh.
+
+1294
+01:37:27,560 --> 01:37:30,700
+I will take an apple juice, please, because I don't drink.
+
+1295
+01:37:30,760 --> 01:37:32,697
+I need to stay on my A-game.
+
+1296
+01:37:33,100 --> 01:37:39,906
+There's nothing in there.
+
+1297
+01:37:43,790 --> 01:37:44,908
+Our finest apple juice.
+
+1298
+01:37:45,050 --> 01:37:45,892
+Okay, I'll take one.
+
+1299
+01:37:53,590 --> 01:37:55,194
+What is this?
+
+1300
+01:37:57,680 --> 01:37:59,450
+Luis cheese, please give that to me.
+
+1301
+01:38:01,280 --> 01:38:01,780
+What is it?
+
+1302
+01:38:02,160 --> 01:38:02,440
+Salt?
+
+1303
+01:38:02,440 --> 01:38:07,237
+This is fucking trash!
+
+1304
+01:38:08,120 --> 01:38:10,603
+Give me something better, or I'll burn it to the ground!
+
+1305
+01:38:15,950 --> 01:38:16,230
+Water.
+
+1306
+01:38:16,230 --> 01:38:17,094
+Hold on, let me try this.
+
+1307
+01:38:20,590 --> 01:38:21,095
+It's pretty good.
+
+1308
+01:38:22,730 --> 01:38:23,788
+Pretty delicious, actually.
+
+1309
+01:38:23,890 --> 01:38:24,390
+Very good.
+
+1310
+01:38:28,040 --> 01:38:29,265
+Do you have anything else for me to try?
+
+1311
+01:38:33,480 --> 01:38:35,516
+Keep these peasants away from me.
+
+1312
+01:38:36,040 --> 01:38:37,241
+I'm starving.
+
+1313
+01:38:44,930 --> 01:38:46,634
+I'm starving trying to get in here.
+
+1314
+01:38:48,740 --> 01:38:50,156
+How do you make mushroom soup?
+
+1315
+01:38:50,460 --> 01:38:51,098
+I don't know.
+
+1316
+01:38:51,160 --> 01:38:52,106
+I have no idea.
+
+1317
+01:38:54,500 --> 01:38:55,764
+Watch it.
+
+1318
+01:38:57,590 --> 01:39:00,429
+Somebody got blooded by a creeper.
+
+1319
+01:39:00,530 --> 01:39:02,564
+You knew it was going to happen.
+
+1320
+01:39:03,430 --> 01:39:04,393
+Somebody got killed by a creeper.
+
+1321
+01:39:10,150 --> 01:39:10,650
+What is this?
+
+1322
+01:39:11,090 --> 01:39:11,612
+A nutrient?
+
+1323
+01:39:13,300 --> 01:39:13,800
+Pork?
+
+1324
+01:39:14,780 --> 01:39:21,038
+I'm going to try it.
+
+1325
+01:39:21,700 --> 01:39:22,761
+Why are you on fire?
+
+1326
+01:39:32,090 --> 01:39:32,783
+Excuse me, stop.
+
+1327
+01:39:33,130 --> 01:39:33,692
+Okay, hold on.
+
+1328
+01:39:36,420 --> 01:39:36,920
+Here.
+
+1329
+01:39:39,940 --> 01:39:41,228
+You actually blocked it off.
+
+1330
+01:39:43,220 --> 01:39:44,029
+Here, take some of this.
+
+1331
+01:39:45,040 --> 01:39:46,018
+Go adventure somewhere.
+
+1332
+01:39:46,140 --> 01:39:46,884
+Go make something.
+
+1333
+01:39:48,030 --> 01:39:48,530
+Take these.
+
+1334
+01:39:50,780 --> 01:39:52,392
+King Jerma is sponsored by Burger King.
+
+1335
+01:39:53,400 --> 01:39:53,760
+Not true.
+
+1336
+01:39:53,760 --> 01:39:55,312
+Let me get rid of that.
+
+1337
+01:39:56,340 --> 01:39:57,278
+Oh, the Rat's Tail Pub.
+
+1338
+01:39:57,380 --> 01:39:57,921
+Alright, yeah.
+
+1339
+01:40:05,470 --> 01:40:06,748
+Jerma, I have a flower for you.
+
+1340
+01:40:06,890 --> 01:40:07,230
+Do you?
+
+1341
+01:40:07,230 --> 01:40:11,436
+Let me out of here.
+
+1342
+01:40:14,360 --> 01:40:14,860
+A flower.
+
+1343
+01:40:14,900 --> 01:40:15,400
+I'll take it.
+
+1344
+01:40:17,740 --> 01:40:18,241
+Let me see it.
+
+1345
+01:40:39,700 --> 01:40:40,678
+Any other structures to see?
+
+1346
+01:40:40,780 --> 01:40:46,800
+I have raw meat for you.
+
+1347
+01:40:46,820 --> 01:40:47,622
+Why don't you eat it?
+
+1348
+01:40:50,570 --> 01:40:51,070
+Oops.
+
+1349
+01:40:52,650 --> 01:40:53,150
+I need to eat.
+
+1350
+01:40:54,090 --> 01:40:55,472
+I'm actually going to be in trouble if I don't eat.
+
+1351
+01:41:02,980 --> 01:41:04,774
+Trading diamond pickaxe for food.
+
+1352
+01:41:05,520 --> 01:41:08,097
+That's because I know where you got that diamond pickaxe.
+
+1353
+01:41:08,620 --> 01:41:11,087
+You found that on the staircase because I dropped it on the ground.
+
+1354
+01:41:12,310 --> 01:41:12,810
+Don't listen.
+
+1355
+01:41:13,090 --> 01:41:14,387
+Don't trade with that person.
+
+1356
+01:41:14,610 --> 01:41:15,974
+I dropped that on the ground.
+
+1357
+01:41:21,170 --> 01:41:23,273
+There's a sky fort in my kingdom I'd like to see.
+
+1358
+01:41:27,380 --> 01:41:27,880
+Take it.
+
+1359
+01:41:36,140 --> 01:41:36,829
+Oh, let's just walk.
+
+1360
+01:41:37,680 --> 01:41:38,544
+The way it's intended to.
+
+1361
+01:41:41,680 --> 01:41:42,972
+I'm 56 years old.
+
+1362
+01:41:43,880 --> 01:41:45,000
+When do I start to slow down?
+
+1363
+01:41:45,020 --> 01:41:57,780
+It's gonna take a little... I'm gonna burn that bitch down when we get up there.
+
+1364
+01:41:57,840 --> 01:41:58,340
+Okay.
+
+1365
+01:41:58,480 --> 01:41:58,980
+What?
+
+1366
+01:42:02,200 --> 01:42:02,755
+It's a trap.
+
+1367
+01:42:02,920 --> 01:42:03,420
+Is it a trap?
+
+1368
+01:42:10,600 --> 01:42:11,776
+Alright, guards, take me to it.
+
+1369
+01:42:12,040 --> 01:42:12,647
+Epic grass?
+
+1370
+01:42:13,740 --> 01:42:15,234
+Epic, hey, epic grass, please.
+
+1371
+01:42:15,920 --> 01:42:16,742
+On the screen right now.
+
+1372
+01:42:19,410 --> 01:42:20,359
+Another small kingdom.
+
+1373
+01:42:21,610 --> 01:42:24,227
+This is for you, because you're in a fucking Pokémon skin.
+
+1374
+01:42:24,730 --> 01:42:25,379
+That's pretty cool.
+
+1375
+01:42:26,150 --> 01:42:26,650
+Take this.
+
+1376
+01:42:27,810 --> 01:42:28,902
+Feed your family with it tonight.
+
+1377
+01:42:29,650 --> 01:42:31,075
+Oh, and take a couple of these, too.
+
+1378
+01:42:32,760 --> 01:42:39,277
+And I guess, like, a shitload of cobblestone, because why did you... Why did you do... Why did you do...
+
+1379
+01:42:40,280 --> 01:42:41,000
+Why did you do that?
+
+1380
+01:42:41,000 --> 01:42:42,193
+That guy had a lot of stuff.
+
+1381
+01:42:42,840 --> 01:42:44,466
+That guy had a lot of stuff.
+
+1382
+01:42:47,980 --> 01:42:50,569
+That guy had gold... That guy had gold gear.
+
+1383
+01:42:50,930 --> 01:42:52,002
+Why would you do that?
+
+1384
+01:42:52,710 --> 01:42:54,089
+Why did you do something like that?
+
+1385
+01:42:54,150 --> 01:42:55,173
+What was... What's wrong with you?
+
+1386
+01:43:01,250 --> 01:43:02,189
+That wasn't a guard.
+
+1387
+01:43:02,250 --> 01:43:03,441
+That was a random dude.
+
+1388
+01:43:04,430 --> 01:43:05,368
+That wasn't a guard.
+
+1389
+01:43:05,450 --> 01:43:07,565
+That was a random... Wait.
+
+1390
+01:43:08,350 --> 01:43:08,850
+Who...
+
+1391
+01:43:09,590 --> 01:43:10,528
+It wasn't a guard?
+
+1392
+01:43:10,610 --> 01:43:14,089
+Alright, who's punching me?
+
+1393
+01:43:14,350 --> 01:43:17,588
+Alright, kill Garfield, because Garfield sucks.
+
+1394
+01:43:17,910 --> 01:43:19,132
+Alright, that's all I got to say.
+
+1395
+01:43:24,260 --> 01:43:27,275
+Alright, take me to the sky for it.
+
+1396
+01:43:28,320 --> 01:43:29,046
+And light the way.
+
+1397
+01:43:30,660 --> 01:43:31,679
+Why did that person die?
+
+1398
+01:43:31,740 --> 01:43:32,581
+He was in the food, too.
+
+1399
+01:43:38,190 --> 01:43:41,747
+Look, if you've got a Garfield Hawaiian shirt skin, I'm sorry.
+
+1400
+01:43:42,430 --> 01:43:43,793
+But, like, you just, that's, you die.
+
+1401
+01:43:47,880 --> 01:43:48,519
+Oh, shit, look at this.
+
+1402
+01:43:48,540 --> 01:43:49,040
+What's over here?
+
+1403
+01:43:49,420 --> 01:43:49,760
+What is it?
+
+1404
+01:43:49,760 --> 01:43:50,318
+Oh, skeleton.
+
+1405
+01:43:50,380 --> 01:43:51,142
+Somebody get that.
+
+1406
+01:43:56,680 --> 01:43:58,560
+Ah, can we open up the server to, like, another hundred people?
+
+1407
+01:43:58,600 --> 01:44:02,670
+New furnace workbench.
+
+1408
+01:44:02,690 --> 01:44:03,194
+Oh, that's nice.
+
+1409
+01:44:05,010 --> 01:44:05,534
+That's beautiful.
+
+1410
+01:44:07,670 --> 01:44:08,170
+Interesting.
+
+1411
+01:44:08,250 --> 01:44:08,968
+Very interesting.
+
+1412
+01:44:09,030 --> 01:44:10,930
+What is this?
+
+1413
+01:44:10,930 --> 01:44:13,618
+A baby blood is on your hands.
+
+1414
+01:44:17,530 --> 01:44:18,413
+It doesn't need to be there.
+
+1415
+01:44:24,310 --> 01:44:29,899
+I broke the king's throne and all I got was... So it was you.
+
+1416
+01:44:30,700 --> 01:44:31,659
+You stole my bed.
+
+1417
+01:44:31,720 --> 01:44:33,943
+You just took my bed from me.
+
+1418
+01:44:38,650 --> 01:44:39,440
+Alright, where's the sky?
+
+1419
+01:44:40,210 --> 01:44:40,710
+What was that?
+
+1420
+01:44:41,930 --> 01:44:42,568
+Seriously, what was that?
+
+1421
+01:44:42,630 --> 01:44:50,147
+Fucking, who's punching me?
+
+1422
+01:44:51,290 --> 01:44:52,372
+Alright, Sky Fort, let's go.
+
+1423
+01:44:58,160 --> 01:44:58,744
+What's down here?
+
+1424
+01:45:01,380 --> 01:45:02,298
+Somebody died in there.
+
+1425
+01:45:02,400 --> 01:45:03,695
+Okay, take me to the Sky Fort.
+
+1426
+01:45:04,180 --> 01:45:05,733
+Give me 15, I'm a good boy.
+
+1427
+01:45:06,560 --> 01:45:07,060
+You gotta wait.
+
+1428
+01:45:17,110 --> 01:45:17,975
+Why is everybody plugged in?
+
+1429
+01:45:20,690 --> 01:45:21,190
+What happened?
+
+1430
+01:45:22,530 --> 01:45:23,658
+Where's the sky fort?
+
+1431
+01:45:25,370 --> 01:45:26,593
+Holy shit, is that it right here?
+
+1432
+01:45:32,450 --> 01:45:33,158
+Who just died?
+
+1433
+01:45:33,340 --> 01:45:34,326
+Why did that person die?
+
+1434
+01:45:36,600 --> 01:45:37,268
+Oh, shit.
+
+1435
+01:45:38,260 --> 01:45:40,163
+This is it.
+
+1436
+01:45:57,300 --> 01:45:57,800
+Yeah.
+
+1437
+01:45:59,100 --> 01:46:03,188
+This is, uh... Dicks cannot be stopped.
+
+1438
+01:46:04,150 --> 01:46:04,906
+Oh, I see.
+
+1439
+01:46:05,070 --> 01:46:06,100
+It's a giant dick.
+
+1440
+01:46:07,150 --> 01:46:08,138
+It's just a dick.
+
+1441
+01:46:09,770 --> 01:46:10,270
+Good.
+
+1442
+01:46:10,950 --> 01:46:11,473
+Take this down.
+
+1443
+01:46:12,520 --> 01:46:13,020
+Character.
+
+1444
+01:46:15,020 --> 01:46:17,066
+Is this the Sky Fort that I was told exists?
+
+1445
+01:46:21,480 --> 01:46:21,980
+This...
+
+1446
+01:46:29,970 --> 01:46:31,309
+You know what the funniest thing is?
+
+1447
+01:46:31,390 --> 01:46:36,158
+Seeing the chat and seeing people die from falling off edges and stuff.
+
+1448
+01:46:37,160 --> 01:46:39,079
+So-and-so has died from falling.
+
+1449
+01:46:39,160 --> 01:46:40,267
+It's like, well, sorry.
+
+1450
+01:46:42,300 --> 01:46:42,820
+What's over here?
+
+1451
+01:46:42,820 --> 01:46:54,355
+There's a huge structure over here.
+
+1452
+01:46:58,820 --> 01:47:00,176
+Drop the chest plate.
+
+1453
+01:47:00,560 --> 01:47:10,353
+Let me take this down.
+
+1454
+01:47:16,500 --> 01:47:17,486
+Wait, what is this?
+
+1455
+01:47:19,540 --> 01:47:20,959
+There's a nice mic, buddy.
+
+1456
+01:47:21,020 --> 01:47:25,324
+Is that better?
+
+1457
+01:47:30,670 --> 01:47:32,073
+Wait, why can't I destroy this?
+
+1458
+01:47:35,980 --> 01:47:38,363
+King, there are monsters everywhere in your castle.
+
+1459
+01:47:44,710 --> 01:47:45,437
+You suck.
+
+1460
+01:47:46,810 --> 01:47:49,719
+Good use of your six years of your life.
+
+1461
+01:47:53,430 --> 01:47:54,212
+What else is over here?
+
+1462
+01:48:01,510 --> 01:48:06,301
+Jerma is... toooooooo-
+
+1463
+01:48:10,510 --> 01:48:11,214
+Tiny!
+
+1464
+01:48:14,510 --> 01:48:16,078
+Can you see who placed blocks in the server?
+
+1465
+01:48:18,510 --> 01:48:20,554
+I want that person to be killed. In front of me.
+
+1466
+01:48:28,510 --> 01:48:29,492
+There's a sign?
+
+1467
+01:48:33,000 --> 01:48:33,944
+Where's the, uh, where's the sign?
+
+1468
+01:48:35,510 --> 01:48:36,403
+I want them dead in front of me.
+
+1469
+01:48:36,890 --> 01:48:37,390
+Take this down.
+
+1470
+01:48:38,490 --> 01:48:38,990
+Take it down.
+
+1471
+01:48:40,430 --> 01:48:40,956
+Disgusting.
+
+1472
+01:48:42,250 --> 01:48:43,643
+Absolutely fucking disgusting.
+
+1473
+01:48:44,410 --> 01:48:44,910
+Get rid of this.
+
+1474
+01:48:52,350 --> 01:48:55,080
+And, uh, again, I gotta ask... What's going on?
+
+1475
+01:48:55,200 --> 01:48:55,958
+Help, help, help, help, help.
+
+1476
+01:48:56,040 --> 01:48:56,576
+Stop, stop, stop.
+
+1477
+01:48:56,720 --> 01:48:57,060
+Fight them.
+
+1478
+01:48:57,060 --> 01:48:59,220
+Kill them.
+
+1479
+01:48:59,240 --> 01:48:59,743
+Yeah, nice try.
+
+1480
+01:49:02,120 --> 01:49:28,578
+okay okay we're getting some more alright this guy kill this guy in the gold armor the guy in the gold armor kill the guy in the gold armor he was following behind it for so long he was walking behind this for a long time telling a strange rocket launcher with airborne enemies killed oh well you're not gonna get for that that's a terrible strange
+
+1481
+01:49:31,520 --> 01:49:32,123
+Oh, another house!
+
+1482
+01:49:36,040 --> 01:49:36,540
+What is this?
+
+1483
+01:49:36,560 --> 01:49:45,910
+Don't fall off this.
+
+1484
+01:49:45,970 --> 01:49:47,802
+This is guaranteed death if I fall off.
+
+1485
+01:49:49,090 --> 01:49:50,186
+Can y'all age us?
+
+1486
+01:49:50,470 --> 01:49:50,970
+LOL.
+
+1487
+01:49:53,850 --> 01:49:54,384
+Just break it.
+
+1488
+01:49:54,630 --> 01:49:55,296
+Fuck the kingdom.
+
+1489
+01:49:56,990 --> 01:49:58,574
+I can't even...
+
+1490
+01:50:01,080 --> 01:50:02,342
+Good thing I have diamond armor on.
+
+1491
+01:50:09,430 --> 01:50:09,930
+Who is it?
+
+1492
+01:50:10,030 --> 01:50:11,008
+Who did the tiny sign?
+
+1493
+01:50:11,110 --> 01:50:11,610
+I want to know.
+
+1494
+01:50:12,530 --> 01:50:13,333
+Let's put them on trial.
+
+1495
+01:50:17,970 --> 01:50:18,829
+I want to put them on trial.
+
+1496
+01:50:18,870 --> 01:50:21,799
+Oh, it was Jonas?
+
+1497
+01:50:22,160 --> 01:50:22,580
+Okay.
+
+1498
+01:50:22,580 --> 01:50:23,519
+Teleport me to my throne room.
+
+1499
+01:50:23,580 --> 01:50:24,233
+Put them in the throne room.
+
+1500
+01:50:24,560 --> 01:50:25,304
+Surround them with guards.
+
+1501
+01:50:28,280 --> 01:50:29,244
+I want a trial right now.
+
+1502
+01:50:30,510 --> 01:50:31,052
+We know who it is.
+
+1503
+01:50:34,870 --> 01:50:35,474
+Put me in the throne.
+
+1504
+01:50:36,280 --> 01:50:39,419
+Teleport them to the throne room and, like, six guards surround them.
+
+1505
+01:50:39,540 --> 01:50:40,199
+I want to know what they did.
+
+1506
+01:50:40,240 --> 01:50:41,823
+I want to know why.
+
+1507
+01:50:50,980 --> 01:50:51,818
+What did you think was going to happen?
+
+1508
+01:50:51,900 --> 01:50:52,670
+You think you're going to kill me?
+
+1509
+01:50:53,500 --> 01:50:54,643
+Is this Garfield back again?
+
+1510
+01:51:01,840 --> 01:51:04,890
+So, I would like to have a small meeting of the council.
+
+1511
+01:51:07,660 --> 01:51:10,025
+Bring the culprit in front of me into the throne room, please.
+
+1512
+01:51:12,070 --> 01:51:12,913
+What did you say their name was?
+
+1513
+01:51:17,850 --> 01:51:18,350
+Jonas.
+
+1514
+01:51:19,020 --> 01:51:19,520
+Get them in here.
+
+1515
+01:51:23,960 --> 01:51:24,460
+Did they die?
+
+1516
+01:51:26,210 --> 01:51:26,710
+Are they dead?
+
+1517
+01:51:27,050 --> 01:51:27,767
+They're just dead.
+
+1518
+01:51:27,890 --> 01:51:31,013
+They've been dead for like 30 minutes.
+
+1519
+01:51:39,160 --> 01:51:41,551
+They haven't been part of the game in like an hour.
+
+1520
+01:51:43,540 --> 01:51:45,902
+They built that and fucking fell and died.
+
+1521
+01:51:53,350 --> 01:51:53,928
+Bring him in here.
+
+1522
+01:51:53,990 --> 01:51:54,390
+Bring him.
+
+1523
+01:51:54,390 --> 01:51:54,850
+Who was it?
+
+1524
+01:51:54,850 --> 01:51:55,880
+John Comcast?
+
+1525
+01:51:56,830 --> 01:51:58,569
+Oh, I know that son of a bitch.
+
+1526
+01:51:58,690 --> 01:51:59,633
+Bring him into the throne room.
+
+1527
+01:52:04,810 --> 01:52:06,085
+John Comcast did it.
+
+1528
+01:52:06,550 --> 01:52:07,356
+Bring him into the throne.
+
+1529
+01:52:09,410 --> 01:52:09,910
+Surround him.
+
+1530
+01:52:12,110 --> 01:52:17,162
+John Comcast, you stand accused of writing slander against the king.
+
+1531
+01:52:20,430 --> 01:52:22,500
+Something along the lines of how tiny I am.
+
+1532
+01:52:24,530 --> 01:52:25,652
+Would you like to plead your case?
+
+1533
+01:52:30,240 --> 01:52:31,003
+Mr. Comcast.
+
+1534
+01:52:35,800 --> 01:52:36,758
+This is the wrong guy.
+
+1535
+01:52:36,860 --> 01:52:37,625
+No, it's not.
+
+1536
+01:52:40,220 --> 01:52:40,500
+I'm 31.
+
+1537
+01:52:40,500 --> 01:52:42,010
+I'm almost as old as Jerma.
+
+1538
+01:52:43,540 --> 01:52:46,047
+Nice booster seat is what John Comcast says.
+
+1539
+01:52:46,950 --> 01:52:51,446
+Well, that just confirms that I have made a sentencing.
+
+1540
+01:52:52,470 --> 01:52:53,642
+for you to die.
+
+1541
+01:52:54,450 --> 01:52:56,246
+How do you think about that, John Comcast?
+
+1542
+01:52:56,630 --> 01:52:57,299
+I said your name wrong.
+
+1543
+01:52:57,360 --> 01:52:57,999
+Don't kill him yet.
+
+1544
+01:52:58,040 --> 01:52:58,984
+I want to hear what he has to say.
+
+1545
+01:53:03,120 --> 01:53:04,099
+I'm on a booster seat.
+
+1546
+01:53:04,160 --> 01:53:04,684
+Isn't that funny?
+
+1547
+01:53:06,700 --> 01:53:08,679
+Public execution for John Comcast.
+
+1548
+01:53:08,780 --> 01:53:09,891
+By the way, you suck.
+
+1549
+01:53:10,860 --> 01:53:11,469
+What's happening to me?
+
+1550
+01:53:12,240 --> 01:53:13,015
+Somebody come to the back.
+
+1551
+01:53:13,280 --> 01:53:14,294
+Somebody trying to get the back door.
+
+1552
+01:53:14,680 --> 01:53:15,507
+Somebody come to the back door.
+
+1553
+01:53:15,870 --> 01:53:17,329
+Somebody come to the back door.
+
+1554
+01:53:17,410 --> 01:53:17,910
+Kill it.
+
+1555
+01:53:19,210 --> 01:53:19,888
+Was it a zombie?
+
+1556
+01:53:19,950 --> 01:53:20,450
+What?
+
+1557
+01:53:25,000 --> 01:53:29,580
+John Comcast, for your crimes, I have determined that you will be... Is he dead?
+
+1558
+01:53:29,620 --> 01:53:35,790
+What do you mean he ran away?
+
+1559
+01:53:35,870 --> 01:53:37,389
+How did he run away?
+
+1560
+01:53:37,430 --> 01:53:38,563
+There's like ten of us.
+
+1561
+01:53:39,210 --> 01:53:39,710
+What?
+
+1562
+01:53:40,270 --> 01:53:41,661
+What do you mean he ran away?
+
+1563
+01:53:42,750 --> 01:53:44,049
+You don't run away.
+
+1564
+01:53:44,130 --> 01:53:45,794
+There's ten people here.
+
+1565
+01:53:48,220 --> 01:53:48,825
+You... What?
+
+1566
+01:53:50,580 --> 01:53:51,483
+Get them back in here.
+
+1567
+01:53:53,550 --> 01:53:54,085
+He's dead!
+
+1568
+01:53:54,250 --> 01:53:54,978
+Somebody killed him!
+
+1569
+01:53:56,130 --> 01:53:56,872
+Who killed him?
+
+1570
+01:54:00,680 --> 01:54:02,289
+Screen- Get Screen Freak!
+
+1571
+01:54:04,360 --> 01:54:05,799
+Screen Freak, get him in the throne room!
+
+1572
+01:54:05,860 --> 01:54:07,669
+He killed John Comcast without a trial.
+
+1573
+01:54:07,770 --> 01:54:09,228
+Get Screen Freak in the throne room, please.
+
+1574
+01:54:09,390 --> 01:54:09,915
+I'm drowning.
+
+1575
+01:54:11,670 --> 01:54:14,138
+My secret compartment has been compromised.
+
+1576
+01:54:14,620 --> 01:54:15,498
+I actually am drowning.
+
+1577
+01:54:15,620 --> 01:54:16,120
+Somebody help me.
+
+1578
+01:54:16,680 --> 01:54:17,356
+How do I get out of here?
+
+1579
+01:54:17,540 --> 01:54:19,252
+How do I get out of my toilet?
+
+1580
+01:54:20,300 --> 01:54:21,338
+Okay, I'm dead serious.
+
+1581
+01:54:21,460 --> 01:54:23,591
+I'm gonna actually drown here, but I don't know how to get out.
+
+1582
+01:54:25,360 --> 01:54:25,860
+Thank you.
+
+1583
+01:54:28,140 --> 01:54:28,680
+Get them in here.
+
+1584
+01:54:28,680 --> 01:54:30,386
+We have a new trial, please.
+
+1585
+01:54:34,120 --> 01:54:35,045
+Teleport them into the room.
+
+1586
+01:54:36,110 --> 01:54:40,629
+Screen Freak, you stand accused of killing somebody that made a funny Jerma985 is tiny sign.
+
+1587
+01:54:40,990 --> 01:54:42,719
+Is he dead?
+
+1588
+01:54:44,750 --> 01:54:44,910
+Oh.
+
+1589
+01:54:44,910 --> 01:54:45,926
+Screen Freak, how do you plead?
+
+1590
+01:54:46,170 --> 01:54:50,400
+You killed somebody that made a sign that said Jerma985 is tiny and you killed them.
+
+1591
+01:54:50,460 --> 01:54:58,460
+Are you trying to act up on the King's wishes or was that for... It was a display of loyalty.
+
+1592
+01:54:58,540 --> 01:54:59,272
+I'm not guilty.
+
+1593
+01:54:59,720 --> 01:55:00,220
+Interesting.
+
+1594
+01:55:01,260 --> 01:55:02,126
+Display of loyalty.
+
+1595
+01:55:04,180 --> 01:55:06,836
+The next person that hits me from behind, fucking delete their IP.
+
+1596
+01:55:07,420 --> 01:55:08,655
+Okay, just delete them.
+
+1597
+01:55:09,020 --> 01:55:10,811
+Okay, why am I on fire?
+
+1598
+01:55:12,380 --> 01:55:13,325
+What the fuck?
+
+1599
+01:55:16,340 --> 01:55:17,667
+Why is the king on fire?
+
+1600
+01:55:20,080 --> 01:55:20,692
+Screen freak.
+
+1601
+01:55:21,120 --> 01:55:23,514
+I would like to hear it in two full sentences.
+
+1602
+01:55:24,440 --> 01:55:25,538
+Jeremiah, I am his lawyer.
+
+1603
+01:55:25,680 --> 01:55:26,407
+Please let me help.
+
+1604
+01:55:27,840 --> 01:55:29,057
+Don't kill, don't, don't, don't kill.
+
+1605
+01:55:29,260 --> 01:55:31,573
+Alright, kill this guy, because this guy is being a fuck.
+
+1606
+01:55:32,800 --> 01:55:33,597
+Alright, we have a lawyer.
+
+1607
+01:55:33,740 --> 01:55:36,172
+John Comcast at the castle again.
+
+1608
+01:55:37,880 --> 01:55:39,333
+Can we please bring in his lawyer?
+
+1609
+01:55:40,100 --> 01:55:40,914
+What's your, who's your lawyer?
+
+1610
+01:55:41,280 --> 01:55:43,250
+Green Freak, would you like to be represented by a lawyer?
+
+1611
+01:55:45,380 --> 01:55:47,355
+He has the right to legal representation, he does.
+
+1612
+01:55:48,040 --> 01:55:48,540
+Lock him in.
+
+1613
+01:55:52,660 --> 01:55:53,160
+It's me.
+
+1614
+01:55:54,800 --> 01:55:57,132
+Screen Freak, do you have legal representation?
+
+1615
+01:55:58,560 --> 01:56:00,342
+God, somebody is burning me from below.
+
+1616
+01:56:06,990 --> 01:56:26,390
+food what is all this trash okay protect me seriously protect me I'm gonna die protect me I'm 65 there's a slaughter there's a slaughter I was killed we didn't even get to have a trial he's dead
+
+1617
+01:56:34,020 --> 01:56:59,839
+save me okay I need food I need food right now first of all you know what where are the peasants are they watching this trial get over here here just here take this all of you why are you a zombie just take this look I'm being a good king for once cobblestone build your house here I don't care what you do with this
+
+1618
+01:57:01,540 --> 01:57:02,100
+Somebody punched me.
+
+1619
+01:57:02,100 --> 01:57:02,715
+I don't know who it was.
+
+1620
+01:57:02,900 --> 01:57:03,400
+Look at the logs.
+
+1621
+01:57:04,360 --> 01:57:04,976
+It was a zombie guy.
+
+1622
+01:57:05,120 --> 01:57:05,639
+It was a zombie guy.
+
+1623
+01:57:05,680 --> 01:57:06,219
+It was a zombie guy.
+
+1624
+01:57:06,260 --> 01:57:08,763
+The guy that has the zombie skin, kill him.
+
+1625
+01:57:23,610 --> 01:57:24,110
+I need food.
+
+1626
+01:57:24,190 --> 01:57:25,114
+The king requires food.
+
+1627
+01:57:28,410 --> 01:57:30,369
+Why do I have 61 fucking seeds?
+
+1628
+01:57:30,430 --> 01:57:31,489
+What do I have seeds for?
+
+1629
+01:57:31,550 --> 01:57:32,559
+What the hell do I have this for?
+
+1630
+01:57:33,870 --> 01:57:35,599
+My subjects, please come into the fountain.
+
+1631
+01:57:37,610 --> 01:57:38,670
+We have somebody on trial.
+
+1632
+01:57:38,690 --> 01:57:39,399
+We have two scoops.
+
+1633
+01:57:39,480 --> 01:57:41,509
+Why is two scoops in the trial dungeon?
+
+1634
+01:57:43,980 --> 01:57:45,068
+What did two scoops do?
+
+1635
+01:57:46,800 --> 01:57:47,300
+Here.
+
+1636
+01:57:47,640 --> 01:57:48,669
+Overload them with seeds!
+
+1637
+01:57:50,000 --> 01:57:51,182
+Till they learn their fucking lesson!
+
+1638
+01:57:54,790 --> 01:57:55,873
+What did two scoops do?
+
+1639
+01:58:01,350 --> 01:58:05,977
+Alright, I'm going up to my... I want two guards with me in the balcony at all times, please.
+
+1640
+01:58:08,340 --> 01:58:09,222
+How many people are in the server?
+
+1641
+01:58:16,840 --> 01:58:18,731
+Can we open the server back up again for another few minutes?
+
+1642
+01:58:20,180 --> 01:58:21,044
+Get another 100 people in here?
+
+1643
+01:58:24,740 --> 01:58:24,920
+Okay.
+
+1644
+01:58:24,920 --> 01:58:26,422
+142?
+
+1645
+01:58:24,940 --> 01:58:29,174
+Maybe get another 50 people in here?
+
+1646
+01:58:30,820 --> 01:58:32,792
+You're throwing seeds at a 15-year-old.
+
+1647
+01:58:34,120 --> 01:58:34,644
+Everything's fine.
+
+1648
+01:58:36,820 --> 01:58:44,010
+Ladies and gentlemen, if we could get everyone to pay attention to the trial of... I'm gonna get pushed off this.
+
+1649
+01:58:44,090 --> 01:58:44,890
+I'm not fucking sitting in here.
+
+1650
+01:58:44,890 --> 01:58:45,416
+That's stupid.
+
+1651
+01:58:46,790 --> 01:58:48,690
+That's a stupid idea, actually.
+
+1652
+01:58:48,710 --> 01:58:50,089
+Like, an actual dumb fucking idea.
+
+1653
+01:58:50,130 --> 01:58:56,629
+I only have one, two, three, four... There's like 20 people here.
+
+1654
+01:58:57,130 --> 01:58:59,055
+That means there's a hundred plus people somewhere else.
+
+1655
+01:59:01,040 --> 01:59:01,654
+Motherfucker.
+
+1656
+01:59:01,940 --> 01:59:02,496
+Motherfucker.
+
+1657
+01:59:02,620 --> 01:59:03,157
+Motherfucker.
+
+1658
+01:59:03,240 --> 01:59:03,740
+Help me.
+
+1659
+01:59:03,900 --> 01:59:04,220
+Help me.
+
+1660
+01:59:04,220 --> 01:59:04,500
+Help me.
+
+1661
+01:59:04,500 --> 01:59:05,257
+Just start killing people.
+
+1662
+01:59:05,380 --> 01:59:06,400
+Just start killing fucking citizens.
+
+1663
+01:59:06,400 --> 01:59:06,900
+I don't care.
+
+1664
+01:59:07,600 --> 01:59:07,860
+I'm 68.
+
+1665
+01:59:07,860 --> 01:59:09,882
+I'm almost at fucking 70 years old.
+
+1666
+01:59:17,770 --> 01:59:18,090
+Watch out!
+
+1667
+01:59:18,090 --> 01:59:19,590
+Behind, behind, behind, behind, behind, behind, behind!
+
+1668
+01:59:19,590 --> 01:59:20,090
+Garfield!
+
+1669
+01:59:23,090 --> 01:59:24,116
+I just, he just, he had 35 gold ore.
+
+1670
+01:59:26,270 --> 01:59:26,770
+Wow.
+
+1671
+01:59:28,510 --> 01:59:29,635
+Now, listen to me.
+
+1672
+01:59:30,860 --> 01:59:32,544
+Who's shooting fucking bows and arrows?
+
+1673
+01:59:35,590 --> 01:59:37,720
+I have a proposition for people in the town.
+
+1674
+01:59:39,710 --> 01:59:46,350
+If you would like gold bars, come to the front of the castle doors.
+
+1675
+01:59:46,410 --> 01:59:46,810
+What is this?
+
+1676
+01:59:46,810 --> 01:59:47,657
+What is that?
+
+1677
+01:59:49,410 --> 01:59:59,179
+What is... I don't have any... I just gave somebody diamond armor.
+
+1678
+02:00:00,820 --> 02:00:01,830
+Look at all this bread I have.
+
+1679
+02:00:02,860 --> 02:00:05,167
+Citizens of the kingdom, please, if you could come with me.
+
+1680
+02:00:06,250 --> 02:00:11,481
+Good king is going to give you all bread and let you live.
+
+1681
+02:00:15,970 --> 02:00:19,462
+The good king will shower you with gifts if you are kind and gentle.
+
+1682
+02:00:21,870 --> 02:00:27,298
+And you can go about your day as a peasant in my wonderful kingdom.
+
+1683
+02:00:28,280 --> 02:00:28,982
+I have bread.
+
+1684
+02:00:31,170 --> 02:00:36,156
+I have 60 bread to the... Kill the person attacking me, please.
+
+1685
+02:00:39,380 --> 02:00:47,799
+I have 60 bread that will go, 20 of which will go to the victor of the trial by combat we are going to state right now, which, by the way, I have decided.
+
+1686
+02:00:48,280 --> 02:00:53,208
+Two scoops and John Comcast...
+
+1687
+02:00:54,170 --> 02:01:18,668
+are going to be in the trial by combat please give them diamond armor diamond swords diamond everything put them into the pen and let them fight whoever wins gets 60 bread for my entertainment trial by combat the next person that hits me ban them from the server permanently John comcast and two scoops now the two that will be inside the trial by combat
+
+1688
+02:01:21,230 --> 02:01:22,122
+Make a pen for me.
+
+1689
+02:01:22,710 --> 02:01:24,790
+This is for me to enjoy my entertainment.
+
+1690
+02:01:24,810 --> 02:01:29,795
+Anybody that attacks me just fucking bury them into the ground six feet under for fuck's sake.
+
+1691
+02:01:35,820 --> 02:01:37,009
+Trial by combat.
+
+1692
+02:01:38,480 --> 02:01:39,168
+I want a good view.
+
+1693
+02:01:40,140 --> 02:01:41,522
+I'll get in my second house.
+
+1694
+02:01:48,250 --> 02:01:48,860
+What is that?
+
+1695
+02:01:49,490 --> 02:01:50,415
+That's concrete!
+
+1696
+02:01:53,050 --> 02:01:55,019
+I haven't found a single iron ore.
+
+1697
+02:01:55,280 --> 02:01:56,334
+I'm sorry to hear that.
+
+1698
+02:01:56,800 --> 02:01:58,447
+I wonder how long you've been in the server for.
+
+1699
+02:02:01,300 --> 02:02:03,196
+Remember, this is for 60 bread!
+
+1700
+02:02:03,700 --> 02:02:05,906
+You could feed a whole community with this for days!
+
+1701
+02:02:11,320 --> 02:02:12,482
+It's for 60 bread!
+
+1702
+02:02:18,290 --> 02:02:19,704
+Guards are all still in creative.
+
+1703
+02:02:20,250 --> 02:02:23,539
+All guards type this into the chat.
+
+1704
+02:02:23,760 --> 02:02:26,436
+Slash game mode space survival.
+
+1705
+02:02:27,200 --> 02:02:27,700
+Do it.
+
+1706
+02:02:28,960 --> 02:02:29,737
+What's wrong with my armor?
+
+1707
+02:02:29,900 --> 02:02:30,240
+I'm good.
+
+1708
+02:02:30,240 --> 02:02:31,459
+I have fucking blue pants on.
+
+1709
+02:02:31,540 --> 02:02:32,040
+I'm good.
+
+1710
+02:02:33,560 --> 02:02:34,629
+We're not in creative.
+
+1711
+02:02:34,690 --> 02:02:37,622
+Well, then you tell these fucking pussies.
+
+1712
+02:02:39,570 --> 02:02:40,070
+Get a good view.
+
+1713
+02:02:42,320 --> 02:03:09,559
+two oh well I'm down here now oh god oh god oh god oh god okay uh I just keep the cat can't give you okay protect me protect yourself god gold gold give me up give me up give me up give me up give me up give me up give me up give me up give me up okay alright we're fine how dare you
+
+1714
+02:03:11,450 --> 02:03:13,362
+How dare you, you fucking scumbag.
+
+1715
+02:03:14,670 --> 02:03:15,170
+Ow.
+
+1716
+02:03:17,970 --> 02:03:18,574
+Where's the box?
+
+1717
+02:03:19,620 --> 02:03:20,253
+Where's the box?
+
+1718
+02:03:20,560 --> 02:03:21,244
+What happened?
+
+1719
+02:03:23,920 --> 02:03:25,247
+Why did we get teleported?
+
+1720
+02:03:27,860 --> 02:03:31,804
+I want everyone in the server at this spot to watch this.
+
+1721
+02:03:37,130 --> 02:03:37,530
+Cheater.
+
+1722
+02:03:37,530 --> 02:03:38,896
+I don't even know I cheated.
+
+1723
+02:03:42,250 --> 02:03:44,279
+And I want my own throne over here.
+
+1724
+02:03:46,690 --> 02:03:48,089
+There's too many wizard cheats.
+
+1725
+02:03:48,170 --> 02:03:48,836
+Nobody's cheating.
+
+1726
+02:03:50,330 --> 02:03:51,077
+Jerma is hacking.
+
+1727
+02:03:52,590 --> 02:03:53,847
+Oh, for the love of fuck.
+
+1728
+02:03:54,030 --> 02:03:54,656
+Get me out of here.
+
+1729
+02:03:55,160 --> 02:03:55,460
+Get me out.
+
+1730
+02:03:55,460 --> 02:03:55,840
+Just get me out.
+
+1731
+02:03:55,840 --> 02:03:57,442
+Get me out. Get me out. Get me out. Get me out.
+
+1732
+02:04:15,840 --> 02:04:16,340
+Alright.
+
+1733
+02:04:16,840 --> 02:04:19,018
+Oh my god, why the fuck am I going in here again?
+
+1734
+02:04:19,200 --> 02:04:20,012
+What the fuck?
+
+1735
+02:04:20,600 --> 02:04:21,896
+Alright, get me out, get me out, get me out.
+
+1736
+02:04:22,260 --> 02:04:22,760
+Get me out.
+
+1737
+02:04:30,050 --> 02:04:32,585
+Also, by the way, the throne room is under attack.
+
+1738
+02:04:33,450 --> 02:04:37,104
+Can one of the guards please go examine what's going on in the throne room and take care of it, please?
+
+1739
+02:04:38,810 --> 02:04:39,310
+Okay.
+
+1740
+02:04:39,880 --> 02:04:41,088
+I want two scoops.
+
+1741
+02:04:43,100 --> 02:04:43,824
+And I want...
+
+1742
+02:04:44,790 --> 02:04:47,480
+John Comcast inside of the book.
+
+1743
+02:04:47,540 --> 02:04:48,040
+You know what?
+
+1744
+02:04:48,080 --> 02:04:50,105
+Just start murdering civilians.
+
+1745
+02:04:56,040 --> 02:04:56,955
+I'm going back to my throne.
+
+1746
+02:04:57,280 --> 02:04:57,868
+I'm going to my bed.
+
+1747
+02:04:58,840 --> 02:04:59,340
+Fuck this.
+
+1748
+02:05:03,780 --> 02:05:05,609
+Why is it always devolved into a massacre?
+
+1749
+02:05:05,710 --> 02:05:07,845
+Because people are trying to kill me.
+
+1750
+02:05:08,630 --> 02:05:09,369
+You asked us here.
+
+1751
+02:05:09,410 --> 02:05:10,457
+Alright, look.
+
+1752
+02:05:12,370 --> 02:05:17,108
+I am going to go up to my balcony and I want a box built here that's big enough for two people to fight in.
+
+1753
+02:05:17,530 --> 02:05:19,256
+If you go in that box, you're dead.
+
+1754
+02:05:20,500 --> 02:05:27,599
+I want John Comcast, who's on trial, and TwoScoops, who's a random fucking person, to be put in there and fight to the death.
+
+1755
+02:05:28,000 --> 02:05:29,479
+Whoever wins gets 35 gold bars.
+
+1756
+02:05:29,520 --> 02:05:31,041
+Good luck.
+
+1757
+02:05:40,430 --> 02:05:41,274
+What happened?
+
+1758
+02:05:42,580 --> 02:05:45,590
+Where's... I can't get back up.
+
+1759
+02:05:48,600 --> 02:05:49,137
+It's a throne room.
+
+1760
+02:05:49,240 --> 02:05:50,329
+It's in my bedroom.
+
+1761
+02:05:51,620 --> 02:06:04,149
+Did they just dis- Actually, I have a bed still.
+
+1762
+02:06:05,870 --> 02:06:07,497
+What the fuck is this?!
+
+1763
+02:06:10,790 --> 02:06:11,653
+Alright, amuse me.
+
+1764
+02:06:16,990 --> 02:06:18,125
+What's going on with this mic?
+
+1765
+02:06:18,530 --> 02:06:19,030
+I don't know.
+
+1766
+02:06:20,660 --> 02:06:22,540
+There are assassins in the castle.
+
+1767
+02:06:22,560 --> 02:06:24,612
+Well, don't let... I want a good view and shit.
+
+1768
+02:06:26,060 --> 02:06:26,842
+Get them away from me.
+
+1769
+02:06:33,620 --> 02:06:35,199
+I'm 71 goddamn years old.
+
+1770
+02:06:35,280 --> 02:06:37,306
+I'm almost ready to hold a decade.
+
+1771
+02:06:41,700 --> 02:06:42,200
+Alright.
+
+1772
+02:06:42,980 --> 02:06:43,480
+Get...
+
+1773
+02:06:44,150 --> 02:06:46,978
+John Comcast and two scoops.
+
+1774
+02:06:47,840 --> 02:06:48,340
+Ooh.
+
+1775
+02:06:51,160 --> 02:06:51,660
+John Comcast.
+
+1776
+02:06:54,240 --> 02:06:54,740
+Oops.
+
+1777
+02:06:56,140 --> 02:06:57,551
+Jeremy, you got some nice stuff.
+
+1778
+02:06:58,820 --> 02:06:59,320
+Okay.
+
+1779
+02:06:59,810 --> 02:07:00,818
+John Comcast is dead.
+
+1780
+02:07:02,330 --> 02:07:02,830
+Fuck it.
+
+1781
+02:07:05,990 --> 02:07:06,492
+Do me a favor.
+
+1782
+02:07:10,390 --> 02:07:12,433
+What in the name of God is going on right now?
+
+1783
+02:07:17,100 --> 02:07:17,879
+He's right there.
+
+1784
+02:07:17,940 --> 02:07:18,492
+Did he die?
+
+1785
+02:07:18,880 --> 02:07:19,878
+Jerma's in creative.
+
+1786
+02:07:20,000 --> 02:07:21,108
+I'm not in creative.
+
+1787
+02:07:22,740 --> 02:07:24,145
+I'm not in creative.
+
+1788
+02:07:25,350 --> 02:07:26,653
+I'm in fucking survival.
+
+1789
+02:07:33,430 --> 02:07:34,792
+Oblivion Mike.
+
+1790
+02:07:39,420 --> 02:07:40,236
+Garfield's back.
+
+1791
+02:07:40,460 --> 02:07:41,831
+Well, he'll be dead soon when I see him.
+
+1792
+02:07:42,960 --> 02:07:44,343
+Alright, how many people we got in the server now?
+
+1793
+02:07:47,390 --> 02:07:47,890
+What?
+
+1794
+02:07:48,250 --> 02:07:48,965
+Holy shit.
+
+1795
+02:07:49,190 --> 02:07:49,690
+Holy shit.
+
+1796
+02:07:49,770 --> 02:07:50,429
+That was brilliant.
+
+1797
+02:07:50,450 --> 02:07:51,925
+That was absolutely fucking brilliant.
+
+1798
+02:07:52,390 --> 02:07:53,661
+But thank God I'm still alive.
+
+1799
+02:07:54,670 --> 02:07:55,603
+Wow, that was brilliant.
+
+1800
+02:07:56,090 --> 02:07:57,256
+Good work, but didn't work.
+
+1801
+02:07:57,960 --> 02:07:58,602
+Holy fuck.
+
+1802
+02:08:03,580 --> 02:08:05,539
+Okay, well, people are fucking falling down.
+
+1803
+02:08:05,640 --> 02:08:08,044
+Somebody made a death trap and I have diamond armor.
+
+1804
+02:08:11,850 --> 02:08:12,632
+Why am I still alive?
+
+1805
+02:08:16,680 --> 02:08:17,725
+Put some torches out here, please.
+
+1806
+02:08:18,810 --> 02:08:20,195
+Seriously, because I don't know what the hell's down here.
+
+1807
+02:08:24,930 --> 02:08:25,994
+I'm not in creative!
+
+1808
+02:08:30,590 --> 02:08:32,462
+I'm not cheating, I'm not in creative!
+
+1809
+02:08:33,610 --> 02:08:34,532
+I swear to God!
+
+1810
+02:08:37,900 --> 02:08:39,409
+I have pants and boots on!
+
+1811
+02:08:41,340 --> 02:08:41,965
+Jump twice.
+
+1812
+02:08:43,760 --> 02:08:44,260
+See?
+
+1813
+02:08:45,190 --> 02:08:46,428
+I'm not- I have a hunger bar.
+
+1814
+02:08:46,530 --> 02:08:47,472
+Look, I can eat and shit.
+
+1815
+02:08:51,180 --> 02:08:51,901
+Ah, we need to get back up.
+
+1816
+02:09:02,240 --> 02:09:03,362
+How do we get- we need to get back up there.
+
+1817
+02:09:07,330 --> 02:09:08,032
+This is huge.
+
+1818
+02:09:11,720 --> 02:09:13,199
+Boots and pants, boots and pants.
+
+1819
+02:09:13,260 --> 02:09:14,860
+Yeah, I have just like a pair of pants on.
+
+1820
+02:09:14,880 --> 02:09:16,798
+Alright, I'm going up.
+
+1821
+02:09:16,980 --> 02:09:17,632
+I'm just going to build up.
+
+1822
+02:09:18,040 --> 02:09:18,641
+Fuck it, cheers.
+
+1823
+02:09:28,470 --> 02:09:29,475
+Oh, I can get out.
+
+1824
+02:09:32,190 --> 02:09:33,371
+How do I... I don't have an axe.
+
+1825
+02:09:41,460 --> 02:09:43,334
+Somebody just got killed by a spider.
+
+1826
+02:09:44,200 --> 02:09:45,342
+Wow, that's embarrassing.
+
+1827
+02:09:49,270 --> 02:09:52,675
+Alright, get us out of here, Will.
+
+1828
+02:10:07,020 --> 02:10:09,464
+Somebody planned this really well, actually.
+
+1829
+02:10:12,710 --> 02:10:13,190
+Oh, shit.
+
+1830
+02:10:13,190 --> 02:10:13,708
+I'm killing you.
+
+1831
+02:10:13,770 --> 02:10:14,270
+I'm sorry.
+
+1832
+02:10:22,270 --> 02:10:23,370
+How deep is this shit?
+
+1833
+02:10:23,370 --> 02:10:25,092
+Seriously, what the fuck?
+
+1834
+02:10:33,840 --> 02:10:34,340
+What the...
+
+1835
+02:10:50,140 --> 02:10:50,768
+We can't get up.
+
+1836
+02:10:51,640 --> 02:10:52,952
+Oh fuck, we're on fire.
+
+1837
+02:10:53,780 --> 02:10:54,669
+Why are we on fire?
+
+1838
+02:10:54,750 --> 02:10:55,572
+Who's firing us?
+
+1839
+02:11:04,310 --> 02:11:04,770
+Who died?
+
+1840
+02:11:04,770 --> 02:11:06,859
+Alright, we're good.
+
+1841
+02:11:09,530 --> 02:11:10,249
+Get the hell out of here.
+
+1842
+02:11:10,290 --> 02:11:11,457
+Let's go back to the town.
+
+1843
+02:11:13,510 --> 02:11:14,894
+That was a reverse dream snipe?
+
+1844
+02:11:19,790 --> 02:11:21,069
+I'm 74 years old.
+
+1845
+02:11:21,110 --> 02:11:22,092
+If I turn 100, I'm dead.
+
+1846
+02:11:25,460 --> 02:11:26,011
+Oh, I'm right here.
+
+1847
+02:11:26,480 --> 02:11:27,144
+Alright, no, I'm right here.
+
+1848
+02:11:29,680 --> 02:11:30,180
+Alright.
+
+1849
+02:11:34,160 --> 02:11:34,660
+Are we ready?
+
+1850
+02:11:35,800 --> 02:11:36,487
+What are they in for armor?
+
+1851
+02:11:37,780 --> 02:11:38,985
+If I could please be aware.
+
+1852
+02:11:43,120 --> 02:11:43,862
+Are they in leather?
+
+1853
+02:11:49,420 --> 02:12:16,059
+okay whoever wins this gets to take 60 bread back to why are you taking all your clothes off don't need it two scoops thinks they don't need it interesting okay John comcast and two scoops you have been declared trial by combat I wish you luck in the wars to come game of thrones
+
+1854
+02:12:19,030 --> 02:12:19,530
+Good luck.
+
+1855
+02:12:19,970 --> 02:12:20,736
+Commence the battle.
+
+1856
+02:12:22,330 --> 02:12:23,605
+Battle commencing in 5, 4, 3, 2, 1.
+
+1857
+02:12:24,050 --> 02:12:25,254
+Good luck to you.
+
+1858
+02:12:29,690 --> 02:12:33,290
+They went and got 60 bread to take back to the community and fucking build another pub.
+
+1859
+02:12:33,370 --> 02:12:33,870
+Who cares?
+
+1860
+02:12:33,870 --> 02:12:36,896
+I think the server crashed.
+
+1861
+02:12:43,970 --> 02:12:44,632
+Server's dead.
+
+1862
+02:12:47,480 --> 02:12:49,771
+O, O, F, exclamation point.
+
+1863
+02:12:51,480 --> 02:12:53,725
+Big F on the... Ooh, there we are.
+
+1864
+02:13:00,380 --> 02:13:02,545
+And there's two other people inside of the box.
+
+1865
+02:13:08,580 --> 02:13:09,464
+Let's make an incentive.
+
+1866
+02:13:10,970 --> 02:13:12,372
+Ah, it's brilliant, throw food.
+
+1867
+02:13:26,770 --> 02:13:27,827
+I'm only wearing pants?
+
+1868
+02:13:28,010 --> 02:13:28,350
+I know!
+
+1869
+02:13:28,350 --> 02:13:31,414
+I think we lost everybody.
+
+1870
+02:13:37,100 --> 02:13:37,979
+I'm disappointed, Dermot.
+
+1871
+02:13:38,020 --> 02:13:41,916
+You're feeding your Napoleon complex by just cheating in a five-year-old game.
+
+1872
+02:13:43,020 --> 02:13:52,328
+You could... You could have embraced your inner Jax and... But your and your team of corrupt mods have ruined it.
+
+1873
+02:13:54,950 --> 02:13:55,450
+Okay, fine.
+
+1874
+02:13:55,450 --> 02:13:55,750
+Fuck it.
+
+1875
+02:13:55,750 --> 02:13:58,301
+Uh, all guards take off your armor, please.
+
+1876
+02:14:00,290 --> 02:14:01,569
+Wanna see how much I give a shit about that?
+
+1877
+02:14:01,630 --> 02:14:03,294
+Take off your- All guards take your- Okay.
+
+1878
+02:14:10,410 --> 02:14:10,910
+Fine.
+
+1879
+02:14:12,630 --> 02:14:13,146
+Stop the trial.
+
+1880
+02:14:13,270 --> 02:14:14,531
+John Comcast is innocent.
+
+1881
+02:14:23,120 --> 02:14:25,928
+It was Jonas Bones was the real culprit.
+
+1882
+02:14:26,430 --> 02:14:26,998
+Okay.
+
+1883
+02:14:27,830 --> 02:14:28,519
+He has returned.
+
+1884
+02:14:29,370 --> 02:14:31,543
+Well, get him and John Comcast in a trial by combat.
+
+1885
+02:14:32,730 --> 02:14:33,412
+Let them kill each other.
+
+1886
+02:14:39,250 --> 02:14:40,294
+Get them inside of that circle.
+
+1887
+02:14:41,940 --> 02:14:43,418
+Jonas Bones and John Comcast.
+
+1888
+02:14:43,580 --> 02:14:44,604
+Lawyer versus client.
+
+1889
+02:14:49,080 --> 02:14:50,659
+John Comcast did nothing wrong.
+
+1890
+02:14:50,720 --> 02:14:51,220
+I don't...
+
+1891
+02:14:53,340 --> 02:14:54,166
+Do you think I care?
+
+1892
+02:14:56,300 --> 02:14:57,345
+He came to your defense.
+
+1893
+02:14:58,370 --> 02:15:00,750
+And now you're gonna have to come to your own defense.
+
+1894
+02:15:00,790 --> 02:15:01,609
+Against his blade.
+
+1895
+02:15:01,650 --> 02:15:02,894
+Good luck.
+
+1896
+02:15:08,490 --> 02:15:09,132
+Alright, are we ready?
+
+1897
+02:15:14,670 --> 02:15:20,720
+Jonas Bonus versus John Comcast in the trial by... Snack on me.
+
+1898
+02:15:27,090 --> 02:15:27,943
+Alright, let's start it up.
+
+1899
+02:15:28,370 --> 02:15:29,288
+Trial by combat.
+
+1900
+02:15:29,410 --> 02:15:31,092
+Can we get some appropriate music for this, please?
+
+1901
+02:15:40,020 --> 02:15:42,860
+John Comcast, you don't scare, you don't stand accused of anything.
+
+1902
+02:15:42,900 --> 02:15:45,377
+Jonah's made the, his tiny thing.
+
+1903
+02:15:45,840 --> 02:15:47,917
+So you should just be banned forever and like, fuck you.
+
+1904
+02:15:48,320 --> 02:15:53,469
+But we're going to have you fight John Comcast to discern if you're going to stay in the server permanently or not.
+
+1905
+02:15:59,240 --> 02:16:01,834
+Cereal box microphone is really taking off.
+
+1906
+02:16:02,920 --> 02:16:05,946
+When I say go, I would like for you to attack each other.
+
+1907
+02:16:07,890 --> 02:16:08,660
+Jonas, bonus.
+
+1908
+02:16:09,390 --> 02:16:09,890
+Good luck.
+
+1909
+02:16:10,150 --> 02:16:13,905
+John Comcast, you're absolutely innocent, but you're just here for some reason.
+
+1910
+02:16:15,090 --> 02:16:15,230
+Good.
+
+1911
+02:16:15,230 --> 02:16:18,819
+Get away from me.
+
+1912
+02:16:19,020 --> 02:16:21,399
+Three, two, one.
+
+1913
+02:16:21,520 --> 02:16:23,286
+Commence the battle for my amusement.
+
+1914
+02:16:27,000 --> 02:16:28,142
+Oh, it was...
+
+1915
+02:16:33,310 --> 02:16:33,957
+One hit.
+
+1916
+02:16:35,130 --> 02:16:39,459
+You did a great job.
+
+1917
+02:16:40,220 --> 02:16:42,646
+John Cobcast is the victor of the battle.
+
+1918
+02:16:44,530 --> 02:16:46,934
+He and Wumsley...
+
+1919
+02:16:57,450 --> 02:17:00,348
+John Comcast, congratulations.
+
+1920
+02:17:00,750 --> 02:17:01,268
+Congratulations.
+
+1921
+02:17:01,310 --> 02:17:03,945
+Absolutely fantastic.
+
+1922
+02:17:04,930 --> 02:17:05,900
+Let me in here.
+
+1923
+02:17:06,790 --> 02:17:10,496
+John Comcast, I'd like to present to you what you have won as a victory prize.
+
+1924
+02:17:12,520 --> 02:17:16,512
+You've won a full year's supply of bread.
+
+1925
+02:17:19,280 --> 02:17:23,680
+And Comcast killed the server at the exact moment that he died.
+
+1926
+02:17:23,740 --> 02:17:26,403
+F in the chat.
+
+1927
+02:17:32,470 --> 02:17:33,915
+Oh, my stomach fucking hurts, man.
+
+1928
+02:17:38,710 --> 02:17:40,214
+This is so fucking ridiculous.
+
+1929
+02:17:42,960 --> 02:17:47,578
+Who would have thought that having thousands of people connect to the same place was a bad idea?
+
+1930
+02:17:48,160 --> 02:17:49,637
+John Comcast, correct.
+
+1931
+02:17:49,900 --> 02:17:50,442
+You have won.
+
+1932
+02:17:54,540 --> 02:17:55,366
+Where's John Comcast?
+
+1933
+02:17:57,520 --> 02:17:58,281
+Are they back in the server?
+
+1934
+02:18:04,690 --> 02:18:09,149
+Jeremy, you're feeding your Garfield complex by just cheating a Garfield year-old game.
+
+1935
+02:18:09,290 --> 02:18:12,268
+You could have embraced your inner Garfield and rose to the Garfield.
+
+1936
+02:18:12,630 --> 02:18:14,318
+What are you talking about?
+
+1937
+02:18:17,090 --> 02:18:19,523
+John Comcast, congratulations.
+
+1938
+02:18:20,950 --> 02:18:23,354
+Please take this supply of food forever.
+
+1939
+02:18:26,760 --> 02:18:28,007
+John Comcast is with us again.
+
+1940
+02:18:30,340 --> 02:18:32,210
+I would like to go in the box of John Comcast.
+
+1941
+02:18:34,200 --> 02:18:35,607
+What the fuck just happened?
+
+1942
+02:18:38,040 --> 02:18:38,869
+Gargoyle is dead.
+
+1943
+02:18:39,980 --> 02:18:43,465
+John Comcast, please take your at least 10 year supply of food.
+
+1944
+02:18:47,430 --> 02:18:48,689
+And your 35 gold bars.
+
+1945
+02:18:48,790 --> 02:18:49,392
+Congratulations.
+
+1946
+02:18:55,570 --> 02:18:56,070
+Nice work.
+
+1947
+02:19:01,740 --> 02:19:02,240
+Okay.
+
+1948
+02:19:02,600 --> 02:19:03,100
+Now fuck off.
+
+1949
+02:19:03,720 --> 02:19:04,580
+Before I change my mind.
+
+1950
+02:19:04,600 --> 02:19:12,330
+Alright, it's time.
+
+1951
+02:19:12,530 --> 02:19:13,388
+I'm 81 years old.
+
+1952
+02:19:13,510 --> 02:19:15,666
+It's time for the mods to take their armor off.
+
+1953
+02:19:16,270 --> 02:19:17,356
+And replace it with leather armor.
+
+1954
+02:19:19,830 --> 02:19:21,026
+This is a Stadia server.
+
+1955
+02:19:21,290 --> 02:19:21,790
+Get outta here.
+
+1956
+02:19:30,490 --> 02:19:35,054
+All king's guards take all of their armor off.
+
+1957
+02:19:42,280 --> 02:19:42,986
+Why did you kill him?
+
+1958
+02:19:44,720 --> 02:19:46,048
+There was no reason for him to die.
+
+1959
+02:19:48,160 --> 02:19:49,278
+He was in gold armor.
+
+1960
+02:19:49,400 --> 02:19:50,099
+How did he die?
+
+1961
+02:19:50,140 --> 02:19:51,782
+Why is there an ear of corn over here?
+
+1962
+02:19:56,870 --> 02:19:58,304
+Help me, help me, please, help me.
+
+1963
+02:19:58,950 --> 02:20:01,796
+Somebody in the box, jumped in the box, tried to kill me.
+
+1964
+02:20:03,540 --> 02:20:04,174
+Alright, I'm out.
+
+1965
+02:20:04,440 --> 02:20:05,045
+Get me out, seriously.
+
+1966
+02:20:06,800 --> 02:20:07,919
+Protect me, seriously, seriously.
+
+1967
+02:20:08,000 --> 02:20:08,819
+Help me, help me, help me, help me.
+
+1968
+02:20:08,860 --> 02:20:14,510
+Alright, I'm going back in the throne room.
+
+1969
+02:20:14,550 --> 02:20:15,728
+Fuck this, they're revolting.
+
+1970
+02:20:15,870 --> 02:20:16,370
+I'm out.
+
+1971
+02:20:19,930 --> 02:20:20,709
+I'm out, I'm out, I'm out.
+
+1972
+02:20:20,770 --> 02:20:25,670
+I'm going to the throne.
+
+1973
+02:20:25,690 --> 02:20:29,860
+Oh, fuck, people are dead.
+
+1974
+02:20:29,860 --> 02:20:30,959
+Oh my fucking God.
+
+1975
+02:20:31,040 --> 02:20:31,755
+They're chasing me.
+
+1976
+02:20:31,980 --> 02:20:33,652
+I need people to follow me up to the bedroom.
+
+1977
+02:20:34,780 --> 02:20:36,139
+Uh, how long have you been streaming for?
+
+1978
+02:20:36,200 --> 02:20:40,980
+It's been two hours.
+
+1979
+02:20:41,040 --> 02:20:41,811
+Holy fuck.
+
+1980
+02:20:42,440 --> 02:20:43,953
+Wait, somebody, somebody's in my bedroom.
+
+1981
+02:20:44,780 --> 02:20:45,784
+Somebody's in my, I gotta get up.
+
+1982
+02:20:49,680 --> 02:20:50,200
+Where are my guards?
+
+1983
+02:20:50,200 --> 02:20:50,640
+Where are my guards?
+
+1984
+02:20:50,640 --> 02:20:51,299
+Where are my guards?
+
+1985
+02:20:51,320 --> 02:20:55,299
+Where are my guards?
+
+1986
+02:20:55,420 --> 02:20:56,098
+Uh, the guy, oh, no, no, no, no.
+
+1987
+02:20:56,160 --> 02:20:56,520
+You're good.
+
+1988
+02:20:56,520 --> 02:20:57,020
+You're good.
+
+1989
+02:20:57,660 --> 02:20:58,160
+Good.
+
+1990
+02:21:08,930 --> 02:21:11,196
+I'd like to see that sky... Where's the sky thing?
+
+1991
+02:21:17,070 --> 02:21:20,050
+Okay, all the mods are not... There's only one mod that's in diamond gear.
+
+1992
+02:21:20,110 --> 02:21:27,583
+ADHD.
+
+1993
+02:21:31,830 --> 02:21:33,738
+I want to see what people have built outside the town.
+
+1994
+02:21:36,350 --> 02:21:37,233
+Mods are corrupt.
+
+1995
+02:21:43,250 --> 02:21:43,690
+I don't know.
+
+1996
+02:21:43,690 --> 02:21:45,850
+Let's go take a look at the other... Am I gonna die if I do this?
+
+1997
+02:21:45,850 --> 02:21:48,209
+Holy shit.
+
+1998
+02:21:48,330 --> 02:21:48,670
+Almost.
+
+1999
+02:21:48,670 --> 02:21:48,950
+No.
+
+2000
+02:21:48,950 --> 02:21:49,250
+I'm good.
+
+2001
+02:21:49,250 --> 02:21:54,559
+Alright, let's... I wanna go see that sky town.
+
+2002
+02:22:00,670 --> 02:22:01,050
+That's right.
+
+2003
+02:22:01,050 --> 02:22:02,640
+I'm eating bread in front of people that are starving.
+
+2004
+02:22:02,720 --> 02:22:04,200
+What are you gonna do about it?
+
+2005
+02:22:04,220 --> 02:22:08,899
+Wait a minute.
+
+2006
+02:22:09,060 --> 02:22:09,360
+Hey, man.
+
+2007
+02:22:09,360 --> 02:22:09,800
+Stand up.
+
+2008
+02:22:09,800 --> 02:22:10,300
+Stand up.
+
+2009
+02:22:10,320 --> 02:22:10,820
+Stand up.
+
+2010
+02:22:11,200 --> 02:22:11,700
+Stand up.
+
+2011
+02:22:30,600 --> 02:22:31,508
+The retired king.
+
+2012
+02:22:32,920 --> 02:22:33,958
+Watch behind me.
+
+2013
+02:22:34,080 --> 02:22:35,216
+They're fucking fighting me.
+
+2014
+02:22:35,500 --> 02:22:36,166
+They're killing me.
+
+2015
+02:22:37,840 --> 02:22:38,340
+Help me.
+
+2016
+02:22:38,600 --> 02:22:39,629
+Anybody that's around.
+
+2017
+02:22:39,790 --> 02:22:40,513
+Okay, there's like 30...
+
+2018
+02:22:42,000 --> 02:22:42,572
+Alright, I gotta run.
+
+2019
+02:22:42,920 --> 02:22:43,240
+I gotta run.
+
+2020
+02:22:43,240 --> 02:22:43,740
+I have to run.
+
+2021
+02:22:43,740 --> 02:22:44,140
+I have to run.
+
+2022
+02:22:44,140 --> 02:22:45,069
+The king has to fucking run.
+
+2023
+02:22:46,280 --> 02:22:47,003
+Somebody help, please?
+
+2024
+02:22:51,260 --> 02:22:51,896
+That's a creeper.
+
+2025
+02:22:52,060 --> 02:22:52,630
+That's a creeper.
+
+2026
+02:22:52,650 --> 02:22:53,232
+That's a creeper.
+
+2027
+02:22:57,870 --> 02:22:59,128
+Help, help, help, help.
+
+2028
+02:22:59,250 --> 02:23:01,757
+I just want to see the cool structures that people may have built.
+
+2029
+02:23:05,950 --> 02:23:07,349
+Alright, the corn guy's freaking me out.
+
+2030
+02:23:07,410 --> 02:23:11,897
+Let's get rid of him.
+
+2031
+02:23:20,130 --> 02:23:21,355
+Alright, where's the Sky Town?
+
+2032
+02:23:22,360 --> 02:23:25,000
+I heard, hey Jerma, there's a cool Sky Town that's being built.
+
+2033
+02:23:25,060 --> 02:23:25,560
+Where is it?
+
+2034
+02:23:32,160 --> 02:23:33,420
+I just want to see it.
+
+2035
+02:23:33,440 --> 02:23:34,098
+I want to see where it is.
+
+2036
+02:23:34,180 --> 02:23:37,385
+I want to see what the coolest shit people in my kingdom have been making.
+
+2037
+02:23:46,180 --> 02:23:48,185
+He fell for the Sky Town ruse.
+
+2038
+02:23:50,350 --> 02:23:50,951
+Is that for real?
+
+2039
+02:23:55,980 --> 02:23:57,650
+It's part of the Farmer's Guild.
+
+2040
+02:23:59,400 --> 02:23:59,900
+Where is that?
+
+2041
+02:24:03,180 --> 02:24:05,623
+No one made anything to remember they were killed by your guards.
+
+2042
+02:24:23,510 --> 02:24:33,409
+Somebody tried to put something together, but it didn't work.
+
+2043
+02:24:34,090 --> 02:24:34,894
+Let me finish it.
+
+2044
+02:24:37,850 --> 02:24:38,992
+This is my statue.
+
+2045
+02:24:42,860 --> 02:24:43,661
+Oh my God.
+
+2046
+02:24:55,610 --> 02:24:56,110
+What's this?
+
+2047
+02:24:56,130 --> 02:24:56,590
+Wait, wait, wait.
+
+2048
+02:24:56,590 --> 02:24:56,970
+What's this?
+
+2049
+02:24:56,970 --> 02:24:57,270
+What's this?
+
+2050
+02:24:57,270 --> 02:24:57,770
+What's this?
+
+2051
+02:25:04,600 --> 02:25:05,798
+Oh, what a shit show.
+
+2052
+02:25:05,900 --> 02:25:07,599
+I fucking love it.
+
+2053
+02:25:07,680 --> 02:25:10,616
+So, you are a big stinky.
+
+2054
+02:25:11,300 --> 02:25:12,124
+Oh, LOL.
+
+2055
+02:25:15,240 --> 02:25:15,880
+There's nothing here.
+
+2056
+02:25:29,530 --> 02:25:30,030
+Alright.
+
+2057
+02:25:31,170 --> 02:25:31,995
+Where's that sky town?
+
+2058
+02:25:34,690 --> 02:25:35,193
+I want to find it.
+
+2059
+02:25:37,570 --> 02:25:38,126
+Execute them?
+
+2060
+02:25:38,270 --> 02:25:39,349
+I don't know who plays that.
+
+2061
+02:25:39,430 --> 02:25:40,536
+I have no idea.
+
+2062
+02:25:42,890 --> 02:25:43,872
+The Furnace of Legend.
+
+2063
+02:25:50,830 --> 02:25:52,608
+Ooh, fire, fire, fire, fire.
+
+2064
+02:25:52,770 --> 02:25:54,227
+A lot of damage.
+
+2065
+02:25:54,510 --> 02:25:55,010
+A lot of damage.
+
+2066
+02:25:56,750 --> 02:25:57,367
+A lot of damage.
+
+2067
+02:25:57,490 --> 02:25:58,269
+A lot of damage.
+
+2068
+02:25:58,330 --> 02:25:59,349
+A lot of damage.
+
+2069
+02:25:59,390 --> 02:26:00,287
+A lot of damage.
+
+2070
+02:26:00,470 --> 02:26:01,728
+I want to find the Sky Town.
+
+2071
+02:26:01,890 --> 02:26:02,671
+Guards, please!
+
+2072
+02:26:19,420 --> 02:26:20,564
+Where's the Sky Town?
+
+2073
+02:26:24,720 --> 02:26:25,444
+Is it well hidden?
+
+2074
+02:26:28,040 --> 02:26:28,960
+It's at 600 and 1700.
+
+2075
+02:26:28,980 --> 02:26:32,284
+I don't know what the hell that means.
+
+2076
+02:26:45,170 --> 02:26:45,670
+Oops.
+
+2077
+02:26:45,810 --> 02:26:49,000
+Well, there's... F3.
+
+2078
+02:26:52,070 --> 02:26:54,606
+Uh... What is it?
+
+2079
+02:26:55,190 --> 02:26:56,495
+What was the coordinates?
+
+2080
+02:27:00,750 --> 02:27:01,955
+Fucking kill me.
+
+2081
+02:27:05,370 --> 02:27:07,250
+Oh my god, I'm on fire.
+
+2082
+02:27:07,290 --> 02:27:08,086
+I'm gonna die.
+
+2083
+02:27:08,310 --> 02:27:09,048
+I'm actually gonna die.
+
+2084
+02:27:09,150 --> 02:27:09,771
+660?
+
+2085
+02:27:09,170 --> 02:27:09,670
+660!
+
+2086
+02:27:16,550 --> 02:27:19,880
+And what was the other one?
+
+2087
+02:27:19,880 --> 02:27:20,040
+7-1?
+
+2088
+02:27:20,040 --> 02:27:20,540
+660, 500.
+
+2089
+02:27:35,810 --> 02:27:46,344
+600 1700 600 1700 really I'm gonna go find this you guys went far away damn 1700 that's like a thousand years away I think I see it is that it over there
+
+2090
+02:28:09,260 --> 02:28:10,474
+Alright, people are throwing grenades.
+
+2091
+02:28:10,940 --> 02:28:11,905
+Watch out, watch out, watch out.
+
+2092
+02:28:15,140 --> 02:28:15,640
+I'm coming in.
+
+2093
+02:28:15,920 --> 02:28:16,919
+Why do I not have pants on?
+
+2094
+02:28:16,960 --> 02:28:17,879
+What the fuck am I doing?
+
+2095
+02:28:17,920 --> 02:28:19,346
+I don't have a helmet on?
+
+2096
+02:28:20,130 --> 02:28:20,630
+Why?
+
+2097
+02:28:27,030 --> 02:28:29,373
+Stop him, stop him, stop him from doing that, whoever it is.
+
+2098
+02:28:35,580 --> 02:28:36,080
+I'm 91.
+
+2099
+02:28:36,880 --> 02:28:38,262
+I'm dead in like fucking 8...
+
+2100
+02:28:45,050 --> 02:28:45,920
+Bring in more players?
+
+2101
+02:28:46,810 --> 02:28:47,794
+Should we open it up one more time?
+
+2102
+02:28:51,850 --> 02:28:53,068
+I'm 90 fucking 1.
+
+2103
+02:28:53,170 --> 02:29:01,576
+I'm gonna die in less than... I have to see the Sky Kingdom.
+
+2104
+02:29:07,300 --> 02:29:07,800
+How do I get in?
+
+2105
+02:29:09,400 --> 02:29:10,621
+How do I get into the Sky Kingdom?
+
+2106
+02:29:17,810 --> 02:29:18,771
+This is actually kind of cool.
+
+2107
+02:29:25,220 --> 02:29:26,759
+There's a whole little community over here.
+
+2108
+02:29:26,800 --> 02:29:30,217
+What is all this?
+
+2109
+02:29:30,800 --> 02:29:31,300
+Look at this.
+
+2110
+02:29:37,190 --> 02:29:37,999
+Baked Lays?
+
+2111
+02:29:39,030 --> 02:29:42,419
+The Sour Tower property of Snoozencopter and the King IG.
+
+2112
+02:29:42,760 --> 02:29:43,784
+Oh, it's Snoozencopter's house.
+
+2113
+02:29:47,380 --> 02:30:05,657
+what the fuck really holy shit baby blood's on your hands support our rightful king real get rid of that hope I how did you guys do this let's get these cheeseburgers don't you even think about it community mine what
+
+2114
+02:30:17,970 --> 02:30:30,546
+holy shit you guys have been doing this the whole time oh my god you guys have been building this uh open the server one more time trying to dump water down there
+
+2115
+02:30:49,420 --> 02:31:12,798
+look at this this is insane so you guys have not even have been fighting you've been making a little community over here well that's nice donate iron for buckets so we can eat here you guys did a lot of work take this I got something for you oh oh oh oh oh
+
+2116
+02:31:21,180 --> 02:31:35,179
+food food for the don't even oh my god get him don't what is horse armor holy it's like we doubled the amount of people in this room
+
+2117
+02:31:50,900 --> 02:31:52,517
+Jerma dumb and a stupid butt.
+
+2118
+02:31:52,780 --> 02:31:53,280
+That's funny.
+
+2119
+02:31:56,740 --> 02:32:03,650
+Where's the actual... The whitelist is fucked?
+
+2120
+02:32:03,690 --> 02:32:05,119
+Yeah, the whitelist didn't work the whole stream.
+
+2121
+02:32:06,930 --> 02:32:08,577
+It was a Twitch API problem.
+
+2122
+02:32:11,810 --> 02:32:12,621
+And now it's zero.
+
+2123
+02:32:13,290 --> 02:32:13,993
+Now it's fucked.
+
+2124
+02:32:17,370 --> 02:32:18,393
+Kill Jerma.
+
+2125
+02:32:25,290 --> 02:32:30,637
+oblivion DLC not quite alright get me in the sky tower before the stream dies
+
+2126
+02:32:47,770 --> 02:32:50,519
+Everywhere you go, you bring a mass murder and destruction.
+
+2127
+02:32:50,720 --> 02:32:51,373
+Leave the village.
+
+2128
+02:32:51,720 --> 02:32:52,278
+I'm sorry.
+
+2129
+02:32:52,340 --> 02:32:53,970
+I just want to see the cool things people did.
+
+2130
+02:32:55,460 --> 02:32:56,337
+Why kill babies?
+
+2131
+02:32:56,480 --> 02:32:57,051
+No more.
+
+2132
+02:32:57,520 --> 02:33:00,183
+You cannot.
+
+2133
+02:33:06,590 --> 02:33:07,207
+From the truth.
+
+2134
+02:33:07,310 --> 02:33:08,377
+Alright.
+
+2135
+02:33:10,190 --> 02:33:11,188
+My child's grave.
+
+2136
+02:33:11,310 --> 02:33:12,027
+Starved to death.
+
+2137
+02:33:12,150 --> 02:33:12,789
+Holy shit.
+
+2138
+02:33:12,830 --> 02:33:13,472
+Oh.
+
+2139
+02:33:16,960 --> 02:33:26,373
+uh your mom says hi hi mom if you just have all this stuff I don't care we gotta give a just have it up
+
+2140
+02:33:44,540 --> 02:33:46,289
+So, am I actually... Holy shit.
+
+2141
+02:33:48,260 --> 02:33:48,760
+Wow.
+
+2142
+02:33:50,460 --> 02:33:52,290
+Now I know where half the server has been.
+
+2143
+02:33:52,370 --> 02:33:56,759
+Are you serious?
+
+2144
+02:34:02,310 --> 02:34:03,276
+That's awesome!
+
+2145
+02:34:03,960 --> 02:34:04,460
+What?
+
+2146
+02:34:07,740 --> 02:34:08,648
+Now set it on fire.
+
+2147
+02:34:10,020 --> 02:34:11,087
+No, actually don't.
+
+2148
+02:34:13,040 --> 02:34:14,278
+I didn't reach the Sky Fort.
+
+2149
+02:34:14,400 --> 02:34:14,958
+No, I didn't.
+
+2150
+02:34:15,020 --> 02:34:22,920
+I don't even know where the Sky Fort is.
+
+2151
+02:34:23,020 --> 02:34:30,172
+Yeah, where is it?
+
+2152
+02:34:34,960 --> 02:34:35,718
+I saw it already?
+
+2153
+02:34:35,780 --> 02:34:38,742
+Get out of here.
+
+2154
+02:34:48,810 --> 02:34:50,073
+There it is, up here.
+
+2155
+02:34:52,560 --> 02:34:53,588
+Just TP to it?
+
+2156
+02:34:55,300 --> 02:34:57,243
+Alright, TP me to the sky for it, I wanna see it.
+
+2157
+02:35:09,980 --> 02:35:12,946
+Is that it right there?
+
+2158
+02:35:19,760 --> 02:35:20,397
+That's it right there.
+
+2159
+02:35:20,500 --> 02:35:23,047
+Okay, hold on.
+
+2160
+02:35:27,900 --> 02:35:28,426
+This is it.
+
+2161
+02:35:29,540 --> 02:35:30,158
+I've seen this.
+
+2162
+02:35:30,240 --> 02:35:32,026
+Dude, look at the crop.
+
+2163
+02:35:35,980 --> 02:35:40,472
+The crop is so fucked.
+
+2164
+02:35:43,720 --> 02:35:46,418
+There was a lot of wheat there and it's now empty.
+
+2165
+02:35:46,800 --> 02:35:47,300
+I'm 96.
+
+2166
+02:35:47,310 --> 02:35:48,633
+I'm almost dead.
+
+2167
+02:35:51,140 --> 02:35:51,640
+Where?
+
+2168
+02:35:54,860 --> 02:36:02,750
+I don't see anything.
+
+2169
+02:36:02,830 --> 02:36:03,378
+What are you talking about?
+
+2170
+02:36:04,290 --> 02:36:05,648
+Dude weed?
+
+2171
+02:36:05,790 --> 02:36:07,408
+No, what do you mean?
+
+2172
+02:36:07,630 --> 02:36:08,506
+Shoot him.
+
+2173
+02:36:08,710 --> 02:36:11,494
+Good luck.
+
+2174
+02:36:21,290 --> 02:36:24,327
+I need... Dude, I'm a hundred and two.
+
+2175
+02:36:24,870 --> 02:36:25,859
+I'm technically dead.
+
+2176
+02:36:25,940 --> 02:36:29,187
+I'm fucking a hundred.
+
+2177
+02:36:35,100 --> 02:36:37,411
+I died a long, painful death.
+
+2178
+02:36:39,200 --> 02:36:39,700
+Cheater.
+
+2179
+02:36:43,780 --> 02:36:44,878
+I have a half a heart.
+
+2180
+02:36:44,980 --> 02:36:45,661
+I'm fucked.
+
+2181
+02:36:54,080 --> 02:37:08,920
+yeah yeah yeah yeah yeah I was cheating no I was not rebels be like fort fork runner no killing no stealing no rebels long right 10 000 years
+
+2182
+02:37:26,990 --> 02:37:27,511
+Is this heaven?
+
+2183
+02:37:43,100 --> 02:37:43,759
+Where the fuck am I?
+
+2184
+02:37:43,800 --> 02:37:47,346
+I have no- I don't know where I am.
+
+2185
+02:37:55,420 --> 02:37:56,068
+Where am I now?
+
+2186
+02:37:57,140 --> 02:37:59,646
+People have pens of animals already?
+
+2187
+02:38:01,290 --> 02:38:01,790
+I'm dead.
+
+2188
+02:38:02,810 --> 02:38:03,310
+I died.
+
+2189
+02:38:04,610 --> 02:38:08,006
+How the fuck did you make all this in two hours?
+
+2190
+02:38:08,870 --> 02:38:09,699
+Two hours!
+
+2191
+02:38:09,780 --> 02:38:10,401
+Two hours!
+
+2192
+02:38:23,880 --> 02:38:26,048
+you could actually get all this done in this one time.
+
+2193
+02:38:29,480 --> 02:38:30,701
+Nice work, holy shit.
+
+2194
+02:38:39,570 --> 02:38:42,290
+That's very little for two- well, considering how many times the server crashed.
+
+2195
+02:38:42,310 --> 02:38:47,496
+Let me see what else you got down here.
+
+2196
+02:38:50,540 --> 02:38:51,979
+We're starving in quotes.
+
+2197
+02:38:52,020 --> 02:38:52,986
+Yeah, not really.
+
+2198
+02:38:55,340 --> 02:38:56,083
+I want to see what's down here.
+
+2199
+02:38:59,800 --> 02:39:00,507
+What the fuck?
+
+2200
+02:39:01,720 --> 02:39:02,887
+Quarry for Cobble.
+
+2201
+02:39:04,940 --> 02:39:08,136
+You guys have been busy.
+
+2202
+02:39:08,980 --> 02:39:11,712
+All the bullshit we were doing in the castle.
+
+2203
+02:39:13,700 --> 02:39:16,240
+You guys were playing Minecraft over here the whole time.
+
+2204
+02:39:16,280 --> 02:39:18,445
+Wow.
+
+2205
+02:39:21,030 --> 02:39:22,052
+Seriously, nice work.
+
+2206
+02:39:29,270 --> 02:39:30,268
+Am I going to open up a server?
+
+2207
+02:39:30,350 --> 02:39:36,267
+Well, we're going to pull the data from... And first of all, the whitelist didn't work.
+
+2208
+02:39:37,290 --> 02:39:38,090
+So that's another thing.
+
+2209
+02:39:38,110 --> 02:39:39,225
+There was no whitelist.
+
+2210
+02:39:39,570 --> 02:39:41,500
+This goes down really fucking far.
+
+2211
+02:39:43,550 --> 02:39:49,297
+We did this today to make sure that we got info of people connecting to the server.
+
+2212
+02:39:51,360 --> 02:39:52,429
+We're going to save it the way it is.
+
+2213
+02:39:53,700 --> 02:39:54,832
+And we're going to do this again.
+
+2214
+02:39:55,660 --> 02:39:56,878
+Don't tell anybody there's anything down here.
+
+2215
+02:39:56,980 --> 02:39:57,862
+But look what's down here.
+
+2216
+02:40:04,280 --> 02:40:06,934
+There was only one way we could test anything that was doing it.
+
+2217
+02:40:08,080 --> 02:40:08,722
+That's the only way.
+
+2218
+02:40:11,030 --> 02:40:12,071
+This is huge, by the way.
+
+2219
+02:40:20,780 --> 02:40:21,845
+Breaking with bread.
+
+2220
+02:40:25,420 --> 02:40:31,485
+So this was actually probably the real versus yesterday and the day before.
+
+2221
+02:40:36,570 --> 02:40:38,758
+So what was our max amount of people in the server?
+
+2222
+02:40:41,810 --> 02:40:41,870
+200?
+
+2223
+02:40:41,830 --> 02:40:42,010
+400?
+
+2224
+02:40:42,010 --> 02:40:49,019
+300?
+
+2225
+02:40:42,030 --> 02:40:46,234
+200 something?
+
+2226
+02:40:53,820 --> 02:40:55,398
+So now we know for next time what we can do.
+
+2227
+02:40:55,540 --> 02:41:01,572
+Uh, yeah, just take people out.
+
+2228
+02:41:05,480 --> 02:41:06,362
+Discord, Mike.
+
+2229
+02:41:10,590 --> 02:41:11,090
+It should be 2,000.
+
+2230
+02:41:12,150 --> 02:41:13,689
+Well, that's a lot harder than it looks.
+
+2231
+02:41:13,730 --> 02:41:20,956
+Because getting even 200 or 300 people in the same server is insane.
+
+2232
+02:41:24,920 --> 02:41:24,980
+108?
+
+2233
+02:41:24,940 --> 02:41:25,658
+Somebody just kill him.
+
+2234
+02:41:25,720 --> 02:41:28,246
+Don't worry, I'll take care of it.
+
+2235
+02:41:33,720 --> 02:41:35,121
+Just play RuneScape instead.
+
+2236
+02:41:47,850 --> 02:41:48,751
+I'm jumping off a building.
+
+2237
+02:42:00,020 --> 02:42:00,918
+The sun sets.
+
+2238
+02:42:01,040 --> 02:42:02,382
+What a beautiful... What?
+
+2239
+02:42:07,130 --> 02:42:08,730
+Well, some of you did a great community here.
+
+2240
+02:42:08,770 --> 02:42:12,947
+Some of us died, and the server crashed like 10 times.
+
+2241
+02:42:13,590 --> 02:42:15,033
+So we got what we needed for data.
+
+2242
+02:42:17,880 --> 02:42:20,972
+Thanks for participating, because this is probably what we're going to call it.
+
+2243
+02:42:23,160 --> 02:42:28,459
+So if we do this again, we're going to make sure that we have the whitelisting in place next time.
+
+2244
+02:42:28,700 --> 02:42:33,090
+We were like 10 minutes away from But I was like, no, fuck it.
+
+2245
+02:42:33,150 --> 02:42:33,610
+Let's just do it.
+
+2246
+02:42:33,610 --> 02:42:33,890
+Who cares?
+
+2247
+02:42:33,890 --> 02:42:38,016
+I didn't even give a shit.
+
+2248
+02:42:46,950 --> 02:42:48,397
+How did a spider get in the kingdom?
+
+2249
+02:42:51,290 --> 02:42:59,776
+Somebody found... Yeah, I think we learned a lot from this stream, so that's good.
+
+2250
+02:43:04,900 --> 02:43:07,349
+So, I will see you guys tomorrow.
+
+2251
+02:43:10,380 --> 02:43:21,795
+We're gonna we're gonna pull as much as we can from this and try to make see this that's like another stress test essentially The microphone
+
+2252
+02:43:37,320 --> 02:43:38,159
+Did I name the kingdom?
+
+2253
+02:43:38,220 --> 02:43:39,219
+I didn't even name the kingdom.
+
+2254
+02:43:39,260 --> 02:43:40,243
+It's called... No, yeah, I did.
+
+2255
+02:43:46,060 --> 02:43:47,564
+We're gonna save everything that's here now.
+
+2256
+02:43:50,050 --> 02:43:52,604
+And next time we're gonna try a couple different things.
+
+2257
+02:43:53,810 --> 02:43:55,047
+I wanna do this at least one more time.
+
+2258
+02:43:55,230 --> 02:43:57,516
+And then hopefully we can have the actual stuff that we're creating.
+
+2259
+02:44:03,270 --> 02:44:05,369
+Why am I getting attacked by... Stop attacking me!
+
+2260
+02:44:05,430 --> 02:44:05,930
+What's going on?
+
+2261
+02:44:08,940 --> 02:44:09,993
+Prove it's not creative.
+
+2262
+02:44:10,600 --> 02:44:12,060
+I'm dying right now.
+
+2263
+02:44:12,080 --> 02:44:13,877
+I'm being literally killed right now.
+
+2264
+02:44:14,160 --> 02:44:14,660
+I'm dead.
+
+2265
+02:44:17,300 --> 02:44:17,876
+Don't cheat.
+
+2266
+02:44:18,020 --> 02:44:18,782
+I'm not cheating.
+
+2267
+02:44:26,860 --> 02:44:28,023
+Next time, no cheating.
+
+2268
+02:44:34,500 --> 02:44:35,966
+I get to still be 108 years old, but...
+
+2269
+02:44:39,660 --> 02:44:42,637
+You still owe me for crashing my jetpack in GTA Castle.
+
+2270
+02:44:43,140 --> 02:44:43,662
+Oh, the server's dead.
+
+2271
+02:44:48,560 --> 02:44:49,168
+Yeah, yeah, yeah.
+
+2272
+02:44:50,080 --> 02:44:50,844
+That'll be it for tonight.
+
+2273
+02:44:54,020 --> 02:44:59,238
+Those of you that got to participate, we were minutes away from canceling the stream.
+
+2274
+02:44:59,960 --> 02:45:14,290
+But thanks for stress testing this and putting this in a position where we can figure out things we can do to put in place to make it a little bit better.
+
+2275
+02:45:14,290 --> 02:45:14,550
+Yeah.
+
+2276
+02:45:14,550 --> 02:45:19,962
+If you want to, here's the people that are literally sitting, trying to, uh, make this whole thing work.
+
+2277
+02:45:23,850 --> 02:45:25,512
+I had fun at least for the first couple hours.
+
+2278
+02:45:33,460 --> 02:45:35,786
+Let's see if we can get some more bugs ironed out and let's try this.
+
+2279
+02:45:37,470 --> 02:45:41,644
+But I'll see you guys tomorrow, tomorrow afternoon.
+
+2280
+02:45:43,510 --> 02:45:46,602
+Thanks for participating in the experiment and the stress test.
+
+2281
+02:45:48,830 --> 02:45:49,975
+We'll see what we can do with it next week.
+
+2282
+02:45:53,350 --> 02:45:54,364
+Kick some mic tomorrow.
+
+2283
+02:45:54,790 --> 02:45:55,230
+Don't worry.
+
+2284
+02:45:55,230 --> 02:45:56,150
+The mic's going to be back to normal.
+
+2285
+02:45:56,170 --> 02:45:59,746
+Good night, guys.
+
+2286
+02:46:00,590 --> 02:46:01,218
+Thank you again.
+
+2287
+02:46:02,130 --> 02:46:03,173
+Sorry for the late start.
+
+2288
+02:46:05,540 --> 02:46:11,237
+See you tomorrow.
+
+2289
+02:46:12,420 --> 02:46:18,659
+The bits and the subs, I will do those tomorrow because I'm not... So I don't have access to the information, right?
+
+2290
+02:46:18,940 --> 02:46:20,209
+We'll go with the bits and subs tomorrow.
+
+2291
+02:46:21,700 --> 02:46:22,788
+Tomorrow after the stream, probably.
+
+2292
+02:46:24,480 --> 02:46:26,250
+I am not currently live from my own home.
+
+2293
+02:46:27,900 --> 02:46:30,643
+We're at a mobile studio right now.
+
+2294
+02:46:37,050 --> 02:46:37,747
+Nerf the guards?
+
+2295
+02:46:37,850 --> 02:46:38,736
+Yeah.
+
+2296
+02:46:40,770 --> 02:46:44,096
+I told you we were gonna have to do, like, a test of this to see how it worked out.
+
+2297
+02:46:46,080 --> 02:46:46,680
+I still had fun.
+
+2298
+02:46:46,680 --> 02:46:47,685
+I thought it was fucking funny.
+
+2299
+02:46:50,420 --> 02:46:51,676
+The mod should wear chainmail.
+
+2300
+02:46:52,000 --> 02:46:52,500
+Yeah.
+
+2301
+02:46:53,220 --> 02:46:54,046
+We'll do that next time.
+
+2302
+02:46:56,080 --> 02:46:56,560
+Good night, though.
+
+2303
+02:46:56,560 --> 02:46:57,246
+We'll see you tomorrow.
+
+2304
+02:46:58,680 --> 02:46:59,668
+Thanks for participating.
+
+2305
+02:46:59,930 --> 02:47:00,540
+See you soon.
+
+2306
+02:47:01,150 --> 02:47:04,074
+Take care, guys.
+
+2307
+02:47:24,830 --> 02:47:25,330
+you
