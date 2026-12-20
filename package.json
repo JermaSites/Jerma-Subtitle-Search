@@ -11,7 +11,7 @@
 	"repository": "github.com:JermaSites/Jerma-Subtitle-Search",
 	"type": "module",
 	"scripts": {
-		"build": "vp build",
+		"build": "vue-tsc --build && vp build",
 		"dev": "vp dev",
 		"fmt": "vp fmt",
 		"fmt:check": "vp fmt --check",
@@ -19,23 +19,34 @@
 		"lint": "vp lint",
 		"lint:fix": "vp lint --fix",
 		"prepare": "vp config",
-		"preview": "vp preview"
+		"preview": "vp preview",
+		"typecheck": "vue-tsc --build"
 	},
 	"dependencies": {
+		"@vueuse/core": "^15.1.0",
+		"@vueuse/router": "^15.1.0",
+		"howler": "^2.2.4",
 		"lite-youtube-embed": "^0.4.0",
-		"mithril": "^2.3.8"
+		"vue": "^3.5.47",
+		"vue-router": "^5.6.1"
 	},
 	"devDependencies": {
 		"@bergbok/oxfmt-config": "^1.0.0",
-		"@types/mithril": "^2.2.9",
+		"@types/howler": "^2.2.13",
+		"@types/node": "^26.6.11",
 		"@types/youtube": "^0.3.0",
+		"@vitejs/plugin-vue": "^6.1.1",
+		"@vue/tsconfig": "^0.9.1",
 		"eslint-plugin-perfectionist": "^5.14.0",
 		"jerma-subtitle-search-types": "^1.0.2",
 		"minisearch": "^7.2.0",
 		"sass": "^1.108.2",
 		"typescript": "^6.0.3",
+		"unplugin-fonts": "^2.1.0",
 		"vite": "catalog:",
-		"vite-plus": "catalog:"
+		"vite-plugin-vue-devtools": "^8.2.1",
+		"vite-plus": "catalog:",
+		"vue-tsc": "^3.4.1"
 	},
 	"devEngines": {
 		"packageManager": {

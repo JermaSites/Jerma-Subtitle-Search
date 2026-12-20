@@ -1,10 +1,10 @@
-@use './_fonts.scss';
 @use './_variables.scss' as *;
 
 :root {
 	background-color: var(--background-color);
-	font-family: var(--fonts);
+	font-family: 'Josefin Sans', sans-serif;
 	font-size: #{$font-size};
+	line-height: 1.375;
 }
 
 body {
@@ -14,10 +14,14 @@ body {
 	margin: 0;
 }
 
+#app {
+	display: contents;
+}
+
 #page-container {
 	display: flex;
 	flex-direction: column;
-	flex: 1;
+	flex: 1 0 auto;
 	margin: 0 auto;
 	width: 95%;
 
@@ -44,7 +48,11 @@ body {
 	}
 }
 
-svg.icon {
+.icon {
+	display: contents;
+}
+
+.icon svg {
 	fill: var(--icon-color);
 	transition: fill 0.2s;
 
@@ -77,9 +85,3 @@ section {
 		font-size: 1.5em;
 	}
 }
-
-// *,
-// *::before,
-// *::after {
-//     box-sizing: border-box;
-// }

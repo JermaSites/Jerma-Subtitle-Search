@@ -1,37 +1,41 @@
 {
+	"extends": "@vue/tsconfig/tsconfig.dom.json",
+	"include": ["*.ts", "src/**/*.ts", "src/**/*.vue"],
+	"exclude": ["src/assets", "src/scripts"],
 	"compilerOptions": {
 		// Type Checking
-		"alwaysStrict": true,
-		"noFallthroughCasesInSwitch": true,
-		"noPropertyAccessFromIndexSignature": false,
-		"noUnusedLocals": false,
-		"noUnusedParameters": false,
 		"strict": true,
+		"noFallthroughCasesInSwitch": true,
+		"noImplicitOverride": true,
+		"noPropertyAccessFromIndexSignature": false,
+		"noUncheckedIndexedAccess": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
 
 		// Modules
 		"allowImportingTsExtensions": true,
-		"module": "ESNext",
+		"module": "Preserve",
 		"moduleResolution": "bundler",
+		"paths": {
+			"@/*": ["./src/*"]
+		},
+		"types": ["node", "unplugin-fonts/client", "vite/client", "youtube"],
 
 		// Emit
 		"noEmit": true,
 
-		// JavaScript Support
-		"allowJs": true,
-
 		// Interop Constraints
-		"isolatedModules": true,
 		"verbatimModuleSyntax": true,
 
 		// Language and Environment
-		// "jsx": "react-jsx",
 		"lib": ["ESNext", "DOM"],
 		"moduleDetection": "force",
 		"target": "ESNext",
-		"useDefineForClassFields": true
+
+		// Projects
+		"tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
 
 		// Completeness
-		// "skipLibCheck": true,
-	},
-	"include": ["src"]
+		"skipLibCheck": true
+	}
 }

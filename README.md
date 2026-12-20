@@ -35,17 +35,13 @@ However, it's still far from perfect and does have some [limitations](https://gi
 
 ### Webpage
 
-Uses [Mithril](https://github.com/MithrilJS/mithril.js), [MiniSearch](https://github.com/lucaong/minisearch), [lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) and [fflate](https://github.com/101arrowz/fflate).
+Uses [Vue](https://vuejs.org) with [VueUse](https://vueuse.org), [MiniSearch](https://github.com/lucaong/minisearch), [lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) and [fflate](https://github.com/101arrowz/fflate).
 
 <p align='center'>
     <picture>
         <img src='https://i.imgur.com/sKWRUiT.png' alt='screenshot of webpage search results for the query: "on GitHub"'>
     </picture>
 </p>
-
-Primary mouse (tap on touchscreen) timestamps to open them in the embeds.  
-Middle mouse (hold on touchscreen) timestamps to open them in a new tab.  
-Secondary mouse timestamps to copy their link to the clipboard.
 
 Wildcard characters (*) can be used in searches to match zero or more of any character.
 

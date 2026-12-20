@@ -3,7 +3,6 @@
 @use 'sass:string';
 
 $font-size: 16px;
-$default-fonts: 'Courier New', monospace;
 
 $jerma-j: #60c2cb;
 $jerma-e: #61abd2;
@@ -135,7 +134,3 @@ $dark-blue-text: #ffffff;
 	--text-color                    : #{$dark-blue-text};
 }
 // #endregion
-
-:root {
-	--fonts: #{$default-fonts};
-}

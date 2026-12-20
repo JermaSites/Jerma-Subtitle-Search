@@ -38,7 +38,7 @@ console.log('Indexing subtitles...');
 
 subtitleIndex.addAll(subtitles);
 
-const savePath = 'public/assets/SubtitleIndex.json.gzip';
+const savePath = 'src/assets/SubtitleIndex.json.gzip';
 
 console.log('Compressing index...');
 

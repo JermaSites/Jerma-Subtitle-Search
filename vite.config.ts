@@ -1,43 +1,17 @@
+import vue from '@vitejs/plugin-vue';
+import unfonts from 'unplugin-fonts/vite';
 import oxfmtConfig from '@bergbok/oxfmt-config';
-import { defineConfig } from 'vite-plus';
+import vueDevTools from 'vite-plugin-vue-devtools';
+import { fileURLToPath, URL } from 'url';
+import { defineConfig, lazyPlugins } from 'vite-plus';
 
 // https://vite.dev/config
 export default defineConfig({
 	appType: 'spa',
-	build: {
-		rolldownOptions: {
-			output: {
-				// Removes hashes from filenames:
-				// assetFileNames: 'assets/[name][extname]',
-				// chunkFileNames: '[name].js',
-				// entryFileNames: '[name].js'
-			}
-		}
-	},
-	css: {
-		preprocessorOptions: {
-			scss: {
-				api: 'modern-compiler',
-				silenceDeprecations: ['legacy-js-api']
-			}
-		}
-	},
-	esbuild: {
-		// Enables JSX:
-		// jsx: 'transform',
-		// jsxFactory: 'm',
-		// jsxFragment: ''['',
-	},
 	// https://oxc.rs/docs/guide/usage/formatter/config-file-reference.html
 	fmt: {
 		...oxfmtConfig,
-		ignorePatterns: [
-			'/LICENSE.md',
-			'/public/',
-			'/src/assets/',
-			'/src/scripts/get_subtitles/*.txt',
-			'/src/styles/_variables.scss'
-		]
+		ignorePatterns: ['/LICENSE.md', '/src/assets/', '/src/styles/_variables.scss']
 	},
 	// https://oxc.rs/docs/guide/usage/linter/config-file-reference.html
 	lint: {
@@ -49,7 +23,8 @@ export default defineConfig({
 			suspicious: 'warn'
 		},
 		env: {
-			browser: true
+			browser: true,
+			vue: true
 		},
 		ignorePatterns: ['**/*.js', '**/*.jsx', '**/*.mjs', '/public/', '/src/assets/'],
 		jsPlugins: [
@@ -69,7 +44,7 @@ export default defineConfig({
 				}
 			}
 		],
-		plugins: ['eslint', 'oxc', 'import', 'jsdoc', 'promise', 'typescript', 'unicorn'],
+		plugins: ['eslint', 'oxc', 'import', 'jsdoc', 'promise', 'typescript', 'unicorn', 'vue'],
 		rules: {
 			'eslint/capitalized-comments': 'off',
 			'eslint/func-style': 'off',
@@ -119,7 +94,45 @@ export default defineConfig({
 			'unicorn/number-literal-case': 'off',
 			'unicorn/prefer-global-this': 'off',
 			'unicorn/prefer-node-protocol': 'off',
-			'vite-plus/prefer-vite-plus-imports': 'error'
+			'vite-plus/prefer-vite-plus-imports': 'error',
+			'vue/max-props': 'off'
+		}
+	},
+	plugins: lazyPlugins(() => [
+		unfonts({
+			custom: {
+				families: [
+					{
+						name: 'Andy',
+						src: './src/assets/fonts/Andy-Bold.woff2'
+					},
+					{
+						name: 'Josefin Sans',
+						src: './src/assets/fonts/JosefinSans/*.woff2'
+					},
+					{
+						name: 'Minecraft',
+						src: './src/assets/fonts/Minecraft.woff2'
+					}
+				],
+				linkFilter: (tags) => tags.filter(({ attrs }) => String(attrs?.href).includes('JosefinSans'))
+			}
+		}),
+		vue({
+			features: {
+				optionsAPI: false
+			},
+			template: {
+				compilerOptions: {
+					isCustomElement: (tag) => tag.includes('-')
+				}
+			}
+		}),
+		vueDevTools()
+	]),
+	resolve: {
+		alias: {
+			'@': fileURLToPath(new URL('src', import.meta.url))
 		}
 	},
 	staged: {

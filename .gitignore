@@ -2,6 +2,7 @@ __pycache__/
 .venv/
 *.info.json
 *.m4a
+*.mkv
 *.mp4
 *.opus
 *.part
@@ -9,12 +10,12 @@ __pycache__/
 /artifacts/
 /dist/
 /node_modules/
-/public/assets/SubtitleIndex.json.gzip
 /src/assets/processed/
+/src/assets/SubtitleIndex.json.gzip
 /src/assets/Subtitles.json
 /src/downloader/output.srt
 cookies.*
 tempCodeRunnerFile.*
 test.*
 venv/
-!public/assets/audio/*.opus
+!src/assets/audio/*.opus
