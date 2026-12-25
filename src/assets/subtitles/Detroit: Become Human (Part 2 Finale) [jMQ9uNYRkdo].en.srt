@@ -9636,7 +9636,7 @@ Couldn't just walk through so now can I like do something?
 
 2410
 02:36:25,860 --> 02:36:27,658
-I have an appointment with Mr.. Peterson.
+I have an appointment with Mr. Peterson.
 
 2411
 02:36:27,840 --> 02:36:28,530

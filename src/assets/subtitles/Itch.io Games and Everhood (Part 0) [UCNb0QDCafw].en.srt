@@ -12236,11 +12236,11 @@ Welcome to juice school.
 
 3060
 03:45:11,970 --> 03:45:13,088
-I am Mrs.. Slithers.
+I am Mrs. Slithers.
 
 3061
 03:45:13,190 --> 03:45:13,990
-Hello Mrs.. Slithers.
+Hello Mrs. Slithers.
 
 3062
 03:45:14,010 --> 03:45:15,644
