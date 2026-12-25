@@ -4,6 +4,7 @@ import oxfmtConfig from '@bergbok/oxfmt-config';
 import vueDevTools from 'vite-plugin-vue-devtools';
 import { fileURLToPath, URL } from 'url';
 import { defineConfig, lazyPlugins } from 'vite-plus';
+import { thumbnails } from './src/scripts/vite-thumbnails.ts';
 
 // https://vite.dev/config
 export default defineConfig({
@@ -41,6 +42,15 @@ export default defineConfig({
 				rules: {
 					'import/no-nodejs-modules': 'off',
 					'unicorn/import-style': 'off'
+				}
+			},
+			{
+				files: ['src/scripts/*.ts'],
+				rules: {
+					'eslint/no-await-in-loop': 'off',
+					'import/no-nodejs-modules': 'off',
+					'import/no-relative-parent-imports': 'off',
+					'promise/avoid-new': 'off'
 				}
 			}
 		],
@@ -99,6 +109,7 @@ export default defineConfig({
 		}
 	},
 	plugins: lazyPlugins(() => [
+		thumbnails(),
 		unfonts({
 			custom: {
 				families: [

@@ -72,6 +72,10 @@ jobs:
             fi
           done
 
+      - name: Run get_thumbnails.py
+        run: uv run get_thumbnails.py
+        continue-on-error: true
+
       - name: Commit
         run: |
           cd ../../
@@ -94,7 +98,10 @@ jobs:
           fi
           git add src/scripts/get_subtitles/refined_subtitles.txt
 
-          git commit -m 'chore: update logs'
+          git commit -m 'chore: update logs' || true
+
+          git add src/assets/images/thumbnails
+          git commit -m 'chore: update thumbnails' || true
 
       - name: Push
         run: git push
