@@ -50,7 +50,7 @@ jobs:
       - name: Bump package.json patch version
         id: bump_version
         run: |
-          vp pm version patch --no-git-tag-version
+          vp pm version patch -- --no-git-tag-version
           VERSION=$(node -p "require('./package.json').version")
           echo "VERSION=${VERSION}" >> $GITHUB_OUTPUT
           git add package.json
