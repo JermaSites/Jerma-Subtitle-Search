@@ -14,7 +14,7 @@ Subtitles are obtained using [a Python script](/src/scripts/get_subtitles/get_su
 Audio gets downloaded with [yt-dlp](https://github.com/yt-dlp/yt-dlp), which gets transcribed using [WhisperX](https://github.com/m-bain/whisperX) (large-v3) into [SRT](https://en.wikipedia.org/wiki/SubRip) subtitles.
 Subtitle files are named `<video title> [<YouTube ID>].en.srt` (with `/` replaced by `⧸`), and info about each video is stored in [videos.json](/src/assets/videos.json).
 
-Relevant information gets written to a [JSON file](https://subtitlefiles.jerma.io/file/jerma-subtitles/Subtitles.json), which gets indexed and compressed using [a JS script](/src/scripts/index-subtitles.js).
+New and changed subtitles get added to the search database by [another script](/src/scripts/sync-d1.ts).
 
 The Python script also supports downloading manually added/YouTube's auto-generated subtitles, and optionally only transcribing videos which don't have subtitles available.
 
@@ -35,11 +35,15 @@ However, it's still far from perfect and does have some [limitations](https://gi
 
 ### Webpage
 
-Uses [Vue](https://vuejs.org) with [VueUse](https://vueuse.org), [MiniSearch](https://github.com/lucaong/minisearch), [lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) and [fflate](https://github.com/101arrowz/fflate).
+Uses [Vue](https://vuejs.org) with [VueUse](https://vueuse.org), [vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) and [lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed).
+Searching is done with [Cloudflare Workers](/src/server) using [D1](https://developers.cloudflare.com/d1)'s full-text search.
+Vector search uses [Vectorize](https://developers.cloudflare.com/vectorize) to find the segments closest in meaning to a description.
+
+Thanks to [@pauleks](https://github.com/pauleks) for hosting the [previous search server](https://github.com/JermaSites/Jerma-Subtitle-Search-Server)!
 
 <p align='center'>
     <picture>
-        <img src='https://i.imgur.com/sKWRUiT.png' alt='screenshot of webpage search results for the query: "on GitHub"'>
+        <img src='src/assets/images/screenshot.avif' alt='screenshot of webpage search results for the query: "on GitHub"'>
     </picture>
 </p>
 
@@ -48,12 +52,12 @@ Wildcard characters (*) can be used in searches to match zero or more of any cha
 #### Running Locally
 
 ```bash
-# requires Vite+ https://viteplus.dev/guide/global-cli
+# https://viteplus.dev
 git clone https://github.com/JermaSites/Jerma-Subtitle-Search.git
 cd Jerma-Subtitle-Search
-curl -o src/assets/Subtitles.json https://subtitlefiles.jerma.io/file/jerma-subtitles/Subtitles.json
 vp install
-vp run index:subtitles
+vp run sync:d1
+vp run dev:server --local
 vp dev
 ```
 
@@ -63,12 +67,12 @@ If you'd like to contribute have a look at [the contributing guide](/CONTRIBUTIN
 
 <p align='center'>
     <picture>
-        <img src='https://i.imgur.com/O8rbink.png' alt='jermaHeart Twitch Emote' width='56' height='56' />
+        <img src='src/assets/images/jermaHeart.avif' alt='jermaHeart Twitch Emote' width='56' height='56' />
     </picture>
 </p>
 
 <!--
-Notes to self:
+notes to self:
 
 AVIF conversion:
 - ffmpeg -i "x" -map 0 -map 0 -filter:0 "format=yuv420p" -filter:1 "format=yuva444p,alphaextract" -crf 21 "x.avif"
