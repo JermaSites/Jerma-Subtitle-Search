@@ -93,14 +93,14 @@ const weekdayBars = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Sa
 			</section>
 
 			<section>
-				<h2>Most time spent on</h2>
+				<h2>Longest series</h2>
 				<p>All parts of a series added together.</p>
 				<StatBars :items="seriesBars" />
 			</section>
 
 			<section>
-				<h2>Sweariest videos</h2>
-				<p>Swears per hour, for videos of at least half an hour.</p>
+				<h2>Most profanity</h2>
+				<p>Swears per hour, for videos longer than half an hour.</p>
 				<StatBars :items="swearBars" />
 			</section>
 
