@@ -2,12 +2,14 @@
 import searchSVG from '@/assets/images/search.svg?raw';
 import vectorSearchSVG from '@/assets/images/vector-search.svg?raw';
 import matchWholeWordsSVG from '@/assets/images/match-whole-words.svg?raw';
+import { useRouter } from 'vue-router';
 import { computed, ref, watch } from 'vue';
 import { normalizeQuery } from '@/utils/query.ts';
 import { useSettings } from '@/composables/useSettings.ts';
 import { useSearchQuery } from '@/composables/useSearchQuery.ts';
 import { useSearchFilters } from '@/composables/useSearchFilters.ts';
 
+const router = useRouter();
 const query = useSearchQuery();
 const { mode } = useSearchFilters();
 const { useWordBoundaries } = useSettings();
@@ -23,7 +25,11 @@ watch(query, (value) => {
 
 function onSubmit(): void {
 	input.value = normalizeQuery(input.value);
-	query.value = input.value;
+	if (input.value) {
+		query.value = input.value;
+	} else {
+		void router.push('/');
+	}
 }
 </script>
 
