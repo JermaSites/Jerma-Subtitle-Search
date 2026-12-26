@@ -1,0 +1,42 @@
+name = 'jerma-search'
+main = 'worker.ts'
+compatibility_date = '2026-12-20'
+account_id = '0a240ca802f40f082b038fefe780e8d8'
+preview_urls = false
+workers_dev = false
+
+[ai]
+binding = 'AI'
+remote = true
+
+[[d1_databases]]
+binding = 'DB'
+database_name = 'jerma-search'
+database_id = 'd54bd7ba-f74a-4b3b-890e-2b08a1439a58'
+
+[observability]
+logs = { enabled = true }
+
+[[ratelimits]]
+name = 'SEARCH_RATE_LIMIT'
+namespace_id = '985'
+simple = { limit = 120, period = 60 }
+
+[[ratelimits]]
+name = 'VECTOR_RATE_LIMIT'
+namespace_id = '986'
+simple = { limit = 20, period = 60 }
+
+[[routes]]
+pattern = 'search.bergbok.computer'
+custom_domain = true
+
+[[vectorize]]
+# 512 dimensions, cosine, with metadata indexes on `video` (string), `year` (number) and `stream` (boolean)
+binding = 'VECTORS'
+index_name = 'jerma'
+remote = true
+
+[version_metadata]
+# part of the cache key, so that deploying also clears the cache
+binding = 'VERSION'

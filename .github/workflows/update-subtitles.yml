@@ -42,8 +42,6 @@ jobs:
           message: 'docs: update statistics'
         continue-on-error: true
 
-      # TODO: index subtitles with Cloudflare AI Search
-
       - name: Setup Vite+
         uses: voidzero-dev/setup-vp@v1.22.0
         with:

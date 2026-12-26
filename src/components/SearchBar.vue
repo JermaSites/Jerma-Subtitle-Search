@@ -1,13 +1,18 @@
 <script setup lang="ts">
 import searchSVG from '@/assets/images/search.svg?raw';
+import vectorSearchSVG from '@/assets/images/vector-search.svg?raw';
 import matchWholeWordsSVG from '@/assets/images/match-whole-words.svg?raw';
-import { ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
+import { normalizeQuery } from '@/utils/query.ts';
 import { useSettings } from '@/composables/useSettings.ts';
 import { useSearchQuery } from '@/composables/useSearchQuery.ts';
-import { ILLEGAL_INPUTS, normalizeQuery } from '@/utils/query.ts';
+import { useSearchFilters } from '@/composables/useSearchFilters.ts';
 
 const query = useSearchQuery();
+const { mode } = useSearchFilters();
 const { useWordBoundaries } = useSettings();
+
+const isVectorSearch = computed(() => mode.value === 'vector');
 
 const input = ref(query.value);
 
@@ -15,12 +20,6 @@ const input = ref(query.value);
 watch(query, (value) => {
 	input.value = value;
 });
-
-function onInput(event: Event): void {
-	const element = event.target as HTMLInputElement;
-	element.value = element.value.replace(ILLEGAL_INPUTS, '');
-	input.value = element.value;
-}
 
 function onSubmit(): void {
 	input.value = normalizeQuery(input.value);
@@ -30,23 +29,33 @@ function onSubmit(): void {
 
 <template>
 	<form id="search-bar" @submit.prevent="onSubmit">
-		<input
-			autofocus
-			name="searchQuery"
-			placeholder="Enter search query"
-			:spellcheck="false"
-			title="Enter search query (Alt+L)"
-			type="text"
-			:value="input"
-			@input="onInput" />
-		<button
-			id="match-whole-words-toggle"
-			:class="{ active: useWordBoundaries }"
-			:title="`Match Whole Words: ${useWordBoundaries ? 'On' : 'Off'} (Alt+W)`"
-			type="button"
-			@click="useWordBoundaries = !useWordBoundaries">
-			<span class="icon" v-html="matchWholeWordsSVG" />
-		</button>
+		<div class="field">
+			<input
+				v-model="input"
+				autofocus
+				maxlength="200"
+				name="searchQuery"
+				:placeholder="isVectorSearch ? 'Describe what happens' : 'Enter search query'"
+				:spellcheck="false"
+				title="Enter search query (Alt+L)"
+				type="text" />
+			<button
+				id="match-whole-words-toggle"
+				:aria-pressed="useWordBoundaries"
+				:title="`${isVectorSearch ? 'Highlight' : 'Match'} Whole Words: ${useWordBoundaries ? 'On' : 'Off'} (Alt+W)`"
+				type="button"
+				@click="useWordBoundaries = !useWordBoundaries">
+				<span class="icon" v-html="matchWholeWordsSVG" />
+			</button>
+			<button
+				id="vector-search-toggle"
+				:aria-pressed="isVectorSearch"
+				:title="`Search by Description: ${isVectorSearch ? 'On' : 'Off'}`"
+				type="button"
+				@click="mode = isVectorSearch ? 'words' : 'vector'">
+				<span class="icon" v-html="vectorSearchSVG" />
+			</button>
+		</div>
 		<button id="search" title="Search" type="submit">
 			<span class="icon" v-html="searchSVG" />
 		</button>
@@ -63,11 +72,44 @@ form#search-bar {
 	position: relative;
 	width: 100%;
 
-	input {
+	.field {
+		align-items: center;
 		background-color: var(--input-background-color);
 		border-radius: 0.25rem 0 0 0.25rem;
-		border-right: none;
 		border: 1px solid var(--form-border-color);
+		display: flex;
+		flex: 1;
+		gap: 0.25rem;
+		min-width: 0;
+		padding-right: 0.35rem;
+
+		&:has(input:focus) {
+			box-shadow: inset 0 0 0 0.2rem var(--form-accent-color);
+		}
+
+		&:has(input:focus),
+		&:hover {
+			background-color: var(--input-hover-background-color);
+		}
+
+		button {
+			align-items: center;
+			background-color: transparent;
+			border-color: transparent;
+			border-radius: 0.25rem;
+			display: flex;
+			padding: 0.2rem 0.35rem;
+
+			&[aria-pressed='true'] {
+				background-color: var(--button-background-color);
+				border-color: var(--form-border-color);
+			}
+		}
+	}
+
+	input {
+		background: none;
+		border: none;
 		color: var(--input-text-color);
 		flex: 1;
 		font-family: inherit;
@@ -76,13 +118,7 @@ form#search-bar {
 		padding: 0.5rem;
 
 		&:focus {
-			box-shadow: inset 0 0 0 0.2rem var(--form-accent-color);
 			outline: none;
-		}
-
-		&:focus,
-		&:hover {
-			background-color: var(--input-hover-background-color);
 		}
 	}
 
@@ -97,20 +133,6 @@ form#search-bar {
 
 		.icon svg {
 			height: 1.4rem;
-		}
-	}
-
-	button#match-whole-words-toggle {
-		border-radius: 0.25rem;
-		height: 69%;
-		opacity: 0.5;
-		position: absolute;
-		right: 3.9rem;
-		top: 50%;
-		transform: translateY(-50%);
-
-		&.active {
-			opacity: 1;
 		}
 	}
 

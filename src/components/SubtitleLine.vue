@@ -2,16 +2,15 @@
 import editSVG from '@/assets/images/edit.svg?raw';
 import { computed } from 'vue';
 import { seekEmbed } from '@/utils/embed.ts';
-import { formatTimestamp, highlightLine, subtitleEditURL, timestampToSeconds, youtubeURL } from '@/utils/format.ts';
-import type { SubtitleLine } from 'jerma-subtitle-search-types';
+import { formatTimestamp, highlightLine, subtitleEditURL, youtubeURL } from '@/utils/format.ts';
+import type { TranscriptLine } from '@/types/search.d.ts';
 
 const { line, videoID, subtitleFilename } = defineProps<{
-	line: SubtitleLine;
+	line: TranscriptLine;
 	videoID: string;
 	subtitleFilename: string;
 }>();
 
-const second = computed(() => timestampToSeconds(line.timestamp));
 const segments = computed(() => highlightLine(line));
 
 function openEditor(): void {
@@ -23,12 +22,12 @@ function openEditor(): void {
 	<li class="line">
 		<a
 			class="seek"
-			:href="youtubeURL(videoID, second)"
+			:href="youtubeURL(videoID, line.time)"
 			rel="noopener"
 			target="_blank"
 			title="HH:MM:SS"
-			@click.exact.prevent="seekEmbed(videoID, second)"
-			>{{ formatTimestamp(line.timestamp) }}</a
+			@click.exact.prevent="seekEmbed(videoID, line.time)"
+			>{{ formatTimestamp(line.time) }}</a
 		>
 		<template v-for="(segment, index) in segments" :key="index">
 			<mark v-if="segment.highlighted">{{ segment.text }}</mark>

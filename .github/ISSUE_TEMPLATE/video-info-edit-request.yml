@@ -1,5 +1,5 @@
 name: Edit video info
-description: Request edits to Subtitles.json.
+description: Request edits to videos.json.
 title: 'Edit <thumbnail / stream title / stream date> of <video title>'
 labels:
   - video-info-edit

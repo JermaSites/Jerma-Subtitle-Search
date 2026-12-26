@@ -1,5 +1,7 @@
 import Search from '@/views/Search.vue';
+import { nextTick } from 'vue';
 import { normalizeQuery } from '@/utils/query.ts';
+import { navigation } from '@/utils/navigation.ts';
 import { createRouter, createWebHistory } from 'vue-router';
 import type { LocationQuery, RouteLocationRaw } from 'vue-router';
 
@@ -53,6 +55,18 @@ router.beforeEach((to) => {
 		return undefined;
 	}
 	return { ...to, query: { ...to.query, q: q || undefined }, replace: true };
+});
+
+// `useSearch` does this, the results have to be there first
+history.scrollRestoration = 'manual';
+router.options.history.listen(() => {
+	navigation.isTraversal = true;
+});
+router.afterEach(() => {
+	// after components have reacted to the change
+	void nextTick(() => {
+		navigation.isTraversal = false;
+	});
 });
 
 export default router;

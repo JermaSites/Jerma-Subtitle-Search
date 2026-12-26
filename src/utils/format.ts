@@ -1,4 +1,4 @@
-import type { SubtitleLine } from 'jerma-subtitle-search-types';
+import type { TranscriptLine } from '@/types/search.d.ts';
 
 export interface TextSegment {
 	text: string;
@@ -31,7 +31,7 @@ export function formatStreamTitle(title: string): TextSegment[] {
 }
 
 /** splits a subtitle line into plain and highlighted segments */
-export function highlightLine(line: SubtitleLine): TextSegment[] {
+export function highlightLine(line: TranscriptLine): TextSegment[] {
 	const segments: TextSegment[] = [];
 	let offset = 0;
 
@@ -50,23 +50,20 @@ export function highlightLine(line: SubtitleLine): TextSegment[] {
 	return segments;
 }
 
-/** converts an `MM:SS.xx` subtitle timestamp to whole seconds */
-export function timestampToSeconds(timestamp: string): number {
-	const [minutes = '', seconds = ''] = timestamp.split(':');
-	return Number.parseInt(minutes, 10) * 60 + Number.parseInt(seconds, 10);
-}
+/** e.g. `1 match` or `1,234 matches` */
+export const plural = (count: number, word: string): string =>
+	`${count.toLocaleString()} ${count === 1 ? word : `${word}${word.endsWith('h') ? 'es' : 's'}`}`;
 
 const pad = (num: number): string => num.toString().padStart(2, '0');
 
-/** converts an `MM:SS.xx` subtitle timestamp to `HH:MM:SS` */
-export function formatTimestamp(timestamp: string): string {
-	const [minutes = 0, seconds = 0] = timestamp.split(':').map(Number);
-	let totalSeconds = Math.floor(minutes * 60 + seconds);
-	const hours = Math.floor(totalSeconds / 3600);
-	totalSeconds %= 3600;
-	const mins = Math.floor(totalSeconds / 60);
-	const secs = totalSeconds % 60;
-	return `${pad(hours)}:${pad(mins)}:${pad(secs)}`;
+/** formats seconds as `HH:MM:SS` */
+export function formatTimestamp(seconds: number): string {
+	return [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60].map(pad).join(':');
+}
+
+/** formats seconds as `H:MM:SS`, or `M:SS` when shorter than an hour */
+export function formatDuration(seconds: number): string {
+	return formatTimestamp(seconds).replace(/^(?:00:)?0?/, '');
 }
 
 /** links to the subtitle file in GitHub's editor */

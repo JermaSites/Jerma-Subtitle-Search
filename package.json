@@ -12,15 +12,18 @@
 	"type": "module",
 	"scripts": {
 		"build": "vue-tsc --build && vp build",
+		"deploy:server": "wrangler deploy --config src/server/wrangler.toml",
 		"dev": "vp dev",
+		"dev:server": "wrangler dev --config src/server/wrangler.toml --port 3000",
 		"fmt": "vp fmt",
 		"fmt:check": "vp fmt --check",
-		"index:subtitles": "node src/scripts/index-subtitles.js",
 		"lint": "vp lint",
 		"lint:fix": "vp lint --fix",
-		"prepare": "vp config",
+		"prepare": "vp config && vp run typegen",
 		"preview": "vp preview",
-		"typecheck": "vue-tsc --build"
+		"sync:d1": "node src/scripts/sync-d1.ts",
+		"typecheck": "vue-tsc --build",
+		"typegen": "wrangler types src/types/wrangler.d.ts --config src/server/wrangler.toml"
 	},
 	"dependencies": {
 		"@vueuse/core": "^15.1.0",
@@ -28,7 +31,8 @@
 		"howler": "^2.2.4",
 		"lite-youtube-embed": "^0.4.0",
 		"vue": "^3.5.47",
-		"vue-router": "^5.6.1"
+		"vue-router": "^5.6.1",
+		"vue-virtual-scroller": "^3.0.5"
 	},
 	"devDependencies": {
 		"@bergbok/oxfmt-config": "^1.0.0",
@@ -38,15 +42,14 @@
 		"@vitejs/plugin-vue": "^6.1.1",
 		"@vue/tsconfig": "^0.9.1",
 		"eslint-plugin-perfectionist": "^5.14.0",
-		"jerma-subtitle-search-types": "^1.0.2",
-		"minisearch": "^7.2.0",
 		"sass": "^1.108.2",
 		"typescript": "^6.0.3",
 		"unplugin-fonts": "^2.1.0",
 		"vite": "catalog:",
 		"vite-plugin-vue-devtools": "^8.2.1",
 		"vite-plus": "catalog:",
-		"vue-tsc": "^3.4.1"
+		"vue-tsc": "^3.4.1",
+		"wrangler": "^4.176.0"
 	},
 	"devEngines": {
 		"packageManager": {

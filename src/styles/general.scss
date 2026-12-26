@@ -53,17 +53,23 @@ body {
 }
 
 .icon svg {
+	// some icons are filled, others are drawn with lines in the text color
+	color: var(--icon-color);
 	fill: var(--icon-color);
-	transition: fill 0.2s;
+	transition:
+		color 0.2s,
+		fill 0.2s;
 
 	&:hover {
+		color: var(--icon-hover-color);
 		fill: var(--icon-hover-color);
 	}
 }
 
 a {
 	color: var(--hyperlink-color);
-	text-decoration: wavy underline;
+	text-decoration: underline 1px;
+	text-underline-offset: 0.2em;
 }
 
 mark {

@@ -3,15 +3,13 @@ import closeSVG from '@/assets/images/close.svg?raw';
 import { useTemplateRef } from 'vue';
 import { playOver9000 } from '@/components/Secrets.vue';
 import {
-	defaultRenderAmount,
 	defaultWildcardMatchLengthLimit,
-	MAX_RENDER_AMOUNT,
 	MAX_WILDCARD_MATCH_LENGTH_LIMIT,
 	THEMES,
 	useSettings
 } from '@/composables/useSettings.ts';
 
-const { onePlayerLimit, renderAmount, theme, wildcardMatchLengthLimit } = useSettings();
+const { onePlayerLimit, theme, wildcardMatchLengthLimit } = useSettings();
 
 const dialog = useTemplateRef('dialog');
 
@@ -48,10 +46,6 @@ function readNumberInput(event: Event, fallback: number, min: number, max: numbe
 	return value;
 }
 
-function onRenderAmountChange(event: Event): void {
-	renderAmount.value = readNumberInput(event, defaultRenderAmount(), 25, MAX_RENDER_AMOUNT);
-}
-
 function onWildcardMatchLengthLimitChange(event: Event): void {
 	wildcardMatchLengthLimit.value = readNumberInput(
 		event,
@@ -73,18 +67,6 @@ function onWildcardMatchLengthLimitChange(event: Event): void {
 				<label for="one-player-limit">
 					<input id="one-player-limit" v-model="onePlayerLimit" type="checkbox" />One player limit<br />
 					<small class="setting-description">Pauses embeds so that only one plays at a time.</small>
-				</label>
-				<br />
-				<label for="render-amount">
-					<input
-						id="render-amount"
-						min="0"
-						step="25"
-						title=""
-						type="number"
-						:value="renderAmount"
-						@change="onRenderAmountChange" />{{ `Render ${renderAmount} results at once` }}<br />
-					<small class="setting-description">Max is 1500.</small>
 				</label>
 				<br />
 				<label for="wildcard-match-length-limit">
@@ -111,6 +93,7 @@ function onWildcardMatchLengthLimitChange(event: Event): void {
 					:key="choice"
 					class="circle"
 					:class="{ selected: choice === theme }"
+					:title="choice"
 					@click="theme = choice" />
 			</div>
 		</div>
@@ -172,7 +155,7 @@ function onWildcardMatchLengthLimitChange(event: Event): void {
 			&[type='checkbox'] {
 				height: 1.125rem;
 				margin-right: 0.5rem;
-				width: 3.125rem;
+				width: 1.125rem;
 			}
 
 			&[type='number'] {

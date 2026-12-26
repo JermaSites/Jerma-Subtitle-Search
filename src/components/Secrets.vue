@@ -20,7 +20,7 @@ import spynxHeart from '@/assets/images/spynxHeart.avif';
 import actualEntertainment from '@/assets/images/actualEntertainment.avif';
 import { seekEmbed } from '@/utils/embed.ts';
 import { useEventListener } from '@vueuse/core';
-import { onUnmounted, useTemplateRef } from 'vue';
+import { onBeforeUnmount, useTemplateRef } from 'vue';
 import { useSettings } from '@/composables/useSettings.ts';
 import { DEFAULT_FAVICON, DEFAULT_LOGO_LINK, useSecretState } from '@/composables/useSecretState.ts';
 
@@ -133,7 +133,7 @@ if (secret?.rickroll) {
 	});
 }
 
-onUnmounted(() => {
+onBeforeUnmount(() => {
 	sound?.unload();
 	document.documentElement.removeAttribute('secret-theme');
 	favicon.value = DEFAULT_FAVICON;
@@ -312,7 +312,7 @@ export function playOver9000(value: number): void {
 		}
 
 		#page-info,
-		#results > h1,
+		#results .heading,
 		#results > h2,
 		#header #left #logo img#erma985 {
 			display: none;

@@ -1,8 +1,12 @@
+import { shallowReactive } from 'vue';
 import { useSettings } from '@/composables/useSettings.ts';
 
 interface LiteYouTubeElement extends HTMLElement {
 	getYTPlayer: () => Promise<YT.Player>;
 }
+
+/** IDs of videos that have been started, their embeds have to stay in the page to keep playing */
+export const playedVideos = shallowReactive(new Set<string>());
 
 let latestPlayedVideoID = '';
 
@@ -20,6 +24,7 @@ function pauseOtherEmbeds(): void {
 export async function seekEmbed(videoID: string, second: number): Promise<void> {
 	const { onePlayerLimit } = useSettings();
 	latestPlayedVideoID = videoID;
+	playedVideos.add(videoID);
 	const embed = document.querySelector<LiteYouTubeElement>(`lite-youtube[videoid='${videoID}']`);
 
 	try {

@@ -1,5 +1,7 @@
 allowBuilds:
   '@parcel/watcher': false
+  esbuild: false
+  workerd: false
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
   vite-plus: 1.10.0

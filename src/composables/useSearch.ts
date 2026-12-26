@@ -1,120 +1,254 @@
+import { plural } from '@/utils/format.ts';
+import { navigation } from '@/utils/navigation.ts';
 import { useSettings } from '@/composables/useSettings.ts';
-import { computed, ref, shallowRef, toValue, watch } from 'vue';
+import { findMatches, parseQuery, toRegex } from '@/server/query.ts';
+import { computed, onScopeDispose, reactive, ref, shallowReactive, shallowRef, toValue, watch } from 'vue';
 import type { ComputedRef, MaybeRefOrGetter, Ref, ShallowRef } from 'vue';
-import type { SearchResult, ServerResponse } from 'jerma-subtitle-search-types';
+import type { ResultsView, SearchMode, SearchResponse, SearchResult } from '@/types/search.d.ts';
 
-const API_URL = location.hostname === 'localhost' ? 'http://localhost:3000' : 'https://jerma-search.paulekas.eu';
-const CONTEXT_LEVEL = 1;
+const API_URL = location.hostname === 'localhost' ? 'http://localhost:3000' : 'https://search.bergbok.computer';
 
-async function fetchResults(
-	query: string,
-	useWordBoundaries: boolean,
-	wildcardMatchLimit: number,
-	start: number,
-	limit: number,
-	signal: AbortSignal
-): Promise<ServerResponse> {
-	const params = new URLSearchParams({
-		q: query,
-		wordBoundaries: useWordBoundaries.toString(),
-		wildcardMatchLimit: wildcardMatchLimit.toString(),
-		contextLevel: CONTEXT_LEVEL.toString(),
-		start: start.toString(),
-		limit: limit.toString()
-	});
+const MAX_RECENT = 10;
 
-	const response = await fetch(`${API_URL}/search?${params}`, { signal });
-	const data = await response.json();
-
-	if (data.error || !response.ok) {
-		throw new Error(data.message || 'Search failed');
-	}
-
-	return data;
+interface SearchState extends SearchResponse {
+	/** IDs of results whose matches are all shown */
+	expanded: Set<string>;
+	/** measured heights of results by video ID, so that offscreen ones take up the right amount of space */
+	heights: Record<ResultsView, Map<string, number>>;
+	scroll: number;
 }
 
+const createState = (): SearchState =>
+	shallowReactive({
+		exact: true,
+		expanded: reactive(new Set<string>()),
+		heights: { cards: new Map(), list: new Map() },
+		next: 0,
+		results: [],
+		scroll: 0,
+		total: 0
+	});
+
+const recentSearches = new Map<string, SearchState>();
+
 interface UseSearchReturn {
+	/** false if the search itself is the problem, trying again would give the same error */
+	canRetry: Ref<boolean>;
 	errorMessage: Ref<string>;
-	/** IDs of results whose matches are all shown */
-	expanded: Ref<Set<string>>;
-	/** false while a new search is being retrieved */
-	finished: Ref<boolean>;
-	loadMore: () => void;
-	response: ShallowRef<ServerResponse | null>;
-	results: ShallowRef<SearchResult[]>;
+	hasMore: ComputedRef<boolean>;
+	/** identifies the search, including its filters */
+	key: ComputedRef<string>;
+	/** replaces a result whose matches were cut off with the full version */
+	loadAllMatches: (id: string) => Promise<void>;
+	loading: Ref<boolean>;
+	loadMore: () => Promise<void>;
+	/** where to scroll to once the results are there, after going back to a search */
+	restoredScroll: Ref<number | null>;
+	/** `search.results`, with matches marked */
+	results: ComputedRef<SearchResult[]>;
+	retry: () => Promise<void>;
+	search: ShallowRef<SearchState>;
 	/** e.g. "Found 12 matches across 3 videos" */
 	summary: ComputedRef<string>;
 }
 
-/** searches the subtitle API, restarting whenever the query or a setting that affects matching changes */
-export function useSearch(query: MaybeRefOrGetter<string>): UseSearchReturn {
-	const { renderAmount, useWordBoundaries, wildcardMatchLengthLimit } = useSettings();
+function describeError(error: unknown): string {
+	// `fetch` throws these when the server can't be reached at all
+	if (error instanceof TypeError) {
+		return "Couldn't reach the search server";
+	}
+	return error instanceof Error ? error.message : String(error);
+}
 
-	const results = shallowRef<SearchResult[]>([]);
-	const response = shallowRef<ServerResponse | null>(null);
+/** searches the subtitles, restarting whenever the query, filters or a setting that affects matching changes */
+export function useSearch(
+	query: MaybeRefOrGetter<string>,
+	filters: MaybeRefOrGetter<Record<string, string>>,
+	mode: MaybeRefOrGetter<SearchMode>
+): UseSearchReturn {
+	const { useWordBoundaries, wildcardMatchLengthLimit } = useSettings();
+
+	const search = shallowRef(createState());
 	const errorMessage = ref('');
-	const finished = ref(false);
-	const expanded = ref(new Set<string>());
+	const canRetry = ref(true);
+	const loading = ref(false);
+	const restoredScroll = ref<number | null>(null);
 
-	let controller: AbortController | null = null;
-	let nextStart = 0;
+	let controller = new AbortController();
+	let failed: (() => Promise<void>) | null = null;
+	/** the page that's being loaded while `loading` is true */
+	let pending = Promise.resolve();
 
-	async function search(append: boolean): Promise<void> {
-		controller?.abort();
-		controller = new AbortController();
+	const isVectorSearch = computed(() => toValue(mode) === 'vector');
+	const endpoint = computed(() => (isVectorSearch.value ? 'vector' : 'search'));
+	const params = computed(() => ({
+		q: toValue(query),
+		...toValue(filters),
+		...(!isVectorSearch.value && useWordBoundaries.value && { words: '1' }),
+		...(!isVectorSearch.value &&
+			toValue(query).includes('*') && { wildcard: wildcardMatchLengthLimit.value.toString() })
+	}));
+	const key = computed(() => `${endpoint.value}?${new URLSearchParams(params.value)}`);
+	const hasMore = computed(() => search.value.next !== null);
+
+	async function request(extra: Record<string, string>): Promise<SearchResponse> {
+		const response = await fetch(
+			`${API_URL}/${endpoint.value}?${new URLSearchParams({ ...params.value, ...extra })}`,
+			{
+				signal: controller.signal
+			}
+		);
+		const data = await response.json<SearchResponse & { message?: string }>().catch(() => null);
+		if (!data) {
+			throw new Error(`The search server had a problem (${response.status}), try again later`);
+		}
+		if (!response.ok) {
+			canRetry.value = response.status !== 400;
+			throw new Error(data.message ?? 'Search failed');
+		}
+		return data;
+	}
+
+	async function loadPage(): Promise<void> {
+		const current = search.value;
+		if (current.next === null) {
+			return;
+		}
+		const { signal } = controller;
+		loading.value = true;
+		errorMessage.value = '';
 
 		try {
-			const limit = renderAmount.value === 0 ? 10_000 : renderAmount.value;
-			const data = await fetchResults(
-				toValue(query),
-				useWordBoundaries.value,
-				wildcardMatchLengthLimit.value,
-				append ? nextStart : 0,
-				limit,
-				controller.signal
-			);
-
-			response.value = data;
-			results.value = append ? [...results.value, ...data.results] : data.results;
-			nextStart = Math.min(data.totalResults, data.start + data.limit);
-			finished.value = true;
-			errorMessage.value = '';
+			const data = await request({ offset: current.next.toString() });
+			Object.assign(current, data, { results: [...current.results, ...data.results] });
 		} catch (error) {
-			if ((error as DOMException).name !== 'AbortError') {
-				errorMessage.value = (error as Error).message;
-				finished.value = true;
+			if (!signal.aborted) {
+				errorMessage.value = describeError(error);
+				// eslint-disable-next-line no-use-before-define -- they need each other
+				failed = loadMore;
+			}
+		} finally {
+			// a newer search has its own loading state
+			if (!signal.aborted) {
+				loading.value = false;
 			}
 		}
 	}
 
-	/** fetches the next page, if there is one */
-	function loadMore(): void {
-		if (response.value && nextStart < response.value.totalResults) {
-			void search(true);
+	/** waits for the page that's already being loaded, if there is one */
+	async function loadMore(): Promise<void> {
+		if (!loading.value) {
+			pending = loadPage();
+		}
+		await pending;
+	}
+
+	async function loadAllMatches(id: string): Promise<void> {
+		const current = search.value;
+		const { signal } = controller;
+		errorMessage.value = '';
+		try {
+			const { results: full } = await request({ video: id });
+			current.results = current.results.map((result) => (result.id === id ? (full[0] ?? result) : result));
+		} catch (error) {
+			if (!signal.aborted) {
+				errorMessage.value = describeError(error);
+				failed = async (): Promise<void> => loadAllMatches(id);
+			}
+		}
+	}
+
+	/** the key `search` belongs to, `key` can already be for the next page when this one is left */
+	let searchKey = key.value;
+
+	/** has to be called before the page changes, to get the right scroll position */
+	function remember(previousKey: string): void {
+		if (search.value.results.length === 0) {
+			return;
+		}
+		search.value.scroll = window.scrollY;
+		// moves it to the end if it was already there
+		recentSearches.delete(previousKey);
+		recentSearches.set(previousKey, search.value);
+		if (recentSearches.size > MAX_RECENT) {
+			recentSearches.delete(recentSearches.keys().next().value!);
 		}
 	}
 
 	watch(
-		[(): string => toValue(query), useWordBoundaries, wildcardMatchLengthLimit],
-		() => {
-			nextStart = 0;
-			finished.value = false;
-			response.value = null;
-			results.value = [];
-			expanded.value.clear();
-			void search(false);
+		key,
+		(current, previous) => {
+			if (previous !== undefined) {
+				remember(previous);
+			}
+			controller.abort();
+			controller = new AbortController();
+			loading.value = false;
+			errorMessage.value = '';
+			canRetry.value = true;
+
+			searchKey = current;
+			const recent = recentSearches.get(current);
+			search.value = recent ?? createState();
+			restoredScroll.value = recent && navigation.isTraversal ? recent.scroll : null;
+			if (!recent) {
+				void loadMore();
+			}
 		},
 		{ immediate: true }
 	);
-
-	const summary = computed(() => {
-		const total = response.value?.totalResults ?? 0;
-		if (total === 0) {
-			return 'Found no matches';
-		}
-		const matchCount = results.value.reduce((count, result) => count + result.matches.length, 0);
-		return `Found ${matchCount} ${matchCount > 1 ? 'matches across' : 'match in'} ${total} ${total > 1 ? 'videos' : 'video'}`;
+	onScopeDispose(() => {
+		remember(searchKey);
+		controller.abort();
 	});
 
-	return { errorMessage, expanded, finished, loadMore, response, results, summary };
+	/** vector search doesn't look for the words themselves, so matches are only marked here */
+	const results = computed(() => {
+		const { results: plain } = search.value;
+		const phrases = parseQuery(toValue(query));
+		if (!isVectorSearch.value || phrases.length === 0) {
+			return plain;
+		}
+		const regex = toRegex(phrases, useWordBoundaries.value, wildcardMatchLengthLimit.value);
+		// oxlint-disable-next-line oxc/no-map-spread
+		return plain.map((result) => ({
+			...result,
+			lines: result.lines.map(
+				(line) => findMatches(`\n${line.time}\t${line.text}`, regex, Infinity).lines[0] ?? line
+			)
+		}));
+	});
+
+	const summary = computed(() => {
+		const { exact, results: found, total } = search.value;
+		const count = found.length;
+		if (hasMore.value) {
+			return `Found in ${exact ? '' : 'up to '}${plural(total, 'video')}, showing the first ${count}`;
+		}
+		const matches = found.reduce((sum, result) => sum + result.matchCount, 0);
+		if (isVectorSearch.value && count > 0) {
+			return `Closest ${plural(matches, 'segment')}, from ${plural(count, 'video')}`;
+		}
+		return count === 0 ? 'Found no matches' : `Found ${plural(matches, 'match')} across ${plural(count, 'video')}`;
+	});
+
+	async function retry(): Promise<void> {
+		errorMessage.value = '';
+		await failed?.();
+	}
+
+	return {
+		canRetry,
+		errorMessage,
+		hasMore,
+		key,
+		loadAllMatches,
+		loading,
+		loadMore,
+		restoredScroll,
+		results,
+		retry,
+		search,
+		summary
+	};
 }

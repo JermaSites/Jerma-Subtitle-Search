@@ -7,11 +7,14 @@ __pycache__/
 *.opus
 *.part
 *.webm
+.wrangler/
 /artifacts/
 /dist/
 /node_modules/
 /src/assets/processed/
+/src/assets/Subtitles.json
 /src/assets/SubtitleIndex.json.gzip
+/src/types/wrangler.d.ts
 /src/assets/Subtitles.json
 /src/downloader/output.srt
 cookies.*
