@@ -10,7 +10,8 @@ import { computed, defineAsyncComponent, nextTick, useTemplateRef, watch } from 
 
 const ResultCards = defineAsyncComponent(async () => import('@/components/ResultCards.vue'));
 
-const MAX_LOAD_ALL = 500;
+/** larger than usual, loading everything could reach the server's rate limit otherwise */
+const LOAD_ALL_PAGE_SIZE = 50;
 /** how far from the end of the results to start loading more, in pixels */
 const LOAD_MARGIN = 800;
 
@@ -83,7 +84,7 @@ async function loadAll(): Promise<void> {
 	const startedFor = key.value;
 	while (hasMore.value && startedFor === key.value) {
 		// eslint-disable-next-line no-await-in-loop -- every page starts where the previous one ended
-		await loadMore();
+		await loadMore(LOAD_ALL_PAGE_SIZE);
 		if (errorMessage.value) {
 			return;
 		}
@@ -108,8 +109,10 @@ async function loadAll(): Promise<void> {
 				:results="results"
 				:query="query" />
 			<template v-else>
-				<p v-if="hasMore && search.total <= MAX_LOAD_ALL">
-					<button id="load-all" @click="loadAll">{{ `Load all ${search.total} videos` }}</button>
+				<p v-if="hasMore">
+					<button id="load-all" @click="loadAll">
+						{{ `Load all ${search.total.toLocaleString()} videos` }}
+					</button>
 					to search through everything with Ctrl+F
 				</p>
 				<ResultText :key="key" :heights="search.heights.list" :results="results" @show-all="loadAllMatches" />

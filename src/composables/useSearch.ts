@@ -41,7 +41,8 @@ interface UseSearchReturn {
 	/** replaces a result whose matches were cut off with the full version */
 	loadAllMatches: (id: string) => Promise<void>;
 	loading: Ref<boolean>;
-	loadMore: () => Promise<void>;
+	/** @param limit - how many videos to load, the server decides by default */
+	loadMore: (limit?: number) => Promise<void>;
 	/** where to scroll to once the results are there, after going back to a search */
 	restoredScroll: Ref<number | null>;
 	/** `search.results`, with matches marked */
@@ -109,7 +110,7 @@ export function useSearch(
 		return data;
 	}
 
-	async function loadPage(): Promise<void> {
+	async function loadPage(limit?: number): Promise<void> {
 		const current = search.value;
 		if (current.next === null) {
 			return;
@@ -119,7 +120,10 @@ export function useSearch(
 		errorMessage.value = '';
 
 		try {
-			const data = await request({ offset: current.next.toString() });
+			const data = await request({
+				offset: current.next.toString(),
+				...(limit && { limit: limit.toString() })
+			});
 			Object.assign(current, data, { results: [...current.results, ...data.results] });
 		} catch (error) {
 			if (!signal.aborted) {
@@ -136,9 +140,9 @@ export function useSearch(
 	}
 
 	/** waits for the page that's already being loaded, if there is one */
-	async function loadMore(): Promise<void> {
+	async function loadMore(limit?: number): Promise<void> {
 		if (!loading.value) {
-			pending = loadPage();
+			pending = loadPage(limit);
 		}
 		await pending;
 	}

@@ -5,6 +5,7 @@ import { findMatches, parseQuery, toFTS, toRegex, wildcardWords } from './query.
 import type { SearchResult, SearchSort } from '@/types/search.d.ts';
 
 const PAGE_SIZE = 20;
+const MAX_PAGE_SIZE = 50;
 /** wildcard searches go through up to this many candidates to fill a page */
 const MAX_SCANNED = 100;
 /** per video, the rest can be requested with `video` */
@@ -76,6 +77,7 @@ function buildFilters(params: URLSearchParams, match: string): { conditions: str
  * - `wildcard`: how many characters a `*` can match
  * - `sort`, `kind`, `years` (e.g. `2007-2010,2012`), `title`: sorting and filtering
  * - `offset`: `next` from the previous page
+ * - `limit`: how many videos to return
  * - `video`: only search this video, without a limit on matches
  */
 export async function handleSearch(params: URLSearchParams): Promise<Response> {
@@ -87,6 +89,7 @@ export async function handleSearch(params: URLSearchParams): Promise<Response> {
 
 	const wholeWords = params.get('words') === '1';
 	const wildcardLimit = toInteger(params.get('wildcard'), 100, MAX_WILDCARD_LIMIT);
+	const pageSize = toInteger(params.get('limit'), PAGE_SIZE, MAX_PAGE_SIZE) || PAGE_SIZE;
 	const sort = params.get('sort') ?? 'relevance';
 	const video = params.get('video');
 	const exact = phrases.length === 1;
@@ -116,7 +119,7 @@ export async function handleSearch(params: URLSearchParams): Promise<Response> {
 		// eslint-disable-next-line no-await-in-loop -- depends on how many of the previous candidates matched
 		const [count, rows] = await env.DB.batch([
 			env.DB.prepare(`SELECT count(*) AS total ${matching}`).bind(...bindings),
-			page.bind(...bindings, PAGE_SIZE, offset)
+			page.bind(...bindings, pageSize, offset)
 		]);
 		[{ total }] = count!.results as [{ total: number }];
 
@@ -126,11 +129,11 @@ export async function handleSearch(params: URLSearchParams): Promise<Response> {
 			if (found.matchCount > 0) {
 				results.push({ ...row, ...found });
 			}
-			if (results.length === PAGE_SIZE) {
+			if (results.length === pageSize) {
 				break;
 			}
 		}
-	} while (results.length < PAGE_SIZE && offset < Math.min(total, lastOffset));
+	} while (results.length < pageSize && offset < Math.min(total, lastOffset));
 
 	return searchResponse({ results, total, exact, next: offset < total ? offset : null });
 }

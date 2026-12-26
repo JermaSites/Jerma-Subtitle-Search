@@ -26,6 +26,7 @@ onBeforeUnmount(() => {
 		<section
 			v-for="result in results"
 			:key="result.id"
+			v-memo="[result, mode]"
 			:style="heights.has(result.id) && { containIntrinsicHeight: `auto ${heights.get(result.id)}px` }">
 			<h3>
 				<a :href="youtubeURL(result.id, 0)" rel="noopener" target="_blank">{{ result.title }}</a>
