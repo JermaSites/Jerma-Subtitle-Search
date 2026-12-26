@@ -311,6 +311,7 @@ async function loadAll(): Promise<void> {
 				&.shortened .line {
 					-webkit-box-orient: vertical;
 					-webkit-line-clamp: 4;
+					line-clamp: 4;
 					display: -webkit-box;
 					// the next line would be visible in the padding
 					margin-bottom: 0.3rem;
