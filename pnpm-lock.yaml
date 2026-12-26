@@ -202,7 +202,7 @@ importers:
         version: 15.1.0(vue@3.5.47(typescript@6.0.3))
       '@vueuse/router':
         specifier: ^15.1.0
-        version: 15.1.0(vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
+        version: 15.1.0(vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
       howler:
         specifier: ^2.2.4
         version: 2.2.4
@@ -214,7 +214,7 @@ importers:
         version: 3.5.47(typescript@6.0.3)
       vue-router:
         specifier: ^5.7.6
-        version: 5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3))
+        version: 5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3))
       vue-virtual-scroller:
         specifier: ^3.0.5
         version: 3.0.5(vue@3.5.47(typescript@6.0.3))
@@ -233,7 +233,7 @@ importers:
         version: 0.3.0
       '@vitejs/plugin-vue':
         specifier: ^6.1.2
-        version: 6.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
+        version: 6.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
       '@vue/tsconfig':
         specifier: ^0.9.1
         version: 0.9.1(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
@@ -248,19 +248,19 @@ importers:
         version: 6.0.3
       unplugin-fonts:
         specifier: ^2.1.0
-        version: 2.1.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34)
+        version: 2.1.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34)
       vite:
         specifier: 'catalog:'
-        version: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+        version: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
       vite-plugin-vue-devtools:
         specifier: ^8.2.1
-        version: 8.2.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(supports-color@10.2.2)(vue@3.5.47(typescript@6.0.3))
+        version: 8.2.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(supports-color@10.2.2)(vue@3.5.47(typescript@6.0.3))
       vite-plus:
         specifier: 'catalog:'
-        version: 1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))
+        version: 1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))
       vue-tsc:
-        specifier: ^3.4.1
-        version: 3.4.1(typescript@6.0.3)
+        specifier: ^3.4.4
+        version: 3.4.4(typescript@6.0.3)
       wrangler:
         specifier: ^4.176.0
         version: 4.176.0(@types/node@26.6.11)(vitest@5.1.2)
@@ -1599,22 +1599,22 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@volar/language-core@2.4.33':
-    resolution: {integrity: sha512-L9ca3VBXO/2kmch+W9DZScEPbtRgHMG1bI+ok9an6bRrV3faaLZMO6pv+H65VHkO2DGWXeRMu+06kl6TYrm7DA==}
+  '@volar/language-core@2.4.35':
+    resolution: {integrity: sha512-mhwxnhBiDawIGKqb6jV2fuE51LdkzqKzfztXKhjpN8KmE1foHa7zi5yRGK/lpFXiXXKgIcUdKC/Jp8ze1g9qZw==}
 
-  '@volar/language-service@2.4.33':
-    resolution: {integrity: sha512-efPlcF4VtcrPtj7XhhnNSF0eXfdowo2Kw/vLMD9Hn71dQzaWi/hNsLQ9vChZyMV7dK74jnL2jU9vtD/vkDslBw==}
+  '@volar/language-service@2.4.35':
+    resolution: {integrity: sha512-1fX84XlyaS0FJIf38/Q8MLnaFk3Xcn2EYjwRJvTHpEtRsfY51zJRbmMLbcZARaY3ggsrkBeOJthuOvdylJspwQ==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  '@volar/source-map@2.4.33':
-    resolution: {integrity: sha512-wyixlrG2LrwZ3SdQSMn5MZV4++j5BjD7Q0gxaHW1I3XBjXfMN5Dvs7vQvaJJu5n6+xFi0ruGyZK5sprlcYzCsw==}
+  '@volar/source-map@2.4.35':
+    resolution: {integrity: sha512-nu5HHN/pgQQfYAi7pKanGHva9Tp/k/uKSsHF5iMM1Z2NZLd6jUrZvqbYqoph7EHn4Tp/IENDDB++gGicyPxXiA==}
 
-  '@volar/typescript@2.4.33':
-    resolution: {integrity: sha512-SIcmP2yg3JHT5E+D1CfXVbC1yZM0l+Hg+KJKPg11Otlh8rjVwZbB3jqCY38l9hA/HacFkdt/6txLGfnewC+dNw==}
+  '@volar/typescript@2.4.35':
+    resolution: {integrity: sha512-vwGTiK/ZEh72+VryIUj7MWJKFmktfsscRGJmLAT9OgymS3v5GSmsv8EkKwypRENed1KVY6VblhiQhSixm2sV1Q==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -1672,8 +1672,8 @@ packages:
   '@vue/devtools-shared@8.2.1':
     resolution: {integrity: sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==}
 
-  '@vue/language-core@3.4.1':
-    resolution: {integrity: sha512-xY85jN20QD7ixRF0vKxm2LsQrD6zNHkP9uQe056lA1hm8JS92prpABJkeBI7NVm28FqlKv+xtvq6zrTMKsVcqw==}
+  '@vue/language-core@3.4.4':
+    resolution: {integrity: sha512-FOsM2fR/K2twyC29ZfMvAf2ldW7w5N+GX7pL7n4oyi9bJDvMC7HKLSBUq8CdKUPtcBnqlS4jC9dD1MPa0oGB2Q==}
 
   '@vue/reactivity@3.5.47':
     resolution: {integrity: sha512-6iuspHOyn9yenqhwELQiOeBa+JX3bpLVadwg8cwNkslqcOJZHuSUsbF7EUw92nV4ifKjZzF78EQnLThHwOnfAA==}
@@ -2869,8 +2869,8 @@ packages:
       vite:
         optional: true
 
-  vue-tsc@3.4.1:
-    resolution: {integrity: sha512-0ACJCrew8n0/eEMGcLNlBii7rBfQ4DK8l0SnNtA7PC9M91rCkRw9daYBkakAShJwOMhJPxOa6dgKA+m6qtIzsQ==}
+  vue-tsc@3.4.4:
+    resolution: {integrity: sha512-30Igwsx8RSOw2/KgDFWRr4wOtcJUXukRzlB8VTLrdNqObCcsFpI/mFs7/0K08YB4L+qe7FugeRKzUEKJIMKojg==}
     hasBin: true
     peerDependencies:
       typescript: '>=5.0.0'
@@ -3246,7 +3246,7 @@ snapshots:
       dotenv: 16.3.1
       undici: 8.13.1
     optionalDependencies:
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -3855,35 +3855,35 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@vitejs/plugin-vue@6.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
       vue: 3.5.47(typescript@6.0.3)
 
-  '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vitest@5.1.2)':
+  '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vitest@5.1.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.14(@testing-library/dom@10.4.2)
-      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vitest@5.1.2)
+      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
     transitivePeerDependencies:
       - bufferutil
       - msw
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
       '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
       ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
@@ -3891,14 +3891,14 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))':
+  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
 
   '@vitest/pretty-format@5.1.2':
     dependencies:
@@ -3921,7 +3921,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
 
   '@vitest/utils@5.1.2':
     dependencies:
@@ -3929,7 +3929,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.1
 
-  '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))':
+  '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))':
     dependencies:
       '@oxc-project/runtime': 0.162.0
       '@oxc-project/types': 0.162.0
@@ -3947,14 +3947,14 @@ snapshots:
       '@voidzero-dev/vite-plus-linux-x64-musl': 1.10.0
       '@voidzero-dev/vite-plus-win32-arm64-msvc': 1.10.0
       '@voidzero-dev/vite-plus-win32-x64-msvc': 1.10.0
-      '@volar/typescript': 2.4.33(typescript@6.0.3)
-      '@vue/language-core': 3.4.1
+      '@volar/typescript': 2.4.35(typescript@6.0.3)
+      '@vue/language-core': 3.4.4
       esbuild: 0.28.2
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
       sass: 1.109.0
       typescript: 6.0.3
-      vue-tsc: 3.4.1(typescript@6.0.3)
+      vue-tsc: 3.4.4(typescript@6.0.3)
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
 
@@ -3982,25 +3982,25 @@ snapshots:
   '@voidzero-dev/vite-plus-win32-x64-msvc@1.10.0':
     optional: true
 
-  '@volar/language-core@2.4.33':
+  '@volar/language-core@2.4.35':
     dependencies:
-      '@volar/source-map': 2.4.33
+      '@volar/source-map': 2.4.35
 
-  '@volar/language-service@2.4.33(typescript@6.0.3)':
+  '@volar/language-service@2.4.35(typescript@6.0.3)':
     dependencies:
-      '@volar/language-core': 2.4.33
+      '@volar/language-core': 2.4.35
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
       typescript: 6.0.3
 
-  '@volar/source-map@2.4.33': {}
+  '@volar/source-map@2.4.35': {}
 
-  '@volar/typescript@2.4.33(typescript@6.0.3)':
+  '@volar/typescript@2.4.35(typescript@6.0.3)':
     dependencies:
-      '@volar/language-core': 2.4.33
-      '@volar/language-service': 2.4.33(typescript@6.0.3)
+      '@volar/language-core': 2.4.35
+      '@volar/language-service': 2.4.35(typescript@6.0.3)
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
     optionalDependencies:
@@ -4094,12 +4094,13 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
-  '@vue/language-core@3.4.1':
+  '@vue/language-core@3.4.4':
     dependencies:
-      '@volar/language-core': 2.4.33
+      '@volar/language-core': 2.4.35
       '@vue/compiler-dom': 3.5.47
       '@vue/shared': 3.5.47
       alien-signals: 3.2.1
+      entities: 7.0.1
       muggle-string: 0.4.1
       path-browserify: 1.0.1
       picomatch: 4.0.7
@@ -4142,11 +4143,11 @@ snapshots:
 
   '@vueuse/metadata@15.1.0': {}
 
-  '@vueuse/router@15.1.0(vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))':
+  '@vueuse/router@15.1.0(vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@vueuse/shared': 15.1.0(vue@3.5.47(typescript@6.0.3))
       vue: 3.5.47(typescript@6.0.3)
-      vue-router: 5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3))
+      vue-router: 5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3))
 
   '@vueuse/shared@15.1.0(vue@3.5.47(typescript@6.0.3))':
     dependencies:
@@ -4520,13 +4521,13 @@ snapshots:
 
   flatted@3.6.1: {}
 
-  fontaine@1.1.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34):
+  fontaine@1.1.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34):
     dependencies:
       '@capsizecss/unpack': 4.0.1
       css-tree: 3.2.1
       fontkitten: 1.0.3
       magic-string: 1.4.5
-      unplugin: 3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)
+      unplugin: 3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)
     optionalDependencies:
       postcss: 8.5.34
     transitivePeerDependencies:
@@ -4841,7 +4842,7 @@ snapshots:
       type-check: 0.4.0
       word-wrap: 1.2.5
 
-  oxfmt@0.82.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))):
+  oxfmt@0.82.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -4864,9 +4865,9 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.82.0
       '@oxfmt/binding-win32-ia32-msvc': 0.82.0
       '@oxfmt/binding-win32-x64-msvc': 0.82.0
-      vite-plus: 1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))
+      vite-plus: 1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))
 
-  oxlint@1.97.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))):
+  oxlint@1.97.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.97.0
       '@oxlint/binding-android-arm64': 1.97.0
@@ -4887,7 +4888,7 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.97.0
       '@oxlint/binding-win32-ia32-msvc': 1.97.0
       '@oxlint/binding-win32-x64-msvc': 1.97.0
-      vite-plus: 1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))
+      vite-plus: 1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))
 
   p-limit@3.1.0:
     dependencies:
@@ -5079,15 +5080,15 @@ snapshots:
     dependencies:
       pathe: 2.0.3
 
-  unplugin-fonts@2.1.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34):
+  unplugin-fonts@2.1.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34):
     dependencies:
       css-tree: 3.2.1
-      fontaine: 1.1.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34)
+      fontaine: 1.1.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)(postcss@8.5.34)
       magic-string: 1.4.5
       pathe: 2.0.3
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      unplugin: 3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -5105,7 +5106,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2):
+  unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -5113,7 +5114,7 @@ snapshots:
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       esbuild: 0.28.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
@@ -5125,17 +5126,17 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite-dev-rpc@2.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))):
+  vite-dev-rpc@2.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))):
     dependencies:
       birpc: 4.2.0
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
-      vite-hot-client: 2.2.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
+      vite-hot-client: 2.2.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
 
-  vite-hot-client@2.2.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))):
+  vite-hot-client@2.2.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))):
     dependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
 
-  vite-plugin-inspect@11.4.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))):
+  vite-plugin-inspect@11.4.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))):
     dependencies:
       ansis: 4.6.0
       error-stack-parser-es: 1.0.5
@@ -5145,24 +5146,24 @@ snapshots:
       perfect-debounce: 2.1.0
       sirv: 3.0.2
       unplugin-utils: 0.3.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
-      vite-dev-rpc: 2.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
+      vite-dev-rpc: 2.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
 
-  vite-plugin-vue-devtools@8.2.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(supports-color@10.2.2)(vue@3.5.47(typescript@6.0.3)):
+  vite-plugin-vue-devtools@8.2.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(supports-color@10.2.2)(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vue/devtools-core': 8.2.1(vue@3.5.47(typescript@6.0.3))
       '@vue/devtools-kit': 8.2.1
       '@vue/devtools-shared': 8.2.1
       sirv: 3.0.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
-      vite-plugin-inspect: 11.4.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
-      vite-plugin-vue-inspector: 6.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(supports-color@10.2.2)
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
+      vite-plugin-inspect: 11.4.1(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
+      vite-plugin-vue-inspector: 6.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(supports-color@10.2.2)
       vue: 3.5.47(typescript@6.0.3)
     transitivePeerDependencies:
       - '@nuxt/kit'
       - supports-color
 
-  vite-plugin-vue-inspector@6.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(supports-color@10.2.2):
+  vite-plugin-vue-inspector@6.0.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(supports-color@10.2.2):
     dependencies:
       '@babel/core': 7.29.21(supports-color@10.2.2)
       '@babel/plugin-proposal-decorators': 7.29.17(@babel/core@7.29.21(supports-color@10.2.2))(supports-color@10.2.2)
@@ -5173,27 +5174,27 @@ snapshots:
       '@vue/compiler-dom': 3.5.47
       kolorist: 1.8.0
       magic-string: 0.30.21
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
     transitivePeerDependencies:
       - supports-color
 
-  vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)):
+  vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)):
     dependencies:
       '@oxc-project/runtime': 0.162.0
       '@oxc-project/types': 0.162.0
       '@oxlint/plugins': 1.97.0
-      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vitest@5.1.2)
-      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
       '@vitest/pretty-format': 5.1.2
       '@vitest/snapshot': 5.1.2
       '@vitest/spy': 5.1.2
       '@vitest/utils': 5.1.2
-      oxfmt: 0.82.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
-      oxlint: 1.97.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      oxfmt: 0.82.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
+      oxlint: 1.97.0(vite-plus@1.10.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
       tsrs: 7.1.0-rc.1
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
+      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
     optionalDependencies:
       '@voidzero-dev/vite-plus-darwin-arm64': 1.10.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.10.0
@@ -5239,10 +5240,10 @@ snapshots:
       - vue-tsc
       - yaml
 
-  vitest@5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))):
+  vitest@5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -5253,11 +5254,11 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.0
       tinyglobby: 0.2.17
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.11
-      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(vitest@5.1.2)
       '@vitest/ui': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:
       - msw
@@ -5275,7 +5276,7 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)):
+  vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
@@ -5290,12 +5291,12 @@ snapshots:
       picomatch: 4.0.7
       scule: 1.3.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3)))(esbuild@0.28.2)
+      unplugin: 3.7.0(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(esbuild@0.28.2)
       unplugin-utils: 0.3.2
       vue: 3.5.47(typescript@6.0.3)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.47
-      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.4.1)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))'
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3))'
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -5307,10 +5308,10 @@ snapshots:
       - unloader
       - webpack
 
-  vue-tsc@3.4.1(typescript@6.0.3):
+  vue-tsc@3.4.4(typescript@6.0.3):
     dependencies:
-      '@volar/typescript': 2.4.33(typescript@6.0.3)
-      '@vue/language-core': 3.4.1
+      '@volar/typescript': 2.4.35(typescript@6.0.3)
+      '@vue/language-core': 3.4.4
       typescript: 6.0.3
 
   vue-virtual-scroller@3.0.5(vue@3.5.47(typescript@6.0.3)):
