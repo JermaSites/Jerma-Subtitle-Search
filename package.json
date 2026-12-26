@@ -42,7 +42,7 @@
 		"@vitejs/plugin-vue": "^6.1.1",
 		"@vue/tsconfig": "^0.9.1",
 		"eslint-plugin-perfectionist": "^5.14.0",
-		"sass": "^1.108.2",
+		"sass": "^1.109.0",
 		"typescript": "^6.0.3",
 		"unplugin-fonts": "^2.1.0",
 		"vite": "catalog:",
