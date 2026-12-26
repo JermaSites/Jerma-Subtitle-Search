@@ -28,18 +28,22 @@ function applyTitle(): void {
 				type="text"
 				@change="applyTitle" />
 			<YearFilter v-model="years" />
-			<select v-model="kind" aria-label="Type" name="kind">
-				<option value="">Any Type</option>
-				<option value="stream">Streams</option>
-				<option value="video">Videos</option>
-			</select>
-			<select v-model="sort" aria-label="Sort by" name="sort">
-				<option value="relevance">Most Relevant</option>
-				<option value="newest">Newest</option>
-				<option value="oldest">Oldest</option>
-				<option value="longest">Longest</option>
-				<option value="shortest">Shortest</option>
-			</select>
+			<div class="dropdown">
+				<select v-model="kind" aria-label="Type" name="kind">
+					<option value="">Any Type</option>
+					<option value="stream">Streams</option>
+					<option value="video">Videos</option>
+				</select>
+			</div>
+			<div class="dropdown">
+				<select v-model="sort" aria-label="Sort by" name="sort">
+					<option value="relevance">Most Relevant</option>
+					<option value="newest">Newest</option>
+					<option value="oldest">Oldest</option>
+					<option value="longest">Longest</option>
+					<option value="shortest">Shortest</option>
+				</select>
+			</div>
 		</div>
 		<div id="view-switch">
 			<button :class="{ selected: view === 'cards' }" title="Card View" type="button" @click="view = 'cards'">
@@ -77,6 +81,16 @@ function applyTitle(): void {
 		}
 	}
 
+	.dropdown {
+		color: var(--input-text-color);
+		min-width: 0;
+	}
+
+	select {
+		height: 100%;
+		width: 100%;
+	}
+
 	input,
 	select {
 		background-color: var(--input-background-color);
@@ -98,9 +112,53 @@ function applyTitle(): void {
 	}
 
 	@media screen and (max-width: 767px) {
+		input {
+			flex: 20 1000 3rem;
+		}
+
+		.dropdown,
+		#year-filter {
+			flex-grow: 1;
+		}
+
 		select {
 			font-size: 0.8125rem;
 			padding: 0.4rem 0.15rem;
+		}
+	}
+}
+
+// browsers draw their own arrows on dropdowns, which the year filter can't match
+#results #results-toolbar .filters {
+	select,
+	.current {
+		appearance: none;
+		padding-right: 1.4rem;
+
+		@media screen and (max-width: 767px) {
+			padding-left: 0.3rem;
+			padding-right: 1.1rem;
+		}
+	}
+
+	.dropdown,
+	.current {
+		position: relative;
+
+		&::after {
+			background-color: currentcolor;
+			content: '';
+			height: 0.5rem;
+			mask: url('@/assets/images/chevron-down.svg') center / contain no-repeat;
+			pointer-events: none;
+			position: absolute;
+			right: 0.4rem;
+			top: calc(50% - 0.25rem);
+			width: 0.75rem;
+
+			@media screen and (max-width: 767px) {
+				right: 0.25rem;
+			}
 		}
 	}
 }

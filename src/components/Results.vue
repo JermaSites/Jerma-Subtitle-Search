@@ -361,7 +361,10 @@ async function loadAll(): Promise<void> {
 				width: 100%;
 
 				.icon svg {
+					box-sizing: border-box;
+					height: 1.6rem;
 					margin-left: 0.5rem;
+					padding: 0.3rem;
 					width: 1.6rem;
 				}
 			}

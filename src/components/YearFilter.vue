@@ -80,13 +80,9 @@ onKeyStroke('Escape', close);
 			color: var(--input-text-color);
 		}
 
-		&::after {
-			content: ' ⌄';
-			line-height: 0;
-		}
-
 		@media screen and (max-width: 767px) {
 			font-size: 0.8125rem;
+			width: 100%;
 			padding: 0.4rem 0.3rem;
 		}
 	}
