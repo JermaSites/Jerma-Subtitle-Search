@@ -16,3 +16,9 @@ declare module 'virtual:word-counts' {
 	const wordCounts: string;
 	export default wordCounts;
 }
+
+/** the years that have videos */
+declare module 'virtual:video-years' {
+	const videoYears: number[];
+	export default videoYears;
+}

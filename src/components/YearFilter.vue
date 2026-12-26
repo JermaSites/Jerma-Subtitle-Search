@@ -1,20 +1,16 @@
 <script setup lang="ts">
+import videoYears from 'virtual:video-years';
 import { computed, ref, useTemplateRef } from 'vue';
+import { formatYears, parseYears } from '@/utils/years.ts';
 import { onClickOutside, onKeyStroke } from '@vueuse/core';
-import { allYears, formatYears, parseYears } from '@/utils/years.ts';
-
-const YEARS = allYears();
 
 /** e.g. `2007-2010,2012`, empty for any year */
 const model = defineModel<string>({ required: true });
 
 const open = ref(false);
-const selected = computed(() => new Set(parseYears(model.value)));
+const selected = computed(() => new Set(parseYears(model.value).filter((year) => videoYears.includes(year))));
 const label = computed(
-	() =>
-		formatYears([...selected.value])
-			.replaceAll('-', '–')
-			.replaceAll(',', ', ') || 'Any Year'
+	() => formatYears(parseYears(model.value)).replaceAll('-', '–').replaceAll(',', ', ') || 'Any Year'
 );
 
 let lastClicked: number | null = null;
@@ -23,7 +19,7 @@ function toggle(year: number, event: MouseEvent): void {
 	const years = new Set(selected.value);
 	if (event.shiftKey && lastClicked !== null) {
 		const [first, last] = [Math.min(lastClicked, year), Math.max(lastClicked, year)];
-		for (const current of parseYears(`${first}-${last}`)) {
+		for (const current of videoYears.filter((other) => other >= first && other <= last)) {
 			years.add(current);
 		}
 	} else if (!years.delete(year)) {
@@ -47,7 +43,7 @@ onKeyStroke('Escape', close);
 		</button>
 		<div v-if="open" class="years">
 			<button
-				v-for="year in YEARS"
+				v-for="year in videoYears"
 				:key="year"
 				:aria-pressed="selected.has(year)"
 				type="button"
@@ -60,13 +56,21 @@ onKeyStroke('Escape', close);
 
 <style lang="scss">
 #results #year-filter {
+	max-width: 11rem;
+	min-width: 0;
+
+	@media screen and (max-width: 767px) {
+		max-width: 5.5rem;
+	}
+
 	// on small screens it's positioned in the toolbar instead, to fit
 	@media screen and (min-width: 768px) {
 		position: relative;
 	}
 
 	.current {
-		max-width: 11rem;
+		height: 100%;
+		max-width: 100%;
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -77,7 +81,13 @@ onKeyStroke('Escape', close);
 		}
 
 		&::after {
-			content: ' ▾';
+			content: ' ⌄';
+			line-height: 0;
+		}
+
+		@media screen and (max-width: 767px) {
+			font-size: 0.8125rem;
+			padding: 0.4rem 0.3rem;
 		}
 	}
 

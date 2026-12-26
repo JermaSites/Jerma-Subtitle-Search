@@ -100,10 +100,6 @@ async function loadAll(): Promise<void> {
 		<ProgressSpinner v-if="loading && results.length === 0" :phase="`Searching for ${quotedQuery}`" />
 		<template v-else-if="results.length > 0 || isEmpty">
 			<h2>{{ summary }}</h2>
-			<p v-if="isEmpty && active" id="filtered-out">
-				Nothing matches with the current filters.
-				<button @click="reset">Reset filters</button>
-			</p>
 			<ResultCards
 				v-if="view === 'cards'"
 				:key="key"
@@ -124,8 +120,12 @@ async function loadAll(): Promise<void> {
 			<button @click="retry">Try again</button>
 		</p>
 		<p v-else-if="loading && results.length > 0" class="load-more">Loading more...</p>
-		<div v-if="(isEmpty && !active) || !canRetry" id="page-info">
-			<section>
+		<div v-if="isEmpty || !canRetry" id="page-info">
+			<section v-if="isEmpty && active">
+				<h2>Nothing matches with the current filters</h2>
+				<p><button @click="reset">Reset filters</button></p>
+			</section>
+			<section v-else>
 				<h2>{{ errorMessage || "Not finding what you're looking for?" }}</h2>
 				<p v-if="mode === 'words'">
 					Don't remember the exact words?
@@ -180,6 +180,10 @@ async function loadAll(): Promise<void> {
 			min-width: 0;
 			overflow: hidden;
 			text-overflow: ellipsis;
+
+			@media screen and (max-width: 767px) {
+				flex: 1;
+			}
 		}
 	}
 
@@ -195,7 +199,6 @@ async function loadAll(): Promise<void> {
 	#results-toolbar button,
 	.load-more button,
 	#page-info button,
-	#filtered-out button,
 	#load-all {
 		background-color: var(--button-background-color);
 		border-radius: 0.25rem;

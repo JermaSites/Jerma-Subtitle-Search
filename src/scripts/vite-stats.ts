@@ -7,6 +7,7 @@ import type { RankedVideo, Stats, StatsVideo } from '@/types/stats.d.ts';
 const ASSETS = path.resolve(import.meta.dirname, '../assets');
 const STATS_MODULE = 'virtual:stats';
 const WORDS_MODULE = 'virtual:word-counts';
+const YEARS_MODULE = 'virtual:video-years';
 
 /** there are only 4 videos before this */
 const FIRST_YEAR = 2011;
@@ -47,6 +48,8 @@ interface Video {
 	stream_date: string | null;
 }
 
+const readVideos = (): Video[] => JSON.parse(fs.readFileSync(path.join(ASSETS, 'videos.json'), 'utf8')) as Video[];
+
 /** the number of days with a stream, starting with Monday */
 function countWeekdays(videos: Video[]): number[] {
 	const counts = [0, 0, 0, 0, 0, 0, 0];
@@ -67,6 +70,10 @@ function toStatsVideos(videos: Video[]): StatsVideo[] {
 		isStream: (stream_title ?? stream_date) !== null
 	}));
 }
+
+/** the years that have videos */
+const findYears = (): number[] =>
+	[...new Set(toStatsVideos(readVideos()).map(({ date }) => Number.parseInt(date, 10)))].toSorted((a, b) => a - b);
 
 function countSeries(videos: StatsVideo[]): Stats['series'] {
 	const series = new Map<string, { duration: number; videos: number }>();
@@ -108,7 +115,7 @@ function findYearWords(words: Map<string, WordCount>, totals: number[], year: nu
 }
 
 function createStats(): { stats: Stats; wordCounts: string } {
-	const rawVideos = JSON.parse(fs.readFileSync(path.join(ASSETS, 'videos.json'), 'utf8')) as Video[];
+	const rawVideos = readVideos();
 	const videos = toStatsVideos(rawVideos);
 	const files = new Map(
 		fs.readdirSync(path.join(ASSETS, 'subtitles')).map((name) => [name.slice(-19, -8), name] as const)
@@ -185,14 +192,17 @@ function createStats(): { stats: Stats; wordCounts: string } {
 	};
 }
 
-/** makes statistics about the videos and subtitles available to the homepage */
+/** makes statistics about the videos and subtitles available to the site */
 export function stats(): Plugin {
 	let created: ReturnType<typeof createStats> | null = null;
 
 	return {
 		name: 'stats',
-		resolveId: (id) => (id === STATS_MODULE || id === WORDS_MODULE ? `\0${id}` : undefined),
+		resolveId: (id) => ([STATS_MODULE, WORDS_MODULE, YEARS_MODULE].includes(id) ? `\0${id}` : undefined),
 		load(id): string | undefined {
+			if (id === `\0${YEARS_MODULE}`) {
+				return `export default ${JSON.stringify(findYears())}`;
+			}
 			if (id !== `\0${STATS_MODULE}` && id !== `\0${WORDS_MODULE}`) {
 				return undefined;
 			}

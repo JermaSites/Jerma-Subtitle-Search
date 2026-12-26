@@ -19,26 +19,28 @@ function applyTitle(): void {
 <template>
 	<div id="results-toolbar">
 		<button v-if="active" id="reset-filters" type="button" @click="reset">Reset</button>
-		<input
-			v-model="titleInput"
-			aria-label="Video title"
-			name="title"
-			placeholder="Video title"
-			type="text"
-			@change="applyTitle" />
-		<YearFilter v-model="years" />
-		<select v-model="kind" aria-label="Type" name="kind">
-			<option value="">Any Type</option>
-			<option value="stream">Streams</option>
-			<option value="video">Videos</option>
-		</select>
-		<select v-model="sort" aria-label="Sort by" name="sort">
-			<option value="relevance">Most Relevant</option>
-			<option value="newest">Newest</option>
-			<option value="oldest">Oldest</option>
-			<option value="longest">Longest</option>
-			<option value="shortest">Shortest</option>
-		</select>
+		<div class="filters">
+			<input
+				v-model="titleInput"
+				aria-label="Video title"
+				name="title"
+				placeholder="Title"
+				type="text"
+				@change="applyTitle" />
+			<YearFilter v-model="years" />
+			<select v-model="kind" aria-label="Type" name="kind">
+				<option value="">Any Type</option>
+				<option value="stream">Streams</option>
+				<option value="video">Videos</option>
+			</select>
+			<select v-model="sort" aria-label="Sort by" name="sort">
+				<option value="relevance">Most Relevant</option>
+				<option value="newest">Newest</option>
+				<option value="oldest">Oldest</option>
+				<option value="longest">Longest</option>
+				<option value="shortest">Shortest</option>
+			</select>
+		</div>
 		<div id="view-switch">
 			<button :class="{ selected: view === 'cards' }" title="Card View" type="button" @click="view = 'cards'">
 				<span class="icon" v-html="gridSVG" />
@@ -52,15 +54,27 @@ function applyTitle(): void {
 
 <style lang="scss">
 #results-toolbar {
-	align-items: center;
 	display: flex;
-	flex-wrap: wrap;
 	gap: 0.5rem;
-	position: relative;
+	margin-left: auto;
+	min-width: 0;
 
-	@media screen and (min-width: 768px) {
-		justify-content: flex-end;
-		margin-left: auto;
+	.filters {
+		display: flex;
+		gap: 0.5rem;
+		min-width: 0;
+		position: relative;
+	}
+
+	// the filters get their own row, everything else goes next to the heading
+	@media screen and (max-width: 767px) {
+		display: contents;
+
+		.filters {
+			gap: 0.3rem;
+			order: 1;
+			width: 100%;
+		}
 	}
 
 	input,
@@ -71,19 +85,31 @@ function applyTitle(): void {
 		color: var(--input-text-color);
 		font-family: inherit;
 		font-size: 1rem;
+		min-width: 0;
 		padding: 0.4rem;
+		text-overflow: ellipsis;
 	}
 
 	input {
+		flex: 1 1000 8rem;
+		box-sizing: border-box;
+		min-width: 3rem;
 		width: 8rem;
+	}
+
+	@media screen and (max-width: 767px) {
+		select {
+			font-size: 0.8125rem;
+			padding: 0.4rem 0.15rem;
+		}
 	}
 }
 
-// more specific than the style other buttons in the results have
 #results #results-toolbar #view-switch {
 	border-radius: 0.25rem;
 	border: 1px solid var(--form-border-color);
 	display: flex;
+	flex: none;
 	overflow: hidden;
 
 	button {
