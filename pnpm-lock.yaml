@@ -203,6 +203,9 @@ importers:
       '@vueuse/router':
         specifier: ^15.1.0
         version: 15.1.0(vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
+      chart.js:
+        specifier: ^4.6.4
+        version: 4.6.4
       howler:
         specifier: ^2.2.4
         version: 2.2.4
@@ -212,6 +215,9 @@ importers:
       vue:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3)
+      vue-chartjs:
+        specifier: ^5.3.7
+        version: 5.3.7(chart.js@4.6.4)(vue@3.5.47(typescript@6.0.3))
       vue-router:
         specifier: ^5.7.6
         version: 5.7.6(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3))
@@ -240,6 +246,9 @@ importers:
       eslint-plugin-perfectionist:
         specifier: ^5.14.0
         version: 5.14.0(eslint@10.16.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      obscenity:
+        specifier: ^0.4.6
+        version: 0.4.6
       sass:
         specifier: ^1.109.0
         version: 1.109.0
@@ -925,6 +934,9 @@ packages:
 
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
+
+  '@kurkle/color@0.6.6':
+    resolution: {integrity: sha512-Bd1NjGyoe27ExXRIBu13YymFP6k/wFxpUkX97Z3RlofLFV43nECB2G8vETZzcZzz2Ct2oRzwYElX65lxyi5UNg==}
 
   '@oxc-project/runtime@0.163.0':
     resolution: {integrity: sha512-g96nmZOYk0xnAgk7qApw880sAFKUqWn5ImOK7yBg/26LLBse9Eh1n3O9c/QZMzcRHCYJsyTDYrouFyejzBnmmA==}
@@ -1858,6 +1870,10 @@ packages:
     resolution: {integrity: sha512-dLitG79d+GV1Nb/VYcCDFivJeK1hiukt9QjRNVOsUtTy1rR1YJsmpGGTZ3qJos+uw7WmWF4wUwBd9jxjocFC2w==}
     engines: {node: ^12.17.0 || ^14.13 || >=16.0.0}
 
+  chart.js@4.6.4:
+    resolution: {integrity: sha512-gY/VvLgTTN1lLn3CPDjkaNp3SGj8rYbE0mQy3DAGJO4Gi8wyRz3045j8srUntjZpJCwErHBJ/bww1X9OGnZdAQ==}
+    engines: {pnpm: '>=12'}
+
   chokidar@5.0.0:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
@@ -2436,6 +2452,10 @@ packages:
   nostics@1.4.0:
     resolution: {integrity: sha512-WjXHOuNuzY3MPKOoCT2zL1Sa3cS2mOUe4o8F94JvBOH2cGfyNItbQmCb2pNHIxoodd5O+vtmmHq7PoSZVGgCHA==}
 
+  obscenity@0.4.6:
+    resolution: {integrity: sha512-pHk7kNN7j3L3zGhhGnwxjvXIGsPpLrcZl2r58fqWh/V/rH6b/dafscj2sMmAY+A/9/wPsocLmimgGk2DKeKsFQ==}
+    engines: {node: '>=18.0.0'}
+
   obug@2.2.1:
     resolution: {integrity: sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q==}
     engines: {node: '>=12.20.0'}
@@ -2854,6 +2874,12 @@ packages:
 
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
+
+  vue-chartjs@5.3.7:
+    resolution: {integrity: sha512-WzE556j2uKfJVlCDwfQIgTfrC9MDRCC+tlmY+VNA1nNIt0quomxJUBpVd0raT4e/ti9AfZH4u6VtSC76OKLUHg==}
+    peerDependencies:
+      chart.js: ^4.1.1
+      vue: ^3.0.0-0 || ^2.7.0
 
   vue-router@5.7.6:
     resolution: {integrity: sha512-bOdyiLOAwf+f5Kzr65M3Ab72mNpLc1mSrS0G+Bq0isu0wxK8D4aYVQLW/jac1s5NRn0+nEYwqEH66PTEWxpu2g==}
@@ -3524,6 +3550,8 @@ snapshots:
       keyv: 5.6.0
 
   '@keyv/serialize@1.1.1': {}
+
+  '@kurkle/color@0.6.6': {}
 
   '@oxc-project/runtime@0.163.0': {}
 
@@ -4271,6 +4299,10 @@ snapshots:
 
   chalk@5.3.0: {}
 
+  chart.js@4.6.4:
+    dependencies:
+      '@kurkle/color': 0.6.6
+
   chokidar@5.0.0:
     dependencies:
       readdirp: 5.1.1
@@ -4821,6 +4853,8 @@ snapshots:
 
   nostics@1.4.0: {}
 
+  obscenity@0.4.6: {}
+
   obug@2.2.1: {}
 
   obug@3.0.0: {}
@@ -5284,6 +5318,11 @@ snapshots:
   vscode-languageserver-types@3.18.6: {}
 
   vscode-uri@3.2.0: {}
+
+  vue-chartjs@5.3.7(chart.js@4.6.4)(vue@3.5.47(typescript@6.0.3)):
+    dependencies:
+      chart.js: 4.6.4
+      vue: 3.5.47(typescript@6.0.3)
 
   vue-router@5.7.6(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.11)(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(esbuild@0.28.2)(sass@1.109.0)(typescript@6.0.3)(vue-tsc@3.4.4(typescript@6.0.3)))(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(vue@3.5.47(typescript@6.0.3)):
     dependencies:

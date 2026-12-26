@@ -5,7 +5,6 @@ import argparse
 import subprocess
 import webbrowser
 from pathlib import Path
-from update_stats import parse_duration
 from argparse import ArgumentDefaultsHelpFormatter
 from subtitle_utils import parse_subtitle_filename, read_srt
 
@@ -19,6 +18,23 @@ class Hallucination:
 
 	def __str__(self):
 		return f'{self.reason}: {self.filename} at second {self.second}'
+
+def parse_duration(duration_str: str) -> int:
+	"""Parse a duration string from 'HH:MM:SS', 'MM:SS', or 'SS' formats into total seconds."""
+	parts = duration_str.split(':')
+	parts = [int(part) for part in parts]
+
+	if len(parts) == 3:
+		hours, minutes, seconds = parts
+	elif len(parts) == 2:
+		hours = 0
+		minutes, seconds = parts
+	elif len(parts) == 1:
+		hours, minutes, seconds = 0, 0, parts[0]
+	else:
+		return 0
+
+	return hours * 3600 + minutes * 60 + seconds
 
 def detect_hallucinations(directory: str, json_path: str, ignored_log: str):
 	hallucinations = []

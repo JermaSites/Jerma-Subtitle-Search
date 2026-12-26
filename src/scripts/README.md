@@ -75,18 +75,3 @@ options:
   --media-player-path MEDIA_PLAYER_PATH
                         Path to media player executable. Needs to support passing file:/// URLs and --start-time argument. (default: vlc)
 ```
-
-### update_stats.py
-
-```
-usage: update_stats.py [-h] [--readme-path README_PATH] [--json-path JSON_PATH] [--subs-path SUBS_PATH]
-
-options:
-  -h, --help            show this help message and exit
-  --readme-path README_PATH
-                        Path to README. (default: ../../README.md)
-  --json-path JSON_PATH
-                        Path to videos.json (default: ../assets/videos.json)
-  --subs-path SUBS_PATH
-                        Path to subtitle files. (default: ../assets/subtitles)
-```

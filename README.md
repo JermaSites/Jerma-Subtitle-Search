@@ -1,15 +1,5 @@
 ### Subtitles
 
-<!-- Statistics -->
-
-```
-Video Count    : 2722
-Word Count     : 32,234,370
-Duration       : 6798:58:13
-Oldest Video   : 2005-07-16
-Latest Video   : 2026-11-26
-```
-
 Subtitles are obtained using [a Python script](/src/scripts/get_subtitles/get_subtitles.py).
 Audio gets downloaded with [yt-dlp](https://github.com/yt-dlp/yt-dlp), which gets transcribed using [WhisperX](https://github.com/m-bain/whisperX) (large-v3) into [SRT](https://en.wikipedia.org/wiki/SubRip) subtitles.
 Subtitle files are named `<video title> [<YouTube ID>].en.srt` (with `/` replaced by `⧸`), and info about each video is stored in [videos.json](/src/assets/videos.json).

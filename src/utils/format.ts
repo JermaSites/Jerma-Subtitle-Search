@@ -74,3 +74,7 @@ export function subtitleEditURL(subtitleFilename: string): string {
 export function youtubeURL(videoID: string, second: number): string {
 	return `https://www.youtube.com/watch?v=${videoID}&t=${second}s`;
 }
+
+export function youtubeSearchURL(query: string): string {
+	return `https://www.youtube.com/results?${new URLSearchParams({ search_query: query }).toString()}`;
+}

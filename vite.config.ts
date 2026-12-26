@@ -3,6 +3,7 @@ import unfonts from 'unplugin-fonts/vite';
 import oxfmtConfig from '@bergbok/oxfmt-config';
 import vueDevTools from 'vite-plugin-vue-devtools';
 import { fileURLToPath, URL } from 'url';
+import { stats } from './src/scripts/vite-stats.ts';
 import { defineConfig, lazyPlugins } from 'vite-plus';
 import { thumbnails } from './src/scripts/vite-thumbnails.ts';
 
@@ -109,6 +110,7 @@ export default defineConfig({
 		}
 	},
 	plugins: lazyPlugins(() => [
+		stats(),
 		thumbnails(),
 		unfonts({
 			custom: {

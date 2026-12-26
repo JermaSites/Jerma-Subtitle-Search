@@ -24,24 +24,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.2
-        with:
-          version: latest
-          python-version: 3.13
-
-      - name: Run update_stats.py
-        run: |
-          cd src/scripts
-          python update_stats.py
-          git add ../../README.md
-
-      - name: Commit
-        uses: qoomon/actions--create-commit@v1.2.5
-        with:
-          message: 'docs: update statistics'
-        continue-on-error: true
-
       - name: Setup Vite+
         uses: voidzero-dev/setup-vp@v1.23.1
         with:

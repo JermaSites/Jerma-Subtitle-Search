@@ -28,9 +28,11 @@
 	"dependencies": {
 		"@vueuse/core": "^15.1.0",
 		"@vueuse/router": "^15.1.0",
+		"chart.js": "^4.6.4",
 		"howler": "^2.2.4",
 		"lite-youtube-embed": "^0.4.0",
 		"vue": "^3.5.47",
+		"vue-chartjs": "^5.3.7",
 		"vue-router": "^5.7.6",
 		"vue-virtual-scroller": "^3.0.5"
 	},
@@ -42,6 +44,7 @@
 		"@vitejs/plugin-vue": "^6.1.2",
 		"@vue/tsconfig": "^0.9.1",
 		"eslint-plugin-perfectionist": "^5.14.0",
+		"obscenity": "^0.4.6",
 		"sass": "^1.109.0",
 		"typescript": "^6.0.3",
 		"unplugin-fonts": "^2.1.0",
