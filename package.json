@@ -39,7 +39,7 @@
 		"@types/howler": "^2.2.13",
 		"@types/node": "^26.6.11",
 		"@types/youtube": "^0.3.0",
-		"@vitejs/plugin-vue": "^6.1.1",
+		"@vitejs/plugin-vue": "^6.1.2",
 		"@vue/tsconfig": "^0.9.1",
 		"eslint-plugin-perfectionist": "^5.14.0",
 		"sass": "^1.109.0",
