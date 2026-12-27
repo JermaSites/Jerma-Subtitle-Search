@@ -41,11 +41,12 @@ class HelpFormatter(argparse.ArgumentDefaultsHelpFormatter):
 
 def fetch(args: argparse.Namespace) -> bool:
     from jerma_subtitles.fetch import Fetcher, fetch_all, print_plan, select_new
-    from jerma_subtitles.youtube import list_videos
+    from jerma_subtitles.youtube import list_videos, add_missing_durations
     from jerma_subtitles.replacements import refine_pending
     from jerma_subtitles.transcribers import cloudflare
 
     videos = select_new(list_videos(args.urls or DEFAULT_URLS, args.cookies), args.limit)
+    videos = add_missing_durations(videos, DEFAULT_URLS, args.cookies)
 
     if args.dry_run:
         price = 0.0

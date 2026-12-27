@@ -2,7 +2,7 @@ import re
 import shutil
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from dataclasses import dataclass
+from dataclasses import replace, dataclass
 
 from yt_dlp import YoutubeDL
 from yt_dlp.utils import DownloadError
@@ -88,6 +88,14 @@ def list_videos(urls: list[str], cookies: Path | None = None) -> list[Video]:
         for url in urls:
             add(ydl.extract_info(url, download=False))
     return list(videos.values())
+
+
+def add_missing_durations(videos: list[Video], playlists: list[str], cookies: Path | None = None) -> list[Video]:
+    # when YouTube blocks an IP address, playlists still have durations but the videos' own pages don't
+    if all(video.duration or not video.is_youtube for video in videos):
+        return videos
+    durations = {video.archive_id: video.duration for video in list_videos(playlists, cookies)}
+    return [replace(video, duration=video.duration or durations.get(video.archive_id, 0)) for video in videos]
 
 
 def get_info(video: Video, cookies: Path | None = None) -> dict:
