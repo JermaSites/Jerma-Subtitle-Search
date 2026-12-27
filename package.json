@@ -39,7 +39,7 @@
 	"devDependencies": {
 		"@bergbok/oxfmt-config": "^1.0.0",
 		"@types/howler": "^2.2.13",
-		"@types/node": "^26.6.11",
+		"@types/node": "^26.6.12",
 		"@types/youtube": "^0.3.0",
 		"@vitejs/plugin-vue": "^6.1.2",
 		"@vue/tsconfig": "^0.9.1",
