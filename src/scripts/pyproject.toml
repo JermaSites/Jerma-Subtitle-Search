@@ -1,0 +1,46 @@
+[project]
+name = "jerma-subtitles"
+version = "1.0.0"
+description = "Subtitle pipeline for Jerma Subtitle Search"
+readme = "README.md"
+requires-python = ">=3.12,<3.14" # WhisperX doesn't support 3.14 yet
+dependencies = [
+	"pillow>=11.3",
+	"python-dateutil>=2.9",
+	"requests>=2.32",
+	"srt>=3.5.3",
+	"yt-dlp[default]>=2026.12.12.dev0" # .dev0 allows nightly versions, which get fixes for YouTube changes first
+]
+
+[project.optional-dependencies]
+local = ["whisperx>=3.8.6"]
+
+[project.scripts]
+subtitles = "jerma_subtitles.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9", "responses>=0.25", "ruff>=0.17"]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["refine"]
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.ruff.lint]
+select = ["B", "C4", "E", "F", "I", "PTH", "RUF", "SIM", "UP", "W"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+length-sort = true

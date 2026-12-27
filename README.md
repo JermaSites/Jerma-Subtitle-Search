@@ -1,7 +1,7 @@
 ### Subtitles
 
-Subtitles are obtained using [a Python script](/src/scripts/get_subtitles/get_subtitles.py).
-Audio gets downloaded with [yt-dlp](https://github.com/yt-dlp/yt-dlp), which gets transcribed using [WhisperX](https://github.com/m-bain/whisperX) (large-v3) into [SRT](https://en.wikipedia.org/wiki/SubRip) subtitles.
+Subtitles are obtained using [a Python package](/src/scripts/README.md).
+Videos get transcribed using [Scribe v3](https://elevenlabs.io/speech-to-text) into [SRT](https://en.wikipedia.org/wiki/SubRip) subtitles, and [yt-dlp](https://github.com/yt-dlp/yt-dlp) is used for getting info about them and downloading audio when needed.
 Subtitle files are named `<video title> [<YouTube ID>].en.srt` (with `/` replaced by `⧸`), and info about each video is stored in [videos.json](/src/assets/videos.json).
 
 New and changed subtitles get added to the search database by [another script](/src/scripts/sync-d1.ts).
@@ -18,8 +18,11 @@ It hallucinated a lot, especially during sections with no speech.
 Timestamps were incorrect on some transcriptions, and the first timestamp would always start at zero seconds, which was normally wrong.
 It's also pretty slow, especially if you use some of the bigger models.
 
-Switching to WhisperX _mostly_ solved the aforementioned problems.
+Switching to [WhisperX](https://github.com/m-bain/whisperX) (large-v3) _mostly_ solved the aforementioned problems.
 However, it's still far from perfect and does have some [limitations](https://github.com/m-bain/whisperX/tree/49161922461871e6732fbe1aeb20fc1d4cccc9df#limitations-%EF%B8%8F).
+Most of the current subtitles were made with it, and it can still be used to [transcribe locally](/src/scripts/README.md#whisperx).
+
+New videos are transcribed with Scribe v3, which is more accurate and doesn't need a GPU, since it's hosted.
 
 </details>
 

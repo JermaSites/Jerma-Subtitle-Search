@@ -1,15 +1,31 @@
-name: Run get_subtitles.py
+name: Get subtitles
 
 on:
   workflow_dispatch:
+    inputs:
+      urls:
+        description: Videos or playlists, separated by spaces (default playlists if empty)
+        type: string
+      model:
+        description: Speech-to-text model
+        type: choice
+        options: [scribe-v3, universal-3.5-pro, whisper-large-v3-turbo]
+      limit:
+        description: Maximum number of new videos to process, 1 hour of video costs up to $0.26
+        type: number
+        default: 5
+      use_cookies:
+        description: Use the COOKIES secret for YouTube (risky for the account, since it's used from a server)
+        type: boolean
+        default: false
 
 concurrency:
   group: subtitle-acquisition
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   get-subtitles:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     permissions:
       contents: write
     defaults:
@@ -19,66 +35,52 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
 
-      - name: Install Bun
-        uses: oven-sh/setup-bun@v2.2.0
-        with:
-          bun-version: latest
-
       - name: Install FFmpeg
         uses: federicocarboni/setup-ffmpeg@v3.1
 
       - name: Install uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
-          version: latest
-          python-version: 3.13
+          working-directory: ./src/scripts
 
+      # YouTube changes often, so always use the newest yt-dlp
       - name: Install Python packages
-        run: |
-          cd get_subtitles
-          uv venv
-          source .venv/bin/activate
-          uv pip install -r requirements.txt
-          uv pip install --upgrade --pre yt-dlp
+        run: uv sync --no-dev --upgrade-package yt-dlp --upgrade-package yt-dlp-ejs
 
       - name: Write cookie file
-        run: echo "${{ secrets.COOKIES }}" > get_subtitles/cookies.txt
+        if: ${{ inputs.use_cookies }}
+        env:
+          COOKIES: ${{ secrets.COOKIES }}
+        run: printf '%s\n' "$COOKIES" > cookies.txt
 
-      - name: Run get_subtitles.py
+      - name: Get subtitles
+        # leaves time to commit before the job's 6 hour limit
+        timeout-minutes: 300
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          LIMIT: ${{ inputs.limit }}
+          MODEL: ${{ inputs.model }}
+          URLS: ${{ inputs.urls }}
         run: |
-          set +e
-          cd get_subtitles
-          source .venv/bin/activate
-          MAX_TRIES=8
-          ATTEMPT=0
-          while [ $ATTEMPT -lt $MAX_TRIES ]; do
-            ATTEMPT=$((ATTEMPT + 1))
-            echo "Running get_subtitles.py (attempt $ATTEMPT/$MAX_TRIES)..."
+          read -ra urls <<< "$URLS"
+          args=(--model "$MODEL" --limit "$LIMIT")
+          if [ -f cookies.txt ]; then
+            args+=(--cookies cookies.txt)
+          fi
+          uv run --no-sync subtitles fetch "${args[@]}" -- "${urls[@]}"
 
-            TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=true python get_subtitles.py
-
-            EXIT_CODE=$?
-            if [ $EXIT_CODE -eq 0 ]; then
-              echo 'Script completed successfully.'
-              break
-            else
-              if [ $ATTEMPT -lt $MAX_TRIES ]; then
-                echo "Script crashed with exit code $EXIT_CODE. Restarting in 10 seconds..."
-                sleep 10
-              else
-                echo "Script failed after $MAX_TRIES attempts. Giving up."
-                exit 1
-              fi
-            fi
-          done
-
-      - name: Run get_thumbnails.py
-        run: uv run get_thumbnails.py
+      - name: Get thumbnails
+        if: ${{ always() }}
+        run: uv run --no-sync subtitles thumbnails
         continue-on-error: true
 
       - name: Commit
+        if: ${{ always() }}
+        working-directory: .
         run: |
-          cd ../../
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
           git add src/assets/videos.json
           git commit -m 'chore: update videos.json' || true
@@ -91,17 +93,15 @@ jobs:
             git commit -m "chore: add subtitles for ${title:-$id}"
           done
 
-          git add src/scripts/get_subtitles/downloaded.txt
-          git add src/scripts/get_subtitles/unavailable_videos.txt
-          if [ -f src/scripts/get_subtitles/videos_with_no_subs.txt ]; then
-            git add src/scripts/get_subtitles/videos_with_no_subs.txt
-          fi
-          git add src/scripts/get_subtitles/refined_subtitles.txt
+          git add --update src/assets/subtitles
+          git commit -m 'fix: refine subtitles' || true
 
+          git add src/scripts/data
           git commit -m 'chore: update logs' || true
 
           git add src/assets/images/thumbnails
           git commit -m 'chore: update thumbnails' || true
 
       - name: Push
-        run: git push
+        if: ${{ always() }}
+        run: git pull --rebase --autostash && git push

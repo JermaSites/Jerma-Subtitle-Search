@@ -1,7 +1,7 @@
 {
 	"extends": "@vue/tsconfig/tsconfig.dom.json",
 	"include": ["*.ts", "src/**/*.ts", "src/**/*.vue"],
-	"exclude": ["src/assets", "src/scripts/get_subtitles", "src/scripts/refine"],
+	"exclude": ["src/assets", "src/scripts/refine"],
 	"compilerOptions": {
 		// Type Checking
 		"strict": true,

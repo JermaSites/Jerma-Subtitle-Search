@@ -1,0 +1,7 @@
+# Case-sensitive, whole words. A period that already follows the abbreviation is replaced too.
+
+'dr' = 'Dr.'
+'mr' = 'Mr.'
+'mrs' = 'Mrs.'
+'ms' = 'Ms.'
+'mx' = 'Mx.'

@@ -27,7 +27,7 @@ If you'd like a video to be transcribed and added to the site [open an issue](ht
 ### Ineligible Videos
 
 - Newly uploaded streams - they'll get added as soon as possible.
-- Videos already added - look through [downloaded.txt](/src/scripts/get_subtitles/downloaded.txt) to check (<kbd>Ctrl</kbd>+<kbd>F</kbd>).
+- Videos already added - look through [downloaded.txt](/src/scripts/data/downloaded.txt) to check (<kbd>Ctrl</kbd>+<kbd>F</kbd>).
 
 ## Code Editing
 
@@ -35,7 +35,7 @@ Themes can be added by editing [_variables.scss](/src/styles/_variables.scss) an
 Fonts can be added by editing [_fonts.scss](/src/styles/_fonts.scss), [Settings.ts](/src/components/Settings.ts#L102) and [index.html](/index.html#L17).  
 Secrets/easter eggs can be added by editing [Secrets.ts](/src/components/Secrets.ts) and [Secrets.scss](/src/styles/Secrets.scss).
 
-If you find something that is or could be consistently transcribed wrongly, it could potentially be added to [refine_subtitles in get_subtitles.py](/src/scripts/get_subtitles/get_subtitles.py#200).
+If you find something that is or could be consistently transcribed wrongly, it could potentially be added to the [replacement lists](/src/scripts/data/replacements): [terms.toml](/src/scripts/data/replacements/terms.toml) for names and other terms, [spelling.toml](/src/scripts/data/replacements/spelling.toml) for spelling differences.
 
 ### Examples of valid replacements
 
@@ -67,7 +67,7 @@ Subtitles use the [SRT format](https://en.wikipedia.org/wiki/SubRip#Format).
 When creating new subtitles timestamps don't have to be _super_ accurate - just make sure they're within ~2 seconds, preferably too early than too late.
 The numbers don't need to be updated when adding or removing subtitles, any number works.
 
-If you want to make a lot of edits, have a look at [detect_hallucinations.py](/src/scripts/detect_hallucinations.py) to aid in finding lines that need editing.
+If you want to make a lot of edits, have a look at the [`detect-hallucinations` command](/src/scripts/README.md#detect-hallucinations) to aid in finding lines that need editing.
 
 ### Types of mistakes WhisperX makes
 

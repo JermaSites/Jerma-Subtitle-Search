@@ -6,7 +6,7 @@ on:
     paths: [src/assets/subtitles/**, src/assets/videos.json]
   workflow_dispatch:
   workflow_run:
-    workflows: [Run get_subtitles.py]
+    workflows: [Get subtitles]
     types:
       - completed
 

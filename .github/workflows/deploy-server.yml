@@ -15,7 +15,7 @@ on:
       ]
   # pushes made by workflows don't trigger other workflows
   workflow_run:
-    workflows: [Run get_subtitles.py]
+    workflows: [Get subtitles]
     types:
       - completed
 
@@ -38,7 +38,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
-          # the commit that triggered this doesn't include what get_subtitles.py pushed
+          # the commit that triggered this doesn't include what that workflow pushed
           ref: main
 
       - name: Setup Vite+
