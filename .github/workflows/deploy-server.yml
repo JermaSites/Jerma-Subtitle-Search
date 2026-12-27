@@ -42,7 +42,7 @@ jobs:
           ref: main
 
       - name: Setup Vite+
-        uses: voidzero-dev/setup-vp@v1.23.1
+        uses: voidzero-dev/setup-vp@v1.23.2
         with:
           cache: true
 
