@@ -12,3 +12,9 @@ updates:
       interval: monthly
       time: '09:00'
       timezone: 'Africa/Johannesburg'
+  - package-ecosystem: uv
+    directory: /src/scripts
+    schedule:
+      interval: monthly
+      time: '09:00'
+      timezone: 'Africa/Johannesburg'
