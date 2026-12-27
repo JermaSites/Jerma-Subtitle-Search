@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { findGrowth } from '../utils/growth.ts';
 import { englishDataset, englishRecommendedTransformers, RegExpMatcher } from 'obscenity';
 import type { Plugin } from 'vite-plus';
 import type { RankedVideo, Stats, StatsVideo } from '@/types/stats.d.ts';
@@ -126,6 +127,7 @@ function createStats(): { stats: Stats; wordCounts: string } {
 	const words = new Map<string, WordCount>();
 	const totals = perYear();
 	const durations = perYear();
+	const spoken: Parameters<typeof findGrowth>[1] = [];
 	const sweariest: RankedVideo[] = [];
 	let wordCount = 0;
 
@@ -139,7 +141,9 @@ function createStats(): { stats: Stats; wordCounts: string } {
 			.replace(/^\d[\d:,.> -]*\r?$/gm, '')
 			.toLowerCase()
 			.replaceAll('’', "'");
-		wordCount += text.match(/\S+/g)?.length ?? 0;
+		const videoWordCount = text.match(/\S+/g)?.length ?? 0;
+		wordCount += videoWordCount;
+		spoken.push({ date, count: videoWordCount });
 
 		const year = Number.parseInt(date, 10) - FIRST_YEAR;
 		if (year < 0) {
@@ -182,6 +186,7 @@ function createStats(): { stats: Stats; wordCounts: string } {
 			videos,
 			weekdays: countWeekdays(rawVideos),
 			wordCount,
+			wordGrowth: findGrowth(FIRST_YEAR, spoken),
 			years: durations.map((duration, year) => ({
 				year: FIRST_YEAR + year,
 				duration,

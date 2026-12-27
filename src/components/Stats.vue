@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import stats from 'virtual:stats';
 import StatBars from '@/components/StatBars.vue';
+import LineChart from '@/components/LineChart.vue';
+import StarChart from '@/components/StarChart.vue';
 import WordChart from '@/components/WordChart.vue';
 import VideoChart from '@/components/VideoChart.vue';
 import { Chart } from 'chart.js';
 import { RouterLink } from 'vue-router';
 import { plural, youtubeSearchURL, youtubeURL } from '@/utils/format.ts';
 
-const { defaultWords, series, sweariest, uniqueWordCount, videos, weekdays, wordCount, years } = stats;
+const { defaultWords, series, sweariest, uniqueWordCount, videos, weekdays, wordCount, wordGrowth, years } = stats;
 
 Chart.defaults.font = { family: "'Josefin Sans', sans-serif", size: 14 };
 
@@ -109,6 +111,28 @@ const weekdayBars = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Sa
 				<p>When they were live, not when they were uploaded.</p>
 				<StatBars :items="weekdayBars" />
 			</section>
+
+			<section>
+				<h2>Words over time</h2>
+				<p>Words in dataset, month by month.</p>
+				<LineChart
+					is-area
+					:labels="wordGrowth.months"
+					:lines="[{ label: 'Total', color: 0, values: wordGrowth.totals }]"
+					:tick-every="12"
+					unit="words" />
+			</section>
+
+			<section>
+				<h2>GitHub stars over time</h2>
+				<p>
+					If you like the site
+					<a href="https://github.com/JermaSites/Jerma-Subtitle-Search" rel="noopener" target="_blank"
+						>give it a star!</a
+					>
+				</p>
+				<StarChart />
+			</section>
 		</div>
 	</div>
 </template>
@@ -156,6 +180,8 @@ const weekdayBars = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Sa
 
 	section {
 		margin-top: 2rem;
+		// lets charts shrink
+		min-width: 0;
 
 		+ section,
 		+ .columns > section {

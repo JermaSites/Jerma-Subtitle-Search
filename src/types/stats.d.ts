@@ -25,6 +25,13 @@ export interface RankedVideo {
 	count: number;
 }
 
+export interface Growth {
+	/** e.g. `2011-01` */
+	months: string[];
+	/** at the end of each month */
+	totals: number[];
+}
+
 export interface Stats {
 	defaultWords: WordTrend[];
 	/** games and shows with the most hours, all parts added together */
@@ -36,5 +43,6 @@ export interface Stats {
 	/** number of days with a stream, starting with Monday */
 	weekdays: number[];
 	wordCount: number;
+	wordGrowth: Growth;
 	years: { year: number; duration: number; words: { word: string; count: number }[] }[];
 }

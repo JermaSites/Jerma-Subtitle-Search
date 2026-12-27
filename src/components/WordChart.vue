@@ -1,20 +1,13 @@
 <script setup lang="ts">
+import LineChart from '@/components/LineChart.vue';
 import closeSVG from '@/assets/images/close.svg?raw';
-import { Line } from 'vue-chartjs';
 import { computed, ref } from 'vue';
 import { RouterLink } from 'vue-router';
-import { useChartColors } from '@/composables/useChartColors.ts';
-import { CategoryScale, Chart, LinearScale, LineController, LineElement, PointElement, Tooltip } from 'chart.js';
-import type { ChartOptions } from 'chart.js';
 import type { Stats, WordTrend } from '@/types/stats.d.ts';
-
-Chart.register(CategoryScale, LinearScale, LineController, LineElement, PointElement, Tooltip);
 
 const MAX_WORDS = 4;
 
 const { defaultWords, years } = defineProps<Pick<Stats, 'defaultWords' | 'years'>>();
-
-const colors = useChartColors();
 
 const shown = ref<(WordTrend & { color: number })[]>(
 	defaultWords.map(({ word, counts }, color) => ({ word, counts, color }))
@@ -63,46 +56,13 @@ async function add(): Promise<void> {
 	}
 }
 
-const data = computed(() => ({
-	labels: years.map(({ year }) => year),
-	datasets: shown.value.map(({ word, counts, color }) => ({
+const lines = computed(() =>
+	shown.value.map(({ word, counts, color }) => ({
 		label: word,
-		data: counts.map((count, index) => count / (years[index]!.duration / 3600)),
-		backgroundColor: colors.value.series[color]!,
-		borderColor: colors.value.series[color]!
+		color,
+		values: counts.map((count, index) => count / (years[index]!.duration / 3600))
 	}))
-}));
-
-const options = computed<ChartOptions<'line'>>(() => ({
-	animation: { duration: 300 },
-	maintainAspectRatio: false,
-	elements: { line: { borderWidth: 3, cubicInterpolationMode: 'monotone' }, point: { hoverRadius: 5, radius: 3 } },
-	interaction: { mode: 'index', intersect: false },
-	plugins: {
-		tooltip: {
-			backgroundColor: colors.value.background,
-			bodyColor: colors.value.text,
-			borderColor: colors.value.grid,
-			borderWidth: 1,
-			boxPadding: 4,
-			callbacks: {
-				label: ({ dataset, parsed }): string =>
-					` ${dataset.label}: ${(parsed.y ?? 0).toLocaleString(undefined, { maximumFractionDigits: 2 })} per hour`
-			},
-			itemSort: (a, b): number => (b.parsed.y ?? 0) - (a.parsed.y ?? 0),
-			titleColor: colors.value.text
-		}
-	},
-	scales: {
-		x: { grid: { display: false }, ticks: { color: colors.value.text, maxRotation: 0 } },
-		y: {
-			beginAtZero: true,
-			border: { display: false },
-			grid: { color: colors.value.grid },
-			ticks: { color: colors.value.text, maxTicksLimit: 6 }
-		}
-	}
-}));
+);
 </script>
 
 <template>
@@ -132,9 +92,7 @@ const options = computed<ChartOptions<'line'>>(() => ({
 			</form>
 		</div>
 		<p v-if="message" class="message">{{ message }}</p>
-		<div class="chart">
-			<Line :data="data" :options="options" dataset-id-key="label" />
-		</div>
+		<LineChart :labels="years.map(({ year }) => year)" :lines="lines" unit="per hour" />
 	</div>
 </template>
 
