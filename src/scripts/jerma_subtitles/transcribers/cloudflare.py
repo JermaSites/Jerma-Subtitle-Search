@@ -22,7 +22,7 @@ CHUNK_TIMEOUT = 15 * 60
 URL_TIMEOUT = 60 * 60
 URL_TRIES = 6
 URL_RETRY_DELAY = 20
-MAX_URL_DURATION = 15 * 60 * 60  # ElevenLabs' limit
+MAX_URL_DURATION = 4 * 60 * 60  # longer videos time out, but might still get billed
 
 
 @dataclass(frozen=True)
@@ -141,7 +141,7 @@ class CloudflareTranscriber:
 
     def transcribe_url(self, url: str, duration: float, keyterms: list[str]) -> list[Cue]:
         if duration > MAX_URL_DURATION:
-            raise TranscriptionError('Too long to transcribe in one go')
+            raise TranscriptionError(f'Longer than {MAX_URL_DURATION // 3600} hours')
         model_input = {'source_url': url, **_scribe_input(self._limit_keyterms(keyterms))}
         result = self._run_url(model_input)
         transcribed = result.get('audio_duration_secs') or duration

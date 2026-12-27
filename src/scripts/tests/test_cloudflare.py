@@ -105,6 +105,13 @@ def test_failed_youtube_downloads_are_retried(respond, monkeypatch):
     assert len(sent) == 2
 
 
+def test_long_videos_are_not_sent_by_url(respond):
+    sent = respond()
+    with pytest.raises(TranscriptionError):
+        cloudflare.CloudflareTranscriber().transcribe_url('https://youtu.be/x', cloudflare.MAX_URL_DURATION + 1, [])
+    assert len(sent) == 0
+
+
 def test_missing_credits_are_fatal(respond):
     respond(402)
     with pytest.raises(FatalTranscriptionError):
