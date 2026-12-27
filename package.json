@@ -31,7 +31,7 @@
 		"chart.js": "^4.6.4",
 		"howler": "^2.2.4",
 		"lite-youtube-embed": "^0.4.0",
-		"vue": "^3.5.47",
+		"vue": "^3.5.48",
 		"vue-chartjs": "^5.3.7",
 		"vue-router": "^5.7.6",
 		"vue-virtual-scroller": "^3.0.5"
