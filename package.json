@@ -52,7 +52,7 @@
 		"vite-plugin-vue-devtools": "^8.2.1",
 		"vite-plus": "catalog:",
 		"vue-tsc": "^3.4.4",
-		"wrangler": "^4.176.0"
+		"wrangler": "^4.177.0"
 	},
 	"devEngines": {
 		"packageManager": {
