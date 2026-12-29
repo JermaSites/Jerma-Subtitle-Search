@@ -1,8 +1,7 @@
 <script lang="ts">
 import LineChart from '@/components/LineChart.vue';
-import { ref, useTemplateRef } from 'vue';
+import { ref } from 'vue';
 import { findGrowth } from '@/utils/growth.ts';
-import { useIntersectionObserver } from '@vueuse/core';
 import type { Growth } from '@/types/stats.d.ts';
 
 const API_URL = 'https://api.github.com/repos/JermaSites/Jerma-Subtitle-Search/stargazers/history';
@@ -49,22 +48,17 @@ async function loadGrowth(): Promise<Growth> {
 const growth = ref<Growth | null>(loaded);
 const hasFailed = ref(false);
 
-const { stop } = useIntersectionObserver(
-	useTemplateRef('placeholder'),
-	async ([entry]) => {
-		if (!entry?.isIntersecting) {
-			return;
-		}
-		stop();
-		try {
-			loaded = await loadGrowth();
-			growth.value = loaded;
-		} catch {
-			hasFailed.value = true;
-		}
-	},
-	{ rootMargin: '500px' }
-);
+async function load(): Promise<void> {
+	try {
+		loaded = await loadGrowth();
+		growth.value = loaded;
+	} catch {
+		hasFailed.value = true;
+	}
+}
+if (!loaded) {
+	void load();
+}
 </script>
 
 <template>
@@ -75,7 +69,7 @@ const { stop } = useIntersectionObserver(
 		:lines="[{ label: 'Total', color: 1, values: growth.totals }]"
 		:tick-every="3"
 		unit="stars" />
-	<div v-else ref="placeholder" class="chart">
+	<div v-else class="chart">
 		<p v-if="hasFailed">Couldn't load the stars from GitHub, try again later</p>
 	</div>
 </template>
