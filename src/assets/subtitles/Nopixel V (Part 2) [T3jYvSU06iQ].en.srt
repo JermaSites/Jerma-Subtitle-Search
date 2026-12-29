@@ -10956,7 +10956,7 @@ It is safe.
 
 2740
 02:16:15,110 --> 02:16:18,699
-Donny, Donny, I'm currently escorting one of the candidates.
+Donnie, Donnie, I'm currently escorting one of the candidates.
 
 2741
 02:16:19,020 --> 02:16:19,635
@@ -10968,7 +10968,7 @@ I am okay.
 
 2743
 02:16:20,320 --> 02:16:21,253
-I'm not hurt, Donny.
+I'm not hurt, Donnie.
 
 2744
 02:16:21,800 --> 02:16:22,300
@@ -10980,7 +10980,7 @@ Are you okay?
 
 2746
 02:16:24,450 --> 02:16:25,241
-I am okay, Donny.
+I am okay, Donnie.
 
 2747
 02:16:25,950 --> 02:16:26,693
@@ -15016,7 +15016,7 @@ Alright.
 
 3755
 03:20:30,480 --> 03:20:31,143
-Goodbye, Donny.
+Goodbye, Donnie.
 
 3756
 03:20:32,390 --> 03:20:32,890
